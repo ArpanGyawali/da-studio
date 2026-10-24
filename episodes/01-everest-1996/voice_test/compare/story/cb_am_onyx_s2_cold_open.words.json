@@ -1,0 +1,674 @@
+[
+ {
+  "word": "2",
+  "start": 0.0,
+  "end": 0.3,
+  "space": true
+ },
+ {
+  "word": ".10",
+  "start": 0.3,
+  "end": 0.6,
+  "space": false
+ },
+ {
+  "word": "in",
+  "start": 0.6,
+  "end": 0.7,
+  "space": true
+ },
+ {
+  "word": "the",
+  "start": 0.7,
+  "end": 0.8,
+  "space": true
+ },
+ {
+  "word": "afternoon,",
+  "start": 0.8,
+  "end": 1.28,
+  "space": true
+ },
+ {
+  "word": "May",
+  "start": 1.54,
+  "end": 1.6,
+  "space": true
+ },
+ {
+  "word": "10th",
+  "start": 1.6,
+  "end": 2.38,
+  "space": true
+ },
+ {
+  "word": "1996.",
+  "start": 2.38,
+  "end": 2.82,
+  "space": true
+ },
+ {
+  "word": "Rob",
+  "start": 3.94,
+  "end": 4.02,
+  "space": true
+ },
+ {
+  "word": "Hall",
+  "start": 4.02,
+  "end": 4.22,
+  "space": true
+ },
+ {
+  "word": "is",
+  "start": 4.22,
+  "end": 4.42,
+  "space": true
+ },
+ {
+  "word": "standing",
+  "start": 4.42,
+  "end": 4.78,
+  "space": true
+ },
+ {
+  "word": "on",
+  "start": 4.78,
+  "end": 5.02,
+  "space": true
+ },
+ {
+  "word": "the",
+  "start": 5.02,
+  "end": 5.14,
+  "space": true
+ },
+ {
+  "word": "highest",
+  "start": 5.14,
+  "end": 5.42,
+  "space": true
+ },
+ {
+  "word": "point",
+  "start": 5.42,
+  "end": 5.74,
+  "space": true
+ },
+ {
+  "word": "on",
+  "start": 5.74,
+  "end": 5.96,
+  "space": true
+ },
+ {
+  "word": "earth.",
+  "start": 5.96,
+  "end": 6.16,
+  "space": true
+ },
+ {
+  "word": "For",
+  "start": 7.1,
+  "end": 7.3,
+  "space": true
+ },
+ {
+  "word": "a",
+  "start": 7.3,
+  "end": 7.46,
+  "space": true
+ },
+ {
+  "word": "month,",
+  "start": 7.46,
+  "end": 7.72,
+  "space": true
+ },
+ {
+  "word": "he's",
+  "start": 7.98,
+  "end": 8.3,
+  "space": true
+ },
+ {
+  "word": "told",
+  "start": 8.3,
+  "end": 8.48,
+  "space": true
+ },
+ {
+  "word": "his",
+  "start": 8.48,
+  "end": 8.66,
+  "space": true
+ },
+ {
+  "word": "clients",
+  "start": 8.66,
+  "end": 8.96,
+  "space": true
+ },
+ {
+  "word": "one",
+  "start": 8.96,
+  "end": 9.24,
+  "space": true
+ },
+ {
+  "word": "thing.",
+  "start": 9.24,
+  "end": 9.64,
+  "space": true
+ },
+ {
+  "word": "One",
+  "start": 9.98,
+  "end": 10.1,
+  "space": true
+ },
+ {
+  "word": "o",
+  "start": 10.1,
+  "end": 10.2,
+  "space": true
+ },
+ {
+  "word": "'clock",
+  "start": 10.2,
+  "end": 10.4,
+  "space": false
+ },
+ {
+  "word": "is",
+  "start": 10.4,
+  "end": 10.6,
+  "space": true
+ },
+ {
+  "word": "our",
+  "start": 10.6,
+  "end": 10.78,
+  "space": true
+ },
+ {
+  "word": "turnaround",
+  "start": 10.78,
+  "end": 11.1,
+  "space": true
+ },
+ {
+  "word": "time.",
+  "start": 11.1,
+  "end": 11.66,
+  "space": true
+ },
+ {
+  "word": "However",
+  "start": 11.88,
+  "end": 12.26,
+  "space": true
+ },
+ {
+  "word": "close",
+  "start": 12.26,
+  "end": 12.52,
+  "space": true
+ },
+ {
+  "word": "you",
+  "start": 12.52,
+  "end": 12.78,
+  "space": true
+ },
+ {
+  "word": "are,",
+  "start": 12.78,
+  "end": 13.12,
+  "space": true
+ },
+ {
+  "word": "you",
+  "start": 13.42,
+  "end": 13.58,
+  "space": true
+ },
+ {
+  "word": "go",
+  "start": 13.58,
+  "end": 13.78,
+  "space": true
+ },
+ {
+  "word": "down.",
+  "start": 13.78,
+  "end": 14.2,
+  "space": true
+ },
+ {
+  "word": "It's",
+  "start": 15.28,
+  "end": 15.54,
+  "space": true
+ },
+ {
+  "word": "now",
+  "start": 15.54,
+  "end": 15.78,
+  "space": true
+ },
+ {
+  "word": "2",
+  "start": 15.78,
+  "end": 16.38,
+  "space": true
+ },
+ {
+  "word": ".10,",
+  "start": 16.38,
+  "end": 17.12,
+  "space": false
+ },
+ {
+  "word": "70",
+  "start": 17.82,
+  "end": 17.96,
+  "space": true
+ },
+ {
+  "word": "minutes",
+  "start": 17.96,
+  "end": 18.32,
+  "space": true
+ },
+ {
+  "word": "past",
+  "start": 18.32,
+  "end": 18.62,
+  "space": true
+ },
+ {
+  "word": "the",
+  "start": 18.62,
+  "end": 18.82,
+  "space": true
+ },
+ {
+  "word": "deadline.",
+  "start": 18.82,
+  "end": 19.22,
+  "space": true
+ },
+ {
+  "word": "And",
+  "start": 21.22,
+  "end": 21.5,
+  "space": true
+ },
+ {
+  "word": "somewhere",
+  "start": 21.5,
+  "end": 21.92,
+  "space": true
+ },
+ {
+  "word": "below",
+  "start": 21.92,
+  "end": 22.3,
+  "space": true
+ },
+ {
+  "word": "him",
+  "start": 22.3,
+  "end": 22.58,
+  "space": true
+ },
+ {
+  "word": "is",
+  "start": 22.58,
+  "end": 22.7,
+  "space": true
+ },
+ {
+  "word": "a",
+  "start": 22.7,
+  "end": 22.86,
+  "space": true
+ },
+ {
+  "word": "client.",
+  "start": 22.86,
+  "end": 23.2,
+  "space": true
+ },
+ {
+  "word": "Hall",
+  "start": 23.74,
+  "end": 23.76,
+  "space": true
+ },
+ {
+  "word": "talked",
+  "start": 23.76,
+  "end": 24.1,
+  "space": true
+ },
+ {
+  "word": "into",
+  "start": 24.1,
+  "end": 24.32,
+  "space": true
+ },
+ {
+  "word": "coming",
+  "start": 24.32,
+  "end": 24.56,
+  "space": true
+ },
+ {
+  "word": "back.",
+  "start": 24.56,
+  "end": 24.94,
+  "space": true
+ },
+ {
+  "word": "A",
+  "start": 25.2,
+  "end": 25.34,
+  "space": true
+ },
+ {
+  "word": "man",
+  "start": 25.34,
+  "end": 25.56,
+  "space": true
+ },
+ {
+  "word": "who",
+  "start": 25.56,
+  "end": 25.76,
+  "space": true
+ },
+ {
+  "word": "has",
+  "start": 25.76,
+  "end": 25.86,
+  "space": true
+ },
+ {
+  "word": "already",
+  "start": 25.86,
+  "end": 26.26,
+  "space": true
+ },
+ {
+  "word": "failed",
+  "start": 26.26,
+  "end": 26.66,
+  "space": true
+ },
+ {
+  "word": "on",
+  "start": 26.66,
+  "end": 26.86,
+  "space": true
+ },
+ {
+  "word": "this",
+  "start": 26.86,
+  "end": 27.04,
+  "space": true
+ },
+ {
+  "word": "mountain",
+  "start": 27.04,
+  "end": 27.28,
+  "space": true
+ },
+ {
+  "word": "once.",
+  "start": 27.28,
+  "end": 27.86,
+  "space": true
+ },
+ {
+  "word": "Hall",
+  "start": 28.26,
+  "end": 28.26,
+  "space": true
+ },
+ {
+  "word": "has",
+  "start": 28.26,
+  "end": 28.48,
+  "space": true
+ },
+ {
+  "word": "a",
+  "start": 28.48,
+  "end": 28.64,
+  "space": true
+ },
+ {
+  "word": "choice.",
+  "start": 28.64,
+  "end": 28.92,
+  "space": true
+ },
+ {
+  "word": "Turn",
+  "start": 29.34,
+  "end": 29.48,
+  "space": true
+ },
+ {
+  "word": "him",
+  "start": 29.48,
+  "end": 29.62,
+  "space": true
+ },
+ {
+  "word": "around",
+  "start": 29.62,
+  "end": 29.96,
+  "space": true
+ },
+ {
+  "word": "or",
+  "start": 29.96,
+  "end": 30.48,
+  "space": true
+ },
+ {
+  "word": "wait.",
+  "start": 30.48,
+  "end": 30.8,
+  "space": true
+ },
+ {
+  "word": "He",
+  "start": 31.86,
+  "end": 32.08,
+  "space": true
+ },
+ {
+  "word": "has",
+  "start": 32.08,
+  "end": 32.26,
+  "space": true
+ },
+ {
+  "word": "spent",
+  "start": 32.26,
+  "end": 32.54,
+  "space": true
+ },
+ {
+  "word": "years",
+  "start": 32.54,
+  "end": 33.04,
+  "space": true
+ },
+ {
+  "word": "building",
+  "start": 33.04,
+  "end": 33.4,
+  "space": true
+ },
+ {
+  "word": "a",
+  "start": 33.4,
+  "end": 33.62,
+  "space": true
+ },
+ {
+  "word": "reputation",
+  "start": 33.62,
+  "end": 34.14,
+  "space": true
+ },
+ {
+  "word": "as",
+  "start": 34.14,
+  "end": 34.48,
+  "space": true
+ },
+ {
+  "word": "one",
+  "start": 34.48,
+  "end": 34.64,
+  "space": true
+ },
+ {
+  "word": "of",
+  "start": 34.64,
+  "end": 34.86,
+  "space": true
+ },
+ {
+  "word": "Everest's",
+  "start": 34.86,
+  "end": 35.34,
+  "space": true
+ },
+ {
+  "word": "most",
+  "start": 35.34,
+  "end": 35.46,
+  "space": true
+ },
+ {
+  "word": "careful",
+  "start": 35.46,
+  "end": 35.94,
+  "space": true
+ },
+ {
+  "word": "guides.",
+  "start": 35.94,
+  "end": 36.4,
+  "space": true
+ },
+ {
+  "word": "Within",
+  "start": 37.52,
+  "end": 37.7,
+  "space": true
+ },
+ {
+  "word": "the",
+  "start": 37.7,
+  "end": 37.84,
+  "space": true
+ },
+ {
+  "word": "next",
+  "start": 37.84,
+  "end": 38.04,
+  "space": true
+ },
+ {
+  "word": "36",
+  "start": 38.04,
+  "end": 38.52,
+  "space": true
+ },
+ {
+  "word": "hours,",
+  "start": 38.52,
+  "end": 38.96,
+  "space": true
+ },
+ {
+  "word": "four",
+  "start": 39.32,
+  "end": 39.5,
+  "space": true
+ },
+ {
+  "word": "people",
+  "start": 39.5,
+  "end": 39.78,
+  "space": true
+ },
+ {
+  "word": "on",
+  "start": 39.78,
+  "end": 39.94,
+  "space": true
+ },
+ {
+  "word": "his",
+  "start": 39.94,
+  "end": 40.04,
+  "space": true
+ },
+ {
+  "word": "team",
+  "start": 40.04,
+  "end": 40.28,
+  "space": true
+ },
+ {
+  "word": "will",
+  "start": 40.28,
+  "end": 40.44,
+  "space": true
+ },
+ {
+  "word": "be",
+  "start": 40.44,
+  "end": 40.62,
+  "space": true
+ },
+ {
+  "word": "dead,",
+  "start": 40.62,
+  "end": 40.9,
+  "space": true
+ },
+ {
+  "word": "including",
+  "start": 41.24,
+  "end": 41.66,
+  "space": true
+ },
+ {
+  "word": "Rob",
+  "start": 41.66,
+  "end": 42.0,
+  "space": true
+ },
+ {
+  "word": "Hall",
+  "start": 42.0,
+  "end": 42.24,
+  "space": true
+ },
+ {
+  "word": "himself.",
+  "start": 42.24,
+  "end": 42.68,
+  "space": true
+ }
+]

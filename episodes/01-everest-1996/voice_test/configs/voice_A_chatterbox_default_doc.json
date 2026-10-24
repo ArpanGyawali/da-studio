@@ -1,0 +1,6 @@
+{
+  "_about": "Voice A: Chatterbox built-in default voice (stock, not a real person's clone), documentary read: calm default delivery (exag 0.45 / cfg 0.5), suspense and warm 0.5 / 0.45, tempo 0.85 (15% slower, pitch kept).",
+  "voices": {"host": {"engine": "chatterbox", "ref": "default", "cfg_weight": 0.5, "exaggeration": 0.45, "temperature": 0.8, "delivery": "calm", "tempo": 0.85}},
+  "delivery": {"chatterbox": {"calm": {"exaggeration": 0.45, "cfg_weight": 0.5}, "suspense": {"exaggeration": 0.5, "cfg_weight": 0.45}, "warm": {"exaggeration": 0.5, "cfg_weight": 0.45}}},
+  "kokoro_python": "/data/gpfs/projects/punim0401/Arpan/wap-std/envs/kokoro/bin/python", "seed": 7, "gap_min": 0.45, "gap_max": 0.65, "para_gap": 0.9, "voice_gap_min": 0.55, "voice_gap_max": 0.7, "chunk_min": 120, "chunk_max": 250, "chunk_sentences": 3, "room_tone_db": -60.0, "join_lines": "no"
+}

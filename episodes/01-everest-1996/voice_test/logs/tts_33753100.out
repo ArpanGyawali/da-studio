@@ -1,0 +1,31 @@
+job 33753100 on spartan-gpgpu119.hpc.unimelb.edu.au at 2026-10-25T04:44:37+11:00: compare
+NVIDIA A100 80GB PCIe
+host: chatterbox ref=default exaggeration=0.45 cfg_weight=0.5 temperature=0.8
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: Chatterbox built-in default voice (TEST ONLY, not Bijaya)
+A_chatterbox_default_doc_cold_open: fixed text
+  [00] <suspense> Two-ten in the afternoon. May tenth, nineteen ninety-six. Rob Hall is standing on the highest point on Earth.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [01] <calm> For a month, he's told his clients one thing: one o'clock is our turnaround time. However close you are, you go down.
+  [02] <suspense> It's now two-ten. Seventy minutes past the deadline.
+  [04] <calm> And somewhere below him is a client Hall talked into coming back, a man who has already failed on this mountain once. Hall has a choice: turn him around, or wait.
+  [05] <calm> He has spent years building a reputation as one of Everest's most careful guides.
+  [06] <suspense> Within the next thirty-six hours, four people on his team will be dead. Including Rob Hall himself.
+  -> A_chatterbox_default_doc_cold_open.wav: 41.1 s of audio in 16 s (154 s audio per minute)
+Done: 41 s of audio in 16 s on NVIDIA A100 80GB PCIe (154 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/ref_kokoro_bm_george.wav exaggeration=0.45 cfg_weight=0.5 temperature=0.8
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/ref_kokoro_bm_george.wav
+C_chatterbox_bm_george_transfer_cold_open: fixed text
+  [00] <suspense> Two-ten in the afternoon. May tenth, nineteen ninety-six. Rob Hall is standing on the highest point on Earth.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [01] <calm> For a month, he's told his clients one thing: one o'clock is our turnaround time. However close you are, you go down.
+  [02] <suspense> It's now two-ten. Seventy minutes past the deadline.
+  [04] <calm> And somewhere below him is a client Hall talked into coming back, a man who has already failed on this mountain once. Hall has a choice: turn him around, or wait.
+  [05] <calm> He has spent years building a reputation as one of Everest's most careful guides.
+  [06] <suspense> Within the next thirty-six hours, four people on his team will be dead. Including Rob Hall himself.
+  -> C_chatterbox_bm_george_transfer_cold_open.wav: 46.3 s of audio in 20 s (136 s audio per minute)
+Done: 46 s of audio in 20 s on NVIDIA A100 80GB PCIe (136 s of audio per minute of compute)
+wall time: 68 s

@@ -1,0 +1,145 @@
+job 33753033 on spartan-gpgpu119.hpc.unimelb.edu.au at 2026-10-25T04:22:07+11:00: full
+NVIDIA A100 80GB PCIe
+host: chatterbox ref=default exaggeration=0.45 cfg_weight=0.5 temperature=0.8
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: Chatterbox built-in default voice (TEST ONLY, not Bijaya)
+01_cold_open: Cold open (Option A)
+  [00] <suspense> Two-ten in the afternoon. May tenth, nineteen ninety-six. Rob Hall is standing on the highest point on Earth.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [01] <calm> For a month, he's told his clients one thing: one o'clock is our turnaround time. However close you are, you go down.
+  [02] <suspense> It's now two-ten. Seventy minutes past the deadline.
+  [04] <calm> And somewhere below him is a client Hall talked into coming back, a man who has already failed on this mountain once. Hall has a choice: turn him around, or wait.
+  [05] <calm> He has spent years building a reputation as one of Everest's most careful guides.
+  [06] <suspense> Within the next thirty-six hours, four people on his team will be dead. Including Rob Hall himself.
+  -> 01_cold_open.wav: 39.1 s of audio in 16 s (148 s audio per minute)
+02_setup: Setup and re-hook
+  [00] <calm> In the spring of nineteen ninety-six, Rob Hall was the man you wanted on Everest. He was a thirty-five-year-old New Zealander, and between nineteen ninety and nineteen ninety-five he had put thirty-nine climbers on the summit.
+  [01] <calm> His company, Adventure Consultants, charged sixty-five thousand dollars a head.
+  [02] <calm> What clients were really paying for was his judgement. And his judgement came down to one rule.
+  [03] <calm> Pick a turnaround time. Stick to it. Hall told his team it would probably be one in the afternoon, and that no matter how close they were to the top, they would turn around.
+  [04] <calm> "With enough determination," he told them, "any bloody idiot can get up this hill. The trick is to get back down alive."
+  [05] <calm> One of his clients knew exactly what that rule felt like. Doug Hansen was a forty-six-year-old postal worker from Seattle.
+  [06] <calm> A year earlier, on Hall's nineteen ninety-five expedition, deep snow and the late hour had forced him to turn around just three hundred and thirty vertical feet below the summit.
+  [07] <calm> Hall had felt sorry for him. He talked Hansen into trying again, and cut his fee to make it possible. "I want to get this thing done and out of my life," he said.
+  [08] <calm> "I don't want to have to come back here."
+  [09] <calm> A few minutes' walk down the glacier was a second team, Mountain Madness, led by the American Scott Fischer. Its lead Sherpa, the sirdar, was Lopsang Jangbu.
+  [10] <calm> He climbed without bottled oxygen. By his own account he was twenty-three. And for this expedition, he says he took home about two thousand dollars.
+  [11] <calm> Remember his name. He'll tell part of this story in his own words, because he wrote them down, a month before he died.
+  [12] <suspense> Over the next thirty-six hours, Hall would break his own rule. A storm would trap more than twenty people high on the mountain. And near the top, one man would have to choose between his rule and his client.
+  -> 02_setup.wav: 101.3 s of audio in 41 s (149 s audio per minute)
+03_climb: The climb and decision point 1
+  [00] <calm> At seven in the evening on May the ninth, the wind on the South Col suddenly dropped. At eleven-thirty-five, Hall's team clipped on their oxygen and left the tents, fifteen of them: three guides, four Sherpas and eight clients.
+  [01] <calm> Fischer's team followed at midnight. That night, thirty-three climbers set out from the Col for the summit.
+  [02] <calm> The plan depended on ropes. The two lead Sherpas, Ang Dorje of Hall's team and Lopsang of Fischer's, were meant to go ahead and fix lines on the steep sections, so the climbers behind wouldn't have to wait. It didn't happen that way.
+  [03] <calm> "We're going to fix line tomorrow morning," Ang Dorje remembers agreeing with Lopsang. "But next morning, he didn't come early."
+  [04] <calm> Lopsang's version is different. He says Hall's team left ahead of his, so the fixing was theirs.
+  [05] <calm> And he was busy. He was short-roping one of Fischer's clients, Sandy Hill Pittman, up the mountain on a tether. Krakauer reported claims from two of Fischer's clients that Pittman had promised Lopsang a cash bonus.
+  [06] <calm> Pittman denied it.
+  [07] <calm> So did Lopsang: "Scott Fischer did not order me, nor did Sandy Pittman offer a hefty cash bonus. I made the decision to short-rope any team member who was having trouble." Krakauer accepted that point in writing.
+  [08] <calm> In the same letter, Lopsang denied being sick or weak that day. On Krakauer's tape of an earlier interview, he says he was "tired and sick."
+  [09] <calm> Whatever the reason, the ropes weren't ready. Climbers stacked up at the steep steps for nearly an hour while a guide fixed line. And on the mountain, an hour is everything.
+  [10] <calm> By half past eleven, three of Hall's clients, Stuart Hutchison, John Taske and Lou Kasischke, were worried about the pace.
+  [11] <calm> Hutchison said later: "It seemed increasingly unlikely that we would have any chance of summiting before the one P.M. turn-around time dictated by Rob."
+  [12] <calm> Taske did the arithmetic. If he kept going, he'd summit at three or later and come down in the dark. They turned around.
+  [13] <calm> Remember that. The rule worked, for the people who obeyed it.
+  [14] <calm> At one-seventeen, the journalist Jon Krakauer, climbing as one of Hall's clients, left the summit by his own watch. The rule said one o'clock.
+  [15] <calm> Some on the mountain had heard two. The accounts don't agree.
+  [16] <suspense> Either way, at two-ten, Rob Hall was still on top.
+  [17] <calm> At two-thirty, Hall radioed base camp. Doug Hansen, he said, was "just in sight." Hall had a rule.
+  [18] <calm> One o'clock. Turn around.
+  [19] <calm> But Hansen had been here before. A year earlier, on Hall's own expedition, he'd been forced to turn back three hundred and thirty feet below this summit.
+  [20] <calm> And Hall knew it. He was the one who'd talked Hansen into coming back.
+  [21] <suspense> So he waited.
+  [22] <calm> After three o'clock, Doug Hansen finally reached the summit. The deadline had passed. The summit had been reached.
+  [23] <calm> And Hall had now waited more than an hour.
+  -> 03_climb.wav: 164.2 s of audio in 65 s (151 s audio per minute)
+04_lens1: Lens break 1: plan continuation
+  [00] <calm> So why would the most careful guide on the mountain break his own rule?
+  [01] <calm> Safety researchers have a name for it: plan continuation. People keep following a plan after the conditions that made it safe have changed.
+  [02] <calm> When America's accident investigators studied thirty-seven major airline crashes, the most common bad decision was the same one: the captain didn't change the plan when the situation demanded it. Most often, they didn't go around.
+  [03] <calm> Researchers at M-I-T then watched real flights approaching a busy airport through thunderstorms. When a storm was in the way, planes running more than fifteen minutes late flew straight into it about half the time.
+  [04] <calm> Planes on schedule? About one time in seven.
+  [05] <calm> Close to the goal. Behind the clock. That's when good people keep going.
+  [06] <calm> Everest has its own version of this data. A study of every Everest death from nineteen twenty-one to two thousand and six found that climbers who died after summiting had reached the top at a median of one to two in the afternoon. Those who survived: nine to ten in the morning.
+  [07] <calm> None of this makes Hall careless. The plan was right when it was made. Each extra minute felt small.
+  [08] <calm> And every one of those minutes was being judged by a brain short of oxygen.
+  -> 04_lens1.wav: 70.6 s of audio in 28 s (149 s audio per minute)
+05_turn: The turn
+  [00] <calm> By four o'clock, snow was falling. At around four-fifteen, the accounts say four-fifteen or four-thirty-one, Hall came on the radio from above the Hillary Step. He and Hansen needed oxygen.
+  [01] <suspense> There were full bottles waiting at the South Summit, just below them. But according to Krakauer, Hall's guide Andy Harris, himself starved of oxygen, broke in to say the bottles there were empty.
+  [03] <suspense> They weren't.
+  [05] <calm> From his camp on a nearby peak, Hall's fellow guide Guy Cotter radioed again and again: leave Hansen, save yourself. Hall stayed.
+  [06] <calm> At five-thirty, Lopsang, coming down, saw Andy Harris at the South Summit, climbing back up toward Hall. Lopsang was the last survivor to see him.
+  [07] <calm> The next morning, Hall said on the radio that Harris had been with him in the night. Andy Harris was never found.
+  [08] <calm> Then the storm arrived in full. Winds of around seventy miles an hour. A meteorological study later estimated winds of more than thirty metres a second that afternoon.
+  [09] <calm> Below, a group of climbers led by Fischer's guide Neal Beidleman got lost on the South Col in the whiteout, unable to find the tents.
+  [10] <calm> Eleven people huddled together near the edge of the Kangshung Face, waiting for a gap in the storm. When the sky cleared around midnight, some of them staggered in.
+  [11] <calm> Fischer's other guide, Anatoli Boukreev, who had come down early and without oxygen, went out alone into the storm and brought back three of them. Two of Hall's clients were left out on the ice: Beck Weathers and Yasuko Namba.
+  [12] <calm> Higher up, Scott Fischer had collapsed. Lopsang stayed with him. In his own words: "From the South Summit I physically dragged him down until he could go no further.
+  [13] <calm> There I waited with Scott, determined to save him or die.
+  [14] <calm> Finally, he threatened me to save myself, saying that if I did not go down, he would jump to his death."
+  [15] <calm> The Taiwanese team leader Makalu Gau, stranded near them, later described a Sherpa dragging Fischer, shouting: "Scott, move, move!" What isn't disputed: Lopsang went down. Fischer and Gau stayed on the mountain that night.
+  [16] <suspense> At two-forty-six in the morning, Guy Cotter, on Pumori, heard a broken transmission. It might have been Hall, saying something like: "Keep moving! Keep going!"
+  [17] <calm> At four-forty-three, Hall called again. He had reached the South Summit. It had taken him more than twelve hours to come down a stretch of ridge that descending climbers usually cover in half an hour.
+  [18] <suspense> When base camp asked about Doug, Hall said: "Doug's not with us anymore; Doug's not here."
+  -> 05_turn.wav: 145.6 s of audio in 57 s (154 s audio per minute)
+06_triage: Decision point 2: triage
+  [00] <calm> Early that morning, Stuart Hutchison and a team of Sherpas went out onto the Col to look for Beck Weathers and Yasuko Namba.
+  [01] <suspense> He found them. Twenty feet apart.
+  [02] <calm> Namba's skin was the colour of porcelain. Weathers' face was caked in frost. "She was very near death," Hutchison said.
+  [03] <calm> "I didn't know what to do." Weathers, he said, "was as close to death as a person can be and still be breathing."
+  [04] <calm> Hutchison turned to the Sherpas for advice. Lhakpa Chhiri, an Everest veteran, urged him to leave them where they lay.
+  [05] <calm> As Krakauer reported his reasoning: even if they could be dragged back to the tents, they would die before they could be carried down, and trying would put everyone else on the Col at risk. Hutchison decided he was right.
+  [06] <calm> But understanding that someone is dying is one thing. Deciding that nothing more can be done is another. Most of the climbers on the Col were going to struggle just to get themselves down.
+  [07] <calm> No one had strength to spare.
+  [08] <calm> They let Weathers and Namba be. Jon Krakauer would later call it "a classic act of triage." And when Hutchison told the others, "nobody doubted that it was the correct thing to do."
+  [09] <calm> Nobody doubted the decision. But that didn't make it any less devastating.
+  -> 06_triage.wav: 69.6 s of audio in 28 s (149 s audio per minute)
+07_lens2: Lens break 2: hypothermia can look like death
+  [00] <calm> Mountain-rescue doctors have a scale for what severe cold does to the body. At one stage, a person is unconscious but alive. At the next, the medical term is "apparent death": no signs of life that anyone can find.
+  [01] <calm> As body temperature falls toward twenty-eight degrees, the heart can slow to half its normal rate, and breathing can become so faint it's missed. Rescuers today are taught to check for up to a full minute.
+  [02] <calm> And judging how cold someone is just by looking is hard even for trained medics. In one hundred and eighty-three published cases, the bedside judgement was right only about half the time.
+  [03] <calm> That's why rescue medicine has a rule: no one is dead until they are warm and dead.
+  [04] <calm> There were doctors on the Col, but no hospital, no way to warm anyone, and no time. They made the call almost anyone would have made.
+  [05] <suspense> Late that afternoon, Beck Weathers stood up.
+  [07] <calm> He walked into camp on his own.
+  -> 07_lens2.wav: 53.7 s of audio in 21 s (152 s audio per minute)
+08_aftermath: Aftermath
+  [00] <calm> On the morning of the eleventh, Ang Dorje and Lhakpa Chhiri climbed back up toward Hall with oxygen and a thermos. The wind stopped them somewhere between a hundred and two hundred metres below him. The accounts differ.
+  [01] <calm> Hall, on the radio, was still trying to sound fine: "Just send a couple of the boys up with a big thermos of something hot, then I'll be fine."
+  [02] <warm> At six-twenty that evening, base camp patched him through to his wife, Jan Arnold, in New Zealand. She was seven months pregnant with their first child.
+  [03] <warm> "Hi, my sweetheart," he said. "I hope you're tucked up in a nice warm bed."
+  [04] <warm> His last words to her were: "I love you. Sleep well, my sweetheart. Please don't worry too much."
+  [06] <calm> Nobody heard from Rob Hall again.
+  [08] <calm> On the north side of the mountain, the same storm caught three climbers from India's border police: Tsewang Smanla, Dorje Morup and Tsewang Paljor. They had radioed that they'd reached the top. None of them came down.
+  [09] <calm> In two days, eight people died on Everest: Rob Hall, Andy Harris, Doug Hansen, Yasuko Namba, Scott Fischer, and the three Indian climbers. Dorje Morup is still on the mountain. India now plans to bring him home.
+  [10] <calm> On May the thirteenth, a pilot from the Royal Nepalese Army, Lieutenant Colonel Madan K. C., flew a stripped-down helicopter above the Khumbu Icefall.
+  [11] <calm> Civilian operators had turned the job down. He said later he pushed the helicopter "beyond its recommended limits."
+  [12] <calm> "There was no place for us to land," he said, "but somehow, we managed and picked up the climbers." He flew out Makalu Gau and Beck Weathers. Weathers lost his right hand.
+  [13] <calm> And Lopsang Jangbu? That August he published his own account. He said Krakauer had written about him without once consulting him; Krakauer says they had spoken three times.
+  [14] <calm> A month later, on September the twenty-first, an avalanche on the Lhotse Face, on the same route to the South Col, killed him and two other climbers. His body was not found. He left a two-month-old child.
+  -> 08_aftermath.wav: 110.6 s of audio in 44 s (152 s audio per minute)
+09_close: Close: what would you have done?
+  [00] <calm> Three of Rob Hall's clients turned around because of the one o'clock rule. They never reached the summit. They all made it home.
+  [01] <calm> For a month, Hall had drilled his team on one rule: pick a turnaround time and keep it. Getting up takes determination; the trick is getting back down alive.
+  [02] <suspense> But at two-ten P.M., with Doug Hansen still climbing, Hall faced a choice no rule could make for him. Turn around. Or wait for the client he had talked into coming back.
+  [03] <calm> He waited. And neither man made it home.
+  [04] <calm> So forget what you know about how this story ends. Put yourself on that summit.
+  [05] <suspense> It's two-ten P.M. The turnaround is long gone. Clouds are building in the valleys below. And Doug Hansen is still out there, just below you.
+  [06] <suspense> You can go down. Or you can wait.
+  [08] <suspense> What would you have done?
+  [10] <calm> There's one last thing worth remembering. His widow, Jan Arnold, has said Rob Hall insisted that everyone on his expedition knew the name of every Sherpa. For him, it was a matter of respect.
+  [11] <warm> Not just the guides who made the headlines. Not just the climbers whose stories became famous. The people who made the climb possible.
+  [12] <warm> So before we leave Everest, here are the climbing Sherpas of both teams, Hall's and Scott Fischer's.
+  [14] <warm> Ang Dorje. Lhakpa Chhiri.
+  [16] <warm> Kami. Ngawang Norbu.
+  [18] <warm> Tenzing. Arita. Chuldum.
+  [20] <warm> Lopsang Jangbu. Ngawang Topche.
+  [22] <warm> Tashi Tshering. Ngawang Dorje.
+  [24] <warm> Ngawang Sya Kya. Ngawang Tendi. Big Pemba.
+  [26] <warm> Fourteen names. Not background characters. Not footnotes.
+  [27] <warm> People who were there. People who mattered. And people who deserve to be remembered.
+  -> 09_close.wav: 108.0 s of audio in 42 s (155 s audio per minute)
+Done: 863 s of audio in 342 s on NVIDIA A100 80GB PCIe (151 s of audio per minute of compute)
+wall time: 358 s

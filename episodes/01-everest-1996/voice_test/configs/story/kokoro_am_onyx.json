@@ -1,0 +1,36 @@
+{
+ "_about": "Baseline: plain Kokoro am_onyx (deepest Kokoro voice), slow.",
+ "voices": {
+  "host": {
+   "engine": "kokoro",
+   "voice": "am_onyx",
+   "speed": 0.87,
+   "lang": "a",
+   "delivery": "calm"
+  }
+ },
+ "delivery": {
+  "kokoro": {
+   "calm": {
+    "speed_x": 1.0
+   },
+   "suspense": {
+    "speed_x": 0.94,
+    "punct": null
+   },
+   "warm": {
+    "speed_x": 1.0
+   }
+  }
+ },
+ "kokoro_python": "/data/gpfs/projects/punim0401/Arpan/wap-std/envs/kokoro/bin/python",
+ "seed": 7,
+ "gap_min": 0.55,
+ "gap_max": 0.8,
+ "para_gap": 1.0,
+ "chunk_min": 100,
+ "chunk_max": 220,
+ "chunk_sentences": 2,
+ "room_tone_db": -60.0,
+ "join_lines": "no"
+}

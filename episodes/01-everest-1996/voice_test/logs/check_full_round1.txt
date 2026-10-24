@@ -1,0 +1,221 @@
+/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/full/01_cold_open.wav  (01_cold_open, 6 lines)
+  [00] ten -> point one zero; tenth -> ten
+       script: Two-ten in the afternoon. May tenth, 1996. Rob Hall is standing on the highest point on Earth.
+       heard:  2.10 in the afternoon, May 10, 1996. Rob Hall is standing on the highest point on earth.
+  [02] ten -> point one zero
+       script: It's now two-ten. Seventy minutes past the deadline.
+       heard:  It's now 2.10. 70 minutes past the deadline.
+/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/full/02_setup.wav  (02_setup, 13 lines)
+  [01] a head -> ahead
+       script: His company, Adventure Consultants, charged sixty-five thousand dollars a head.
+       heard:  His company, Adventure Consultants, charged $65,000 ahead.
+  [02] judgement -> judgment; judgement -> judgment
+       script: What clients were really paying for was his judgement. And his judgement came down to one rule.
+       heard:  What clients were really paying for was his judgment, and his judgment came down to one rule.
+  [05] hansen -> hanson
+       script: One of his clients knew exactly what that rule felt like. Doug Hansen was a forty-six-year-old postal worker from Seattle.
+       heard:  One of his clients knew exactly what that rule felt like. Doug Hanson was a 46-year-old postal worker from Seattle.
+  [07] hansen -> hanson; fee -> feet
+       script: Hall had felt sorry for him. He talked Hansen into trying again, and cut his fee to make it possible. "I want to get this thing done and out of my life," he said.
+       heard:  Hall had felt sorry for him. He talked Hanson into trying again and cut his feet to make it possible. I want to get this thing done and out of my life, he said.
+  [09] the american scott fischer its lead sherpa the sirdar was lopsang jangbu -> -
+       script: A few minutes' walk down the glacier was a second team, Mountain Madness, led by the American Scott Fischer. Its lead Sherpa, the sirdar, was Lopsang Jangbu.
+       heard:  A few minutes' walk down the glacier was a second team, Mountain Madness, led by
+  [10] he climbed without bottled -> the
+       script: He climbed without bottled oxygen. By his own account he was twenty-three. And for this expedition, he says he took home about two thousand dollars.
+       heard:  the oxygen. By his own account, he was 23, and for this expedition, he says he took home about $2,000.
+/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/full/03_climb.wav  (03_climb, 24 lines)
+  [00] the -> -; coll -> call; thirty -> point three
+       script: At seven in the evening on May the ninth, the wind on the South Coll suddenly dropped. At eleven-thirty-five, Hall's team clipped on their oxygen and left the tents, fifteen of them: three guides, four Sherpas and eight clients.
+       heard:  At seven in the evening on May 9th, the wind on the south call suddenly dropped. At 11.35, Hall's team clipped on their oxygen and left the tents, 15 of them, three guides, four sherpas, and eight clients.
+  [01] fischer's -> fisher's; coll -> call
+       script: Fischer's team followed at midnight. That night, thirty-three climbers set out from the Coll for the summit.
+       heard:  Fisher's team followed at midnight. That night, 33 climbers set out from the call for the summit.
+  [02] ang dorje -> angdorja; lopsang -> lopsong; fischer's -> fishers
+       script: The plan depended on ropes. The two lead Sherpas, Ang Dorje of Hall's team and Lopsang of Fischer's, were meant to go ahead and fix lines on the steep sections, so the climbers behind wouldn't have to wait. It didn't happen that way.
+       heard:  The plan depended on ropes. The two lead sherpas, Angdorja of Hall's team and Lopsong of Fishers, were meant to go ahead and fix lines on the steep sections so the climbers behind wouldn't have to wait. It didn't happen that way.
+  [03] ang dorje -> angdorja; lopsang -> lopsong
+       script: "We're going to fix line tomorrow morning," Ang Dorje remembers agreeing with Lopsang. "But next morning, he didn't come early."
+       heard:  We're going to fix line tomorrow morning, Angdorja remembers agreeing with Lopsong, but next morning he didn't come early.
+  [04] lopsang's -> lopsong's
+       script: Lopsang's version is different. He says Hall's team left ahead of his, so the fixing was theirs.
+       heard:  Lopsong's version is different, he says Hall's team left ahead of his so the fixing was theirs.
+  [05] fischer's -> fisher's; pittman -> pitman; fischer's -> fisher's; pittman -> pitman; lopsang -> lopsong
+       script: And he was busy. He was short-roping one of Fischer's clients, Sandy Hill Pittman, up the mountain on a tether. Krakauer reported claims from two of Fischer's clients that Pittman had promised Lopsang a cash bonus.
+       heard:  And he was busy. He was short-roping one of Fisher's clients, Sandy Hill Pitman, up the mountain on a tether. Krakauer reported claims from two of Fisher's clients that Pitman had promised Lopsong a cash bonus.
+  [06] pittman -> pitman
+       script: Pittman denied it.
+       heard:  Pitman denied it.
+  [07] lopsang -> lopsong; fischer -> fisher; pittman -> pitman
+       script: So did Lopsang: "Scott Fischer did not order me, nor did Sandy Pittman offer a hefty cash bonus. I made the decision to short-rope any team member who was having trouble." Krakauer accepted that point in writing.
+       heard:  So did Lopsong. Scott Fisher did not order me, nor did Sandy Pitman offer a hefty cash bonus. I made the decision to short-rope any team member who was having trouble. Krakauer accepted that point in writing.
+  [08] lopsang -> lopsong
+       script: In the same letter, Lopsang denied being sick or weak that day. On Krakauer's tape of an earlier interview, he says he was "tired and sick."
+       heard:  In the same letter, Lopsong denied being sick or weak that day. On Krakauer's tape of an earlier interview, he says he was tired and sick.
+  [10] taske -> taskay; lou kasischke -> lucas ischke
+       script: By half past eleven, three of Hall's clients, Stuart Hutchison, John Taske and Lou Kasischke, were worried about the pace.
+       heard:  By half past eleven, three of Hall's clients, Stuart Hutchison, John Taskay, and Lucas Ischke, were worried about the pace.
+  [11] turn around -> turnaround
+       script: Hutchison said later: "It seemed increasingly unlikely that we would have any chance of summiting before the one P.M. turn-around time dictated by Rob."
+       heard:  Hutchison said later, it seemed increasingly unlikely that we would have any chance of summiting before the 1 p.m. turnaround time dictated by Rob.
+  [12] taske -> taskay
+       script: Taske did the arithmetic. If he kept going, he'd summit at three or later and come down in the dark. They turned around.
+       heard:  Taskay did the arithmetic. If he kept going, he'd summit at three or later and come down in the dark. They turned around.
+  [14] seventeen -> point one seven; jon -> john
+       script: At one-seventeen, the journalist Jon Krakauer, climbing as one of Hall's clients, left the summit by his own watch. The rule said one o'clock.
+       heard:  At 1.17, the journalist John Krakauer, climbing as one of Hall's clients, left the summit by his own watch. The rule said one o'clock.
+  [16] ten -> point one zero
+       script: Either way, at two-ten, Rob Hall was still on top.
+       heard:  Either way, at 2.10, Rob Hall was still on top.
+  [17] thirty -> point three zero; hansen -> hanson
+       script: At two-thirty, Hall radioed base camp. Doug Hansen, he said, was "just in sight." Hall had a rule.
+       heard:  At 2.30, Hall radioed base camp Doug Hanson, he said, was just in sight. Hall had a rule.
+  [18] turn around -> turnaround
+       script: One o'clock. Turn around.
+       heard:  One o'clock. Turnaround.
+  [19] hansen -> hanson
+       script: But Hansen had been here before. A year earlier, on Hall's own expedition, he'd been forced to turn back three hundred and thirty feet below this summit.
+       heard:  But Hanson had been here before. A year earlier, on Hall's own expedition, he'd been forced to turn back 330 feet below this summit.
+  [20] who'd -> who; hansen -> hanson
+       script: And Hall knew it. He was the one who'd talked Hansen into coming back.
+       heard:  And Hall knew it. He was the one who talked Hanson into coming back.
+  [22] hansen -> hanson
+       script: After three o'clock, Doug Hansen finally reached the summit. The deadline had passed. The summit had been reached.
+       heard:  After three o'clock, Doug Hanson finally reached the summit. The deadline had passed. The summit had been reached.
+/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/full/04_lens1.wav  (04_lens1, 9 lines)
+  [03] m i t -> mit
+       script: Researchers at M-I-T then watched real flights approaching a busy airport through thunderstorms. When a storm was in the way, planes running more than fifteen minutes late flew straight into it about half the time.
+       heard:  Researchers at MIT then watched real flights approaching a busy airport through thunderstorms. When a storm was in the way, planes running more than 15 minutes late flew straight into it about half the time.
+/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/full/05_turn.wav  (05_turn, 17 lines)
+  [00] fifteen -> point one five; fifteen -> point one five; thirty -> point three; hansen -> hanson
+       script: By four o'clock, snow was falling. At around four-fifteen, the accounts say four-fifteen or four-thirty-one, Hall came on the radio from above the Hillary Step. He and Hansen needed oxygen.
+       heard:  By four o'clock, snow was falling. At around 4.15, the accounts say 4.15 or 4.31, Hall came on the radio from above the Hillary Step. He and Hanson needed oxygen.
+  [05] hansen -> hanson
+       script: From his camp on a nearby peak, Hall's fellow guide Guy Cotter radioed again and again: leave Hansen, save yourself. Hall stayed.
+       heard:  From his camp on a nearby peak, Hall's fellow guide Guy Cotter radioed again and again, leave Hanson, save yourself. Hall stayed.
+  [06] thirty lopsang -> point three zero lop song; lopsang -> lop song
+       script: At five-thirty, Lopsang, coming down, saw Andy Harris at the South Summit, climbing back up toward Hall. Lopsang was the last survivor to see him.
+       heard:  At 5.30, Lop Song, coming down, saw Andy Harris at the South Summit, climbing back up toward Hall. Lop Song was the last survivor to see him.
+  [08] metres -> meters
+       script: Then the storm arrived in full. Winds of around seventy miles an hour. A meteorological study later estimated winds of more than thirty metres a second that afternoon.
+       heard:  Then the storm arrived in full. Winds of around 70 miles an hour. A meteorological study later estimated winds of more than 30 meters a second that afternoon.
+  [09] fischer's -> fisher's; neal beidleman -> neo batelman; coll -> coal
+       script: Below, a group of climbers led by Fischer's guide Neal Beidleman got lost on the South Coll in the whiteout, unable to find the tents.
+       heard:  Below, a group of climbers led by Fisher's guide Neo Batelman got lost on the South Coal in the Whiteout, unable to find the tents.
+  [10] kangshung -> kongshong
+       script: Eleven people huddled together near the edge of the Kangshung Face, waiting for a gap in the storm. When the sky cleared around midnight, some of them staggered in.
+       heard:  Eleven people huddled together near the edge of the Kongshong Face, waiting for a gap in the storm. When the sky cleared around midnight, some of them staggered in.
+  [11] fischer's -> fisher's; anatoli boukreev -> anatoly bukhriv
+       script: Fischer's other guide, Anatoli Boukreev, who had come down early and without oxygen, went out alone into the storm and brought back three of them. Two of Hall's clients were left out on the ice: Beck Weathers and Yasuko Namba.
+       heard:  Fisher's other guide, Anatoly Bukhriv, who had come down early and without oxygen, went out alone into the storm and brought back three of them. Two of Hall's clients were left out on the ice, Beck Weathers and Yasuko Namba.
+  [12] fischer -> fisher; lopsang -> lop song
+       script: Higher up, Scott Fischer had collapsed. Lopsang stayed with him. In his own words: "From the South Summit I physically dragged him down until he could go no further.
+       heard:  Higher up, Scott Fisher had collapsed. Lop Song stayed with him, in his own words, from the South Summit I physically dragged him down until he could go no further.
+  [15] gau -> gao; fischer -> fisher; lopsang -> lop song; fischer -> fisher; gau -> gao
+       script: The Taiwanese team leader Makalu Gau, stranded near them, later described a Sherpa dragging Fischer, shouting: "Scott, move, move!" What isn't disputed: Lopsang went down. Fischer and Gau stayed on the mountain that night.
+       heard:  The Taiwanese team leader, Makalu Gao, stranded near them, later described a Sherpa dragging Fisher, shouting, Scott, move, move! What isn't disputed? Lop Song went down. Fisher and Gao stayed on the mountain that night.
+  [16] forty -> point four; pumori -> pomori
+       script: At two-forty-six in the morning, Guy Cotter, on Pumori, heard a broken transmission. It might have been Hall, saying something like: "Keep moving! Keep going!"
+       heard:  At 2.46 in the morning, Guy Cotter on Pomori heard a broken transmission. It might have been Hall saying something like, keep moving, keep going.
+  [17] forty -> point four
+       script: At four-forty-three, Hall called again. He had reached the South Summit. It had taken him more than twelve hours to come down a stretch of ridge that descending climbers usually cover in half an hour.
+       heard:  At 4.43, Hall called again. He had reached the South Summit. It had taken him more than 12 hours to come down a stretch of ridge that descending climbers usually cover in half an hour.
+/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/full/06_triage.wav  (06_triage, 10 lines)
+  [00] coll -> coal; beck -> back; and -> in
+       script: Early that morning, Stuart Hutchison and a team of Sherpas went out onto the Coll to look for Beck Weathers and Yasuko Namba.
+       heard:  Early that morning, Stuart Hutchison and a team of Sherpas went out onto the coal to look for back weathers in Yasuko Namba.
+  [02] colour -> color; weathers' -> weather's
+       script: Namba's skin was the colour of porcelain. Weathers' face was caked in frost. "She was very near death," Hutchison said.
+       heard:  Namba's skin was the color of porcelain. Weather's face was caked in frost. She was very near death, Hutchison said.
+  [04] lhakpa chhiri -> lockba cherry
+       script: Hutchison turned to the Sherpas for advice. Lhakpa Chhiri, an Everest veteran, urged him to leave them where they lay.
+       heard:  Hutchison turned to the Sherpas for advice. Lockba Cherry, an Everest veteran, urged him to leave them where they lay.
+  [05] coll -> coal
+       script: As Krakauer reported his reasoning: even if they could be dragged back to the tents, they would die before they could be carried down, and trying would put everyone else on the Coll at risk. Hutchison decided he was right.
+       heard:  As Krakauer reported his reasoning, even if they could be dragged back to the tents, they would die before they could be carried down, and trying would put everyone else on the coal at risk. Hutchison decided he was right.
+  [06] coll -> coal
+       script: But understanding that someone is dying is one thing. Deciding that nothing more can be done is another. Most of the climbers on the Coll were going to struggle just to get themselves down.
+       heard:  But understanding that someone is dying is one thing, deciding that nothing more can be done is another. Most of the climbers on the coal were going to struggle just to get themselves down.
+  [08] jon -> john
+       script: They let Weathers and Namba be. Jon Krakauer would later call it "a classic act of triage." And when Hutchison told the others, "nobody doubted that it was the correct thing to do."
+       heard:  They let weathers and Namba be. John Krakauer would later call it a classic act of triage, and when Hutchison told the others, nobody doubted that it was the correct thing to do.
+/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/full/07_lens2.wav  (07_lens2, 7 lines)
+  [02] and -> -; judgement -> judgment
+       script: And judging how cold someone is just by looking is hard even for trained medics. In one hundred and eighty-three published cases, the bedside judgement was right only about half the time.
+       heard:  judging how cold someone is just by looking is hard even for trained medics. In 183 published cases, the bedside judgment was right only about half the time.
+  [04] coll -> call
+       script: There were doctors on the Coll, but no hospital, no way to warm anyone, and no time. They made the call almost anyone would have made.
+       heard:  There were doctors on the call, but no hospital, no way to warm anyone, and no time. They made the call almost anyone would have made.
+  [07] he -> -
+       script: He walked into camp on his own.
+       heard:  walked into camp on his own.
+/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/full/08_aftermath.wav  (08_aftermath, 13 lines)
+  [00] ang dorje -> ong dorja; lhakpa chhiri -> lakh pachiri; metres -> meters
+       script: On the morning of the eleventh, Ang Dorje and Lhakpa Chhiri climbed back up toward Hall with oxygen and a thermos. The wind stopped them somewhere between a hundred and two hundred metres below him. The accounts differ.
+       heard:  On the morning of the 11th, Ong Dorja and Lakh Pachiri climbed back up toward Hall with oxygen and a thermos. The wind stopped them somewhere between 100 and 200 meters below him. The accounts differ.
+  [01] a -> the
+       script: Hall, on the radio, was still trying to sound fine: "Just send a couple of the boys up with a big thermos of something hot, then I'll be fine."
+       heard:  Hall, on the radio, was still trying to sound fine, just send a couple of the boys up with the big thermos of something hot then I'll be fine.
+  [02] twenty -> point two zero; jan -> jean
+       script: At six-twenty that evening, base camp patched him through to his wife, Jan Arnold, in New Zealand. She was seven months pregnant with their first child.
+       heard:  At 6.20 that evening, base camp patched him through to his wife, Jean Arnold, in New Zealand. She was seven months pregnant with their first child.
+  [08] tsewang smanla -> tewang smandla; tsewang -> tewang
+       script: On the north side of the mountain, the same storm caught three climbers from India's border police: Tsewang Smanla, Dorje Morup and Tsewang Paljor. They had radioed that they'd reached the top. None of them came down.
+       heard:  On the north side of the mountain, the same storm caught three climbers from India's border police, Tewang Smandla, Dorje Morup, and Tewang Paljor. They had radioed that they'd reached the top. None of them came down.
+  [09] hansen -> hanson; fischer -> fisher
+       script: In two days, eight people died on Everest: Rob Hall, Andy Harris, Doug Hansen, Yasuko Namba, Scott Fischer, and the three Indian climbers. Dorje Morup is still on the mountain. India now plans to bring him home.
+       heard:  In two days, eight people died on Everest, Rob Hall, Andy Harris, Doug Hanson, Yasuko Namba, Scott Fisher, and the three Indian climbers. Dorje Morup is still on the mountain. India now plans to bring him home.
+  [10] k c -> casey; khumbu -> kumbul
+       script: On May the thirteenth, a pilot from the Royal Nepalese Army, Lieutenant Colonel Madan K. C., flew a stripped-down helicopter above the Khumbu Icefall.
+       heard:  On May the 13th, a pilot from the Royal Nepalese Army, Lieutenant Colonel Madan Casey flew a stripped-down helicopter above the Kumbul Icefall.
+  [12] makalu gau -> makalugao
+       script: "There was no place for us to land," he said, "but somehow, we managed and picked up the climbers." He flew out Makalu Gau and Beck Weathers. Weathers lost his right hand.
+       heard:  There was no place for us to land, he said, but somehow we managed and picked up the climbers. He flew out Makalugao and Beck Weathers. Weathers lost his right hand.
+  [13] lopsang -> lopsong
+       script: And Lopsang Jangbu? That August he published his own account. He said Krakauer had written about him without once consulting him; Krakauer says they had spoken three times.
+       heard:  And Lopsong Jangbu? That August he published his own account. He said Krakauer had written about him without once consulting him. Krakauer says they had spoken three times.
+  [14] a -> -; coll -> cole
+       script: A month later, on September the twenty-first, an avalanche on the Lhotse Face, on the same route to the South Coll, killed him and two other climbers. His body was not found. He left a two-month-old child.
+       heard:  month later, on September the 21st, an avalanche on the Lhotse face on the same route to the South Cole killed him and two other climbers. His body was not found. He left a two-month-old child.
+/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/full/09_close.wav  (09_close, 19 lines)
+  [01] determination -> the termination
+       script: For a month, Hall had drilled his team on one rule: pick a turnaround time and keep it. Getting up takes determination; the trick is getting back down alive.
+       heard:  For a month, Hall had drilled his team on one rule, pick a turnaround time, and keep it. Getting up takes the termination. The trick is getting back down alive.
+  [02] ten p m -> point one zero pm; hansen -> hanson; into -> in to
+       script: But at two-ten P.M., with Doug Hansen still climbing, Hall faced a choice no rule could make for him. Turn around. Or wait for the client he had talked into coming back.
+       heard:  But at 2.10 PM, with Doug Hanson still climbing, Hall faced a choice no rule could make for him, turn around, or wait for the client he had talked in to coming back.
+  [05] ten p m -> point one zero pm; hansen -> hanson
+       script: It's two-ten P.M. The turnaround is long gone. Clouds are building in the valleys below. And Doug Hansen is still out there, just below you.
+       heard:  It's 2.10 PM. The turnaround is long gone, clouds are building in the valleys below, and Doug Hanson is still out there, just below you.
+  [12] hall's -> halls; fischer's -> fishers
+       script: So before we leave Everest, here are the climbing Sherpas of both teams, Hall's and Scott Fischer's.
+       heard:  So, before we leave Everest, here are the climbing Sherpas of both teams, Halls and Scott Fishers.
+  [14] ang dorje lhakpa chhiri -> -
+       script: Ang Dorje. Lhakpa Chhiri.
+       heard:  
+  [16] kami ngawang norbu -> -
+       script: Kami. Ngawang Norbu.
+       heard:  
+  [18] tenzing -> -; chuldum -> choldum
+       script: Tenzing. Arita. Chuldum.
+       heard:  Arita, Choldum.
+  [20] lopsang jangbu ngawang topche -> -
+       script: Lopsang Jangbu. Ngawang Topche.
+       heard:  
+  [22] tashi tshering ngawang dorje -> -
+       script: Tashi Tshering. Ngawang Dorje.
+       heard:  
+  [24] ngawang sya kya ngawang tendi big pemba -> -
+       script: Ngawang Sya Kya. Ngawang Tendi. Big Pemba.
+       heard:  
+
+Re-roll only the lines that differ (listen first; Whisper can be the one that is wrong):
+  /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/full/01_cold_open.wav: rerun the same tts.py command (text/section) with --reroll 0,2
+  /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/full/02_setup.wav: rerun the same tts.py command (text/section) with --reroll 1,2,5,7,9,10
+  /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/full/03_climb.wav: rerun the same tts.py command (text/section) with --reroll 0,1,2,3,4,5,6,7,8,10,11,12,14,16,17,18,19,20,22
+  /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/full/04_lens1.wav: rerun the same tts.py command (text/section) with --reroll 3
+  /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/full/05_turn.wav: rerun the same tts.py command (text/section) with --reroll 0,5,6,8,9,10,11,12,15,16,17
+  /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/full/06_triage.wav: rerun the same tts.py command (text/section) with --reroll 0,2,4,5,6,8
+  /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/full/07_lens2.wav: rerun the same tts.py command (text/section) with --reroll 2,4,7
+  /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/full/08_aftermath.wav: rerun the same tts.py command (text/section) with --reroll 0,1,2,8,9,10,12,13,14
+  /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/full/09_close.wav: rerun the same tts.py command (text/section) with --reroll 1,2,5,12,14,16,18,20,22,24

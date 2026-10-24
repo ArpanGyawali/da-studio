@@ -1,0 +1,78 @@
+job 33753664 on spartan-gpgpu119.hpc.unimelb.edu.au at 2026-10-25T04:58:13+11:00: round /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/configs/round2.txt
+NVIDIA A100 80GB PCIe
+host: chatterbox ref=default exaggeration=0.45 cfg_weight=0.5 temperature=0.8
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: Chatterbox built-in default voice (TEST ONLY, not Bijaya)
+02_setup: Setup and re-hook
+  [00] <calm> In the spring of nineteen ninety-six, Rob Hall was the man you wanted on Everest. He was a thirty-five-year-old New Zealander, and between nineteen ninety and nineteen ninety-five he had put thirty-nine climbers on the summit.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [01] <calm> His company, Adventure Consultants, charged sixty-five thousand dollars a head.
+  [02] <calm> What clients were really paying for was his judgement. And his judgement came down to one rule.
+  [03] <calm> Pick a turnaround time. Stick to it. Hall told his team it would probably be one in the afternoon, and that no matter how close they were to the top, they would turn around.
+  [04] <calm> "With enough determination," he told them, "any bloody idiot can get up this hill. The trick is to get back down alive."
+  [05] <calm> One of his clients knew exactly what that rule felt like. Doug Hansen was a forty-six-year-old postal worker from Seattle.
+  [06] <calm> A year earlier, on Hall's nineteen ninety-five expedition, deep snow and the late hour had forced him to turn around just three hundred and thirty vertical feet below the summit.
+  [07] <calm> Hall had felt sorry for him. He talked Hansen into trying again, and cut his fee to make it possible. "I want to get this thing done and out of my life," he said.
+  [08] <calm> "I don't want to have to come back here."
+  [09] <calm> A few minutes' walk down the glacier was a second team, Mountain Madness, led by the American Scott Fischer. Its lead Sherpa, the sirdar, was Lopsang Jangbu.
+  [10] <calm> He climbed without bottled oxygen. By his own account he was twenty-three. And for this expedition, he says he took home about two thousand dollars.
+  [11] <calm> Remember his name. He'll tell part of this story in his own words, because he wrote them down, a month before he died.
+  [12] <suspense> Over the next thirty-six hours, Hall would break his own rule. A storm would trap more than twenty people high on the mountain. And near the top, one man would have to choose between his rule and his client.
+  -> 02_setup.wav: 108.2 s of audio in 42 s (155 s audio per minute)
+Done: 108 s of audio in 42 s on NVIDIA A100 80GB PCIe (155 s of audio per minute of compute)
+host: chatterbox ref=default exaggeration=0.45 cfg_weight=0.5 temperature=0.8
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: Chatterbox built-in default voice (TEST ONLY, not Bijaya)
+03_climb: The climb and decision point 1
+  [00] <calm> At seven in the evening on May the ninth, the wind on the South Coll suddenly dropped. At eleven-thirty-five, Hall's team clipped on their oxygen and left the tents, fifteen of them: three guides, four Sherpas and eight clients.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [01] <calm> Fischer's team followed at midnight. That night, thirty-three climbers set out from the Coll for the summit.
+  [02] <calm> The plan depended on ropes. The two lead Sherpas, Ang Dorje of Hall's team and Lopsang of Fischer's, were meant to go ahead and fix lines on the steep sections, so the climbers behind wouldn't have to wait. It didn't happen that way.
+  [03] <calm> "We're going to fix line tomorrow morning," Ang Dorje remembers agreeing with Lopsang. "But next morning, he didn't come early."
+  [04] <calm> Lopsang's version is different. He says Hall's team left ahead of his, so the fixing was theirs.
+  [05] <calm> And he was busy. He was short-roping one of Fischer's clients, Sandy Hill Pittman, up the mountain on a tether. Krakauer reported claims from two of Fischer's clients that Pittman had promised Lopsang a cash bonus.
+  [06] <calm> Pittman denied it.
+  [07] <calm> So did Lopsang: "Scott Fischer did not order me, nor did Sandy Pittman offer a hefty cash bonus. I made the decision to short-rope any team member who was having trouble." Krakauer accepted that point in writing.
+  [08] <calm> In the same letter, Lopsang denied being sick or weak that day. On Krakauer's tape of an earlier interview, he says he was "tired and sick."
+  [09] <calm> Whatever the reason, the ropes weren't ready. Climbers stacked up at the steep steps for nearly an hour while a guide fixed line. And on the mountain, an hour is everything.
+  [10] <calm> By half past eleven, three of Hall's clients, Stuart Hutchison, John Taske and Lou Kasischke, were worried about the pace.
+  [11] <calm> Hutchison said later: "It seemed increasingly unlikely that we would have any chance of summiting before the one P.M. turn-around time dictated by Rob."
+  [12] <calm> Taske did the arithmetic. If he kept going, he'd summit at three or later and come down in the dark. They turned around.
+  [13] <calm> Remember that. The rule worked, for the people who obeyed it.
+  [14] <calm> At one-seventeen, the journalist Jon Krakauer, climbing as one of Hall's clients, left the summit by his own watch. The rule said one o'clock.
+  [15] <calm> Some on the mountain had heard two. The accounts don't agree.
+  [16] <suspense> Either way, at two-ten, Rob Hall was still on top.
+  [17] <calm> At two-thirty, Hall radioed base camp. Doug Hansen, he said, was "just in sight." Hall had a rule.
+  [18] <calm> One o'clock. Turn around.
+  [19] <calm> But Hansen had been here before. A year earlier, on Hall's own expedition, he'd been forced to turn back three hundred and thirty feet below this summit.
+  [20] <calm> And Hall knew it. He was the one who'd talked Hansen into coming back.
+  [21] <suspense> So he waited.
+  [22] <calm> After three o'clock, Doug Hansen finally reached the summit. The deadline had passed. The summit had been reached.
+  [23] <calm> And Hall had now waited more than an hour.
+  -> 03_climb.wav: 173.4 s of audio in 66 s (158 s audio per minute)
+Done: 173 s of audio in 66 s on NVIDIA A100 80GB PCIe (158 s of audio per minute of compute)
+host: chatterbox ref=default exaggeration=0.45 cfg_weight=0.5 temperature=0.8
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: Chatterbox built-in default voice (TEST ONLY, not Bijaya)
+05_turn: The turn
+  [00] <calm> By four o'clock, snow was falling. At around four-fifteen, the accounts say four-fifteen or four-thirty-one, Hall came on the radio from above the Hillary Step. He and Hansen needed oxygen.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [01] <suspense> There were full bottles waiting at the South Summit, just below them. But according to Krakauer, Hall's guide Andy Harris, himself starved of oxygen, broke in to say the bottles there were empty.
+  [03] <suspense> They weren't.
+  [05] <calm> From his camp on a nearby peak, Hall's fellow guide Guy Cotter radioed again and again: leave Hansen, save yourself. Hall stayed.
+  [06] <calm> At five-thirty, Lopsang, coming down, saw Andy Harris at the South Summit, climbing back up toward Hall. Lopsang was the last survivor to see him.
+  [07] <calm> The next morning, Hall said on the radio that Harris had been with him in the night. Andy Harris was never found.
+  [08] <calm> Then the storm arrived in full. Winds of around seventy miles an hour. A meteorological study later estimated winds of more than thirty metres a second that afternoon.
+  [09] <calm> Below, a group of climbers led by Fischer's guide Neal Beidleman got lost on the South Coll in the whiteout, unable to find the tents.
+  [10] <calm> Eleven people huddled together near the edge of the Kangshung Face, waiting for a gap in the storm. When the sky cleared around midnight, some of them staggered in.
+  [11] <calm> Fischer's other guide, Anatoli Boukreev, who had come down early and without oxygen, went out alone into the storm and brought back three of them. Two of Hall's clients were left out on the ice: Beck Weathers and Yasuko Namba.
+  [12] <calm> Higher up, Scott Fischer had collapsed. Lopsang stayed with him. In his own words: "From the South Summit I physically dragged him down until he could go no further.
+  [13] <calm> There I waited with Scott, determined to save him or die.
+  [14] <calm> Finally, he threatened me to save myself, saying that if I did not go down, he would jump to his death."
+  [15] <calm> The Taiwanese team leader Makalu Gau, stranded near them, later described a Sherpa dragging Fischer, shouting: "Scott, move, move!" What isn't disputed: Lopsang went down. Fischer and Gau stayed on the mountain that night.
+  [16] <suspense> At two-forty-six in the morning, Guy Cotter, on Pumori, heard a broken transmission. It might have been Hall, saying something like: "Keep moving! Keep going!"
+  [17] <calm> At four-forty-three, Hall called again. He had reached the South Summit. It had taken him more than twelve hours to come down a stretch of ridge that descending climbers usually cover in half an hour.
+[2026-10-25T05:01:40.808] error: *** JOB 33753664 ON spartan-gpgpu119 CANCELLED AT 2026-10-25T05:01:40 DUE to SIGNAL Terminated ***

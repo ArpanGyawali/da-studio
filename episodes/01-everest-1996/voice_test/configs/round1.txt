@@ -1,0 +1,9 @@
+01_cold_open -
+02_setup 3,6,7,9
+03_climb 2,5,18,20
+04_lens1 -
+05_turn 0,6,18
+06_triage -
+07_lens2 5
+08_aftermath 0,2,10,13
+09_close 1,2,4,22

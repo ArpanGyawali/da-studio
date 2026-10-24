@@ -1,0 +1,64 @@
+02_setup [05] them -> him
+      want: "With enough determination," he told them, "any bloody idiot can get up this hill. The trick is to get back down alive."
+      got:  With enough determination, he told him, any bloody idiot can get up this hill. The trick is to get back down alive.
+02_setup [08] talked hansen -> told tansen
+      want: Hall had felt sorry for him. He talked Hansen into trying again, and cut his fee, to make it possible.
+      got:  Hall had felt sorry for him. He told Tansen into trying again and cut his fee to make it possible.
+02_setup [15] and -> the; the -> to
+      want: And near the top, one man would have to choose between his rule and his client.
+      got:  The near-to top one man would have to choose between his rule and his client.
+03_climb [00] coll -> coast
+      want: At seven in the evening on May the ninth, the wind on the South Coll suddenly dropped.
+      got:  At seven in the evening on May the 9th, the wind on the South Coast suddenly dropped.
+03_climb [07] short -> shore
+      want: And he was busy. He was short-roping one of Fischer's clients, Sandy Hill Pittman, up the mountain on a tether.
+      got:  And he was busy. He was shore roping one of Fischer's clients, Sandy Hill Pittman, up the mountain on a tether.
+03_climb [16] summit -> sum it; later -> lighter
+      want: Taske did the arithmetic. If he kept going, he'd summit at three or later and come down in the dark.
+      got:  Taske did the arithmetic. If he kept going, he'd sum it at three or lighter and come down in the dark.
+03_climb [19] rule -> rules; had -> that
+      want: The rule said one o'clock. Some on the mountain had heard two.
+      got:  The rules said one o'clock, some on the mountain that heard two.
+03_climb [22] - -> hundred and; radioed -> radio; in sight -> inside
+      want: At two-thirty, Hall radioed base camp. Doug Hansen, he said, was "just in sight."
+      got:  at 230 Hall Radio Base Camp. Doug Hansen, he said, was just inside.
+03_climb [24] this -> the
+      want: But Hansen had been here before. A year earlier, on Hall's own expedition, he'd been forced to turn back three hundred and thirty feet below this summit.
+      got:  But Hansen had been here before. A year earlier on Hall's own expedition, he'd been forced to turn back 330 feet below the summit.
+03_climb [25] who'd -> who
+      want: And Hall knew it. He was the one who'd talked Hansen into coming back.
+      got:  And Hall knew it. He was the one who talked Hansen into coming back.
+03_climb [26] - -> don't
+      want: So he waited.
+      got:  So he waited. Don't.
+05_turn [16] him -> them
+      want: Higher up, Scott Fischer had collapsed. Lopsang stayed with him.
+      got:  Higher up, Scott Fischer had collapsed. Lopsang stayed with them.
+05_turn [19] a -> as
+      want: The Taiwanese team leader Makalu Gau, stranded near them, later described a Sherpa dragging Fischer, shouting: "Scott, move, move!"
+      got:  The Taiwanese team leader, Makalu Gau, stranded near them, later described as Sherpa dragging Fischer shouting, Scott, move, move!
+05_turn [20] isn't disputed -> is undisputed
+      want: What isn't disputed: Lopsang went down. Fischer and Gau stayed on the mountain that night.
+      got:  What is undisputed, Lopsang went down, Fischer and Gau stayed on the mountain that night.
+06_triage [02] weathers -> withers
+      want: Namba's skin was the colour of porcelain. Weathers' face was caked in frost.
+      got:  Namba's skin was the colour of porcelain, Wither's face was caked in frost.
+08_aftermath [01] wind stopped -> winds stop; somewhere -> some way
+      want: The wind stopped them somewhere between a hundred and two hundred metres below him. The accounts differ.
+      got:  The winds stop them some way between a hundred and two hundred meters below him. The accounts differ.
+08_aftermath [02] was -> we're
+      want: Hall, on the radio, was still trying to sound fine: "Just send a couple of the boys up with a big thermos of something hot, then I'll be fine."
+      got:  Hall on the radio, we're still trying to sound fine. Just send a couple of the boys up with a big thermos of something hot, then I'll be fine.
+08_aftermath [06] please don't -> plead that
+      want: Please don't worry too much."
+      got:  Plead that worry too much.
+08_aftermath [16] there -> it; - -> in
+      want: "There was no place for us to land," he said, "but somehow, we managed and picked up the climbers." He flew out Makalu Gau and Beck Weathers.
+      got:  It was no place for us to land, he said, but somehow we managed and picked up the climbers. He flew out in Makalu Gau and Beck Weathers.
+
+round file lines (section reroll-list):
+02_setup 5,8,15
+03_climb 0,7,16,19,22,24,25,26
+05_turn 16,19,20
+06_triage 2
+08_aftermath 1,2,6,16

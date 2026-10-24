@@ -1,0 +1,6 @@
+{
+  "_about": "Voice C: Chatterbox cloned from a Kokoro bm_george clip (synthetic voice transfer, no real person), same documentary settings as A but tempo 1.0 (the bm_george reference is already slow).",
+  "voices": {"host": {"engine": "chatterbox", "ref": "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/ref_kokoro_bm_george.wav", "cfg_weight": 0.5, "exaggeration": 0.45, "temperature": 0.8, "delivery": "calm", "tempo": 1.0}},
+  "delivery": {"chatterbox": {"calm": {"exaggeration": 0.45, "cfg_weight": 0.5}, "suspense": {"exaggeration": 0.5, "cfg_weight": 0.45}, "warm": {"exaggeration": 0.5, "cfg_weight": 0.45}}},
+  "kokoro_python": "/data/gpfs/projects/punim0401/Arpan/wap-std/envs/kokoro/bin/python", "seed": 7, "gap_min": 0.45, "gap_max": 0.65, "para_gap": 0.9, "voice_gap_min": 0.55, "voice_gap_max": 0.7, "chunk_min": 120, "chunk_max": 250, "chunk_sentences": 3, "room_tone_db": -60.0, "join_lines": "no"
+}

@@ -1,0 +1,153 @@
+job 33753795 on spartan-gpgpu119.hpc.unimelb.edu.au at 2026-10-25T05:14:39+11:00: candidates
+NVIDIA A100 80GB PCIe
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_fenrir.wav exaggeration=0.6 cfg_weight=0.3 temperature=0.72
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_fenrir.wav
+cb_am_fenrir_s1_cold_open: fixed text
+  [00] <suspense> Two-ten in the afternoon. May tenth, nineteen ninety-six.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [01] <suspense> Rob Hall is standing on the highest point on Earth.
+  [02] <calm> For a month, he's told his clients one thing: one o'clock is our turnaround time. However close you are, you go down.
+  [03] <suspense> It's now two-ten. Seventy minutes past the deadline.
+  [05] <calm> And somewhere below him is a client Hall talked into coming back, a man who has already failed on this mountain once. Hall has a choice: turn him around, or wait.
+  [06] <calm> He has spent years building a reputation as one of Everest's most careful guides.
+  [07] <suspense> Within the next thirty-six hours, four people on his team will be dead. Including Rob Hall himself.
+  -> cb_am_fenrir_s1_cold_open.wav: 46.6 s of audio in 20 s (137 s audio per minute)
+Done: 47 s of audio in 20 s on NVIDIA A100 80GB PCIe (137 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_fenrir.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_fenrir.wav
+cb_am_fenrir_s2_cold_open: fixed text
+  [00] <suspense> Two-ten in the afternoon. May tenth, nineteen ninety-six.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [01] <suspense> Rob Hall is standing on the highest point on Earth.
+  [02] <calm> For a month, he's told his clients one thing: one o'clock is our turnaround time. However close you are, you go down.
+  [03] <suspense> It's now two-ten. Seventy minutes past the deadline.
+  [05] <calm> And somewhere below him is a client Hall talked into coming back, a man who has already failed on this mountain once. Hall has a choice: turn him around, or wait.
+  [06] <calm> He has spent years building a reputation as one of Everest's most careful guides.
+  [07] <suspense> Within the next thirty-six hours, four people on his team will be dead. Including Rob Hall himself.
+  -> cb_am_fenrir_s2_cold_open.wav: 47.6 s of audio in 21 s (138 s audio per minute)
+Done: 48 s of audio in 21 s on NVIDIA A100 80GB PCIe (138 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.6 cfg_weight=0.3 temperature=0.72
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+cb_am_onyx_s1_cold_open: fixed text
+  [00] <suspense> Two-ten in the afternoon. May tenth, nineteen ninety-six.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [01] <suspense> Rob Hall is standing on the highest point on Earth.
+  [02] <calm> For a month, he's told his clients one thing: one o'clock is our turnaround time. However close you are, you go down.
+  [03] <suspense> It's now two-ten. Seventy minutes past the deadline.
+  [05] <calm> And somewhere below him is a client Hall talked into coming back, a man who has already failed on this mountain once. Hall has a choice: turn him around, or wait.
+  [06] <calm> He has spent years building a reputation as one of Everest's most careful guides.
+  [07] <suspense> Within the next thirty-six hours, four people on his team will be dead. Including Rob Hall himself.
+  -> cb_am_onyx_s1_cold_open.wav: 42.4 s of audio in 19 s (134 s audio per minute)
+Done: 42 s of audio in 19 s on NVIDIA A100 80GB PCIe (134 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+cb_am_onyx_s2_cold_open: fixed text
+  [00] <suspense> Two-ten in the afternoon. May tenth, nineteen ninety-six.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [01] <suspense> Rob Hall is standing on the highest point on Earth.
+  [02] <calm> For a month, he's told his clients one thing: one o'clock is our turnaround time. However close you are, you go down.
+  [03] <suspense> It's now two-ten. Seventy minutes past the deadline.
+  [05] <calm> And somewhere below him is a client Hall talked into coming back, a man who has already failed on this mountain once. Hall has a choice: turn him around, or wait.
+  [06] <calm> He has spent years building a reputation as one of Everest's most careful guides.
+  [07] <suspense> Within the next thirty-six hours, four people on his team will be dead. Including Rob Hall himself.
+  -> cb_am_onyx_s2_cold_open.wav: 43.0 s of audio in 19 s (133 s audio per minute)
+Done: 43 s of audio in 19 s on NVIDIA A100 80GB PCIe (133 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_bm_daniel.wav exaggeration=0.6 cfg_weight=0.3 temperature=0.72
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_bm_daniel.wav
+cb_bm_daniel_s1_cold_open: fixed text
+  [00] <suspense> Two-ten in the afternoon. May tenth, nineteen ninety-six.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [01] <suspense> Rob Hall is standing on the highest point on Earth.
+  [02] <calm> For a month, he's told his clients one thing: one o'clock is our turnaround time. However close you are, you go down.
+  [03] <suspense> It's now two-ten. Seventy minutes past the deadline.
+  [05] <calm> And somewhere below him is a client Hall talked into coming back, a man who has already failed on this mountain once. Hall has a choice: turn him around, or wait.
+  [06] <calm> He has spent years building a reputation as one of Everest's most careful guides.
+  [07] <suspense> Within the next thirty-six hours, four people on his team will be dead. Including Rob Hall himself.
+  -> cb_bm_daniel_s1_cold_open.wav: 45.6 s of audio in 20 s (136 s audio per minute)
+Done: 46 s of audio in 20 s on NVIDIA A100 80GB PCIe (136 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_bm_daniel.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_bm_daniel.wav
+cb_bm_daniel_s2_cold_open: fixed text
+  [00] <suspense> Two-ten in the afternoon. May tenth, nineteen ninety-six.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [01] <suspense> Rob Hall is standing on the highest point on Earth.
+  [02] <calm> For a month, he's told his clients one thing: one o'clock is our turnaround time. However close you are, you go down.
+  [03] <suspense> It's now two-ten. Seventy minutes past the deadline.
+  [05] <calm> And somewhere below him is a client Hall talked into coming back, a man who has already failed on this mountain once. Hall has a choice: turn him around, or wait.
+  [06] <calm> He has spent years building a reputation as one of Everest's most careful guides.
+  [07] <suspense> Within the next thirty-six hours, four people on his team will be dead. Including Rob Hall himself.
+  -> cb_bm_daniel_s2_cold_open.wav: 47.2 s of audio in 20 s (139 s audio per minute)
+Done: 47 s of audio in 20 s on NVIDIA A100 80GB PCIe (139 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_bm_fable.wav exaggeration=0.6 cfg_weight=0.3 temperature=0.72
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_bm_fable.wav
+cb_bm_fable_s1_cold_open: fixed text
+  [00] <suspense> Two-ten in the afternoon. May tenth, nineteen ninety-six.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [01] <suspense> Rob Hall is standing on the highest point on Earth.
+  [02] <calm> For a month, he's told his clients one thing: one o'clock is our turnaround time. However close you are, you go down.
+  [03] <suspense> It's now two-ten. Seventy minutes past the deadline.
+  [05] <calm> And somewhere below him is a client Hall talked into coming back, a man who has already failed on this mountain once. Hall has a choice: turn him around, or wait.
+  [06] <calm> He has spent years building a reputation as one of Everest's most careful guides.
+  [07] <suspense> Within the next thirty-six hours, four people on his team will be dead. Including Rob Hall himself.
+  -> cb_bm_fable_s1_cold_open.wav: 45.0 s of audio in 20 s (135 s audio per minute)
+Done: 45 s of audio in 20 s on NVIDIA A100 80GB PCIe (135 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_bm_fable.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_bm_fable.wav
+cb_bm_fable_s2_cold_open: fixed text
+  [00] <suspense> Two-ten in the afternoon. May tenth, nineteen ninety-six.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [01] <suspense> Rob Hall is standing on the highest point on Earth.
+  [02] <calm> For a month, he's told his clients one thing: one o'clock is our turnaround time. However close you are, you go down.
+  [03] <suspense> It's now two-ten. Seventy minutes past the deadline.
+  [05] <calm> And somewhere below him is a client Hall talked into coming back, a man who has already failed on this mountain once. Hall has a choice: turn him around, or wait.
+  [06] <calm> He has spent years building a reputation as one of Everest's most careful guides.
+  [07] <suspense> Within the next thirty-six hours, four people on his team will be dead. Including Rob Hall himself.
+  -> cb_bm_fable_s2_cold_open.wav: 48.8 s of audio in 22 s (135 s audio per minute)
+Done: 49 s of audio in 22 s on NVIDIA A100 80GB PCIe (135 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_bm_george.wav exaggeration=0.6 cfg_weight=0.3 temperature=0.72
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_bm_george.wav
+cb_bm_george_s1_cold_open: fixed text
+  [00] <suspense> Two-ten in the afternoon. May tenth, nineteen ninety-six.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [01] <suspense> Rob Hall is standing on the highest point on Earth.
+  [02] <calm> For a month, he's told his clients one thing: one o'clock is our turnaround time. However close you are, you go down.
+  [03] <suspense> It's now two-ten. Seventy minutes past the deadline.
+  [05] <calm> And somewhere below him is a client Hall talked into coming back, a man who has already failed on this mountain once. Hall has a choice: turn him around, or wait.
+  [06] <calm> He has spent years building a reputation as one of Everest's most careful guides.
+  [07] <suspense> Within the next thirty-six hours, four people on his team will be dead. Including Rob Hall himself.
+  -> cb_bm_george_s1_cold_open.wav: 52.9 s of audio in 23 s (137 s audio per minute)
+Done: 53 s of audio in 23 s on NVIDIA A100 80GB PCIe (137 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_bm_george.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_bm_george.wav
+cb_bm_george_s2_cold_open: fixed text
+  [00] <suspense> Two-ten in the afternoon. May tenth, nineteen ninety-six.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [01] <suspense> Rob Hall is standing on the highest point on Earth.
+  [02] <calm> For a month, he's told his clients one thing: one o'clock is our turnaround time. However close you are, you go down.
+  [03] <suspense> It's now two-ten. Seventy minutes past the deadline.
+  [05] <calm> And somewhere below him is a client Hall talked into coming back, a man who has already failed on this mountain once. Hall has a choice: turn him around, or wait.
+  [06] <calm> He has spent years building a reputation as one of Everest's most careful guides.
+  [07] <suspense> Within the next thirty-six hours, four people on his team will be dead. Including Rob Hall himself.
+  -> cb_bm_george_s2_cold_open.wav: 52.5 s of audio in 23 s (137 s audio per minute)
+Done: 53 s of audio in 23 s on NVIDIA A100 80GB PCIe (137 s of audio per minute of compute)
+wall time: 371 s

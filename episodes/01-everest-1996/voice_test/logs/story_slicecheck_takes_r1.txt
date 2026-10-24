@@ -1,0 +1,43 @@
+02_setup [08] fee -> feet
+      want: Hall had felt sorry for him. He talked Hansen into trying again, and cut his fee, to make it possible.
+      got:  Hall had felt sorry for him. He talked Hansen into trying again and cut his feet to make it possible.
+03_climb [00] coll -> calls
+      want: At seven in the evening on May the ninth, the wind on the South Coll suddenly dropped.
+      got:  At seven in the evening on May the ninth, the wind on the south, calls suddenly dropped
+03_climb [16] summit at -> summon it
+      want: Taske did the arithmetic. If he kept going, he'd summit at three or later and come down in the dark.
+      got:  Taske did the arithmetic. If he kept going, he'd summon it three or later and come down in the dark.
+03_climb [18] - -> hundred and
+      want: At one-seventeen, the journalist Jon Krakauer, climbing as one of Hall's clients, left the summit by his own watch.
+      got:  At 117, the journalist Jon Krakauer, climbing as one of Hall's clients, left the summit by his own watch.
+03_climb [22] - -> hundred and; radioed -> radio and
+      want: At two-thirty, Hall radioed base camp. Doug Hansen, he said, was "just in sight."
+      got:  at 230 Hall Radio and Base Camp. Doug Hansen, he said, was just in sight.
+03_climb [25] who'd -> who
+      want: And Hall knew it. He was the one who'd talked Hansen into coming back.
+      got:  And Hall knew it. He was the one who talked Hansen into coming back.
+05_turn [19] a -> as; fischer -> fischers
+      want: The Taiwanese team leader Makalu Gau, stranded near them, later described a Sherpa dragging Fischer, shouting: "Scott, move, move!"
+      got:  The Taiwanese team leader Makalu Gau, stranded near them, later described as Sherpa dragging Fischers shouting, Scott, move, move!
+05_turn [23] descending climbers -> the sending climb is; cover in -> covering
+      want: It had taken him more than twelve hours to come down a stretch of ridge that descending climbers usually cover in half an hour.
+      got:  It had taken him more than 12 hours to come down a stretch of ridge that the sending climb is usually covering half an hour.
+06_triage [02] face -> base
+      want: Namba's skin was the colour of porcelain. Weathers' face was caked in frost.
+      got:  Namba's skin was the colour of porcelain. Weathers' base was caked in frost.
+06_triage [07] hutchison -> hansen
+      want: Hutchison decided he was right.
+      got:  Hansen decided he was right.
+06_triage [10] and -> in; act of -> active
+      want: They let Weathers and Namba be. Jon Krakauer would later call it "a classic act of triage."
+      got:  They let weathers in Namba be. John Krakauer would later call it a classic active triage.
+08_aftermath [01] wind stopped -> winds stop
+      want: The wind stopped them somewhere between a hundred and two hundred metres below him. The accounts differ.
+      got:  The winds stop them somewhere between 100 and 200 meters below him. The accounts differ.
+
+round file lines (section reroll-list):
+02_setup 8
+03_climb 0,16,18,22,25
+05_turn 19,23
+06_triage 2,7,10
+08_aftermath 1

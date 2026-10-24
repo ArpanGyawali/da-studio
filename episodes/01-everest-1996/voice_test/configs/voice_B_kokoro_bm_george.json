@@ -1,0 +1,5 @@
+{
+  "_about": "Voice B: Kokoro-82M bm_george (British English, stock synthetic voice), plain read (run with --no-delivery), speed 0.93.",
+  "voices": {"host": {"engine": "kokoro", "voice": "bm_george", "speed": 0.93, "lang": "b"}},
+  "kokoro_python": "/data/gpfs/projects/punim0401/Arpan/wap-std/envs/kokoro/bin/python", "seed": 7, "gap_min": 0.45, "gap_max": 0.65, "para_gap": 0.9, "voice_gap_min": 0.55, "voice_gap_max": 0.7, "chunk_min": 120, "chunk_max": 250, "chunk_sentences": 3, "room_tone_db": -60.0, "join_lines": "no"
+}

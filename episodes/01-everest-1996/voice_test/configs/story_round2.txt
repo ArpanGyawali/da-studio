@@ -1,0 +1,5 @@
+02_setup 8 2
+03_climb 0,16,25 2
+05_turn 23 2
+06_triage 2,7,10 2
+08_aftermath 1 2

@@ -1,0 +1,43 @@
+{
+ "_about": "Storyteller test s1 (storyteller: deliberate, low-key intensity): Chatterbox voice transfer from a synthetic Kokoro am_fenrir clip (refs/ref_am_fenrir.wav, speed 0.85). No real person is cloned.",
+ "voices": {
+  "host": {
+   "engine": "chatterbox",
+   "ref": "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_fenrir.wav",
+   "cfg_weight": 0.3,
+   "exaggeration": 0.6,
+   "temperature": 0.72,
+   "delivery": "calm",
+   "tempo": 1.0
+  }
+ },
+ "delivery": {
+  "chatterbox": {
+   "calm": {
+    "exaggeration": 0.6,
+    "cfg_weight": 0.3,
+    "temperature": 0.72
+   },
+   "suspense": {
+    "exaggeration": 0.7,
+    "cfg_weight": 0.27,
+    "temperature": 0.75
+   },
+   "warm": {
+    "exaggeration": 0.55,
+    "cfg_weight": 0.33,
+    "temperature": 0.72
+   }
+  }
+ },
+ "kokoro_python": "/data/gpfs/projects/punim0401/Arpan/wap-std/envs/kokoro/bin/python",
+ "seed": 7,
+ "gap_min": 0.55,
+ "gap_max": 0.8,
+ "para_gap": 1.0,
+ "chunk_min": 100,
+ "chunk_max": 220,
+ "chunk_sentences": 2,
+ "room_tone_db": -60.0,
+ "join_lines": "no"
+}
