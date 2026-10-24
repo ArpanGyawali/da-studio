@@ -215,3 +215,6 @@ Options B and C (brief):
 - B: "Nobody could reach him" → S1 p11; S7
 - C: eight dead by the next evening → S15 ("Eight people perished… in the storm that raged on Everest on May 10 and 11")
 - C needs the same 1 pm hedge as W1.
+
+## Resolution (25 Oct 2026)
+All 17 ❌ items and the 4 open ⚠️ items (W1 cold-open hedge card, W3 age card, W5 "according to Krakauer", W6 Harris wording, W7 moved) were fixed in script.md and shots.md using the suggested wording, after the orchestrator re-checked the substantive ones (#1, #2, #3, #8, #10, #12, #15, #16) against S1, S8, S61 and S96. Sherpa roll uses the climbing-Sherpa option: Ang Tshering out, "Big" Pemba in, 14 names. Source IDs corrected (S6 for "in the dark"; S29 for the child). No `[VERIFY]` remains. Verdict: ready to record, subject to the creator reading the changed lines aloud.
