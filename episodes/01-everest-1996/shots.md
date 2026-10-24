@@ -6,8 +6,8 @@ Image credits come from the "Images and footage" table in sources.md.
 
 | # | Script beat | Visual type | Description | Source / prompt | Label needed? |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Cold open | Flow/Veo clip | Summit ridge in hard afternoon light, wind plume streaming off the top, one anonymous climber in a down suit and oxygen mask seen from behind, standing still | "Mount Everest summit ridge, 2pm, strong wind plume, single climber from behind in red down suit and oxygen mask, standing still, documentary realism, 35mm, no face visible" | Yes |
-| 2 | Cold open | Remotion text card | Big clock "2:10 PM" ticking; date "10 MAY 1996" | Remotion | No |
+| 1 | Cold open | Flow/Veo clip | Summit ridge in hard afternoon light, wind plume streaming off the top, one anonymous climber in a down suit and oxygen mask seen from behind, standing still | "Mount Everest summit ridge, 2pm, strong wind plume, single anonymous climber from behind in a plain dark-grey down suit, hood up, oxygen mask, standing still, documentary realism, 35mm, no face visible" + on-screen caption "Reconstruction" | Yes |
+| 2 | Cold open | Remotion text card | Big clock "2:10 PM" ticking; date "10 MAY 1996"; small hedge line "Turnaround: 1 pm (some recalled 2 pm)" | Remotion; S1, S7, S16 | No |
 | 3 | Cold open | Remotion chart | The TurnaroundTimeline: orange line drops at 1 pm, a single marker pops at 2:10 | Remotion `TurnaroundTimeline` | No |
 | 4 | Cold open | Flow/Veo clip | Close-up: gloved hand, wristwatch frosted over, hands past 2 | "extreme close-up of a frosted wristwatch on a climber's down mitten, hands at 2:10, blowing spindrift, cinematic" | Yes |
 | 5 | Title | Text card | Episode title on black, wind sound | Remotion | No |
@@ -16,11 +16,11 @@ Image credits come from the "Images and footage" table in sources.md.
 | 8 | Setup | Remotion chart | Counter: "39 climbers to the summit, 1990–95" | Remotion; S1 | No |
 | 9 | Setup | Remotion text card | "$65,000 per client" | Remotion; S1 | No |
 | 10 | Setup | Remotion text card | Hall's rule quote, typewriter reveal: "The trick is to get back down alive." | Remotion; S1 | No |
-| 11 | Setup | Remotion map | 3D terrain of the South Col route; mark "330 ft short, 1995" near the summit | Remotion + SRTM DEM (S68 credit) | No |
+| 11 | Setup | Remotion map | 3D terrain of the South Col route; mark "330 ft short, 1995" near the summit | Remotion + SRTM DEM (credit "SRTM data courtesy of NASA/USGS", see sources.md images table) | No |
 | 12 | Setup | Remotion text card | Hansen quote: "I don't want to have to come back here." | Remotion; S1 | No |
 | 13 | Setup | Own footage | Lukla / Namche trail, porters and yaks (no identifiable faces in close-up) | Creator, Khumbu | No |
 | 14 | Setup | Remotion chart | Pay comparison bars: $65,000 client fee vs ~$2,000 Lopsang (label both sources) | Remotion; S1, S40 | No |
-| 15 | Setup | Remotion text card | "Lopsang Jangbu Sherpa, sirdar, 23, no bottled oxygen" | Remotion; S5, S8 | No |
+| 15 | Setup | Remotion text card | "Lopsang Jangbu Sherpa, sirdar, 23 (his own account), no bottled oxygen" | Remotion; S5, S8 | No |
 | 16 | Re-hook | Flow/Veo clip | Time-lapse: storm cloud building over the Lhotse–Everest massif, late afternoon | "time-lapse of towering storm clouds swallowing Everest and Lhotse, late afternoon, ominous, realistic" | Yes |
 | 17 | Climb | Archive photo | South Col, barren and windswept | Commons: Everest,_South_Col,_Himalayas.jpg (© Vyacheslav Argenberg, CC BY 4.0) | No |
 | 18 | Climb | Flow/Veo clip | Night: a line of headlamps snaking up a snow ridge, stars above | "night, long line of climbers' headlamps on a steep snow ridge at 8000m, stars, wind noise, wide shot, no faces" | Yes |
@@ -75,7 +75,7 @@ Image credits come from the "Images and footage" table in sources.md.
 | 67 | Close | Own footage | Prayer flags at a chorten in the Khumbu, wind | Creator | No |
 | 68 | Close | Remotion chart | Full TurnaroundTimeline, all arrivals; the orange line holds | Remotion `TurnaroundTimeline` | No |
 | 69 | Close | Text card | "Would you have turned around?" | Remotion | No |
-| 70 | Close | Remotion credits | Slow roll of the Sherpa names (S8), then source credits and image licences | Remotion | No |
+| 70 | Close | Remotion credits | Slow roll of the 14 climbing Sherpa names (S8), then source credits and image licences | Remotion | No |
 
 Flow/Veo count: 8 (rows 1, 4, 16, 18, 24, 38, 43, 52). None styled as any real person. Budget ~20 credits each on Veo 3.1 Fast.
 

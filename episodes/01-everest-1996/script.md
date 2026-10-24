@@ -1,7 +1,7 @@
 # Script: Everest 1996: the turnaround time
 
 Target length: ~15 min (~2,300 words at 150 wpm)
-Status: creator-rewritten (cold open A, DP1, DP2, close); awaiting fact-check
+Status: creator-rewritten; fact-checked 25 Oct 2026, all fixes applied (see factcheck.md)
 Hook type used: decision cold open (log it; next episode must use a different one)
 Protagonist: Rob Hall. Second perspective: Lopsang Jangbu Sherpa.
 
@@ -28,6 +28,7 @@ No faces of real people. No bodies.
 > Two-ten in the afternoon. May tenth, 1996.
 > Rob Hall is standing on the highest point on Earth. (S1)
 > For a month, he's told his clients one thing: one o'clock is our turnaround time. However close you are, you go down. (S1)
+[On screen while this plays: "Turnaround: 1 pm (some recalled 2 pm)" (S1, S7, S16)]
 > It's now 2:10.
 > Seventy minutes past the deadline.
 > And somewhere below him is a client Hall talked into coming back, a man who has already failed on this mountain once. (S1, S6)
@@ -37,7 +38,7 @@ No faces of real people. No bodies.
 > Including Rob Hall himself. (S1, S10)
 
 ### Option B: aftermath first
-> On the morning of May the eleventh, 1996, a man who had been left for dead in the snow got up and walked into camp (S1).
+> On the afternoon of May the eleventh, 1996, a man who had been left for dead in the snow got up and walked into camp (S1).
 > Above him, the most careful guide on Everest was still alive, and talking to his wife on a satellite phone (S1).
 > Nobody could reach him.
 > To understand how he got there, you have to go back one day, to a single rule.
@@ -65,7 +66,7 @@ No faces of real people. No bodies.
 > Hall had felt sorry for him. He talked Hansen into trying again, and cut his fee to make it possible (S1).
 > "I want to get this thing done and out of my life," he said. "I don't want to have to come back here." (S1)
 
-> On the other side of base camp was a second team, Mountain Madness, led by the American Scott Fischer (S8, S12).
+> A few minutes' walk down the glacier was a second team, Mountain Madness, led by the American Scott Fischer (S1, S8).
 > Its lead Sherpa, the sirdar, was Lopsang Jangbu (S8).
 > He climbed without bottled oxygen (S5).
 > By his own account he was twenty-three (S5).
@@ -81,7 +82,7 @@ No faces of real people. No bodies.
 
 ## 3. The climb and decision point 1 (≈3:30)
 
-> Late on the night of May the ninth, the wind on the South Col dropped (S1).
+> At seven in the evening on May the ninth, the wind on the South Col suddenly dropped (S1).
 > At eleven-thirty-five, Hall's team clipped on their oxygen and left the tents, fifteen of them: three guides, four Sherpas and eight clients (S1).
 > Fischer's team followed at midnight. That night, thirty-three climbers set out from the Col for the summit (S1).
 
@@ -91,16 +92,18 @@ No faces of real people. No bodies.
 > "We're going to fix line tomorrow morning," Ang Dorje remembers agreeing with Lopsang. "But next morning, he didn't come early." (S7)
 > Lopsang's version is different. He says Hall's team left ahead of his, so the fixing was theirs (S5).
 > And he was busy. He was short-roping one of Fischer's clients, Sandy Hill Pittman, up the mountain on a tether (S1, S40).
-> Krakauer later wrote that Lopsang was paid to do it. Lopsang denied it: "Scott Fischer did not order me, nor did Sandy Pittman offer a 'hefty' cash bonus… I made the decision." (S40)
+> Krakauer reported claims from two of Fischer's clients that Pittman had promised Lopsang a cash bonus. Pittman denied it (S1).
+> So did Lopsang: "Scott Fischer did not order me, nor did Sandy Pittman offer a 'hefty' cash bonus… I made the decision to short-rope any team member who was having trouble." (S40)
 > Krakauer accepted that point in writing (S40).
+> In the same letter, Lopsang denied being sick or weak that day. On Krakauer's tape of an earlier interview, he says he was "tired and sick" (S40).
 
 > Whatever the reason, the ropes weren't ready.
 > Climbers stacked up at the steep steps for nearly an hour while a guide fixed line (S1, S7).
 > And on the mountain, an hour is everything.
 
-> At around half past eleven, three of Hall's clients, Stuart Hutchison, John Taske and Lou Kasischke, looked at their watches (S1).
+> By half past eleven, three of Hall's clients, Stuart Hutchison, John Taske and Lou Kasischke, were worried about the pace (S1).
 > Hutchison said later: "It seemed increasingly unlikely that we would have any chance of summiting before the 1 P.M. turn-around time dictated by Rob." (S1)
-> Taske did the arithmetic. If he kept going, he'd summit at three or later and come down in the dark (S7).
+> Taske did the arithmetic. If he kept going, he'd summit at three or later and come down in the dark (S6, S7).
 > They turned around (S1).
 > Remember that. The rule worked, for the people who obeyed it.
 
@@ -125,9 +128,9 @@ No faces of real people. No bodies.
 > So why would the most careful guide on the mountain break his own rule?
 > Safety researchers have a name for it: plan continuation. People keep following a plan after the conditions that made it safe have changed (R4, R5).
 > When America's accident investigators studied thirty-seven major airline crashes, the most common bad decision was the same one: the captain didn't change the plan when the situation demanded it. Most often, they didn't go around (R3).
-> Researchers at MIT then watched real flights approaching a busy airport through thunderstorms. Planes running more than fifteen minutes late flew straight into heavy storms about half the time. Planes on schedule? About one time in seven (R2).
+> Researchers at MIT then watched real flights approaching a busy airport through thunderstorms. When a storm was in the way, planes running more than fifteen minutes late flew straight into it about half the time. Planes on schedule? About one time in seven (R2).
 > Close to the goal. Behind the clock. That's when good people keep going.
-> Everest has its own version of this data. Across eighty-five years of records, climbers who died reached the summit at a median of one to two in the afternoon. Those who survived: nine to ten in the morning (R1).
+> Everest has its own version of this data. A study of every Everest death from 1921 to 2006 found that climbers who died after summiting had reached the top at a median of one to two in the afternoon. Those who survived: nine to ten in the morning (R1).
 > None of this makes Hall careless. The plan was right when it was made. Each extra minute felt small. And every one of those minutes was being judged by a brain short of oxygen (R1, R11).
 
 ---
@@ -137,16 +140,17 @@ No faces of real people. No bodies.
 > By four o'clock, snow was falling (S12).
 > At around four-fifteen, the accounts say four-fifteen or four-thirty-one, Hall came on the radio from above the Hillary Step. He and Hansen needed oxygen (S1, S6, S11).
 > There were full bottles waiting at the South Summit, just below them (S1).
-> But Hall's guide Andy Harris, himself starved of oxygen, broke in to say the bottles there were empty (S1).
+> But according to Krakauer, Hall's guide Andy Harris, himself starved of oxygen, broke in to say the bottles there were empty (S1).
 > They weren't.
 
 > From his camp on a nearby peak, Hall's fellow guide Guy Cotter radioed again and again: leave Hansen, save yourself (S1, S7).
 > Hall stayed.
 > At five-thirty, Lopsang, coming down, saw Andy Harris at the South Summit, climbing back up toward Hall (S2).
-> Harris was never seen again (S2, S10).
+> Lopsang was the last survivor to see him. The next morning, Hall said on the radio that Harris had been with him in the night (S2).
+> Andy Harris was never found (S2, S10).
 
 > Then the storm arrived in full.
-> Winds of around seventy miles an hour (S1). A meteorological study later estimated gusts above thirty metres a second that afternoon (S70).
+> Winds of around seventy miles an hour (S1). A meteorological study later estimated winds of more than thirty metres a second that afternoon (S70).
 > Below, a group of climbers led by Fischer's guide Neal Beidleman got lost on the South Col in the whiteout, unable to find the tents (S1).
 > Eleven people huddled together near the edge of the Kangshung Face, waiting for a gap in the storm (S1).
 > When the sky cleared around midnight, some of them staggered in (S1).
@@ -156,10 +160,9 @@ No faces of real people. No bodies.
 > Higher up, Scott Fischer had collapsed.
 > Lopsang stayed with him. In his own words: "From the South Summit I physically dragged him down until he could go no further. There I waited with Scott, determined to save him or die. Finally, he threatened me to save myself, saying that if I did not go down, he would jump to his death." (S40)
 > The Taiwanese team leader Makalu Gau, stranded near them, later described a Sherpa dragging Fischer, shouting: "Scott, move, move!" (S7)
-> Krakauer's tape of a later interview has Lopsang saying he'd been "tired and sick" that day. The two accounts don't fully agree (S40).
 > What isn't disputed: Lopsang went down. Fischer and Gau stayed on the mountain that night (S1, S48).
 
-> At two-forty-six in the morning, base camp heard a broken transmission, probably Hall: "Keep moving! Keep going!" (S1)
+> At two-forty-six in the morning, Guy Cotter, on Pumori, heard a broken transmission. It might have been Hall, saying something like: "Keep moving! Keep going!" (S1)
 > At four-forty-three, Hall called again. He had reached the South Summit (S1).
 > It had taken him more than twelve hours to come down a stretch of ridge that descending climbers usually cover in half an hour (S1).
 > When base camp asked about Doug, Hall said: "Doug's not with us anymore; Doug's not here." (S7)
@@ -171,7 +174,7 @@ No faces of real people. No bodies.
 ## 5. Decision point 2 + lens break 2 (≈2:30)
 
 <!-- CREATOR REWRITE: decision point 2 (creator-rewritten) -->
-> At first light, Stuart Hutchison went out onto the Col to look for Beck Weathers and Yasuko Namba. (S1)
+> Early that morning, Stuart Hutchison and a team of Sherpas went out onto the Col to look for Beck Weathers and Yasuko Namba. (S1)
 > He found them.
 > Twenty feet apart. (S1)
 > Namba's skin was the colour of porcelain. Weathers' face was caked in frost. (S1)
@@ -194,7 +197,7 @@ No faces of real people. No bodies.
 > As body temperature falls toward twenty-eight degrees, the heart can slow to half its normal rate, and breathing can become so faint it's missed (R7). Rescuers today are taught to check for up to a full minute (R9).
 > And judging how cold someone is just by looking is hard even for trained medics. In 183 published cases, the bedside judgement was right only about half the time (R8).
 > That's why rescue medicine has a rule: no one is dead until they are warm and dead (R7).
-> The people on the Col had no doctor, no warmth, and no time. They made the call almost anyone would have made.
+> There were doctors on the Col, but no hospital, no way to warm anyone, and no time. They made the call almost anyone would have made (S1).
 
 > Late that afternoon, Beck Weathers stood up.
 > He walked into camp on his own (S1, S25).
@@ -216,15 +219,15 @@ No faces of real people. No bodies.
 > In two days, eight people died on Everest: Rob Hall, Andy Harris, Doug Hansen, Yasuko Namba, Scott Fischer, and the three Indian climbers (S10, S15, S70).
 > Dorje Morup is still on the mountain. India now plans to bring him home (S90).
 
-> On May the thirteenth, a Nepal Army pilot, Lieutenant Colonel Madan K.C., flew a stripped-down helicopter above the Khumbu Icefall. Civilian operators had turned the job down (S23, S98, S99).
+> On May the thirteenth, a pilot from the Royal Nepalese Army, Lieutenant Colonel Madan K.C., flew a stripped-down helicopter above the Khumbu Icefall. Civilian operators had turned the job down (S23, S98, S99).
 > He said later he pushed the helicopter "beyond its recommended limits" (S98).
 > "There was no place for us to land," he said, "but somehow, we managed and picked up the climbers." (S23)
 > He flew out Makalu Gau and Beck Weathers (S23). Weathers lost his right hand (S1).
 
 > And Lopsang Jangbu?
 > That August he published his own account. He said Krakauer had written about him without once consulting him; Krakauer says they had spoken three times (S40).
-> A month later, on September the twenty-first, an avalanche on the same face of the same mountain killed him and two other climbers (S96, S91).
-> His body was never found. He left a two-month-old child (S96, S29).
+> A month later, on September the twenty-first, an avalanche on the Lhotse Face, on the same route to the South Col, killed him and two other climbers (S96, S91).
+> His body was not found. He left a two-month-old child (S96, S29).
 
 ---
 
@@ -233,7 +236,7 @@ No faces of real people. No bodies.
 > Three of Rob Hall's clients turned around because of the one o'clock rule. (S1)
 > They never reached the summit.
 > They all made it home. (S1)
-> For a month, Hall had told his team the same thing: getting up is easy; the trick is getting back down alive. (S1)
+> For a month, Hall had drilled his team on one rule: pick a turnaround time and keep it. Getting up takes determination; the trick is getting back down alive. (S1)
 > But at 2:10 p.m., with Doug Hansen still climbing, Hall faced a choice no rule could make for him.
 > Turn around.
 > Or wait for the client he had talked into coming back. (S1)
@@ -249,15 +252,15 @@ No faces of real people. No bodies.
 [Pause. Let the wind fill the silence.]
 
 > There's one last thing worth remembering.
-> Rob Hall wanted people to know the name of every Sherpa on his team. (S61)
+> His widow, Jan Arnold, has said Rob Hall insisted that everyone on his expedition knew the name of every Sherpa. For him, it was a matter of respect. (S61)
 > Not just the guides who made the headlines. Not just the climbers whose stories became famous.
 > The people who made the climb possible.
-> So before we leave Everest, here are the Sherpas of both teams, Hall's and Scott Fischer's. (S8)
+> So before we leave Everest, here are the climbing Sherpas of both teams, Hall's and Scott Fischer's. (S8)
 
 [Names appear slowly, one at a time, against the mountain.]
 
-> Ang Dorje. Lhakpa Chhiri. Kami. Ngawang Norbu. Tenzing. Arita. Chuldum. Ang Tshering.
-> Lopsang Jangbu. Ngawang Topche. Tashi Tshering. Ngawang Dorje. Ngawang Sya Kya. Ngawang Tendi. (S8)
+> Ang Dorje. Lhakpa Chhiri. Kami. Ngawang Norbu. Tenzing. Arita. Chuldum.
+> Lopsang Jangbu. Ngawang Topche. Tashi Tshering. Ngawang Dorje. Ngawang Sya Kya. Ngawang Tendi. "Big" Pemba. (S8)
 > Fourteen names.
 > Not background characters. Not footnotes.
 > People who were there.
