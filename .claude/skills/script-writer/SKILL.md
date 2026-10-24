@@ -1,0 +1,28 @@
+---
+name: script-writer
+description: Draft a 15–22 minute episode script in the channel's 7-beat structure from the dossier and lens breaks, with title and thumbnail options, mid-roll markers and a matching shot list. Use after story-dossier and lens-finder.
+---
+
+# Script writer
+
+## Inputs
+`dossier.md`, `sources.md`, lens breaks, and the creator's outline or notes if given.
+
+## Steps
+1. Write 3 cold-open options (≤30 s each) using different hook types, and recommend one:
+   - decision cold open ("At 8,400 metres, with two hours of oxygen left…")
+   - wrong instinct ("Everything your body tells you to do up here will kill you.")
+   - aftermath first ("Nobody expected him to walk out.")
+   - insider reveal ("Every guide in Khumbu knew about this icefall.")
+   - single-number constraint ("One runway. One attempt. No go-around.")
+   Avoid the hook type used in the previous episode.
+2. Draft the full script in `script.md` following the 7 beats in CLAUDE.md. Target 2,300–3,300 words. Spoken English: short sentences, one idea each, no filler like "in this video".
+3. End every factual sentence with its source ID, e.g. (S3) or (R1).
+4. Insert `[MID-ROLL]` after a reveal roughly every 3–4 minutes and a re-hook between minutes 1 and 3.
+5. Propose 3 titles (under 60 characters, specific, curiosity gap, no clickbait lies) and 3 thumbnail concepts (one big object or place, ≤4 words of text, no real victims' faces).
+6. Fill `shots.md`: one visual per 10–20 seconds of script, mixing Remotion charts/maps, archive photos, own footage and at most 6–10 Flow clips.
+
+## Rules
+- Leave the cold open, decision points and close clearly marked `<!-- CREATOR REWRITE -->`. The creator rewrites them in their own words.
+- Never invent quotes, times or numbers. Missing facts become `[VERIFY]`.
+- Vary structure details between episodes so no two videos feel templated.

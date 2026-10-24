@@ -1,0 +1,11 @@
+.env
+data/raw/
+**/audio/*.wav
+**/audio/*.mp3
+**/assets/*.mp4
+**/assets/*.mov
+renders/
+node_modules/
+__pycache__/
+.venv/
+.DS_Store
