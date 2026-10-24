@@ -130,6 +130,54 @@ Times are Nepal Time (UTC+5:45). North-side accounts often use Beijing time (UTC
 5. **Beck Weathers keeps his promise to wait at the Balcony** for Hall, nearly blind, turning down two chances to descend (S1, S6, S7).
 6. **(North side) The ITBP trio push on late into the storm** and claim the summit around 6 pm Chinese time; all three die; the claim is still doubted (S14, S15, S18).
 
+## Lens breaks
+Drafts for the creator to rewrite. About 150–200 words each (60–80 s at 150 wpm). R-IDs refer to "Research for the lens" in sources.md.
+
+### Lens 1 (after DP1, Hall waits for Hansen): plan continuation
+**Behaviour in one line:** experienced people keep following a plan after the conditions that made it safe have changed, and the pull is strongest when the goal is close and they are running late. Pilots call it "press-on-itis" (R4, R5).
+
+**Draft narration:**
+> Why would the most careful guide on the mountain break his own rule?
+> Safety researchers have a name for it: plan continuation. It shows up wherever experts work under a clock.
+> When America's accident investigators looked at 37 major airline crashes, the most common decision error was the same every time: the crew didn't change the plan when the situation demanded it. They didn't go around (R3).
+> Researchers at MIT then watched real flights approach a busy airport in thunderstorms. Planes running more than fifteen minutes late flew straight into heavy storms about half the time. Planes on schedule? About one time in seven (R2).
+> Close to the goal. Behind the clock. That's when good people keep going.
+> Everest has its own version of this data. Across eighty-five years of records, climbers who died had reached the summit, on average, around one or two in the afternoon. Those who survived: around nine or ten in the morning. And more than half of the deaths above eight thousand metres came on the way down (R1).
+> None of this makes the people involved careless. The plan was right when it was made. Each extra minute felt small. And up there, every one of those minutes was being judged by a brain short of oxygen (R1, R11).
+
+**Evidence and limits:**
+- R2 and R3 are aviation evidence. Say "pilots show the same pattern", never "studies of Everest show".
+- R2 is a correlation from one airport study; the authors could not say why late planes pressed on.
+- R1 is an association. Late climbers may already have been exhausted or ill, so do not say "summiting late killed them".
+- "Summit fever" and "sunk cost" were considered and dropped: no solid data study, and plan continuation covers the same ground with evidence (see Rejected below).
+- Hypoxia is a supporting line only; most evidence is lab work at lower altitudes (R11).
+
+### Lens 2 (after DP2, the triage on the South Col): hypothermia can look like death
+**Behaviour in one line:** this is a physiology lens, not a judgement of anyone. Severe hypothermia can make a living person look dead, and mountain doctors say even experts cannot reliably tell by eye (R7, R8).
+
+**Draft narration:**
+> On the morning of the eleventh, the people who found Yasuko Namba and Beck Weathers believed they were beyond help. They were exhausted, short of oxygen, and in a storm.
+> Mountain-rescue doctors have a scale for what severe cold does to the body. At one stage, a person is unconscious but alive. At the next, the medical term is "apparent death": no signs of life that anyone can find (R7).
+> As the body cools, the heart slows. At around twenty-eight degrees it may beat at half its normal rate, and breathing can become so faint it's missed (R7). Rescuers are taught to check for a full minute (R9).
+> And judging how cold someone is just by looking is hard even for trained medics. In 183 published cases, the bedside stage was right only about half the time (R8).
+> That's why rescue medicine has a rule: no one is dead until they are warm and dead (R7).
+> The climbers on the Col didn't have a medic, warmth, or time. They made the call that anyone, in that moment, might have made.
+> Hours later, Beck Weathers stood up.
+
+**Evidence and limits:**
+- No source diagnoses Weathers' or Namba's actual condition. Never say "Weathers was in stage III". Say "this is what severe hypothermia can look like".
+- High altitude cerebral oedema and exhaustion can also cause unconsciousness (R9). Present hypothermia as one reason they looked dead, not the diagnosis.
+- Educational only: no treatment, drug or rewarming details (house rule).
+- No researched "triage bias" exists for hypoxic climbers; do not invent one.
+- The 28 °C figure is a body temperature. Make sure the script says "body temperature" so viewers don't hear it as weather.
+
+### Rejected or weak (checked and dropped)
+- "Summit fever" and goal fixation: no formal research definition or data study.
+- Ordóñez et al. 2009, "Goals Gone Wild": commentary, not data, and it miscounts the 1996 deaths. Do not cite.
+- Roberto 2002, "Lessons from Everest": teaching case built on published accounts; not opened. Lead only.
+- Arkes & Blumer 1985 (sunk cost): lab vignettes, not opened; weaker than plan continuation.
+- A reported analysis of 212 Everest deaths with weather in 25%: could not identify or open. Unverified.
+
 ## Disputed or uncertain facts
 - **Hall's turnaround time:** "probably 1 P.M." (S1, Hall as reported by Krakauer); Hutchison "1 P.M." (S1); Taske "1:00, and some people had said 2:00" (S7); Fischer's team 2 pm (S16). No written order found. On screen: "1 pm, or by some accounts 2 pm".
 - **Hall's summit time:** 2:10 pm (S1) vs 2:15 pm (S11).
