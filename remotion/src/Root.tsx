@@ -6,6 +6,14 @@ import {
 } from "remotion";
 import { ChapterCard, chapterCardSchema } from "./ChapterCard/ChapterCard";
 import {
+  OxygenCache,
+  oxygenCacheSchema,
+  RopePlan,
+  ropePlanSchema,
+  SouthColNight,
+  southColNightSchema,
+} from "./Diagrams/Diagrams";
+import {
   EndScreen,
   endScreenSchema,
   LowerThird,
@@ -48,6 +56,8 @@ import {
   dayDialSchema,
   DotGrid,
   dotGridSchema,
+  StopwatchCard,
+  stopwatchCardSchema,
 } from "./Stats/Stats";
 import {
   ClockCard,
@@ -1734,6 +1744,7 @@ export const RemotionRoot: React.FC = () => {
                   "The Himalayan Database",
                   "G.W.K. Moore & J.L. Semple, Bull. Amer. Meteor. Soc., 2006",
                   "CNN, 13 May 1996",
+                  "Aviation Week, 7 Apr 1997",
                 ],
               },
               {
@@ -1775,6 +1786,170 @@ export const RemotionRoot: React.FC = () => {
             ],
             creditsSpeed: 90,
             sourceNote: "",
+          }}
+        />
+
+        {/* ---------------- Diagrams and maps added after the first pass ---------------- */}
+        <Composition
+          id="Ep01-Diagram-RopePlan"
+          component={RopePlan}
+          schema={ropePlanSchema}
+          calculateMetadata={bySeconds}
+          durationInFrames={360}
+          fps={30}
+          width={1920}
+          height={1080}
+          defaultProps={{
+            kicker: "The plan",
+            title: "The plan depended on ropes",
+            plan: "Go ahead and fix lines on the steep sections, so the climbers behind wouldn't have to wait",
+            sherpaA: { name: "Ang Dorje", team: "Hall's team" },
+            sherpaB: { name: "Lopsang", team: "Fischer's team" },
+            climbersLabel: "Climbers behind",
+            failAt: 6.5,
+            failText: "The ropes weren't ready.",
+            sourceNote:
+              "Sources: Krakauer, Outside, Sept 1996; FRONTLINE 2008 · Schematic, not to scale",
+            durationSeconds: 12,
+          }}
+        />
+        <Composition
+          id="Ep01-Stat-NearlyAnHour"
+          component={StopwatchCard}
+          schema={stopwatchCardSchema}
+          calculateMetadata={bySeconds}
+          durationInFrames={270}
+          fps={30}
+          width={1920}
+          height={1080}
+          defaultProps={{
+            kicker: "The steep steps",
+            value: "~1 hour",
+            qualifier: "nearly an hour",
+            fill: 0.94,
+            line: "Climbers stacked up at the steep steps for nearly an hour while a guide fixed line.",
+            color: "amber",
+            sourceNote: "Sources: Krakauer, Outside, Sept 1996; FRONTLINE 2008",
+            durationSeconds: 9,
+          }}
+        />
+        <Composition
+          id="Ep01-Diagram-OxygenCache"
+          component={OxygenCache}
+          schema={oxygenCacheSchema}
+          calculateMetadata={bySeconds}
+          durationInFrames={330}
+          fps={30}
+          width={1920}
+          height={1080}
+          defaultProps={{
+            kicker: "The oxygen",
+            title: "Full bottles, just below them",
+            place: "South Summit",
+            bottleCount: 2,
+            bottleLabel: "full",
+            callAt: 2.8,
+            callText: "The bottles there were empty.",
+            callAttribution: "Andy Harris, by radio — according to Krakauer",
+            callNote: "Reported words, not a quote",
+            revealAt: 7.2,
+            revealText: "They weren't.",
+            sourceNote: "Source: Krakauer, Outside, Sept 1996 · Schematic",
+            durationSeconds: 11,
+          }}
+        />
+        <Composition
+          id="Ep01-Map-SouthColNight"
+          component={SouthColNight}
+          schema={southColNightSchema}
+          calculateMetadata={bySeconds}
+          durationInFrames={450}
+          fps={30}
+          width={1920}
+          height={1080}
+          defaultProps={{
+            kicker: "The South Col, 10 May",
+            title: "Lost in the whiteout",
+            tentsLabel: "Tents",
+            edgeLabel: "Edge of the Kangshung Face",
+            pathLabel: "Beidleman's group, unable to find the tents",
+            countLabel: "11 people",
+            countDetail: "huddled together, waiting for a gap in the storm",
+            huddleCount: 11,
+            stormFrom: 1.6,
+            clearAt: 10,
+            clearLabel:
+              "When the sky cleared around midnight, some of them staggered in.",
+            schematicLabel: "Positions approximate — schematic",
+            sourceNote: "Source: Krakauer, Outside, Sept 1996 · Not to scale",
+            durationSeconds: 15,
+          }}
+        />
+        <Composition
+          id="Ep01-Map-HelicopterRoute"
+          component={RouteMap}
+          schema={routeMapSchema}
+          calculateMetadata={bySeconds}
+          durationInFrames={360}
+          fps={30}
+          width={1920}
+          height={1080}
+          defaultProps={{
+            image: "episodes/01/everest-3d-map-clean.jpg",
+            imageWidth: 5000,
+            imageHeight: 3750,
+            kicker: "13 May 1996",
+            title: "The helicopter rescue",
+            waypoints: [
+              {
+                name: "Above the Khumbu Icefall",
+                x: 2600,
+                y: 2475,
+                dx: 110,
+                dy: -110,
+                tag: "about 6,000 m (reports vary)",
+              },
+              { name: "Base Camp", x: 2500, y: 2963, dx: 90, dy: 60 },
+              { name: "", x: 150, y: 2880, dx: 0, dy: 0 },
+            ],
+            annotations: [],
+            labels: [
+              {
+                text: "Pilot: Lt. Col. Madan K.C., Royal Nepalese Army",
+                x: 1070,
+                y: 560,
+                align: "left",
+                color: "ice",
+                size: 32,
+                appearAt: 2.8,
+              },
+              {
+                text: "He flew out Makalu Gau and Beck Weathers",
+                x: 1070,
+                y: 610,
+                align: "left",
+                color: "ice",
+                size: 30,
+                appearAt: 3.6,
+              },
+              {
+                text: "to Kathmandu",
+                x: 170,
+                y: 700,
+                align: "left",
+                color: "amber",
+                size: 40,
+                appearAt: 7.2,
+              },
+            ],
+            arrowHead: true,
+            cameraFrom: { x: 2400, y: 2550, zoom: 0.45 },
+            cameraTo: { x: 2500, y: 2450, zoom: 0.55 },
+            drawStart: 2,
+            drawEnd: 7,
+            durationSeconds: 12,
+            credit:
+              "Map: Tom Patterson, shadedrelief.com (CC0, labels removed) · Route approximate · Sources: FRONTLINE; CNN; Aviation Week",
           }}
         />
       </Folder>

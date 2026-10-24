@@ -1,0 +1,16 @@
+{
+  "kicker": "The South Col, 10 May",
+  "title": "Lost in the whiteout",
+  "tentsLabel": "Tents",
+  "edgeLabel": "Edge of the Kangshung Face",
+  "pathLabel": "Beidleman's group, unable to find the tents",
+  "countLabel": "11 people",
+  "countDetail": "huddled together, waiting for a gap in the storm",
+  "huddleCount": 11,
+  "stormFrom": 1.6,
+  "clearAt": 10,
+  "clearLabel": "When the sky cleared around midnight, some of them staggered in.",
+  "schematicLabel": "Positions approximate — schematic",
+  "sourceNote": "Source: Krakauer, Outside, Sept 1996 · Not to scale",
+  "durationSeconds": 15
+}

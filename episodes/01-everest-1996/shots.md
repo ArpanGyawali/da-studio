@@ -26,11 +26,11 @@ Image credits come from the "Images and footage" table in sources.md.
 | 18 | Climb | Flow/Veo clip | Night: a line of headlamps snaking up a snow ridge, stars above | "night, long line of climbers' headlamps on a steep snow ridge at 8000m, stars, wind noise, wide shot, no faces" | Yes |
 | 19 | Climb | Remotion map | Route animation: Col → Balcony → South Summit → Hillary Step → summit, with times appearing | Remotion + DEM | No |
 | 20 | Climb | Remotion text card | "33 climbers set out" | Remotion; S1 | No |
-| 21 | Climb | Remotion diagram | Rope-fixing plan: two Sherpas ahead fixing lines; then "it didn't happen" | Remotion | No |
+| 21 | Climb | Remotion diagram | Rope-fixing plan: two Sherpas ahead fixing lines; then "it didn't happen" | Remotion `Ep01-Diagram-RopePlan`; S1, S7 | No |
 | 22 | Climb | Text card | Ang Dorje quote, then Lopsang's contrary account side by side ("Two accounts") | Remotion; S7, S5 | No |
 | 23 | Climb | Text card | Lopsang letter quote on short-roping; Krakauer's "I thus stand corrected" | Remotion; S40 | No |
 | 24 | Climb | Flow/Veo clip | Queue of anonymous climbers clipped to a fixed rope on rock steps, waiting | "climbers queued on a fixed rope on steep rock steps at extreme altitude, from behind and below, wind, documentary" | Yes |
-| 25 | Climb | Remotion chart | Clock running +1 hour while the queue waits | Remotion | No |
+| 25 | Climb | Remotion stat card | Stopwatch ring fills to "nearly an hour" while the queue waits (no time of day) | Remotion `Ep01-Stat-NearlyAnHour` (stopwatch ring, no time of day); S1, S7 | No |
 | 26 | Climb | Remotion text card | Hutchison quote "…before the 1 P.M. turn-around time dictated by Rob." | Remotion; S1 | No |
 | 27 | Climb | Remotion chart | TurnaroundTimeline: three clients turn back (blue rings, left of line) | Remotion `TurnaroundTimeline` | No |
 | 28 | Climb | Archive photo | Everest with South Summit and Yellow Band | Commons (Goutam1962, CC BY-SA 4.0) | No |
@@ -46,11 +46,11 @@ Image credits come from the "Images and footage" table in sources.md.
 | 38 | Lens 1 | Flow/Veo clip | Slow push-in on an oxygen regulator gauge needle near empty, frost on the mask hose | "close-up of a mountaineering oxygen regulator gauge with needle near empty, frost on hose, gloved hand, cinematic macro" | Yes |
 | 39 | Turn | Archive photo | Hillary Step with two unidentified climbers | Commons (Debasish biswas kolkata, CC BY-SA 4.0) | No |
 | 40 | Turn | Remotion text card | Radio call card "4:15 or 4:31 pm — 'need oxygen'"; hedge on screen | Remotion; S1, S6, S11 | No |
-| 41 | Turn | Remotion diagram | South Summit cache: two full bottles (green) vs Harris's report "empty" (red) | Remotion; S1 | No |
+| 41 | Turn | Remotion diagram | South Summit cache: two full bottles (green) vs Harris's report "empty" (red) | Remotion `Ep01-Diagram-OxygenCache`; S1 | No |
 | 42 | Turn | Remotion map | Radio links: Pumori (Cotter) ↔ Hall; dotted lines, call times | Remotion + DEM; S1, S7 | No |
 | 43 | Turn | Flow/Veo clip | White-out: wind-driven snow, a headlamp beam barely cutting it, anonymous figure in silhouette | "whiteout blizzard at night on a high mountain col, single headlamp beam, silhouette, 70 mph wind, realistic" | Yes |
 | 44 | Turn | Remotion chart | Weather card: "~70 mph winds"; Moore & Semple gust estimate | Remotion; S1, S70 | No |
-| 45 | Turn | Remotion map | South Col top-down: tents vs huddle near the Kangshung edge (illustrative positions, labelled "approx.") | Remotion | No |
+| 45 | Turn | Remotion map (schematic) | South Col top-down: tents vs huddle near the Kangshung edge (illustrative positions, labelled "approx.") | Remotion `Ep01-Map-SouthColNight`; S1 | No |
 | 46 | Turn | Text card | Lopsang quote on Fischer, typed slowly over black | Remotion; S40 | No |
 | 47 | Turn | Text card | Gau: "Scott, move, move!"; then the "two accounts" note | Remotion; S7, S40 | No |
 | 48 | Turn | Remotion chart | Hillary Step → South Summit: "12+ hours" vs "30 minutes" bar | Remotion; S1 | No |
@@ -68,7 +68,7 @@ Image credits come from the "Images and footage" table in sources.md.
 | 60 | Aftermath | Archive photo | North face from Rongbuk, Tibet | Commons (Luca Galuzzi, CC BY-SA 2.5; credit beside image) | No |
 | 61 | Aftermath | Remotion text card | Eight names, white on black, one at a time | Remotion; S10, S15 | No |
 | 62 | Aftermath | Archive photo | ISS view of Everest, Lhotse, Western Cwm | Commons (NASA, PD) | No |
-| 63 | Aftermath | Remotion map | Helicopter path Kathmandu → above the Icefall; altitude label "about 6,000 m (reports vary)" | Remotion + DEM; S7, S23, S98 | No |
+| 63 | Aftermath | Remotion map | Helicopter path above the Icefall → Base Camp → "to Kathmandu"; altitude label "about 6,000 m (reports vary)" | Remotion `Ep01-Map-HelicopterRoute` (CC0 relief map); S1, S7, S23, S99 | No |
 | 64 | Aftermath | Own footage | Helicopter at Kathmandu or Lukla (any modern heli; label "today") | Creator | No |
 | 65 | Aftermath | Archive photo | Khumbu Icefall with Lhotse | Commons (Uwe Gille, CC BY-SA 3.0) | No |
 | 66 | Aftermath | Text card | Lopsang: "21 September 1996. Lhotse Face. Body never found." | Remotion; S96 | No |

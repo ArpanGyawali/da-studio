@@ -48,6 +48,18 @@ const annotation = z.object({
   appearAt: z.number().min(0),
 });
 
+// Free text placed in SCREEN pixels (for things off the map edge, or a pilot's
+// name that belongs to the whole move rather than one point).
+const freeLabel = z.object({
+  text: z.string(),
+  x: z.number(),
+  y: z.number(),
+  align: z.enum(["left", "right"]),
+  color: z.enum(["amber", "red", "ice"]),
+  size: z.number().min(20).max(72),
+  appearAt: z.number().min(0),
+});
+
 const camera = z.object({
   x: z.number(),
   y: z.number(),
@@ -69,6 +81,10 @@ export const routeMapSchema = z.object({
   drawEnd: z.number().min(0),
   durationSeconds: z.number().min(3).max(60),
   credit: z.string(),
+  // Optional (older props files still render): arrowhead on the moving end of
+  // the line, and free screen-space labels.
+  arrowHead: z.boolean().optional(),
+  labels: z.array(freeLabel).max(4).optional(),
 });
 
 export type RouteMapProps = z.infer<typeof routeMapSchema>;
@@ -108,9 +124,11 @@ export const RouteMap: React.FC<RouteMapProps> = (p) => {
   const d = pts
     .map((q, i) => `${i === 0 ? "M" : "L"}${q.x.toFixed(1)} ${q.y.toFixed(1)}`)
     .join(" ");
-  // Moving head of the line.
+  // Moving head of the line, and the direction it is travelling.
   let head = pts[0];
+  let headAngle = 0;
   for (let i = 1; i < pts.length; i++) {
+    headAngle = Math.atan2(pts[i].y - pts[i - 1].y, pts[i].x - pts[i - 1].x);
     if (drawn <= cum[i] + 1e-6) {
       const f = (drawn - cum[i - 1]) / Math.max(cum[i] - cum[i - 1], 1e-6);
       head = {
@@ -196,7 +214,15 @@ export const RouteMap: React.FC<RouteMapProps> = (p) => {
           strokeDasharray="1 1"
           strokeDashoffset={1 - drawn}
         />
-        {drawn < 1 ? (
+        {p.arrowHead && drawn > 0 ? (
+          <path
+            d="M 0 0 L -34 -18 L -26 0 L -34 18 Z"
+            fill={COLORS.amber}
+            stroke={COLORS.night}
+            strokeWidth={2}
+            transform={`translate(${head.x} ${head.y}) rotate(${(headAngle * 180) / Math.PI})`}
+          />
+        ) : drawn < 1 ? (
           <circle cx={head.x} cy={head.y} r={11} fill={COLORS.ice} />
         ) : null}
         {pts.map((q, i) => {
@@ -270,6 +296,9 @@ export const RouteMap: React.FC<RouteMapProps> = (p) => {
       })}
       {p.annotations.map((a) => (
         <Annotation key={a.text} a={a} toScreen={toScreen} />
+      ))}
+      {(p.labels ?? []).map((l) => (
+        <FreeLabel key={l.text} l={l} />
       ))}
       <div
         style={{
@@ -396,5 +425,36 @@ const Annotation: React.FC<{
         {a.text}
       </div>
     </>
+  );
+};
+
+const FreeLabel: React.FC<{ l: z.infer<typeof freeLabel> }> = ({ l }) => {
+  const frame = useCurrentFrame();
+  const { fps, width } = useVideoConfig();
+  const o = interpolate(
+    frame,
+    [l.appearAt * fps, (l.appearAt + 0.8) * fps],
+    [0, 1],
+    { ...clamp, easing: easeOut },
+  );
+  return (
+    <div
+      style={{
+        position: "absolute",
+        ...(l.align === "right" ? { right: width - l.x } : { left: l.x }),
+        top: l.y,
+        maxWidth: 820,
+        fontSize: l.size,
+        fontWeight: 600,
+        lineHeight: 1.25,
+        color: ANNOT_COLOR[l.color],
+        textAlign: l.align,
+        opacity: o,
+        transform: `translateY(${(1 - o) * 12}px)`,
+        textShadow: "0 2px 10px rgba(0,0,0,0.95)",
+      }}
+    >
+      {l.text}
+    </div>
   );
 };

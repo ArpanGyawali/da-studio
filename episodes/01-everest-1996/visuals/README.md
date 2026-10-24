@@ -32,8 +32,10 @@ Every data card carries a source line inside the TV-safe area.
 | 18 | Flow clip, night headlamps | `Ep01-HUD-Departure` (overlay) | 8 s | Clock runs 11:35 pm, 9 May → midnight, date flips to 10 May |
 | 19 | Route animation | `Ep01-RouteMap-Ascent` | 14 s | Ken Burns push-in, route draws Col → Balcony → South Summit → Hillary Step → Summit; tags "Hall's team left 11:35 pm, 9 May" and "Hall: 2:10 pm" |
 | 20 | "33 climbers set out" | `Ep01-Stat-33Climbers` | 7 s | Counter + 33 headlamps on a ridge line |
+| 21 | Rope-fixing plan | `Ep01-Diagram-RopePlan` | 12 s | Stylised side profile; Ang Dorje (Hall's team) and Lopsang (Fischer's team) as anonymous icons ahead, fixed line draws on the two steep sections, headlamps behind. At 6.5 s the line goes red and dashed, both figures fade equally (no blame), headlamps bunch under the first step: "The ropes weren't ready." No times |
 | 22 | Ang Dorje vs Lopsang | `Ep01-TwoAccounts-Ropes` | 14 s | Lopsang's side is a paraphrase (marked) |
 | 23 | Short-roping / bonus | `Ep01-TwoAccounts-Bonus` | 16 s | Then `Ep01-TwoAccounts-Sick` (12 s) for the letter vs "tired and sick" tape |
+| 25 | "nearly an hour" at the steep steps | `Ep01-Stat-NearlyAnHour` | 9 s | Stopwatch ring fills to just short of full; "~1 hour / nearly an hour" and the script line. Tick marks only: no numerals, no time of day (replaces the ticking clock) |
 | 26 | Hutchison quote | `Ep01-Quote-Hutchison` | 12.9 s | "1 P.M. turn-around time" in amber |
 | 27 | Three clients turn back | `Ep01-Timeline-TurnedBack` | 9.6 s | One ▼ marker at ~11:30 am; "They never reached the summit. They all made it home." |
 | 28–31 | Flow/archive under the summit beat | `Ep01-HUD-SummitWait` (overlay) | 10 s | Clock runs 2:10 → stops on "AFTER 3 PM", "more than 2h past 1 pm" |
@@ -45,8 +47,10 @@ Every data card carries a source line inside the TV-safe area.
 | 36 | 51% vs 15% | `Ep01-Stat-MITStorms` | 11 s | 39/77 vs 79/531; correlation caveat on screen |
 | 37 | Survivor vs death summit times | `Ep01-Stat-SummitDial` | 10 s | 24-hour dial: 9–10 am vs 1–2 pm |
 | 40 | Oxygen call | `Ep01-Radio-Oxygen` | 8 s | "4:15 or 4:31 pm", reported words, not a quote; pair with `Ep01-HUD-OxygenCall` (8 s) |
+| 41 | South Summit cache | `Ep01-Diagram-OxygenCache` | 11 s | Two bottles fill green, "FULL"; radio bubble "The bottles there were empty." (reported words, no quotation marks) attributed "Andy Harris, by radio — according to Krakauer"; at 7.2 s it is struck through and "They weren't." lands |
 | 42 | Cotter's calls | `Ep01-Radio-KeepMoving` | 7 s | 2:46 am, "might have been Hall" |
 | 44 | Wind card | `Ep01-Stat-Wind` | 9 s | "around 70 mph" + "more than 30 metres a second" |
+| 45 | South Col top-down | `Ep01-Map-SouthColNight` | 15 s | Schematic: tents, the Kangshung edge as a red drop line, the dotted wander of Beidleman's group ending in a huddle of 11 at the edge; storm (haze, wind, snow) from 1.6 s; sky clears at 10 s with "When the sky cleared around midnight, some of them staggered in." Boxed "Positions approximate — schematic"; no distances |
 | 46 | Lopsang on Fischer | `Ep01-Quote-LopsangFischer` | 25.4 s | Three pages, one per narration line |
 | 47 | Gau | `Ep01-Quote-Gau` | 5.6 s | "Scott, move, move!" |
 | 48 | 12+ hours vs 30 minutes | `Ep01-Stat-12Hours` | 9 s | 12+ bar fades out (lower bound) ; or `Ep01-RouteMap-Night` (12 s) |
@@ -59,7 +63,7 @@ Every data card carries a source line inside the TV-safe area.
 | 58 | Rescue stops 100–200 m short | `Ep01-RouteMap-Rescue` | 11 s | Then `Ep01-Radio-Thermos` (9 s) |
 | 59 | Hall–Arnold call | `Ep01-Radio-JanArnold` | 14 s | Warm, no static, no waveform noise; `Ep01-HUD-LastCall` (8 s, 6:20 pm) if needed |
 | 61 | Eight names | `Ep01-Names-EightDied` | 32 s | 3.5 s per name, white on black |
-| 63 | Helicopter | `Ep01-Quote-MadanKC` | 10.3 s | Quote card only; the helicopter-path map was not built |
+| 63 | Helicopter | `Ep01-Map-HelicopterRoute` then `Ep01-Quote-MadanKC` (10.3 s) | 12 s | CC0 relief map: "Above the Khumbu Icefall / about 6,000 m (reports vary)" → Base Camp → off the map, "to Kathmandu"; pilot "Lt. Col. Madan K.C., Royal Nepalese Army"; "13 May 1996". The route runs outward (Gau, S7: from the pickup to Base Camp, then on to Kathmandu); where the helicopter took off from is not in the sources, so no inbound "from Kathmandu" leg is drawn. Positions by the original map's labels (Icefall ~0.52/0.66, Base Camp ~0.50/0.79 of the image), "Route approximate" |
 | 66 | Lopsang's death | `Ep01-Statement-Lopsang` | 10.5 s | "21 September 1996. An avalanche on the Lhotse Face. His body was not found." |
 | 69 | Close question | `Ep01-Statement-WhatWouldYouDo` | 7.1 s | |
 | 70 | Sherpa roll + credits | `Ep01-SherpaRoll-Credits` | 65.5 s | 14 names one at a time, "Fourteen names.", then a slow credits roll |
@@ -68,15 +72,11 @@ Every data card carries a source line inside the TV-safe area.
 | — | Thumbnails | `Thumb-01-1PMRule`, `Thumb-02-TooLate`, `Thumb-03-2Hours` | still | 1280×720 bases for the three concepts in `script.md` |
 
 ### Rows not built (and why)
-- **21** rope-fixing diagram, **41** South Summit oxygen-cache diagram, **45** South Col
-  top-down, **63** helicopter-path map: not built in this pass. Rows 41 and 45 can reuse
-  `RouteMap` with a different image and `annotations`. Row 63 needs a wider map (Kathmandu)
-  and the altitude hedge "about 6,000 m (reports vary)".
-- **25** "clock running +1 hour while the queue waits": the sources give no clock times for
-  the queue, only "nearly an hour", so a ticking clock would invent times. Use footage, or
-  `Ep01-HUD-…` style overlay with a label only if a sourced time is found.
+- Rows 21, 25, 41, 45 and 63 were added in a second pass (above). Row 25 no longer uses a
+  clock: the sources give only "nearly an hour", so the card shows elapsed time, never a
+  time of day.
 - **11** asked for SRTM 3D terrain; the CC0 shaded-relief map is used instead (no DEM
-  pipeline in the repo yet).
+  pipeline in the repo yet). Row 63 uses the same map.
 
 ## Overlays (alpha)
 `Ep01-HUD-*`, `Brand-StoryClockHUD` and `Brand-LowerThird-OpenLoop` render as VP9 WebM with
@@ -138,6 +138,11 @@ Chapter cards go at 0:49, 3:06, 5:35, 8:06, 11:09 and 13:52 (lens cards at 6:35 
 | 183 cases, 95, 51.9% | R8 |
 | Eight names | S10, S15 |
 | Fourteen Sherpa names | S8 (exactly as script.md) |
+| "nearly an hour" at the steep steps; ropes not ready; Ang Dorje / Lopsang as lead Sherpas | S1, S7 |
+| Two full bottles at the South Summit; Harris's report (according to Krakauer); "They weren't." | S1 |
+| 11 people huddled near the Kangshung edge; sky cleared around midnight | S1 (S12) |
+| 13 May; Lt. Col. Madan K.C., Royal Nepalese Army; above the Icefall | S1, S7, S23, S99 |
+| about 6,000 m (reports vary); Base Camp, then Kathmandu | S7 (Gau); S23 |
 | Map | Tom Patterson, shadedrelief.com, CC0 (printed labels removed with `remotion/scripts/clean-map.py`) |
 | Thumbnail photo | Goutam1962, CC BY-SA 4.0 (`Mount_Everest_a_close_view_with_south_summit_and_yellow_band.jpg`) |
 

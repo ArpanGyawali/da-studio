@@ -44,6 +44,11 @@ const PREVIEW_AT = {
   "Ep01-HUD-SummitWait": 0.85,
   "Ep01-HUD-OxygenCall": 0.6,
   "Brand-EndScreen": 0.5,
+  "Ep01-Diagram-RopePlan": 0.85,
+  "Ep01-Diagram-OxygenCache": 0.9,
+  "Ep01-Map-SouthColNight": 0.6,
+  "Ep01-Map-HelicopterRoute": 0.9,
+  "Ep01-Stat-NearlyAnHour": 0.8,
 };
 
 const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);

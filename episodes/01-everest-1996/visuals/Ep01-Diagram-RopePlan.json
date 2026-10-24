@@ -1,0 +1,18 @@
+{
+  "kicker": "The plan",
+  "title": "The plan depended on ropes",
+  "plan": "Go ahead and fix lines on the steep sections, so the climbers behind wouldn't have to wait",
+  "sherpaA": {
+    "name": "Ang Dorje",
+    "team": "Hall's team"
+  },
+  "sherpaB": {
+    "name": "Lopsang",
+    "team": "Fischer's team"
+  },
+  "climbersLabel": "Climbers behind",
+  "failAt": 6.5,
+  "failText": "The ropes weren't ready.",
+  "sourceNote": "Sources: Krakauer, Outside, Sept 1996; FRONTLINE 2008 · Schematic, not to scale",
+  "durationSeconds": 12
+}

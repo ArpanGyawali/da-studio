@@ -261,7 +261,7 @@ const Headlamps: React.FC<{ count: number }> = ({ count }) => {
   );
 };
 
-const WindStreaks: React.FC = () => {
+export const WindStreaks: React.FC = () => {
   const frame = useCurrentFrame();
   return (
     <AbsoluteFill style={{ overflow: "hidden" }}>
@@ -774,6 +774,199 @@ const DotContent: React.FC<DotGridProps> = (p) => {
           }}
         >
           {p.restLabel}
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// Stopwatch: a progress ring that fills to a sourced duration ("nearly an
+// hour"). No clock face numbers and no time of day: only the elapsed amount.
+// ---------------------------------------------------------------------------
+
+export const stopwatchCardSchema = z.object({
+  kicker: z.string(),
+  // Big text in the ring, e.g. "~1 hour".
+  value: z.string(),
+  // Small hedge under it, exactly as sourced, e.g. "nearly an hour".
+  qualifier: z.string(),
+  // How far the ring fills (0–1). Keep it short of 1 for "nearly".
+  fill: z.number().min(0).max(1),
+  line: z.string(),
+  color: COLOR_KEYS,
+  sourceNote: z.string(),
+  durationSeconds: z.number().min(3).max(20),
+});
+
+export type StopwatchCardProps = z.infer<typeof stopwatchCardSchema>;
+
+export const StopwatchCard: React.FC<StopwatchCardProps> = (p) => (
+  <CardShell ridge>
+    <StopwatchContent {...p} />
+    <SourceLine text={p.sourceNote} />
+  </CardShell>
+);
+
+const StopwatchContent: React.FC<StopwatchCardProps> = (p) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const color = pick(p.color);
+  const g = interpolate(frame, [0.6 * fps, 4.6 * fps], [0, p.fill], {
+    ...clamp,
+    easing: easeOut,
+  });
+  const pop = spring({
+    frame: frame - 0.2 * fps,
+    fps,
+    config: { damping: 18, stiffness: 140 },
+  });
+  const cx = 560;
+  const cy = 560;
+  const r = 240;
+  const circ = 2 * Math.PI * r;
+  const ang = -Math.PI / 2 + g * 2 * Math.PI;
+  const valueIn = interpolate(frame, [3.8 * fps, 4.6 * fps], [0, 1], clamp);
+  const lineIn = interpolate(frame, [1.4 * fps, 2.2 * fps], [0, 1], clamp);
+  return (
+    <AbsoluteFill style={{ fontFamily: DATA_FONT }}>
+      <svg
+        width={1920}
+        height={1080}
+        style={{ position: "absolute", left: 0, top: 0 }}
+      >
+        <g
+          transform={`translate(${cx} ${cy}) scale(${0.85 + 0.15 * pop}) translate(${-cx} ${-cy})`}
+          opacity={pop}
+        >
+          {/* Crown and side button of the stopwatch. */}
+          <rect
+            x={cx - 34}
+            y={cy - r - 78}
+            width={68}
+            height={36}
+            rx={8}
+            fill={COLORS.slateDark}
+          />
+          <rect
+            x={cx - 14}
+            y={cy - r - 46}
+            width={28}
+            height={30}
+            fill={COLORS.slateDark}
+          />
+          <rect
+            x={cx + r * 0.62}
+            y={cy - r * 0.92}
+            width={44}
+            height={26}
+            rx={6}
+            fill={COLORS.slateDark}
+            transform={`rotate(45 ${cx + r * 0.62 + 22} ${cy - r * 0.92 + 13})`}
+          />
+          <circle
+            cx={cx}
+            cy={cy}
+            r={r + 30}
+            fill={COLORS.panel}
+            stroke={COLORS.slateDark}
+            strokeWidth={6}
+          />
+          {/* Minute ticks only: no numerals, no time of day. */}
+          {new Array(60).fill(0).map((_, i) => {
+            const a = (i / 60) * 2 * Math.PI;
+            const long = i % 5 === 0;
+            const r0 = r - (long ? 46 : 36);
+            const r1 = r - 26;
+            return (
+              <line
+                key={i}
+                x1={cx + Math.sin(a) * r0}
+                y1={cy - Math.cos(a) * r0}
+                x2={cx + Math.sin(a) * r1}
+                y2={cy - Math.cos(a) * r1}
+                stroke={i / 60 <= g ? COLORS.iceDim : COLORS.slateDark}
+                strokeWidth={long ? 4 : 2}
+              />
+            );
+          })}
+          <circle
+            cx={cx}
+            cy={cy}
+            r={r}
+            fill="none"
+            stroke={COLORS.slateDark}
+            strokeWidth={22}
+            opacity={0.6}
+          />
+          <circle
+            cx={cx}
+            cy={cy}
+            r={r}
+            fill="none"
+            stroke={color}
+            strokeWidth={22}
+            strokeLinecap="round"
+            strokeDasharray={`${circ * g} ${circ}`}
+            transform={`rotate(-90 ${cx} ${cy})`}
+            style={{ filter: `drop-shadow(0 0 16px ${color}66)` }}
+          />
+          <circle
+            cx={cx + Math.cos(ang) * r}
+            cy={cy + Math.sin(ang) * r}
+            r={g > 0 ? 15 : 0}
+            fill={COLORS.ice}
+          />
+        </g>
+      </svg>
+      <div
+        style={{
+          position: "absolute",
+          left: cx - r,
+          width: r * 2,
+          top: cy - 70,
+          textAlign: "center",
+          opacity: valueIn,
+          transform: `translateY(${(1 - valueIn) * 16}px)`,
+        }}
+      >
+        <div
+          style={{
+            fontSize: 84,
+            fontWeight: 800,
+            color,
+            lineHeight: 1,
+            textShadow: `0 0 40px ${color}44`,
+          }}
+        >
+          {p.value}
+        </div>
+        <div style={{ fontSize: 36, color: COLORS.iceDim, marginTop: 14 }}>
+          {p.qualifier}
+        </div>
+      </div>
+      <div
+        style={{
+          position: "absolute",
+          left: 960,
+          right: 160,
+          top: 330,
+          opacity: lineIn,
+          transform: `translateY(${(1 - lineIn) * 16}px)`,
+        }}
+      >
+        <Kicker text={p.kicker} />
+        <div
+          style={{
+            marginTop: 22,
+            fontFamily: DISPLAY_FONT,
+            fontVariantNumeric: "lining-nums",
+            fontSize: 58,
+            lineHeight: 1.25,
+            color: COLORS.ice,
+          }}
+        >
+          {p.line}
         </div>
       </div>
     </AbsoluteFill>

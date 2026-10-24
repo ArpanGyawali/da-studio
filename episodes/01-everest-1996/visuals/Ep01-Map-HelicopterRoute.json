@@ -1,0 +1,76 @@
+{
+  "image": "episodes/01/everest-3d-map-clean.jpg",
+  "imageWidth": 5000,
+  "imageHeight": 3750,
+  "kicker": "13 May 1996",
+  "title": "The helicopter rescue",
+  "waypoints": [
+    {
+      "name": "Above the Khumbu Icefall",
+      "x": 2600,
+      "y": 2475,
+      "dx": 110,
+      "dy": -110,
+      "tag": "about 6,000 m (reports vary)"
+    },
+    {
+      "name": "Base Camp",
+      "x": 2500,
+      "y": 2963,
+      "dx": 90,
+      "dy": 60
+    },
+    {
+      "name": "",
+      "x": 150,
+      "y": 2880,
+      "dx": 0,
+      "dy": 0
+    }
+  ],
+  "annotations": [],
+  "labels": [
+    {
+      "text": "Pilot: Lt. Col. Madan K.C., Royal Nepalese Army",
+      "x": 1070,
+      "y": 560,
+      "align": "left",
+      "color": "ice",
+      "size": 32,
+      "appearAt": 2.8
+    },
+    {
+      "text": "He flew out Makalu Gau and Beck Weathers",
+      "x": 1070,
+      "y": 610,
+      "align": "left",
+      "color": "ice",
+      "size": 30,
+      "appearAt": 3.6
+    },
+    {
+      "text": "to Kathmandu",
+      "x": 170,
+      "y": 700,
+      "align": "left",
+      "color": "amber",
+      "size": 40,
+      "appearAt": 7.2
+    }
+  ],
+  "arrowHead": true,
+  "cameraFrom": {
+    "x": 2400,
+    "y": 2550,
+    "zoom": 0.45
+  },
+  "cameraTo": {
+    "x": 2500,
+    "y": 2450,
+    "zoom": 0.55
+  },
+  "drawStart": 2,
+  "drawEnd": 7,
+  "durationSeconds": 12,
+  "credit": "Map: Tom Patterson, shadedrelief.com (CC0, labels removed) · Route approximate · Sources: FRONTLINE; CNN; Aviation Week"
+}

@@ -1,0 +1,15 @@
+{
+  "kicker": "The oxygen",
+  "title": "Full bottles, just below them",
+  "place": "South Summit",
+  "bottleCount": 2,
+  "bottleLabel": "full",
+  "callAt": 2.8,
+  "callText": "The bottles there were empty.",
+  "callAttribution": "Andy Harris, by radio — according to Krakauer",
+  "callNote": "Reported words, not a quote",
+  "revealAt": 7.2,
+  "revealText": "They weren't.",
+  "sourceNote": "Source: Krakauer, Outside, Sept 1996 · Schematic",
+  "durationSeconds": 11
+}
