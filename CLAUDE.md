@@ -5,8 +5,14 @@ This repo produces a YouTube documentary channel about real survival and disaste
 ## The promise
 Real people, impossible situations, and the decision that decided everything. Every episode must deliver on that line.
 
+## Characters
+- **One real protagonist per episode.** The story follows one real person's decisions. The dossier names them and says why them.
+- **One second perspective per episode.** The dossier also names one other point of view the script must include (often Sherpa or Nepali, or a survivor who disagrees), so nobody becomes an extra and the protagonist's view is not the only truth.
+- If the protagonist wrote a memoir, treat their account as one side; check it against other sources.
+- **The creator is the only recurring character** (narrator from Kathmandu; on-camera or on-location moments welcome). No invented or AI-generated recurring host or character.
+
 ## The lens
-Every episode stops 2–3 times to explain the human behaviour behind a decision (summit fever, sunk cost, plan continuation bias, hypoxia and judgement, availability heuristic, normalisation of risk). Each lens point must cite real research (peer-reviewed paper, official safety report). No pop-psychology without a source.
+Every episode stops 2–3 times to explain the human behaviour behind a decision (summit fever, sunk cost, plan continuation bias, hypoxia and judgement, availability heuristic, normalisation of risk). Each lens point must cite real research: a peer-reviewed paper, an official safety report, or a book by a recognised researcher on their own work (e.g. Kahneman, Reason). No pop-psychology without a source.
 
 ## Episode structure (7 beats)
 1. Cold open on the decision (≤30 s, no logo, no "welcome back")
@@ -19,18 +25,22 @@ Every episode stops 2–3 times to explain the human behaviour behind a decision
 
 Long episodes: 15–22 min. Place a natural pause every 3–4 min (after a reveal) where a mid-roll ad fits. Re-hook the viewer between minutes 1 and 3.
 
+Explainer and data episodes (`death-zone`, `deadliest-peak`) do not fit the 7 beats. Their structure is not decided yet: do not script them until the creator decides.
+
 ## Facts and sources (non-negotiable)
 - Every number, date, name and quote in a script must trace to a source listed in that episode's `sources.md`, with URL.
 - Prefer primary sources: official accident reports (NTSB, AAIB, MAIB, Nepal investigation reports), the Himalayan Database, peer-reviewed papers, contemporary news.
 - When sources disagree, say so on screen ("reported as 1 pm or 2 pm").
-- Books and memoirs are leads only. Never narrate a book's story or structure.
+- Books and memoirs are leads, not the backbone. Never narrate a book's story or follow its structure.
+- A script may quote a line that appears only in a memoir, attributed on screen as recollection ("as Beck Weathers recalled in *Left for Dead*"). List the book in `sources.md` with page number. The quote must be checked word-for-word against a copy of the book; until then it stays `[VERIFY]`.
 - Mark anything unverified as `[VERIFY]`. A script with `[VERIFY]` left in it is not ready to record.
 
 ## Tone and safety
 - Calm, serious narrator. Respect the dead: full names, no mockery, no blame without evidence.
 - Never show bodies or graphic injury. No shock thumbnails of real victims.
-- Medical content is educational only: no drug names with doses, no "what you should do" advice.
+- Medical content is educational only: naming a drug or treatment is fine (e.g. dexamethasone, supplemental oxygen), but no doses or flow rates, and no "what you should do" advice.
 - No AI persona presented as an expert. The narrator is a narrator.
+- Narration: the creator's own voice for now. A cloned voice may come later; before using one, check YouTube's current disclosure rules for synthetic voice and update this file.
 
 ## AI and platform rules
 - AI is a tool, not the author. The creator writes or rewrites the cold open, decision points and ending.
@@ -46,6 +56,9 @@ Long episodes: 15–22 min. Place a natural pause every 3–4 min (after a revea
 - `scripts/` — Python helpers (pageviews, YouTube search stats, charts)
 - `remotion/` — Remotion project for maps, timelines, charts and captions
 - `.claude/skills/` — the six production skills
+
+## Where this runs
+Production work happens on Spartan (University of Melbourne HPC). System Python is 3.9 and ffmpeg is not installed; tool setup (Python env, ffmpeg, Remotion rendering) will be sorted later. `/tmp` is node-local: anything that must persist goes in this repo on GPFS.
 
 ## Workflow (per episode)
 topic-scout → story-dossier → lens-finder → script-writer → (creator rewrite) → fact-check → record → visuals → edit → shorts-cutter

@@ -3,6 +3,13 @@
 ## One-line story
 <who, where, what decision, what happened>
 
+## Protagonist
+<one real person whose decisions carry the story — and why them>
+- Their own account? <memoir / interview / none — if yes, treat as one side>
+
+## Second perspective (must appear in the script)
+<who, what they saw differently, source>
+
 ## Timeline (every row needs a source ID from sources.md)
 | When (local time) | What happened | Source |
 | --- | --- | --- |

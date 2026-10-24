@@ -16,13 +16,15 @@ description: Draft a 15–22 minute episode script in the channel's 7-beat struc
    - insider reveal ("Every guide in Khumbu knew about this icefall.")
    - single-number constraint ("One runway. One attempt. No go-around.")
    Avoid the hook type used in the previous episode.
-2. Draft the full script in `script.md` following the 7 beats in CLAUDE.md. Target 2,300–3,300 words. Spoken English: short sentences, one idea each, no filler like "in this video".
-3. End every factual sentence with its source ID, e.g. (S3) or (R1).
-4. Insert `[MID-ROLL]` after a reveal roughly every 3–4 minutes and a re-hook between minutes 1 and 3.
-5. Propose 3 titles (under 60 characters, specific, curiosity gap, no clickbait lies) and 3 thumbnail concepts (one big object or place, ≤4 words of text, no real victims' faces).
-6. Fill `shots.md`: one visual per 10–20 seconds of script, mixing Remotion charts/maps, archive photos, own footage and at most 6–10 Flow clips.
+2. Tell the story through the protagonist named in the dossier, and give the dossier's second perspective real airtime (not a single line).
+3. Draft the full script in `script.md` following the 7 beats in CLAUDE.md. Target 2,300–3,300 words. Spoken English: short sentences, one idea each, no filler like "in this video".
+4. End every factual sentence with its source ID, e.g. (S3) or (R1).
+5. Insert `[MID-ROLL]` after a reveal roughly every 3–4 minutes and a re-hook between minutes 1 and 3.
+6. Propose 3 titles (under 60 characters, specific, curiosity gap, no clickbait lies) and 3 thumbnail concepts (one big object or place, ≤4 words of text, no real victims' faces).
+7. Fill `shots.md`: one visual per 10–20 seconds of script, mixing Remotion charts/maps, archive photos, own footage and at most 6–10 Flow clips.
 
 ## Rules
 - Leave the cold open, decision points and close clearly marked `<!-- CREATOR REWRITE -->`. The creator rewrites them in their own words.
 - Never invent quotes, times or numbers. Missing facts become `[VERIFY]`.
+- Memoir-only quotes are attributed on screen as recollection ("as X recalled in *Book*") and stay `[VERIFY]` until the creator checks them against the book.
 - Vary structure details between episodes so no two videos feel templated.

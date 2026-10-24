@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "skills": {
+    "remotion-best-practices": {
+      "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-best-practices/SKILL.md",
+      "computedHash": "80244ee47cc246116b2156eb9f20c79b7e0a2d79c4ad0132daf6a85964c8b8ac"
+    },
+    "remotion-captions": {
+      "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-captions/SKILL.md",
+      "computedHash": "f21b7ee4be3b4b485734d91c8a379d62bfe60e773e69e4f648a3e61f9886d910"
+    },
+    "remotion-create": {
+      "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-create/SKILL.md",
+      "computedHash": "01487edec0a1fbefb1d693eea8387ff505985dcf2486fc4129a057d31c05dd65"
+    },
+    "remotion-docs": {
+      "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-docs/SKILL.md",
+      "computedHash": "6cec676dae734a1149878c5e3637885fac7a131b29b12c404dd3dc4b56943114"
+    },
+    "remotion-maps": {
+      "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-maps/SKILL.md",
+      "computedHash": "547b2fcb3b39a28174fc9331d250cee50e3f3e75a35bd7ecaeda7e0d16076efe"
+    },
+    "remotion-multimedia": {
+      "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-multimedia/SKILL.md",
+      "computedHash": "2d90bd24bf98ab3582fee460936d5361b61d9ee6d68da6cdbea326ea82bea96b"
+    },
+    "remotion-render": {
+      "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-render/SKILL.md",
+      "computedHash": "7685e44b7454243888b846d683145e2a4711232e516617c5abb223785d19cd60"
+    },
+    "remotion-studio": {
+      "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-studio/SKILL.md",
+      "computedHash": "3b8626fa9dc32f145765443253100d3a543396054aa3da378b462949b34e48d2"
+    }
+  }
+}
