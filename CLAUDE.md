@@ -58,7 +58,7 @@ Explainer and data episodes (`death-zone`, `deadliest-peak`) do not fit the 7 be
 - `.claude/skills/` — the six production skills
 
 ## Where this runs
-Production work happens on Spartan (University of Melbourne HPC). System Python is 3.9 and ffmpeg is not installed; tool setup (Python env, ffmpeg, Remotion rendering) will be sorted later. `/tmp` is node-local: anything that must persist goes in this repo on GPFS.
+Production work happens on Spartan (University of Melbourne HPC). Use the conda env `node22` for both Python (3.11) and Node; no venv. Install Python packages with pip in that env and pin them in `requirements.txt`. Remotion renders headless on Spartan. ffmpeg is not installed yet. `/tmp` is node-local: anything that must persist goes in this repo on GPFS.
 
 ## Workflow (per episode)
 topic-scout → story-dossier → lens-finder → script-writer → (creator rewrite) → fact-check → record → visuals → edit → shorts-cutter

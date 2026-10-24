@@ -1,0 +1,5 @@
+# Installed with pip into the conda env "node22" (no venv). Python 3.11.
+requests==2.34.2        # Wikipedia pageviews, YouTube Data API
+python-dotenv==1.2.4    # read YOUTUBE_API_KEY from .env
+pandas==3.1.0           # backlog CSV, Himalayan Database tables
+dbfread==2.0.7          # read Himalayan Database .DBF exports
