@@ -146,7 +146,7 @@ Times are Nepal Time (UTC+5:45). North-side accounts often use Beijing time (UTC
 - **Last to leave Fischer and Gau:** three Sherpas ~10 pm (S1) vs Gau's Sherpas ~7:30 pm (S13) vs Lopsang says he was the last (S40).
 - **Who went up for Hall on 11 May:** Ang Dorje and Lhakpa Chhiri (S1; Cotter in S11; Ang Dorje's "We both" in S6) vs "Ang Dorje and Norbu" (Hawley's note, S11) vs "three Sherpas" (Madeleine David, S11). Distance short of Hall: 100 m (S7), 200 m (S11), "within 650 feet" (S73).
 - **Harris's last movements:** Krakauer first reported seeing him near camp (S1); corrected: it was Martin Adams; Lopsang saw Harris at the South Summit at 5:30 pm (S2). Body never found.
-- **People trapped above the Col:** "over 20" (S21), 26 (S22), 24 (S23), 21 above the Col at midnight (S11). Huddle: 11 (S1, S12) vs "at least a dozen" (S7).
+- **People trapped above the Col:** "over 20" (S70 p.467), 26 (S22), 24 (S23), 21 above the Col at midnight (S11). Huddle: 11 (S1, S12) vs "at least a dozen" (S7).
 - **Hall rescue turn-back:** 100 m (S7) vs 200 m (S11) below him.
 - **Weathers' time lying out:** ~16 h (S25) vs "almost 20 hours" (S11).
 - **Helicopter pickup order:** Gau first (S7, S1) vs Weathers first, then "a Taiwanese climber from Camp II" (Madan K.C. in 2017, S98).
