@@ -181,6 +181,7 @@ Times are Nepal Time (UTC+5:45). North-side accounts often use Beijing time (UTC
 ## Creator must verify by hand
 Researched online on 25 Oct 2026; only these remain.
 - **Book quotes:** any line taken from *Into Thin Air*, *The Climb* or *Left for Dead* must be checked against a print copy with a page number. A short list will come from the script.
-- **Madan K.C.:** is he alive, and in what order and from where did he lift Gau and Weathers? Best route: the Madan KC Foundation in Pokhara (contact on https://www.madanbahadurkc.com.np/); backup: Nepal Army Directorate of Public Relations. He has said he wants a documentary about his life (S98), so he may welcome a call or even an interview.
-- **Ngawang Topche = HDB's "Nawang Dorje" (died 7 June 1996)?** and the time zone of the Fukuoka 12:45 pm summit: ask the Himalayan Database team in Kathmandu (contact form on himalayandatabase.com), one message for both.
-- **Dorje Morup:** re-check recovery status just before publishing (S90).
+- **Madan K.C.:** creator confirms he is alive (25 Oct 2026, personal knowledge; not a citable source, so do not state it on screen without one). Still open: the order and place he lifted Gau and Weathers. Route: the Madan KC Foundation in Pokhara (https://www.madanbahadurkc.com.np/); he has said he wants a documentary about his life (S98).
+- **Ngawang Topche / Nawang Dorje:** creator says these are two different people, one who died and one who survived `[VERIFY with creator: which one died?]`.
+- **Fukuoka 12:45 pm summit (S93):** creator believes it is Beijing time. That would be 10:30 am NPT, which conflicts with 11:45 NPT (S15) and 15:07 Beijing (S19); keep the dispute open.
+- **Dorje Morup:** creator confirms not recovered as of 25 Oct 2026 (matches S90). Re-check just before publishing.
