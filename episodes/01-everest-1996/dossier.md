@@ -139,7 +139,7 @@ Drafts for the creator to rewrite. About 150–200 words each (60–80 s at 150 
 **Draft narration:**
 > Why would the most careful guide on the mountain break his own rule?
 > Safety researchers have a name for it: plan continuation. It shows up wherever experts work under a clock.
-> When America's accident investigators looked at 37 major airline crashes, the most common decision error was the same every time: the crew didn't change the plan when the situation demanded it. They didn't go around (R3).
+> When America's accident investigators looked at 37 major airline crashes, the most common bad decision was the same one: the captain didn't change the plan when the situation demanded it. Most often, they didn't go around (R3).
 > Researchers at MIT then watched real flights approach a busy airport in thunderstorms. Planes running more than fifteen minutes late flew straight into heavy storms about half the time. Planes on schedule? About one time in seven (R2).
 > Close to the goal. Behind the clock. That's when good people keep going.
 > Everest has its own version of this data. Across eighty-five years of records, climbers who died had reached the summit, on average, around one or two in the afternoon. Those who survived: around nine or ten in the morning. And more than half of the deaths above eight thousand metres came on the way down (R1).
