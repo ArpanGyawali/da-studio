@@ -1,7 +1,7 @@
 # Script: Everest 1996: the turnaround time
 
 Target length: ~15 min (~2,300 words at 150 wpm)
-Status: draft
+Status: creator-rewritten (cold open A, DP1, DP2, close); awaiting fact-check
 Hook type used: decision cold open (log it; next episode must use a different one)
 Protagonist: Rob Hall. Second perspective: Lopsang Jangbu Sherpa.
 
@@ -24,14 +24,17 @@ No faces of real people. No bodies.
 ## 1. Cold open (≤30 s)
 <!-- CREATOR REWRITE -->
 
-### Option A: decision cold open (recommended)
-> Two-ten in the afternoon. May the tenth, 1996.
-> Rob Hall is standing on the highest point on Earth (S1).
-> For a month he has told his clients one thing: whatever happens, we turn around at one o'clock (S1).
-> It's now seventy minutes past that.
-> Somewhere below him, a client he promised to get up this mountain is still climbing (S6).
-> Hall has to decide: wait, or go down.
-> Within a day and a half, four people on his team will be dead. One of them is Hall (S1, S10).
+### Option A: decision cold open (chosen; creator-rewritten)
+> Two-ten in the afternoon. May tenth, 1996.
+> Rob Hall is standing on the highest point on Earth. (S1)
+> For a month, he's told his clients one thing: one o'clock is our turnaround time. However close you are, you go down. (S1)
+> It's now 2:10.
+> Seventy minutes past the deadline.
+> And somewhere below him is a client Hall talked into coming back, a man who has already failed on this mountain once. (S1, S6)
+> Hall has a choice: turn him around, or wait.
+> He has spent years building a reputation as one of Everest's most careful guides. (S1)
+> Within the next thirty-six hours, four people on his team will be dead.
+> Including Rob Hall himself. (S1, S10)
 
 ### Option B: aftermath first
 > On the morning of May the eleventh, 1996, a man who had been left for dead in the snow got up and walked into camp (S1).
@@ -59,7 +62,8 @@ No faces of real people. No bodies.
 > One of his clients knew exactly what that rule felt like.
 > Doug Hansen was a forty-six-year-old postal worker from Seattle (S1, S10).
 > A year earlier, on Hall's 1995 expedition, deep snow and the late hour had forced him to turn around just 330 vertical feet below the summit (S1).
-> He had come back to finish it. "I want to get this thing done and out of my life," he said. "I don't want to have to come back here." (S1)
+> Hall had felt sorry for him. He talked Hansen into trying again, and cut his fee to make it possible (S1).
+> "I want to get this thing done and out of my life," he said. "I don't want to have to come back here." (S1)
 
 > On the other side of base camp was a second team, Mountain Madness, led by the American Scott Fischer (S8, S12).
 > Its lead Sherpa, the sirdar, was Lopsang Jangbu (S8).
@@ -104,12 +108,16 @@ No faces of real people. No bodies.
 > The rule said one o'clock. Some on the mountain had heard two. The accounts don't agree (S1, S7, S16).
 > Either way, at two-ten, Rob Hall was still on top (S1).
 
-<!-- CREATOR REWRITE: decision point 1 -->
-> At two-thirty, Hall radioed base camp. Doug Hansen, he said, was "just in sight" (S6).
-> Hall had his rule. He also had a client who had been turned back a year earlier, three hundred feet from this spot (S1).
-> He waited.
-> Doug Hansen reached the summit after three o'clock, well past Hall's turnaround time (S1).
-> Hall had waited more than an hour (S1).
+<!-- CREATOR REWRITE: decision point 1 (creator-rewritten) -->
+> At two-thirty, Hall radioed base camp.
+> Doug Hansen, he said, was "just in sight." (S6)
+> Hall had a rule. One o'clock. Turn around. (S1)
+> But Hansen had been here before. A year earlier, on Hall's own expedition, he'd been forced to turn back three hundred and thirty feet below this summit. (S1)
+> And Hall knew it. He was the one who'd talked Hansen into coming back. (S1)
+> So he waited.
+> After three o'clock, Doug Hansen finally reached the summit. (S1)
+> The deadline had passed. The summit had been reached.
+> And Hall had now waited more than an hour. (S1)
 
 [MID-ROLL]
 
@@ -162,14 +170,24 @@ No faces of real people. No bodies.
 
 ## 5. Decision point 2 + lens break 2 (≈2:30)
 
-<!-- CREATOR REWRITE: decision point 2 -->
-> Down on the Col, at first light, Stuart Hutchison went out to find Weathers and Namba (S1).
-> They were twenty feet apart. Namba's skin was the colour of porcelain. Weathers' face was cased in ice (S1).
+<!-- CREATOR REWRITE: decision point 2 (creator-rewritten) -->
+> At first light, Stuart Hutchison went out onto the Col to look for Beck Weathers and Yasuko Namba. (S1)
+> He found them.
+> Twenty feet apart. (S1)
+> Namba's skin was the colour of porcelain. Weathers' face was caked in frost. (S1)
 > "She was very near death," Hutchison said. "I didn't know what to do." (S1)
-> He went back for help. Lhakpa Chhiri, one of Hall's Sherpas, advised that they were beyond saving. Hutchison and the others agreed (S1).
-> Everyone left in camp was exhausted, frostbitten and short of oxygen. Nobody had the strength to carry two people (S1).
-> They let them be.
-> Krakauer called it "a classic act of triage". When Hutchison told the others, "nobody doubted that it was the correct thing to do." (S1)
+> Weathers, he said, "was as close to death as a person can be and still be breathing." (S1)
+> Hutchison turned to the Sherpas for advice. (S1)
+> Lhakpa Chhiri, an Everest veteran, urged him to leave them where they lay. As Krakauer reported his reasoning: even if they could be dragged back to the tents, they would die before they could be carried down, and trying would put everyone else on the Col at risk. (S1)
+> Hutchison decided he was right. (S1)
+> But understanding that someone is dying is one thing.
+> Deciding that nothing more can be done is another.
+> Most of the climbers on the Col were going to struggle just to get themselves down. (S1)
+> No one had strength to spare.
+> They let Weathers and Namba be.
+> Jon Krakauer would later call it "a classic act of triage." And when Hutchison told the others, "nobody doubted that it was the correct thing to do." (S1)
+> Nobody doubted the decision.
+> But that didn't make it any less devastating.
 
 ### Lens break 2: hypothermia can look like death (≈1:00)
 > Mountain-rescue doctors have a scale for what severe cold does to the body. At one stage, a person is unconscious but alive. At the next, the medical term is "apparent death": no signs of life that anyone can find (R7).
@@ -210,13 +228,41 @@ No faces of real people. No bodies.
 
 ---
 
-## 7. Close: what would you have done? (≈1:00)
-<!-- CREATOR REWRITE -->
-> Three of Hall's clients obeyed the one o'clock rule. They never stood on the summit. They all came home (S1).
-> Rob Hall made the rule. Then, seventy minutes past it, he chose to wait for a client who had come back to finish what he started (S1).
-> If you'd been standing up there at two-ten, with Doug Hansen just in sight, would you have turned around?
-> Rob Hall wanted everyone to know the name of every Sherpa on his team (S61). So here they are…
-> [Name the Sherpas on screen as a slow roll: Ang Dorje, Lhakpa Chhiri, Kami, Ngawang Norbu, Tenzing, Arita, Chuldum, Ang Tshering; Lopsang Jangbu, Ngawang Topche, Tashi Tshering, Ngawang Dorje, Ngawang Sya Kya, Ngawang Tendi (S8).]
+## 7. Close: what would you have done? (≈1:30)
+<!-- CREATOR REWRITE (creator-rewritten) -->
+> Three of Rob Hall's clients turned around because of the one o'clock rule. (S1)
+> They never reached the summit.
+> They all made it home. (S1)
+> For a month, Hall had told his team the same thing: getting up is easy; the trick is getting back down alive. (S1)
+> But at 2:10 p.m., with Doug Hansen still climbing, Hall faced a choice no rule could make for him.
+> Turn around.
+> Or wait for the client he had talked into coming back. (S1)
+> He waited.
+> And neither man made it home. (S1)
+> So forget what you know about how this story ends.
+> Put yourself on that summit.
+> It's 2:10 p.m. The turnaround is long gone. Clouds are building in the valleys below. And Doug Hansen is still out there, just below you. (S1)
+> You can go down.
+> Or you can wait.
+> **What would you have done?**
+
+[Pause. Let the wind fill the silence.]
+
+> There's one last thing worth remembering.
+> Rob Hall wanted people to know the name of every Sherpa on his team. (S61)
+> Not just the guides who made the headlines. Not just the climbers whose stories became famous.
+> The people who made the climb possible.
+> So before we leave Everest, here are the Sherpas of both teams, Hall's and Scott Fischer's. (S8)
+
+[Names appear slowly, one at a time, against the mountain.]
+
+> Ang Dorje. Lhakpa Chhiri. Kami. Ngawang Norbu. Tenzing. Arita. Chuldum. Ang Tshering.
+> Lopsang Jangbu. Ngawang Topche. Tashi Tshering. Ngawang Dorje. Ngawang Sya Kya. Ngawang Tendi. (S8)
+> Fourteen names.
+> Not background characters. Not footnotes.
+> People who were there.
+> People who mattered.
+> And people who deserve to be remembered.
 
 ---
 
