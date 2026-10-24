@@ -1,0 +1,21 @@
+{
+  "title": "10 May 1996",
+  "subtitle": "Rob Hall reaches the summit",
+  "dayStart": "12:00",
+  "dayEnd": "15:00",
+  "turnaroundTime": "13:00",
+  "turnaroundLabel": "Turnaround",
+  "turnaroundHedge": "some recalled 2 pm",
+  "arrivals": [
+    {
+      "name": "Rob Hall",
+      "time": "14:10",
+      "offsetText": ""
+    }
+  ],
+  "clock": "12h",
+  "showGapSummary": false,
+  "lateCounter": true,
+  "holdSeconds": 1.5,
+  "sourceNote": "Source: Krakauer, Outside, Sept 1996"
+}

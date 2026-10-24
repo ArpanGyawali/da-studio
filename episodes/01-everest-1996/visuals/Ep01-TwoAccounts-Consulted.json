@@ -1,0 +1,19 @@
+{
+  "kicker": "Two accounts",
+  "question": "Did Krakauer ask Lopsang before writing about him?",
+  "left": {
+    "who": "Lopsang Jangbu Sherpa",
+    "where": "Letter, Aug 1996",
+    "text": "Krakauer wrote about him without once consulting him.",
+    "verbatim": false
+  },
+  "right": {
+    "who": "Jon Krakauer",
+    "where": "Reply, Aug 1996",
+    "text": "They had spoken three times.",
+    "verbatim": false
+  },
+  "footer": "",
+  "sourceNote": "Source: Lopsang Jangbu Sherpa, Boukreev, Krakauer, letters, MountainZone, Aug 1996",
+  "durationSeconds": 11
+}

@@ -1,0 +1,15 @@
+{
+  "kicker": "Adventure Consultants, 1996",
+  "prefix": "$",
+  "value": 65000,
+  "decimals": 0,
+  "suffix": "",
+  "qualifier": "",
+  "label": "per client",
+  "detail": "",
+  "detailIsQuote": false,
+  "visual": "none",
+  "color": "amber",
+  "sourceNote": "Source: Krakauer, Outside, Sept 1996",
+  "durationSeconds": 6
+}

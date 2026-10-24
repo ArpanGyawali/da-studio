@@ -1,0 +1,29 @@
+{
+  "kicker": "Swiss staging",
+  "title": "What severe cold does to the body",
+  "stages": [
+    {
+      "numeral": "I",
+      "description": "",
+      "highlight": false
+    },
+    {
+      "numeral": "II",
+      "description": "",
+      "highlight": false
+    },
+    {
+      "numeral": "III",
+      "description": "Severe: unconscious; vital signs present",
+      "highlight": true
+    },
+    {
+      "numeral": "IV",
+      "description": "Severe: apparent death; vital signs absent",
+      "highlight": true
+    }
+  ],
+  "disclaimer": "Educational illustration. Not medical advice.",
+  "sourceNote": "Source: Paal et al. (ICAR MEDCOM), Scand J Trauma Resusc Emerg Med 2016",
+  "durationSeconds": 12
+}

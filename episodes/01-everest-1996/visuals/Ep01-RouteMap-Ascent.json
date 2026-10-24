@@ -1,0 +1,61 @@
+{
+  "image": "episodes/01/everest-3d-map-clean.jpg",
+  "imageWidth": 5000,
+  "imageHeight": 3750,
+  "kicker": "The route",
+  "title": "South Col to the summit",
+  "waypoints": [
+    {
+      "name": "South Col",
+      "x": 2740,
+      "y": 1142,
+      "dx": 60,
+      "dy": 90,
+      "tag": "Hall's team left 11:35 pm, 9 May"
+    },
+    {
+      "name": "Balcony",
+      "x": 2555,
+      "y": 1072,
+      "dx": 130,
+      "dy": 20
+    },
+    {
+      "name": "South Summit",
+      "x": 2478,
+      "y": 1022,
+      "dx": 110,
+      "dy": -130
+    },
+    {
+      "name": "Hillary Step",
+      "x": 2438,
+      "y": 1015,
+      "dx": -20,
+      "dy": -170
+    },
+    {
+      "name": "Summit",
+      "x": 2402,
+      "y": 1008,
+      "dx": -120,
+      "dy": -40,
+      "tag": "Hall: 2:10 pm"
+    }
+  ],
+  "annotations": [],
+  "cameraFrom": {
+    "x": 2450,
+    "y": 1250,
+    "zoom": 0.5
+  },
+  "cameraTo": {
+    "x": 2575,
+    "y": 1075,
+    "zoom": 1.5
+  },
+  "drawStart": 3,
+  "drawEnd": 10,
+  "durationSeconds": 14,
+  "credit": "Map: Tom Patterson, shadedrelief.com (CC0, labels removed) · Route approximate"
+}

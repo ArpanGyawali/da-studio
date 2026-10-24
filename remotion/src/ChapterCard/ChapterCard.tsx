@@ -1,0 +1,130 @@
+import React from "react";
+import {
+  AbsoluteFill,
+  interpolate,
+  useCurrentFrame,
+  useVideoConfig,
+} from "remotion";
+import { z } from "zod";
+import { CardShell, Kicker } from "../brand/Atmosphere";
+import {
+  clamp,
+  COLORS,
+  DATA_FONT,
+  DISPLAY_FONT,
+  easeOut,
+} from "../brand/theme";
+
+export const chapterCardSchema = z.object({
+  // "chapter": numbered beat card. "lens": the research break. "title": episode title.
+  variant: z.enum(["chapter", "lens", "title"]),
+  kicker: z.string(),
+  title: z.string(),
+  subtitle: z.string(),
+  durationSeconds: z.number().min(2).max(15),
+});
+
+export type ChapterCardProps = z.infer<typeof chapterCardSchema>;
+
+export const ChapterCard: React.FC<ChapterCardProps> = (p) => (
+  <CardShell
+    ridge={p.variant !== "lens"}
+    snow
+    tint={p.variant === "lens" ? "#0D1A2A" : undefined}
+  >
+    <ChapterContent {...p} />
+  </CardShell>
+);
+
+const ChapterContent: React.FC<ChapterCardProps> = (p) => {
+  const frame = useCurrentFrame();
+  const { fps, durationInFrames } = useVideoConfig();
+  const line = interpolate(frame, [0.2 * fps, 1.3 * fps], [0, 1], {
+    ...clamp,
+    easing: easeOut,
+  });
+  // Slow push-in over the whole card.
+  const push = interpolate(frame, [0, durationInFrames], [1, 1.04]);
+  const words = p.title.split(" ");
+  const isTitle = p.variant === "title";
+  const titleSize = isTitle ? 150 : p.title.length > 16 ? 120 : 150;
+  return (
+    <AbsoluteFill
+      style={{ alignItems: "center", justifyContent: "center", scale: push }}
+    >
+      <div style={{ textAlign: "center", maxWidth: 1600 }}>
+        <Kicker
+          text={p.kicker}
+          style={{
+            fontSize: 30,
+            letterSpacing: 14,
+            opacity: interpolate(frame, [0, 0.6 * fps], [0, 1], clamp),
+          }}
+        />
+        <div
+          style={{
+            height: 4,
+            width: 520 * line,
+            margin: "26px auto 30px",
+            backgroundColor: COLORS.amber,
+            boxShadow: `0 0 18px ${COLORS.amber}88`,
+          }}
+        />
+        <div
+          style={{
+            fontFamily: DISPLAY_FONT,
+            fontVariantNumeric: "lining-nums",
+            fontWeight: 700,
+            fontSize: titleSize,
+            lineHeight: 1.02,
+            color: COLORS.ice,
+            letterSpacing: -1,
+          }}
+        >
+          {words.map((w, i) => {
+            const start = (0.5 + i * 0.12) * fps;
+            const o = interpolate(frame, [start, start + 0.7 * fps], [0, 1], {
+              ...clamp,
+              easing: easeOut,
+            });
+            return (
+              <span
+                key={`${w}-${i}`}
+                style={{
+                  display: "inline-block",
+                  opacity: o,
+                  translate: `0px ${interpolate(o, [0, 1], [40, 0])}px`,
+                  filter: `blur(${interpolate(o, [0, 1], [8, 0])}px)`,
+                  marginRight: i < words.length - 1 ? "0.25em" : 0,
+                }}
+              >
+                {w}
+              </span>
+            );
+          })}
+        </div>
+        {p.subtitle ? (
+          <div
+            style={{
+              marginTop: 30,
+              fontFamily: p.variant === "lens" ? DISPLAY_FONT : DATA_FONT,
+              fontStyle: p.variant === "lens" ? "italic" : "normal",
+              fontSize: p.variant === "lens" ? 46 : 40,
+              color: COLORS.iceDim,
+              letterSpacing: isTitle ? 10 : 0,
+              textTransform: isTitle ? "uppercase" : "none",
+              opacity: interpolate(
+                frame,
+                [1.3 * fps, 2.1 * fps],
+                [0, 1],
+                clamp,
+              ),
+            }}
+          >
+            {p.subtitle}
+          </div>
+        ) : null}
+      </div>
+    </AbsoluteFill>
+  );
+};

@@ -1,0 +1,10 @@
+{
+  "date": "11 MAY 1996",
+  "fromTime": "02:46",
+  "toTime": "04:43",
+  "tickStart": 1.5,
+  "tickEnd": 7,
+  "durationSeconds": 10,
+  "label": "South Summit",
+  "corner": "top-left"
+}

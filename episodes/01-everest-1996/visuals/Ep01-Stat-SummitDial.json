@@ -1,0 +1,24 @@
+{
+  "kicker": "Everest, 1921–2006",
+  "title": "When they reached the top",
+  "caption": "Median summit time, standard routes",
+  "bands": [
+    {
+      "label": "Climbers who survived",
+      "display": "9–10 am",
+      "fromHour": 9,
+      "toHour": 10,
+      "color": "cold"
+    },
+    {
+      "label": "Climbers who died after summiting",
+      "display": "1–2 pm",
+      "fromHour": 13,
+      "toHour": 14,
+      "color": "red"
+    }
+  ],
+  "footnote": "An association, not proof of cause.",
+  "sourceNote": "Source: Firth et al., BMJ 2008",
+  "durationSeconds": 10
+}

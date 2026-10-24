@@ -1,0 +1,95 @@
+{
+  "title": "10 May 1996: the summit clock",
+  "subtitle": "Times as each source reported them",
+  "dayStart": "11:00",
+  "dayEnd": "16:00",
+  "turnaroundTime": "13:00",
+  "turnaroundLabel": "Hall's turnaround",
+  "turnaroundHedge": "some recalled 2 pm",
+  "layout": "rows",
+  "arrivals": [
+    {
+      "name": "Turned back",
+      "time": "11:30",
+      "kind": "turnedBack",
+      "approx": true,
+      "timeText": "~11:30 am",
+      "note": "Hutchison, Taske, Kasischke",
+      "group": "Hall's team"
+    },
+    {
+      "name": "Jon Krakauer",
+      "time": "13:17",
+      "kind": "left",
+      "timeText": "left 1:17 pm",
+      "note": "journalist, Hall's client",
+      "group": "Hall's team"
+    },
+    {
+      "name": "Rob Hall",
+      "time": "14:10",
+      "timeLate": "14:15",
+      "note": "expedition leader",
+      "group": "Hall's team"
+    },
+    {
+      "name": "Doug Hansen",
+      "time": "15:00",
+      "openEnded": true,
+      "timeText": "after 3 pm",
+      "offsetText": "+2h or more",
+      "note": "Hall's client",
+      "group": "Hall's team"
+    },
+    {
+      "name": "Anatoli Boukreev",
+      "time": "13:07",
+      "neutral": true,
+      "offsetText": "",
+      "note": "Fischer's guide",
+      "group": "Other teams"
+    },
+    {
+      "name": "Neal Beidleman",
+      "time": "13:25",
+      "neutral": true,
+      "offsetText": "",
+      "note": "Fischer's guide",
+      "group": "Other teams"
+    },
+    {
+      "name": "Charlotte Fox",
+      "time": "14:15",
+      "neutral": true,
+      "offsetText": "",
+      "note": "Fischer's client; recalled a 2 pm turnaround",
+      "group": "Other teams"
+    },
+    {
+      "name": "Makalu Gau",
+      "time": "15:00",
+      "approx": true,
+      "neutral": true,
+      "offsetText": "",
+      "note": "Taiwanese team leader",
+      "group": "Other teams"
+    },
+    {
+      "name": "Scott Fischer",
+      "time": "15:15",
+      "timeLate": "15:30",
+      "approx": true,
+      "neutral": true,
+      "offsetText": "",
+      "note": "Mountain Madness leader",
+      "group": "Other teams"
+    }
+  ],
+  "clock": "12h",
+  "showGapSummary": false,
+  "summaryText": "Hall waited more than an hour",
+  "legend": [
+    "● summit   ◆ left the summit   ▼ turned back   ◌ approx."
+  ],
+  "sourceNote": "Sources: Krakauer, Outside, Sept 1996; Boukreev, letter, 31 Jul 1996; Fox, AAJ 1997; Himalayan Database"
+}

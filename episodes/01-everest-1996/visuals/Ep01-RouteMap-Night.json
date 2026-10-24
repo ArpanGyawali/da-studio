@@ -1,0 +1,78 @@
+{
+  "image": "episodes/01/everest-3d-map-clean.jpg",
+  "imageWidth": 5000,
+  "imageHeight": 3750,
+  "kicker": "10–11 May",
+  "title": "The longest half hour",
+  "waypoints": [
+    {
+      "name": "South Col",
+      "x": 2740,
+      "y": 1142,
+      "dx": 60,
+      "dy": 90
+    },
+    {
+      "name": "Balcony",
+      "x": 2555,
+      "y": 1072,
+      "dx": 130,
+      "dy": 40
+    },
+    {
+      "name": "South Summit",
+      "x": 2478,
+      "y": 1022,
+      "dx": 200,
+      "dy": -60,
+      "tag": "4:43 am, 11 May: Hall reaches it"
+    },
+    {
+      "name": "Hillary Step",
+      "x": 2438,
+      "y": 1015,
+      "dx": 30,
+      "dy": -215,
+      "tag": "4:15 or 4:31 pm: Hall calls for oxygen"
+    },
+    {
+      "name": "Summit",
+      "x": 2402,
+      "y": 1008,
+      "dx": -120,
+      "dy": -60
+    }
+  ],
+  "annotations": [
+    {
+      "text": "More than 12 hours. Descending climbers usually take half an hour.",
+      "kind": "range",
+      "at": {
+        "x": 2438,
+        "y": 1015
+      },
+      "to": {
+        "x": 2478,
+        "y": 1022
+      },
+      "dx": -150,
+      "dy": 220,
+      "color": "red",
+      "appearAt": 4
+    }
+  ],
+  "cameraFrom": {
+    "x": 2560,
+    "y": 1080,
+    "zoom": 1.2
+  },
+  "cameraTo": {
+    "x": 2520,
+    "y": 1060,
+    "zoom": 1.6
+  },
+  "drawStart": 0,
+  "drawEnd": 0,
+  "durationSeconds": 12,
+  "credit": "Map: Tom Patterson, shadedrelief.com (CC0, labels removed) · Route approximate · Sources: Krakauer 1996; FRONTLINE; Himalayan Database"
+}

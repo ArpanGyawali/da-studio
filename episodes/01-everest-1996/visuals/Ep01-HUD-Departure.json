@@ -1,0 +1,11 @@
+{
+  "date": "9 MAY 1996",
+  "nextDate": "10 MAY 1996",
+  "fromTime": "23:35",
+  "toTime": "00:00",
+  "tickStart": 1.5,
+  "tickEnd": 5,
+  "durationSeconds": 8,
+  "label": "South Col",
+  "corner": "top-left"
+}

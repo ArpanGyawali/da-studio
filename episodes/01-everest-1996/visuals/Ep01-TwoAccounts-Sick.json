@@ -1,0 +1,19 @@
+{
+  "kicker": "Two accounts",
+  "question": "Was Lopsang sick that day?",
+  "left": {
+    "who": "In his letter",
+    "where": "Lopsang Jangbu Sherpa, Aug 1996",
+    "text": "He denied being sick or weak that day.",
+    "verbatim": false
+  },
+  "right": {
+    "who": "On Krakauer's tape",
+    "where": "an earlier interview with Lopsang",
+    "text": "tired and sick",
+    "verbatim": true
+  },
+  "footer": "Both are Lopsang's own words. They don't agree.",
+  "sourceNote": "Source: Lopsang Jangbu Sherpa, Boukreev, Krakauer, letters, MountainZone, Aug 1996",
+  "durationSeconds": 12
+}

@@ -1,0 +1,15 @@
+{
+  "kicker": "The storm, 10 May",
+  "prefix": "",
+  "value": 70,
+  "decimals": 0,
+  "suffix": "mph",
+  "qualifier": "around",
+  "label": "winds on the mountain",
+  "detail": "A meteorological study later estimated winds of more than 30 metres a second that afternoon.",
+  "detailIsQuote": false,
+  "visual": "wind",
+  "color": "ice",
+  "sourceNote": "Sources: Krakauer, Outside, Sept 1996; Moore & Semple, Bull. Amer. Meteor. Soc. 2006",
+  "durationSeconds": 9
+}

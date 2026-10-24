@@ -1,0 +1,24 @@
+{
+  "title": "The rule, obeyed",
+  "subtitle": "Three of Hall's clients turned around",
+  "dayStart": "11:00",
+  "dayEnd": "16:00",
+  "turnaroundTime": "13:00",
+  "turnaroundLabel": "Hall's turnaround",
+  "turnaroundHedge": "some recalled 2 pm",
+  "arrivals": [
+    {
+      "name": "Turned back",
+      "time": "11:30",
+      "kind": "turnedBack",
+      "approx": true,
+      "timeText": "~11:30 am",
+      "note": "Hutchison, Taske, Kasischke"
+    }
+  ],
+  "clock": "12h",
+  "showGapSummary": false,
+  "summaryText": "They never reached the summit. They all made it home.",
+  "holdSeconds": 1,
+  "sourceNote": "Source: Krakauer, Outside, Sept 1996"
+}

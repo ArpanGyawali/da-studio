@@ -1,0 +1,25 @@
+{
+  "kicker": "MIT Lincoln Laboratory, 1999",
+  "title": "Flying into the storm",
+  "bars": [
+    {
+      "label": "Planes more than 15 minutes late",
+      "value": 51,
+      "display": "51%",
+      "note": "39 of 77 heavy-weather encounters",
+      "color": "red",
+      "openEnded": false
+    },
+    {
+      "label": "Planes on schedule",
+      "value": 15,
+      "display": "15%",
+      "note": "79 of 531",
+      "color": "cold",
+      "openEnded": false
+    }
+  ],
+  "footnote": "Share that flew into heavy weather when a storm was in the way, near the airport. A correlation: the authors could not say why.",
+  "sourceNote": "Source: Rhoda & Pawlak, MIT Lincoln Laboratory, Project Report NASA/A-2, 1999",
+  "durationSeconds": 11
+}

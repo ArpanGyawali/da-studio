@@ -1,0 +1,25 @@
+{
+  "kicker": "Everest, spring 1996",
+  "title": "The fee, and the pay",
+  "bars": [
+    {
+      "label": "Hall's fee, per client",
+      "value": 65000,
+      "display": "$65,000",
+      "note": "Krakauer, Outside, 1996",
+      "color": "amber",
+      "openEnded": false
+    },
+    {
+      "label": "Lopsang Jangbu Sherpa, for the expedition",
+      "value": 2000,
+      "display": "about $2,000",
+      "note": "his own account, Aug 1996",
+      "color": "cold",
+      "openEnded": false
+    }
+  ],
+  "footnote": "Different teams: Lopsang was Scott Fischer's sirdar. Bars drawn to scale.",
+  "sourceNote": "Sources: Krakauer, Outside, Sept 1996; Lopsang Jangbu Sherpa, letters, MountainZone, Aug 1996",
+  "durationSeconds": 9
+}

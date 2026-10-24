@@ -1,0 +1,65 @@
+{
+  "image": "episodes/01/everest-3d-map-clean.jpg",
+  "imageWidth": 5000,
+  "imageHeight": 3750,
+  "kicker": "Doug Hansen, 1995",
+  "title": "So close to the top",
+  "waypoints": [
+    {
+      "name": "South Col",
+      "x": 2740,
+      "y": 1142,
+      "dx": 60,
+      "dy": 90
+    },
+    {
+      "name": "Balcony",
+      "x": 2555,
+      "y": 1072,
+      "dx": 130,
+      "dy": 20
+    },
+    {
+      "name": "South Summit",
+      "x": 2478,
+      "y": 1022,
+      "dx": 130,
+      "dy": -130
+    },
+    {
+      "name": "Summit",
+      "x": 2402,
+      "y": 1008,
+      "dx": -120,
+      "dy": -60
+    }
+  ],
+  "annotations": [
+    {
+      "text": "1995: deep snow and the late hour turned him back 330 vertical feet below the summit",
+      "kind": "callout",
+      "at": {
+        "x": 2402,
+        "y": 1008
+      },
+      "dx": -60,
+      "dy": 230,
+      "color": "amber",
+      "appearAt": 3.5
+    }
+  ],
+  "cameraFrom": {
+    "x": 2560,
+    "y": 1090,
+    "zoom": 1.1
+  },
+  "cameraTo": {
+    "x": 2540,
+    "y": 1070,
+    "zoom": 1.5
+  },
+  "drawStart": 0.8,
+  "drawEnd": 3,
+  "durationSeconds": 10,
+  "credit": "Map: Tom Patterson, shadedrelief.com (CC0, labels removed) · Route approximate · Source: Krakauer, Outside, Sept 1996"
+}

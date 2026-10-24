@@ -1,0 +1,152 @@
+# Episode 01 visuals: Everest 1996
+
+Remotion graphics for `script.md`, built in `remotion/` (see `remotion/README.md` for the
+component catalogue). Every composition id below is registered in `remotion/src/Root.tsx`
+under the folders **Ep01-Everest1996**, **Brand** and **Thumbnails**.
+
+- **Props:** `visuals/<composition-id>.json` (generated from the defaults in `Root.tsx` with
+  `node scripts/render-episode.mjs props`; edit `Root.tsx`, then regenerate).
+- **Previews:** `visuals/previews/<composition-id>.jpg` (one representative frame each).
+- **Renders:** `renders/01-everest-1996/<composition-id>.mp4` (H.264, 1920×1080, 30 fps),
+  `.webm` for overlays (VP9 with alpha), `.png` for thumbnails. `renders/` is gitignored.
+
+Look: night navy, ice white and slate, Playfair Display titles, Inter data, amber (#F2A33A)
+for the turnaround line, red for "past the line", light grain, vignette and spindrift.
+Every data card carries a source line inside the TV-safe area.
+
+## Shot list rows → compositions
+
+| Row | Shot | Composition | Length | Notes |
+| --- | --- | --- | --- | --- |
+| 1, 4 | Flow clips (summit, watch) | `Ep01-HUD-ColdOpen` (overlay) | 8 s | Corner clock "10 MAY 1996 · 2:10 PM · +1h 10m past 1 pm" over the AI clip |
+| 2 | Clock "2:10 PM" + hedge | `Ep01-ClockCard-ColdOpen` | 7 s | Digits roll 1:00 → 2:10; "Turnaround: 1 pm (some recalled 2 pm)"; "Seventy minutes past the deadline." |
+| 3 | Timeline, line drops, marker at 2:10 | `Ep01-Timeline-ColdOpen` | 10.1 s | Red band grows from 1 pm to Hall's 2:10 marker, counter runs to "+70 min" |
+| 5 | Title card | `Ep01-Title` | 5.5 s | "Decision Altitude / Everest 1996 / The turnaround time" |
+| 8 | "39 climbers to the summit, 1990–95" | `Ep01-Stat-39Summits` | 7 s | Counter + 39 summit marks |
+| 9 | "$65,000 per client" | `Ep01-Stat-65000` | 6 s | Counter |
+| 10 | Hall's rule quote | `Ep01-Quote-Hall` | 13.1 s | Two pages, typewriter; "get back down alive" in amber |
+| 11 | Map, "330 ft short, 1995" | `Ep01-RouteMap-Hansen1995` | 10 s | CC0 relief map instead of the SRTM 3D terrain (see below) |
+| 12 | Hansen quote | `Ep01-Quote-Hansen` | 12.1 s | Two pages, kinetic words |
+| 14 | Pay bars | `Ep01-Stat-PayGap` | 9 s | $65,000 vs about $2,000, to scale; notes the two were different teams |
+| 15 | Lopsang card | `Ep01-Profile-Lopsang` | 8 s | Sirdar, Fischer's team; 23 (his own account); no bottled oxygen |
+| 18 | Flow clip, night headlamps | `Ep01-HUD-Departure` (overlay) | 8 s | Clock runs 11:35 pm, 9 May → midnight, date flips to 10 May |
+| 19 | Route animation | `Ep01-RouteMap-Ascent` | 14 s | Ken Burns push-in, route draws Col → Balcony → South Summit → Hillary Step → Summit; tags "Hall's team left 11:35 pm, 9 May" and "Hall: 2:10 pm" |
+| 20 | "33 climbers set out" | `Ep01-Stat-33Climbers` | 7 s | Counter + 33 headlamps on a ridge line |
+| 22 | Ang Dorje vs Lopsang | `Ep01-TwoAccounts-Ropes` | 14 s | Lopsang's side is a paraphrase (marked) |
+| 23 | Short-roping / bonus | `Ep01-TwoAccounts-Bonus` | 16 s | Then `Ep01-TwoAccounts-Sick` (12 s) for the letter vs "tired and sick" tape |
+| 26 | Hutchison quote | `Ep01-Quote-Hutchison` | 12.9 s | "1 P.M. turn-around time" in amber |
+| 27 | Three clients turn back | `Ep01-Timeline-TurnedBack` | 9.6 s | One ▼ marker at ~11:30 am; "They never reached the summit. They all made it home." |
+| 28–31 | Flow/archive under the summit beat | `Ep01-HUD-SummitWait` (overlay) | 10 s | Clock runs 2:10 → stops on "AFTER 3 PM", "more than 2h past 1 pm" |
+| 29, 31, 68 | Summit arrivals | `Ep01-Timeline-Full` | 19.8 s | Rows layout, all sourced times; ends on "Hall waited more than an hour" |
+| 30 | "just in sight" | `Ep01-Radio-JustInSight` | 7 s | 2:30 pm |
+| 32, 50 | Before mid-rolls | `Brand-LowerThird-OpenLoop` (overlay) | 6 s | "Coming up: The man they left for dead". Use once, before one break |
+| 33 | "PLAN CONTINUATION" | `Ep01-Lens-PlanContinuation` | 5 s | |
+| 34 | NTSB card | `Ep01-Stat-NTSB37` | 11 s | 37 + the report's sentence |
+| 36 | 51% vs 15% | `Ep01-Stat-MITStorms` | 11 s | 39/77 vs 79/531; correlation caveat on screen |
+| 37 | Survivor vs death summit times | `Ep01-Stat-SummitDial` | 10 s | 24-hour dial: 9–10 am vs 1–2 pm |
+| 40 | Oxygen call | `Ep01-Radio-Oxygen` | 8 s | "4:15 or 4:31 pm", reported words, not a quote; pair with `Ep01-HUD-OxygenCall` (8 s) |
+| 42 | Cotter's calls | `Ep01-Radio-KeepMoving` | 7 s | 2:46 am, "might have been Hall" |
+| 44 | Wind card | `Ep01-Stat-Wind` | 9 s | "around 70 mph" + "more than 30 metres a second" |
+| 46 | Lopsang on Fischer | `Ep01-Quote-LopsangFischer` | 25.4 s | Three pages, one per narration line |
+| 47 | Gau | `Ep01-Quote-Gau` | 5.6 s | "Scott, move, move!" |
+| 48 | 12+ hours vs 30 minutes | `Ep01-Stat-12Hours` | 9 s | 12+ bar fades out (lower bound) ; or `Ep01-RouteMap-Night` (12 s) |
+| 49 | "Doug's not here" | `Ep01-Radio-DougNotHere` | 8 s | Pair with `Ep01-HUD-Night` (10 s: 2:46 → 4:43 am, 11 May) |
+| 53 | Hypothermia stages | `Ep01-Lens-Hypothermia` (5 s) then `Ep01-Hypothermia-Stages` (12 s) | | III and IV highlighted with the review's wording |
+| 54 | Heartbeat | `Ep01-Hypothermia-Heart` | 12 s | Beats space out; "~50% lower pulse rate at 28 °C body temperature" |
+| 55 | 183 cases | `Ep01-Stat-183Cases` | 9 s | 95 of 183 lit, scattered; 51.9% |
+| 56 | "warm and dead" | `Ep01-Quote-WarmAndDead` | 6.9 s | |
+| 57 | Weathers stood up | `Ep01-Statement-WeathersStood` | 8.6 s | |
+| 58 | Rescue stops 100–200 m short | `Ep01-RouteMap-Rescue` | 11 s | Then `Ep01-Radio-Thermos` (9 s) |
+| 59 | Hall–Arnold call | `Ep01-Radio-JanArnold` | 14 s | Warm, no static, no waveform noise; `Ep01-HUD-LastCall` (8 s, 6:20 pm) if needed |
+| 61 | Eight names | `Ep01-Names-EightDied` | 32 s | 3.5 s per name, white on black |
+| 63 | Helicopter | `Ep01-Quote-MadanKC` | 10.3 s | Quote card only; the helicopter-path map was not built |
+| 66 | Lopsang's death | `Ep01-Statement-Lopsang` | 10.5 s | "21 September 1996. An avalanche on the Lhotse Face. His body was not found." |
+| 69 | Close question | `Ep01-Statement-WhatWouldYouDo` | 7.1 s | |
+| 70 | Sherpa roll + credits | `Ep01-SherpaRoll-Credits` | 65.5 s | 14 names one at a time, "Fourteen names.", then a slow credits roll |
+| — | Chapter cards | `Ep01-Chapter-1-TheRule` … `Ep01-Chapter-6-Aftermath` | 4.5 s each | Drop at the beat starts listed below |
+| — | End screen | `Brand-EndScreen` | 20 s | Clear slots for two videos and the subscribe button; "Next episode: Lukla — the runway with no second try" |
+| — | Thumbnails | `Thumb-01-1PMRule`, `Thumb-02-TooLate`, `Thumb-03-2Hours` | still | 1280×720 bases for the three concepts in `script.md` |
+
+### Rows not built (and why)
+- **21** rope-fixing diagram, **41** South Summit oxygen-cache diagram, **45** South Col
+  top-down, **63** helicopter-path map: not built in this pass. Rows 41 and 45 can reuse
+  `RouteMap` with a different image and `annotations`. Row 63 needs a wider map (Kathmandu)
+  and the altitude hedge "about 6,000 m (reports vary)".
+- **25** "clock running +1 hour while the queue waits": the sources give no clock times for
+  the queue, only "nearly an hour", so a ticking clock would invent times. Use footage, or
+  `Ep01-HUD-…` style overlay with a label only if a sourced time is found.
+- **11** asked for SRTM 3D terrain; the CC0 shaded-relief map is used instead (no DEM
+  pipeline in the repo yet).
+
+## Overlays (alpha)
+`Ep01-HUD-*`, `Brand-StoryClockHUD` and `Brand-LowerThird-OpenLoop` render as VP9 WebM with
+an alpha channel (small files; the project disk is nearly full). If the editor does not read
+WebM alpha, re-render one as ProRes 4444: `OVERLAY_FORMAT=prores FORCE=1 node
+scripts/render-episode.mjs clips Ep01-HUD-Night` (about 40 MB a second of overlay). Drop them
+on a track above the footage. The HUD sits in the
+top-left TV-safe corner. Its intermediate minutes while ticking are a transition device, not
+story times: only the start and end values are sourced.
+
+## Suggested YouTube chapters (approximate)
+Estimated from the script at 150 words a minute, plus the title card (5.5 s), chapter cards
+(4.5 s) and lens cards (5 s). Re-time from the final edit before publishing; YouTube needs
+the first chapter at 0:00 and each chapter to be at least 10 s.
+
+```
+0:00 2:10 pm on the summit
+0:49 The rule
+3:06 The climb
+5:35 2:10 PM: Hall waits
+6:35 Why good people keep going
+8:06 The storm
+11:09 First light
+12:40 When cold looks like death
+13:52 Aftermath
+16:21 What would you have done?
+17:47 Fourteen names
+```
+
+Chapter cards go at 0:49, 3:06, 5:35, 8:06, 11:09 and 13:52 (lens cards at 6:35 and 12:40).
+
+## Sources behind the on-screen numbers
+| On screen | Source (sources.md) |
+| --- | --- |
+| Turnaround 1 pm (some recalled 2 pm) | S1, S7, S16 |
+| Boukreev 1:07 pm | S3 (his letter: "at the top of Everest from 1:07 p.m.") |
+| Krakauer left 1:17 pm | S1 |
+| Beidleman 1:25 pm | S1 |
+| Hall 2:10 or 2:15 pm | S1 / S11 |
+| Fox 2:15 pm, recalled a 2 pm turnaround | S16 |
+| Gau ~3 pm | S13 (HDB: "on top 3:00 pm") |
+| Hansen after 3 pm | S1 |
+| Fischer ~3:15 or 3:30 pm | S12 / S1 |
+| Three clients turned back ~11:30 am | S1 |
+| 2:30 pm "just in sight" | S6 |
+| 4:15 or 4:31 pm oxygen call | S6, S11 / S1 |
+| 2:46 am "Keep moving! Keep going!" | S1 |
+| 4:43 am South Summit; "Doug's not here" | S1, S7 |
+| 12+ hours vs half an hour | S1 |
+| 6:20 pm Jan Arnold call, words | S1 |
+| 39 climbers 1990–95; $65,000; 33 set out; 11:35 pm departure | S1 |
+| about $2,000 | S40 |
+| ~70 mph; >30 m/s | S1; S70 |
+| 37 crashes, NTSB sentence | R3 |
+| 51% (39/77) vs 15% (79/531) | R2 |
+| 9–10 am vs 1–2 pm, 1921–2006 | R1 |
+| Swiss stages III/IV wording; ~50% at 28 °C; "warm and dead" | R7 |
+| Check for up to a full minute | R9 |
+| 183 cases, 95, 51.9% | R8 |
+| Eight names | S10, S15 |
+| Fourteen Sherpa names | S8 (exactly as script.md) |
+| Map | Tom Patterson, shadedrelief.com, CC0 (printed labels removed with `remotion/scripts/clean-map.py`) |
+| Thumbnail photo | Goutam1962, CC BY-SA 4.0 (`Mount_Everest_a_close_view_with_south_summit_and_yellow_band.jpg`) |
+
+## Re-render
+```
+cd remotion
+export PATH=/data/gpfs/projects/punim0406/anaconda3/envs/node22/bin:$PATH
+node scripts/render-episode.mjs previews          # all previews (about 1 s each)
+CONCURRENCY=4 node scripts/render-episode.mjs clips Ep01-Radio   # one family
+sbatch scripts/render-episode.slurm                                 # everything, 16-CPU Slurm job
+node scripts/render-episode.mjs props             # refresh the JSON props files
+```

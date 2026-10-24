@@ -1,0 +1,19 @@
+{
+  "kicker": "Two accounts",
+  "question": "Who was meant to fix the ropes?",
+  "left": {
+    "who": "Ang Dorje Sherpa",
+    "where": "Hall's sirdar, interviewed by PBS FRONTLINE",
+    "text": "We're going to fix line tomorrow morning… But next morning, he didn't come early.",
+    "verbatim": true
+  },
+  "right": {
+    "who": "Lopsang Jangbu Sherpa",
+    "where": "Fischer's sirdar, letter, Aug 1996",
+    "text": "Hall's team left ahead of his, so the fixing was theirs.",
+    "verbatim": false
+  },
+  "footer": "Either way, the ropes weren't ready. Climbers stacked up for nearly an hour.",
+  "sourceNote": "Sources: PBS FRONTLINE, 2008; Lopsang Jangbu Sherpa, letter to Outside, 11 Aug 1996; Krakauer, Outside, Sept 1996",
+  "durationSeconds": 14
+}

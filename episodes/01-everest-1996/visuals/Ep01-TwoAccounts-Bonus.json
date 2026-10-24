@@ -1,0 +1,19 @@
+{
+  "kicker": "Two accounts",
+  "question": "Why was Lopsang short-roping Sandy Hill Pittman?",
+  "left": {
+    "who": "Two of Fischer's clients",
+    "where": "claims reported by Jon Krakauer, 1996",
+    "text": "Pittman had promised Lopsang a cash bonus.",
+    "verbatim": false
+  },
+  "right": {
+    "who": "Lopsang Jangbu Sherpa",
+    "where": "Letter, Aug 1996",
+    "text": "Scott Fischer did not order me, nor did Sandy Pittman offer a 'hefty' cash bonus… I made the decision to short-rope any team member who was having trouble.",
+    "verbatim": true
+  },
+  "footer": "Pittman denied it. Krakauer later accepted Lopsang's point in writing.",
+  "sourceNote": "Sources: Krakauer, Outside, Sept 1996; Lopsang Jangbu Sherpa, Boukreev, Krakauer, letters, MountainZone, Aug 1996",
+  "durationSeconds": 16
+}

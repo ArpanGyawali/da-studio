@@ -1,0 +1,13 @@
+{
+  "kicker": "The lens",
+  "title": "As the body cools, the heart slows",
+  "figure": "~50%",
+  "figureLabel": "lower pulse rate at 28 °C body temperature",
+  "notes": [
+    "Breathing can become so faint it's missed.",
+    "Rescuers today check for signs of life for up to a full minute."
+  ],
+  "disclaimer": "Illustrative trace. Educational, not medical advice.",
+  "sourceNote": "Sources: Paal et al., 2016; Gray et al., 2024 (Scand J Trauma Resusc Emerg Med)",
+  "durationSeconds": 12
+}

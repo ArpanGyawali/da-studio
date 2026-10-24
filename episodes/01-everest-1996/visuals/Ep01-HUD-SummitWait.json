@@ -1,0 +1,13 @@
+{
+  "date": "10 MAY 1996",
+  "fromTime": "14:10",
+  "toTime": "15:00",
+  "tickStart": 1,
+  "tickEnd": 7,
+  "durationSeconds": 10,
+  "label": "Summit",
+  "endText": "AFTER 3 PM",
+  "turnaroundTime": "13:00",
+  "turnaroundLabel": "1 pm",
+  "corner": "top-left"
+}

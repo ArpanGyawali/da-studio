@@ -1,0 +1,15 @@
+{
+  "kicker": "US airline accidents, 1978–1990",
+  "prefix": "",
+  "value": 37,
+  "decimals": 0,
+  "suffix": "",
+  "qualifier": "",
+  "label": "major crashes reviewed by the NTSB",
+  "detail": "the most common tactical decision error was the failure of a captain/flying pilot to take action when the situation demanded change",
+  "detailIsQuote": true,
+  "visual": "none",
+  "color": "amber",
+  "sourceNote": "Source: NTSB Safety Study NTSB/SS-94/01, 1994",
+  "durationSeconds": 11
+}

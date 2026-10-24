@@ -9,3 +9,7 @@ node_modules/
 __pycache__/
 .venv/
 .DS_Store
+
+# AI voice tests (audio is never committed)
+episodes/*/voice_test/**/*.wav
+episodes/*/voice_test/**/*.mp3

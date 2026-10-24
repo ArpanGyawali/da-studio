@@ -1,0 +1,11 @@
+{
+  "date": "10 MAY 1996",
+  "fromTime": "16:00",
+  "toTime": "16:15",
+  "tickStart": 1,
+  "tickEnd": 3.5,
+  "durationSeconds": 8,
+  "label": "Above the Hillary Step",
+  "endText": "4:15 OR 4:31 PM",
+  "corner": "top-left"
+}

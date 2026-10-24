@@ -1,0 +1,25 @@
+{
+  "kicker": "Hillary Step to South Summit",
+  "title": "The same stretch of ridge",
+  "bars": [
+    {
+      "label": "Descending climbers, usually",
+      "value": 0.5,
+      "display": "half an hour",
+      "note": "",
+      "color": "cold",
+      "openEnded": false
+    },
+    {
+      "label": "Rob Hall, night of 10–11 May",
+      "value": 12,
+      "display": "more than 12 hours",
+      "note": "",
+      "color": "red",
+      "openEnded": true
+    }
+  ],
+  "footnote": "",
+  "sourceNote": "Source: Krakauer, Outside, Sept 1996",
+  "durationSeconds": 9
+}
