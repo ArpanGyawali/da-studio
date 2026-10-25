@@ -13,7 +13,7 @@ below is a measurement (see "Quality checks").
 | Path | What it is |
 | --- | --- |
 | `make_sfx.py` | Seeded generator for the procedural library in `sfx/gen/`. Reproducible: the same seeds give the same files |
-| `sfx/gen/*.flac` + `manifest.csv` | Channel-owned SFX library: 56 files, about 105 MB, 48 kHz stereo 16-bit FLAC. Each file's length, loudness, seed and description is in `manifest.csv` |
+| `sfx/gen/*.flac` + `manifest.csv` | Channel-owned SFX library: 75 files, about 110 MB (v3 added PTT clicks, carrier chirps, a satellite-patch beep and line hiss, a paper map, and prayer-flag flutter), 48 kHz stereo 16-bit FLAC. Each file's length, loudness, seed and description is in `manifest.csv` |
 | `sfx/rec/*.mp3` + `licences.csv` | 16 real recordings, all **CC0** (Freesound HQ previews, 13.7 MB). Every licence was checked on the sound's own page. Credits are in `../sources.md` under "Sound effects (licence + credit)" |
 | `manual_downloads.md` | Full-quality CC0 originals to fetch after a free Freesound login (optional), plus the crampon gap |
 | `timings.py` | Reads the narration timings (v2 `full_v2/timings_v2.csv` if it exists, else v1) into one absolute timeline |
@@ -23,7 +23,8 @@ below is a measurement (see "Quality checks").
 | `mix.slurm` | Runs `mix.py` on a compute node (the full mix needs about 3.5 GB RAM): `sbatch mix.slurm` |
 | `mix/ep01_mix_<v>.wav` / `.mp3` | Full mix with narration: 48 kHz 16-bit, −14 LUFS, ≤ −1 dBTP. The MP3 is 256 kbps, for listening |
 | `mix/ep01_preview90_<v>.mp3` | 90-second check: the cold open, then the storm turn |
-| `mix/stems/ep01_{dialog,ambience,drones,sfx,music_placeholder}_<v>.flac` | Stems at mix level (master gain applied, limiter not applied) |
+| `mix/stems/ep01_{dialog,ambience,drones,sfx,foley,music_placeholder}_<v>.flac` | Stems at mix level (master gain applied, limiter not applied). The foley stem is new in v3 |
+| `mix/cue_sheet_v2.csv` | The v2 cue sheet, kept for A/B. `cue_sheet.csv` is now v3 |
 | `mix/markers_<v>.csv` | Music slots, impacts and signature moments with 30 fps timecodes, for markers in the editor |
 | `mix/measure_<v>.json` | The measurement report |
 
@@ -184,3 +185,106 @@ app in uncompressed or WAV mode, with a furry windshield or a sock over the mic:
 
 Drop the files in `sfx/rec/` named `<category>_<what>_own.wav`, and point the cue in `cues.py` at
 them, for example `rec("breath_mask_own")`. Then re-run.
+
+## CHANGES v2 → v3 (25 Oct, creator feedback: "the recorded sounds fade into the background")
+
+v2 files are untouched for A/B: `mix/ep01_mix_v2.*`, `stems/*_v2.flac`, `mix/cue_sheet_v2.csv`.
+v3 is `mix/ep01_mix_v3.wav` / `.mp3`, `ep01_preview90_v3.mp3` and `stems/*_v3.flac`, which add `ep01_foley_v3.flac`.
+The preview is 84 s, focused on foley: the queue, then the oxygen cache, then the South Col night, then the helicopter.
+Re-run with `sbatch mix.slurm --tag v3 --preview foley`.
+
+**What stayed the same:** every wind, drone, tick, impact, riser and silence cue and its gain. Mix −14.03 LUFS / −1.26 dBTP
+(ffmpeg cross-check −14.0 / −1.2). Beds under speech at most −21.6 LUFS-S (pass). The silence windows are unchanged: Weathers at most −35.4 LUFS-M,
+Jan Arnold at most −34.0 (the patch beep is the maximum; the hiss median is −41.5).
+
+### New foley layer and its own stem (`layer=foley`, `fx` column)
+All recordings and close-up sounds moved out of the `sfx` layer (v2 cues S01–S10 were removed) into 35 foley cues, FL01–FL35.
+
+**Per-file chain** (`mix.py` `foley_chain`, by fx class):
+
+| Step | What it does |
+| --- | --- |
+| High-pass | breath 110 Hz, steps 70, metal 280, fabric 90, ice 60, heli 30, paper 200 |
+| Presence EQ | steps +4 dB at 3.5 kHz and +2 dB at 180 Hz; breath +3 dB at 1.4 kHz and −2 dB at 220 Hz; metal +4 dB at 5 kHz; fabric +3 dB at 2.5 kHz; ice +3 dB at 3 kHz; heli +3 dB at 80 Hz and +2 dB at 1.8 kHz |
+| Expander | Up to −12 dB below the file's level; cleans the hiss of the quiet previews |
+| Transient snap | Up to ×2.2 on attacks (steps 0.8, metal and ice 0.6, fabric 0.5) |
+| Compression | 2–3:1 |
+| Normalise | **Active-loudness normalise to −18 LUFS-M** (90th percentile). v2 normalised integrated loudness to −23 LUFS, which buried sparse sounds and the three quiet previews |
+
+**Per-cue rendering:**
+- Close-mic image: side reduced to 50 %, then the cue is panned to match the on-screen action.
+- Varispeed start/end rates, so no loop repeats exactly.
+- The steps class adds a **synthesised low crunch under every detected footfall**, for weight.
+
+**Ducking under speech:**
+- Foley ducks only −3 to −5 dB; one-shot hits and accents don't duck at all. In v2 the recordings ducked −6 to −12 dB, like beds.
+- **Voice guard:** wherever words are spoken, foley is held at least 9 dB under the voice (momentary loudness). Each cut is instant and recovers over about 600 ms, so foley rises in the gaps between lines.
+- **Foley bus limiter:** −8 dBFS before the master, so the snap doesn't eat the master's headroom.
+
+**Unmasking the beds (carve):** while a foley cue sounds, ambience and drones dip up to 6 dB in that cue's band and 2.5 dB broadband, following the cue's envelope. The bands are:
+
+| Class | Band |
+| --- | --- |
+| Steps | 2–6 kHz |
+| Breath | 0.3–3 kHz |
+| Metal | 3–8 kHz |
+| Fabric | 1.5–5 kHz |
+| Ice | 1.5–6 kHz |
+| Heli | 40–120 Hz + 1–3 kHz |
+| Paper | 2–7 kHz |
+
+**Level change for the same moments.** Each cue was rendered alone, before the master gain and the guard. The figures are median / peak momentary loudness:
+
+| Moment | v2 cue | v3 cue | Change |
+| --- | --- | --- | --- |
+| Mask breathing, departure | S02 | FL06 | +2–5 dB, after the gain was raised back to −11 |
+| Boots leaving camp | S03 | FL07 | +12.9 / +6.0 |
+| Gear clink, queue | S04 | FL09 | +13.3 / +11.5 |
+| Tent fabric, storm | S06 | FL21 | +10.2 / +9.4 |
+| Ice cracks | S07 | FL25 | +26.6 / +28.8 |
+| Tent at dawn | S08 | FL26 | +3.4, then +3 dB more on the gain |
+| Boots, rescue climb | S09 | FL29 | +9.7 / +6.4 |
+| Helicopter | S10 | FL32 | +8.8 / +4.5 |
+
+### Foley cues, anchored to the shots
+
+| Cue | Moment / shot | Source → treatment | Gain / duck |
+| --- | --- | --- | --- |
+| FL01 | Paper map (row 9a) on "Pick a turnaround time" | new generated `paper_map_01` | −9 / −3 |
+| FL02 | Karabiner screws shut in the gap after "Stick to it." (the rule locks) | karabiner_screw, metal, pan +0.25 | −8 / 0 |
+| FL03 | Moraine trail drone shot (row 13), "A few minutes' walk…" | hardsnow_crunch, steps + thump, pan −0.3 | −13 / −4 |
+| FL04, FL05 | Carabiner clip + valve click on "clipped on their oxygen" | carabiner_harness / oxygen_click | −9 / −2, −9 / 0 |
+| FL06, FL07 | Mask breathing and boots as the 33 set out (row 18) | gp5 breath, rate 0.95→1.0; mountainboots, pan +0.3 | −11 / −4, −12 / −4 |
+| FL08–FL11 | Queue (row 24): shuffling boots (rate 0.9), rope clinks, gasps (rate 1.0→1.08), karabiner in the pause after "an hour is everything" | icysnow / climbing_clink / gasmask gasps / screw | −10, −12, −12 / −3 to −4; −8 / 0 |
+| FL12–FL14 | Summit ridge 2:10: breathing **speeds up** (rate 0.95→1.25, +5 dB ramp) with a rawer second layer (1.0→1.15, +3 dB), **cut dead on "So he waited"**; an ice-crack accent in the gap before "Either way, at two-ten" | gp5, heavy_cold, ice_crack_foley | −15, −16 / −4; −11 / 0 |
+| FL15 | "A brain short of oxygen" (row 38 gauge) | regulator loop | −11 / −4 |
+| FL16–FL19 | Oxygen cache: regulator hiss under the diagram (rate 1.0→1.1), valve click in the 1 s pause before "They weren't.", **a gasp in the clear after it**, then a closing click | regulator loop, oxygen_click_02/03, gasmask gasp | −16 / −4; −7, −6, −9 / 0 |
+| FL20 | Slow ice crack in the pause before "Then the storm arrived in full" | ice_slowcrack | −8 / 0 |
+| FL21, FL22 | South Col night schematic (row 45): **tent fabric hammering** (pan −0.25), with hard synthesised snaps opposite (pan +0.45) | tent_fabric_heavywind, tent_flap_01 | −13, −15 / −4 |
+| FL23, FL24 | Staggering boots into camp (rate 0.82); Boukreev's hard breathing, no oxygen | hardsnow_crunch, heavy_cold | −8, −11 / −4 |
+| FL25 | Ice cracks after "left out on the ice" | ice_cracking | −9 / 0 |
+| FL26–FL28 | Dawn (row 52): torn tent fabric; boots going out onto the Col; small ice crack before "He found them." | tent_wind_inside, mountainboots, ice_crack_foley | −7, −9 / −4; −11 / 0 |
+| FL29–FL31 | Rescue climb toward Hall: boots and breath until "The wind stopped them"; bottle/thermos clink in the gap | icysnow, gasmask, carabiner_harness | −13, −14 / −4; −9 / 0 |
+| FL32 | Helicopter (rows 63–64): **distant → close pass on "no place for us to land" → away**, rate 1.05 | heli_flyby_close, heli EQ | −12 / −5 (v2: −6 / −12, un-treated) |
+| FL33 | Prayer flags slow-motion (row 67): gentle flutter in the 3 s pause and after | new generated `flag_flutter_01` | −8 / −5 |
+| FL34, FL35 | Porters on the moraine path (row 67a), two walkers, panned apart | hardsnow_crunch, mountainboots | −12, −13 / −4 |
+
+### Radio and satellite patch (historically plausible: 1996 VHF handhelds + a base-camp satellite patch; no beeps on the VHF, no voices)
+- **Every radio call** now has these parts, with variants rotating per call:
+  - A push-to-talk key-up click plus a short carrier rush (`radio_ptt_key_01-06`, −13 to −15 dB). It **finishes 0.12 s before the line**, so it never sits on a word's onset.
+  - The static bed (offset varied per call).
+  - An unkey click plus a short squelch tail (`radio_ptt_unkey_01-06`, −14 dB). Every other call also gets the longer v2 squelch (−18 dB).
+  - A brief carrier chirp (`radio_carrier_chirp_01-03`, −21 dB) on three calls: 2:30 pm, 4:43 am and the thermos call.
+  - The v2 squelch-open bursts that overlapped the first word were removed.
+- **Jan Arnold call:** the v2 radio static bed (RC10, −21 dB) is replaced by a **satellite-line hiss** (`satphone_line_hiss_01`: 300–3,400 Hz, hollow 31 ms echo, faint warble and dropouts) at −22 dB. A **soft two-tone patch beep** (`satphone_patch_beep_01`, −32 dB) sits in the gap *before* "Hi, my sweetheart". Still no wind, drones or music.
+- The same patch signature is wired to a line starting "At five A.M." (RC12/RC13). That line is not in the v2 script, so these cues are skipped.
+
+### Measured (v3, `mix/measure_v3.json` → `foley`)
+
+| Check | Result |
+| --- | --- |
+| Foley stem | −31.6 LUFS integrated, −3.2 dBTP; momentary up to −16.6 LUFS-M; median −32.2 LUFS-M in speech gaps |
+| Foley vs beds while foley plays | Median +0.8 dB, p90 +9.8 dB. Beds are also carved by up to 6 dB in the foley band, which a broadband number does not show |
+| Foley vs dialog while words are spoken | Median −20.1 dB, p95 −11.4 dB, **max −9.0 dB**. 0 of 1,264 windows above −8 dB (rule: at least 8 dB under) |
+| Voice guard | Cuts 4.6–14.1 dB on 23 occasions, mostly the breathing and storm fabric under dense lines |
+| Foley bus limiter | At most 3.7 dB of gain reduction |

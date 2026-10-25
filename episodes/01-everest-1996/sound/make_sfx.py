@@ -739,8 +739,142 @@ def fam_tent():
         write(f"tent_flap_{v:02d}", x, "tent", "synthesised tent fabric flapping in gusty wind (flaps + taut snaps), 30 s loop", seed, loop=True)
 
 
+def fam_foleygen():
+    """Paper map (finger tracing, a few page handlings) and gentle prayer-flag flutter."""
+    seed = 700
+    rng = np.random.default_rng(seed)
+    L = 8.0
+    n = secs(L)
+    t = np.arange(n) / SR
+    env = np.zeros(n)
+    tt = 0.3
+    while tt < L - 0.8:  # finger strokes: 0.3-1.1 s slides with soft attack
+        d = rng.uniform(0.3, 1.1)
+        i0, i1 = secs(tt), secs(tt + d)
+        env[i0:i1] += np.sin(np.linspace(0, np.pi, i1 - i0)) ** 1.5 * rng.uniform(0.4, 1.0)
+        tt += d + rng.uniform(0.15, 0.7)
+    slide = sos_filter(rng.standard_normal(n), "bandpass", [900, 7000], 2) * env
+    slide *= 1 + 0.4 * sos_filter(rng.standard_normal(n), "lowpass", 40, 2) * 8
+    crk = np.zeros(n)
+    k = rng.poisson(14 * L)
+    crk[rng.integers(0, n, k)] = rng.exponential(1.0, k) * rng.choice([-1, 1], k)
+    crk = sos_filter(crk, "bandpass", [1500, 9000], 2) * (0.3 + env)
+    # two page handlings (low 'whump' + crinkle burst)
+    for at in (rng.uniform(0.5, 2.0), rng.uniform(5.0, 6.5)):
+        m = secs(0.5)
+        tm = np.arange(m) / SR
+        burst = sos_filter(rng.standard_normal(m), "bandpass", [300, 5000], 2) * np.exp(-tm / 0.12) * 1.6
+        place(slide, burst, at)
+    x = slide + 0.5 * crk
+    st = np.stack([x, 0.85 * x + 0.15 * np.roll(x, 31)], 1)
+    write("paper_map_01", fade(st, 0.05, 0.3), "foley", "paper map: finger slides, crinkles, two page handlings, 8 s", seed, mode="oneshot")
+    seed = 710
+    rng = np.random.default_rng(seed)
+    L = 30.0
+    n = secs(L + 3)
+    I = ctrl(n, 0.4, rng, 0.3, 1.0)
+    chans = []
+    for c in range(2):
+        rate = 7 + 6 * I
+        ph = np.cumsum(rate) / SR * 2 * np.pi + rng.uniform(0, 6)
+        am = (0.5 + 0.5 * np.sin(ph)) ** 3 * I
+        nz = sos_filter(rng.standard_normal(n), "bandpass", [350, 4500], 2)
+        x = nz * am
+        snaps = np.zeros(n)
+        k = rng.poisson(0.6 * (L + 3))
+        snaps[rng.integers(0, n, k)] = rng.uniform(0.5, 1.2, k)
+        x += sos_filter(snaps, "bandpass", [800, 6000], 2) * 2.0
+        chans.append(x)
+    x = np.stack(chans, 1)
+    x[:, 1] = 0.7 * x[:, 1] + 0.3 * x[:, 0]
+    x = loop_xfade(x, secs(L), secs(3))
+    write("flag_flutter_01", x, "foley", "gentle prayer-flag cloth flutter (7-13 Hz flaps, rare soft snaps), 30 s loop", seed, loop=True)
+
+
+def fam_ptt():
+    """1996 VHF handheld: push-to-talk key and unkey clicks (plastic switch + relay tick through
+    the radio band), and brief carrier chirps (heterodyne blip on key-up). No beeps, no voices."""
+    seed = 230
+    rng = np.random.default_rng(seed)
+
+    def switch(level, fc1, fc2, n_ms=40):
+        n = secs(n_ms / 1000)
+        t = np.arange(n) / SR
+        im = np.zeros(n)
+        im[1] = 1.0
+        im[secs(rng.uniform(0.003, 0.007))] = rng.uniform(0.4, 0.7)  # double contact
+        b1, a1 = signal.iirpeak(fc1, 8, fs=SR)
+        b2, a2 = signal.iirpeak(fc2, 5, fs=SR)
+        x = signal.lfilter(b1, a1, im) + 0.6 * signal.lfilter(b2, a2, im)
+        x += sos_filter(rng.standard_normal(n) * np.exp(-t / 0.002), "highpass", 2500, 2) * 0.15
+        return x * level
+
+    for v in range(1, 7):
+        k = switch(1.0, rng.uniform(2200, 3200), rng.uniform(4500, 6500))
+        # key-up: switch, then 60-120 ms of open-carrier rush rising in
+        n = secs(rng.uniform(0.06, 0.12))
+        tt = np.arange(n) / SR
+        rush = radio_band(rng.standard_normal(n), rng, 2.0) * np.minimum(1, tt / 0.02) * 0.18
+        x = np.concatenate([k, rush])
+        write(f"radio_ptt_key_{v:02d}", np.stack([x, np.roll(x, 3)], 1), "radio", "push-to-talk key-up click + short carrier rush", seed, mode="oneshot")
+    for v in range(1, 7):
+        k = switch(0.8, rng.uniform(1800, 2600), rng.uniform(4000, 6000))
+        n = secs(rng.uniform(0.12, 0.22))
+        tt = np.arange(n) / SR
+        tail = radio_band(rng.standard_normal(n), rng, 3.5) * np.exp(-tt / 0.06) * 0.6
+        x = np.concatenate([k, tail])
+        write(f"radio_ptt_unkey_{v:02d}", fade(np.stack([x, np.roll(x, 4)], 1), 0, 0.01), "radio",
+              "unkey click + short squelch tail", seed, mode="oneshot")
+    for v in range(1, 4):
+        n = secs(rng.uniform(0.06, 0.11))
+        tt = np.arange(n) / SR
+        f = rng.uniform(900, 1400) + rng.uniform(-300, 300) * tt / tt[-1]
+        x = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * tt / tt[-1]) ** 0.5
+        x = radio_band(x + 0.15 * rng.standard_normal(n), rng, 1.5)
+        write(f"radio_carrier_chirp_{v:02d}", np.stack([x, x], 1), "radio", "brief carrier chirp (heterodyne blip)", seed, mode="oneshot")
+
+
+def fam_satphone():
+    """Base-camp satellite patch: soft two-tone connection beep, and a hollow narrow-band line
+    hiss with a faint echo and digital warble. Meant to sit very low."""
+    seed = 240
+    rng = np.random.default_rng(seed)
+    parts = []
+    for f, d in ((697.0, 0.11), (0, 0.06), (1209.0, 0.11)):
+        n = secs(d)
+        tt = np.arange(n) / SR
+        parts.append(np.sin(2 * np.pi * f * tt) * np.sin(np.pi * tt / d) ** 0.3 if f else np.zeros(n))
+    beep = np.concatenate(parts + [np.zeros(secs(0.3))])
+    beep = sos_filter(beep + 0.01 * rng.standard_normal(len(beep)), "bandpass", [300, 3400], 4)
+    echo = np.zeros_like(beep)
+    dl = secs(0.032)
+    echo[dl:] = beep[:-dl] * 0.3
+    x = beep + echo
+    write("satphone_patch_beep_01", np.stack([x, x], 1), "radio", "satellite patch: soft two-tone connection beep with line echo", seed, mode="oneshot")
+    L = 20.0
+    n = secs(L + 2)
+    chans = []
+    for c in range(2):
+        nz = sos_filter(rng.standard_normal(n), "bandpass", [300, 3400], 4)
+        wob = 1 + 0.25 * ctrl(n, 6.0, rng, -1, 1)          # digital warble
+        y = nz * wob
+        d = secs(0.031)
+        z = y.copy()
+        z[d:] += 0.35 * y[:-d]                                 # hollow: comb echo
+        drop = np.ones(n)
+        for _ in range(rng.integers(2, 5)):                    # brief codec dropouts
+            i = rng.integers(0, n - secs(0.1))
+            drop[i:i + secs(rng.uniform(0.02, 0.06))] = 0.35
+        drop = np.convolve(drop, np.ones(secs(0.005)) / secs(0.005), "same")
+        chans.append(z * drop)
+    x = np.stack(chans, 1)
+    x[:, 1] = 0.8 * x[:, 0] + 0.2 * x[:, 1]
+    x = loop_xfade(x, secs(L), secs(2))
+    write("satphone_line_hiss_01", x, "radio", "satellite phone line: narrow-band hollow hiss, faint warble and echo, 20 s loop", seed, loop=True)
+
+
 FAMILIES = {"wind": fam_wind, "silence": fam_silence, "radio": fam_radio, "tick": fam_tick, "drone": fam_drone,
-            "pulse": fam_pulse, "riser": fam_riser, "impact": fam_impact, "oxygen": fam_oxygen, "tent": fam_tent}
+            "pulse": fam_pulse, "riser": fam_riser, "impact": fam_impact, "oxygen": fam_oxygen, "tent": fam_tent, "foleygen": fam_foleygen, "ptt": fam_ptt, "satphone": fam_satphone}
 
 
 def main(argv):

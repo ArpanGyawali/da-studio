@@ -14,6 +14,7 @@ sfx/gen/clock_tick_loop_075bpm.flac,tick,32.00,-23.0,-8.1,yes,385,"tick loop 75 
 sfx/gen/clock_tick_loop_090bpm.flac,tick,32.00,-23.0,-7.4,yes,400,"tick loop 90 bpm, 48 beats, seamless"
 sfx/gen/drone_tension_01.flac,drone,60.00,-23.0,-12.0,yes,401,"low tension drone, 41.2 Hz with 0.35 Hz beating, 60 s loop"
 sfx/gen/drone_tension_02.flac,drone,60.00,-23.0,-11.7,yes,402,"low tension drone, 36.7 Hz with 0.25 Hz beating, 60 s loop"
+sfx/gen/flag_flutter_01.flac,foley,30.00,-23.0,-5.1,yes,710,"gentle prayer-flag cloth flutter (7-13 Hz flaps, rare soft snaps), 30 s loop"
 sfx/gen/impact_soft_01.flac,impact,6.00,-19.8,-1.0,no,530,"soft distant low boom, no transient (for respectful moments)"
 sfx/gen/impact_sub_01.flac,impact,4.50,-15.6,-1.0,no,521,sub boom / impact with dark tail
 sfx/gen/impact_sub_02.flac,impact,4.00,-14.8,-1.0,no,522,sub boom / impact with dark tail
@@ -24,11 +25,27 @@ sfx/gen/oxygen_click_03.flac,oxygen,0.25,nan,-1.0,no,600,regulator / valve click
 sfx/gen/oxygen_regulator_breath_loop_01.flac,oxygen,30.00,-23.0,-12.0,yes,600,"synthesised oxygen-mask breathing: demand-valve click + hiss on inhale, valve flutter on exhale, ~19 breaths/min, 30 s loop"
 sfx/gen/pad_dark_01.flac,drone,60.00,-23.0,-9.8,yes,421,"dark minor pad, slow filter movement, 60 s loop"
 sfx/gen/pad_dark_02.flac,drone,60.00,-23.0,-9.0,yes,422,"dark minor pad, slow filter movement, 60 s loop"
+sfx/gen/paper_map_01.flac,foley,8.00,-14.7,-1.0,no,700,"paper map: finger slides, crinkles, two page handlings, 8 s"
 sfx/gen/pulse_heart_55bpm.flac,pulse,60.00,-23.0,-9.7,yes,440,"heartbeat-like low pulse, 55 bpm, 60 s loop"
 sfx/gen/pulse_heart_slowing.flac,pulse,52.67,-15.8,-1.0,no,441,heartbeat slowing 60 -> 30 bpm and fading over 50 s
+sfx/gen/radio_carrier_chirp_01.flac,radio,0.10,nan,-1.0,no,230,brief carrier chirp (heterodyne blip)
+sfx/gen/radio_carrier_chirp_02.flac,radio,0.09,nan,-1.0,no,230,brief carrier chirp (heterodyne blip)
+sfx/gen/radio_carrier_chirp_03.flac,radio,0.09,nan,-1.0,no,230,brief carrier chirp (heterodyne blip)
 sfx/gen/radio_crackle_bursts_01.flac,radio,7.82,-32.8,-1.0,no,221,intermittent radio crackle bursts
 sfx/gen/radio_crackle_bursts_02.flac,radio,7.51,-29.8,-1.0,no,222,intermittent radio crackle bursts
 sfx/gen/radio_crackle_bursts_03.flac,radio,9.55,-32.4,-1.0,no,223,intermittent radio crackle bursts
+sfx/gen/radio_ptt_key_01.flac,radio,0.14,nan,-1.0,no,230,push-to-talk key-up click + short carrier rush
+sfx/gen/radio_ptt_key_02.flac,radio,0.12,nan,-1.0,no,230,push-to-talk key-up click + short carrier rush
+sfx/gen/radio_ptt_key_03.flac,radio,0.13,nan,-1.0,no,230,push-to-talk key-up click + short carrier rush
+sfx/gen/radio_ptt_key_04.flac,radio,0.13,nan,-1.0,no,230,push-to-talk key-up click + short carrier rush
+sfx/gen/radio_ptt_key_05.flac,radio,0.14,nan,-1.0,no,230,push-to-talk key-up click + short carrier rush
+sfx/gen/radio_ptt_key_06.flac,radio,0.14,nan,-1.0,no,230,push-to-talk key-up click + short carrier rush
+sfx/gen/radio_ptt_unkey_01.flac,radio,0.25,nan,-1.0,no,230,unkey click + short squelch tail
+sfx/gen/radio_ptt_unkey_02.flac,radio,0.24,nan,-1.0,no,230,unkey click + short squelch tail
+sfx/gen/radio_ptt_unkey_03.flac,radio,0.21,nan,-1.0,no,230,unkey click + short squelch tail
+sfx/gen/radio_ptt_unkey_04.flac,radio,0.19,nan,-1.0,no,230,unkey click + short squelch tail
+sfx/gen/radio_ptt_unkey_05.flac,radio,0.23,nan,-1.0,no,230,unkey click + short squelch tail
+sfx/gen/radio_ptt_unkey_06.flac,radio,0.17,nan,-1.0,no,230,unkey click + short squelch tail
 sfx/gen/radio_squelch_close_01.flac,radio,0.48,nan,-1.0,no,200,radio squelch tail on un-key
 sfx/gen/radio_squelch_close_02.flac,radio,0.40,nan,-1.0,no,200,radio squelch tail on un-key
 sfx/gen/radio_squelch_close_03.flac,radio,0.41,nan,-1.0,no,200,radio squelch tail on un-key
@@ -45,6 +62,8 @@ sfx/gen/riser_03s.flac,riser,3.00,-14.2,-1.0,no,501,"3 s riser (noise sweep + gl
 sfx/gen/riser_05s.flac,riser,5.00,-14.7,-1.0,no,502,"5 s riser (noise sweep + glide + tremolo), hard end on the beat"
 sfx/gen/riser_08s.flac,riser,8.00,-13.2,-1.0,no,503,"8 s riser (noise sweep + glide + tremolo), hard end on the beat"
 sfx/gen/roomtone_01.flac,room,60.00,-23.0,-10.7,yes,160,"neutral room tone (dark pink noise, no hum), 60 s loop"
+sfx/gen/satphone_line_hiss_01.flac,radio,20.00,-23.0,-12.2,yes,240,"satellite phone line: narrow-band hollow hiss, faint warble and echo, 20 s loop"
+sfx/gen/satphone_patch_beep_01.flac,radio,0.58,-6.6,-1.0,no,240,satellite patch: soft two-tone connection beep with line echo
 sfx/gen/tent_flap_01.flac,tent,30.00,-29.6,-1.0,yes,651,"synthesised tent fabric flapping in gusty wind (flaps + taut snaps), 30 s loop"
 sfx/gen/tent_flap_02.flac,tent,30.00,-29.1,-1.0,yes,652,"synthesised tent fabric flapping in gusty wind (flaps + taut snaps), 30 s loop"
 sfx/gen/wind_calm_01.flac,wind,75.00,-23.0,-8.0,yes,101,"calm high-mountain wind, seamless 75 s loop"

@@ -22,6 +22,7 @@ same master gain (not the limiter), so stems summed at 0 dB = the mix before lim
 """
 import csv
 import json
+import zlib
 import subprocess
 import sys
 from pathlib import Path
@@ -43,16 +44,16 @@ DIALOG_LUFS = -16.0
 TARGET_LUFS = -14.0
 TARGET_TP = -1.0
 FR = 100  # duck-curve frames per second
-STEMS = {"ambience": "ambience", "drone": "drones", "sfx": "sfx", "impact": "sfx", "radio": "sfx", "music": "music_placeholder"}
+STEMS = {"foley": "foley", "ambience": "ambience", "drone": "drones", "sfx": "sfx", "impact": "sfx", "radio": "sfx", "music": "music_placeholder"}
 
 
 # ----------------------------------------------------------------------------- io
 _cache = {}
 
 
-def load(path):
-    if path in _cache:
-        return _cache[path]
+def load(path, fx=""):
+    if (path, fx) in _cache:
+        return _cache[(path, fx)]
     x, sr = sf.read(HERE / path, dtype="float32", always_2d=True)
     if x.shape[1] == 1:
         x = np.repeat(x, 2, 1)
@@ -60,7 +61,9 @@ def load(path):
     if sr != SR:
         g = np.gcd(SR, sr)
         x = signal.resample_poly(x, SR // g, sr // g, axis=0).astype(np.float32)
-    if "sfx/rec/" in path:  # downloaded recordings: level-match to the library (-23 LUFS), cap peaks
+    if fx:
+        x = foley_chain(x, fx)
+    elif "sfx/rec/" in path:  # downloaded recordings: level-match to the library (-23 LUFS), cap peaks
         L = pyln.Meter(SR).integrated_loudness(x.astype(np.float64))
         if np.isfinite(L):
             x = x * np.float32(10 ** ((-23.0 - L) / 20))
@@ -68,8 +71,93 @@ def load(path):
         if pk > 0.89:
             x *= np.float32(0.89 / pk)
         x = signal.sosfilt(signal.butter(2, 40, "highpass", fs=SR, output="sos"), x, axis=0).astype(np.float32)
-    _cache[path] = x
+    _cache[(path, fx)] = x
     return x
+
+
+# ----------------------------------------------------------------------------- foley (v3)
+FOLEY_FX = {  # hpf Hz, peaking EQ [(Hz, dB, Q)], transient snap, compression ratio, carve bands
+    "breath": dict(hpf=110, eq=[(1400, 3.0, 0.9), (220, -2.0, 1.0)], snap=0.0, ratio=2.5, bands=[(300, 3000)]),
+    "steps": dict(hpf=70, eq=[(3500, 4.0, 0.8), (180, 2.0, 1.0)], snap=0.8, ratio=3.0, bands=[(2000, 6000)], thump=True),
+    "metal": dict(hpf=280, eq=[(5000, 4.0, 0.8)], snap=0.6, ratio=2.0, bands=[(3000, 8000)]),
+    "fabric": dict(hpf=90, eq=[(2500, 3.0, 0.8)], snap=0.5, ratio=2.5, bands=[(1500, 5000)]),
+    "ice": dict(hpf=60, eq=[(3000, 3.0, 0.8)], snap=0.6, ratio=2.0, bands=[(1500, 6000)]),
+    "heli": dict(hpf=30, eq=[(80, 3.0, 0.9), (1800, 2.0, 0.9)], snap=0.3, ratio=2.0, bands=[(40, 120), (1000, 3000)]),
+    "paper": dict(hpf=200, eq=[(4000, 2.0, 0.8)], snap=0.3, ratio=2.0, bands=[(2000, 7000)]),
+}
+FOLEY_ACTIVE_LUFS = -18.0   # recordings normalised on their ACTIVE loudness (90th pct momentary), beds sit at -23
+CARVE_BAND_DB, CARVE_BROAD_DB = 6.0, 2.5
+GUARD_DB = 9.0              # foley stays >= this far under the voice while words are spoken
+FOLEY_BUS_CEIL_DB = -8.0    # foley bus peak limiter (pre-master): snap without eating the master's headroom
+GUARD_EVENTS = []
+
+
+def peaking(f0, gain_db, q):
+    A_ = 10 ** (gain_db / 40)
+    w0 = 2 * np.pi * f0 / SR
+    al = np.sin(w0) / (2 * q)
+    b = np.array([1 + al * A_, -2 * np.cos(w0), 1 - al * A_])
+    a = np.array([1 + al / A_, -2 * np.cos(w0), 1 - al / A_])
+    return b / a[0], a / a[0]
+
+
+def onepole(x, ms):
+    a = np.exp(-1 / (SR * ms / 1000))
+    return signal.lfilter([1 - a], [1, -a], x, axis=0)
+
+
+def foley_chain(x, fx):
+    """Close-mic foley treatment: HPF -> presence EQ -> downward expander (cleans the quiet
+    previews' noise floor) -> transient snap -> compression -> active-loudness normalise."""
+    p = FOLEY_FX[fx]
+    x = signal.sosfilt(signal.butter(2, p["hpf"], "highpass", fs=SR, output="sos"), x.astype(np.float64), axis=0)
+    for f0, g, q in p["eq"]:
+        b, a = peaking(f0, g, q)
+        x = signal.lfilter(b, a, x, axis=0)
+    mono = x.mean(1)
+    blk = 480  # 10 ms
+    nb = len(mono) // blk
+    lvl = 10 * np.log10((mono[: nb * blk].reshape(nb, blk) ** 2).mean(1) + 1e-14)
+    act = lvl[lvl > -70]
+    p90 = np.percentile(act, 90) if len(act) else -30
+    gexp = -np.clip((p90 - 30) - lvl, 0, 12)                       # expander: up to -12 dB below p90-30
+    gexp = signal.lfilter([0.15], [1, -0.85], gexp)
+    x = x * (10 ** (np.interp(np.arange(len(mono)) / blk, np.arange(nb) + 0.5, gexp) / 20))[:, None]
+    if p["snap"] > 0:
+        a_ = np.abs(x.mean(1))
+        fast, slow = onepole(a_, 2.0), onepole(a_, 40.0)
+        g = np.clip(fast / (slow + 1e-6), 1.0, 2.2) ** p["snap"]
+        x = x * g[:, None]
+    g2, _ = compressor_gain(x.mean(1).astype(np.float32), p90 - 4.0, p["ratio"], 5, 120, 10)
+    x = x * g2[:, None]
+    b = block_ms(x)
+    m = lufs_windows(b, 4)
+    m = m[m > -70]
+    if len(m):
+        x = x * 10 ** ((FOLEY_ACTIVE_LUFS - np.percentile(m, 90)) / 20)
+    return x.astype(np.float32)
+
+
+def thumps(seg, seed):
+    """Double footsteps with a synthesised low crunch for weight: one thump per detected onset."""
+    rng = np.random.default_rng(seed)
+    a_ = np.abs(seg.mean(1))
+    fast, slow = onepole(a_, 3.0), onepole(a_, 120.0)
+    on = (fast > 2.5 * slow) & (fast > np.max(fast) * 10 ** (-24 / 20))
+    idx = np.flatnonzero(on[1:] & ~on[:-1]) + 1
+    out = np.zeros_like(seg)
+    last = -10 ** 9
+    m = int(0.09 * SR)
+    t = np.arange(m) / SR
+    for i in idx:
+        if i - last < int(0.22 * SR) or i + m >= len(seg):
+            continue
+        last = i
+        nz = signal.sosfilt(signal.butter(2, rng.uniform(500, 900), "lowpass", fs=SR, output="sos"), rng.standard_normal(m))
+        th = (nz * 0.6 * np.exp(-t / 0.035) + np.sin(2 * np.pi * rng.uniform(65, 90) * t) * np.exp(-t / 0.045)) * np.minimum(1, t / 0.003)
+        amp = fast[i] * rng.uniform(0.9, 1.3) * 1.4
+        out[i:i + m] += (th * amp)[:, None].astype(np.float32)
+    return out
 
 
 def compressor_gain(x, thr_db, ratio, att_ms, rel_ms, win_ms, blk=48):
@@ -157,15 +245,36 @@ def render_cue(c, n_total, duck):
     e = min(e, n_total)
     if e <= s or not c["file"]:
         return None, s
-    x = load(c["file"])
+    fx = c.get("fx", "") or ""
+    x = load(c["file"], fx)
     off = int(float(c["file_offset_s"]) * SR) % len(x) if c["loop"] == "yes" else int(float(c["file_offset_s"]) * SR)
     n = e - s
-    if c["loop"] == "yes":
+    r0, r1 = float(c.get("rate_start") or 1), float(c.get("rate_end") or 1)
+    if abs(r0 - 1) > 1e-4 or abs(r1 - 1) > 1e-4:  # varispeed read (tempo + pitch), loops wrap
+        pos = off + np.concatenate([[0], np.cumsum(np.linspace(r0, r1, n - 1))])
+        if c["loop"] == "yes":
+            pos = pos % len(x)
+        else:
+            pos = pos[pos < len(x) - 1]
+            n = len(pos)
+        i0 = pos.astype(np.int64)
+        fr = (pos - i0).astype(np.float32)[:, None]
+        seg = x[i0] * (1 - fr) + x[np.minimum(i0 + 1, len(x) - 1)] * fr
+    elif c["loop"] == "yes":
         reps = int(np.ceil((off + n) / len(x))) + 1
         seg = np.concatenate([x] * reps)[off:off + n] if reps > 1 else x[off:off + n]
     else:
         seg = x[off:off + n]
         n = len(seg)
+    if n < 2:
+        return None, s
+    if fx and FOLEY_FX[fx].get("thump"):
+        seg = seg + thumps(seg, zlib.crc32(c["cue_id"].encode())) * np.float32(0.7)
+    pan = float(c.get("pan") or 0)
+    if fx:  # close-mic: narrow the image, then pan
+        mid, side = (seg[:, 0] + seg[:, 1]) / 2, (seg[:, 0] - seg[:, 1]) / 2
+        th = (pan + 1) * np.pi / 4
+        seg = np.stack([mid * np.cos(th) * np.sqrt(2) + 0.5 * side, mid * np.sin(th) * np.sqrt(2) - 0.5 * side], 1).astype(np.float32)
     g_db = float(c["gain_db"]) + float(c["ramp_db"]) * np.linspace(0, 1, n, dtype=np.float32)
     dd = float(c["duck_db"])
     if dd != 0.0:
@@ -262,6 +371,60 @@ def tc(t, fps=30):
 
 
 # ----------------------------------------------------------------------------- main
+def carve(stems, spans):
+    """Unmask foley: while a foley cue sounds, dip the beds (ambience + drones) in that cue's key
+    band(s) by up to CARVE_BAND_DB and broadband by CARVE_BROAD_DB, following the cue's envelope."""
+    for c, s, seg in spans:
+        fx = c.get("fx", "")
+        if not fx:
+            continue
+        n = len(seg)
+        a_ = np.sqrt(onepole(seg.mean(1).astype(np.float64) ** 2, 20.0))
+        ref = np.percentile(a_[a_ > 1e-6], 90) if np.any(a_ > 1e-6) else 1.0
+        env = np.clip(a_ / (ref + 1e-9), 0, 1)
+        env = np.maximum(onepole(env, 120.0), env * 0.6)
+        for k in ("ambience", "drones"):
+            st = stems[k][s:s + n].astype(np.float64)
+            if not np.any(st):
+                continue
+            for lo, hi in FOLEY_FX[fx]["bands"]:
+                bp = signal.sosfiltfilt(signal.butter(2, [lo, hi], "bandpass", fs=SR, output="sos"), st, axis=0)
+                st = st - bp * (1 - 10 ** (-CARVE_BAND_DB * env / 20))[:, None]
+            st *= (10 ** (-CARVE_BROAD_DB * env / 20))[:, None]
+            stems[k][s:s + n] = st.astype(np.float32)
+
+
+def voice_guard(foley, voice, speech):
+    """Keep foley >= GUARD_DB under the voice (momentary, K-weighted) wherever words are spoken."""
+    hop = SR // 10
+    bf, bv = block_ms(foley), block_ms(voice[:, None])
+    mf, mv = lufs_windows(bf, 4), lufs_windows(bv, 4)
+    nb = len(mf)
+    sp = np.interp(np.arange(nb) / 10 * FR + 20, np.arange(len(speech)), speech.astype(float)) > 0.5
+    excess = np.where(sp & (mf > -60), mf - (mv - GUARD_DB), 0.0)
+    gdb = -np.clip(excess, 0, 30)
+    gdb = minimum_filter1d(gdb, 7)              # cover the whole 400 ms window either side
+    out = np.empty_like(gdb)
+    v = 0.0
+    for i, g in enumerate(gdb):
+        v = g if g < v else v + (g - v) * 0.25   # instant down, ~400 ms back up
+        out[i] = v
+    for i in np.flatnonzero((out < -4) & (np.r_[0, out[:-1]] >= -4)):
+        GUARD_EVENTS.append(dict(t_s=round((i + 2) / 10, 1), max_cut_db=round(float(out[i:i + 30].min()), 1)))
+    gs = 10 ** (np.interp(np.arange(len(foley)) / hop, np.arange(nb) + 2.0, out) / 20)
+    foley *= gs.astype(np.float32)[:, None]
+    return float(out.min()) if len(out) else 0.0
+
+
+PREVIEWS = {
+    "story": None,
+    "foley": [("Whatever the reason, the ropes weren't ready", "s", -1.0, "an hour is everything", "e", 2.5),
+              ("There were full bottles waiting", "s", -1.5, "From his camp on a nearby peak", "s", 0.5),
+              ("Then the storm arrived in full", "s", -3.0, "waiting for a gap in the storm", "e", 1.0),
+              ("On May the thirteenth", "s", -1.0, "Weathers lost his right hand", "e", 1.5)],
+}
+
+
 def main(argv):
     force_v1, dev, keep = "--v1" in argv, "--dev" in argv, "--keep-cues" in argv
     if keep:
@@ -274,6 +437,9 @@ def main(argv):
         OUT.mkdir(exist_ok=True)
         cue_rows, tl, wav, ver = cuemod.build(force_v1, out)
     tag = ver + ("dev" if dev else "")
+    if "--tag" in argv:
+        tag = argv[argv.index("--tag") + 1]
+    preview = argv[argv.index("--preview") + 1] if "--preview" in argv else "story"
     OUT.mkdir(exist_ok=True)
     voice = load_narration(wav)
     n_total = int((tl.total + cuemod.TAIL) * SR)
@@ -281,14 +447,22 @@ def main(argv):
     duck, speech = duck_curve(voice)
     print(f"narration {ver}: {tl.total:.1f} s, mix {n_total / SR:.1f} s; speech frames {speech.mean() * 100:.0f} %")
 
-    stems = {k: np.zeros((n_total, 2), np.float32) for k in ("ambience", "drones", "sfx")}
+    stems = {k: np.zeros((n_total, 2), np.float32) for k in ("ambience", "drones", "sfx", "foley")}
+    foley_spans = []
     for c in cue_rows:
         if c["layer"] == "music":
             continue
         seg, s = render_cue(c, n_total, duck)
         if seg is not None:
             stems[STEMS[c["layer"]]][s:s + len(seg)] += seg
+            if c["layer"] == "foley":
+                foley_spans.append((c, s, seg))
     _cache.clear()
+    carve(stems, foley_spans)
+    del foley_spans
+    guard_db = voice_guard(stems["foley"], voice, speech)
+    stems["foley"], foley_gr = limiter(stems["foley"], FOLEY_BUS_CEIL_DB, release=0.08)
+    print(f"foley: {sum(1 for c in cue_rows if c['layer'] == 'foley')} cues; voice guard max {guard_db:.1f} dB")
 
     mix = np.stack([voice, voice], 1)
     for k in stems:
@@ -324,7 +498,7 @@ def main(argv):
     hopb = 10  # blocks per second (100 ms)
     nb = n_total // (SR // 10)
     sp_blk = np.interp(np.arange(nb) / hopb * FR, np.arange(len(speech)), speech.astype(float)) > 0.5
-    bed = stems["ambience"] + stems["drones"] + stems["sfx"]
+    bed = stems["ambience"] + stems["drones"] + stems["sfx"]  # beds = everything but dialog and foley
     b_bed = block_ms(bed)
     mom_bed = lufs_windows(b_bed, 4)       # index i -> window blocks [i, i+4)
     st_bed = lufs_windows(b_bed, 30)
@@ -340,7 +514,7 @@ def main(argv):
                            clipped_samples=int(np.sum(np.abs(mix) >= 0.9999))),
                   stems={}, under_speech={}, silence_windows={})
     del bed
-    for name in ("dialog", "ambience", "drones", "sfx"):
+    for name in ("dialog", "ambience", "drones", "sfx", "foley"):
         x = voice[:, None] if name == "dialog" else stems[name]
         b = block_ms(x)
         report["stems"][name] = dict(lufs_i=round(integrated(b), 2), true_peak_dbtp=round(true_peak(x), 2),
@@ -368,6 +542,33 @@ def main(argv):
                                  "ticks/sfx": round(-4 * float(duck_sp.mean()), 1)})
     report["under_speech"]["loudest_windows_over_-22"] = [o[1] for o in offenders]
     report["dialog_chain"] = DIALOG_STATS
+    # foley (v3): vs beds while it plays, vs the voice while words are spoken
+    mf = lufs_windows(block_ms(stems["foley"]), 4)
+    mv = lufs_windows(block_ms(voice[:, None]), 4)
+    act = np.isfinite(mf) & (mf > -45)
+    if act.any():
+        d_bed = (mf - mom_bed)[act & np.isfinite(mom_bed)]
+        sp_act = act & (frac4 >= 1.0) & np.isfinite(mv)
+        d_v = (mf - mv)[sp_act]
+        gap_act = act & (frac4 == 0.0)
+        report["foley"] = dict(
+            cues=sum(1 for c in cue_rows if c["layer"] == "foley"),
+            momentary_max_lufs=round(float(mf[act].max()), 1),
+            momentary_median_active_lufs=round(float(np.median(mf[act])), 1),
+            momentary_median_in_gaps_lufs=round(float(np.median(mf[gap_act])), 1) if gap_act.any() else None,
+            foley_minus_beds_db=dict(median=round(float(np.median(d_bed)), 1), p10=round(float(np.percentile(d_bed, 10)), 1),
+                                     p90=round(float(np.percentile(d_bed, 90)), 1)),
+            foley_minus_dialog_during_speech_db=dict(
+                median=round(float(np.median(d_v)), 1) if len(d_v) else None,
+                p95=round(float(np.percentile(d_v, 95)), 1) if len(d_v) else None,
+                max=round(float(d_v.max()), 1) if len(d_v) else None,
+                windows=int(len(d_v)), windows_over_minus8=int(np.sum(d_v > -8.0)), rule="<= -8 dB"),
+            voice_guard_max_reduction_db=round(guard_db, 1),
+            voice_guard_events_over_4db=[dict(e, cues=[c["cue_id"] for c in cue_rows if c["layer"] == "foley"
+                                                       and float(c["start_s"]) <= e["t_s"] + 1 and float(c["end_s"]) >= e["t_s"] - 1])
+                                         for e in GUARD_EVENTS],
+            foley_bus_limiter_max_gr_db=round(float(foley_gr), 1),
+            carve=f"beds dip up to {CARVE_BAND_DB} dB in the foley band + {CARVE_BROAD_DB} dB broadband, following each foley cue")
     # silence windows: the non-dialog level where the design asks for (near) silence
     def win(name, a, b):
         sa, sb = a.resolve(tl)[0], b.resolve(tl)[0]
@@ -391,14 +592,21 @@ def main(argv):
     mix_wav = OUT / f"ep01_mix_{tag}.wav"
     write_wav16(mix_wav, mix)
     mp3(mix_wav, OUT / f"ep01_mix_{tag}.mp3")
-    # 90 s preview: cold open + the storm turn
-    st_a = A("Then the storm arrived in full", "s", -4.0).resolve(tl)[0]
-    co_end = A("Including Rob Hall himself", "e", 3.0).resolve(tl)[0]
-    a = mix[: int(co_end * SR)]
-    b = mix[int(st_a * SR): int(st_a * SR) + int((90 - co_end) * SR)]
-    xf = int(1.0 * SR)
+    xf = int(0.8 * SR)
     w = np.linspace(0, 1, xf, dtype=np.float32)[:, None]
-    prev = np.concatenate([a[:-xf], a[-xf:] * (1 - w) + b[:xf] * w, b[xf:]])
+    if PREVIEWS.get(preview):  # foley-focused preview: listed moments joined with short cross-fades
+        prev = None
+        for p1, e1, o1, p2, e2, o2 in PREVIEWS[preview]:
+            t0, t1 = A(p1, e1, o1).resolve(tl)[0], A(p2, e2, o2).resolve(tl)[0]
+            seg = mix[int(t0 * SR): int(t1 * SR)]
+            prev = seg if prev is None else np.concatenate([prev[:-xf], prev[-xf:] * (1 - w) + seg[:xf] * w, seg[xf:]])
+    else:  # 90 s preview: cold open + the storm turn
+        st_a = A("Then the storm arrived in full", "s", -4.0).resolve(tl)[0]
+        co_end = A("Including Rob Hall himself", "e", 3.0).resolve(tl)[0]
+        a = mix[: int(co_end * SR)]
+        b = mix[int(st_a * SR): int(st_a * SR) + int((90 - co_end) * SR)]
+        prev = np.concatenate([a[:-xf], a[-xf:] * (1 - w) + b[:xf] * w, b[xf:]])
+    report["preview_seconds"] = round(len(prev) / SR, 1)
     pv = OUT / f"_preview_{tag}.wav"
     write_wav16(pv, prev)
     mp3(pv, OUT / f"ep01_preview90_{tag}.mp3")
@@ -409,7 +617,7 @@ def main(argv):
         sd = OUT / "stems"
         sd.mkdir(exist_ok=True)
         sf.write(sd / f"ep01_dialog_{tag}.flac", np.clip(np.stack([voice, voice], 1), -1, 1), SR, subtype="PCM_16")
-        for k in ("ambience", "drones", "sfx"):
+        for k in ("ambience", "drones", "sfx", "foley"):
             sf.write(sd / f"ep01_{k}_{tag}.flac", np.clip(stems[k], -1, 1), SR, subtype="PCM_16")
         sf.write(sd / f"ep01_music_placeholder_{tag}.flac", np.zeros((n_total, 2), np.int16), SR, subtype="PCM_16")
     with open(OUT / f"markers_{tag}.csv", "w", newline="") as fh:
@@ -420,7 +628,7 @@ def main(argv):
                 wr.writerow([tc(float(c["start_s"])), c["start_s"], c["end_s"], f"{c['cue_id']} {c['layer'].upper()}", c["why"] + (" | " + c["notes"] if c["notes"] else "")])
     report["outputs"] = sorted(str(p.relative_to(HERE)) for p in OUT.rglob(f"*{tag}*"))
     (OUT / f"measure_{tag}.json").write_text(json.dumps(report, indent=2))
-    print(json.dumps({k: report[k] for k in ("mix", "stems", "under_speech", "silence_windows")}, indent=1))
+    print(json.dumps({k: report[k] for k in ("mix", "stems", "under_speech", "silence_windows", "foley") if k in report}, indent=1))
 
 
 if __name__ == "__main__":

@@ -66,13 +66,18 @@ class T(A):  # absolute time, or T("end", x) = end of the narration + x seconds
 
 
 def C(cid, layer, file, start, end=None, gain=0.0, fin=0.5, fout=1.0, duck=None, why="", sync=0.0,
-      offset=0.0, loop=None, ramp=0.0, require=None, notes=""):
+      offset=0.0, loop=None, ramp=0.0, require=None, notes="", fx="", pan=0.0, rate=(1.0, 1.0), dur=None):
+    """sync: seconds into the file that land on `start`, or "len+x" = the file's end lands x s
+    BEFORE start (a key-up click that must finish before the first word). dur: one-shot length.
+    fx: foley treatment class in mix.py (breath, steps, metal, fabric, ice, heli, paper).
+    pan: -1..1. rate: playback rate at start/end (varies tempo and pitch, so loops never repeat)."""
     return dict(cue_id=cid, layer=layer, file=file, start=start, end=end, gain=gain, fin=fin, fout=fout,
-                duck=duck, why=why, sync=sync, offset=offset, loop=loop, ramp=ramp, require=require, notes=notes)
+                duck=duck, why=why, sync=sync, offset=offset, loop=loop, ramp=ramp, require=require, notes=notes,
+                fx=fx, pan=pan, rate=rate, dur=dur)
 
 
 TAIL = 8.0  # seconds of mix after the last word (wind dies out under the end screen)
-DUCK = {"ambience": -12.0, "drone": -10.0, "sfx": -6.0, "radio": 0.0, "impact": 0.0, "music": -12.0}
+DUCK = {"foley": -4.0, "ambience": -12.0, "drone": -10.0, "sfx": -6.0, "radio": 0.0, "impact": 0.0, "music": -12.0}
 G = "sfx/gen/"
 TICK_STOP = {  # seconds into the file where the heavy last tick lands (make_sfx manifest)
     "clock_tick_accel_stop_01": None, "clock_tick_accel_stop_02": None,
@@ -92,13 +97,29 @@ def rec(prefix, fallback):
     return f"sfx/rec/{hits[0].name}" if hits else fallback
 
 
-def radio_call(cid, start, end, why, bed="radio_static_bed_01", v=1, gain=-11.0):
-    """squelch open -> static bed -> squelch close around a radio line."""
-    return [
-        C(f"{cid}a", "radio", G + f"radio_squelch_open_{v:02d}.flac", start, None, -13.0, 0, 0, 0.0, why + " (key-up)", sync=0.18),
-        C(f"{cid}b", "radio", G + f"{bed}.flac", start, end, gain, 0.08, 0.15, 0.0, why + " (static under the call)"),
-        C(f"{cid}c", "radio", G + f"radio_squelch_close_{v:02d}.flac", end, None, -13.0, 0, 0, 0.0, why + " (squelch tail)"),
+_RC = [0]
+
+
+def radio_call(cid, start, end, why, bed="radio_static_bed_01", v=1, gain=-11.0, chirp=False):
+    """1996 VHF call: PTT key-up click (finishes 0.12 s before the line) -> optional carrier chirp
+    -> static bed under the line -> unkey click + short squelch tail (every other call also gets the
+    longer squelch 'kssh'). Variants rotate per call so no two calls sound identical."""
+    i = _RC[0]
+    _RC[0] += 1
+    k = i % 6 + 1
+    cues = [
+        C(f"{cid}a", "radio", G + f"radio_ptt_key_{k:02d}.flac", start, None, -15.0 + (i % 3), 0, 0, 0.0,
+          why + " (PTT key-up, before the first word)", sync="len+0.12"),
+        C(f"{cid}b", "radio", G + f"{bed}.flac", start, end, gain, 0.06, 0.15, 0.0, why + " (static under the call)", offset=3.7 * i),
+        C(f"{cid}c", "radio", G + f"radio_ptt_unkey_{(i + 2) % 6 + 1:02d}.flac", end, None, -14.0, 0, 0, 0.0, why + " (unkey click + squelch tail)"),
     ]
+    if i % 2:
+        cues.append(C(f"{cid}d", "radio", G + f"radio_squelch_close_{v:02d}.flac", end, None, -18.0, 0, 0, 0.0,
+                      why + " (longer squelch tail)", sync=-0.12))
+    if chirp:
+        cues.append(C(f"{cid}e", "radio", G + f"radio_carrier_chirp_{i % 3 + 1:02d}.flac", start, None, -21.0, 0, 0, 0.0,
+                      why + " (brief carrier chirp after key-up, still before the word)", sync="len+0.03"))
+    return cues
 
 
 def design():
@@ -177,7 +198,7 @@ def design():
         C("P01", "drone", G + "pulse_heart_55bpm.flac", A("Hall had a rule. One o'clock", "s", -0.5), A("So he waited", "s", -0.05),
           -9.0, 2.0, 0.08, None, "heartbeat under Hall's choice (with the accelerating clock)"),
         *radio_call("RC1", A("At two-thirty, Hall radioed base camp", "s", 0.0), A("just in sight", "e", 0.25),
-                    "radio card 2:30 pm 'just in sight' (Radio-JustInSight)"),
+                    "radio card 2:30 pm 'just in sight' (Radio-JustInSight)", chirp=True),
         C("D04", "drone", G + "pad_dark_01.flac", A("After three o'clock", "s", -0.4), M(1, "s", 0.0),
           -6.0, 2.5, 0.1, None, "after the stop: dark pad as the deadline passes; cut at the mid-roll"),
         C("A06", "ambience", G + "wind_storm_02.flac", A(["But while Hall waited", "After three o'clock"], "s", 0.0), M(1, "s", 0.0),
@@ -236,7 +257,7 @@ def design():
         *radio_call("RC6", A("Keep moving! Keep going", "s", -0.15), A("Keep moving! Keep going", "e", 0.2),
                     "Radio-KeepMoving 2:46 am ('might have been Hall')", bed="radio_static_bed_02", v=4),
         *radio_call("RC7", A("At four-forty-three, Hall called again", "s", -0.1), A("He had reached the South Summit", "e", 0.15),
-                    "4:43 am call from the South Summit", v=1),
+                    "4:43 am call from the South Summit", v=1, chirp=True),
         *radio_call("RC8", A("Doug's not with us anymore", "s", -0.15), A("Doug's not here", "e", 0.1),
                     "Radio-DougNotHere", bed="radio_static_bed_02", v=2),
         C("I03", "impact", G + "impact_sub_03.flac", A("Doug's not here", "e", 0.2), None, -9.0, 0, 0.5, 0.0,
@@ -273,9 +294,15 @@ def design():
         C("S09", "sfx", steps or G + "tent_flap_02.flac", A("climbed back up toward Hall", "s", -0.5), A("climbed back up toward Hall", "e", 2.5),
           -14.0, 0.5, 1.5, -8.0, "boots climbing"),
         *radio_call("RC9", A("Just send a couple of the boys up", "s", -0.15), A("then I'll be fine", "e", 0.2),
-                    "Radio-Thermos", v=3),
-        C("RC10", "radio", G + "radio_static_bed_02.flac", A("At six-twenty that evening", "s", -0.5), A("Please don't worry too much", "e", 0.6),
-          -21.0, 1.5, 1.5, 0.0, "JAN ARNOLD CALL: faint radio hiss only -- no drones, no wind, no music (Radio-JanArnold)"),
+                    "Radio-Thermos", v=3, chirp=True),
+        C("RC11", "radio", G + "satphone_patch_beep_01.flac", A("Hi, my sweetheart", "s", -0.05), None, -32.0, 0, 0.05, 0.0,
+          "satellite patch-through: soft two-tone connection beep in the gap BEFORE the quoted words", sync="len+0.1"),
+        C("RC10", "radio", G + "satphone_line_hiss_01.flac", A("Hi, my sweetheart", "s", -0.4), A("Please don't worry too much", "e", 0.6),
+          -22.0, 0.4, 1.5, 0.0, "JAN ARNOLD CALL: faint satellite-line hiss only -- no drones, no wind, no music (Radio-JanArnold)"),
+        C("RC12", "radio", G + "satphone_patch_beep_01.flac", A("At five A.M.", "s", -0.05), None, -32.0, 0, 0.05, 0.0,
+          "satellite patch signature on the first patch line (only if the script has it)", sync="len+0.1", require="At five A.M."),
+        C("RC13", "radio", G + "satphone_line_hiss_01.flac", A("At five A.M.", "s", -0.3), A("At five A.M.", "e", 0.5),
+          -22.0, 0.3, 1.0, 0.0, "satellite line hiss under the first patch line", require="At five A.M.", offset=7.0),
         C("I04", "impact", G + "impact_soft_01.flac", A("Nobody heard from Rob Hall again", "e", 0.25), None, -12.0, 0.02, 1.0, 0.0,
           "reveal 4 (soft): 'Nobody heard from Rob Hall again'"),
         C("MUS3", "music", "", A("Nobody heard from Rob Hall again", "e", 1.5), A("India now plans to bring him home", "e", 2.0), -16, 4, 3, None,
@@ -308,11 +335,126 @@ def design():
         C("A23", "ambience", G + "wind_dying_02.flac", A("here are the climbing Sherpas", "e", -1.0), T("end", TAIL), -1.0, 2.5, 6.0, None,
           "sparse respectful bed for the fourteen names: wind dying to nothing (no impacts)", offset=26.0, loop=False),
     ])
+    cues = [c for c in cues if c["cue_id"] not in V2_FOLEY]
+    cues.extend(foley())
     return cues
 
 
+# v2 put the recordings in the sfx layer with bed-style ducking; v3 replaces them with the foley layer
+V2_FOLEY = {"S01", "S02", "S03", "S04", "S05", "S06", "S07", "S08", "S09", "S10"}
+
+
+def foley():
+    """v3 FOLEY: close, present, intense. Each recording is treated in mix.py by its fx class
+    (HPF, presence EQ, transient snap, compression, active-level normalise to -18 LUFS-M); ducks
+    only 3-5 dB under speech (hits not at all), carves a band out of the beds while it plays, and
+    a voice guard keeps it >= 9 dB under the words. Anchored to what is on screen (shots.md rows)."""
+    F = "foley"
+    gp5 = rec("breath_gasmask_gp5", G + "oxygen_regulator_breath_loop_01.flac")
+    gasp = rec("breath_gasmask_fs718626", gp5)
+    cold = rec("breath_heavy_cold", gp5)
+    boots = rec("steps_mountainboots_snow", G + "tent_flap_02.flac")
+    icy = rec("steps_icysnow", boots)
+    crunch = rec("steps_hardsnow_crunch", boots)
+    clink = rec("gear_climbing_clink", G + "oxygen_click_01.flac")
+    screw = rec("gear_karabiner_screw", G + "oxygen_click_02.flac")
+    harness = rec("gear_carabiner_harness", G + "oxygen_click_03.flac")
+    tent = rec("tent_fabric_heavywind", G + "tent_flap_01.flac")
+    tent_in = rec("tent_wind_inside", G + "tent_flap_02.flac")
+    heli = rec("heli_flyby_close", rec("heli_", ""))
+    ice_s = rec("ice_crack_foley", G + "impact_soft_01.flac")
+    ice_c = rec("ice_cracking", ice_s)
+    ice_l = rec("ice_slowcrack", ice_s)
+    U = A("Not all of them would come back down", "e", 1.6)
+    U2 = [U.phrases[0], "set out from the Col for the summit"]
+    return [
+        # --- setup: paper map (row 9a), the rule 'locks' (karabiner), moraine trail (row 13)
+        C("FL01", F, G + "paper_map_01.flac", A("Pick a turnaround time", "s", -0.4), None, -9.0, 0.1, 0.4, -3.0,
+          "paper map under the finger-on-map shot (row 9a)", fx="paper", dur=3.4, offset=0.2),
+        C("FL02", F, screw, A("Stick to it", "e", 0.08), None, -8.0, 0.0, 0.3, 0.0,
+          "karabiner screws shut in the gap after 'Stick to it.' -- the rule locks", fx="metal", dur=1.3, offset=0.5, pan=0.25),
+        C("FL03", F, crunch, A("A few minutes' walk down the glacier", "s", -0.3), A("led by the American Scott Fischer", "e", 0.6),
+          -13.0, 1.0, 1.5, -4.0, "boots on moraine under the trail drone shot (row 13)", fx="steps", pan=-0.3, rate=(0.95, 0.95)),
+        # --- departure 11:35 pm (row 18)
+        C("FL04", F, harness, A("clipped on their oxygen", "s", -0.25), None, -9.0, 0.0, 0.3, -2.0,
+          "carabiner clip on 'clipped on their oxygen'", fx="metal", dur=1.3, offset=0.6, pan=-0.2),
+        C("FL05", F, G + "oxygen_click_01.flac", A("clipped on their oxygen", "e", 0.05), None, -9.0, 0, 0, 0.0,
+          "regulator valve click right after the clip", fx="metal"),
+        C("FL06", F, gp5, A("and left the tents", "s", 0.0), A(U2, "e", 1.8), -11.0, 1.5, 2.0, -4.0,
+          "mask breathing as the 33 set out (headlamp line, row 18)", fx="breath", rate=(0.95, 1.0)),
+        C("FL07", F, boots, A("Fischer's team followed at midnight", "s", -0.3), A(U2, "e", 1.5), -12.0, 1.0, 2.0, -4.0,
+          "boots crunching out of camp", fx="steps", pan=0.3),
+        # --- the queue (row 24): shuffle, metal, gasps; the karabiner in the gap
+        C("FL08", F, icy, A("Climbers stacked up at the steep steps", "s", -0.5), A("an hour is everything", "e", 1.5),
+          -10.0, 0.8, 1.5, -4.0, "shuffling boots of the queue (row 24 stock footage)", fx="steps", pan=-0.25, offset=2.5, rate=(0.9, 0.9)),
+        C("FL09", F, clink, A("Climbers stacked up at the steep steps", "s", -0.5), A("an hour is everything", "e", 1.5),
+          -12.0, 0.8, 1.5, -3.0, "gear clinking on the fixed rope", fx="metal", pan=0.35, offset=3.0),
+        C("FL10", F, gasp, A("Climbers stacked up at the steep steps", "s", 0.0), A("an hour is everything", "e", 1.0),
+          -12.0, 1.0, 1.5, -4.0, "gasping in the queue", fx="breath", pan=0.1, rate=(1.0, 1.08)),
+        C("FL11", F, screw, A("an hour is everything", "e", 0.1), None, -8.0, 0, 0.3, 0.0,
+          "karabiner click lands in the pause after 'an hour is everything'", fx="metal", dur=1.2, pan=-0.3),
+        # --- summit ridge 2:10: breathing speeds up and gets heavier into the dead stop
+        C("FL12", F, gp5, A("At one-seventeen", "s", -0.5), A("So he waited", "s", -0.05), -15.0, 2.0, 0.05, -4.0,
+          "summit-ridge breathing (row 1/28 shots) accelerating with the clock, cut dead on 'So he waited'",
+          fx="breath", rate=(0.95, 1.25), ramp=5.0, offset=8.0),
+        C("FL13", F, cold, A("Either way, at two-ten", "s", -0.8), A("So he waited", "s", -0.05), -16.0, 1.5, 0.05, -4.0,
+          "second, rawer breath layer on 'Rob Hall was still on top'", fx="breath", pan=-0.15, rate=(1.0, 1.15), ramp=3.0),
+        C("FL14", F, ice_s, A("Either way, at two-ten", "s", -0.75), None, -11.0, 0, 0.3, 0.0,
+          "ice crack as a tension accent in the gap before 'Either way, at two-ten'", fx="ice", dur=1.0, offset=0.45, pan=0.4),
+        # --- lens 1: 'a brain short of oxygen'
+        C("FL15", F, G + "oxygen_regulator_breath_loop_01.flac", A("And every one of those minutes", "s", -0.5),
+          A("judged by a brain short of oxygen", "e", 1.5), -11.0, 1.0, 1.5, -4.0, "regulator breathing (row 38 gauge)", fx="breath", offset=11.0),
+        # --- oxygen cache: regulator hiss, a valve click before the reveal, a gasp after it
+        C("FL16", F, G + "oxygen_regulator_breath_loop_01.flac", A("There were full bottles waiting", "s", -0.3), A("They weren't", "s", -0.45),
+          -16.0, 1.0, 0.15, -4.0, "regulator hiss and breath under the oxygen-cache diagram", fx="breath", offset=5.0, rate=(1.0, 1.1)),
+        C("FL17", F, G + "oxygen_click_02.flac", A("They weren't", "s", -0.55), None, -7.0, 0, 0, 0.0,
+          "valve click in the 1 s pause before 'They weren't.'", fx="metal"),
+        C("FL18", F, gasp, A("They weren't", "e", 0.2), None, -6.0, 0.05, 0.5, 0.0,
+          "a gasp in the clear after 'They weren't.'", fx="breath", dur=2.0, offset=1.1),
+        C("FL19", F, G + "oxygen_click_03.flac", A("They weren't", "e", 1.7), None, -9.0, 0, 0, 0.0,
+          "regulator click closes the beat", fx="metal"),
+        # --- storm (row 43/45): ice before it lands, fabric snapping in the whiteout, staggering boots
+        C("FL20", F, ice_l, A("Then the storm arrived in full", "s", -2.3), None, -8.0, 0.05, 0.4, 0.0,
+          "slow ice crack in the pause before the storm", fx="ice", dur=2.2, offset=9.0),
+        C("FL21", F, tent, A("got lost on the South Col", "s", -0.5), A("waiting for a gap in the storm", "e", 1.0),
+          -13.0, 0.8, 2.0, -4.0, "tent fabric hammering under the South Col night schematic (row 45)", fx="fabric", pan=-0.25, offset=38.0),
+        C("FL22", F, G + "tent_flap_01.flac", A("got lost on the South Col", "s", -0.5), A("waiting for a gap in the storm", "e", 1.0),
+          -15.0, 0.8, 2.0, -4.0, "hard taut snaps on the other side of the image", fx="fabric", pan=0.45, offset=7.0),
+        C("FL23", F, crunch, A("some of them staggered in", "s", -0.3), A("some of them staggered in", "e", 2.5),
+          -8.0, 0.4, 1.5, -4.0, "staggering boots into camp", fx="steps", pan=0.2, offset=4.0, rate=(0.82, 0.82)),
+        C("FL24", F, cold, A("Fischer's other guide", "s", 0.0), A("brought back three of them", "e", 1.0),
+          -11.0, 1.0, 1.5, -4.0, "Boukreev, no oxygen, breathing hard in the storm", fx="breath", offset=2.0, rate=(1.05, 1.1)),
+        C("FL25", F, ice_c, A("left out on the ice", "e", 0.1), None, -9.0, 0, 0.5, 0.0,
+          "ice cracks after 'left out on the ice'", fx="ice", dur=2.0, offset=6.4),
+        # --- dawn on the Col (row 52)
+        C("FL26", F, tent_in, M(2, "e", -0.5), A("He found them", "s", 0.0), -7.0, 1.5, 1.5, -4.0,
+          "torn tent fabric at dawn (row 52)", fx="fabric", offset=1.5),
+        C("FL27", F, boots, A("went out onto the Col", "s", -0.5), A("went out onto the Col", "e", 1.5), -9.0, 0.5, 1.5, -4.0,
+          "Hutchison and the Sherpas walking out", fx="steps", pan=0.2, offset=3.0),
+        C("FL28", F, ice_s, A("He found them", "s", -0.9), None, -11.0, 0, 0.3, 0.0,
+          "small ice crack in the gap before 'He found them.'", fx="ice", dur=1.0, offset=3.8, pan=-0.3),
+        # --- the rescue climb toward Hall
+        C("FL29", F, icy, A("climbed back up toward Hall", "s", -0.5), A("The wind stopped them", "s", 0.6), -13.0, 0.8, 1.5, -4.0,
+          "Ang Dorje and Lhakpa Chhiri climbing", fx="steps", pan=-0.2, offset=10.0),
+        C("FL30", F, gasp, A("climbed back up toward Hall", "s", -0.5), A("The wind stopped them", "s", 0.6), -14.0, 0.8, 1.5, -4.0,
+          "climbing breath", fx="breath", pan=0.1, offset=4.0, rate=(1.05, 1.1)),
+        C("FL31", F, harness, A("with oxygen and a thermos", "e", 0.1), None, -9.0, 0, 0.4, 0.0,
+          "bottles and thermos clink in the gap", fx="metal", dur=2.0, offset=6.6, pan=0.3),
+        # --- helicopter (rows 63-64): distant -> close pass on 'no place for us to land' -> away
+        C("FL32", F, heli, A("On May the thirteenth", "s", -1.0), A("Weathers lost his right hand", "e", 1.0), -12.0, 4.0, 3.0, -5.0,
+          "helicopter rises from distant to close across the rescue lines (rows 63-64)", fx="heli", offset=2.0, rate=(1.05, 1.05), loop=False),
+        # --- close: prayer flags (row 67), porters (row 67a)
+        C("FL33", F, G + "flag_flutter_01.flac", A("What would you have done", "e", 0.3), A("For him, it was a matter of respect", "e", 1.0),
+          -8.0, 1.5, 2.5, -5.0, "gentle prayer-flag flutter under the slow-motion flags (row 67)", fx="fabric"),
+        C("FL34", F, crunch, A("The people who made the climb possible", "s", -1.0), A("The people who made the climb possible", "e", 1.5),
+          -12.0, 0.6, 1.2, -4.0, "porters' footsteps on the moraine path (row 67a)", fx="steps", pan=0.25, offset=0.3),
+        C("FL35", F, boots, A("The people who made the climb possible", "s", -0.9), A("The people who made the climb possible", "e", 1.5),
+          -13.0, 0.6, 1.2, -4.0, "the second porter", fx="steps", pan=-0.25, offset=6.0, rate=(0.97, 0.97)),
+    ]
+
+
 FIELDS = ["cue_id", "start_s", "end_s", "layer", "file", "gain_db", "fade_in_s", "fade_out_s", "duck_db",
-          "file_offset_s", "loop", "ramp_db", "start_anchor", "end_anchor", "why", "notes"]
+          "file_offset_s", "loop", "ramp_db", "fx", "pan", "rate_start", "rate_end", "start_anchor", "end_anchor", "why", "notes"]
 
 
 def build(force_v1=False, out=HERE / "cue_sheet.csv"):
@@ -330,12 +472,15 @@ def build(force_v1=False, out=HERE / "cue_sheet.csv"):
             continue
         e, ea = (c["end"].resolve(tl) if c["end"] is not None else (None, ""))
         f = c["file"]
-        if f and c["end"] is None:  # one-shot: length of the file, aligned by sync
+        sync = c["sync"]
+        if isinstance(sync, str):  # "len+x": the file ends x s before the anchor
+            sync = sf.info(HERE / f).duration + float(sync[4:])
+        if f and c["end"] is None:  # one-shot: length of the file (or dur), aligned by sync
             n = sf.info(HERE / f).duration
-            s = s - c["sync"]
-            e = s + n - c["offset"]
-        elif f and c["sync"]:
-            s = s - c["sync"]
+            s = s - sync
+            e = s + (c["dur"] if c["dur"] else (n - c["offset"]) / c["rate"][0])
+        elif f and sync:
+            s = s - sync
         if e is None:
             missing.append(f"{c['cue_id']}: end anchor {c['end']} not found")
             continue
@@ -351,6 +496,7 @@ def build(force_v1=False, out=HERE / "cue_sheet.csv"):
         out_rows.append(dict(cue_id=c["cue_id"], start_s=f"{s:.3f}", end_s=f"{e:.3f}", layer=c["layer"], file=f,
                              gain_db=f"{c['gain']:.1f}", fade_in_s=c["fin"], fade_out_s=c["fout"], duck_db=f"{duck:.1f}",
                              file_offset_s=f"{off:.3f}", loop="yes" if loop else "no", ramp_db=f"{c['ramp']:.1f}",
+                             fx=c["fx"], pan=f"{c['pan']:.2f}", rate_start=f"{c['rate'][0]:.3f}", rate_end=f"{c['rate'][1]:.3f}",
                              start_anchor=repr(c["start"]), end_anchor=repr(c["end"]) if c["end"] is not None else "(one-shot)",
                              why=c["why"], notes=c["notes"]))
     out_rows.sort(key=lambda r: float(r["start_s"]))
