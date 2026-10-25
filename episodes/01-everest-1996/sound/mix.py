@@ -533,6 +533,9 @@ PREVIEWS = {
     "score": [("In the spring of 1996", "s", -2.5, "One of his clients knew exactly", "s", 3.0),       # MUS1 + motif hint
               ("Please don't worry too much", "s", -0.3, "India now plans to bring him home", "e", 2.5),  # no music under the call -> MUS3
               ("Ngawang Topche", "s", -0.6, "__end__", "", 0.0)],                                       # MUS4 names -> resolution
+    "final": [("Not all of them would come back down", "s", -2.5, "Not all of them would come back down", "e", 2.3),   # the hook, bare
+              ("Whatever the reason, the ropes weren't ready", "s", -2.0, "At one-seventeen", "s", 4.0),       # Mordor in, tick-locked, its ending, clock takes over
+              ("Then the storm arrived in full", "s", -2.5, "Higher up, Scott Fischer had collapsed", "s", 2.0)],  # Viral Dirge under the storm
     "library": [("Whatever the reason, the ropes weren't ready", "s", -1.5, "At one-seventeen", "s", 5.0),  # Mordor: queue clock lock, own ending, clock takes over
                 ("Andy Harris was never found", "s", -1.0, "Higher up, Scott Fischer had collapsed", "s", 4.0),  # Viral Dirge under the storm
                 ("Weathers lost his right hand", "s", -1.0, "Three of Rob Hall's clients turned around", "s", 4.0)],  # Love's Aftermath, Lopsang

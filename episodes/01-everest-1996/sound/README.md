@@ -4,6 +4,9 @@ The aim is intense and cinematic, never cheesy. The sound sits under a calm narr
 35+ audience who often watch on TV. Dialogue comes first: every bed ducks under the voice, and
 the big moments are made with **silence and a stopped clock**, not with noise.
 
+> **Rough-cut audio: `mix/ep01_mix_final.wav`** (stems: `mix/stems/ep01_*_final.flac`, markers: `mix/markers_final.csv`). See "FINAL" at the end.
+> v2–v5 are kept for A/B only.
+
 Audio files are gitignored (`episodes/*/sound/**/*.wav|flac|mp3|ogg`). Only the code, the cue
 sheet and the docs are tracked. Nothing here has been listened to by a person yet; every check
 below is a measurement (see "Quality checks").
@@ -31,7 +34,9 @@ below is a measurement (see "Quality checks").
 | `candidates/` | The creator's 10 YouTube Audio Library candidates (MP3, gitignored) |
 | `music/analyse_candidates.py` → `music/candidates_report.json` | Measures every candidate: key, tuning, tempo and beat stability, loudness curve, percussion, spectrum vs the voice band, stereo width |
 | `music/prepare_library.py` → `music/library/*.wav/.mp3`, `library_report.json` | v5: phrase-aware re-cuts of the three chosen library tracks, fitted to their slots |
-| `music/music_slots_v4.json` | The score-only v4 slot set, kept for A/B |
+| `music/music_slots_v4.json` / `music_slots_v5.json` | The v4 (score only) and v5 (score plus three library cues) slot sets, kept for A/B |
+| `music/music_slots_final.json` (= `music_slots.json`, the default) | **FINAL** music set: v4 score + MUS_STORM + the later, quieter MUS_CLIMB |
+| `mix/ep01_mix_final.*`, `ep01_preview90_final.mp3`, `stems/*_final.flac`, `measure_final.json`, `markers_final.csv` | **FINAL mix: the audio for the rough cut** |
 | `mix/ep01_mix_v5.*`, `ep01_preview120_v5.mp3`, `stems/*_v5.flac` | v5: score plus three library cues (climb, storm, Lopsang); the preview covers those three moments |
 | `mix/ep01_mix_v4_score.*`, `ep01_preview120_v4_score.mp3`, `stems/ep01_music_v4_score.flac` | v4: the v3 mix plus the score, a 2-minute preview (setup, the Jan Arnold call into MUS3, the names to the end), and the music stem |
 | `mix/markers_<v>.csv` | Music slots, impacts and signature moments with 30 fps timecodes, for markers in the editor |
@@ -464,9 +469,57 @@ The original score stays the backbone: it carries the leitmotif, and no candidat
 cd episodes/01-everest-1996/sound/music
 /data/gpfs/projects/punim0406/anaconda3/envs/node22/bin/python analyse_candidates.py   # ~3 min, the measurements
 /data/gpfs/projects/punim0406/anaconda3/envs/node22/bin/python prepare_library.py      # ~1 min, the three re-cuts
-cd .. && sbatch mix.slurm --keep-cues --tag v5 --music --preview library
+cd .. && sbatch mix.slurm --keep-cues --tag v5 --music --music-config music/music_slots_v5.json --preview library
 ```
 Rubber Band (`rubberband` 4.0, conda-forge) and librosa are in node22.
 
 **Licence:** see `../sources.md`. The creator must check each track's Audio Library page. If it says "Attribution required", paste the attribution text into the video description.
+
+## FINAL (25 Oct): the audio for the rough cut
+
+**`mix/ep01_mix_final.wav` / `.mp3`.** Stems: `mix/stems/ep01_{dialog,ambience,drones,sfx,foley,music}_final.flac`.
+Markers: `mix/markers_final.csv`. Report: `mix/measure_final.json`. The 97 s preview is `mix/ep01_preview90_final.mp3`:
+1. the "Not all of them would come back down" hook, with no music
+2. Mordor coming in, tick-locked, through its ending into the clock takeover
+3. the storm with Viral Dirge
+
+**What it is.** The v4 score (MUS1–MUS4, with the leitmotif) plus two library cues. The music set is `music/music_slots_final.json`, which is also the default `music_slots.json`.
+
+| Slot | Span (s) | Source |
+| --- | --- | --- |
+| MUS1 setup | 49.6–161.7 | score |
+| **MUS_CLIMB** | **239.2–282.3** | The Road To Mordor (Ezra Lipp), tick-locked 150 bpm version |
+| MUS2 lens 1 | 351.3–424.4 | score |
+| **MUS_STORM** | **486.9–528.6** | Viral Dirge (Ryan Stasik), exactly as in v5 |
+| MUS3 the eight | 810.3–840.6 | score |
+| MUS4 names | 952.8–1034.4 | score |
+
+**Decisions and why**
+- **Lopsang stays bare (pad only, as in v4); Love's Aftermath is not used.** MUS3 (the eight who died) ends at 840.6 s. Another grief cue at 869 s would put two mourning cues back to back, 30 s apart, and blunt both. The D-minor pad D10 already gives Lopsang weight without music telling the viewer what to feel.
+- **Mordor comes in later and lower, so the hook lands and the clock leads.**
+  - "Not all of them would come back down" now plays over beds and foley only; the music stem is digitally silent from 161.7 to 239.2 s.
+  - Mordor enters on "Whatever the reason, the ropes weren't ready." Its 1.5 s fade-in completes exactly on a 75 bpm tick-grid beat (240.69 s, the K03 grid), so the entry sounds intentional and the queue clock and Mordor share one pulse.
+  - The audio is the same tick-locked, pitch-preserved 150 bpm cue as v5, sliced from the v5 file (same level per moment). Its own final hit still lands at 280.3 s, in the pause after "The rule worked, for the people who obeyed it." From "At one-seventeen" the clocks and the heartbeat carry the decision with no music.
+  - The mix gain is −7 dB (v5: −5 dB). Measured against v5 over 245–279 s it is −1.65 dB, because the voice guard now has less to cut.
+  - The tick and foley stay dominant: Mordor's momentary median is −35.4 LUFS-M during words and −30.4 in the gaps, at most −27.3.
+- **Viral Dirge carries the storm.** It is a dark bass pulse with about 90 % of its energy below 150 Hz, so it adds weight under the wind without entering the voice band. It enters at the end of the reverse swell on "Then the storm arrived in full" and dies away into Lopsang's words before the B♭-minor pad.
+
+Re-run (after `music/prepare_library.py`, which also writes `music/library/MUS_CLIMB_final_road_to_mordor.wav`):
+```bash
+cd episodes/01-everest-1996/sound && sbatch mix.slurm --keep-cues --tag final --music --preview final
+```
+
+### Measured (FINAL, `mix/measure_final.json`)
+
+| Check | Result |
+| --- | --- |
+| Mix | **−14.04 LUFS, −1.26 dBTP**, 0 clipped samples, limiter at most 3.5 dB of gain reduction |
+| Music vs voice while a word sounds (2,532 windows) | **Median −21.0 dB**, p95 −16.2, max −12.6. Per-slot medians run from −20.1 (storm) to −21.6 (climb) |
+| Rise in the gaps | −34.7 LUFS-M during words, −29.1 in gaps: **+5.5 dB** |
+| Beds + music under speech (≤ −20 LUFS-S) | **Pass: −21.58** (the loudest window is the accelerating tick, which has no music) |
+| Spectrum vs dialog during words (music minus dialog) | 63 Hz −8.4 (bass, below the voice) · 125 Hz −20.3 · 250 Hz −23.0 · 500 Hz −23.5 · 1 kHz −21.2 · 2 kHz −21.7 · 4 kHz −19.3 · 8 kHz −22.7 dB |
+| No-music zones | **Digital silence**: the Jan Arnold call, the "So he waited" stop and the Weathers near-silence. The "Not all of them…" hook is also free of music |
+| Silence windows | Identical to v4/v5 (Weathers at most −35.3 LUFS-M, Jan Arnold at most −33.9, the dead stops' medians −46/−47) |
+
+Nobody has listened to FINAL yet. A listening pass is the remaining check, especially Mordor's entry, Viral Dirge's character, and the quieter words in MUS1 and MUS2, where the music comes within 13–18 dB of the voice.
 

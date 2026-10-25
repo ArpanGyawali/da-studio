@@ -7,8 +7,8 @@ measurement (see candidates_report.json and README "Library candidates").
     -> music/library/<SLOT>_<slug>.wav (48 kHz stereo 24-bit, -23 LUFS-I, exactly the slot length,
        leading silence where the music starts after the slot edge) + .mp3 + library_report.json
 
-Slots (start/end anchors) are read from music_slots.json, the same file mix.py uses, so the cuts
-and the mix agree. Recipes:
+Slots (start/end anchors) are read from music_slots_v5.json (and music_slots_final.json for the FINAL
+climb cue), the files mix.py uses, so the cuts and the mix agree. Recipes:
   CLIMB    The Road To Mordor (E minor/Phrygian, 152.0 bpm). Time-stretched to 150 bpm with
            Rubber Band (R3 engine, pitch kept), so its beat falls on every tick of the 75 bpm
            queue clock (K03). Intro + build kept, the middle plateau cut out on the beat grid,
@@ -45,7 +45,7 @@ OUT = HERE / "library"
 TMP = HERE / "_lib_tmp"
 RB = "/data/gpfs/projects/punim0406/anaconda3/envs/node22/bin/rubberband"
 FF = "/data/gpfs/projects/punim0401/Arpan/wap-std/wap-studio/.venv/lib/python3.9/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v7.0.2"
-CFG = json.loads((HERE / "music_slots.json").read_text())
+CFG = json.loads((HERE / "music_slots_v5.json").read_text())  # v5 slot spans (the cuts are made against these)
 W, ROWS, VER = timings.load()
 TL = timings.Timeline(ROWS, timings.wav_seconds(W))
 CUES = {r["cue_id"]: r for r in __import__("csv").DictReader(open(SOUND / "cue_sheet.csv"))}
@@ -276,12 +276,43 @@ def lopsang():
         join_chroma_similarity=round(sim, 3), join_level_step_db=round(lev, 1), onset_after_child=bool(hit))
 
 
+def climb_final(v5_info):
+    """FINAL: the same tick-locked Mordor cue as v5, but entering on "Whatever the reason, the ropes
+    weren't ready." (so the "Not all of them would come back down" hook lands bare). It is sliced from
+    the v5 file at the same level per moment (the mix gain is 2 dB lower, in music_slots_final.json),
+    with a 1.5 s fade-in that completes exactly on a 75 bpm tick-grid beat (the K03 grid)."""
+    cfg = json.loads((HERE / "music_slots_final.json").read_text())["slots"]["MUS_CLIMB"]
+    s0_v5 = span("MUS_CLIMB")[0]
+    s0, s1 = A(cfg["start"]), A(cfg["end"])
+    x, _ = sf.read(SOUND / v5_info["file"], dtype="float64", always_2d=True)
+    k03 = float(CUES["K03"]["start_s"])
+    beat = k03 - 0.8 * np.floor((k03 - (s0 + 1.45)) / 0.8)   # first tick-grid beat >= anchor + 1.45 s
+    while beat - 0.8 >= s0 + 1.45:
+        beat -= 0.8
+    out = x[int(round((s0 - s0_v5) * SR)): int(round((s0 - s0_v5) * SR)) + int(round((s1 - s0) * SR))].copy()
+    k = int(round((beat - s0) * SR))
+    out[:k] *= (0.5 - 0.5 * np.cos(np.linspace(0, np.pi, k)))[:, None]
+    return "MUS_CLIMB", "final_road_to_mordor", out, dict(
+        source=v5_info["source"], derived_from=v5_info["file"], slot_start_s=round(s0, 3), fade_in_ends_on_tick_beat_s=round(beat, 3),
+        own_final_hit_at_s=v5_info["own_final_hit_at_s"], note="level per moment identical to v5; mix gain -2 dB vs v5")
+
+
 def main():
     rep = {}
     for fn in (climb, storm, lopsang):
         slot, slug, x, info = fn()
         rep[slot] = write(slot, slug, x, info)
         print(slot, json.dumps(rep[slot]))
+    if (HERE / "music_slots_final.json").exists():
+        slot, slug, x, info = climb_final(dict(rep["MUS_CLIMB"]))
+        sl = slot + "_final"
+        p = OUT / f"{slot}_{slug}.wav"
+        sf.write(p, x.astype(np.float32), SR, subtype="PCM_24")
+        subprocess.run([FF, "-hide_banner", "-loglevel", "error", "-nostdin", "-y", "-i", str(p), "-c:a", "libmp3lame", "-b:a", "256k",
+                        str(p.with_suffix(".mp3"))], check=True)
+        info.update(file=str(p.relative_to(SOUND)), seconds=round(len(x) / SR, 3))
+        rep[sl] = info
+        print(sl, json.dumps(info))
     (HERE / "library_report.json").write_text(json.dumps(rep, indent=1))
     for p in TMP.glob("*"):
         p.unlink()

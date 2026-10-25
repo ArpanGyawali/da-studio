@@ -1,0 +1,168 @@
+{
+  "_doc": [
+    "Music for the four slots, read by mix.py --music (v4 onwards). Paths are relative to sound/.",
+    "Each slot is placed at its MUSn span from cue_sheet.csv (which re-anchors to the narration).",
+    "file: WAV/FLAC/MP3 (any rate, mono or stereo). gain_db: applied to the file as it is (the score cues are -23 LUFS-I, like the library beds; a YouTube Audio Library track is usually -14 to -16 LUFS, so start around -13 to -15 dB).",
+    "offset_s: where to start inside the file. fade_in_s / fade_out_s: extra fades in the mix (the score cues already carry their own musical fades, so 0). loop: repeat a file shorter than the slot.",
+    "duck_db: how far the music drops under speech (sidechain from the narration; timing below). The guard then keeps it at least guard_db under the voice wherever words are spoken.",
+    "duck_attack_s / duck_release_s: the music's own sidechain timing (faster release than the beds, so it rises in the gaps). The guard compares against the voice level peak-held over +-1 s.",
+    "To audition a library track: copy it into music/candidates/, point the slot's file at it, set gain_db, and re-run: sbatch mix.slurm --keep-cues --tag v4_lib --music --preview score",
+    "Set file to \"\" to leave a slot empty.",
+    "v5 adds library slots (MUS_CLIMB, MUS_STORM, MUS_LOPSANG) with their own start/end anchors [phrase, 's'|'e', offset]; their files are cut by music/prepare_library.py from sound/candidates/. music_slots_v4.json = the score-only v4 set (A/B: --music-config music/music_slots_v4.json)."
+  ],
+  "duck_db": -9.0,
+  "duck_attack_s": 0.2,
+  "duck_release_s": 0.5,
+  "guard_db": 18.0,
+  "slots": {
+    "MUS1": {
+      "file": "music/score/MUS1_setup.wav",
+      "gain_db": -5.0,
+      "offset_s": 0.0,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "loop": false,
+      "duck_db": -9.0
+    },
+    "MUS_CLIMB": {
+      "file": "music/library/MUS_CLIMB_road_to_mordor.wav",
+      "source": "The Road To Mordor - Ezra Lipp (YouTube Audio Library)",
+      "start": [
+        "Not all of them would come back down",
+        "e",
+        0.1
+      ],
+      "end": [
+        "At one-seventeen",
+        "s",
+        1.4
+      ],
+      "gain_db": -5.0,
+      "offset_s": 0.0,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "loop": false,
+      "duck_db": -9.0
+    },
+    "MUS2": {
+      "file": "music/score/MUS2_lens1.wav",
+      "gain_db": -5.0,
+      "offset_s": 0.0,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "loop": false,
+      "duck_db": -9.0
+    },
+    "MUS_STORM": {
+      "file": "music/library/MUS_STORM_viral_dirge.wav",
+      "source": "Viral Dirge - Ryan Stasik (YouTube Audio Library)",
+      "start": [
+        "Then the storm arrived in full",
+        "s",
+        -1.2
+      ],
+      "end": [
+        "Higher up, Scott Fischer had collapsed",
+        "s",
+        1.0
+      ],
+      "gain_db": -4.0,
+      "offset_s": 0.0,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "loop": false,
+      "duck_db": -9.0
+    },
+    "MUS3": {
+      "file": "music/score/MUS3_eight.wav",
+      "gain_db": -4.5,
+      "offset_s": 0.0,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "loop": false,
+      "duck_db": -9.0
+    },
+    "MUS_LOPSANG": {
+      "file": "music/library/MUS_LOPSANG_loves_aftermath.wav",
+      "source": "Love's Aftermath - Asher Fulero (YouTube Audio Library)",
+      "start": [
+        "And Lopsang Jangbu?",
+        "s",
+        -0.6
+      ],
+      "end": [
+        "He left a two-month-old child",
+        "e",
+        3.0
+      ],
+      "gain_db": -5.0,
+      "offset_s": 0.0,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "loop": false,
+      "duck_db": -9.0
+    },
+    "MUS4": {
+      "file": "music/score/MUS4_names.wav",
+      "gain_db": -4.5,
+      "offset_s": 0.0,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "loop": false,
+      "duck_db": -9.0
+    }
+  },
+  "library_example": {
+    "_doc": "Shape of a library swap (not used): copy into slots.MUS3 and adjust.",
+    "MUS3": {
+      "file": "music/candidates/<track name>.mp3",
+      "gain_db": -14.0,
+      "offset_s": 12.0,
+      "fade_in_s": 3.0,
+      "fade_out_s": 3.0,
+      "loop": false,
+      "duck_db": -9.0
+    }
+  },
+  "no_music_zones": [
+    {
+      "name": "Jan Arnold call",
+      "start": [
+        "Hi, my sweetheart",
+        "s",
+        -1.0
+      ],
+      "end": [
+        "Please don't worry too much",
+        "e",
+        1.0
+      ]
+    },
+    {
+      "name": "'So he waited' dead stop",
+      "start": [
+        "So he waited",
+        "s",
+        -0.5
+      ],
+      "end": [
+        "After three o'clock",
+        "s",
+        -0.4
+      ]
+    },
+    {
+      "name": "Weathers near-silence",
+      "start": [
+        "They made the call almost anyone",
+        "e",
+        -1.0
+      ],
+      "end": [
+        "He walked into camp",
+        "s",
+        0.0
+      ]
+    }
+  ]
+}

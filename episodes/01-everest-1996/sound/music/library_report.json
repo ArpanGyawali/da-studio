@@ -47,5 +47,15 @@
   "file": "music/library/MUS_LOPSANG_loves_aftermath.wav",
   "seconds": 24.2,
   "lufs_i": -23.0
+ },
+ "MUS_CLIMB_final": {
+  "source": "The Road To Mordor - Ezra Lipp.mp3",
+  "derived_from": "music/library/MUS_CLIMB_road_to_mordor.wav",
+  "slot_start_s": 239.213,
+  "fade_in_ends_on_tick_beat_s": 240.694,
+  "own_final_hit_at_s": 280.29,
+  "note": "level per moment identical to v5; mix gain -2 dB vs v5",
+  "file": "music/library/MUS_CLIMB_final_road_to_mordor.wav",
+  "seconds": 43.09
  }
 }
