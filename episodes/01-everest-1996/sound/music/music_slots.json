@@ -7,7 +7,8 @@
     "duck_db: how far the music drops under speech (sidechain from the narration; timing below). The guard then keeps it at least guard_db under the voice wherever words are spoken.",
     "duck_attack_s / duck_release_s: the music's own sidechain timing (faster release than the beds, so it rises in the gaps). The guard compares against the voice level peak-held over +-1 s.",
     "To audition a library track: copy it into music/candidates/, point the slot's file at it, set gain_db, and re-run: sbatch mix.slurm --keep-cues --tag v4_lib --music --preview score",
-    "Set file to \"\" to leave a slot empty."
+    "Set file to \"\" to leave a slot empty.",
+    "v5 adds library slots (MUS_CLIMB, MUS_STORM, MUS_LOPSANG) with their own start/end anchors [phrase, 's'|'e', offset]; their files are cut by music/prepare_library.py from sound/candidates/. music_slots_v4.json = the score-only v4 set (A/B: --music-config music/music_slots_v4.json)."
   ],
   "duck_db": -9.0,
   "duck_attack_s": 0.2,
@@ -16,6 +17,26 @@
   "slots": {
     "MUS1": {
       "file": "music/score/MUS1_setup.wav",
+      "gain_db": -5.0,
+      "offset_s": 0.0,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "loop": false,
+      "duck_db": -9.0
+    },
+    "MUS_CLIMB": {
+      "file": "music/library/MUS_CLIMB_road_to_mordor.wav",
+      "source": "The Road To Mordor - Ezra Lipp (YouTube Audio Library)",
+      "start": [
+        "Not all of them would come back down",
+        "e",
+        0.1
+      ],
+      "end": [
+        "At one-seventeen",
+        "s",
+        1.4
+      ],
       "gain_db": -5.0,
       "offset_s": 0.0,
       "fade_in_s": 0.0,
@@ -32,9 +53,49 @@
       "loop": false,
       "duck_db": -9.0
     },
+    "MUS_STORM": {
+      "file": "music/library/MUS_STORM_viral_dirge.wav",
+      "source": "Viral Dirge - Ryan Stasik (YouTube Audio Library)",
+      "start": [
+        "Then the storm arrived in full",
+        "s",
+        -1.2
+      ],
+      "end": [
+        "Higher up, Scott Fischer had collapsed",
+        "s",
+        1.0
+      ],
+      "gain_db": -4.0,
+      "offset_s": 0.0,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "loop": false,
+      "duck_db": -9.0
+    },
     "MUS3": {
       "file": "music/score/MUS3_eight.wav",
       "gain_db": -4.5,
+      "offset_s": 0.0,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "loop": false,
+      "duck_db": -9.0
+    },
+    "MUS_LOPSANG": {
+      "file": "music/library/MUS_LOPSANG_loves_aftermath.wav",
+      "source": "Love's Aftermath - Asher Fulero (YouTube Audio Library)",
+      "start": [
+        "And Lopsang Jangbu?",
+        "s",
+        -0.6
+      ],
+      "end": [
+        "He left a two-month-old child",
+        "e",
+        3.0
+      ],
+      "gain_db": -5.0,
       "offset_s": 0.0,
       "fade_in_s": 0.0,
       "fade_out_s": 0.0,

@@ -18,3 +18,5 @@ pyloudnorm==0.2.0
 #   conda install -p /data/gpfs/projects/punim0406/anaconda3/envs/node22 -c conda-forge --override-channels fluidsynth   # 2.6.1
 # SoundFont (MIT, ~216 MB, gitignored): data/raw/soundfonts/MuseScore_General.sf2 from
 #   https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/
+librosa==0.11.0         # candidate analysis + library re-cuts (music/analyse_candidates.py, prepare_library.py)
+#   + Rubber Band 4.0 CLI from conda-forge (time-stretch, pitch kept): conda install -p <node22> -c conda-forge rubberband

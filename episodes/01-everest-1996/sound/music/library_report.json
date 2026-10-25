@@ -1,0 +1,51 @@
+{
+ "MUS_CLIMB": {
+  "source": "The Road To Mordor - Ezra Lipp.mp3",
+  "tempo_src_bpm": 152.02,
+  "stretch_ratio": 1.01346,
+  "engine": "Rubber Band R3, pitch preserved",
+  "file_starts_at_s": 200.354,
+  "cut_track_s": [
+   52.83,
+   97.03
+  ],
+  "beats_removed": 112,
+  "join_chroma_similarity": 0.986,
+  "join_level_step_db": 0.0,
+  "own_final_hit_at_s": 280.29,
+  "tick_lock": "beats on K03 ticks (K03 starts 241.494); every 2nd beat = one 75 bpm tick",
+  "file": "music/library/MUS_CLIMB_road_to_mordor.wav",
+  "seconds": 82.75,
+  "lufs_i": -23.0
+ },
+ "MUS_STORM": {
+  "source": "Viral Dirge - Ryan Stasik.mp3",
+  "bass_entry_in_track_s": 16.3,
+  "bass_entry_lands_at_s": 488.007,
+  "beat_s": 0.4992,
+  "bass_cycle_s": 7.99,
+  "cycles_full": 4,
+  "dies_away_from_s": 519.96,
+  "file": "music/library/MUS_STORM_viral_dirge.wav",
+  "seconds": 41.73,
+  "lufs_i": -23.0
+ },
+ "MUS_LOPSANG": {
+  "source": "Love's Aftermath - Asher Fulero.mp3",
+  "opening_s": [
+   0.0,
+   5.55
+  ],
+  "final_phrase_s": [
+   113.75,
+   134.0
+  ],
+  "crossfade_s": 1.6,
+  "join_chroma_similarity": 0.853,
+  "join_level_step_db": 0.3,
+  "onset_after_child": false,
+  "file": "music/library/MUS_LOPSANG_loves_aftermath.wav",
+  "seconds": 24.2,
+  "lufs_i": -23.0
+ }
+}

@@ -28,7 +28,11 @@ below is a measurement (see "Quality checks").
 | `music/score/compose_score.py` | **The original score** (v4): composes MUS1-MUS4 in code (seeded), writes MIDI, renders with FluidSynth + MuseScore_General, masters each cue. See "Score (v4)" |
 | `music/score/MUS{1..4}_*.wav` / `.mp3`, `midi/`, `score_report.json` | The four cues (48 kHz stereo 24-bit, exact slot length, −23 LUFS-I), MP3s for listening, per-part and multi-track MIDI, measurements |
 | `music/music_slots.json` | Which file plays in each slot (default: the score), with gain, offset, fades, ducking and the no-music zones. Swap in library tracks here |
-| `music/candidates/` | Drop YouTube Audio Library candidates here |
+| `candidates/` | The creator's 10 YouTube Audio Library candidates (MP3, gitignored) |
+| `music/analyse_candidates.py` → `music/candidates_report.json` | Measures every candidate: key, tuning, tempo and beat stability, loudness curve, percussion, spectrum vs the voice band, stereo width |
+| `music/prepare_library.py` → `music/library/*.wav/.mp3`, `library_report.json` | v5: phrase-aware re-cuts of the three chosen library tracks, fitted to their slots |
+| `music/music_slots_v4.json` | The score-only v4 slot set, kept for A/B |
+| `mix/ep01_mix_v5.*`, `ep01_preview120_v5.mp3`, `stems/*_v5.flac` | v5: score plus three library cues (climb, storm, Lopsang); the preview covers those three moments |
 | `mix/ep01_mix_v4_score.*`, `ep01_preview120_v4_score.mp3`, `stems/ep01_music_v4_score.flac` | v4: the v3 mix plus the score, a 2-minute preview (setup, the Jan Arnold call into MUS3, the names to the end), and the music stem |
 | `mix/markers_<v>.csv` | Music slots, impacts and signature moments with 30 fps timecodes, for markers in the editor |
 | `mix/measure_<v>.json` | The measurement report |
@@ -362,7 +366,7 @@ Tuning is A = 440 Hz equal temperament, so E1 is 41.20 Hz, the same as the drone
 cd episodes/01-everest-1996/sound/music/score
 /data/gpfs/projects/punim0406/anaconda3/envs/node22/bin/python compose_score.py        # ~40 s, all four (or: ... MUS3)
 cd ../..
-sbatch mix.slurm --keep-cues --tag v4_score --music --preview score                    # v4 mix + 2-min preview
+sbatch mix.slurm --keep-cues --tag v4_score --music --music-config music/music_slots_v4.json --preview score   # v4 (score only)
 sbatch mix.slurm --tag v3 --preview foley                                              # v3 is unchanged without --music
 ```
 `compose_score.py` needs mido and FluidSynth, which are in node22 (see `requirements.txt`). `mix.py` still runs in the chatterbox env.
@@ -405,4 +409,64 @@ v4 is v3 plus the music stem. Every other cue and gain is unchanged.
 
 **Tighten if needed:** if a listen says the music is still too close on the quieter words, set
 `guard_db` to 20 or `duck_db` to −10 in `music_slots.json` and re-run the mix. Re-composing is not needed.
+
+## Library candidates and v5 (25 Oct)
+
+The creator added 10 YouTube Audio Library tracks to `sound/candidates/`. All were judged **by measurement only**
+(`music/analyse_candidates.py` → `music/candidates_report.json`); nobody has listened yet.
+
+**Measurement limits:**
+- **Vocals:** there is no reliable vocal detector here. The three tracks used have almost no energy above 4 kHz (0–2 %), so they carry no sibilants, which makes sung words very unlikely. Confirm by ear.
+- **Mood:** the mood column is an inference from key, tempo, percussion and spectrum.
+
+The original score stays the backbone: it carries the leitmotif, and no candidate measured as clearly better in a score slot. The library tracks fill three **new** places where there was only drones and wind. Music still comes and goes: the summit decision (1:17 to "So he waited"), the night, the triage, lens 2, the Weathers near-silence, the Jan Arnold call and the closing question all stay without music.
+
+### Verdicts
+
+| Track | Measured | Verdict |
+| --- | --- | --- |
+| **The Road To Mordor** (Ezra Lipp) | **E minor / E Phrygian** (bass E, G#, C, A, F), tuning 0 cents (the E drone exactly). 152.0 bpm, very steady (beat SD 29 ms over 306 beats). Low percussion (HPSS share 0.09), bass-heavy (41–76 % below 150 Hz). Builds from −18 to −10 LUFS-S over 60 s, then a plateau; its own ending is a drop, a final hit and a decay (118–130 s) | **USE: new slot MUS_CLIMB, 199.6–282.3 s, the climb.**<br>• **How:** time-stretched 152 → 150 bpm with Rubber Band R3, pitch kept (tuning after +1 cent). Beat-locked so every second beat falls on a tick of the 75 bpm queue clock K03 (median 17 ms off the tick grid). Intro and build kept; 112 beats of the plateau removed with one join on the beat grid (track 52.8 s → 97.0 s, chroma similarity 0.986, 0 dB level step, 120 ms cross-fade).<br>• **Where it lands:** it enters in the 2.5 s pause after "Not all of them would come back down". Its own final hit lands at **280.3 s**, in the pause after "The rule worked, for the people who obeyed it." From "At one-seventeen" the 75 bpm clock, the heartbeat and the accelerating tick own the decision without music.<br>• **Why:** the same key as the climb drone, the tick tempo, a measured build, a natural ending, and no drums |
+| **Viral Dirge** (Ryan Stasik) | G minor, a descending C–B♭–G bass figure in 8-second cycles. 117.5 bpm (beat 0.499 s). **89–91 % of its energy below 150 Hz, only 9–10 % in 150 Hz–4 kHz**: almost nothing in the voice band. Intro 0–16 s, then a plateau at −7 LUFS-S | **USE: new slot MUS_STORM, 486.9–528.6 s, "Then the storm arrived in full" → Lopsang.**<br>• **How:** the bass entry (track 16.3 s) lands where the reverse swell R03 ends (488.0 s), with 0.9 s of the intro before it. Four whole bass cycles, then the last 8.6 s dies away from a cycle boundary (520.0 s) as the B♭-minor pad D06 enters for Lopsang's words.<br>• **Why:** a dark pulse that sits under the wind and out of the voice band. There is no drone in that span, so the G minor has nothing to clash with. Ending before the B♭-minor pad avoids the D/D♭ clash. It is not 75 or 90 bpm, but no clock runs there |
+| **Love's Aftermath** (Asher Fulero) | **D minor** (r 0.75; bass A–F–D–C–D–F–G, about 0.6 onsets/s). No highs (spectral centroid 512 Hz, nothing above 2 kHz). Percussion share 0.02. Slow and elegiac; its own ending decays from 114 s to 134 s | **USE: new slot MUS_LOPSANG, 868.9–893.1 s, "And Lopsang Jangbu?" → "He left a two-month-old child."**<br>• **How:** the opening (0–5.6 s) joined with a 1.6 s cross-fade to its own final phrase and ending (113.8–134 s; chroma similarity 0.85).<br>• **Why:** it sits on the D-minor pad D10 already there. It gives Lopsang, whom the setup asked us to remember, a quiet musical moment without the leitmotif, which stays the channel's own. It ends as the close begins |
+| Red Shift (The Grey Room / Density & Time) | G minor, tuning **−27 cents**. Steady 107.7 bpm. 86–100 % of its energy in 150 Hz–4 kHz, busy (5.9 bass onsets/s). 240 s; 150–225 s is loud with no percussion | Reject. Its spectrum sits on the voice band, and it is a quarter-tone off our drones. Viral Dirge does the storm job without touching the words |
+| Curse Of Old (Density & Time) | F minor area (D♯m / Fm / A♭), a semitone above E. Kick-band transients, percussion share 0.20–0.25. 84–99 % of its energy in 150 Hz–4 kHz, the busiest mid-range of all ten (flux 0.29) | Reject. Drums plus dense mid-range would mask the narration. A −1 semitone shift would fix the key but not the density |
+| Kayak (The Grey Room / Density & Time) | E major area (E / F♯m / C♯m), tuning +23 cents. Ambient 0–90 s with almost no percussion. Builds to a bass-heavy −9 LUFS-S, ending around G | Not used. It is bright and hopeful. The only fitting spot (the helicopter rescue) sits between MUS3 and Lopsang and would overscore that stretch. Kept as a candidate for a later episode or a hopeful re-cut |
+| Restless Heart (Jimena Contreras) | D minor (r 0.9), 152 bpm (76 half-time). **Drum sections at 30–45 s and 75–90 s** (percussion share 0.30–0.34) | Reject. The drums would fight the clocks in the climb, and D minor sits against the E climb drone. Mordor does that job in key |
+| Duty Calls (Rod Kim) | D major, 136 bpm. Sub-heavy (54 % below 63 Hz), percussion share 0.3, hi-hat/air energy 4–10 % | Reject: driving, heroic action energy |
+| Never Don't Stop (Schwartzy) | C major, 117.5 bpm. A kick enters at 45 s (kick peakiness 13). Quiet master (−22.7 LUFS) | Reject: an upbeat groove, wrong tone |
+| Tiptoe (Nat Keefe) | G minor, a very clear 117.5 bpm (tempo clarity 7.2, the highest). Narrow stereo (side/mid 0.27), plucked and bright (air up to 8 %) | Reject: a "sneaky" comic-suspense character, wrong for real deaths |
+
+### What v5 does differently from v4
+- Three library cues are added on their own narration anchors in `music/music_slots.json`: MUS_CLIMB, MUS_STORM and MUS_LOPSANG.
+- The four score cues are unchanged.
+- **Music timeline v5:** MUS1 50–162, CLIMB 200–282, MUS2 351–424, STORM 487–529, MUS3 810–841, LOPSANG 869–893, MUS4 953–1034 s. That is 7 cues and about 445 s, 43 % of the episode.
+- **Stretches with no music:** the cold open, 162–200, the decision 282–351, 424–487, the whole night / triage / lens 2 / Weathers / Jan Arnold stretch (529–810), the rescue (841–869), and the close up to the names.
+- Library cues get the same treatment as the score: voice-pocket EQ, −23 LUFS-I, ducking −9 dB (200 ms attack, 500 ms release), and the 18 dB voice guard.
+- `mix.py` changes:
+  - It reads slots with their own `start`/`end` anchors.
+  - `--music-config` picks a slot set (v4 = `music/music_slots_v4.json`).
+  - `--preview library` gives `ep01_preview120_v5.mp3` (125 s): the queue clock into Mordor's ending and the clock takeover, the storm with Viral Dirge, and Lopsang with Love's Aftermath.
+  - `markers_v5.csv` now lists every music span actually placed.
+
+### Measured (v5, `mix/measure_v5.json`)
+
+| Check | Result |
+| --- | --- |
+| Mix | **−14.04 LUFS, −1.26 dBTP**, 0 clipped samples, limiter at most 3.5 dB of gain reduction |
+| Music vs voice while a word sounds (2,954 windows) | **Median −21.0 dB**, p95 −16.1, max −12.3. Per slot, the median is −20.1 (storm) to −21.8 (Lopsang); the climb maximum is −4.0 dB over all speech windows |
+| Rise in the gaps | Music momentary median −34.7 LUFS-M during words and −29.4 in gaps: **+5.3 dB** |
+| Beds + music under speech (≤ −20 LUFS-S) | **Pass: −21.57.** Unchanged from v3/v4: the loudest window is still the accelerating tick, which has no music |
+| Spectrum vs dialog during words (music minus dialog) | 63 Hz −8.1 (the Dirge and Mordor bass, below the voice) · 125 Hz −20.3 · 250 Hz −23.2 · 500 Hz −23.9 · 1 kHz −21.2 · 2 kHz −22.1 · 4 kHz −19.5 · 8 kHz −20.9 dB |
+| No-music zones | **Digital silence** for the Jan Arnold call, the "So he waited" stop and the Weathers near-silence. The silence windows are identical to v4 |
+
+**Re-run:**
+```bash
+cd episodes/01-everest-1996/sound/music
+/data/gpfs/projects/punim0406/anaconda3/envs/node22/bin/python analyse_candidates.py   # ~3 min, the measurements
+/data/gpfs/projects/punim0406/anaconda3/envs/node22/bin/python prepare_library.py      # ~1 min, the three re-cuts
+cd .. && sbatch mix.slurm --keep-cues --tag v5 --music --preview library
+```
+Rubber Band (`rubberband` 4.0, conda-forge) and librosa are in node22.
+
+**Licence:** see `../sources.md`. The creator must check each track's Audio Library page. If it says "Attribution required", paste the attribution text into the video description.
 

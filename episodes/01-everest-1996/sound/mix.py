@@ -99,6 +99,7 @@ GUARD_EVENTS = []
 # music (v4): slots filled from music/music_slots.json
 MUSIC_CFG = HERE / "music" / "music_slots.json"
 MUSIC_GUARD_EVENTS = []
+MUSIC_SLOT_SPANS = []
 
 
 def peaking(f0, gain_db, q):
@@ -464,14 +465,26 @@ def render_music(cue_rows, n_total, duck, voice, speech, tl):
     """Place each slot's file (music_slots.json) on its MUSn span: gain x fades x ducking, then mute the
     no-music zones and apply the voice guard."""
     cfg = json.loads(MUSIC_CFG.read_text())
+    MUSIC_SLOT_SPANS.clear()
     duck = music_duck_curve(speech, float(cfg.get("duck_attack_s", 0.3)), float(cfg.get("duck_release_s", 1.0)))
     out = np.zeros((n_total, 2), np.float32)
     info, spans = {}, []
-    for c in cue_rows:
-        sl = cfg["slots"].get(c["cue_id"]) if c["layer"] == "music" else None
-        if not sl or not sl.get("file"):
+    rows = {c["cue_id"]: c for c in cue_rows if c["layer"] == "music"}
+    for cid, sl in cfg["slots"].items():
+        if not sl.get("file"):
             continue
-        s, e = int(float(c["start_s"]) * SR), min(n_total, int(float(c["end_s"]) * SR))
+        if "start" in sl:   # v5 library slots carry their own narration anchors
+            a, b = cuemod.A(*sl["start"]).resolve(tl)[0], cuemod.A(*sl["end"]).resolve(tl)[0]
+            if a is None or b is None:
+                print(f"music: {cid} anchors not found, skipped")
+                continue
+        elif cid in rows:
+            a, b = float(rows[cid]["start_s"]), float(rows[cid]["end_s"])
+        else:
+            continue
+        c = dict(cue_id=cid)
+        s, e = int(a * SR), min(n_total, int(b * SR))
+        MUSIC_SLOT_SPANS.append((cid, s / SR, e / SR, sl.get("source", "original score")))
         x = load(sl["file"])
         off = int(float(sl.get("offset_s", 0)) * SR)
         n = e - s
@@ -520,6 +533,9 @@ PREVIEWS = {
     "score": [("In the spring of 1996", "s", -2.5, "One of his clients knew exactly", "s", 3.0),       # MUS1 + motif hint
               ("Please don't worry too much", "s", -0.3, "India now plans to bring him home", "e", 2.5),  # no music under the call -> MUS3
               ("Ngawang Topche", "s", -0.6, "__end__", "", 0.0)],                                       # MUS4 names -> resolution
+    "library": [("Whatever the reason, the ropes weren't ready", "s", -1.5, "At one-seventeen", "s", 5.0),  # Mordor: queue clock lock, own ending, clock takes over
+                ("Andy Harris was never found", "s", -1.0, "Higher up, Scott Fischer had collapsed", "s", 4.0),  # Viral Dirge under the storm
+                ("Weathers lost his right hand", "s", -1.0, "Three of Rob Hall's clients turned around", "s", 4.0)],  # Love's Aftermath, Lopsang
 }
 
 
@@ -594,6 +610,9 @@ def music_report(stems, voice, speech, sp_blk, frac4, frac30, b_bed, info, spans
 
 def main(argv):
     force_v1, dev, keep, music = "--v1" in argv, "--dev" in argv, "--keep-cues" in argv, "--music" in argv
+    if "--music-config" in argv:  # e.g. music/music_slots_v4.json (score only) for A/B
+        global MUSIC_CFG
+        MUSIC_CFG = HERE / argv[argv.index("--music-config") + 1]
     if keep:
         wav, rows, ver = timings.load(force_v1)
         tl = timings.Timeline(rows, timings.wav_seconds(wav))
@@ -633,7 +652,7 @@ def main(argv):
     if music:
         stems["music"], music_info, music_spans, music_zones, music_gmin, music_cfg = render_music(cue_rows, n_total, duck, voice, speech, tl)
         _cache.clear()
-        print(f"music: {list(music_info)}; guard max {music_gmin:.1f} dB")
+        print(f"music ({MUSIC_CFG.name}): {list(music_info)}; guard max {music_gmin:.1f} dB")
 
     mix = np.stack([voice, voice], 1)
     for k in stems:
@@ -784,7 +803,7 @@ def main(argv):
     report["preview_seconds"] = round(len(prev) / SR, 1)
     pv = OUT / f"_preview_{tag}.wav"
     write_wav16(pv, prev)
-    mp3(pv, OUT / (f"ep01_preview120_{tag}.mp3" if preview == "score" else f"ep01_preview90_{tag}.mp3"))
+    mp3(pv, OUT / (f"ep01_preview120_{tag}.mp3" if preview in ("score", "library") else f"ep01_preview90_{tag}.mp3"))
     pv.unlink()
     if dev:
         mix_wav.unlink()
@@ -804,6 +823,8 @@ def main(argv):
         for c in cue_rows:
             if c["layer"] == "music" or c["layer"] == "impact" or c["cue_id"] in ("K01", "K06", "K09", "R02", "R04", "RC10", "A10"):
                 wr.writerow([tc(float(c["start_s"])), c["start_s"], c["end_s"], f"{c['cue_id']} {c['layer'].upper()}", c["why"] + (" | " + c["notes"] if c["notes"] else "")])
+        for cid, a, b, src in MUSIC_SLOT_SPANS if music else []:  # the music actually placed (score and library)
+            wr.writerow([tc(a), f"{a:.3f}", f"{b:.3f}", f"{cid} MUSIC PLACED", src])
     report["outputs"] = sorted(str(p.relative_to(HERE)) for p in OUT.rglob(f"*{tag}*"))
     (OUT / f"measure_{tag}.json").write_text(json.dumps(report, indent=2))
     print(json.dumps({k: report[k] for k in ("mix", "stems", "under_speech", "silence_windows", "foley", "music") if k in report}, indent=1))
