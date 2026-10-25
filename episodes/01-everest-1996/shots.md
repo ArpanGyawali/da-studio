@@ -28,7 +28,7 @@ Image credits come from the "Images and footage" table in sources.md.
 | 20 | Climb | Remotion text card | "33 climbers set out" | Remotion; S1 | No |
 | 21 | Climb | Remotion diagram | Rope-fixing plan: two Sherpas ahead fixing lines; then "it didn't happen" | Remotion `Ep01-Diagram-RopePlan`; S1, S7 | No |
 | 22 | Climb | Text card | Ang Dorje quote, then Lopsang's contrary account side by side ("Two accounts") | Remotion; S7, S5 | No |
-| 23 | Climb | Text card | Lopsang letter quote on short-roping; Krakauer's "I thus stand corrected" | Remotion; S40 | No |
+| 23 | Climb | ~~Text card~~ CUT (line removed 25 Oct; Ep01-TwoAccounts-Bonus/Sick kept as spares) | ~~Lopsang letter quote on short-roping~~ | Remotion; S40 | No |
 | 24 | Climb | Flow/Veo clip | Queue of anonymous climbers clipped to a fixed rope on rock steps, waiting | "climbers queued on a fixed rope on steep rock steps at extreme altitude, from behind and below, wind, documentary" | Yes |
 | 25 | Climb | Remotion stat card | Stopwatch ring fills to "nearly an hour" while the queue waits (no time of day) | Remotion `Ep01-Stat-NearlyAnHour` (stopwatch ring, no time of day); S1, S7 | No |
 | 26 | Climb | Remotion text card | Hutchison quote "…before the 1 P.M. turn-around time dictated by Rob." | Remotion; S1 | No |
@@ -39,7 +39,7 @@ Image credits come from the "Images and footage" table in sources.md.
 | 31 | DP1 | Remotion chart | Hansen marker lands after 3 pm, deep in the red zone; counter "+60 min" | Remotion `TurnaroundTimeline`; S1 | No |
 | 32 | MID-ROLL | — | Fade to black on the red timeline | — | — |
 | 33 | Lens 1 | Remotion text card | "PLAN CONTINUATION" title | Remotion; R4, R5 | No |
-| 34 | Lens 1 | Remotion chart | NTSB: "37 crashes, most common bad decision: didn't change the plan" | Remotion; R3 | No |
+| 34 | Lens 1 | ~~Remotion chart~~ CUT (line removed 25 Oct; Ep01-Stat-NTSB37 kept as spare) | NTSB: "37 crashes, most common bad decision: didn't change the plan" | Remotion; R3 | No |
 | 35 | Lens 1 | Own footage | Kathmandu airport approach / runway (planes landing) | Creator, Kathmandu | No |
 | 36 | Lens 1 | Remotion chart | Two bars: late planes 51% vs on-time 15% flew into heavy storms | Remotion; R2 | No |
 | 37 | Lens 1 | Remotion chart | Everest: median summit time of survivors (9–10 am) vs those who died (1–2 pm) on a day-clock | Remotion; R1 | No |
@@ -49,7 +49,7 @@ Image credits come from the "Images and footage" table in sources.md.
 | 41 | Turn | Remotion diagram | South Summit cache: two full bottles (green) vs Harris's report "empty" (red) | Remotion `Ep01-Diagram-OxygenCache`; S1 | No |
 | 42 | Turn | Remotion map | Radio links: Pumori (Cotter) ↔ Hall; dotted lines, call times | Remotion + DEM; S1, S7 | No |
 | 43 | Turn | Flow/Veo clip | White-out: wind-driven snow, a headlamp beam barely cutting it, anonymous figure in silhouette | "whiteout blizzard at night on a high mountain col, single headlamp beam, silhouette, 70 mph wind, realistic" | Yes |
-| 44 | Turn | Remotion chart | Weather card: "~70 mph winds"; Moore & Semple gust estimate | Remotion; S1, S70 | No |
+| 44 | Turn | Remotion chart | Weather card: "~70 mph winds" (Moore & Semple line cut from narration; card may keep it as on-screen text) | Remotion; S1, S70 | No |
 | 45 | Turn | Remotion map (schematic) | South Col top-down: tents vs huddle near the Kangshung edge (illustrative positions, labelled "approx.") | Remotion `Ep01-Map-SouthColNight`; S1 | No |
 | 46 | Turn | Text card | Lopsang quote on Fischer, typed slowly over black | Remotion; S40 | No |
 | 47 | Turn | Text card | Gau: "Scott, move, move!"; then the "two accounts" note | Remotion; S7, S40 | No |
