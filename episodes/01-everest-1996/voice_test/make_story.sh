@@ -8,6 +8,7 @@
 #   sbatch -p gpu-a100 make_story.sh round configs/story/<pick>.json configs/story_round1.txt [takes/r1]   # rerolls
 #   sbatch -p gpu-a100 make_story.sh hooks configs/story/cb_am_onyx_s3.json "7 1007 2007 3007"   # v2 hook clips,
 #                    one take per seed: v2_lines/recording_copy.md -> v2_lines/takes/s<seed>/h_*.wav
+#   sbatch -p gpu-a100 make_story.sh hooks configs/story/cb_am_onyx_s3.json "7 1007 2007" names_check   # names clip
 #   (a reroll run regenerates the whole section; unlisted chunks go back to the base take, so every run is
 #    kept as a set of takes under takes/rN/ and splice.py assembles each section from clean chunks)
 #SBATCH --job-name=da-story
@@ -53,10 +54,11 @@ case $mode in
       extra=(); [ "$rr" != "-" ] && extra=(--reroll "$rr" --reroll-round "${rnd:-1}")
       $PY $TTS section $VT "$sec" --voice-config "$cfg" --out-dir "$out" "${extra[@]}"
     done < "$2" ;;
-  hooks)   # $1 = config, $2 = seeds ("7 1007 ..."): every v2_lines section once per seed (new takes = new seeds)
-    guard "$1"
+  hooks)   # $1 = config, $2 = seeds ("7 1007 ..."), $3 = folder with its own recording_copy.md (default v2_lines):
+           # every section there once per seed (a new take = a new seed) -> <folder>/takes/s<seed>/
+    guard "$1"; dir=$VT/${3:-v2_lines}
     for sd in $2; do
-      $PY $TTS all $VT/v2_lines --voice-config "$1" --seed "$sd" --out-dir $VT/v2_lines/takes/s$sd
+      $PY $TTS all "$dir" --voice-config "$1" --seed "$sd" --out-dir "$dir/takes/s$sd"
     done ;;
 esac
 echo "wall time: $(( $(date +%s) - start )) s"

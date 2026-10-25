@@ -1,0 +1,147 @@
+job 33758955 on spartan-gpgpu112.hpc.unimelb.edu.au at 2026-10-25T13:55:20+11:00: hooks configs/story/cb_am_onyx_s3.json 7 1007 2007 3007 4007 5007
+NVIDIA A100 80GB PCIe
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 12 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+h_a: Hook a (03_climb, after "set out from the Coll for the summit.")
+  [00] <suspense> Not all of them would come back down.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  -> h_a.wav: 3.1 s of audio in 2 s (92 s audio per minute)
+h_b: Hook b (03_climb, before mid-roll 1)
+  [00] <suspense> And high above them, something had already begun to change. The air pressure over Everest had been falling for days.
+  -> h_b.wav: 8.2 s of audio in 4 s (133 s audio per minute)
+h_c: Hook c (04_lens1, after the opening question)
+  [00] <calm> The answer isn't only about mountains.
+  -> h_c.wav: 2.4 s of audio in 1 s (106 s audio per minute)
+h_d: Hook d payoff (05_turn, after "By four o'clock, snow was falling.")
+  [00] <calm> A weather study would later conclude that the falling pressure "should have provided a warning."
+  -> h_d.wav: 5.1 s of audio in 2 s (126 s audio per minute)
+h_e: Hook e (05_turn, before mid-roll 2)
+  [00] <suspense> Down on the Coll, at first light, the survivors would face a decision of their own. One no rule could make for them.
+  -> h_e.wav: 6.8 s of audio in 3 s (136 s audio per minute)
+h_f: Hook f (07_lens2, after "He walked into camp on his own.")
+  [00] <suspense> And high above him, Rob Hall was still alive.
+  -> h_f.wav: 3.2 s of audio in 2 s (119 s audio per minute)
+Done: 29 s of audio in 14 s on NVIDIA A100 80GB PCIe (122 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+h_a: Hook a (03_climb, after "set out from the Coll for the summit.")
+  [00] <suspense> Not all of them would come back down.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  -> h_a.wav: 2.2 s of audio in 1 s (91 s audio per minute)
+h_b: Hook b (03_climb, before mid-roll 1)
+  [00] <suspense> And high above them, something had already begun to change. The air pressure over Everest had been falling for days.
+  -> h_b.wav: 7.6 s of audio in 3 s (138 s audio per minute)
+h_c: Hook c (04_lens1, after the opening question)
+  [00] <calm> The answer isn't only about mountains.
+  -> h_c.wav: 2.3 s of audio in 1 s (100 s audio per minute)
+h_d: Hook d payoff (05_turn, after "By four o'clock, snow was falling.")
+  [00] <calm> A weather study would later conclude that the falling pressure "should have provided a warning."
+  -> h_d.wav: 5.6 s of audio in 3 s (130 s audio per minute)
+h_e: Hook e (05_turn, before mid-roll 2)
+  [00] <suspense> Down on the Coll, at first light, the survivors would face a decision of their own. One no rule could make for them.
+  -> h_e.wav: 8.4 s of audio in 4 s (136 s audio per minute)
+h_f: Hook f (07_lens2, after "He walked into camp on his own.")
+  [00] <suspense> And high above him, Rob Hall was still alive.
+  -> h_f.wav: 3.1 s of audio in 2 s (121 s audio per minute)
+Done: 29 s of audio in 14 s on NVIDIA A100 80GB PCIe (126 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+h_a: Hook a (03_climb, after "set out from the Coll for the summit.")
+  [00] <suspense> Not all of them would come back down.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  -> h_a.wav: 3.1 s of audio in 2 s (108 s audio per minute)
+h_b: Hook b (03_climb, before mid-roll 1)
+  [00] <suspense> And high above them, something had already begun to change. The air pressure over Everest had been falling for days.
+  -> h_b.wav: 6.6 s of audio in 3 s (138 s audio per minute)
+h_c: Hook c (04_lens1, after the opening question)
+  [00] <calm> The answer isn't only about mountains.
+  -> h_c.wav: 2.2 s of audio in 1 s (103 s audio per minute)
+h_d: Hook d payoff (05_turn, after "By four o'clock, snow was falling.")
+  [00] <calm> A weather study would later conclude that the falling pressure "should have provided a warning."
+  -> h_d.wav: 5.5 s of audio in 2 s (136 s audio per minute)
+h_e: Hook e (05_turn, before mid-roll 2)
+  [00] <suspense> Down on the Coll, at first light, the survivors would face a decision of their own. One no rule could make for them.
+  -> h_e.wav: 8.4 s of audio in 4 s (141 s audio per minute)
+h_f: Hook f (07_lens2, after "He walked into camp on his own.")
+  [00] <suspense> And high above him, Rob Hall was still alive.
+  -> h_f.wav: 2.7 s of audio in 1 s (121 s audio per minute)
+Done: 29 s of audio in 13 s on NVIDIA A100 80GB PCIe (129 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+h_a: Hook a (03_climb, after "set out from the Coll for the summit.")
+  [00] <suspense> Not all of them would come back down.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  -> h_a.wav: 3.0 s of audio in 2 s (110 s audio per minute)
+h_b: Hook b (03_climb, before mid-roll 1)
+  [00] <suspense> And high above them, something had already begun to change. The air pressure over Everest had been falling for days.
+  -> h_b.wav: 8.0 s of audio in 4 s (133 s audio per minute)
+h_c: Hook c (04_lens1, after the opening question)
+  [00] <calm> The answer isn't only about mountains.
+  -> h_c.wav: 2.5 s of audio in 1 s (108 s audio per minute)
+h_d: Hook d payoff (05_turn, after "By four o'clock, snow was falling.")
+  [00] <calm> A weather study would later conclude that the falling pressure "should have provided a warning."
+  -> h_d.wav: 6.1 s of audio in 3 s (128 s audio per minute)
+h_e: Hook e (05_turn, before mid-roll 2)
+  [00] <suspense> Down on the Coll, at first light, the survivors would face a decision of their own. One no rule could make for them.
+  -> h_e.wav: 7.2 s of audio in 3 s (135 s audio per minute)
+h_f: Hook f (07_lens2, after "He walked into camp on his own.")
+  [00] <suspense> And high above him, Rob Hall was still alive.
+  -> h_f.wav: 4.2 s of audio in 2 s (131 s audio per minute)
+Done: 31 s of audio in 15 s on NVIDIA A100 80GB PCIe (127 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+h_a: Hook a (03_climb, after "set out from the Coll for the summit.")
+  [00] <suspense> Not all of them would come back down.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  -> h_a.wav: 3.6 s of audio in 2 s (108 s audio per minute)
+h_b: Hook b (03_climb, before mid-roll 1)
+  [00] <suspense> And high above them, something had already begun to change. The air pressure over Everest had been falling for days.
+  -> h_b.wav: 7.0 s of audio in 3 s (134 s audio per minute)
+h_c: Hook c (04_lens1, after the opening question)
+  [00] <calm> The answer isn't only about mountains.
+  -> h_c.wav: 2.7 s of audio in 1 s (112 s audio per minute)
+h_d: Hook d payoff (05_turn, after "By four o'clock, snow was falling.")
+  [00] <calm> A weather study would later conclude that the falling pressure "should have provided a warning."
+  -> h_d.wav: 5.6 s of audio in 3 s (124 s audio per minute)
+h_e: Hook e (05_turn, before mid-roll 2)
+  [00] <suspense> Down on the Coll, at first light, the survivors would face a decision of their own. One no rule could make for them.
+  -> h_e.wav: 6.9 s of audio in 3 s (133 s audio per minute)
+h_f: Hook f (07_lens2, after "He walked into camp on his own.")
+  [00] <suspense> And high above him, Rob Hall was still alive.
+  -> h_f.wav: 2.7 s of audio in 1 s (111 s audio per minute)
+Done: 28 s of audio in 14 s on NVIDIA A100 80GB PCIe (123 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+h_a: Hook a (03_climb, after "set out from the Coll for the summit.")
+  [00] <suspense> Not all of them would come back down.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  -> h_a.wav: 2.4 s of audio in 1 s (97 s audio per minute)
+h_b: Hook b (03_climb, before mid-roll 1)
+  [00] <suspense> And high above them, something had already begun to change. The air pressure over Everest had been falling for days.
+  -> h_b.wav: 7.2 s of audio in 3 s (132 s audio per minute)
+h_c: Hook c (04_lens1, after the opening question)
+  [00] <calm> The answer isn't only about mountains.
+  -> h_c.wav: 2.4 s of audio in 1 s (106 s audio per minute)
+h_d: Hook d payoff (05_turn, after "By four o'clock, snow was falling.")
+  [00] <calm> A weather study would later conclude that the falling pressure "should have provided a warning."
+  -> h_d.wav: 5.4 s of audio in 3 s (128 s audio per minute)
+h_e: Hook e (05_turn, before mid-roll 2)
+  [00] <suspense> Down on the Coll, at first light, the survivors would face a decision of their own. One no rule could make for them.
+  -> h_e.wav: 7.9 s of audio in 4 s (135 s audio per minute)
+h_f: Hook f (07_lens2, after "He walked into camp on his own.")
+  [00] <suspense> And high above him, Rob Hall was still alive.
+  -> h_f.wav: 4.2 s of audio in 2 s (116 s audio per minute)
+Done: 29 s of audio in 14 s on NVIDIA A100 80GB PCIe (123 s of audio per minute of compute)
+wall time: 193 s

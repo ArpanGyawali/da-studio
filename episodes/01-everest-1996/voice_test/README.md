@@ -122,6 +122,85 @@ The Kokoro baseline ran on the login node CPU with `tts.py text … --voice-conf
 
 The take folders were deleted after splicing.
 
+## Narration v2 (25 Oct): hooks, script trims, pause map (`full_v2/`)
+
+v2 changes the approved v1 takes without regenerating them:
+- **New audio:** only the six hook lines plus one replacement line were generated. They use the same voice and settings (onyx s3).
+- **Everything else is v1 audio:** it is cut or spaced with room tone.
+- **Verified untouched:** every kept v1 line (158 of them, ±50 ms around each) is **sample-identical** to v1. See `full_v2/untouched_check.csv`, which gives a SHA-1 of the 16-bit samples for each line.
+
+**Outputs.** `full_v2/01_…09_*.wav` (one per section), `FULL_everest_1996_story_v2.wav` (the source), `_dry.mp3` and `_fx.mp3`.
+The big `_fx.wav` was deleted.
+- **Length:** 1026.4 s (**17.1 min**). v1 was 1025.9 s.
+- **Words:** 2,475 (v1 had 2,544).
+- **Pace:** **145 wpm** effective, down from 149. While actually speaking the rate is 177 wpm.
+
+**New lines** (`v2_lines/recording_copy.md`; the takes used are kept in `v2_lines/takes/`):
+- **How they were made:** `make_story.sh hooks` produced one take per seed (4 jobs, 22 seeds, all on gpu-a100).
+- **Word check:** each take was checked with `slicecheck.py` (logs `logs/v2_slicecheck_hooks_r*.txt`).
+- **Common fault:** short suspense lines often picked up a spurious trailing word ("…come back down. Back!" / "Joe!" / "Yeah!").
+- **Which take:** for each line I used a clean take, picking the slowest one at a normal level.
+
+| Hook | Section | Line | Take |
+| --- | --- | --- | --- |
+| a | 03_climb | Not all of them would come back down. (suspense) | s19007 |
+| b | 03_climb | But while Hall waited, something else was changing. Something you can't see. (1 s) The air pressure over Everest had been falling for days. (suspense) | s12007 |
+| c | 04_lens1 | The answer isn't only about mountains. | s13007 |
+| d | 05_turn | A weather study would later conclude that the falling pressure "should have provided a warning." | s1007 |
+| e | 05_turn | And at first light, down on the Coll, someone would have to decide who could still be saved. (suspense) | s20007 |
+| f | 07_lens2 | And high above him, Rob Hall was still alive. (suspense) | s5007 |
+| g | 08_aftermath | That August he published his own account of that night. (replaces the old sentence + consultation dispute) | s12007 |
+
+Each new line's speech level sits within the spread of its neighbours (−20.1 to −22.2 dB against −16 to −26 dB).
+The hook wording is the orchestrator's draft (b and e were revised on 25 Oct). It **still needs the creator's rewrite and a fact-check**.
+
+**Script trims** (commit 3f8551d). The cut audio is replaced by a 1.1 s paragraph gap:
+- 03_climb: the bonus/sick dispute (4 chunks, 34.2 s).
+- 04_lens1: the NTSB airline-crash line (2 chunks, 15.8 s).
+- 05_turn: "A meteorological study … thirty metres a second …" (its own chunk, 5.9 s).
+- 08_aftermath: "That August he published his own account. He said Krakauer …" (9.5 s) is replaced by hook g. "And Lopsang Jangbu?" keeps its v1 audio.
+
+**Pause map.** Room tone is inserted in the existing gap, at the middle of the quiet, and never cuts a word:
+- **How a target is applied:** "N s after X" means the total quiet after X becomes N s. Nothing is added when the quiet is already that long:
+  - "Including Rob Hall himself.": 1.50 s through the section gap.
+  - "What would you have done?": already 3 s.
+  - "Big Pemba.": already 1.5 s.
+- **"1.0 s before X":** 1.0 s is added on top. "Andy Harris was never found." therefore gets 1.5 + 1.0 = 2.5 s before "Then the storm…".
+- **Sentences inside a chunk:** for "It's now two-ten.", "They let Weathers and Namba be.", "His body was not found.", "He waited." and the names, `v2_words.py` finds the silence at the sentence break. It uses word timestamps plus the quietest run below −48 dBFS.
+- **Name roll:** 1.0 s between the names in each roll line and 1.5 s after each line. That is my reading of "1.0 s between the two name lines".
+- **Room tone:** tts.py's own −60 dBFS pink bed, the same generator and spectrum as v1, blended with 30 ms equal-power fades. Seams measure −53 to −61 dBFS.
+- **Totals:** 28 room-tone pauses actually inserted (19.7 s, plus the 2 s of start pads; 3 more targets needed nothing) and 6 hooks (40.0 s including their gaps). The cuts removed 65.5 s.
+
+**Logs:**
+- **`full_v2/insertions_v2.csv`:** every edit. Columns: section, kind, after/before line, existing gap, target, inserted s, removed s, position in the section and in the FULL file.
+- **`full_v2/timings_v2.csv`:** drives the cue sheet. It has 166 `line` rows (absolute start/end in the FULL wav), 2 `midroll` rows, 30 `pause_inserted` rows and the `pause_scripted` rows.
+  - **Pause rows:** they span the whole quiet between two lines.
+  - **Line edges:** they follow tts.py's speech-edge definition: first/last sample above −45 dBFS for v1 chunks, and the −48 dBFS quiet edges at in-chunk breaks.
+  - **MP3 offset:** times refer to the wav. The MP3s carry the normal encoder delay of about 25 ms unless the player is gapless.
+- **`full_v2/tts_lines.csv`:** section-relative times, for `slicecheck.py full_v2`.
+
+**Word check.** `logs/v2_slicecheck_full.txt` covers all 166 lines of v2:
+- **New lines:** all 8 are clean.
+- **Same flags as v1:** "fee"/"feet", "summit it", "just inside", "who'd", "Weathers'", "winds stop" and "Chuldum".
+- **New flags on old audio:** two v1 chunks are now transcribed in two pieces, and Whisper hears "the account say" and "Weathers in Namba". Their samples are identical to v1, so this is Whisper working with less context, not a change.
+
+**Rebuild:**
+```bash
+HF_HUB_OFFLINE=1 $W/.venv/bin/python v2_words.py           # in-chunk breaks -> full_v2/inchunk_breaks.json
+sbatch -p gpu-a100 make_story.sh hooks configs/story/cb_am_onyx_s3.json "7 1007 2007"   # more hook takes
+HF_HUB_OFFLINE=1 $W/.venv/bin/python slicecheck.py v2_lines/takes/s1007                 # word-check a take
+$PY v2_build.py                                              # edit list + CLIPS at the top of the file
+$PY finish.py join full_v2 FULL_everest_1996_story_v2.wav && $PY fx.py full_v2/FULL_everest_1996_story_v2.wav
+rm full_v2/FULL_everest_1996_story_v2_fx.wav
+```
+
+## Names check (`names_check/`)
+
+`names_check_dry.mp3` (81 s) reads all 42 names and places once each, with 0.8 s between them. They use the spellings in `recording_copy.md`, so the South Col is "South Coll".
+- **Timings:** `names_check.csv` and `.srt`.
+- **How it was made:** 4 takes, then the cleanest take of each item, assembled with `splice.py` (log `logs/names_check_slicecheck.txt`).
+- **Whisper flags:** it still flags "Ngawang Norbu" (as "Gauang") and "Hillary Step" (as "Stebb", in every take). Whisper cannot judge any name, so listen to them all.
+
 ## Reminders
 
 - **YouTube:** if any of this AI voice is used in a published video, tick "altered or synthetic content" on upload

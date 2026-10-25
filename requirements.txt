@@ -3,3 +3,7 @@ requests==2.34.2        # Wikipedia pageviews, YouTube Data API
 python-dotenv==1.2.4    # read YOUTUBE_API_KEY from .env
 pandas==3.1.0           # backlog CSV, Himalayan Database tables
 dbfread==2.0.7          # read Himalayan Database .DBF exports
+
+# Sound design (episodes/*/sound/*.py) runs in the existing wap-std chatterbox env, not node22:
+#   /data/gpfs/projects/punim0401/Arpan/wap-std/envs/chatterbox/bin/python
+# numpy==1.26.4  scipy==1.17.1  soundfile==0.14.0  pyloudnorm==0.2.0   (already installed there)

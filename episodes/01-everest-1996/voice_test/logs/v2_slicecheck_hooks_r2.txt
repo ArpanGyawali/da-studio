@@ -1,0 +1,16 @@
+== s6007
+h_a [00] - -> g e a
+      want: Not all of them would come back down.
+      got:  Not all of them would come back down. G.E.A.
+round file lines (section reroll-list):
+h_a 0
+== s7007
+all chunks match
+== s8007
+h_a [00] - -> joe
+      want: Not all of them would come back down.
+      got:  Not all of them would come back down. Joe!
+round file lines (section reroll-list):
+h_a 0
+== s9007
+all chunks match

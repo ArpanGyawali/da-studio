@@ -130,6 +130,31 @@ Memoirs (leads and attributed recollections only; any quote needs a page number 
 
 No usable-licence photos of the 1996 climbers or Sherpas were found. Real 1996 footage (IMAX, FRONTLINE) is copyrighted: do not use.
 
+## Sound effects (licence + credit)
+Real recordings: Freesound sounds whose own page shows Creative Commons 0 (CC0 1.0, public-domain dedication), checked 25 Oct 2026 (four re-checked a second time). Files are the public HQ preview MP3s in `sound/sfx/rec/` (full provenance in `sound/sfx/rec/licences.csv`). CC0 needs no credit; the credit column is optional courtesy for the description.
+Everything in `sound/sfx/gen/` (wind, radio, clock ticks, drones, pulses, risers, impacts, room tone, oxygen, tent) is generated in code by `sound/make_sfx.py` and owned by the channel: no licence or credit needed.
+
+| File (`sound/sfx/rec/`) | Source URL | Author | Licence | Credit line (optional) | Used for |
+| --- | --- | --- | --- | --- | --- |
+| breath_gasmask_gp5_fs435825.mp3 | https://freesound.org/people/Nuclearoid/sounds/435825/ | Nuclearoid | CC0 1.0 | "Gas Mask breath" by Nuclearoid (Freesound, CC0) | breathing (mask) |
+| breath_gasmask_fs718626.mp3 | https://freesound.org/people/JoMungus/sounds/718626/ | JoMungus | CC0 1.0 | "Gas mask breathing" by JoMungus (Freesound, CC0) | breathing (mask) |
+| breath_heavy_cold_fs452698.mp3 | https://freesound.org/people/parkersenk/sounds/452698/ | parkersenk | CC0 1.0 | "Heavy breathing" by parkersenk (Freesound, CC0) | breathing (heavy, cold) |
+| steps_mountainboots_snow_fs613849.mp3 | https://freesound.org/people/Nox_Sound/sounds/613849/ | Nox_Sound | CC0 1.0 | "Footsteps_Mountain_Boots_Snow_Walk_Mono.wav" by Nox_Sound (Freesound, CC0) | footsteps (boots on snow) |
+| steps_icysnow_fs563745.mp3 | https://freesound.org/people/jamesdrake89/sounds/563745/ | jamesdrake89 | CC0 1.0 | "FOOTSTEPS ON ICE/SNOW" by jamesdrake89 (Freesound, CC0) | footsteps (boots on ice/snow) |
+| steps_hardsnow_crunch_fs639269.mp3 | https://freesound.org/people/DigPro120/sounds/639269/ | DigPro120 | CC0 1.0 | "Walking in hard snow (crunching).WAV" by DigPro120 (Freesound, CC0) | footsteps (hard snow) |
+| tent_fabric_heavywind_fs569539.mp3 | https://freesound.org/people/bmacphail/sounds/569539/ | bmacphail | CC0 1.0 | "Tent Fabric Blow in Heavy Wind.wav" by bmacphail (Freesound, CC0) | tent in wind |
+| tent_wind_inside_fs827834.mp3 | https://freesound.org/people/Sassaby/sounds/827834/ | Sassaby | CC0 1.0 | "Wind from Inside Tent" by Sassaby (Freesound, CC0) | tent in wind |
+| gear_climbing_clink_fs89692.mp3 | https://freesound.org/people/zgsharon/sounds/89692/ | zgsharon | CC0 1.0 | "Climbing gear sound.aiff" by zgsharon (Freesound, CC0) | carabiners / gear |
+| gear_karabiner_screw_fs457460.mp3 | https://freesound.org/people/Rudmer_Rotteveel/sounds/457460/ | Rudmer_Rotteveel | CC0 1.0 | "Karabiner_Click_and_screw.wav" by Rudmer_Rotteveel (Freesound, CC0) | carabiners / gear |
+| gear_carabiner_harness_fs399926.mp3 | https://freesound.org/people/Kinoton/sounds/399926/ | Kinoton | CC0 1.0 | "Carabiner Attach to Harness" by Kinoton (Freesound, CC0) | carabiners / gear |
+| heli_flyby_close_fs546806.mp3 | https://freesound.org/people/Nox_Sound/sounds/546806/ | Nox_Sound | CC0 1.0 | "Vehicle_Helicopter_Flyby_Close_Stereo.wav" by Nox_Sound (Freesound, CC0) | helicopter |
+| heli_uh1_approach_overhead_fs156906.mp3 | https://freesound.org/people/Rmutt/sounds/156906/ | Rmutt | CC0 1.0 | "UH-1 helicopter.wav" by Rmutt (Freesound, CC0) | helicopter |
+| ice_cracking_fs369982.mp3 | https://freesound.org/people/northern87/sounds/369982/ | northern87 | CC0 1.0 | "Ice cracking_northern87" by northern87 (Freesound, CC0) | ice cracks |
+| ice_slowcrack_fs268862.mp3 | https://freesound.org/people/PhilllChabbb/sounds/268862/ | PhilllChabbb | CC0 1.0 | "Slow Cracking Ice" by PhilllChabbb (Freesound, CC0) | ice cracks |
+| ice_crack_foley_fs342546.mp3 | https://freesound.org/people/timbreknight/sounds/342546/ | timbreknight | CC0 1.0 | "Ice cracking" by timbreknight (Freesound, CC0) | ice cracks |
+
+Not used: BBC Sound Effects, any CC BY-NC / non-commercial or Sampling+ sound, YouTube rips. No real crampon recording with a CC0/PD licence was found (see `sound/manual_downloads.md`).
+
 ## Description block (paste into YouTube description)
 Sources:
 - (fill from the IDs actually used in the final script)

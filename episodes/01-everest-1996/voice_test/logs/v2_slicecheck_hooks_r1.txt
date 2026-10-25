@@ -1,0 +1,32 @@
+== s7
+h_a [00] - -> back
+      want: Not all of them would come back down.
+      got:  Not all of them would come back down. Back!
+round file lines (section reroll-list):
+h_a 0
+== s1007
+all chunks match
+== s2007
+all chunks match
+== s3007
+h_a [00] - -> yeah
+      want: Not all of them would come back down.
+      got:  Not all of them would come back down. Yeah!
+h_f [00] - -> ay
+      want: And high above him, Rob Hall was still alive.
+      got:  and high above him, Rob Hall was still alive. Ay!
+round file lines (section reroll-list):
+h_a 0
+h_f 0
+== s4007
+h_a [00] - -> bye
+      want: Not all of them would come back down.
+      got:  Not all of them would come back down. Bye!
+h_e [00] the coll -> makal
+      want: Down on the Coll, at first light, the survivors would face a decision of their own. One no rule could make for them.
+      got:  Down on Makal, at first light, the survivors would face a decision of their own, one no rule could make for them.
+round file lines (section reroll-list):
+h_a 0
+h_e 0
+== s5007
+all chunks match

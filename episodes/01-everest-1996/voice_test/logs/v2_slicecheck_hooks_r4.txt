@@ -1,0 +1,21 @@
+== s16007
+h_a [00] - -> day
+      got:  Not all of them would come back down. Day!
+h_e [00] at -> if
+      got:  And if first light down on the call, someone would have to decide who could still be saved.
+h_a 0
+h_e 0
+== s17007
+h_e [00] at one -> if theres
+      got:  And if there's light down on the call, someone would have to decide who could still be saved.
+h_e 0
+== s18007
+all chunks match
+== s19007
+all chunks match
+== s20007
+all chunks match
+== s21007
+h_e [00] at -> a
+      got:  And a first light down on the coal, someone would have to decide who could still be saved.
+h_e 0

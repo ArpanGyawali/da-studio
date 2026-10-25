@@ -1,0 +1,212 @@
+job 33759049 on spartan-gpgpu112.hpc.unimelb.edu.au at 2026-10-25T14:03:48+11:00: hooks configs/story/cb_am_onyx_s3.json 7 1007 2007 3007 names_check
+NVIDIA A100 80GB PCIe
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+names_check: Names check
+  [00] <calm> Rob Hall.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [02] <calm> Doug Hansen.
+  [04] <calm> Andy Harris.
+  [06] <calm> Yasuko Namba.
+    retry: 2.5 s for 13 chars looks wrong
+  [08] <calm> Scott Fischer.
+  [10] <calm> Jan Arnold.
+  [12] <calm> Guy Cotter.
+  [14] <calm> Jon Krakauer.
+  [16] <calm> Beck Weathers.
+  [18] <calm> Stuart Hutchison.
+  [20] <calm> John Taske.
+  [22] <calm> Lou Kasischke.
+  [24] <calm> Neal Beidleman.
+  [26] <calm> Anatoli Boukreev.
+  [28] <calm> Sandy Hill Pittman.
+  [30] <calm> Makalu Gau.
+  [32] <calm> Madan K. C.
+  [34] <calm> Lopsang Jangbu.
+  [36] <calm> Ang Dorje.
+  [38] <calm> Lhakpa Chhiri.
+  [40] <calm> Kami.
+  [42] <calm> Ngawang Norbu.
+  [44] <calm> Tenzing.
+  [46] <calm> Arita.
+  [48] <calm> Chuldum.
+  [50] <calm> Ngawang Topche.
+  [52] <calm> Tashi Tshering.
+  [54] <calm> Ngawang Dorje.
+    retry: 3.2 s for 14 chars looks wrong
+  [56] <calm> Ngawang Sya Kya.
+  [58] <calm> Ngawang Tendi.
+  [60] <calm> Big Pemba.
+  [62] <calm> Tsewang Smanla.
+  [64] <calm> Dorje Morup.
+  [66] <calm> Tsewang Paljor.
+  [68] <calm> Khumbu Icefall.
+  [70] <calm> Lhotse Face.
+    retry: 2.7 s for 12 chars looks wrong
+  [72] <calm> Kangshung Face.
+  [74] <calm> Pumori.
+  [76] <calm> South Coll.
+  [78] <calm> Hillary Step.
+  [80] <calm> Sherpa.
+  [82] <calm> Sirdar.
+  -> names_check.wav: 83.8 s of audio in 46 s (110 s audio per minute)
+Done: 84 s of audio in 46 s on NVIDIA A100 80GB PCIe (110 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+names_check: Names check
+  [00] <calm> Rob Hall.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [02] <calm> Doug Hansen.
+    retry: 2.6 s for 12 chars looks wrong
+  [04] <calm> Andy Harris.
+  [06] <calm> Yasuko Namba.
+  [08] <calm> Scott Fischer.
+  [10] <calm> Jan Arnold.
+  [12] <calm> Guy Cotter.
+  [14] <calm> Jon Krakauer.
+  [16] <calm> Beck Weathers.
+  [18] <calm> Stuart Hutchison.
+  [20] <calm> John Taske.
+  [22] <calm> Lou Kasischke.
+  [24] <calm> Neal Beidleman.
+  [26] <calm> Anatoli Boukreev.
+  [28] <calm> Sandy Hill Pittman.
+  [30] <calm> Makalu Gau.
+  [32] <calm> Madan K. C.
+  [34] <calm> Lopsang Jangbu.
+  [36] <calm> Ang Dorje.
+  [38] <calm> Lhakpa Chhiri.
+  [40] <calm> Kami.
+  [42] <calm> Ngawang Norbu.
+  [44] <calm> Tenzing.
+  [46] <calm> Arita.
+  [48] <calm> Chuldum.
+  [50] <calm> Ngawang Topche.
+    retry: 2.4 s for 15 chars looks wrong
+  [52] <calm> Tashi Tshering.
+  [54] <calm> Ngawang Dorje.
+  [56] <calm> Ngawang Sya Kya.
+  [58] <calm> Ngawang Tendi.
+  [60] <calm> Big Pemba.
+  [62] <calm> Tsewang Smanla.
+  [64] <calm> Dorje Morup.
+  [66] <calm> Tsewang Paljor.
+  [68] <calm> Khumbu Icefall.
+  [70] <calm> Lhotse Face.
+  [72] <calm> Kangshung Face.
+  [74] <calm> Pumori.
+  [76] <calm> South Coll.
+  [78] <calm> Hillary Step.
+  [80] <calm> Sherpa.
+  [82] <calm> Sirdar.
+  -> names_check.wav: 82.5 s of audio in 44 s (113 s audio per minute)
+Done: 83 s of audio in 44 s on NVIDIA A100 80GB PCIe (113 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+names_check: Names check
+  [00] <calm> Rob Hall.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [02] <calm> Doug Hansen.
+  [04] <calm> Andy Harris.
+  [06] <calm> Yasuko Namba.
+  [08] <calm> Scott Fischer.
+  [10] <calm> Jan Arnold.
+  [12] <calm> Guy Cotter.
+  [14] <calm> Jon Krakauer.
+  [16] <calm> Beck Weathers.
+  [18] <calm> Stuart Hutchison.
+  [20] <calm> John Taske.
+  [22] <calm> Lou Kasischke.
+  [24] <calm> Neal Beidleman.
+  [26] <calm> Anatoli Boukreev.
+  [28] <calm> Sandy Hill Pittman.
+  [30] <calm> Makalu Gau.
+  [32] <calm> Madan K. C.
+  [34] <calm> Lopsang Jangbu.
+  [36] <calm> Ang Dorje.
+  [38] <calm> Lhakpa Chhiri.
+  [40] <calm> Kami.
+  [42] <calm> Ngawang Norbu.
+  [44] <calm> Tenzing.
+  [46] <calm> Arita.
+  [48] <calm> Chuldum.
+  [50] <calm> Ngawang Topche.
+  [52] <calm> Tashi Tshering.
+  [54] <calm> Ngawang Dorje.
+  [56] <calm> Ngawang Sya Kya.
+  [58] <calm> Ngawang Tendi.
+    retry: 3.2 s for 14 chars looks wrong
+  [60] <calm> Big Pemba.
+  [62] <calm> Tsewang Smanla.
+  [64] <calm> Dorje Morup.
+    retry: 2.7 s for 12 chars looks wrong
+  [66] <calm> Tsewang Paljor.
+  [68] <calm> Khumbu Icefall.
+  [70] <calm> Lhotse Face.
+    retry: 2.8 s for 12 chars looks wrong
+  [72] <calm> Kangshung Face.
+  [74] <calm> Pumori.
+  [76] <calm> South Coll.
+  [78] <calm> Hillary Step.
+  [80] <calm> Sherpa.
+  [82] <calm> Sirdar.
+  -> names_check.wav: 82.5 s of audio in 45 s (110 s audio per minute)
+Done: 82 s of audio in 45 s on NVIDIA A100 80GB PCIe (110 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+names_check: Names check
+  [00] <calm> Rob Hall.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [02] <calm> Doug Hansen.
+  [04] <calm> Andy Harris.
+  [06] <calm> Yasuko Namba.
+  [08] <calm> Scott Fischer.
+  [10] <calm> Jan Arnold.
+  [12] <calm> Guy Cotter.
+  [14] <calm> Jon Krakauer.
+  [16] <calm> Beck Weathers.
+  [18] <calm> Stuart Hutchison.
+  [20] <calm> John Taske.
+  [22] <calm> Lou Kasischke.
+  [24] <calm> Neal Beidleman.
+  [26] <calm> Anatoli Boukreev.
+  [28] <calm> Sandy Hill Pittman.
+  [30] <calm> Makalu Gau.
+  [32] <calm> Madan K. C.
+  [34] <calm> Lopsang Jangbu.
+  [36] <calm> Ang Dorje.
+  [38] <calm> Lhakpa Chhiri.
+  [40] <calm> Kami.
+  [42] <calm> Ngawang Norbu.
+  [44] <calm> Tenzing.
+  [46] <calm> Arita.
+  [48] <calm> Chuldum.
+  [50] <calm> Ngawang Topche.
+  [52] <calm> Tashi Tshering.
+  [54] <calm> Ngawang Dorje.
+  [56] <calm> Ngawang Sya Kya.
+  [58] <calm> Ngawang Tendi.
+  [60] <calm> Big Pemba.
+  [62] <calm> Tsewang Smanla.
+  [64] <calm> Dorje Morup.
+  [66] <calm> Tsewang Paljor.
+    retry: 2.5 s for 15 chars looks wrong
+  [68] <calm> Khumbu Icefall.
+  [70] <calm> Lhotse Face.
+  [72] <calm> Kangshung Face.
+  [74] <calm> Pumori.
+  [76] <calm> South Coll.
+  [78] <calm> Hillary Step.
+  [80] <calm> Sherpa.
+  [82] <calm> Sirdar.
+  -> names_check.wav: 82.8 s of audio in 42 s (119 s audio per minute)
+Done: 83 s of audio in 42 s on NVIDIA A100 80GB PCIe (119 s of audio per minute of compute)
+wall time: 245 s

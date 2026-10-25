@@ -1,0 +1,159 @@
+section,line,v1_start_s,v2_start_s,identical_samples,sha1_16bit
+01_cold_open,"Two-ten in the afternoon. May tenth, 1996.",0.150,1.150,True,cea448d6ed3e
+01_cold_open,Rob Hall is standing on the highest point on Earth.,4.130,5.130,True,6eb0302d3766
+01_cold_open,"For a month, he's told his clients one thing: one o'clock is our turnaround time. However close you are, you go down.",7.810,8.810,True,793e95c49d6e
+01_cold_open,It's now two-ten.,16.700,17.700,True,91e53c144c32
+01_cold_open,Seventy minutes past the deadline.,19.090,21.270,True,1d704270d4fb
+01_cold_open,"And somewhere below him is a client Hall talked into coming back, a man who has already failed on this mountain once. Hall has a choice: turn him around, or wait.",23.070,25.750,True,73772e5e794d
+01_cold_open,He has spent years building a reputation as one of Everest's most careful guides.,34.600,37.280,True,0606e46971e2
+01_cold_open,"Within the next thirty-six hours, four people on his team will be dead. Including Rob Hall himself.",40.630,43.310,True,1eb02e9a81cf
+02_setup,"In the spring of 1996, Rob Hall was the man you wanted on Everest. He was a thirty-five-year-old New Zealander, and between 1990 and 1995 he had put thirty-nine climbers on the summit.",0.150,0.150,True,3aeb12b85840
+02_setup,"His company, Adventure Consultants, charged sixty-five thousand dollars a head.",13.050,13.050,True,fa6eef008bd0
+02_setup,What clients were really paying for was his judgement. And his judgement came down to one rule.,19.100,19.100,True,2b6db29f058d
+02_setup,Pick a turnaround time. Stick to it.,27.110,27.110,True,21ca0071e736
+02_setup,"Hall told his team it would probably be one in the afternoon, and that no matter how close they were to the top, they would turn around.",29.980,29.980,True,353a5c4543e3
+02_setup,"""With enough determination,"" he told them, ""any bloody idiot can get up this hill. The trick is to get back down alive.""",37.490,37.490,True,9814c9b0eee2
+02_setup,One of his clients knew exactly what that rule felt like. Doug Hansen was a forty-six-year-old postal worker from Seattle.,45.820,45.820,True,323ae3a43b3a
+02_setup,"A year earlier, on Hall's 1995 expedition, deep snow and the late hour had forced him to turn around just three hundred and thirty vertical feet below the summit.",53.370,53.370,True,96706850e4b4
+02_setup,"Hall had felt sorry for him. He talked Hansen into trying again, and cut his fee, to make it possible.",65.300,65.300,True,afbd9334cbcd
+02_setup,"""I want to get this thing done and out of my life,"" he said. ""I don't want to have to come back here.""",72.110,72.110,True,9b35733c96de
+02_setup,"A few minutes' walk down the glacier was a second team, Mountain Madness, led by the American Scott Fischer.",79.180,79.180,True,3de444387298
+02_setup,"Its lead Sherpa, the sirdar, was Lopsang Jangbu. He climbed without bottled oxygen.",87.530,87.530,True,1169c7096088
+02_setup,"By his own account he was twenty-three. And for this expedition, he says he took home about two thousand dollars.",94.950,94.950,True,254c31890311
+02_setup,"Remember his name. He'll tell part of this story in his own words, because he wrote them down, a month before he died.",101.960,101.960,True,a25a21c2ad1f
+02_setup,"Over the next thirty-six hours, Hall would break his own rule. A storm would trap more than twenty people high on the mountain.",110.820,110.820,True,513fe71b7254
+02_setup,"And near the top, one man would have to choose between his rule and his client.",118.710,118.710,True,a49c5e8569b4
+03_climb,"At seven in the evening on May the ninth, the wind on the South Coll suddenly dropped.",0.150,0.150,True,6bd146aadfdd
+03_climb,"At eleven-thirty-five, Hall's team clipped on their oxygen and left the tents, fifteen of them: three guides, four Sherpas and eight clients.",5.720,5.720,True,d320b8ecb6b4
+03_climb,"Fischer's team followed at midnight. That night, thirty-three climbers set out from the Coll for the summit.",14.320,14.320,True,fb1cc5fdc5f7
+03_climb,"The plan depended on ropes. The two lead Sherpas, Ang Dorje of Hall's team and Lopsang of Fischer's, were meant to go ahead and fix lines on the steep sections, so the climbers behind wouldn't have to wait.",21.470,26.320,True,1802eace2845
+03_climb,It didn't happen that way.,34.670,39.520,True,7c2febfd44d6
+03_climb,"""We're going to fix line tomorrow morning,"" Ang Dorje remembers agreeing with Lopsang. ""But next morning, he didn't come early.""",36.970,41.820,True,0525257ae4aa
+03_climb,"Lopsang's version is different. He says Hall's team left ahead of his, so the fixing was theirs.",44.390,49.240,True,657239a8886b
+03_climb,"And he was busy. He was short-roping one of Fischer's clients, Sandy Hill Pittman, up the mountain on a tether.",51.290,56.140,True,97fd895edcd1
+03_climb,"Whatever the reason, the ropes weren't ready. Climbers stacked up at the steep steps for nearly an hour while a guide fixed line.",92.920,63.580,True,06918b48cb95
+03_climb,"And on the mountain, an hour is everything.",100.920,71.580,True,1e78e57c0064
+03_climb,"By half past eleven, three of Hall's clients, Stuart Hutchison, John Taske and Lou Kasischke, were worried about the pace.",104.700,75.360,True,2b5beec14b5d
+03_climb,"Hutchison said later: ""It seemed increasingly unlikely that we would have any chance of summiting before the one P.M. turn-around time dictated by Rob.""",111.820,82.480,True,c98ec12232fa
+03_climb,"Taske did the arithmetic. If he kept going, he'd summit at three or later and come down in the dark.",122.240,92.900,True,f2c9a2433a68
+03_climb,"They turned around. Remember that. The rule worked, for the people who obeyed it.",128.840,99.500,True,1647972fe9bf
+03_climb,"At one-seventeen, the journalist Jon Krakauer, climbing as one of Hall's clients, left the summit by his own watch.",134.610,105.270,True,8282ccccdd8f
+03_climb,The rule said one o'clock. Some on the mountain had heard two.,142.200,112.860,True,9db0608e71c8
+03_climb,The accounts don't agree.,146.660,117.320,True,ff729fbcc1fe
+03_climb,"Either way, at two-ten, Rob Hall was still on top.",149.020,119.680,True,7890da3a0340
+03_climb,"At two-thirty, Hall radioed base camp. Doug Hansen, he said, was ""just in sight.""",153.730,124.390,True,af1708b78cfb
+03_climb,Hall had a rule. One o'clock. Turn around.,159.950,130.610,True,f6414abbc82f
+03_climb,"But Hansen had been here before. A year earlier, on Hall's own expedition, he'd been forced to turn back three hundred and thirty feet below this summit.",163.760,134.420,True,0da14beeb8df
+03_climb,And Hall knew it. He was the one who'd talked Hansen into coming back.,173.690,144.350,True,b24e0f041dae
+03_climb,So he waited.,178.730,149.390,True,2208c386873a
+03_climb,"After three o'clock, Doug Hansen finally reached the summit. The deadline had passed.",181.620,152.700,True,9a26d559f94d
+03_climb,The summit had been reached. And Hall had now waited more than an hour.,186.680,157.760,True,f4e0535b4fa1
+04_lens1,So why would the most careful guide on the mountain break his own rule?,0.150,0.150,True,634401357866
+04_lens1,Safety researchers have a name for it: plan continuation. People keep following a plan after the conditions that made it safe have changed.,4.370,7.920,True,88c3e087b488
+04_lens1,"Researchers at M-I-T then watched real flights approaching a busy airport through thunderstorms. When a storm was in the way, planes running more than fifteen minutes late flew straight into it about half the time.",30.620,18.390,True,c376604f4ea6
+04_lens1,Planes on schedule? About one time in seven.,43.630,31.400,True,05b8527d2e4c
+04_lens1,Close to the goal. Behind the clock.,47.530,35.300,True,e688b122e480
+04_lens1,That's when good people keep going.,50.600,38.370,True,03f1cb5d1258
+04_lens1,Everest has its own version of this data. A study of every Everest death from 1921 to 2006 found that climbers who died after summiting had reached the top at a median of one to two in the afternoon.,53.860,42.030,True,07b73e42a1cd
+04_lens1,Those who survived: nine to ten in the morning.,67.600,55.770,True,b5515353803c
+04_lens1,None of this makes Hall careless. The plan was right when it was made.,71.130,59.300,True,0f24fecdd913
+04_lens1,Each extra minute felt small. And every one of those minutes was being judged by a brain short of oxygen.,75.520,63.690,True,4c4d5aa6d717
+05_turn,"By four o'clock, snow was falling.",0.150,0.150,True,616092b18ca7
+05_turn,"At around four-fifteen, the accounts say four-fifteen or four-thirty-one, Hall came on the radio from above the Hillary Step.",2.195,9.045,True,e24977d68d75
+05_turn,He and Hansen needed oxygen.,9.760,16.610,True,28e177e17971
+05_turn,"There were full bottles waiting at the South Summit, just below them. But according to Krakauer, Hall's guide Andy Harris, himself starved of oxygen, broke in to say the bottles there were empty.",13.040,19.890,True,7e17ad786861
+05_turn,They weren't.,24.740,31.590,True,61ddbb5f6eab
+05_turn,"From his camp on a nearby peak, Hall's fellow guide Guy Cotter radioed again and again: leave Hansen, save yourself. Hall stayed.",26.630,34.990,True,adcc14e6dc01
+05_turn,"At five-thirty, Lopsang, coming down, saw Andy Harris at the South Summit, climbing back up toward Hall.",37.140,45.920,True,d091e4ae08ee
+05_turn,"Lopsang was the last survivor to see him. The next morning, Hall said on the radio that Harris had been with him in the night.",43.660,52.440,True,c8da0fbc346b
+05_turn,Andy Harris was never found.,51.700,60.480,True,fed836019816
+05_turn,Then the storm arrived in full. Winds of around seventy miles an hour.,54.570,64.770,True,86ad1c10fbde
+05_turn,"Below, a group of climbers led by Fischer's guide Neal Beidleman got lost on the South Coll in the whiteout, unable to find the tents.",65.950,70.210,True,529a42155f88
+05_turn,"Eleven people huddled together near the edge of the Kangshung Face, waiting for a gap in the storm. When the sky cleared around midnight, some of them staggered in.",74.450,78.710,True,826e81b63dfb
+05_turn,"Fischer's other guide, Anatoli Boukreev, who had come down early and without oxygen, went out alone into the storm and brought back three of them.",85.070,89.330,True,59d7a6acde56
+05_turn,Two of Hall's clients were left out on the ice: Beck Weathers and Yasuko Namba.,93.640,97.900,True,d4364697f6c8
+05_turn,"Higher up, Scott Fischer had collapsed. Lopsang stayed with him.",100.040,104.300,True,8f34652d412d
+05_turn,"In his own words: ""From the South Summit I physically dragged him down until he could go no further. There I waited with Scott, determined to save him or die.",104.560,108.820,True,05f789e14a4c
+05_turn,"Finally, he threatened me to save myself, saying that if I did not go down, he would jump to his death.""",116.000,120.260,True,d3f8bd3a3dd6
+05_turn,"The Taiwanese team leader Makalu Gau, stranded near them, later described a Sherpa dragging Fischer, shouting: ""Scott, move, move!""",123.170,127.430,True,c86370c50132
+05_turn,What isn't disputed: Lopsang went down. Fischer and Gau stayed on the mountain that night.,131.180,135.440,True,75373fe30b5d
+05_turn,"At two-forty-six in the morning, Guy Cotter, on Pumori, heard a broken transmission. It might have been Hall, saying something like: ""Keep moving! Keep going!""",137.290,141.550,True,fd663b7eb971
+05_turn,"At four-forty-three, Hall called again. He had reached the South Summit.",147.820,152.080,True,c87d2c81804d
+05_turn,It had taken him more than twelve hours to come down a stretch of ridge that descending climbers usually cover in half an hour.,152.500,156.760,True,229682250d22
+05_turn,"When base camp asked about Doug, Hall said: ""Doug's not with us anymore; Doug's not here.""",161.060,165.320,True,56655840b601
+06_triage,"Early that morning, Stuart Hutchison and a team of Sherpas went out onto the Coll to look for Beck Weathers and Yasuko Namba.",0.150,1.150,True,8209acaae138
+06_triage,He found them. Twenty feet apart.,7.750,8.750,True,13caa9b6f53e
+06_triage,Namba's skin was the colour of porcelain. Weathers' face was caked in frost.,10.850,11.850,True,dd5f90ce445b
+06_triage,"""She was very near death,"" Hutchison said. ""I didn't know what to do.""",16.150,17.150,True,77448541a6a4
+06_triage,"Weathers, he said, ""was as close to death as a person can be and still be breathing.""",21.250,22.250,True,e67ea5b15ed7
+06_triage,"Hutchison turned to the Sherpas for advice. Lhakpa Chhiri, an Everest veteran, urged him to leave them where they lay.",27.550,28.550,True,368ad3d171c9
+06_triage,"As Krakauer reported his reasoning: even if they could be dragged back to the tents, they would die before they could be carried down, and trying would put everyone else on the Coll at risk.",35.530,36.530,True,80041e572f21
+06_triage,Hutchison decided he was right.,47.160,48.160,True,ee6bf3718b54
+06_triage,But understanding that someone is dying is one thing. Deciding that nothing more can be done is another.,49.850,50.850,True,20bb2610d82e
+06_triage,Most of the climbers on the Coll were going to struggle just to get themselves down. No one had strength to spare.,56.430,57.430,True,fd11e03f47f1
+06_triage,They let Weathers and Namba be.,63.880,64.880,True,63d0a5b786df
+06_triage,"Jon Krakauer would later call it ""a classic act of triage.""",66.195,68.340,True,cd012d6d47f5
+06_triage,"And when Hutchison told the others, ""nobody doubted that it was the correct thing to do.""",70.480,72.625,True,495771961b99
+06_triage,Nobody doubted the decision. But that didn't make it any less devastating.,77.150,79.295,True,1d93a00505ba
+07_lens2,"Mountain-rescue doctors have a scale for what severe cold does to the body. At one stage, a person is unconscious but alive.",0.150,0.150,True,fe1d3c062b48
+07_lens2,"At the next, the medical term is ""apparent death"": no signs of life that anyone can find.",9.120,9.120,True,c6eec18499e9
+07_lens2,"As body temperature falls toward twenty-eight degrees, the heart can slow to half its normal rate, and breathing can become so faint it's missed. Rescuers today are taught to check for up to a full minute.",15.780,15.780,True,e55045e9fb78
+07_lens2,"And judging how cold someone is just by looking is hard even for trained medics. In one hundred and eighty-three published cases, the bedside judgement was right only about half the time.",28.450,28.450,True,47691f0f5d14
+07_lens2,That's why rescue medicine has a rule: no one is dead until they are warm and dead.,39.780,39.780,True,cfbb1548e2a0
+07_lens2,"There were doctors on the Coll, but no hospital, no way to warm anyone, and no time. They made the call almost anyone would have made.",47.120,47.120,True,feaaeba36f46
+07_lens2,"Late that afternoon, Beck Weathers stood up.",56.080,56.080,True,0e38457a73f7
+07_lens2,He walked into camp on his own.,60.920,61.420,True,553c858de471
+08_aftermath,"On the morning of the eleventh, Ang Dorje and Lhakpa Chhiri climbed back up toward Hall with oxygen and a thermos.",0.150,0.150,True,7814150fc437
+08_aftermath,The wind stopped them somewhere between a hundred and two hundred metres below him. The accounts differ.,7.540,7.540,True,bdff75fcc3cf
+08_aftermath,"Hall, on the radio, was still trying to sound fine: ""Just send a couple of the boys up with a big thermos of something hot, then I'll be fine.""",14.330,14.330,True,423bb41fda13
+08_aftermath,"At six-twenty that evening, base camp patched him through to his wife, Jan Arnold, in New Zealand. She was seven months pregnant with their first child.",23.220,24.220,True,33be2c63ab94
+08_aftermath,"""Hi, my sweetheart,"" he said. ""I hope you're tucked up in a nice warm bed.""",32.150,33.150,True,7d5bda2d7091
+08_aftermath,"His last words to her were: ""I love you. Sleep well, my sweetheart.",37.270,38.270,True,c0dbb9a34d2f
+08_aftermath,"Please don't worry too much.""",42.160,43.160,True,54ea128debbc
+08_aftermath,Nobody heard from Rob Hall again.,44.520,45.520,True,178b14c38741
+08_aftermath,"On the north side of the mountain, the same storm caught three climbers from India's border police: Tsewang Smanla, Dorje Morup and Tsewang Paljor.",48.530,50.050,True,47c1963a657e
+08_aftermath,They had radioed that they'd reached the top. None of them came down.,58.110,59.630,True,371ba9ccad30
+08_aftermath,"In two days, eight people died on Everest: Rob Hall, Andy Harris, Doug Hansen, Yasuko Namba, Scott Fischer, and the three Indian climbers.",62.620,64.140,True,6798763b9a24
+08_aftermath,Dorje Morup is still on the mountain. India now plans to bring him home.,71.790,73.310,True,991d9ae60d94
+08_aftermath,"On May the thirteenth, a pilot from the Royal Nepalese Army, Lieutenant Colonel Madan K. C., flew a stripped-down helicopter above the Khumbu Icefall.",76.850,78.370,True,6f3789e6c6ca
+08_aftermath,"Civilian operators had turned the job down. He said later he pushed the helicopter ""beyond its recommended limits.""",86.690,88.210,True,a077388f856c
+08_aftermath,"""There was no place for us to land,"" he said, ""but somehow, we managed and picked up the climbers."" He flew out Makalu Gau and Beck Weathers.",94.530,96.050,True,15cc6bddfdee
+08_aftermath,Weathers lost his right hand.,103.840,105.360,True,0d7fdbedd602
+08_aftermath,And Lopsang Jangbu?,106.730,108.250,True,ed26a70a40f9
+08_aftermath,"A month later, on September the twenty-first, an avalanche on the Lhotse Face, on the same route to the South Coll, killed him and two other climbers.",118.600,114.770,True,f7e32fe3cf2d
+08_aftermath,His body was not found.,128.090,124.260,True,10d08fcba012
+08_aftermath,He left a two-month-old child.,129.935,127.225,True,f0876b583895
+09_close,Three of Rob Hall's clients turned around because of the one o'clock rule. They never reached the summit.,0.150,0.150,True,f9660e262451
+09_close,They all made it home.,6.460,6.460,True,140314897b65
+09_close,"For a month, Hall had drilled his team on one rule: pick a turnaround time and keep it. Getting up takes determination; the trick is getting back down alive.",8.620,8.620,True,3d755f3819b3
+09_close,"But at two-ten P.M., with Doug Hansen still climbing, Hall faced a choice no rule could make for him.",19.600,19.600,True,8626af0c6a9d
+09_close,Turn around. Or wait for the client he had talked into coming back.,26.740,26.740,True,994102359336
+09_close,He waited.,32.060,32.060,True,0b8a29e4870c
+09_close,And neither man made it home.,33.955,35.775,True,c0562434b46e
+09_close,So forget what you know about how this story ends. Put yourself on that summit.,37.000,38.820,True,53c10ba4c28a
+09_close,It's two-ten P.M. The turnaround is long gone. Clouds are building in the valleys below.,41.910,43.730,True,79ca05a3de7e
+09_close,"And Doug Hansen is still out there, just below you.",48.130,49.950,True,4d7bc51450ea
+09_close,You can go down. Or you can wait.,52.160,53.980,True,cdfd23231106
+09_close,What would you have done?,55.800,57.620,True,7eeb27f222f0
+09_close,"There's one last thing worth remembering. His widow, Jan Arnold, has said Rob Hall insisted that everyone on his expedition knew the name of every Sherpa.",59.990,61.810,True,20d0e9974666
+09_close,"For him, it was a matter of respect.",69.620,71.440,True,9469a48cc2c5
+09_close,Not just the guides who made the headlines. Not just the climbers whose stories became famous.,73.120,74.940,True,c3df097fba60
+09_close,The people who made the climb possible.,78.950,80.770,True,ce7eb7c1da0e
+09_close,"So before we leave Everest, here are the climbing Sherpas of both teams, Hall's and Scott Fischer's.",82.110,83.930,True,a29acaccb57d
+09_close,Ang Dorje.,89.510,91.330,True,b8f9c04460b1
+09_close,Lhakpa Chhiri.,91.175,93.580,True,c1adf992f264
+09_close,Kami.,93.740,96.645,True,284284ac97d0
+09_close,Ngawang Norbu.,94.880,98.385,True,231e440bdd17
+09_close,Tenzing.,97.380,101.385,True,1d4f17e6b02d
+09_close,Arita.,98.195,102.835,True,dcb692eb40e5
+09_close,Chuldum.,98.995,104.390,True,2c370f1df44b
+09_close,Lopsang Jangbu.,100.690,106.585,True,44207066fc11
+09_close,Ngawang Topche.,102.240,108.935,True,c8d087a5f25a
+09_close,Tashi Tshering.,104.650,111.845,True,1cad22b86be4
+09_close,Ngawang Dorje.,106.255,114.125,True,a8a0032948f1
+09_close,Ngawang Sya Kya.,108.670,117.040,True,2760858b2498
+09_close,Ngawang Tendi.,110.485,119.405,True,105fee92539e
+09_close,Big Pemba.,112.055,121.655,True,97490ba1cf37
+09_close,Fourteen names. Not background characters. Not footnotes.,114.560,124.160,True,79c351f5bd1c
+09_close,People who were there. People who mattered.,119.650,129.250,True,fd3063de02ae
+09_close,And people who deserve to be remembered.,123.110,132.710,True,3826419f969a

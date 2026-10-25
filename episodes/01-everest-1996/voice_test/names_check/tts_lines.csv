@@ -1,0 +1,43 @@
+section,idx,kind,role,delivery,text,spoken,start,end,seed
+names_check,0,line,host,calm,Rob Hall.,Rob Hall.,0.15,0.95,1007
+names_check,2,line,host,calm,Doug Hansen.,Doug Hansen.,1.74,2.62,101012
+names_check,4,line,host,calm,Andy Harris.,Andy Harris.,3.41,4.51,1011
+names_check,6,line,host,calm,Yasuko Namba.,Yasuko Namba.,5.29,6.67,1013
+names_check,8,line,host,calm,Scott Fischer.,Scott Fischer.,7.46,8.31,1015
+names_check,10,line,host,calm,Jan Arnold.,Jan Arnold.,9.10,10.27,1017
+names_check,12,line,host,calm,Guy Cotter.,Guy Cotter.,11.05,11.73,1019
+names_check,14,line,host,calm,Jon Krakauer.,Jon Krakauer.,12.51,13.76,1021
+names_check,16,line,host,calm,Beck Weathers.,Beck Weathers.,14.55,15.77,23
+names_check,18,line,host,calm,Stuart Hutchison.,Stuart Hutchison.,16.56,17.62,1025
+names_check,20,line,host,calm,John Taske.,John Taske.,18.40,19.67,1027
+names_check,22,line,host,calm,Lou Kasischke.,Lou Kasischke.,20.46,21.86,1029
+names_check,24,line,host,calm,Neal Beidleman.,Neal Beidleman.,22.64,24.06,1031
+names_check,26,line,host,calm,Anatoli Boukreev.,Anatoli Boukreev.,24.85,26.22,1033
+names_check,28,line,host,calm,Sandy Hill Pittman.,Sandy Hill Pittman.,27.00,28.46,1035
+names_check,30,line,host,calm,Makalu Gau.,Makalu Gau.,29.25,30.17,1037
+names_check,32,line,host,calm,Madan K. C.,Madan K. C.,30.95,32.20,1039
+names_check,34,line,host,calm,Lopsang Jangbu.,Lopsang Jangbu.,32.99,34.29,1041
+names_check,36,line,host,calm,Ang Dorje.,Ang Dorje.,35.07,36.55,1043
+names_check,38,line,host,calm,Lhakpa Chhiri.,Lhakpa Chhiri.,37.34,38.70,1045
+names_check,40,line,host,calm,Kami.,Kami.,39.48,39.98,1047
+names_check,42,line,host,calm,Ngawang Norbu.,Ngawang Norbu.,40.77,42.02,1049
+names_check,44,line,host,calm,Tenzing.,Tenzing.,42.80,43.35,51
+names_check,46,line,host,calm,Arita.,Arita.,44.14,44.84,1053
+names_check,48,line,host,calm,Chuldum.,Chuldum.,45.62,46.14,3055
+names_check,50,line,host,calm,Ngawang Topche.,Ngawang Topche.,46.93,48.17,101060
+names_check,52,line,host,calm,Tashi Tshering.,Tashi Tshering.,48.95,50.00,59
+names_check,54,line,host,calm,Ngawang Dorje.,Ngawang Dorje.,50.79,52.36,3061
+names_check,56,line,host,calm,Ngawang Sya Kya.,Ngawang Sya Kya.,53.14,55.28,1063
+names_check,58,line,host,calm,Ngawang Tendi.,Ngawang Tendi.,56.07,58.03,1065
+names_check,60,line,host,calm,Big Pemba.,Big Pemba.,58.81,59.52,3067
+names_check,62,line,host,calm,Tsewang Smanla.,Tsewang Smanla.,60.31,61.80,1069
+names_check,64,line,host,calm,Dorje Morup.,Dorje Morup.,62.58,63.94,1071
+names_check,66,line,host,calm,Tsewang Paljor.,Tsewang Paljor.,64.73,66.65,1073
+names_check,68,line,host,calm,Khumbu Icefall.,Khumbu Icefall.,67.43,68.71,1075
+names_check,70,line,host,calm,Lhotse Face.,Lhotse Face.,69.50,70.79,1077
+names_check,72,line,host,calm,Kangshung Face.,Kangshung Face.,71.57,72.68,1079
+names_check,74,line,host,calm,Pumori.,Pumori.,73.47,74.01,1081
+names_check,76,line,host,calm,South Coll.,South Coll.,74.79,75.91,1083
+names_check,78,line,host,calm,Hillary Step.,Hillary Step.,76.70,77.78,1085
+names_check,80,line,host,calm,Sherpa.,Sherpa.,78.56,79.33,3087
+names_check,82,line,host,calm,Sirdar.,Sirdar.,80.12,81.02,3089

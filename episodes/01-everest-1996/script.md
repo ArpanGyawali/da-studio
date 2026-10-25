@@ -132,7 +132,7 @@ No faces of real people. No bodies.
 <!-- HOOK (written at creator's request) -->
 > The answer isn't only about mountains.
 > Safety researchers have a name for it: plan continuation. People keep following a plan after the conditions that made it safe have changed (R4, R5).
-> Researchers at MIT then watched real flights approaching a busy airport through thunderstorms. When a storm was in the way, planes running more than fifteen minutes late flew straight into it about half the time. Planes on schedule? About one time in seven (R2).
+> Researchers at MIT watched real flights approaching a busy airport through thunderstorms. When a storm was in the way, planes running more than fifteen minutes late flew straight into it about half the time. Planes on schedule? About one time in seven (R2).
 > Close to the goal. Behind the clock. That's when good people keep going.
 > Everest has its own version of this data. A study of every Everest death from 1921 to 2006 found that climbers who died after summiting had reached the top at a median of one to two in the afternoon. Those who survived: nine to ten in the morning (R1).
 > None of this makes Hall careless. The plan was right when it was made. Each extra minute felt small. And every one of those minutes was being judged by a brain short of oxygen (R1, R11).

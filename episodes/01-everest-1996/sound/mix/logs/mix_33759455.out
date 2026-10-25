@@ -1,0 +1,127 @@
+cue_sheet.csv: 94 cues from v2 narration (1026.4 s)
+narration v2: 1026.4 s, mix 1034.4 s; speech frames 82 %
+pre-master -16.26 LUFS -> gain +2.26 dB
+limiter ceiling -1.50 dBFS, max gain reduction -3.5 dB, mix -14.03 LUFS, TP -1.26 dBTP
+{
+ "mix": {
+  "lufs_i": -14.03,
+  "true_peak_dbtp": -1.26,
+  "limiter_ceiling_dbfs": -1.5,
+  "max_gain_reduction_db": -3.52,
+  "master_gain_db": 2.37,
+  "clipped_samples": 0
+ },
+ "stems": {
+  "dialog": {
+   "lufs_i": -13.85,
+   "true_peak_dbtp": -1.06,
+   "max_short_term": -10.8
+  },
+  "ambience": {
+   "lufs_i": -32.98,
+   "true_peak_dbtp": -8.44,
+   "max_short_term": -22.35
+  },
+  "drones": {
+   "lufs_i": -33.72,
+   "true_peak_dbtp": -8.73,
+   "max_short_term": -25.24
+  },
+  "sfx": {
+   "lufs_i": -27.0,
+   "true_peak_dbtp": -3.71,
+   "max_short_term": -20.25
+  }
+ },
+ "under_speech": {
+  "ambience": {
+   "max_short_term_lufs": -22.36
+  },
+  "drones": {
+   "max_short_term_lufs": -25.42
+  },
+  "sfx": {
+   "max_short_term_lufs": -21.95
+  },
+  "all_beds": {
+   "max_short_term_lufs": -21.5,
+   "median_short_term_lufs": -34.17,
+   "rule": "<= -20 LUFS-S",
+   "pass_": true,
+   "momentary_median_in_speech": -35.36,
+   "momentary_median_in_gaps": -33.74,
+   "duck_curve_mean_in_speech": 0.96,
+   "duck_depth_db_in_speech": {
+    "ambience": -11.5,
+    "drones": -9.6,
+    "ticks/sfx": -3.8
+   }
+  },
+  "loudest_windows_over_-22": [
+   {
+    "window_s": "322.3-325.3",
+    "bed_short_term_lufs": -21.5,
+    "cues": [
+     "F01",
+     "D03",
+     "A05b",
+     "P01",
+     "K06"
+    ]
+   },
+   {
+    "window_s": "42.1-45.1",
+    "bed_short_term_lufs": -21.6,
+    "cues": [
+     "F01",
+     "A02",
+     "D01"
+    ]
+   }
+  ]
+ },
+ "silence_windows": {
+  "before/under 'Beck Weathers stood up'": {
+   "start_s": 746.42,
+   "end_s": 752.34,
+   "bed_momentary_max_lufs": -35.4,
+   "bed_momentary_median_lufs": -36.8
+  },
+  "Jan Arnold call (hiss only)": {
+   "start_s": 785.48,
+   "end_s": 805.79,
+   "bed_momentary_max_lufs": -36.5,
+   "bed_momentary_median_lufs": -40.1
+  },
+  "dead stop 'It's now two-ten' (impact tail only)": {
+   "start_s": 18.2,
+   "end_s": 24.25,
+   "bed_momentary_max_lufs": -24.5,
+   "bed_momentary_median_lufs": -46.1
+  },
+  "dead stop 'So he waited'": {
+   "start_s": 325.12,
+   "end_s": 327.93,
+   "bed_momentary_max_lufs": -25.9,
+   "bed_momentary_median_lufs": -46.9
+  },
+  "'They weren't.' (impact only)": {
+   "start_s": 454.88,
+   "end_s": 457.68,
+   "bed_momentary_max_lufs": -16.4,
+   "bed_momentary_median_lufs": -27.4
+  },
+  "mid-roll 1 break": {
+   "start_s": 348.57,
+   "end_s": 351.48,
+   "bed_momentary_max_lufs": -46.4,
+   "bed_momentary_median_lufs": -47.0
+  },
+  "pause before 'What would you have done?'": {
+   "start_s": 948.53,
+   "end_s": 949.08,
+   "bed_momentary_max_lufs": -28.2,
+   "bed_momentary_median_lufs": -44.8
+  }
+ }
+}

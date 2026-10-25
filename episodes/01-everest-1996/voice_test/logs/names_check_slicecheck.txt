@@ -1,0 +1,55 @@
+== s7
+names_check [04] andy -> on the
+names_check [18] hutchison -> hotchison
+names_check [20] - -> woy
+names_check [28] - -> bee
+names_check [40] kami -> k aimee
+names_check [42] ngawang -> gauang
+names_check [48] chuldum -> todum
+names_check [54] ngawang -> gauang
+names_check [70] face -> fast
+names_check [72] - -> peace
+names_check [78] hillary step -> hilary stepp
+names_check [80] sherpa -> tsheba
+round file lines (section reroll-list):
+names_check 4,18,20,28,40,42,48,54,70,72,78,80
+== s1007
+names_check [16] beck -> bec
+names_check [44] tenzing -> its ending
+names_check [48] chuldum -> chhldum
+names_check [52] tashi tshering -> plus e tering
+names_check [54] ngawang -> hunga wang
+names_check [60] big -> fade
+names_check [78] hillary step -> hilary stebb
+names_check [80] sherpa -> shabbat
+names_check [82] sirdar -> tshera
+round file lines (section reroll-list):
+names_check 16,44,48,52,54,60,78,80,82
+== s2007
+names_check [36] - -> yeah
+names_check [38] lhakpa -> -; - -> chhiri
+names_check [42] ngawang -> gauang
+names_check [44] tenzing -> tepenzing
+names_check [46] arita -> real good
+names_check [52] - -> flaw
+names_check [56] ngawang sya -> gawang jia
+names_check [60] pemba -> pimba
+names_check [70] lhotse face -> fice fice
+names_check [72] kangshung -> huangsheng
+names_check [78] step -> stepp
+names_check [80] sherpa -> terpa
+round file lines (section reroll-list):
+names_check 36,38,42,44,46,52,56,60,70,72,78,80
+== s3007
+names_check [00] - -> waah
+names_check [02] - -> why
+names_check [06] namba -> number
+names_check [16] - -> walk
+names_check [40] kami -> cut the way
+names_check [44] tenzing -> luttinger
+names_check [46] - -> for
+names_check [52] tashi tshering -> tsewang shering
+names_check [74] pumori -> oh ho mori
+names_check [78] hillary step -> hillarys death
+round file lines (section reroll-list):
+names_check 0,2,6,16,40,44,46,52,74,78

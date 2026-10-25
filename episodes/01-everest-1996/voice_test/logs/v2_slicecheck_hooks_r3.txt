@@ -1,0 +1,23 @@
+== s10007
+h_e [00] at -> if
+      got:  And if first light down on the call, someone would have to decide who could still be saved.
+h_g [00] - -> aye
+      got:  That August, he published his own account of that night. Aye!
+h_e 0
+h_g 0
+== s11007
+h_b [02] over -> of
+      got:  The air pressure of Everest had been falling for days.
+h_b 2
+== s12007
+h_e [00] at -> a
+      got:  And a first light down on the coal, someone would have to decide who could still be saved.
+h_e 0
+== s13007
+all chunks match
+== s14007
+h_e [00] at -> a
+      got:  And a first light down on the coal, someone would have to decide who could still be saved.
+h_e 0
+== s15007
+all chunks match

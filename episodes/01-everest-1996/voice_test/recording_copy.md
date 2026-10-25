@@ -14,8 +14,8 @@ digits (the tool reads 1996 as "nineteen ninety-six").
 
 For your own recording tomorrow: read the same words; at every pause stay silent for that long.
 
-**v2 (25 Oct):** six hook lines from `../script.md` added ("Not all of them would come back down", the falling-pressure
-pair before mid-roll 1, "The answer isn't only about mountains", the weather-study payoff, the first-light pair before
+**v2 (25 Oct):** six hook lines from `../script.md` added ("Not all of them would come back down", the "something you can't see" falling-pressure
+lines before mid-roll 1, "The answer isn't only about mountains", the weather-study payoff, the first-light line before
 mid-roll 2, "And high above him, Rob Hall was still alive"). They still need the creator's rewrite and a fact-check.
 The v2 audio adds a pause map on top of the pauses written here (see `full_v2/insertions_v2.csv`); this copy only
 shows the pauses tts.py itself makes. Also trimmed in v2 (script commit 3f8551d): the bonus/sick dispute in
@@ -91,7 +91,11 @@ But Hansen had been here before. A year earlier, on Hall's own expedition, he'd 
 
 After three o'clock, Doug Hansen finally reached the summit. The deadline had passed. The summit had been reached. And Hall had now waited more than an hour.
 
-[DELIVERY: suspense] And high above them, something had already begun to change.
+[DELIVERY: suspense] But while Hall waited, something else was changing.
+[DELIVERY: suspense] Something you can't see.
+
+(1-second pause)
+
 [DELIVERY: suspense] The air pressure over Everest had been falling for days.
 
 (2-second pause)
@@ -104,7 +108,7 @@ The answer isn't only about mountains.
 
 Safety researchers have a name for it: plan continuation. People keep following a plan after the conditions that made it safe have changed.
 
-Researchers at M-I-T then watched real flights approaching a busy airport through thunderstorms. When a storm was in the way, planes running more than fifteen minutes late flew straight into it about half the time. Planes on schedule? About one time in seven.
+Researchers at M-I-T watched real flights approaching a busy airport through thunderstorms. When a storm was in the way, planes running more than fifteen minutes late flew straight into it about half the time. Planes on schedule? About one time in seven.
 
 Close to the goal. Behind the clock. That's when good people keep going.
 
@@ -146,8 +150,7 @@ At four-forty-three, Hall called again. He had reached the South Summit. It had 
 
 [DELIVERY: suspense] When base camp asked about Doug, Hall said: "Doug's not with us anymore; Doug's not here."
 
-[DELIVERY: suspense] Down on the Coll, at first light, the survivors would face a decision of their own.
-[DELIVERY: suspense] One no rule could make for them.
+[DELIVERY: suspense] And at first light, down on the Coll, someone would have to decide who could still be saved.
 
 (2-second pause)
 
