@@ -1,4 +1,4 @@
-import React from "react";
+import React, { createContext, useContext } from "react";
 import {
   AbsoluteFill,
   Img,
@@ -10,10 +10,23 @@ import {
 } from "remotion";
 import { clamp, COLORS, DATA_FONT, SAFE } from "./theme";
 
+// When a card is embedded in the full episode (Ep01-Episode), the episode applies one
+// grain + vignette pass over the whole programme and cuts between shots itself, so
+// the per-card grain, vignette and edge fades switch off. Standalone renders are unchanged.
+export const EpisodeFinishContext = createContext<{ embedded: boolean }>({
+  embedded: false,
+});
+export const useEmbedded = () => useContext(EpisodeFinishContext).embedded;
+
 // Film grain: four pre-baked noise tiles, swapped and shifted every frame.
 // Cheap to render (no per-frame SVG filters) and deterministic.
-export const Grain: React.FC<{ opacity?: number }> = ({ opacity = 0.07 }) => {
+export const Grain: React.FC<{ opacity?: number; force?: boolean }> = ({
+  opacity = 0.07,
+  force = false,
+}) => {
   const frame = useCurrentFrame();
+  const embedded = useEmbedded();
+  if (embedded && !force) return null;
   const tile = frame % 4;
   const dx = Math.floor(random(`gx-${frame}`) * 60);
   const dy = Math.floor(random(`gy-${frame}`) * 40);
@@ -40,16 +53,21 @@ export const Grain: React.FC<{ opacity?: number }> = ({ opacity = 0.07 }) => {
   );
 };
 
-export const Vignette: React.FC<{ strength?: number }> = ({
+export const Vignette: React.FC<{ strength?: number; force?: boolean }> = ({
   strength = 0.75,
-}) => (
-  <AbsoluteFill
-    style={{
-      background: `radial-gradient(ellipse 75% 70% at 50% 48%, rgba(0,0,0,0) 55%, rgba(0,0,0,${strength}) 100%)`,
-      pointerEvents: "none",
-    }}
-  />
-);
+  force = false,
+}) => {
+  const embedded = useEmbedded();
+  if (embedded && !force) return null;
+  return (
+    <AbsoluteFill
+      style={{
+        background: `radial-gradient(ellipse 75% 70% at 50% 48%, rgba(0,0,0,0) 55%, rgba(0,0,0,${strength}) 100%)`,
+        pointerEvents: "none",
+      }}
+    />
+  );
+};
 
 // Slow spindrift: a few dozen soft flakes drifting sideways in the wind.
 export const Spindrift: React.FC<{
@@ -199,6 +217,8 @@ export const CardShell: React.FC<{
 const EdgeFade: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
+  const embedded = useEmbedded();
+  if (embedded) return null;
   return (
     <AbsoluteFill
       style={{

@@ -8,7 +8,13 @@ import {
   useVideoConfig,
 } from "remotion";
 import { z } from "zod";
-import { Grain, Kicker, Spindrift, Vignette } from "../brand/Atmosphere";
+import {
+  Grain,
+  Kicker,
+  Spindrift,
+  useEmbedded,
+  Vignette,
+} from "../brand/Atmosphere";
 import {
   clamp,
   COLORS,
@@ -194,6 +200,8 @@ export const RouteMap: React.FC<RouteMapProps> = (p) => {
   const campIdx = p.camp
     ? p.waypoints.findIndex((w) => w.name === p.camp?.at)
     : -1;
+  // Embedded in the episode cut, the edit decides fades (hard cuts by default).
+  const embedded = useEmbedded();
   const enter = interpolate(frame, [0, 0.8 * fps], [0, 1], clamp);
   const exit = interpolate(
     frame,
@@ -417,7 +425,7 @@ export const RouteMap: React.FC<RouteMapProps> = (p) => {
       <AbsoluteFill
         style={{
           backgroundColor: "#000",
-          opacity: 1 - Math.min(enter * 1.5, 1) * exit,
+          opacity: embedded ? 0 : 1 - Math.min(enter * 1.5, 1) * exit,
         }}
       />
     </AbsoluteFill>

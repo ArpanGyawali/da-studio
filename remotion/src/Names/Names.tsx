@@ -147,6 +147,12 @@ export const sherpaRollSchema = z.object({
   // Scroll speed of the credits, pixels per second.
   creditsSpeed: z.number().min(20).max(400),
   sourceNote: z.string(),
+  // Optional: when each name appears (seconds from the card's start), to sync the
+  // names to the narration; `closingAt` likewise for the closing line, and
+  // `namesOnly` drops the credits roll (the episode cut sets these).
+  nameAt: z.array(z.number().min(0)).optional(),
+  closingAt: z.number().min(0).optional(),
+  namesOnly: z.boolean().optional(),
 });
 
 export type SherpaRollProps = z.infer<typeof sherpaRollSchema>;
@@ -164,20 +170,26 @@ export const sherpaRollDurationSeconds = (p: SherpaRollProps) =>
 
 export const SherpaRoll: React.FC<SherpaRollProps> = (p) => {
   const { fps } = useVideoConfig();
+  const { durationInFrames } = useVideoConfig();
   const namesEnd =
     2.5 + p.names.length * p.perNameSeconds + p.closingHoldSeconds;
+  const namesFrames = p.namesOnly
+    ? durationInFrames
+    : Math.round(namesEnd * fps);
   return (
     <CardShell snow ridge={false}>
-      <Sequence
-        durationInFrames={Math.round(namesEnd * fps)}
-        name="Names"
-        layout="none"
-      >
+      <Sequence durationInFrames={namesFrames} name="Names" layout="none">
         <NameList {...p} />
       </Sequence>
-      <Sequence from={Math.round(namesEnd * fps)} name="Credits" layout="none">
-        <CreditsScroll credits={p.credits} speed={p.creditsSpeed} />
-      </Sequence>
+      {p.namesOnly ? null : (
+        <Sequence
+          from={Math.round(namesEnd * fps)}
+          name="Credits"
+          layout="none"
+        >
+          <CreditsScroll credits={p.credits} speed={p.creditsSpeed} />
+        </Sequence>
+      )}
     </CardShell>
   );
 };
@@ -192,7 +204,8 @@ const NameList: React.FC<SherpaRollProps> = (p) => {
     [1, 0],
     clamp,
   );
-  const closingAt = (2.5 + p.names.length * p.perNameSeconds) * fps;
+  const closingAt =
+    (p.closingAt ?? 2.5 + p.names.length * p.perNameSeconds) * fps;
   return (
     <AbsoluteFill style={{ opacity: out }}>
       <div
@@ -210,7 +223,10 @@ const NameList: React.FC<SherpaRollProps> = (p) => {
       {p.names.map((n, i) => {
         const col = i < half ? 0 : 1;
         const row = i < half ? i : i - half;
-        const at = (2.5 + i * p.perNameSeconds) * fps;
+        const at =
+          (p.nameAt && p.nameAt.length === p.names.length
+            ? p.nameAt[i]
+            : 2.5 + i * p.perNameSeconds) * fps;
         const o = interpolate(frame, [at, at + 1.1 * fps], [0, 1], {
           ...clamp,
           easing: easeOut,

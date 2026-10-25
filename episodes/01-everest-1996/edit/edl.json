@@ -1,0 +1,4571 @@
+{
+ "episode": "01-everest-1996",
+ "fps": 30,
+ "narrationEnd": 1026.302,
+ "endScreenSeconds": 20.0,
+ "shots": [
+  {
+   "id": "s001",
+   "row": "1",
+   "note": "Cold open: the summit at 2:10; first frame already moving",
+   "start": 0.0,
+   "end": 4.68,
+   "kind": "flow",
+   "flowRow": "1",
+   "desc": "Summit ridge at 2 pm: wind plume, one anonymous climber from behind, standing still",
+   "rate": 1.0,
+   "file": null,
+   "seconds": 4.68
+  },
+  {
+   "id": "s002",
+   "row": "1",
+   "note": "'the highest point on Earth': slow push to the summit",
+   "start": 4.68,
+   "end": 8.66,
+   "kind": "photo",
+   "src": "episodes/01/photos/south-col-argenberg.jpg",
+   "credit": "Everest, 2009 · Photo: © Vyacheslav Argenberg, CC BY 4.0",
+   "kb": {
+    "from": [
+     1.06,
+     0,
+     2
+    ],
+    "to": [
+     1.2,
+     -2,
+     6
+    ]
+   },
+   "grade": "cold",
+   "photo": "everest",
+   "seconds": 3.98
+  },
+  {
+   "id": "s003",
+   "row": "4",
+   "note": "Watch past 2 under 'For a month, he's told his clients one thing'",
+   "start": 8.66,
+   "end": 11.523,
+   "kind": "flow",
+   "flowRow": "4",
+   "desc": "Frosted wristwatch on a down mitten, hands past 2",
+   "rate": 1.0,
+   "file": null,
+   "seconds": 2.863
+  },
+  {
+   "id": "s004",
+   "row": "3",
+   "note": "Timeline cold-open: line drops on 'turnaround time', +70 lands before the dead stop",
+   "start": 11.523,
+   "end": 17.62,
+   "kind": "comp",
+   "composition": "Ep01-Timeline-ColdOpen",
+   "component": "TurnaroundTimeline",
+   "props": {
+    "title": "10 May 1996",
+    "subtitle": "Rob Hall reaches the summit",
+    "dayStart": "12:00",
+    "dayEnd": "15:00",
+    "turnaroundTime": "13:00",
+    "turnaroundLabel": "Turnaround",
+    "turnaroundHedge": "some recalled 2 pm",
+    "arrivals": [
+     {
+      "name": "Rob Hall",
+      "time": "14:10",
+      "offsetText": ""
+     }
+    ],
+    "clock": "12h",
+    "showGapSummary": false,
+    "lateCounter": true,
+    "holdSeconds": 1.5,
+    "sourceNote": "Source: Krakauer, Outside, Sept 1996"
+   },
+   "offset": 0.6,
+   "rate": 0.9,
+   "compSeconds": 10.1,
+   "seconds": 6.097
+  },
+  {
+   "id": "s005",
+   "row": "—",
+   "note": "Beat of black on the dead stop: 'It's now...'",
+   "start": 17.62,
+   "end": 18.13,
+   "kind": "black",
+   "seconds": 0.51
+  },
+  {
+   "id": "s006",
+   "row": "2",
+   "note": "Clock card lands on 2:10 as he says it (punchline left to the kinetic type)",
+   "start": 18.13,
+   "end": 21.17,
+   "kind": "comp",
+   "composition": "Ep01-ClockCard-ColdOpen",
+   "component": "ClockCard",
+   "props": {
+    "date": "10 MAY 1996",
+    "fromTime": "13:00",
+    "time": "14:10",
+    "hedge": "Turnaround: 1 pm (some recalled 2 pm)",
+    "punchline": "",
+    "sourceNote": "Sources: Krakauer, Outside, Sept 1996; PBS FRONTLINE, 2008; Fox, AAJ 1997"
+   },
+   "offset": 1.05,
+   "rate": 1.0,
+   "compSeconds": 7,
+   "seconds": 3.04
+  },
+  {
+   "id": "s007",
+   "row": "—",
+   "note": "Kinetic: SEVENTY MINUTES PAST THE DEADLINE",
+   "start": 21.17,
+   "end": 25.7,
+   "kind": "black",
+   "seconds": 4.53
+  },
+  {
+   "id": "s008",
+   "row": "39",
+   "note": "'somewhere below him is a client': the ridge below the summit",
+   "start": 25.7,
+   "end": 32.94,
+   "kind": "photo",
+   "src": "episodes/01/photos/hillary-step-debasish.jpg",
+   "credit": "Hillary Step, 2010 · Photo: Debasish biswas kolkata, CC BY-SA 4.0",
+   "kb": {
+    "from": [
+     1.05,
+     3,
+     2
+    ],
+    "to": [
+     1.16,
+     5,
+     0
+    ]
+   },
+   "grade": "cold",
+   "photo": "hillary",
+   "seconds": 7.24
+  },
+  {
+   "id": "s009",
+   "row": "1",
+   "note": "'Hall has a choice: turn him around, or wait'",
+   "start": 32.94,
+   "end": 36.93,
+   "kind": "flow",
+   "flowRow": "1",
+   "desc": "Summit ridge at 2 pm: wind plume, one anonymous climber from behind, standing still",
+   "rate": 1.0,
+   "file": null,
+   "seconds": 3.99
+  },
+  {
+   "id": "s010",
+   "row": "—",
+   "note": "'one of Everest's most careful guides': a loaded climber from behind",
+   "start": 36.93,
+   "end": 43.21,
+   "kind": "footage",
+   "src": "episodes/01/footage/backpack_approach.mp4",
+   "clip": "backpack_approach",
+   "trimBefore": 0.0,
+   "rate": 1.0,
+   "label": "Illustrative footage",
+   "seconds": 6.28
+  },
+  {
+   "id": "s011",
+   "row": "43",
+   "note": "Flash-forward: the storm, under 'four people on his team will be dead'",
+   "start": 43.21,
+   "end": 49.35,
+   "kind": "flow",
+   "flowRow": "43",
+   "desc": "Night whiteout on the col: one headlamp, a distant silhouette",
+   "rate": 1.0,
+   "file": null,
+   "blizzard": 0.35,
+   "seconds": 6.14
+  },
+  {
+   "id": "s012",
+   "row": "5",
+   "note": "Title card, hard cut from the cold open; holds under the first setup line",
+   "start": 49.35,
+   "end": 54.86,
+   "kind": "comp",
+   "composition": "Ep01-Title",
+   "component": "ChapterCard",
+   "props": {
+    "variant": "title",
+    "kicker": "Decision Altitude",
+    "title": "Everest 1996",
+    "subtitle": "The turnaround time",
+    "durationSeconds": 5.51
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 5.51,
+   "seconds": 5.51
+  },
+  {
+   "id": "s013",
+   "row": "7a",
+   "note": "Row 7a: the drone glide toward the peaks after the title",
+   "start": 54.86,
+   "end": 57.48,
+   "kind": "footage",
+   "src": "episodes/01/footage/trial_establish.mp4",
+   "clip": "trial_establish",
+   "trimBefore": 0.0,
+   "rate": 1.0,
+   "seconds": 2.62
+  },
+  {
+   "id": "s014",
+   "row": "8",
+   "note": "Counter to 39 under 'thirty-nine climbers'",
+   "start": 57.48,
+   "end": 63.396,
+   "kind": "comp",
+   "composition": "Ep01-Stat-39Summits",
+   "component": "CounterCard",
+   "props": {
+    "kicker": "Rob Hall, 1990–95",
+    "prefix": "",
+    "value": 39,
+    "decimals": 0,
+    "suffix": "",
+    "qualifier": "",
+    "label": "climbers put on the summit",
+    "detail": "",
+    "detailIsQuote": false,
+    "visual": "summits",
+    "color": "amber",
+    "sourceNote": "Source: Krakauer, Outside, Sept 1996",
+    "durationSeconds": 7
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 7,
+   "seconds": 5.916
+  },
+  {
+   "id": "s015",
+   "row": "9",
+   "note": "$65,000 a head",
+   "start": 63.396,
+   "end": 75.63,
+   "kind": "comp",
+   "composition": "Ep01-Stat-65000",
+   "component": "CounterCard",
+   "props": {
+    "kicker": "Adventure Consultants, 1996",
+    "prefix": "$",
+    "value": 65000,
+    "decimals": 0,
+    "suffix": "",
+    "qualifier": "",
+    "label": "per client",
+    "detail": "",
+    "detailIsQuote": false,
+    "visual": "none",
+    "color": "amber",
+    "sourceNote": "Source: Krakauer, Outside, Sept 1996",
+    "durationSeconds": 12.234
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 12.234,
+   "seconds": 12.234,
+   "push": 1.0269
+  },
+  {
+   "id": "s016",
+   "row": "—",
+   "note": "Chapter 1 lands on 'one rule'; 'Pick a turnaround time' plays over it",
+   "start": 75.63,
+   "end": 79.906,
+   "kind": "comp",
+   "composition": "Ep01-Chapter-1-TheRule",
+   "component": "ChapterCard",
+   "props": {
+    "variant": "chapter",
+    "kicker": "Chapter 1",
+    "title": "The Rule",
+    "subtitle": "",
+    "durationSeconds": 4.276
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 4.276,
+   "seconds": 4.276
+  },
+  {
+   "id": "s017",
+   "row": "9a",
+   "note": "'Hall told his team it would probably be one in the afternoon'",
+   "start": 79.906,
+   "end": 83.6,
+   "kind": "footage",
+   "src": "episodes/01/footage/map_hands.mp4",
+   "clip": "map_hands",
+   "trimBefore": 0.0,
+   "rate": 0.95,
+   "seconds": 3.694
+  },
+  {
+   "id": "s018",
+   "row": "—",
+   "note": "'no matter how close they were to the top': climbers just below the summit",
+   "start": 83.6,
+   "end": 87.686,
+   "kind": "photo",
+   "src": "episodes/01/photos/hillary-step-debasish.jpg",
+   "credit": "Hillary Step, 2010 · Photo: Debasish biswas kolkata, CC BY-SA 4.0",
+   "kb": {
+    "from": [
+     1.3,
+     -8,
+     6
+    ],
+    "to": [
+     1.42,
+     -10,
+     7
+    ]
+   },
+   "grade": "cold",
+   "photo": "hillary",
+   "seconds": 4.086
+  },
+  {
+   "id": "s019",
+   "row": "10",
+   "note": "Hall's rule, pages on the spoken sentences",
+   "start": 87.686,
+   "end": 96.166,
+   "kind": "comp",
+   "composition": "Ep01-Quote-Hall",
+   "component": "QuoteCard",
+   "props": {
+    "style": "typewriter",
+    "kicker": "Rob Hall's rule",
+    "pages": [
+     "With enough determination, any bloody idiot can get up this hill.",
+     "The trick is to get back down alive."
+    ],
+    "emphasis": "get back down alive",
+    "attribution": "Rob Hall",
+    "context": "as reported by Jon Krakauer",
+    "sourceNote": "Source: Krakauer, Outside, Sept 1996",
+    "holdSeconds": 1.5,
+    "pageStarts": [
+     0.1,
+     5.06
+    ]
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 13.067,
+   "seconds": 8.48
+  },
+  {
+   "id": "s020",
+   "row": "13",
+   "note": "Doug Hansen introduced: the summit he had missed",
+   "start": 96.166,
+   "end": 103.666,
+   "kind": "photo",
+   "src": "episodes/01/everest-south-summit-goutam1962.jpg",
+   "credit": "Everest, South Summit and Yellow Band · Photo: Goutam1962, CC BY-SA 4.0",
+   "kb": {
+    "from": [
+     1.0,
+     0,
+     0
+    ],
+    "to": [
+     1.1,
+     0,
+     3
+    ]
+   },
+   "grade": "cold",
+   "photo": "southsummit",
+   "seconds": 7.5
+  },
+  {
+   "id": "s021",
+   "row": "11",
+   "note": "330 ft short, 1995",
+   "start": 103.666,
+   "end": 115.596,
+   "kind": "comp",
+   "composition": "Ep01-RouteMap-Hansen1995",
+   "component": "RouteMap",
+   "props": {
+    "image": "episodes/01/everest-3d-map-clean.jpg",
+    "imageWidth": 5000,
+    "imageHeight": 3750,
+    "kicker": "Doug Hansen, 1995",
+    "title": "So close to the top",
+    "waypoints": [
+     {
+      "name": "South Col",
+      "x": 2740,
+      "y": 1142,
+      "dx": 60,
+      "dy": 90,
+      "altitude": 7906
+     },
+     {
+      "name": "Balcony",
+      "x": 2555,
+      "y": 1072,
+      "dx": 130,
+      "dy": 20
+     },
+     {
+      "name": "South Summit",
+      "x": 2478,
+      "y": 1022,
+      "dx": 130,
+      "dy": -130
+     },
+     {
+      "name": "Summit",
+      "x": 2402,
+      "y": 1008,
+      "dx": -120,
+      "dy": -60,
+      "altitude": 8848
+     }
+    ],
+    "annotations": [
+     {
+      "text": "1995: deep snow and the late hour turned him back 330 vertical feet below the summit",
+      "kind": "callout",
+      "at": {
+       "x": 2402,
+       "y": 1008
+      },
+      "dx": -60,
+      "dy": 230,
+      "color": "amber",
+      "appearAt": 3.5
+     }
+    ],
+    "cameraFrom": {
+     "x": 2560,
+     "y": 1090,
+     "zoom": 1.1
+    },
+    "cameraTo": {
+     "x": 2540,
+     "y": 1070,
+     "zoom": 1.5
+    },
+    "drawStart": 0.8,
+    "drawEnd": 3,
+    "camp": {
+     "at": "South Col",
+     "label": "Camp IV"
+    },
+    "altitudeScale": {
+     "heading": "Altitude",
+     "caption": "942 m of climbing",
+     "sourceNote": "Heights as printed on Patterson's map",
+     "marks": [
+      {
+       "metres": 8747.4,
+       "label": "1995: turned back",
+       "color": "amber",
+       "appearAt": 3.5
+      }
+     ]
+    },
+    "durationSeconds": 11.93,
+    "credit": "Map: Tom Patterson, shadedrelief.com (CC0, labels removed) · Route approximate · Source: Krakauer, Outside, Sept 1996"
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 11.93,
+   "seconds": 11.93
+  },
+  {
+   "id": "s022",
+   "row": "6",
+   "note": "'He talked Hansen into trying again': back in Kathmandu",
+   "start": 115.596,
+   "end": 122.306,
+   "kind": "footage",
+   "src": "episodes/01/footage/boudhanath_stupa.mp4",
+   "clip": "boudhanath_stupa",
+   "trimBefore": 0.0,
+   "rate": 1.0,
+   "label": "Boudhanath, Kathmandu",
+   "seconds": 6.71
+  },
+  {
+   "id": "s023",
+   "row": "12",
+   "note": "Hansen's words, synced pages",
+   "start": 122.306,
+   "end": 129.476,
+   "kind": "comp",
+   "composition": "Ep01-Quote-Hansen",
+   "component": "QuoteCard",
+   "props": {
+    "style": "kinetic",
+    "kicker": "Doug Hansen",
+    "pages": [
+     "I want to get this thing done and out of my life.",
+     "I don't want to have to come back here."
+    ],
+    "emphasis": "come back here",
+    "attribution": "Doug Hansen",
+    "context": "to Jon Krakauer, a couple of days before the summit bid",
+    "sourceNote": "Source: Krakauer, Outside, Sept 1996",
+    "holdSeconds": 1.5,
+    "pageStarts": [
+     0.1,
+     4.26
+    ]
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 12.067,
+   "seconds": 7.17
+  },
+  {
+   "id": "s024",
+   "row": "—",
+   "note": "'a second team, Mountain Madness': tents, tighter",
+   "start": 129.476,
+   "end": 137.776,
+   "kind": "photo",
+   "src": "episodes/01/photos/base-camp-kala-patthar-goutam1962.jpg",
+   "credit": "Everest Base Camp from Kala Patthar · Photo: Goutam1962, CC BY-SA 4.0",
+   "kb": {
+    "from": [
+     1.3,
+     -6,
+     -6
+    ],
+    "to": [
+     1.42,
+     -9,
+     -7
+    ]
+   },
+   "grade": "cold",
+   "photo": "basecamp",
+   "seconds": 8.3
+  },
+  {
+   "id": "s025",
+   "row": "15",
+   "note": "Lopsang: sirdar, no bottled oxygen, 23",
+   "start": 137.776,
+   "end": 147.24,
+   "kind": "comp",
+   "composition": "Ep01-Profile-Lopsang",
+   "component": "ProfileCard",
+   "props": {
+    "kicker": "Mountain Madness",
+    "name": "Lopsang Jangbu Sherpa",
+    "facts": [
+     {
+      "label": "Role",
+      "value": "Sirdar, Scott Fischer's team"
+     },
+     {
+      "label": "Age",
+      "value": "23 (his own account)"
+     },
+     {
+      "label": "Oxygen",
+      "value": "Climbed without bottled oxygen"
+     }
+    ],
+    "sourceNote": "Sources: Lopsang Jangbu Sherpa, letter to Outside, 11 Aug 1996; PBS FRONTLINE, 2008",
+    "durationSeconds": 9.464
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 9.464,
+   "seconds": 9.464
+  },
+  {
+   "id": "s026",
+   "row": "14",
+   "note": "$65,000 vs about $2,000",
+   "start": 147.24,
+   "end": 152.056,
+   "kind": "comp",
+   "composition": "Ep01-Stat-PayGap",
+   "component": "CompareBars",
+   "props": {
+    "kicker": "Everest, spring 1996",
+    "title": "The fee, and the pay",
+    "bars": [
+     {
+      "label": "Hall's fee, per client",
+      "value": 65000,
+      "display": "$65,000",
+      "note": "Krakauer, Outside, 1996",
+      "color": "amber",
+      "openEnded": false
+     },
+     {
+      "label": "Lopsang Jangbu Sherpa, for the expedition",
+      "value": 2000,
+      "display": "about $2,000",
+      "note": "his own account, Aug 1996",
+      "color": "cold",
+      "openEnded": false
+     }
+    ],
+    "footnote": "Different teams: Lopsang was Scott Fischer's sirdar. Bars drawn to scale.",
+    "sourceNote": "Sources: Krakauer, Outside, Sept 1996; Lopsang Jangbu Sherpa, letters, MountainZone, Aug 1996",
+    "durationSeconds": 9
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 9,
+   "seconds": 4.816
+  },
+  {
+   "id": "s027",
+   "row": "—",
+   "note": "'Remember his name': the Icefall, his route",
+   "start": 152.056,
+   "end": 161.116,
+   "kind": "photo",
+   "src": "episodes/01/photos/khumbu-icefall-gille.jpg",
+   "credit": "Khumbu Icefall, 2005 · Photo: Uwe Gille, CC BY-SA 3.0",
+   "kb": {
+    "from": [
+     1.04,
+     0,
+     3
+    ],
+    "to": [
+     1.15,
+     2,
+     -1
+    ]
+   },
+   "grade": "cold",
+   "photo": "icefall",
+   "seconds": 9.06
+  },
+  {
+   "id": "s028",
+   "row": "16",
+   "note": "Re-hook: the weather building",
+   "start": 161.116,
+   "end": 173.836,
+   "kind": "footage",
+   "src": "episodes/01/footage/amadablam_clouds.mp4",
+   "clip": "amadablam_clouds",
+   "trimBefore": 0.0,
+   "rate": 0.9,
+   "label": "Ama Dablam, Khumbu region",
+   "seconds": 12.72
+  },
+  {
+   "id": "s029",
+   "row": "—",
+   "note": "Chapter 2; 'At seven in the evening...' starts under it",
+   "start": 173.836,
+   "end": 177.64,
+   "kind": "comp",
+   "composition": "Ep01-Chapter-2-TheClimb",
+   "component": "ChapterCard",
+   "props": {
+    "variant": "chapter",
+    "kicker": "Chapter 2",
+    "title": "The Climb",
+    "subtitle": "",
+    "durationSeconds": 3.804
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 3.804,
+   "seconds": 3.804
+  },
+  {
+   "id": "s030",
+   "row": "17",
+   "note": "'the wind on the South Col suddenly dropped': dusk at Camp IV",
+   "start": 177.64,
+   "end": 181.303,
+   "kind": "photo",
+   "src": "episodes/01/photos/cloud-inversion-camp4-angelisherpa.jpg",
+   "credit": "From Camp IV, South Col · Photo: AngeliSherpa, CC BY-SA 4.0",
+   "kb": {
+    "from": [
+     1.03,
+     0,
+     0
+    ],
+    "to": [
+     1.1,
+     -2,
+     1
+    ]
+   },
+   "grade": "dusk",
+   "photo": "camp4",
+   "seconds": 3.663
+  },
+  {
+   "id": "s031",
+   "row": "18",
+   "note": "Departure: headlamps and gear at night (real footage in place of AI row 18)",
+   "start": 181.303,
+   "end": 189.353,
+   "kind": "footage",
+   "src": "episodes/01/footage/headlamp_night.mp4",
+   "clip": "headlamp_night",
+   "trimBefore": 0.0,
+   "rate": 1.0,
+   "label": "Illustrative footage",
+   "seconds": 8.05
+  },
+  {
+   "id": "s032",
+   "row": "20",
+   "note": "33 set out",
+   "start": 189.353,
+   "end": 196.863,
+   "kind": "comp",
+   "composition": "Ep01-Stat-33Climbers",
+   "component": "CounterCard",
+   "props": {
+    "kicker": "South Col, night of 9–10 May",
+    "prefix": "",
+    "value": 33,
+    "decimals": 0,
+    "suffix": "",
+    "qualifier": "",
+    "label": "climbers set out for the summit",
+    "detail": "",
+    "detailIsQuote": false,
+    "visual": "headlamps",
+    "color": "ice",
+    "sourceNote": "Source: Krakauer, Outside, Sept 1996",
+    "durationSeconds": 7.51
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 7.51,
+   "seconds": 7.51
+  },
+  {
+   "id": "s033",
+   "row": "—",
+   "note": "Hook line on black",
+   "start": 196.863,
+   "end": 201.903,
+   "kind": "black",
+   "seconds": 5.04
+  },
+  {
+   "id": "s034",
+   "row": "19",
+   "note": "'fix lines on the steep sections': the route draws",
+   "start": 201.903,
+   "end": 208.54,
+   "kind": "comp",
+   "composition": "Ep01-RouteMap-Ascent",
+   "component": "RouteMap",
+   "props": {
+    "image": "episodes/01/everest-3d-map-clean.jpg",
+    "imageWidth": 5000,
+    "imageHeight": 3750,
+    "kicker": "The route",
+    "title": "South Col to the summit",
+    "waypoints": [
+     {
+      "name": "South Col",
+      "x": 2740,
+      "y": 1142,
+      "dx": 60,
+      "dy": 90,
+      "tag": "Hall's team left 11:35 pm, 9 May",
+      "altitude": 7906
+     },
+     {
+      "name": "Balcony",
+      "x": 2555,
+      "y": 1072,
+      "dx": 130,
+      "dy": 20
+     },
+     {
+      "name": "South Summit",
+      "x": 2478,
+      "y": 1022,
+      "dx": 110,
+      "dy": -130
+     },
+     {
+      "name": "Hillary Step",
+      "x": 2438,
+      "y": 1015,
+      "dx": -20,
+      "dy": -140
+     },
+     {
+      "name": "Summit",
+      "x": 2402,
+      "y": 1008,
+      "dx": -120,
+      "dy": -40,
+      "tag": "Hall: 2:10 pm",
+      "altitude": 8848
+     }
+    ],
+    "annotations": [],
+    "cameraFrom": {
+     "x": 2450,
+     "y": 1250,
+     "zoom": 0.5
+    },
+    "cameraTo": {
+     "x": 2575,
+     "y": 1075,
+     "zoom": 1.5
+    },
+    "drawStart": 0.4,
+    "drawEnd": 5.2,
+    "camp": {
+     "at": "South Col",
+     "label": "Camp IV"
+    },
+    "altitudeScale": {
+     "side": "left",
+     "heading": "Altitude",
+     "caption": "942 m of climbing",
+     "sourceNote": "Heights as printed on Patterson's map"
+    },
+    "durationSeconds": 6.637,
+    "credit": "Map: Tom Patterson, shadedrelief.com (CC0, labels removed) · Route approximate"
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 6.637,
+   "seconds": 6.637
+  },
+  {
+   "id": "s035",
+   "row": "21",
+   "note": "Rope plan; the line fails on 'It didn't happen that way'",
+   "start": 208.54,
+   "end": 217.153,
+   "kind": "comp",
+   "composition": "Ep01-Diagram-RopePlan",
+   "component": "RopePlan",
+   "props": {
+    "kicker": "The plan",
+    "title": "The plan depended on ropes",
+    "plan": "Go ahead and fix lines on the steep sections, so the climbers behind wouldn't have to wait",
+    "sherpaA": {
+     "name": "Ang Dorje",
+     "team": "Hall's team"
+    },
+    "sherpaB": {
+     "name": "Lopsang",
+     "team": "Fischer's team"
+    },
+    "climbersLabel": "Climbers behind",
+    "failAt": 6.61,
+    "failText": "The ropes weren't ready.",
+    "sourceNote": "Sources: Krakauer, Outside, Sept 1996; FRONTLINE 2008 · Schematic, not to scale",
+    "durationSeconds": 12
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 12,
+   "seconds": 8.613
+  },
+  {
+   "id": "s036",
+   "row": "22",
+   "note": "Ang Dorje vs Lopsang",
+   "start": 217.153,
+   "end": 231.473,
+   "kind": "comp",
+   "composition": "Ep01-TwoAccounts-Ropes",
+   "component": "TwoAccounts",
+   "props": {
+    "kicker": "Two accounts",
+    "question": "Who was meant to fix the ropes?",
+    "left": {
+     "who": "Ang Dorje Sherpa",
+     "where": "Hall's sirdar, interviewed by PBS FRONTLINE",
+     "text": "We're going to fix line tomorrow morning… But next morning, he didn't come early.",
+     "verbatim": true
+    },
+    "right": {
+     "who": "Lopsang Jangbu Sherpa",
+     "where": "Fischer's sirdar, letter, Aug 1996",
+     "text": "Hall's team left ahead of his, so the fixing was theirs.",
+     "verbatim": false
+    },
+    "footer": "Either way, the ropes weren't ready. Climbers stacked up for nearly an hour.",
+    "sourceNote": "Sources: PBS FRONTLINE, 2008; Lopsang Jangbu Sherpa, letter to Outside, 11 Aug 1996; Krakauer, Outside, Sept 1996",
+    "durationSeconds": 14.32
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 14.32,
+   "seconds": 14.32,
+   "push": 1.0315
+  },
+  {
+   "id": "s037",
+   "row": "24",
+   "note": "Short-roping / the slope",
+   "start": 231.473,
+   "end": 241.46,
+   "kind": "footage",
+   "src": "episodes/01/footage/trekkers_queue.mp4",
+   "clip": "trekkers_queue",
+   "trimBefore": 0.0,
+   "rate": 0.9,
+   "label": "Illustrative footage",
+   "seconds": 9.987
+  },
+  {
+   "id": "s038",
+   "row": "25",
+   "note": "Nearly an hour",
+   "start": 241.46,
+   "end": 247.113,
+   "kind": "comp",
+   "composition": "Ep01-Stat-NearlyAnHour",
+   "component": "StopwatchCard",
+   "props": {
+    "kicker": "The steep steps",
+    "value": "~1 hour",
+    "qualifier": "nearly an hour",
+    "fill": 0.94,
+    "line": "Climbers stacked up at the steep steps for nearly an hour while a guide fixed line.",
+    "color": "amber",
+    "sourceNote": "Sources: Krakauer, Outside, Sept 1996; FRONTLINE 2008",
+    "durationSeconds": 9
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 9,
+   "seconds": 5.653
+  },
+  {
+   "id": "s039",
+   "row": "—",
+   "note": "'an hour is everything': an axe biting into ice",
+   "start": 247.113,
+   "end": 250.693,
+   "kind": "footage",
+   "src": "episodes/01/footage/iceaxe_silhouette.mp4",
+   "clip": "iceaxe_silhouette",
+   "trimBefore": 0.0,
+   "rate": 1.0,
+   "label": "Illustrative footage",
+   "seconds": 3.58
+  },
+  {
+   "id": "s040",
+   "row": "—",
+   "note": "'worried about the pace': crampons on the fixed rope",
+   "start": 250.693,
+   "end": 252.98,
+   "kind": "footage",
+   "src": "episodes/01/footage/crampons_fixedrope.mp4",
+   "clip": "crampons_fixedrope",
+   "trimBefore": 0.0,
+   "rate": 1.0,
+   "label": "Illustrative footage",
+   "seconds": 2.287
+  },
+  {
+   "id": "s041",
+   "row": "—",
+   "note": "11:30: the summit still far above the camp",
+   "start": 252.98,
+   "end": 257.913,
+   "kind": "photo",
+   "src": "episodes/01/photos/summit-camp-tirthakanji.jpg",
+   "credit": "A high camp below Everest, 2013 · Photo: Tirthakanji, CC BY-SA 3.0",
+   "kb": {
+    "from": [
+     1.04,
+     0,
+     3
+    ],
+    "to": [
+     1.14,
+     0,
+     5
+    ]
+   },
+   "grade": "cold",
+   "photo": "highcamp",
+   "seconds": 4.933
+  },
+  {
+   "id": "s042",
+   "row": "26",
+   "note": "Hutchison: the 1 P.M. turnaround",
+   "start": 257.913,
+   "end": 268.333,
+   "kind": "comp",
+   "composition": "Ep01-Quote-Hutchison",
+   "component": "QuoteCard",
+   "props": {
+    "style": "typewriter",
+    "kicker": "11:30 am, 10 May",
+    "pages": [
+     "It seemed increasingly unlikely that we would have any chance of summiting before the 1 P.M. turn-around time dictated by Rob."
+    ],
+    "emphasis": "1 P.M. turn-around time",
+    "attribution": "Stuart Hutchison",
+    "context": "one of three clients who turned back",
+    "sourceNote": "Source: Krakauer, Outside, Sept 1996",
+    "holdSeconds": 1
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 12.9,
+   "seconds": 10.42
+  },
+  {
+   "id": "s043",
+   "row": "27",
+   "note": "Three turned back; 'They all made it home' lands on 'The rule worked'",
+   "start": 268.333,
+   "end": 280.603,
+   "kind": "comp",
+   "composition": "Ep01-Timeline-TurnedBack",
+   "component": "TurnaroundTimeline",
+   "props": {
+    "title": "The rule, obeyed",
+    "subtitle": "Three of Hall's clients turned around",
+    "dayStart": "11:00",
+    "dayEnd": "16:00",
+    "turnaroundTime": "13:00",
+    "turnaroundLabel": "Hall's turnaround",
+    "turnaroundHedge": "some recalled 2 pm",
+    "arrivals": [
+     {
+      "name": "Turned back",
+      "time": "11:30",
+      "kind": "turnedBack",
+      "approx": true,
+      "timeText": "~11:30 am",
+      "note": "Hutchison, Taske, Kasischke"
+     }
+    ],
+    "clock": "12h",
+    "showGapSummary": false,
+    "summaryText": "They never reached the summit. They all made it home.",
+    "holdSeconds": 1,
+    "sourceNote": "Source: Krakauer, Outside, Sept 1996"
+   },
+   "offset": 0.0,
+   "rate": 0.9,
+   "compSeconds": 11.043,
+   "seconds": 12.27,
+   "push": 1.027
+  },
+  {
+   "id": "s044",
+   "row": "28a",
+   "note": "Krakauer leaves the summit",
+   "start": 280.603,
+   "end": 288.193,
+   "kind": "footage",
+   "src": "episodes/01/footage/summit_ridge.mp4",
+   "clip": "summit_ridge",
+   "trimBefore": 0.0,
+   "rate": 0.9,
+   "label": "Illustrative footage",
+   "seconds": 7.59
+  },
+  {
+   "id": "s045",
+   "row": "29",
+   "note": "Summit clock builds: 1 pm (some heard 2 pm); Hall's marker",
+   "start": 288.193,
+   "end": 295.063,
+   "kind": "comp",
+   "composition": "Ep01-Timeline-Full",
+   "component": "TurnaroundTimeline",
+   "props": {
+    "title": "10 May 1996: the summit clock",
+    "subtitle": "Times as each source reported them",
+    "dayStart": "11:00",
+    "dayEnd": "16:00",
+    "turnaroundTime": "13:00",
+    "turnaroundLabel": "Hall's turnaround",
+    "turnaroundHedge": "some recalled 2 pm",
+    "layout": "rows",
+    "arrivals": [
+     {
+      "name": "Turned back",
+      "time": "11:30",
+      "kind": "turnedBack",
+      "approx": true,
+      "timeText": "~11:30 am",
+      "note": "Hutchison, Taske, Kasischke",
+      "group": "Hall's team"
+     },
+     {
+      "name": "Jon Krakauer",
+      "time": "13:17",
+      "kind": "left",
+      "timeText": "left 1:17 pm",
+      "note": "journalist, Hall's client",
+      "group": "Hall's team"
+     },
+     {
+      "name": "Rob Hall",
+      "time": "14:10",
+      "timeLate": "14:15",
+      "note": "expedition leader",
+      "group": "Hall's team"
+     },
+     {
+      "name": "Doug Hansen",
+      "time": "15:00",
+      "openEnded": true,
+      "timeText": "after 3 pm",
+      "offsetText": "+2h or more",
+      "note": "Hall's client",
+      "group": "Hall's team"
+     },
+     {
+      "name": "Anatoli Boukreev",
+      "time": "13:07",
+      "neutral": true,
+      "offsetText": "",
+      "note": "Fischer's guide",
+      "group": "Other teams"
+     },
+     {
+      "name": "Neal Beidleman",
+      "time": "13:25",
+      "neutral": true,
+      "offsetText": "",
+      "note": "Fischer's guide",
+      "group": "Other teams"
+     },
+     {
+      "name": "Charlotte Fox",
+      "time": "14:15",
+      "neutral": true,
+      "offsetText": "",
+      "note": "Fischer's client; recalled a 2 pm turnaround",
+      "group": "Other teams"
+     },
+     {
+      "name": "Makalu Gau",
+      "time": "15:00",
+      "approx": true,
+      "neutral": true,
+      "offsetText": "",
+      "note": "Taiwanese team leader",
+      "group": "Other teams"
+     },
+     {
+      "name": "Scott Fischer",
+      "time": "15:15",
+      "timeLate": "15:30",
+      "approx": true,
+      "neutral": true,
+      "offsetText": "",
+      "note": "Mountain Madness leader",
+      "group": "Other teams"
+     }
+    ],
+    "clock": "12h",
+    "showGapSummary": false,
+    "summaryText": "Hall waited more than an hour",
+    "legend": [
+     "● summit   ◆ left the summit   ▼ turned back   ◌ approx."
+    ],
+    "sourceNote": "Sources: Krakauer, Outside, Sept 1996; Boukreev, letter, 31 Jul 1996; Fox, AAJ 1997; Himalayan Database"
+   },
+   "offset": 0.3,
+   "rate": 1.0,
+   "compSeconds": 19.8,
+   "seconds": 6.87
+  },
+  {
+   "id": "s046",
+   "row": "—",
+   "note": "Chapter 3 card reads 2:10 PM as he says 'at two-ten, Rob Hall was still on top'",
+   "start": 295.063,
+   "end": 299.573,
+   "kind": "comp",
+   "composition": "Ep01-Chapter-3-210PM",
+   "component": "ChapterCard",
+   "props": {
+    "variant": "chapter",
+    "kicker": "Chapter 3",
+    "title": "2:10 PM",
+    "subtitle": "",
+    "durationSeconds": 4.51
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 4.51,
+   "seconds": 4.51
+  },
+  {
+   "id": "s047",
+   "row": "30",
+   "note": "'just in sight'",
+   "start": 299.573,
+   "end": 306.093,
+   "kind": "comp",
+   "composition": "Ep01-Radio-JustInSight",
+   "component": "RadioCall",
+   "props": {
+    "tone": "static",
+    "stamp": "10 May 1996 · 2:30 pm",
+    "stampNote": "Radio call to Base Camp",
+    "lines": [
+     "Doug Hansen is “just in sight.”"
+    ],
+    "speaker": "Rob Hall",
+    "context": "on the summit",
+    "sourceNote": "Source: PBS FRONTLINE, Storm Over Everest, 2008",
+    "durationSeconds": 7
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 7,
+   "seconds": 6.52
+  },
+  {
+   "id": "s048",
+   "row": "1",
+   "note": "The man on the summit, waiting",
+   "start": 306.093,
+   "end": 312.04,
+   "kind": "flow",
+   "flowRow": "1",
+   "desc": "Summit ridge at 2 pm: wind plume, one anonymous climber from behind, standing still",
+   "rate": 1.0,
+   "file": null,
+   "seconds": 5.947
+  },
+  {
+   "id": "s049",
+   "row": "—",
+   "note": "'three hundred and thirty feet below this summit'",
+   "start": 312.04,
+   "end": 319.883,
+   "kind": "photo",
+   "src": "episodes/01/everest-south-summit-goutam1962.jpg",
+   "credit": "Everest, South Summit and Yellow Band · Photo: Goutam1962, CC BY-SA 4.0",
+   "kb": {
+    "from": [
+     1.2,
+     2,
+     -3
+    ],
+    "to": [
+     1.32,
+     4,
+     -5
+    ]
+   },
+   "grade": "cold",
+   "photo": "southsummit",
+   "seconds": 7.843
+  },
+  {
+   "id": "s050",
+   "row": "31",
+   "note": "+70 and counting under the accelerating tick",
+   "start": 319.883,
+   "end": 324.943,
+   "kind": "comp",
+   "composition": "Ep01-Timeline-ColdOpen",
+   "component": "TurnaroundTimeline",
+   "props": {
+    "title": "10 May 1996",
+    "subtitle": "Rob Hall reaches the summit",
+    "dayStart": "12:00",
+    "dayEnd": "15:00",
+    "turnaroundTime": "13:00",
+    "turnaroundLabel": "Turnaround",
+    "turnaroundHedge": "some recalled 2 pm",
+    "arrivals": [
+     {
+      "name": "Rob Hall",
+      "time": "14:10",
+      "offsetText": ""
+     }
+    ],
+    "clock": "12h",
+    "showGapSummary": false,
+    "lateCounter": true,
+    "holdSeconds": 1.5,
+    "sourceNote": "Source: Krakauer, Outside, Sept 1996"
+   },
+   "offset": 3.0,
+   "rate": 1.0,
+   "compSeconds": 10.1,
+   "seconds": 5.06
+  },
+  {
+   "id": "s051",
+   "row": "—",
+   "note": "Dead stop: 'So he waited.'",
+   "start": 324.943,
+   "end": 328.283,
+   "kind": "black",
+   "seconds": 3.34
+  },
+  {
+   "id": "s052",
+   "row": "31",
+   "note": "Hansen after 3 pm; 'Hall waited more than an hour'",
+   "start": 328.283,
+   "end": 338.903,
+   "kind": "comp",
+   "composition": "Ep01-Timeline-Full",
+   "component": "TurnaroundTimeline",
+   "props": {
+    "title": "10 May 1996: the summit clock",
+    "subtitle": "Times as each source reported them",
+    "dayStart": "11:00",
+    "dayEnd": "16:00",
+    "turnaroundTime": "13:00",
+    "turnaroundLabel": "Hall's turnaround",
+    "turnaroundHedge": "some recalled 2 pm",
+    "layout": "rows",
+    "arrivals": [
+     {
+      "name": "Turned back",
+      "time": "11:30",
+      "kind": "turnedBack",
+      "approx": true,
+      "timeText": "~11:30 am",
+      "note": "Hutchison, Taske, Kasischke",
+      "group": "Hall's team"
+     },
+     {
+      "name": "Jon Krakauer",
+      "time": "13:17",
+      "kind": "left",
+      "timeText": "left 1:17 pm",
+      "note": "journalist, Hall's client",
+      "group": "Hall's team"
+     },
+     {
+      "name": "Rob Hall",
+      "time": "14:10",
+      "timeLate": "14:15",
+      "note": "expedition leader",
+      "group": "Hall's team"
+     },
+     {
+      "name": "Doug Hansen",
+      "time": "15:00",
+      "openEnded": true,
+      "timeText": "after 3 pm",
+      "offsetText": "+2h or more",
+      "note": "Hall's client",
+      "group": "Hall's team"
+     },
+     {
+      "name": "Anatoli Boukreev",
+      "time": "13:07",
+      "neutral": true,
+      "offsetText": "",
+      "note": "Fischer's guide",
+      "group": "Other teams"
+     },
+     {
+      "name": "Neal Beidleman",
+      "time": "13:25",
+      "neutral": true,
+      "offsetText": "",
+      "note": "Fischer's guide",
+      "group": "Other teams"
+     },
+     {
+      "name": "Charlotte Fox",
+      "time": "14:15",
+      "neutral": true,
+      "offsetText": "",
+      "note": "Fischer's client; recalled a 2 pm turnaround",
+      "group": "Other teams"
+     },
+     {
+      "name": "Makalu Gau",
+      "time": "15:00",
+      "approx": true,
+      "neutral": true,
+      "offsetText": "",
+      "note": "Taiwanese team leader",
+      "group": "Other teams"
+     },
+     {
+      "name": "Scott Fischer",
+      "time": "15:15",
+      "timeLate": "15:30",
+      "approx": true,
+      "neutral": true,
+      "offsetText": "",
+      "note": "Mountain Madness leader",
+      "group": "Other teams"
+     }
+    ],
+    "clock": "12h",
+    "showGapSummary": false,
+    "summaryText": "Hall waited more than an hour",
+    "legend": [
+     "● summit   ◆ left the summit   ▼ turned back   ◌ approx."
+    ],
+    "sourceNote": "Sources: Krakauer, Outside, Sept 1996; Boukreev, letter, 31 Jul 1996; Fox, AAJ 1997; Himalayan Database"
+   },
+   "offset": 5.2,
+   "rate": 1.12,
+   "compSeconds": 19.8,
+   "seconds": 10.62
+  },
+  {
+   "id": "s053",
+   "row": "—",
+   "note": "'something else was changing': dark cloud building",
+   "start": 338.903,
+   "end": 344.723,
+   "kind": "footage",
+   "src": "episodes/01/footage/storm_clouds_dark.mp4",
+   "clip": "storm_clouds_dark",
+   "trimBefore": 0.0,
+   "rate": 1.0,
+   "seconds": 5.82
+  },
+  {
+   "id": "s054",
+   "row": "62",
+   "note": "'over Everest': from orbit",
+   "start": 344.723,
+   "end": 348.273,
+   "kind": "photo",
+   "src": "episodes/01/photos/iss-everest-lhotse-nasa.jpg",
+   "credit": "Everest and Lhotse from the ISS, 2010 · NASA / JSC (ISS022-E-37302), public domain",
+   "kb": {
+    "from": [
+     1.02,
+     0,
+     0
+    ],
+    "to": [
+     1.12,
+     1,
+     1
+    ]
+   },
+   "grade": "cold",
+   "photo": "iss",
+   "seconds": 3.55
+  },
+  {
+   "id": "s055",
+   "row": "32",
+   "note": "MID-ROLL 1: black",
+   "start": 348.273,
+   "end": 349.073,
+   "kind": "black",
+   "seconds": 0.8
+  },
+  {
+   "id": "s056",
+   "row": "33",
+   "note": "Lens 1 card fades up after the break",
+   "start": 349.073,
+   "end": 355.796,
+   "kind": "comp",
+   "composition": "Ep01-Lens-PlanContinuation",
+   "component": "ChapterCard",
+   "props": {
+    "variant": "lens",
+    "kicker": "The lens",
+    "title": "Plan continuation",
+    "subtitle": "Close to the goal. Behind the clock.",
+    "durationSeconds": 6.723
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 6.723,
+   "seconds": 6.723
+  },
+  {
+   "id": "s057",
+   "row": "35",
+   "note": "Not only mountains: the take-off",
+   "start": 355.796,
+   "end": 363.64,
+   "kind": "footage",
+   "src": "episodes/01/footage/plane_approach.mp4",
+   "clip": "plane_approach",
+   "trimBefore": 0.0,
+   "rate": 1.0,
+   "seconds": 7.844
+  },
+  {
+   "id": "s058",
+   "row": "33",
+   "note": "Definition card: plan continuation (statement in the lens style)",
+   "start": 363.64,
+   "end": 369.866,
+   "kind": "comp",
+   "composition": "Ep01-Statement-Lopsang",
+   "component": "QuoteCard",
+   "props": {
+    "style": "statement",
+    "kicker": "Plan continuation",
+    "pages": [
+     "People keep following a plan after the conditions that made it safe have changed."
+    ],
+    "emphasis": "after the conditions",
+    "attribution": "",
+    "context": "",
+    "sourceNote": "Sources: Orasanu & Martin, NASA Ames, 1998; Orasanu, Fischer & Davison, IFAC 2002",
+    "holdSeconds": 1
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 10.467,
+   "seconds": 6.226
+  },
+  {
+   "id": "s059",
+   "row": "36",
+   "note": "51% vs 15%",
+   "start": 369.866,
+   "end": 386.726,
+   "kind": "comp",
+   "composition": "Ep01-Stat-MITStorms",
+   "component": "CompareBars",
+   "props": {
+    "kicker": "MIT Lincoln Laboratory, 1999",
+    "title": "Flying into the storm",
+    "bars": [
+     {
+      "label": "Planes more than 15 minutes late",
+      "value": 51,
+      "display": "51%",
+      "note": "39 of 77 heavy-weather encounters",
+      "color": "red",
+      "openEnded": false
+     },
+     {
+      "label": "Planes on schedule",
+      "value": 15,
+      "display": "15%",
+      "note": "79 of 531",
+      "color": "cold",
+      "openEnded": false
+     }
+    ],
+    "footnote": "Share that flew into heavy weather when a storm was in the way, near the airport. A correlation: the authors could not say why.",
+    "sourceNote": "Source: Rhoda & Pawlak, MIT Lincoln Laboratory, Project Report NASA/A-2, 1999",
+    "durationSeconds": 16.86
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 16.86,
+   "seconds": 16.86,
+   "push": 1.035
+  },
+  {
+   "id": "s060",
+   "row": "—",
+   "note": "Typographic beat: the lens in one line",
+   "start": 386.726,
+   "end": 393.456,
+   "kind": "black",
+   "seconds": 6.73
+  },
+  {
+   "id": "s061",
+   "row": "—",
+   "note": "'Everest has its own version of this data'",
+   "start": 393.456,
+   "end": 395.72,
+   "kind": "photo",
+   "src": "episodes/01/photos/iss-north-col-nasa.jpg",
+   "credit": "North Col from the ISS, 2011 · NASA Earth Observatory (ISS026-E-15208), public domain",
+   "kb": {
+    "from": [
+     1.04,
+     2,
+     2
+    ],
+    "to": [
+     1.14,
+     -2,
+     -1
+    ]
+   },
+   "grade": "cold",
+   "photo": "iss_northcol",
+   "seconds": 2.264
+  },
+  {
+   "id": "s062",
+   "row": "37",
+   "note": "9-10 am vs 1-2 pm",
+   "start": 395.72,
+   "end": 410.726,
+   "kind": "comp",
+   "composition": "Ep01-Stat-SummitDial",
+   "component": "DayDial",
+   "props": {
+    "kicker": "Everest, 1921–2006",
+    "title": "When they reached the top",
+    "caption": "Median summit time, standard routes",
+    "bands": [
+     {
+      "label": "Climbers who survived",
+      "display": "9–10 am",
+      "fromHour": 9,
+      "toHour": 10,
+      "color": "cold"
+     },
+     {
+      "label": "Climbers who died after summiting",
+      "display": "1–2 pm",
+      "fromHour": 13,
+      "toHour": 14,
+      "color": "red"
+     }
+    ],
+    "footnote": "An association, not proof of cause.",
+    "sourceNote": "Source: Firth et al., BMJ 2008",
+    "durationSeconds": 15.006
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 15.006,
+   "seconds": 15.006,
+   "push": 1.033
+  },
+  {
+   "id": "s063",
+   "row": "4",
+   "note": "'The plan was right when it was made. Each extra minute felt small'",
+   "start": 410.726,
+   "end": 416.9,
+   "kind": "flow",
+   "flowRow": "4",
+   "desc": "Frosted wristwatch on a down mitten, hands past 2",
+   "rate": 1.0,
+   "file": null,
+   "seconds": 6.174
+  },
+  {
+   "id": "s064",
+   "row": "38",
+   "note": "'judged by a brain short of oxygen'",
+   "start": 416.9,
+   "end": 422.837,
+   "kind": "flow",
+   "flowRow": "38",
+   "desc": "Oxygen regulator gauge, needle near empty, frost on the hose",
+   "rate": 1.0,
+   "file": null,
+   "seconds": 5.937
+  },
+  {
+   "id": "s065",
+   "row": "—",
+   "note": "Chapter 4; 'By four o'clock, snow was falling' under it",
+   "start": 422.837,
+   "end": 425.812,
+   "kind": "comp",
+   "composition": "Ep01-Chapter-4-TheStorm",
+   "component": "ChapterCard",
+   "props": {
+    "variant": "chapter",
+    "kicker": "Chapter 4",
+    "title": "The Storm",
+    "subtitle": "",
+    "durationSeconds": 2.975
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 2.975,
+   "seconds": 2.975
+  },
+  {
+   "id": "s066",
+   "row": "38a",
+   "note": "Snow falling; 'should have provided a warning'",
+   "start": 425.812,
+   "end": 432.132,
+   "kind": "footage",
+   "src": "episodes/01/footage/blizzard_whiteout.mp4",
+   "clip": "blizzard_whiteout",
+   "trimBefore": 0.0,
+   "rate": 1.0,
+   "seconds": 6.32
+  },
+  {
+   "id": "s067",
+   "row": "39",
+   "note": "Above the Hillary Step",
+   "start": 432.132,
+   "end": 439.297,
+   "kind": "photo",
+   "src": "episodes/01/photos/hillary-step-debasish.jpg",
+   "credit": "Hillary Step, 2010 · Photo: Debasish biswas kolkata, CC BY-SA 4.0",
+   "kb": {
+    "from": [
+     1.12,
+     -3,
+     3
+    ],
+    "to": [
+     1.24,
+     -6,
+     4
+    ]
+   },
+   "grade": "cold",
+   "photo": "hillary",
+   "seconds": 7.165
+  },
+  {
+   "id": "s068",
+   "row": "40",
+   "note": "'He and Hansen need oxygen'",
+   "start": 439.297,
+   "end": 443.027,
+   "kind": "comp",
+   "composition": "Ep01-Radio-Oxygen",
+   "component": "RadioCall",
+   "props": {
+    "tone": "static",
+    "stamp": "10 May 1996 · 4:15 or 4:31 pm",
+    "stampNote": "Accounts differ: 4:15 pm (FRONTLINE, Himalayan Database) or 4:31 pm (Krakauer)",
+    "lines": [
+     "He and Hansen need oxygen."
+    ],
+    "speaker": "Rob Hall",
+    "context": "above the Hillary Step (reported, not his exact words)",
+    "sourceNote": "Sources: Krakauer, Outside, Sept 1996; PBS FRONTLINE, 2008; Himalayan Database",
+    "durationSeconds": 8
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 8,
+   "seconds": 3.73
+  },
+  {
+   "id": "s069",
+   "row": "41",
+   "note": "Full bottles; Harris's report; 'They weren't.' on the word",
+   "start": 443.027,
+   "end": 457.977,
+   "kind": "comp",
+   "composition": "Ep01-Diagram-OxygenCache",
+   "component": "OxygenCache",
+   "props": {
+    "kicker": "The oxygen",
+    "title": "Full bottles, just below them",
+    "place": "South Summit",
+    "bottleCount": 2,
+    "bottleLabel": "full",
+    "callAt": 5.61,
+    "callText": "The bottles there were empty.",
+    "callAttribution": "Andy Harris, by radio — according to Krakauer",
+    "callNote": "Reported words, not a quote",
+    "revealAt": 11.85,
+    "revealText": "They weren't.",
+    "sourceNote": "Source: Krakauer, Outside, Sept 1996 · Schematic",
+    "durationSeconds": 14.95
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 14.95,
+   "seconds": 14.95,
+   "push": 1.0329
+  },
+  {
+   "id": "s070",
+   "row": "49a",
+   "note": "Cotter's calls: the radio in the mitten",
+   "start": 457.977,
+   "end": 466.74,
+   "kind": "flow",
+   "flowRow": "49a",
+   "desc": "Frost-covered VHF radio in a down mitten, transmit light blinking",
+   "rate": 0.907,
+   "file": null,
+   "seconds": 8.763
+  },
+  {
+   "id": "s071",
+   "row": "—",
+   "note": "'Hall stayed.' on black",
+   "start": 466.74,
+   "end": 469.107,
+   "kind": "black",
+   "seconds": 2.367
+  },
+  {
+   "id": "s072",
+   "row": "—",
+   "note": "5:30 pm: the last light on Everest",
+   "start": 469.107,
+   "end": 475.427,
+   "kind": "photo",
+   "src": "episodes/01/photos/everest-lhotse-makalu-sunset-nicholson.jpg",
+   "credit": "Everest, Lhotse and Makalu at sunset, 2009 · Photo: Lindsey Nicholson, CC BY 2.0",
+   "kb": {
+    "from": [
+     1.1,
+     8,
+     6
+    ],
+    "to": [
+     1.22,
+     9,
+     7
+    ]
+   },
+   "grade": "dusk",
+   "photo": "sunset3",
+   "seconds": 6.32
+  },
+  {
+   "id": "s073",
+   "row": "—",
+   "note": "'Andy Harris was never found': cloud boiling over a peak (slowed to 0.982x to fill the slot)",
+   "start": 475.427,
+   "end": 487.957,
+   "kind": "footage",
+   "src": "episodes/01/footage/clouds_peak_storm.mp4",
+   "clip": "clouds_peak_storm",
+   "trimBefore": 0.0,
+   "rate": 0.982,
+   "seconds": 12.53
+  },
+  {
+   "id": "s074",
+   "row": "44",
+   "note": "~70 mph",
+   "start": 487.957,
+   "end": 493.297,
+   "kind": "comp",
+   "composition": "Ep01-Stat-Wind",
+   "component": "CounterCard",
+   "props": {
+    "kicker": "The storm, 10 May",
+    "prefix": "",
+    "value": 70,
+    "decimals": 0,
+    "suffix": "mph",
+    "qualifier": "around",
+    "label": "winds on the mountain",
+    "detail": "A meteorological study later estimated winds of more than 30 metres a second that afternoon.",
+    "detailIsQuote": false,
+    "visual": "wind",
+    "color": "ice",
+    "sourceNote": "Sources: Krakauer, Outside, Sept 1996; Moore & Semple, Bull. Amer. Meteor. Soc. 2006",
+    "durationSeconds": 9
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 9,
+   "blizzard": 0.5,
+   "seconds": 5.34
+  },
+  {
+   "id": "s075",
+   "row": "43",
+   "note": "Lost in the whiteout",
+   "start": 493.297,
+   "end": 501.597,
+   "kind": "flow",
+   "flowRow": "43",
+   "desc": "Night whiteout on the col: one headlamp, a distant silhouette",
+   "rate": 0.958,
+   "file": null,
+   "blizzard": 0.35,
+   "seconds": 8.3
+  },
+  {
+   "id": "s076",
+   "row": "45",
+   "note": "South Col schematic; sky clears on the word",
+   "start": 501.597,
+   "end": 512.417,
+   "kind": "comp",
+   "composition": "Ep01-Map-SouthColNight",
+   "component": "SouthColNight",
+   "props": {
+    "kicker": "The South Col, 10 May",
+    "title": "Lost in the whiteout",
+    "tentsLabel": "Tents",
+    "edgeLabel": "Edge of the Kangshung Face",
+    "pathLabel": "Beidleman's group, unable to find the tents",
+    "countLabel": "11 people",
+    "countDetail": "huddled together, waiting for a gap in the storm",
+    "huddleCount": 11,
+    "stormFrom": 0.8,
+    "clearAt": 6.36,
+    "clearLabel": "When the sky cleared around midnight, some of them staggered in.",
+    "schematicLabel": "Positions approximate — schematic",
+    "sourceNote": "Source: Krakauer, Outside, Sept 1996 · Not to scale",
+    "durationSeconds": 15
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 15,
+   "blizzard": 0.4,
+   "seconds": 10.82
+  },
+  {
+   "id": "s077",
+   "row": "45a",
+   "note": "The huddle; Boukreev goes out alone",
+   "start": 512.417,
+   "end": 520.937,
+   "kind": "flow",
+   "flowRow": "45a",
+   "desc": "Night blizzard: anonymous silhouettes crouched together, far away",
+   "rate": 0.933,
+   "file": null,
+   "blizzard": 0.35,
+   "seconds": 8.52
+  },
+  {
+   "id": "s078",
+   "row": "—",
+   "note": "Left out on the ice: a tent in the wind (soft upscale: short cut)",
+   "start": 520.937,
+   "end": 523.87,
+   "kind": "footage",
+   "src": "episodes/01/footage/tent_frost_wind.mp4",
+   "clip": "tent_frost_wind",
+   "trimBefore": 0.0,
+   "rate": 1.0,
+   "blizzard": 0.35,
+   "seconds": 2.933
+  },
+  {
+   "id": "s079",
+   "row": "—",
+   "note": "Beck Weathers and Yasuko Namba named: Camp IV at night, blizzard layer",
+   "start": 523.87,
+   "end": 527.337,
+   "kind": "photo",
+   "src": "episodes/01/photos/cloud-inversion-camp4-angelisherpa.jpg",
+   "credit": "From Camp IV, South Col · Photo: AngeliSherpa, CC BY-SA 4.0",
+   "kb": {
+    "from": [
+     1.15,
+     -2,
+     -3
+    ],
+    "to": [
+     1.25,
+     -3,
+     -2
+    ]
+   },
+   "grade": "night",
+   "photo": "camp4",
+   "blizzard": 0.45,
+   "seconds": 3.467
+  },
+  {
+   "id": "s080",
+   "row": "18",
+   "note": "'Higher up': headlamps on the ridge at night",
+   "start": 527.337,
+   "end": 532.007,
+   "kind": "flow",
+   "flowRow": "18",
+   "desc": "Night: a line of headlamps snaking up a snow ridge, stars above",
+   "rate": 1.0,
+   "file": null,
+   "seconds": 4.67
+  },
+  {
+   "id": "s081",
+   "row": "46",
+   "note": "Lopsang's letter, a page per sentence",
+   "start": 532.007,
+   "end": 550.517,
+   "kind": "comp",
+   "composition": "Ep01-Quote-LopsangFischer",
+   "component": "QuoteCard",
+   "props": {
+    "style": "typewriter",
+    "kicker": "In his own words",
+    "pages": [
+     "From the South Summit I physically dragged him down until he could go no further.",
+     "There I waited with Scott, determined to save him or die.",
+     "Finally, he threatened me to save myself, saying that if I did not go down, he would jump to his death."
+    ],
+    "emphasis": "",
+    "attribution": "Lopsang Jangbu Sherpa",
+    "context": "letter, August 1996, on Scott Fischer's last hours",
+    "sourceNote": "Source: Lopsang Jangbu Sherpa, letters, MountainZone, Aug 1996",
+    "holdSeconds": 1.5,
+    "pageStarts": [
+     1.32,
+     5.66,
+     11.39
+    ]
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 25.433,
+   "seconds": 18.51,
+   "push": 1.035
+  },
+  {
+   "id": "s082",
+   "row": "43",
+   "note": "Gau, stranded near them",
+   "start": 550.517,
+   "end": 556.13,
+   "kind": "flow",
+   "flowRow": "43",
+   "desc": "Night whiteout on the col: one headlamp, a distant silhouette",
+   "rate": 1.0,
+   "file": null,
+   "blizzard": 0.35,
+   "seconds": 5.613
+  },
+  {
+   "id": "s083",
+   "row": "47",
+   "note": "'Scott, move, move!'; held under 'What isn't disputed'",
+   "start": 556.13,
+   "end": 564.637,
+   "kind": "comp",
+   "composition": "Ep01-Quote-Gau",
+   "component": "QuoteCard",
+   "props": {
+    "style": "kinetic",
+    "kicker": "A second account",
+    "pages": [
+     "Scott, move, move!"
+    ],
+    "emphasis": "",
+    "attribution": "Makalu Gau",
+    "context": "describing a Sherpa dragging Fischer",
+    "sourceNote": "Source: PBS FRONTLINE, The Unfolding Disaster, 2008",
+    "holdSeconds": 1.5
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 8.507,
+   "seconds": 8.507
+  },
+  {
+   "id": "s084",
+   "row": "—",
+   "note": "2:46 am: Cotter's camp on Pumori",
+   "start": 564.637,
+   "end": 569.99,
+   "kind": "photo",
+   "src": "episodes/01/photos/pumori-clouds-argenberg.jpg",
+   "credit": "Pumori in cloud, 2009 · Photo: © Vyacheslav Argenberg, CC BY 4.0",
+   "kb": {
+    "from": [
+     1.05,
+     -2,
+     2
+    ],
+    "to": [
+     1.15,
+     -3,
+     3
+    ]
+   },
+   "grade": "night",
+   "photo": "pumori",
+   "seconds": 5.353
+  },
+  {
+   "id": "s085",
+   "row": "42",
+   "note": "'Keep moving! Keep going!'",
+   "start": 569.99,
+   "end": 575.217,
+   "kind": "comp",
+   "composition": "Ep01-Radio-KeepMoving",
+   "component": "RadioCall",
+   "props": {
+    "tone": "static",
+    "stamp": "11 May 1996 · 2:46 am",
+    "stampNote": "A broken transmission, heard by Guy Cotter on Pumori",
+    "lines": [
+     "“Keep moving! Keep going!”"
+    ],
+    "speaker": "Unidentified voice",
+    "context": "it might have been Hall, saying something like this",
+    "sourceNote": "Source: Krakauer, Outside, Sept 1996",
+    "durationSeconds": 7
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 7,
+   "seconds": 5.227
+  },
+  {
+   "id": "s086",
+   "row": "—",
+   "note": "4:43 am: stars over the Khumbu",
+   "start": 575.217,
+   "end": 579.747,
+   "kind": "photo",
+   "src": "episodes/01/photos/gorakshep-startrail-samdesherpa.jpg",
+   "credit": "Star trails over Gorak Shep, 2019 · Photo: Samdesherpa, CC BY-SA 4.0",
+   "kb": {
+    "from": [
+     1.02,
+     0,
+     0
+    ],
+    "to": [
+     1.1,
+     0,
+     2
+    ]
+   },
+   "grade": "dusk",
+   "photo": "startrail",
+   "seconds": 4.53
+  },
+  {
+   "id": "s087",
+   "row": "48",
+   "note": "12+ hours vs half an hour",
+   "start": 579.747,
+   "end": 588.307,
+   "kind": "comp",
+   "composition": "Ep01-Stat-12Hours",
+   "component": "CompareBars",
+   "props": {
+    "kicker": "Hillary Step to South Summit",
+    "title": "The same stretch of ridge",
+    "bars": [
+     {
+      "label": "Descending climbers, usually",
+      "value": 0.5,
+      "display": "half an hour",
+      "note": "",
+      "color": "cold",
+      "openEnded": false
+     },
+     {
+      "label": "Rob Hall, night of 10–11 May",
+      "value": 12,
+      "display": "more than 12 hours",
+      "note": "",
+      "color": "red",
+      "openEnded": true
+     }
+    ],
+    "footnote": "",
+    "sourceNote": "Source: Krakauer, Outside, Sept 1996",
+    "durationSeconds": 9
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 9,
+   "blizzard": 0.3,
+   "seconds": 8.56
+  },
+  {
+   "id": "s088",
+   "row": "49",
+   "note": "'Doug's not here' (the card carries the words)",
+   "start": 588.307,
+   "end": 596.247,
+   "kind": "comp",
+   "composition": "Ep01-Radio-DougNotHere",
+   "component": "RadioCall",
+   "props": {
+    "tone": "static",
+    "stamp": "11 May 1996 · 4:43 am",
+    "stampNote": "From the South Summit, when Base Camp asked about Doug Hansen",
+    "lines": [
+     "“Doug's not with us anymore; Doug's not here.”"
+    ],
+    "speaker": "Rob Hall",
+    "context": "by radio",
+    "sourceNote": "Sources: PBS FRONTLINE, The Unfolding Disaster, 2008; Krakauer, Outside, Sept 1996",
+    "durationSeconds": 8
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 8,
+   "seconds": 7.94
+  },
+  {
+   "id": "s089",
+   "row": "51",
+   "note": "Hook into the break: first light from Camp IV",
+   "start": 596.247,
+   "end": 602.427,
+   "kind": "photo",
+   "src": "episodes/01/photos/cloud-inversion-camp4-angelisherpa.jpg",
+   "credit": "From Camp IV, South Col · Photo: AngeliSherpa, CC BY-SA 4.0",
+   "kb": {
+    "from": [
+     1.12,
+     2,
+     1
+    ],
+    "to": [
+     1.03,
+     0,
+     0
+    ]
+   },
+   "grade": "dusk",
+   "photo": "camp4",
+   "seconds": 6.18
+  },
+  {
+   "id": "s090",
+   "row": "50",
+   "note": "MID-ROLL 2: black",
+   "start": 602.427,
+   "end": 603.327,
+   "kind": "black",
+   "seconds": 0.9
+  },
+  {
+   "id": "s091",
+   "row": "—",
+   "note": "Chapter 5 after the break",
+   "start": 603.327,
+   "end": 607.025,
+   "kind": "comp",
+   "composition": "Ep01-Chapter-5-FirstLight",
+   "component": "ChapterCard",
+   "props": {
+    "variant": "chapter",
+    "kicker": "Chapter 5",
+    "title": "First Light",
+    "subtitle": "",
+    "durationSeconds": 3.698
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 3.698,
+   "seconds": 3.698
+  },
+  {
+   "id": "s092",
+   "row": "52",
+   "note": "Dawn on the col, no people",
+   "start": 607.025,
+   "end": 614.375,
+   "kind": "flow",
+   "flowRow": "52",
+   "desc": "Dawn on the South Col: torn tent fabric, empty ground, no people",
+   "rate": 1.0,
+   "file": null,
+   "seconds": 7.35
+  },
+  {
+   "id": "s093",
+   "row": "—",
+   "note": "'He found them': cold blue light above the clouds, no people",
+   "start": 614.375,
+   "end": 620.04,
+   "kind": "photo",
+   "src": "episodes/01/photos/everest-dusk-clouds-megaurab09.jpg",
+   "credit": "Everest above the clouds at dusk · Photo: Megaurab09, CC BY-SA 4.0",
+   "kb": {
+    "from": [
+     1.0,
+     0,
+     0
+    ],
+    "to": [
+     1.1,
+     1,
+     2
+    ]
+   },
+   "grade": "dusk",
+   "photo": "duskclouds",
+   "seconds": 5.665
+  },
+  {
+   "id": "s094",
+   "row": "—",
+   "note": "'caked in frost': ice, close",
+   "start": 620.04,
+   "end": 622.625,
+   "kind": "footage",
+   "src": "episodes/01/footage/icicles_macro.mp4",
+   "clip": "icicles_macro",
+   "trimBefore": 0.0,
+   "rate": 1.0,
+   "seconds": 2.585
+  },
+  {
+   "id": "s095",
+   "row": "—",
+   "note": "Hutchison's words at the col (new pages, same card)",
+   "start": 622.625,
+   "end": 634.125,
+   "kind": "comp",
+   "composition": "Ep01-Quote-Hutchison",
+   "component": "QuoteCard",
+   "props": {
+    "style": "kinetic",
+    "kicker": "The South Col, 11 May",
+    "pages": [
+     "She was very near death. I didn't know what to do.",
+     "[Weathers] was as close to death as a person can be and still be breathing."
+    ],
+    "emphasis": "",
+    "attribution": "Stuart Hutchison",
+    "context": "on Yasuko Namba and Beck Weathers, as reported by Jon Krakauer",
+    "sourceNote": "Source: Krakauer, Outside, Sept 1996",
+    "holdSeconds": 1,
+    "pageStarts": [
+     0.15,
+     6.67
+    ]
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 12.9,
+   "seconds": 11.5,
+   "push": 1.0253
+  },
+  {
+   "id": "s096",
+   "row": "52",
+   "note": "The col in daylight, no people",
+   "start": 634.125,
+   "end": 642.105,
+   "kind": "flow",
+   "flowRow": "52",
+   "desc": "Dawn on the South Col: torn tent fabric, empty ground, no people",
+   "rate": 0.996,
+   "file": null,
+   "seconds": 7.98
+  },
+  {
+   "id": "s097",
+   "row": "—",
+   "note": "Lhakpa Chhiri's reasoning as Krakauer reported it (statement, not a quote)",
+   "start": 642.105,
+   "end": 656.425,
+   "kind": "comp",
+   "composition": "Ep01-Statement-Lopsang",
+   "component": "QuoteCard",
+   "props": {
+    "style": "statement",
+    "kicker": "Lhakpa Chhiri's advice, as Krakauer reported it",
+    "pages": [
+     "Even if they could be dragged back to the tents, they would die before they could be carried down.",
+     "Trying would put everyone else on the Col at risk."
+    ],
+    "emphasis": "",
+    "attribution": "",
+    "context": "",
+    "sourceNote": "Source: Krakauer, Outside, Sept 1996",
+    "holdSeconds": 1,
+    "pageStarts": [
+     2.54,
+     8.02
+    ]
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 14.32,
+   "seconds": 14.32,
+   "push": 1.0315
+  },
+  {
+   "id": "s098",
+   "row": "—",
+   "note": "'Deciding that nothing more can be done'",
+   "start": 656.425,
+   "end": 667.22,
+   "kind": "photo",
+   "src": "episodes/01/photos/iss-north-col-nasa.jpg",
+   "credit": "North Col from the ISS, 2011 · NASA Earth Observatory (ISS026-E-15208), public domain",
+   "kb": {
+    "from": [
+     1.15,
+     -3,
+     2
+    ],
+    "to": [
+     1.26,
+     -5,
+     1
+    ]
+   },
+   "grade": "night",
+   "photo": "iss_northcol",
+   "seconds": 10.795
+  },
+  {
+   "id": "s099",
+   "row": "24",
+   "note": "'No one had strength to spare' (other section of the trekkers source, 7 min after the queue)",
+   "start": 667.22,
+   "end": 670.505,
+   "kind": "footage",
+   "src": "episodes/01/footage/trekkers_setout.mp4",
+   "clip": "trekkers_setout",
+   "trimBefore": 0.0,
+   "rate": 0.8,
+   "label": "Illustrative footage",
+   "seconds": 3.285
+  },
+  {
+   "id": "s100",
+   "row": "—",
+   "note": "'They let Weathers and Namba be.' on black",
+   "start": 670.505,
+   "end": 673.965,
+   "kind": "black",
+   "seconds": 3.46
+  },
+  {
+   "id": "s101",
+   "row": "—",
+   "note": "Krakauer: 'a classic act of triage'",
+   "start": 673.965,
+   "end": 684.87,
+   "kind": "comp",
+   "composition": "Ep01-Quote-Hutchison",
+   "component": "QuoteCard",
+   "props": {
+    "style": "kinetic",
+    "kicker": "Camp IV, 11 May",
+    "pages": [
+     "a classic act of triage",
+     "nobody doubted that it was the correct thing to do"
+    ],
+    "emphasis": "",
+    "attribution": "Jon Krakauer",
+    "context": "Outside, September 1996",
+    "sourceNote": "Source: Krakauer, Outside, Sept 1996",
+    "holdSeconds": 1,
+    "pageStarts": [
+     0.0,
+     6.64
+    ]
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 12.9,
+   "seconds": 10.905
+  },
+  {
+   "id": "s102",
+   "row": "—",
+   "note": "'any less devastating'",
+   "start": 684.87,
+   "end": 690.572,
+   "kind": "photo",
+   "src": "episodes/01/photos/lhotse-sunset-acenotorious.jpg",
+   "credit": "Lhotse South Face at sunset, 2015 · Photo: AceNotorious, CC BY-SA 3.0",
+   "kb": {
+    "from": [
+     1.08,
+     -1,
+     1
+    ],
+    "to": [
+     1.0,
+     0,
+     0
+    ]
+   },
+   "grade": "dusk",
+   "photo": "lhotse_sunset",
+   "seconds": 5.702
+  },
+  {
+   "id": "s103",
+   "row": "53",
+   "note": "Lens 2 card",
+   "start": 690.572,
+   "end": 695.853,
+   "kind": "comp",
+   "composition": "Ep01-Lens-Hypothermia",
+   "component": "ChapterCard",
+   "props": {
+    "variant": "lens",
+    "kicker": "The lens",
+    "title": "When cold looks like death",
+    "subtitle": "",
+    "durationSeconds": 5.281
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 5.281,
+   "seconds": 5.281
+  },
+  {
+   "id": "s104",
+   "row": "53",
+   "note": "Stages III / IV",
+   "start": 695.853,
+   "end": 706.452,
+   "kind": "comp",
+   "composition": "Ep01-Hypothermia-Stages",
+   "component": "HypothermiaStages",
+   "props": {
+    "kicker": "Swiss staging",
+    "title": "What severe cold does to the body",
+    "stages": [
+     {
+      "numeral": "I",
+      "description": "",
+      "highlight": false
+     },
+     {
+      "numeral": "II",
+      "description": "",
+      "highlight": false
+     },
+     {
+      "numeral": "III",
+      "description": "Severe: unconscious; vital signs present",
+      "highlight": true
+     },
+     {
+      "numeral": "IV",
+      "description": "Severe: apparent death; vital signs absent",
+      "highlight": true
+     }
+    ],
+    "disclaimer": "Educational illustration. Not medical advice.",
+    "sourceNote": "Source: Paal et al. (ICAR MEDCOM), Scand J Trauma Resusc Emerg Med 2016",
+    "durationSeconds": 12
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 12,
+   "seconds": 10.599
+  },
+  {
+   "id": "s105",
+   "row": "54",
+   "note": "Heart slows",
+   "start": 706.452,
+   "end": 719.122,
+   "kind": "comp",
+   "composition": "Ep01-Hypothermia-Heart",
+   "component": "HeartRate",
+   "props": {
+    "kicker": "The lens",
+    "title": "As the body cools, the heart slows",
+    "figure": "~50%",
+    "figureLabel": "lower pulse rate at 28 °C body temperature",
+    "notes": [
+     "Breathing can become so faint it's missed.",
+     "Rescuers today check for signs of life for up to a full minute."
+    ],
+    "disclaimer": "Illustrative trace. Educational, not medical advice.",
+    "sourceNote": "Sources: Paal et al., 2016; Gray et al., 2024 (Scand J Trauma Resusc Emerg Med)",
+    "durationSeconds": 12.67
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 12.67,
+   "seconds": 12.67,
+   "push": 1.0279
+  },
+  {
+   "id": "s106",
+   "row": "55",
+   "note": "183 cases, 51.9%",
+   "start": 719.122,
+   "end": 730.502,
+   "kind": "comp",
+   "composition": "Ep01-Stat-183Cases",
+   "component": "DotGrid",
+   "props": {
+    "kicker": "183 published cases",
+    "title": "Judging cold by eye",
+    "total": 183,
+    "highlighted": 95,
+    "figure": "51.9%",
+    "highlightLabel": "95 of 183 cases were staged correctly from the signs at the bedside",
+    "restLabel": "“Predicting core body temperature using clinical indicators is a difficult task”",
+    "sourceNote": "Source: Deslarzes et al., Scand J Trauma Resusc Emerg Med 2016",
+    "durationSeconds": 11.38
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 11.38,
+   "seconds": 11.38,
+   "push": 1.025
+  },
+  {
+   "id": "s107",
+   "row": "56",
+   "note": "'No one is dead until warm and dead'",
+   "start": 730.502,
+   "end": 737.842,
+   "kind": "comp",
+   "composition": "Ep01-Quote-WarmAndDead",
+   "component": "QuoteCard",
+   "props": {
+    "style": "kinetic",
+    "kicker": "A rule of rescue medicine",
+    "pages": [
+     "No one is dead until warm and dead."
+    ],
+    "emphasis": "warm and dead",
+    "attribution": "",
+    "context": "",
+    "sourceNote": "Source: Paal et al. (ICAR MEDCOM), Scand J Trauma Resusc Emerg Med 2016",
+    "holdSeconds": 2,
+    "pageStarts": [
+     2.63
+    ]
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 7.34,
+   "seconds": 7.34
+  },
+  {
+   "id": "s108",
+   "row": "52",
+   "note": "'no hospital, no way to warm anyone, and no time'",
+   "start": 737.842,
+   "end": 746.902,
+   "kind": "flow",
+   "flowRow": "52",
+   "desc": "Dawn on the South Col: torn tent fabric, empty ground, no people",
+   "rate": 0.877,
+   "file": null,
+   "seconds": 9.06
+  },
+  {
+   "id": "s109",
+   "row": "57",
+   "note": "The reveal card holds through 'He walked into camp on his own'",
+   "start": 746.902,
+   "end": 754.832,
+   "kind": "comp",
+   "composition": "Ep01-Statement-WeathersStood",
+   "component": "QuoteCard",
+   "props": {
+    "style": "statement",
+    "kicker": "11 May 1996",
+    "pages": [
+     "Late that afternoon, Beck Weathers stood up."
+    ],
+    "emphasis": "stood up",
+    "attribution": "",
+    "context": "",
+    "sourceNote": "Source: Krakauer, Outside, Sept 1996",
+    "holdSeconds": 3
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 8.6,
+   "seconds": 7.93
+  },
+  {
+   "id": "s110",
+   "row": "—",
+   "note": "High above him: the summit at night",
+   "start": 754.832,
+   "end": 761.112,
+   "kind": "photo",
+   "src": "episodes/01/photos/south-col-argenberg.jpg",
+   "credit": "Everest, 2009 · Photo: © Vyacheslav Argenberg, CC BY 4.0",
+   "kb": {
+    "from": [
+     1.22,
+     -2,
+     6
+    ],
+    "to": [
+     1.3,
+     -3,
+     7
+    ]
+   },
+   "grade": "night",
+   "photo": "everest",
+   "seconds": 6.28
+  },
+  {
+   "id": "s111",
+   "row": "—",
+   "note": "Chapter 6",
+   "start": 761.112,
+   "end": 765.76,
+   "kind": "comp",
+   "composition": "Ep01-Chapter-6-Aftermath",
+   "component": "ChapterCard",
+   "props": {
+    "variant": "chapter",
+    "kicker": "Chapter 6",
+    "title": "Aftermath",
+    "subtitle": "",
+    "durationSeconds": 4.648
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 4.648,
+   "seconds": 4.648
+  },
+  {
+   "id": "s112",
+   "row": "58",
+   "note": "Stopped 100-200 m short",
+   "start": 765.76,
+   "end": 775.292,
+   "kind": "comp",
+   "composition": "Ep01-RouteMap-Rescue",
+   "component": "RouteMap",
+   "props": {
+    "image": "episodes/01/everest-3d-map-clean.jpg",
+    "imageWidth": 5000,
+    "imageHeight": 3750,
+    "kicker": "11 May",
+    "title": "So near, out of reach",
+    "waypoints": [
+     {
+      "name": "South Col",
+      "x": 2740,
+      "y": 1142,
+      "dx": 60,
+      "dy": 90,
+      "altitude": 7906
+     },
+     {
+      "name": "Balcony",
+      "x": 2555,
+      "y": 1072,
+      "dx": 130,
+      "dy": 20
+     },
+     {
+      "name": "South Summit",
+      "x": 2478,
+      "y": 1022,
+      "dx": -40,
+      "dy": -170,
+      "tag": "Rob Hall"
+     },
+     {
+      "name": "Summit",
+      "x": 2402,
+      "y": 1008,
+      "dx": -120,
+      "dy": -40,
+      "altitude": 8848
+     }
+    ],
+    "annotations": [
+     {
+      "text": "Ang Dorje and Lhakpa Chhiri: stopped by the wind 100–200 m below him (accounts differ)",
+      "kind": "range",
+      "at": {
+       "x": 2500,
+       "y": 1036
+      },
+      "to": {
+       "x": 2522,
+       "y": 1050
+      },
+      "dx": -230,
+      "dy": 250,
+      "color": "amber",
+      "appearAt": 2.5
+     }
+    ],
+    "cameraFrom": {
+     "x": 2580,
+     "y": 1090,
+     "zoom": 1.2
+    },
+    "cameraTo": {
+     "x": 2540,
+     "y": 1070,
+     "zoom": 1.6
+    },
+    "drawStart": 0,
+    "drawEnd": 0,
+    "camp": {
+     "at": "South Col",
+     "label": "Camp IV"
+    },
+    "durationSeconds": 9.532,
+    "credit": "Map: Tom Patterson, shadedrelief.com (CC0, labels removed) · Route approximate · Sources: FRONTLINE; Himalayan Database"
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 9.532,
+   "seconds": 9.532
+  },
+  {
+   "id": "s113",
+   "row": "58",
+   "note": "'a big thermos of something hot'",
+   "start": 775.292,
+   "end": 785.282,
+   "kind": "comp",
+   "composition": "Ep01-Radio-Thermos",
+   "component": "RadioCall",
+   "props": {
+    "tone": "static",
+    "stamp": "11 May 1996",
+    "stampNote": "By radio, from the South Summit",
+    "lines": [
+     "“Just send a couple of the boys up with a big thermos of something hot, then I'll be fine.”"
+    ],
+    "speaker": "Rob Hall",
+    "context": "as two Sherpas tried to reach him",
+    "sourceNote": "Source: Krakauer, Outside, Sept 1996",
+    "durationSeconds": 9.99
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 9.99,
+   "seconds": 9.99
+  },
+  {
+   "id": "s114",
+   "row": "59",
+   "note": "6:20 pm: Everest at dusk",
+   "start": 785.282,
+   "end": 793.912,
+   "kind": "photo",
+   "src": "episodes/01/photos/everest-alpenglow-nasa.jpg",
+   "credit": "Everest at sunset, 2012 · Photo: NASA Goddard Space Flight Center, CC BY 2.0",
+   "kb": {
+    "from": [
+     1.05,
+     10,
+     8
+    ],
+    "to": [
+     1.16,
+     12,
+     9
+    ]
+   },
+   "grade": "dusk",
+   "photo": "alpenglow",
+   "seconds": 8.63
+  },
+  {
+   "id": "s115",
+   "row": "59",
+   "note": "Jan Arnold call, warm, no static",
+   "start": 793.912,
+   "end": 806.632,
+   "kind": "comp",
+   "composition": "Ep01-Radio-JanArnold",
+   "component": "RadioCall",
+   "props": {
+    "tone": "warm",
+    "stamp": "11 May 1996 · 6:20 pm",
+    "stampNote": "Patched through from Base Camp to Jan Arnold in New Zealand",
+    "lines": [
+     "“Hi, my sweetheart. I hope you're tucked up in a nice warm bed.”",
+     "“I love you. Sleep well, my sweetheart. Please don't worry too much.”"
+    ],
+    "speaker": "Rob Hall",
+    "context": "to his wife, Jan Arnold. His last words to her.",
+    "sourceNote": "Source: Krakauer, Outside, Sept 1996",
+    "durationSeconds": 14
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 14,
+   "seconds": 12.72,
+   "push": 1.028
+  },
+  {
+   "id": "s116",
+   "row": "59a",
+   "note": "Empty summit ridge at dusk",
+   "start": 806.632,
+   "end": 813.78,
+   "kind": "flow",
+   "flowRow": "59a",
+   "desc": "Empty summit ridge at dusk, long wind plume, no people",
+   "rate": 1.0,
+   "file": null,
+   "seconds": 7.148
+  },
+  {
+   "id": "s117",
+   "row": "60",
+   "note": "North side, Tibet",
+   "start": 813.78,
+   "end": 825.002,
+   "kind": "photo",
+   "src": "episodes/01/photos/north-face-rongbuk-galuzzi.jpg",
+   "credit": "North Face from Rongbuk, Tibet, 2006 · Photo: Luca Galuzzi - www.galuzzi.it, CC BY-SA 2.5",
+   "kb": {
+    "from": [
+     1.03,
+     0,
+     1
+    ],
+    "to": [
+     1.12,
+     -1,
+     -1
+    ]
+   },
+   "grade": "cold",
+   "photo": "northface",
+   "seconds": 11.222
+  },
+  {
+   "id": "s118",
+   "row": "61",
+   "note": "Eight names, white on black; Dorje Morup's name lands on 'Dorje Morup is still on the mountain'",
+   "start": 825.002,
+   "end": 839.482,
+   "kind": "comp",
+   "composition": "Ep01-Names-EightDied",
+   "component": "NamesOneByOne",
+   "props": {
+    "intro": "",
+    "names": [
+     "Rob Hall",
+     "Andy Harris",
+     "Doug Hansen",
+     "Yasuko Namba",
+     "Scott Fischer",
+     "Tsewang Smanla",
+     "Dorje Morup",
+     "Tsewang Paljor"
+    ],
+    "perNameSeconds": 1.75,
+    "closing": "",
+    "sourceNote": "Sources: Himalayan Database; Hawley, AAJ 1997"
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 32,
+   "seconds": 14.48
+  },
+  {
+   "id": "s119",
+   "row": "63",
+   "note": "The helicopter route",
+   "start": 839.482,
+   "end": 852.02,
+   "kind": "comp",
+   "composition": "Ep01-Map-HelicopterRoute",
+   "component": "RouteMap",
+   "props": {
+    "image": "episodes/01/everest-3d-map-clean.jpg",
+    "imageWidth": 5000,
+    "imageHeight": 3750,
+    "kicker": "13 May 1996",
+    "title": "The helicopter rescue",
+    "waypoints": [
+     {
+      "name": "Above the Khumbu Icefall",
+      "x": 2600,
+      "y": 2475,
+      "dx": 110,
+      "dy": -110,
+      "tag": "about 6,000 m (reports vary)"
+     },
+     {
+      "name": "Base Camp",
+      "x": 2500,
+      "y": 2963,
+      "dx": 90,
+      "dy": 60
+     },
+     {
+      "name": "",
+      "x": 150,
+      "y": 2880,
+      "dx": 0,
+      "dy": 0
+     }
+    ],
+    "annotations": [],
+    "labels": [
+     {
+      "text": "Pilot: Lt. Col. Madan K.C., Royal Nepalese Army",
+      "x": 1070,
+      "y": 560,
+      "align": "left",
+      "color": "ice",
+      "size": 32,
+      "appearAt": 2.8
+     },
+     {
+      "text": "He flew out Makalu Gau and Beck Weathers",
+      "x": 1070,
+      "y": 610,
+      "align": "left",
+      "color": "ice",
+      "size": 30,
+      "appearAt": 3.6
+     },
+     {
+      "text": "to Kathmandu",
+      "x": 170,
+      "y": 700,
+      "align": "left",
+      "color": "amber",
+      "size": 40,
+      "appearAt": 7.2
+     }
+    ],
+    "arrowHead": true,
+    "cameraFrom": {
+     "x": 2400,
+     "y": 2550,
+     "zoom": 0.45
+    },
+    "cameraTo": {
+     "x": 2500,
+     "y": 2450,
+     "zoom": 0.55
+    },
+    "drawStart": 2,
+    "drawEnd": 7,
+    "durationSeconds": 12.538,
+    "credit": "Map: Tom Patterson, shadedrelief.com (CC0, labels removed) · Route approximate · Sources: FRONTLINE; CNN; Aviation Week"
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 12.538,
+   "seconds": 12.538
+  },
+  {
+   "id": "s120",
+   "row": "64",
+   "note": "Helicopter today, slowed about 1.5x",
+   "start": 852.02,
+   "end": 857.012,
+   "kind": "footage",
+   "src": "episodes/01/footage/heli_airborne.mp4",
+   "clip": "heli_airborne",
+   "trimBefore": 0.0,
+   "rate": 0.7,
+   "label": "Helicopter in the Himalaya, today · illustrative",
+   "seconds": 4.992
+  },
+  {
+   "id": "s121",
+   "row": "63",
+   "note": "Madan K.C. in his words",
+   "start": 857.012,
+   "end": 866.422,
+   "kind": "comp",
+   "composition": "Ep01-Quote-MadanKC",
+   "component": "QuoteCard",
+   "props": {
+    "style": "typewriter",
+    "kicker": "13 May 1996",
+    "pages": [
+     "There was no place for us to land, but somehow, we managed and picked up the climbers."
+    ],
+    "emphasis": "",
+    "attribution": "Lt. Col. Madan K.C., Royal Nepalese Army",
+    "context": "on the rescue flight above the Khumbu Icefall",
+    "sourceNote": "Source: CNN, 13 May 1996",
+    "holdSeconds": 1.5
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 10.3,
+   "seconds": 9.41
+  },
+  {
+   "id": "s122",
+   "row": "65",
+   "note": "Khumbu Icefall with Lhotse",
+   "start": 866.422,
+   "end": 869.362,
+   "kind": "photo",
+   "src": "episodes/01/photos/khumbu-icefall-gille.jpg",
+   "credit": "Khumbu Icefall, 2005 · Photo: Uwe Gille, CC BY-SA 3.0",
+   "kb": {
+    "from": [
+     1.1,
+     2,
+     -2
+    ],
+    "to": [
+     1.02,
+     0,
+     0
+    ]
+   },
+   "grade": "cold",
+   "photo": "icefall",
+   "seconds": 2.94
+  },
+  {
+   "id": "s123",
+   "row": "15",
+   "note": "Callback: his card returns",
+   "start": 869.362,
+   "end": 875.832,
+   "kind": "comp",
+   "composition": "Ep01-Profile-Lopsang",
+   "component": "ProfileCard",
+   "props": {
+    "kicker": "Mountain Madness",
+    "name": "Lopsang Jangbu Sherpa",
+    "facts": [
+     {
+      "label": "Role",
+      "value": "Sirdar, Scott Fischer's team"
+     },
+     {
+      "label": "Age",
+      "value": "23 (his own account)"
+     },
+     {
+      "label": "Oxygen",
+      "value": "Climbed without bottled oxygen"
+     }
+    ],
+    "sourceNote": "Sources: Lopsang Jangbu Sherpa, letter to Outside, 11 Aug 1996; PBS FRONTLINE, 2008",
+    "durationSeconds": 8
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 8,
+   "seconds": 6.47
+  },
+  {
+   "id": "s124",
+   "row": "66",
+   "note": "'an avalanche on the Lhotse Face': the face itself",
+   "start": 875.832,
+   "end": 882.46,
+   "kind": "photo",
+   "src": "episodes/01/photos/lhotse-horrell.jpg",
+   "credit": "Lhotse, 2009 · Photo: Mark Horrell, CC BY-SA 3.0",
+   "kb": {
+    "from": [
+     1.04,
+     0,
+     2
+    ],
+    "to": [
+     1.16,
+     0,
+     4
+    ]
+   },
+   "grade": "cold",
+   "photo": "lhotse",
+   "seconds": 6.628
+  },
+  {
+   "id": "s125",
+   "row": "66",
+   "note": "21 September 1996",
+   "start": 882.46,
+   "end": 891.312,
+   "kind": "comp",
+   "composition": "Ep01-Statement-Lopsang",
+   "component": "QuoteCard",
+   "props": {
+    "style": "statement",
+    "kicker": "Lopsang Jangbu Sherpa",
+    "pages": [
+     "21 September 1996. An avalanche on the Lhotse Face. His body was not found."
+    ],
+    "emphasis": "",
+    "attribution": "",
+    "context": "",
+    "sourceNote": "Sources: Hawley, AAJ 1997; Himalayan Database",
+    "holdSeconds": 2.5
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 10.467,
+   "seconds": 8.852
+  },
+  {
+   "id": "s126",
+   "row": "27",
+   "note": "Callback: they all made it home",
+   "start": 891.312,
+   "end": 899.832,
+   "kind": "comp",
+   "composition": "Ep01-Timeline-TurnedBack",
+   "component": "TurnaroundTimeline",
+   "props": {
+    "title": "The rule, obeyed",
+    "subtitle": "Three of Hall's clients turned around",
+    "dayStart": "11:00",
+    "dayEnd": "16:00",
+    "turnaroundTime": "13:00",
+    "turnaroundLabel": "Hall's turnaround",
+    "turnaroundHedge": "some recalled 2 pm",
+    "arrivals": [
+     {
+      "name": "Turned back",
+      "time": "11:30",
+      "kind": "turnedBack",
+      "approx": true,
+      "timeText": "~11:30 am",
+      "note": "Hutchison, Taske, Kasischke"
+     }
+    ],
+    "clock": "12h",
+    "showGapSummary": false,
+    "summaryText": "They never reached the summit. They all made it home.",
+    "holdSeconds": 1,
+    "sourceNote": "Source: Krakauer, Outside, Sept 1996"
+   },
+   "offset": 1.5,
+   "rate": 1.1,
+   "compSeconds": 10.872,
+   "seconds": 8.52
+  },
+  {
+   "id": "s127",
+   "row": "10",
+   "note": "Callback: Hall's rule, pages on 'Getting up' and 'the trick'",
+   "start": 899.832,
+   "end": 910.812,
+   "kind": "comp",
+   "composition": "Ep01-Quote-Hall",
+   "component": "QuoteCard",
+   "props": {
+    "style": "typewriter",
+    "kicker": "Rob Hall's rule",
+    "pages": [
+     "With enough determination, any bloody idiot can get up this hill.",
+     "The trick is to get back down alive."
+    ],
+    "emphasis": "get back down alive",
+    "attribution": "Rob Hall",
+    "context": "as reported by Jon Krakauer",
+    "sourceNote": "Source: Krakauer, Outside, Sept 1996",
+    "holdSeconds": 1.5,
+    "pageStarts": [
+     5.88,
+     7.66
+    ]
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 13.067,
+   "seconds": 10.98
+  },
+  {
+   "id": "s128",
+   "row": "68",
+   "note": "The full timeline; the orange line holds",
+   "start": 910.812,
+   "end": 923.422,
+   "kind": "comp",
+   "composition": "Ep01-Timeline-Full",
+   "component": "TurnaroundTimeline",
+   "props": {
+    "title": "10 May 1996: the summit clock",
+    "subtitle": "Times as each source reported them",
+    "dayStart": "11:00",
+    "dayEnd": "16:00",
+    "turnaroundTime": "13:00",
+    "turnaroundLabel": "Hall's turnaround",
+    "turnaroundHedge": "some recalled 2 pm",
+    "layout": "rows",
+    "arrivals": [
+     {
+      "name": "Turned back",
+      "time": "11:30",
+      "kind": "turnedBack",
+      "approx": true,
+      "timeText": "~11:30 am",
+      "note": "Hutchison, Taske, Kasischke",
+      "group": "Hall's team"
+     },
+     {
+      "name": "Jon Krakauer",
+      "time": "13:17",
+      "kind": "left",
+      "timeText": "left 1:17 pm",
+      "note": "journalist, Hall's client",
+      "group": "Hall's team"
+     },
+     {
+      "name": "Rob Hall",
+      "time": "14:10",
+      "timeLate": "14:15",
+      "note": "expedition leader",
+      "group": "Hall's team"
+     },
+     {
+      "name": "Doug Hansen",
+      "time": "15:00",
+      "openEnded": true,
+      "timeText": "after 3 pm",
+      "offsetText": "+2h or more",
+      "note": "Hall's client",
+      "group": "Hall's team"
+     },
+     {
+      "name": "Anatoli Boukreev",
+      "time": "13:07",
+      "neutral": true,
+      "offsetText": "",
+      "note": "Fischer's guide",
+      "group": "Other teams"
+     },
+     {
+      "name": "Neal Beidleman",
+      "time": "13:25",
+      "neutral": true,
+      "offsetText": "",
+      "note": "Fischer's guide",
+      "group": "Other teams"
+     },
+     {
+      "name": "Charlotte Fox",
+      "time": "14:15",
+      "neutral": true,
+      "offsetText": "",
+      "note": "Fischer's client; recalled a 2 pm turnaround",
+      "group": "Other teams"
+     },
+     {
+      "name": "Makalu Gau",
+      "time": "15:00",
+      "approx": true,
+      "neutral": true,
+      "offsetText": "",
+      "note": "Taiwanese team leader",
+      "group": "Other teams"
+     },
+     {
+      "name": "Scott Fischer",
+      "time": "15:15",
+      "timeLate": "15:30",
+      "approx": true,
+      "neutral": true,
+      "offsetText": "",
+      "note": "Mountain Madness leader",
+      "group": "Other teams"
+     }
+    ],
+    "clock": "12h",
+    "showGapSummary": false,
+    "summaryText": "Hall waited more than an hour",
+    "legend": [
+     "● summit   ◆ left the summit   ▼ turned back   ◌ approx."
+    ],
+    "sourceNote": "Sources: Krakauer, Outside, Sept 1996; Boukreev, letter, 31 Jul 1996; Fox, AAJ 1997; Himalayan Database"
+   },
+   "offset": 4.0,
+   "rate": 1.25,
+   "compSeconds": 19.8,
+   "seconds": 12.61,
+   "push": 1.0277
+  },
+  {
+   "id": "s129",
+   "row": "—",
+   "note": "'He waited.' on black",
+   "start": 923.422,
+   "end": 927.187,
+   "kind": "black",
+   "seconds": 3.765
+  },
+  {
+   "id": "s130",
+   "row": "—",
+   "note": "'And neither man made it home': night sky over a peak",
+   "start": 927.187,
+   "end": 930.182,
+   "kind": "footage",
+   "src": "episodes/01/footage/milkyway_camp.mp4",
+   "clip": "milkyway_camp",
+   "trimBefore": 0.0,
+   "rate": 1.0,
+   "seconds": 2.995
+  },
+  {
+   "id": "s131",
+   "row": "1",
+   "note": "'Put yourself on that summit'",
+   "start": 930.182,
+   "end": 938.13,
+   "kind": "flow",
+   "flowRow": "1",
+   "desc": "Summit ridge at 2 pm: wind plume, one anonymous climber from behind, standing still",
+   "rate": 1.0,
+   "file": null,
+   "seconds": 7.948
+  },
+  {
+   "id": "s132",
+   "row": "51",
+   "note": "'Clouds are building in the valleys below': the cloud sea from Camp IV",
+   "start": 938.13,
+   "end": 941.212,
+   "kind": "photo",
+   "src": "episodes/01/photos/cloud-inversion-camp4-angelisherpa.jpg",
+   "credit": "From Camp IV, South Col · Photo: AngeliSherpa, CC BY-SA 4.0",
+   "kb": {
+    "from": [
+     1.0,
+     0,
+     2
+    ],
+    "to": [
+     1.08,
+     1,
+     0
+    ]
+   },
+   "grade": "dusk",
+   "photo": "camp4",
+   "seconds": 3.082
+  },
+  {
+   "id": "s133",
+   "row": "39",
+   "note": "'just below you... You can go down. Or you can wait.'",
+   "start": 941.212,
+   "end": 948.43,
+   "kind": "photo",
+   "src": "episodes/01/photos/hillary-step-debasish.jpg",
+   "credit": "Hillary Step, 2010 · Photo: Debasish biswas kolkata, CC BY-SA 4.0",
+   "kb": {
+    "from": [
+     1.05,
+     0,
+     0
+    ],
+    "to": [
+     1.18,
+     3,
+     3
+    ]
+   },
+   "grade": "cold",
+   "photo": "hillary",
+   "seconds": 7.218
+  },
+  {
+   "id": "s134",
+   "row": "69",
+   "note": "The question, in silence",
+   "start": 948.43,
+   "end": 953.072,
+   "kind": "comp",
+   "composition": "Ep01-Statement-WhatWouldYouDo",
+   "component": "QuoteCard",
+   "props": {
+    "style": "statement",
+    "kicker": "",
+    "pages": [
+     "What would you have done?"
+    ],
+    "emphasis": "you",
+    "attribution": "",
+    "context": "",
+    "sourceNote": "",
+    "holdSeconds": 3
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 7.133,
+   "seconds": 4.642
+  },
+  {
+   "id": "s135",
+   "row": "67",
+   "note": "Prayer flags (2x slow motion in the grade)",
+   "start": 953.072,
+   "end": 962.652,
+   "kind": "footage",
+   "src": "episodes/01/footage/flags_slowmo.mp4",
+   "clip": "flags_slowmo",
+   "trimBefore": 0.0,
+   "rate": 1.0,
+   "seconds": 9.58
+  },
+  {
+   "id": "s136",
+   "row": "—",
+   "note": "'guides who made the headlines... climbers whose stories became famous': the camp, slow drift",
+   "start": 962.652,
+   "end": 971.932,
+   "kind": "photo",
+   "src": "episodes/01/photos/base-camp-kala-patthar-goutam1962.jpg",
+   "credit": "Everest Base Camp from Kala Patthar · Photo: Goutam1962, CC BY-SA 4.0",
+   "kb": {
+    "from": [
+     1.18,
+     6,
+     -4
+    ],
+    "to": [
+     1.3,
+     3,
+     -6
+    ]
+   },
+   "grade": "cold",
+   "photo": "basecamp",
+   "seconds": 9.28
+  },
+  {
+   "id": "s137",
+   "row": "67a",
+   "note": "'The people who made the climb possible'",
+   "start": 971.932,
+   "end": 975.792,
+   "kind": "footage",
+   "src": "episodes/01/footage/porters_close.mp4",
+   "clip": "porters_close",
+   "trimBefore": 0.0,
+   "rate": 0.95,
+   "label": "Illustrative footage",
+   "seconds": 3.86
+  },
+  {
+   "id": "s138",
+   "row": "—",
+   "note": "'the climbing Sherpas of both teams': the Icefall, their route",
+   "start": 975.792,
+   "end": 980.292,
+   "kind": "photo",
+   "src": "episodes/01/photos/khumbu-icefall-gille.jpg",
+   "credit": "Khumbu Icefall, 2005 · Photo: Uwe Gille, CC BY-SA 3.0",
+   "kb": {
+    "from": [
+     1.0,
+     0,
+     2
+    ],
+    "to": [
+     1.1,
+     1,
+     -1
+    ]
+   },
+   "grade": "cold",
+   "photo": "icefall",
+   "seconds": 4.5
+  },
+  {
+   "id": "s139",
+   "row": "70",
+   "note": "The fourteen names, each as it is spoken; held through the last lines",
+   "start": 980.292,
+   "end": 1027.302,
+   "kind": "comp",
+   "composition": "Ep01-SherpaRoll-Credits",
+   "component": "SherpaRoll",
+   "props": {
+    "header": "The climbing Sherpas of both teams",
+    "names": [
+     "Ang Dorje",
+     "Lhakpa Chhiri",
+     "Kami",
+     "Ngawang Norbu",
+     "Tenzing",
+     "Arita",
+     "Chuldum",
+     "Lopsang Jangbu",
+     "Ngawang Topche",
+     "Tashi Tshering",
+     "Ngawang Dorje",
+     "Ngawang Sya Kya",
+     "Ngawang Tendi",
+     "“Big” Pemba"
+    ],
+    "perNameSeconds": 1.6,
+    "closing": "Fourteen names.",
+    "closingHoldSeconds": 4,
+    "credits": [
+     {
+      "heading": "Accounts and records",
+      "lines": [
+       "Jon Krakauer, “Into Thin Air”, Outside, September 1996",
+       "Anatoli Boukreev, letter to Outside, 31 July 1996",
+       "Lopsang Jangbu Sherpa, letter to Outside, 11 August 1996",
+       "Lopsang Jangbu Sherpa, Anatoli Boukreev, Jon Krakauer, letters, MountainZone, 1996",
+       "PBS FRONTLINE, Storm Over Everest, 2008",
+       "PBS FRONTLINE, The Unfolding Disaster, Hour-by-Hour, 2008",
+       "PBS FRONTLINE, Facts & Statistics, 2008",
+       "Charlotte Fox, “A Time to Live, A Time to Die”, AAJ 1997",
+       "Elizabeth Hawley, American Alpine Journal, 1997",
+       "The Himalayan Database",
+       "G.W.K. Moore & J.L. Semple, Bull. Amer. Meteor. Soc., 2006",
+       "CNN, 13 May 1996",
+       "Aviation Week, 7 Apr 1997"
+      ]
+     },
+     {
+      "heading": "Research",
+      "lines": [
+       "NTSB Safety Study NTSB/SS-94/01, 1994",
+       "D.A. Rhoda & M.L. Pawlak, MIT Lincoln Laboratory, 1999",
+       "P.G. Firth et al., BMJ, 2008",
+       "P. Paal et al. (ICAR MEDCOM), Scand J Trauma Resusc Emerg Med, 2016",
+       "T. Deslarzes et al., Scand J Trauma Resusc Emerg Med, 2016",
+       "D. Gray et al., Scand J Trauma Resusc Emerg Med, 2024"
+      ]
+     },
+     {
+      "heading": "Map",
+      "lines": [
+       "3D shaded relief map of Mount Everest: Tom Patterson, shadedrelief.com (CC0)"
+      ]
+     },
+     {
+      "heading": "Photographs",
+      "lines": [
+       "© Vyacheslav Argenberg, CC BY 4.0",
+       "Goutam1962, CC BY-SA 4.0",
+       "Debasish biswas kolkata, CC BY-SA 4.0",
+       "AngeliSherpa, CC BY-SA 4.0",
+       "Uwe Gille, CC BY-SA 3.0",
+       "Luca Galuzzi - www.galuzzi.it, CC BY-SA 2.5",
+       "NASA / JSC (ISS022-E-37302), public domain"
+      ]
+     },
+     {
+      "heading": "Reconstructions",
+      "lines": [
+       "Scenes marked “Reconstruction” are AI-generated and show no real person"
+      ]
+     },
+     {
+      "heading": "Decision Altitude",
+      "lines": [
+       ""
+      ]
+     }
+    ],
+    "creditsSpeed": 90,
+    "sourceNote": "",
+    "namesOnly": true,
+    "nameAt": [
+     2.35,
+     4.6,
+     7.66,
+     9.4,
+     12.4,
+     13.85,
+     15.41,
+     17.6,
+     19.96,
+     22.86,
+     25.14,
+     28.06,
+     30.42,
+     32.67
+    ],
+    "closingAt": 35.33
+   },
+   "offset": 0.0,
+   "rate": 1.0,
+   "compSeconds": 66.067,
+   "seconds": 47.01
+  },
+  {
+   "id": "s140",
+   "row": "—",
+   "note": "End screen with the Lukla teaser in the 'Next episode' frame",
+   "start": 1027.302,
+   "end": 1047.302,
+   "kind": "endscreen",
+   "props": {
+    "brand": "DECISION ALTITUDE",
+    "leftLabel": "Watch next",
+    "rightLabel": "Next episode",
+    "rightTitle": "Lukla — the runway with no second try",
+    "showGuides": false
+   },
+   "teaser": "episodes/01/footage/lukla_16x9_teaser.mp4",
+   "teaserFrom": 1.2,
+   "teaserSeconds": 13.53,
+   "seconds": 20.0
+  }
+ ],
+ "overlays": [
+  {
+   "kind": "kinetic",
+   "id": "k001",
+   "start": 0.0,
+   "end": 4.68,
+   "items": [
+    {
+     "font": "display",
+     "size": 250,
+     "color": "ice",
+     "y": 330,
+     "weight": 700,
+     "spacing": 0,
+     "enter": "punch",
+     "text": "2:10 PM",
+     "at": 1.15,
+     "out": 4.68
+    },
+    {
+     "font": "data",
+     "size": 46,
+     "color": "amber",
+     "y": 640,
+     "weight": 600,
+     "spacing": 18,
+     "enter": "rise",
+     "text": "10 MAY 1996",
+     "at": 2.68,
+     "out": 4.68
+    }
+   ],
+   "scrim": 0.0
+  },
+  {
+   "kind": "name",
+   "id": "n002",
+   "start": 5.26,
+   "end": 8.56,
+   "name": "Rob Hall",
+   "role": "Expedition leader, Adventure Consultants"
+  },
+  {
+   "kind": "kinetic",
+   "id": "k003",
+   "start": 21.17,
+   "end": 25.7,
+   "items": [
+    {
+     "font": "display",
+     "size": 190,
+     "color": "red",
+     "y": 340,
+     "weight": 700,
+     "spacing": 0,
+     "enter": "punch",
+     "text": "70 MINUTES",
+     "at": 0.31,
+     "out": 4.53
+    },
+    {
+     "font": "data",
+     "size": 54,
+     "color": "ice",
+     "y": 590,
+     "weight": 600,
+     "spacing": 20,
+     "enter": "rise",
+     "text": "PAST THE DEADLINE",
+     "at": 0.95,
+     "out": 4.53
+    }
+   ],
+   "scrim": 0.0
+  },
+  {
+   "kind": "comp",
+   "id": "h004",
+   "start": 25.95,
+   "end": 36.93,
+   "composition": "Ep01-HUD-ColdOpen",
+   "component": "StoryClockHUD",
+   "props": {
+    "date": "10 MAY 1996",
+    "fromTime": "14:10",
+    "toTime": "14:10",
+    "tickStart": 0,
+    "tickEnd": 0,
+    "durationSeconds": 10.98,
+    "label": "Summit",
+    "turnaroundTime": "13:00",
+    "turnaroundLabel": "1 pm",
+    "corner": "top-left"
+   },
+   "offset": 0.0
+  },
+  {
+   "kind": "name",
+   "id": "n005",
+   "start": 99.77,
+   "end": 103.416,
+   "name": "Doug Hansen",
+   "role": "Client, Hall's team"
+  },
+  {
+   "kind": "name",
+   "id": "n006",
+   "start": 135.61,
+   "end": 137.726,
+   "name": "Scott Fischer",
+   "role": "Leader, Mountain Madness"
+  },
+  {
+   "kind": "name",
+   "id": "n007",
+   "start": 152.406,
+   "end": 159.886,
+   "name": "Lopsang Jangbu Sherpa",
+   "role": "Sirdar, Mountain Madness"
+  },
+  {
+   "kind": "comp",
+   "id": "h008",
+   "start": 181.453,
+   "end": 189.503,
+   "composition": "Ep01-HUD-Departure",
+   "component": "StoryClockHUD",
+   "props": {
+    "date": "9 MAY 1996",
+    "nextDate": "10 MAY 1996",
+    "fromTime": "23:35",
+    "toTime": "00:00",
+    "tickStart": 1.2,
+    "tickEnd": 6.0,
+    "durationSeconds": 8.05,
+    "label": "South Col",
+    "corner": "top-left"
+   },
+   "offset": 0.0
+  },
+  {
+   "kind": "keyline",
+   "id": "k009",
+   "start": 196.963,
+   "end": 201.853,
+   "text": "Not all of them would come back down.",
+   "words": [
+    {
+     "text": "Not",
+     "at": 0.137
+    },
+    {
+     "text": "all",
+     "at": 0.417
+    },
+    {
+     "text": "of",
+     "at": 0.797
+    },
+    {
+     "text": "them",
+     "at": 0.977
+    },
+    {
+     "text": "would",
+     "at": 1.137
+    },
+    {
+     "text": "come",
+     "at": 1.377
+    },
+    {
+     "text": "back",
+     "at": 1.657
+    },
+    {
+     "text": "down.",
+     "at": 1.917
+    }
+   ],
+   "position": "center",
+   "size": 84,
+   "italic": false
+  },
+  {
+   "kind": "name",
+   "id": "n010",
+   "start": 253.38,
+   "end": 257.763,
+   "name": "Stuart Hutchison",
+   "role": "Client, Hall's team"
+  },
+  {
+   "kind": "name",
+   "id": "n011",
+   "start": 282.36,
+   "end": 288.093,
+   "name": "Jon Krakauer",
+   "role": "Journalist, Hall's client"
+  },
+  {
+   "kind": "comp",
+   "id": "h012",
+   "start": 306.393,
+   "end": 319.883,
+   "composition": "Ep01-HUD-SummitWait",
+   "component": "StoryClockHUD",
+   "props": {
+    "date": "10 MAY 1996",
+    "fromTime": "14:30",
+    "toTime": "15:00",
+    "tickStart": 1.0,
+    "tickEnd": 12.0,
+    "durationSeconds": 13.49,
+    "label": "Summit",
+    "endText": "AFTER 3 PM",
+    "turnaroundTime": "13:00",
+    "turnaroundLabel": "1 pm",
+    "corner": "top-left"
+   },
+   "offset": 0.0
+  },
+  {
+   "kind": "keyline",
+   "id": "k013",
+   "start": 324.873,
+   "end": 328.283,
+   "text": "So he waited.",
+   "words": [
+    {
+     "text": "So",
+     "at": 0.067
+    },
+    {
+     "text": "he",
+     "at": 0.447
+    },
+    {
+     "text": "waited.",
+     "at": 1.167
+    }
+   ],
+   "position": "center",
+   "size": 96,
+   "italic": false
+  },
+  {
+   "kind": "keyline",
+   "id": "k014",
+   "start": 386.776,
+   "end": 393.456,
+   "text": "Close to the goal. Behind the clock.",
+   "words": [
+    {
+     "text": "Close",
+     "at": 0.124
+    },
+    {
+     "text": "to",
+     "at": 0.364
+    },
+    {
+     "text": "the",
+     "at": 0.604
+    },
+    {
+     "text": "goal.",
+     "at": 0.744
+    },
+    {
+     "text": "Behind",
+     "at": 1.424
+    },
+    {
+     "text": "the",
+     "at": 1.784
+    },
+    {
+     "text": "clock.",
+     "at": 1.964
+    }
+   ],
+   "position": "center",
+   "size": 84,
+   "italic": false
+  },
+  {
+   "kind": "comp",
+   "id": "h015",
+   "start": 432.432,
+   "end": 439.297,
+   "composition": "Ep01-HUD-OxygenCall",
+   "component": "StoryClockHUD",
+   "props": {
+    "date": "10 MAY 1996",
+    "fromTime": "16:00",
+    "toTime": "16:15",
+    "tickStart": 1,
+    "tickEnd": 3.5,
+    "durationSeconds": 6.865,
+    "label": "Above the Hillary Step",
+    "endText": "4:15 OR 4:31 PM",
+    "corner": "top-left"
+   },
+   "offset": 0.0
+  },
+  {
+   "kind": "name",
+   "id": "n016",
+   "start": 461.24,
+   "end": 466.59,
+   "name": "Guy Cotter",
+   "role": "Guide, on Pumori by radio"
+  },
+  {
+   "kind": "keyline",
+   "id": "k017",
+   "start": 466.74,
+   "end": 469.107,
+   "text": "Hall stayed.",
+   "words": [
+    {
+     "text": "Hall",
+     "at": -6.36
+    },
+    {
+     "text": "stayed.",
+     "at": -3.748
+    }
+   ],
+   "position": "center",
+   "size": 96,
+   "italic": false
+  },
+  {
+   "kind": "comp",
+   "id": "h018",
+   "start": 469.357,
+   "end": 475.427,
+   "composition": "Brand-StoryClockHUD",
+   "component": "StoryClockHUD",
+   "props": {
+    "date": "10 MAY 1996",
+    "fromTime": "17:30",
+    "toTime": "17:30",
+    "tickStart": 0,
+    "tickEnd": 0,
+    "durationSeconds": 6.07,
+    "label": "South Summit",
+    "turnaroundTime": null,
+    "turnaroundLabel": null,
+    "corner": "top-left"
+   },
+   "offset": 0.0
+  },
+  {
+   "kind": "name",
+   "id": "n019",
+   "start": 513.8,
+   "end": 520.787,
+   "name": "Anatoli Boukreev",
+   "role": "Guide, Mountain Madness"
+  },
+  {
+   "kind": "name",
+   "id": "n020",
+   "start": 524.02,
+   "end": 527.237,
+   "name": "Beck Weathers",
+   "role": "Client, Hall's team"
+  },
+  {
+   "kind": "name",
+   "id": "n021",
+   "start": 551.98,
+   "end": 556.13,
+   "name": "Makalu Gau",
+   "role": "Leader, Taiwanese team"
+  },
+  {
+   "kind": "comp",
+   "id": "h022",
+   "start": 564.937,
+   "end": 569.99,
+   "composition": "Ep01-HUD-Night",
+   "component": "StoryClockHUD",
+   "props": {
+    "date": "11 MAY 1996",
+    "fromTime": "02:46",
+    "toTime": "02:46",
+    "tickStart": 0,
+    "tickEnd": 0,
+    "durationSeconds": 5.053,
+    "label": "Heard on Pumori",
+    "corner": "top-left"
+   },
+   "offset": 0.0
+  },
+  {
+   "kind": "comp",
+   "id": "h023",
+   "start": 575.367,
+   "end": 579.747,
+   "composition": "Ep01-HUD-Night",
+   "component": "StoryClockHUD",
+   "props": {
+    "date": "11 MAY 1996",
+    "fromTime": "02:46",
+    "toTime": "04:43",
+    "tickStart": 0.2,
+    "tickEnd": 1.6,
+    "durationSeconds": 4.38,
+    "label": "South Summit",
+    "corner": "top-left"
+   },
+   "offset": 0.0
+  },
+  {
+   "kind": "comp",
+   "id": "h024",
+   "start": 596.747,
+   "end": 602.227,
+   "composition": "Brand-LowerThird-OpenLoop",
+   "component": "LowerThird",
+   "props": {
+    "kicker": "Coming up",
+    "text": "The man they left for dead",
+    "durationSeconds": 5.48
+   },
+   "offset": 0.0
+  },
+  {
+   "kind": "keyline",
+   "id": "k025",
+   "start": 670.505,
+   "end": 674.015,
+   "text": "They let Weathers and Namba be.",
+   "words": [
+    {
+     "text": "They",
+     "at": 0.055
+    },
+    {
+     "text": "let",
+     "at": 0.255
+    },
+    {
+     "text": "Weathers",
+     "at": 0.495
+    },
+    {
+     "text": "and",
+     "at": 1.055
+    },
+    {
+     "text": "Namba",
+     "at": 1.195
+    },
+    {
+     "text": "be.",
+     "at": 1.615
+    }
+   ],
+   "position": "center",
+   "size": 84,
+   "italic": false
+  },
+  {
+   "kind": "keyline",
+   "id": "k026",
+   "start": 754.882,
+   "end": 760.512,
+   "text": "And high above him, Rob Hall was still alive.",
+   "words": [
+    {
+     "text": "And",
+     "at": -0.042
+    },
+    {
+     "text": "high",
+     "at": 0.298
+    },
+    {
+     "text": "above",
+     "at": 0.658
+    },
+    {
+     "text": "him,",
+     "at": 1.018
+    },
+    {
+     "text": "Rob",
+     "at": 1.874
+    },
+    {
+     "text": "Hall",
+     "at": 1.998
+    },
+    {
+     "text": "was",
+     "at": 2.218
+    },
+    {
+     "text": "still",
+     "at": 2.518
+    },
+    {
+     "text": "alive.",
+     "at": 3.018
+    }
+   ],
+   "position": "lower",
+   "size": 76,
+   "italic": false
+  },
+  {
+   "kind": "comp",
+   "id": "h027",
+   "start": 785.632,
+   "end": 793.912,
+   "composition": "Ep01-HUD-LastCall",
+   "component": "StoryClockHUD",
+   "props": {
+    "date": "11 MAY 1996",
+    "fromTime": "18:20",
+    "toTime": "18:20",
+    "tickStart": 0,
+    "tickEnd": 0,
+    "durationSeconds": 8.28,
+    "label": "South Summit",
+    "corner": "top-left"
+   },
+   "offset": 0.0
+  },
+  {
+   "kind": "keyline",
+   "id": "k028",
+   "start": 806.632,
+   "end": 811.912,
+   "text": "Nobody heard from Rob Hall again.",
+   "words": [
+    {
+     "text": "Nobody",
+     "at": -0.372
+    },
+    {
+     "text": "heard",
+     "at": 0.428
+    },
+    {
+     "text": "from",
+     "at": 0.868
+    },
+    {
+     "text": "Rob",
+     "at": 1.108
+    },
+    {
+     "text": "Hall",
+     "at": 1.328
+    },
+    {
+     "text": "again.",
+     "at": 1.588
+    }
+   ],
+   "position": "center",
+   "size": 84,
+   "italic": false
+  },
+  {
+   "kind": "name",
+   "id": "n029",
+   "start": 852.32,
+   "end": 856.912,
+   "name": "Lt. Col. Madan K.C.",
+   "role": "Pilot, Royal Nepalese Army"
+  },
+  {
+   "kind": "keyline",
+   "id": "k030",
+   "start": 923.372,
+   "end": 927.187,
+   "text": "He waited.",
+   "words": [
+    {
+     "text": "He",
+     "at": 0.15
+    },
+    {
+     "text": "waited.",
+     "at": 0.468
+    }
+   ],
+   "position": "center",
+   "size": 96,
+   "italic": false
+  },
+  {
+   "kind": "keyline",
+   "id": "k031",
+   "start": 927.087,
+   "end": 930.182,
+   "text": "And neither man made it home.",
+   "words": [
+    {
+     "text": "And",
+     "at": -0.187
+    },
+    {
+     "text": "neither",
+     "at": 0.333
+    },
+    {
+     "text": "man",
+     "at": 0.733
+    },
+    {
+     "text": "made",
+     "at": 1.153
+    },
+    {
+     "text": "it",
+     "at": 1.453
+    },
+    {
+     "text": "home.",
+     "at": 1.633
+    }
+   ],
+   "position": "center",
+   "size": 84,
+   "italic": false
+  },
+  {
+   "kind": "comp",
+   "id": "h032",
+   "start": 935.142,
+   "end": 948.382,
+   "composition": "Ep01-HUD-ColdOpen",
+   "component": "StoryClockHUD",
+   "props": {
+    "date": "10 MAY 1996",
+    "fromTime": "14:10",
+    "toTime": "14:10",
+    "tickStart": 0,
+    "tickEnd": 0,
+    "durationSeconds": 13.24,
+    "label": "Summit",
+    "turnaroundTime": "13:00",
+    "turnaroundLabel": "1 pm",
+    "corner": "top-left"
+   },
+   "offset": 0.0
+  }
+ ],
+ "dips": [
+  {
+   "at": 75.63,
+   "out": 0.4,
+   "hold": 0.1,
+   "in": 0.45,
+   "reason": "into The Rule"
+  },
+  {
+   "at": 79.906,
+   "out": 0.3,
+   "hold": 0.0,
+   "in": 0.3,
+   "reason": "out of Ep01-Chapter-1-TheRule"
+  },
+  {
+   "at": 173.836,
+   "out": 0.4,
+   "hold": 0.1,
+   "in": 0.45,
+   "reason": "into The Climb"
+  },
+  {
+   "at": 177.64,
+   "out": 0.3,
+   "hold": 0.0,
+   "in": 0.3,
+   "reason": "out of Ep01-Chapter-2-TheClimb"
+  },
+  {
+   "at": 295.063,
+   "out": 0.4,
+   "hold": 0.1,
+   "in": 0.45,
+   "reason": "into 2:10 PM"
+  },
+  {
+   "at": 299.573,
+   "out": 0.3,
+   "hold": 0.0,
+   "in": 0.3,
+   "reason": "out of Ep01-Chapter-3-210PM"
+  },
+  {
+   "at": 348.273,
+   "out": 0.5,
+   "hold": 0.8,
+   "in": 0.0,
+   "reason": "MID-ROLL 1 (riser hard-ends on the break)"
+  },
+  {
+   "at": 349.073,
+   "out": 0.4,
+   "hold": 0.1,
+   "in": 0.45,
+   "reason": "into Plan continuation"
+  },
+  {
+   "at": 355.796,
+   "out": 0.3,
+   "hold": 0.0,
+   "in": 0.3,
+   "reason": "out of Ep01-Lens-PlanContinuation"
+  },
+  {
+   "at": 422.837,
+   "out": 0.4,
+   "hold": 0.1,
+   "in": 0.45,
+   "reason": "into The Storm"
+  },
+  {
+   "at": 425.812,
+   "out": 0.3,
+   "hold": 0.0,
+   "in": 0.3,
+   "reason": "out of Ep01-Chapter-4-TheStorm"
+  },
+  {
+   "at": 602.427,
+   "out": 0.5,
+   "hold": 0.9,
+   "in": 0.0,
+   "reason": "MID-ROLL 2 (riser hard-ends on the break)"
+  },
+  {
+   "at": 603.327,
+   "out": 0.4,
+   "hold": 0.1,
+   "in": 0.45,
+   "reason": "into First Light"
+  },
+  {
+   "at": 607.025,
+   "out": 0.3,
+   "hold": 0.0,
+   "in": 0.3,
+   "reason": "out of Ep01-Chapter-5-FirstLight"
+  },
+  {
+   "at": 690.572,
+   "out": 0.4,
+   "hold": 0.1,
+   "in": 0.45,
+   "reason": "into When cold looks like death"
+  },
+  {
+   "at": 695.853,
+   "out": 0.3,
+   "hold": 0.0,
+   "in": 0.3,
+   "reason": "out of Ep01-Lens-Hypothermia"
+  },
+  {
+   "at": 761.112,
+   "out": 0.4,
+   "hold": 0.1,
+   "in": 0.45,
+   "reason": "into Aftermath"
+  },
+  {
+   "at": 765.76,
+   "out": 0.3,
+   "hold": 0.0,
+   "in": 0.3,
+   "reason": "out of Ep01-Chapter-6-Aftermath"
+  },
+  {
+   "at": 1027.302,
+   "out": 0.6,
+   "hold": 0.15,
+   "in": 0.0,
+   "reason": "into the end screen (it fades up itself)"
+  }
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Cold open: 2:10 PM"
+  },
+  {
+   "t": 75.63,
+   "title": "The Rule"
+  },
+  {
+   "t": 173.836,
+   "title": "The Climb"
+  },
+  {
+   "t": 295.063,
+   "title": "2:10 PM"
+  },
+  {
+   "t": 349.073,
+   "title": "Plan continuation"
+  },
+  {
+   "t": 422.837,
+   "title": "The Storm"
+  },
+  {
+   "t": 603.327,
+   "title": "First Light"
+  },
+  {
+   "t": 690.572,
+   "title": "When cold looks like death"
+  },
+  {
+   "t": 761.112,
+   "title": "Aftermath"
+  },
+  {
+   "t": 948.43,
+   "title": "What would you have done?"
+  },
+  {
+   "t": 980.292,
+   "title": "The climbing Sherpas"
+  }
+ ]
+}

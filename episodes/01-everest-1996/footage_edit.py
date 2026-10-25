@@ -88,6 +88,8 @@ def retime(speed: float, src_fps: float, interp: str) -> str:
 
 HQ = "flags=lanczos+accurate_rnd+full_chroma_int"
 TO_1080 = f"scale=1920:1080:{HQ}"
+# 720p compilations: light denoise, lanczos up, mild sharpen.
+UP720 = f"hqdn3d=1:1:3:3,{TO_1080},unsharp=5:5:0.5:5:5:0"
 
 # name: source, in point (s), source span (s), slow-down factor, source fps, interpolation,
 # geometry (before retime, so motion interpolation runs at 1080p), grade tweaks.
@@ -160,6 +162,61 @@ CLIPS: dict[str, dict] = {
         src="blizzard.mp4", ss=0, t=9.6, speed=1, fps=30, interp="none",
         geo=TO_1080, overlay=True, xfade=0.8, g={},
     ),
+    # ---- Second batch (creator's new Pexels clips, incl. 720p compilations) ----
+    "headlamp_night": dict(
+        # Night departure: blurred headlamps and gear; 0-4 s skipped (a lit, smiling face).
+        src="headlight.mp4", ss=4.5, t=9.0, speed=1, fps=24, interp="mci",
+        geo=TO_1080, g=dict(ev=-0.3, sat=0.6, temp=9000),
+    ),
+    "clouds_peak_storm": dict(
+        # Cloud boiling over a snow peak; 61 % window around the summit (conifer forest below cut out).
+        src="snow_blowing.mp4", ss=0, t=12.4, speed=1, fps=23.976, interp="mci",
+        geo=f"crop=2489:1400:803:280,{TO_1080}",
+        g=dict(ev=-0.7, sat=0.6, temp=9000, contrast="storm", vignette=0.5),
+    ),
+    "storm_clouds_dark": dict(
+        # Already near-monochrome and dark; only the first 9 s (it then fades to black).
+        src="dark_timelapse.mp4", ss=0, t=9.0, speed=1, fps=24, interp="mci",
+        geo=TO_1080, g=dict(ev=0.1, sat=0.9, temp=8600, teal=1.2),
+    ),
+    "backpack_approach": dict(
+        # From behind only; 59.94 fps at half speed = 2x slow motion.
+        src="backpack.mp4", ss=0, t=5.0, speed=2, fps=59.94, interp="none",
+        geo=TO_1080, g=dict(ev=-0.5, sat=0.72, temp=8400),
+    ),
+    "tent_frost_wind": dict(
+        # 768x432 source: denoise + lanczos 2.5x + sharpen; use short and small in the edit.
+        src="tent_wind.mp4", ss=0, t=4.9, speed=1, fps=25.1, interp="mci",
+        geo=f"hqdn3d=1.5:1.5:3:3,{TO_1080},unsharp=5:5:0.6:5:5:0",
+        g=dict(ev=-0.9, sat=0.7, temp=9000, vignette=0.55),
+    ),
+    "boudhanath_stupa": dict(
+        # Top 62 % crop: stupa and flags only, plaza crowd (identifiable faces) cut out.
+        src="bouddhanath stupa.mp4", ss=5.0, t=8.0, speed=1, fps=30, interp="none",
+        geo=f"crop=2382:1340:729:0,{TO_1080}", g=dict(ev=-0.6, sat=0.8, temp=7600, teal=0.6),
+    ),
+    "iceaxe_silhouette": dict(
+        src="crampons and frost ice and more.mp4", ss=1.2, t=4.1, speed=1, fps=25, interp="mci",
+        geo=UP720, g=dict(ev=-0.5, sat=0.7, temp=8600),
+    ),
+    "icicles_macro": dict(
+        src="crampons and frost ice and more.mp4", ss=5.6, t=2.5, speed=1.5, fps=25, interp="mci",
+        geo=UP720, g=dict(ev=-0.8, sat=0.7, temp=9200),
+    ),
+    "crampons_fixedrope": dict(
+        src="globe and crampons and more useful.mp4", ss=4.85, t=1.6, speed=2, fps=25,
+        interp="mci", geo=UP720, g=dict(ev=-0.8, sat=0.7, temp=8600),
+    ),
+    "summit_alpenglow": dict(
+        # Golden first light on a summit (Karakoram, not Everest: never name it).
+        src="globe and crampons and more useful.mp4", ss=7.65, t=5.6, speed=1.25, fps=25,
+        interp="mci", geo=UP720, g=dict(ev=-0.6, sat=0.75, temp=7200, teal=0.6),
+    ),
+    "milkyway_camp": dict(
+        # Milky Way over a peak with a few lit tents; blend-retimed (minterpolate smears stars).
+        src="mily_way and more.mp4", ss=0, t=4.3, speed=1, fps=25, interp="blend",
+        geo=UP720, g=dict(ev=-0.4, sat=0.7, temp=8800),
+    ),
     "lukla_vertical_short": dict(
         src="lukla airport.mp4", ss=22.0, t=13.5, speed=1, fps=29.97, interp="none",
         geo="", vertical=True, g=dict(ev=-0.8, sat=0.74, temp=8200),
@@ -178,6 +235,11 @@ LABELS = {
     "summit_ridge": "Ep01-FootageLabel-SummitRidge",
     "heli_airborne": "Ep01-FootageLabel-Heli",
     "porters_close": "Ep01-FootageLabel-Porters",
+    "headlamp_night": "Ep01-FootageLabel-Headlamp",
+    "backpack_approach": "Ep01-FootageLabel-Backpack",
+    "crampons_fixedrope": "Ep01-FootageLabel-CramponsRope",
+    "iceaxe_silhouette": "Ep01-FootageLabel-IceAxe",
+    "boudhanath_stupa": "Ep01-FootageLabel-Boudhanath",
 }
 
 # Preview frame (fraction of output duration).
@@ -290,7 +352,7 @@ def stills(names: list[str]) -> None:
         vf = ",".join(p for p in (c["geo"], grade(**c["g"]) if c["g"] else snow_matte()) if p)
         if c.get("vertical") or c.get("teaser"):
             vf = grade(**c["g"])
-        fc = f"[0:v]split[a][b];[b]{vf}[g];[a]scale=960:-2[a2];[g]scale=960:-2[g2];[a2][g2]hstack"
+        fc = f"[0:v]split[a][b];[b]{vf}[g];[a]scale=960:540[a2];[g]scale=960:540[g2];[a2][g2]hstack"
         if c.get("vertical") or c.get("teaser"):
             fc = f"[0:v]split[a][b];[b]{vf}[g];[a]scale=-2:960[a2];[g]scale=-2:960[g2];[a2][g2]hstack"
         if c.get("snow_screen"):

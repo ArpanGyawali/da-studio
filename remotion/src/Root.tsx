@@ -6,6 +6,11 @@ import {
 } from "remotion";
 import { ChapterCard, chapterCardSchema } from "./ChapterCard/ChapterCard";
 import {
+  Episode,
+  episodeMetadata,
+  episodeSchema,
+} from "./Episode/Episode";
+import {
   OxygenCache,
   oxygenCacheSchema,
   RopePlan,
@@ -124,6 +129,24 @@ const sherpaMeta: CalculateMetadataFunction<SherpaRollProps> = ({ props }) => ({
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="Episodes">
+        {/* The finished cut: shots, overlays and dips from
+            episodes/01-everest-1996/edit/edl.json (built by edit/build_edl.py).
+            Length follows the audio file; swap audioSrc to change the mix. */}
+        <Composition
+          id="Ep01-Episode"
+          component={Episode}
+          schema={episodeSchema}
+          calculateMetadata={episodeMetadata}
+          durationInFrames={31050}
+          fps={30}
+          width={1920}
+          height={1080}
+          defaultProps={{
+            audioSrc: "episodes/01/audio/ep01_mix_final.wav",
+          }}
+        />
+      </Folder>
       <Folder name="Templates">
         {/* Placeholder data only. Episodes copy this node and fill it from sources.md. */}
         <Composition
@@ -2121,6 +2144,76 @@ export const RemotionRoot: React.FC = () => {
           defaultProps={{
             text: "Illustrative footage",
             durationSeconds: 4.73,
+          }}
+        />
+        <Composition
+          id="Ep01-FootageLabel-Headlamp"
+          component={FootageLabel}
+          schema={footageLabelSchema}
+          calculateMetadata={transparentSeconds}
+          durationInFrames={268}
+          fps={30}
+          width={1920}
+          height={1080}
+          defaultProps={{
+            text: "Illustrative footage",
+            durationSeconds: 8.93,
+          }}
+        />
+        <Composition
+          id="Ep01-FootageLabel-Backpack"
+          component={FootageLabel}
+          schema={footageLabelSchema}
+          calculateMetadata={transparentSeconds}
+          durationInFrames={300}
+          fps={30}
+          width={1920}
+          height={1080}
+          defaultProps={{
+            text: "Illustrative footage",
+            durationSeconds: 10.0,
+          }}
+        />
+        <Composition
+          id="Ep01-FootageLabel-CramponsRope"
+          component={FootageLabel}
+          schema={footageLabelSchema}
+          calculateMetadata={transparentSeconds}
+          durationInFrames={92}
+          fps={30}
+          width={1920}
+          height={1080}
+          defaultProps={{
+            text: "Illustrative footage",
+            durationSeconds: 3.07,
+          }}
+        />
+        <Composition
+          id="Ep01-FootageLabel-IceAxe"
+          component={FootageLabel}
+          schema={footageLabelSchema}
+          calculateMetadata={transparentSeconds}
+          durationInFrames={122}
+          fps={30}
+          width={1920}
+          height={1080}
+          defaultProps={{
+            text: "Illustrative footage",
+            durationSeconds: 4.07,
+          }}
+        />
+        <Composition
+          id="Ep01-FootageLabel-Boudhanath"
+          component={FootageLabel}
+          schema={footageLabelSchema}
+          calculateMetadata={transparentSeconds}
+          durationInFrames={240}
+          fps={30}
+          width={1920}
+          height={1080}
+          defaultProps={{
+            text: "Boudhanath, Kathmandu",
+            durationSeconds: 8.0,
           }}
         />
       </Folder>

@@ -24,7 +24,9 @@ const concurrency = Number(process.env.CONCURRENCY ?? 4);
 const overlayFormat = process.env.OVERLAY_FORMAT ?? "webm";
 
 // Which compositions belong to the episode set.
-const inSet = (id) => /^(Ep01-|Brand-|Thumb-)/.test(id);
+// (Ep01-Episode is the full cut; it renders with scripts/render-cut.mjs.)
+const inSet = (id) =>
+  /^(Ep01-|Brand-|Thumb-)/.test(id) && id !== "Ep01-Episode";
 // Overlays render with alpha.
 const isOverlay = (id) => /HUD|LowerThird|FootageLabel/.test(id);
 // Representative frame for previews: fraction of the duration (default 0.72).
@@ -55,6 +57,11 @@ const PREVIEW_AT = {
   "Ep01-FootageLabel-SummitRidge": 0.5,
   "Ep01-FootageLabel-Heli": 0.5,
   "Ep01-FootageLabel-Porters": 0.5,
+  "Ep01-FootageLabel-Headlamp": 0.5,
+  "Ep01-FootageLabel-Backpack": 0.5,
+  "Ep01-FootageLabel-CramponsRope": 0.5,
+  "Ep01-FootageLabel-IceAxe": 0.5,
+  "Ep01-FootageLabel-Boudhanath": 0.5,
 };
 
 const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);

@@ -100,6 +100,17 @@ Captions are `Ep01-FootageLabel-*` overlays (VP9 WebM alpha, `remotion/src/Extra
 | `porters_close` | 4.7 s | 67a | `Ep01-FootageLabel-Porters` "Illustrative footage" |
 | `blizzard_whiteout` | 8 s | 38a ("By four o'clock, snow was falling.") | — |
 | `blizzard_overlay` | 8.8 s loop | over rows 42, 45, 48 (around Flow row 43) | compositing layer, see below |
+| `headlamp_night` | 8.9 s | headlight.mp4 4.5–13.5 s | 11:35 pm departure / night climb (rows 18–19) | `Ep01-FootageLabel-Headlamp` "Illustrative footage" |
+| `clouds_peak_storm` | 12.4 s | snow_blowing.mp4 0–12.4 s, crop around the summit | storm build: re-hook row 16 alt, or "By four o'clock, snow was falling." (38a) | — |
+| `storm_clouds_dark` | 8.9 s | dark_timelapse.mp4 0–9 s | "something you can't see" / the falling-pressure line (after 38a), lens 1 | — |
+| `backpack_approach` | 10 s (2x slow-mo) | backpack.mp4 0–5 s | Setup, the clients arriving (rows 7a–13) | `Ep01-FootageLabel-Backpack` "Illustrative footage" |
+| `tent_frost_wind` | 4.8 s | tent_wind.mp4 0–4.9 s (768×432 upscaled, soft) | South Col night/dawn (rows 45, 52); short cut only | — |
+| `boudhanath_stupa` | 8 s | bouddhanath stupa.mp4 5–13 s, top crop | Close: Nepali context near "The people who made the climb possible." (67/67a) or Setup row 6 | `Ep01-FootageLabel-Boudhanath` "Boudhanath, Kathmandu" |
+| `iceaxe_silhouette` | 4.1 s | crampons and frost ice and more.mp4 1.2–5.3 s (720p) | climb / rope sections (rows 21–24) | `Ep01-FootageLabel-IceAxe` "Illustrative footage" |
+| `icicles_macro` | 3.7 s (1.5x slow) | crampons and frost ice and more.mp4 5.6–8.1 s (720p) | hypothermia lens (rows 53–56) | — |
+| `crampons_fixedrope` | 3.1 s (2x slow) | globe and crampons and more useful.mp4 4.85–6.45 s (720p) | fixed ropes: row 21 (rope plan) or 24 | `Ep01-FootageLabel-CramponsRope` "Illustrative footage" |
+| `summit_alpenglow` | 6.9 s (1.25x slow) | globe and crampons and more useful.mp4 7.65–13.25 s (720p) | first light / aftermath (row 51 area, 5. First light chapter) | — (Karakoram peak, never name it) |
+| `milkyway_camp` | 4.3 s | mily_way and more.mp4 0–4.3 s (720p) | the night before / 2:46 am (rows 18, 42) | — |
 | `lukla_16x9_teaser` | 13.5 s | end screen | — |
 | `lukla_vertical_short` | 13.5 s | Shorts | — native 1080×1920 for a Lukla teaser Short or the next episode's Shorts; add captions in the Shorts edit |
 
@@ -110,7 +121,14 @@ Add / Linear Dodge) at **40–70 % opacity**; black drops out. Loop it end to en
 it 110–130 % or flip it horizontally on a second pass for variety. Keep it off text-heavy moments
 where flakes would cross the words, or lower it to ~35 % there.
 
-Not used: `gear backpacking.mp4` (768×432, wrong mood). `blizzard.mp4` is the creator's replacement
+Not used: `gear backpacking.mp4` (768×432, wrong mood).
+Second batch, rejected scenes: headlight.mp4 0–4 s (a lit, smiling face); the compilations' black lead-in,
+cloud time-lapse at 8.2–11.4 s and 1-s inserts (ice axe planted, white boot), the orange climber lying back
+kicking crampons at 12.5–18.8 s (reads as a fall); in "globe…": mitten close-up (1.6 s, sunny), tiny climber
+under a snow cloud (2 s, 720p wide), K2 panoramas (1–1.4 s), legs with a CAMP logo, three climbers with faces;
+milky-way file's last scene (1.7 s, pink lens flare); backpack.mp4 after 5 s (second person turns toward camera);
+Boudhanath plaza level (identifiable faces). The 720p clips are denoised, lanczos-upscaled and sharpened:
+keep them short. `blizzard.mp4` is the creator's replacement
 clip (snowfall against a grey sky); the earlier ski-station version was dropped.
 
 ## Overlays (alpha)
@@ -122,8 +140,18 @@ on a track above the footage. The HUD sits in the
 top-left TV-safe corner. Its intermediate minutes while ticking are a transition device, not
 story times: only the start and end values are sourced.
 
+## The assembled episode (`Ep01-Episode`)
+The finished cut is the Remotion composition `Ep01-Episode` (`remotion/src/Episode/`). It embeds the
+compositions above directly with their props: no pre-rendered card MP4s are used. It also uses the graded
+footage (via `public/episodes/01/footage`) and the Commons photos in `remotion/public/episodes/01/photos/`,
+each shown with its credit line while visible. Edit list, chapters, captions and how to re-render, swap
+the mix or drop in Veo clips: `../edit/README.md`. Per-card grain, vignette and edge fades switch off
+inside the episode (`EpisodeFinishContext` in `brand/Atmosphere.tsx`). The episode applies one finish pass.
+`QuoteCard` (`pageStarts`) and `SherpaRoll` (`nameAt`, `closingAt`, `namesOnly`) gained optional props so
+the cut can sync pages and names to the narration. Standalone renders are unchanged.
+
 ## Suggested YouTube chapters (approximate)
-Estimated from the script at 150 words a minute, plus the title card (5.5 s), chapter cards
+Superseded by `../edit/chapters.txt` (taken from the real cut). Estimated from the script at 150 words a minute, plus the title card (5.5 s), chapter cards
 (4.5 s) and lens cards (5 s). Re-time from the final edit before publishing; YouTube needs
 the first chapter at 0:00 and each chapter to be at least 10 s.
 

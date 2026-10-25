@@ -32,6 +32,9 @@ export const quoteCardSchema = z.object({
   sourceNote: z.string(),
   // Extra hold after the last page (seconds).
   holdSeconds: z.number().min(0).max(10),
+  // Optional: start of each page in seconds from the card's start, to sync the pages
+  // to the narration (the episode cut sets this). The last page then holds to the end.
+  pageStarts: z.array(z.number().min(0)).optional(),
 });
 
 export type QuoteCardProps = z.infer<typeof quoteCardSchema>;
@@ -44,17 +47,28 @@ export const quoteDurationSeconds = (p: QuoteCardProps) =>
   p.pages.reduce((s, t) => s + pageSeconds(t), 0) + p.holdSeconds + 0.6;
 
 export const QuoteCard: React.FC<QuoteCardProps> = (p) => {
-  const { fps } = useVideoConfig();
+  const { fps, durationInFrames } = useVideoConfig();
+  const synced =
+    p.pageStarts && p.pageStarts.length === p.pages.length
+      ? p.pageStarts
+      : null;
   let at = 0.3;
   return (
     <CardShell snow ridge={p.style === "statement"}>
       <Header kicker={p.kicker} />
       {p.pages.map((text, i) => {
-        const from = Math.round(at * fps);
         const isLast = i === p.pages.length - 1;
-        const dur = Math.round(
-          (pageSeconds(text) + (isLast ? p.holdSeconds + 1 : 0)) * fps,
-        );
+        const from = Math.round((synced ? synced[i] : at) * fps);
+        const dur = synced
+          ? Math.max(
+              1,
+              (isLast
+                ? durationInFrames
+                : Math.round(synced[i + 1] * fps)) - from,
+            )
+          : Math.round(
+              (pageSeconds(text) + (isLast ? p.holdSeconds + 1 : 0)) * fps,
+            );
         at += pageSeconds(text);
         return (
           <Sequence
