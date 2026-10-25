@@ -16,6 +16,8 @@ import {
 import {
   EndScreen,
   endScreenSchema,
+  FootageLabel,
+  footageLabelSchema,
   LowerThird,
   lowerThirdSchema,
   Thumbnail,
@@ -1950,6 +1952,91 @@ export const RemotionRoot: React.FC = () => {
             durationSeconds: 12,
             credit:
               "Map: Tom Patterson, shadedrelief.com (CC0, labels removed) · Route approximate · Sources: FRONTLINE; CNN; Aviation Week",
+          }}
+        />
+        {/* Labels over the Pexels stock footage (footage_edit.py burns them in). */}
+        <Composition
+          id="Ep01-FootageLabel-AmaDablam"
+          component={FootageLabel}
+          schema={footageLabelSchema}
+          calculateMetadata={transparentSeconds}
+          durationInFrames={357}
+          fps={30}
+          width={1920}
+          height={1080}
+          defaultProps={{
+            text: "Ama Dablam, Khumbu region",
+            durationSeconds: 11.9,
+          }}
+        />
+        <Composition
+          id="Ep01-FootageLabel-TrekkersQueue"
+          component={FootageLabel}
+          schema={footageLabelSchema}
+          calculateMetadata={transparentSeconds}
+          durationInFrames={280}
+          fps={30}
+          width={1920}
+          height={1080}
+          defaultProps={{
+            text: "Illustrative footage",
+            durationSeconds: 9.33,
+          }}
+        />
+        <Composition
+          id="Ep01-FootageLabel-TrekkersSetout"
+          component={FootageLabel}
+          schema={footageLabelSchema}
+          calculateMetadata={transparentSeconds}
+          durationInFrames={148}
+          fps={30}
+          width={1920}
+          height={1080}
+          defaultProps={{
+            text: "Illustrative footage",
+            durationSeconds: 4.93,
+          }}
+        />
+        <Composition
+          id="Ep01-FootageLabel-SummitRidge"
+          component={FootageLabel}
+          schema={footageLabelSchema}
+          calculateMetadata={transparentSeconds}
+          durationInFrames={231}
+          fps={30}
+          width={1920}
+          height={1080}
+          defaultProps={{
+            text: "Illustrative footage",
+            durationSeconds: 7.7,
+          }}
+        />
+        <Composition
+          id="Ep01-FootageLabel-Heli"
+          component={FootageLabel}
+          schema={footageLabelSchema}
+          calculateMetadata={transparentSeconds}
+          durationInFrames={133}
+          fps={30}
+          width={1920}
+          height={1080}
+          defaultProps={{
+            text: "Helicopter in the Himalaya, today · illustrative",
+            durationSeconds: 4.43,
+          }}
+        />
+        <Composition
+          id="Ep01-FootageLabel-Porters"
+          component={FootageLabel}
+          schema={footageLabelSchema}
+          calculateMetadata={transparentSeconds}
+          durationInFrames={142}
+          fps={30}
+          width={1920}
+          height={1080}
+          defaultProps={{
+            text: "Illustrative footage",
+            durationSeconds: 4.73,
           }}
         />
       </Folder>

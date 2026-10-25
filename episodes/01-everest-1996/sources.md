@@ -130,6 +130,24 @@ Memoirs (leads and attributed recollections only; any quote needs a page number 
 
 No usable-licence photos of the 1996 climbers or Sherpas were found. Real 1996 footage (IMAX, FRONTLINE) is copyrighted: do not use.
 
+## Stock footage (Pexels)
+Source files in `clips/` (kept unmodified); cut and graded by `footage_edit.py`. No attribution is required, but a courtesy credit ("Footage: Pexels") in the description is fine once the creators' names are known.
+
+| File | What it shows (→ output) | Licence | Pexels URL |
+| --- | --- | --- | --- |
+| mountain trial.mp4 | 4K drone glide over moraine toward a glacier and snow peaks, no people → `trial_establish`, `trial_trail` | Pexels License (free commercial use, no attribution required; identifiable people must not be shown in a bad light) | [VERIFY: creator to send link] |
+| mountain trekkers.mp4 | Line of climbers in down suits on a snowfield, backlit → `trekkers_queue`, `trekkers_setout` (opening handshake not used) | Pexels License (free commercial use, no attribution required; identifiable people must not be shown in a bad light) | [VERIFY: creator to send link] |
+| everest timelapse.mp4 | Time-lapse of cloud around **Ama Dablam** (not Everest, despite the file name) → `amadablam_clouds` | Pexels License (free commercial use, no attribution required; identifiable people must not be shown in a bad light) | [VERIFY: creator to send link] |
+| prayers flag.mp4 | Prayer flags in wind against a snow peak, 60 fps → `flags_slowmo` | Pexels License (free commercial use, no attribution required; identifiable people must not be shown in a bad light) | [VERIFY: creator to send link] |
+| mountain porters.mp4 | Porters with loads on a moraine path; first 4.8 s only (faces masked, before anyone comes close) → `porters_close` | Pexels License (free commercial use, no attribution required; identifiable people must not be shown in a bad light) | [VERIFY: creator to send link] |
+| plane.mp4 | Airliner taking off toward the camera at a valley airport (location unknown) → `plane_approach` | Pexels License (free commercial use, no attribution required; identifiable people must not be shown in a bad light) | [VERIFY: creator to send link] |
+| paper map.mp4 | Hands tracing a paper map in dappled sun → `map_hands` | Pexels License (free commercial use, no attribution required; identifiable people must not be shown in a bad light) | [VERIFY: creator to send link] |
+| summit.mp4 | Drone around a snow summit ridge with two small climbers; first ~6 s only (later frames show green valleys) → `summit_ridge` | Pexels License (free commercial use, no attribution required; identifiable people must not be shown in a bad light) | [VERIFY: creator to send link] |
+| helicoptor.mp4 | Light helicopter flying past a snowy peak; first 3 s only (registration and helipad people legible later) → `heli_airborne` | Pexels License (free commercial use, no attribution required; identifiable people must not be shown in a bad light) | [VERIFY: creator to send link] |
+| lukla airport.mp4 | Vertical phone video: Twin Otter landing at Lukla and taxiing to the apron → `lukla_vertical_short`, `lukla_16x9_teaser` (end screen) | Pexels License (free commercial use, no attribution required; identifiable people must not be shown in a bad light) | [VERIFY: creator to send link] |
+| blizzard.mp4 | Heavy snowfall against a flat grey sky, no landmarks (replacement file from the creator) → `blizzard_whiteout`, `blizzard_overlay` | Pexels License (free commercial use, no attribution required; identifiable people must not be shown in a bad light) | [VERIFY: creator to send link] |
+| gear backpacking.mp4 | Not used (low resolution, wrong mood) | Pexels License (free commercial use, no attribution required; identifiable people must not be shown in a bad light) | [VERIFY: creator to send link] |
+
 ## Sound effects (licence + credit)
 Real recordings: Freesound sounds whose own page shows Creative Commons 0 (CC0 1.0, public-domain dedication), checked 25 Oct 2026 (four re-checked a second time). Files are the public HQ preview MP3s in `sound/sfx/rec/` (full provenance in `sound/sfx/rec/licences.csv`). CC0 needs no credit; the credit column is optional courtesy for the description.
 Everything in `sound/sfx/gen/` (wind, radio, clock ticks, drones, pulses, risers, impacts, room tone, oxygen, tent) is generated in code by `sound/make_sfx.py` and owned by the channel: no licence or credit needed.

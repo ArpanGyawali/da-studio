@@ -19,3 +19,9 @@ episodes/*/sound/**/*.wav
 episodes/*/sound/**/*.flac
 episodes/*/sound/**/*.mp3
 episodes/*/sound/**/*.ogg
+
+# Raw source footage (licensed stock / own footage) is never committed
+episodes/*/clips/
+episodes/*/visuals/*.mp4
+episodes/*/visuals/*.mov
+episodes/*/footage/

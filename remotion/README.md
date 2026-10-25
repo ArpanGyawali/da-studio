@@ -23,7 +23,7 @@ node scripts/render-episode.mjs props               # default props -> ../episod
 ```
 
 `CONCURRENCY` (default 4) sets parallel frames for clips. Full-frame cards render as H.264
-(CRF 18). Overlays (`*HUD*`, `*LowerThird*`) render as VP9 WebM with alpha by default (small;
+(CRF 18). Overlays (`*HUD*`, `*LowerThird*`, `*FootageLabel*`) render as VP9 WebM with alpha by default (small;
 the project disk is nearly full); `OVERLAY_FORMAT=prores` gives ProRes 4444 `.mov` with alpha
 (roughly 40 MB a second; check `df -h /data/gpfs/projects/punim0401` first). Existing outputs
 are skipped, so a stopped run resumes; `FORCE=1` re-renders. Thumbnails render as PNG.
@@ -69,7 +69,7 @@ graphics). `/tmp` is node-local: render to GPFS.
 | `Hypothermia/` | `HypothermiaStages`, `HeartRate` | Educational only: thermometer with four stages (wording from the cited review, no temperatures per stage, no treatment); ECG-style trace whose beats space out. | `durationSeconds` |
 | `QuoteCard/` | `QuoteCard` | Quotes or statements, paginated; `typewriter`, `kinetic` or `statement`; one exact substring can be tinted amber. | from text length |
 | `Names/` | `NamesOneByOne`, `SherpaRoll`, `ProfileCard` | Names one at a time on black; a name list that builds one name at a time and then rolls credits; a name card with sourced facts (no portraits). | from props |
-| `Extras/` | `EndScreen`, `LowerThird`, `Thumbnail` | 20 s end-screen background with clear slots (`showGuides` draws them in red for alignment); open-loop lower third on alpha; 1280×720 thumbnail bases (`watch`, `headlamp`, `split`). | 20 s / `durationSeconds` / still |
+| `Extras/` | `EndScreen`, `LowerThird`, `FootageLabel`, `Thumbnail` | 20 s end-screen background with clear slots (`showGuides` draws them in red for alignment); open-loop lower third on alpha; small caption over stock footage on alpha ("Illustrative footage", place names; burned in by `episodes/01-everest-1996/footage_edit.py`); 1280×720 thumbnail bases (`watch`, `headlamp`, `split`). | 20 s / `durationSeconds` / still |
 
 ### `TurnaroundTimeline` props
 

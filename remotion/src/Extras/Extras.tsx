@@ -638,3 +638,70 @@ const ThumbSplit: React.FC<ThumbnailProps> = (p) => (
     <Vignette strength={0.5} />
   </AbsoluteFill>
 );
+
+// ---------------------------------------------------------------------------
+// Footage label, on transparency: a quiet caption over stock or own footage
+// ("Illustrative footage", a place name). Same position and type as SourceLine,
+// with a short ice-white rule so it reads on bright snow as well as dark frames.
+// ---------------------------------------------------------------------------
+
+export const footageLabelSchema = z.object({
+  text: z.string(),
+  durationSeconds: z.number().min(2).max(30),
+});
+
+export type FootageLabelProps = z.infer<typeof footageLabelSchema>;
+
+export const FootageLabel: React.FC<FootageLabelProps> = ({ text }) => {
+  const frame = useCurrentFrame();
+  const { fps, durationInFrames } = useVideoConfig();
+  const inn = interpolate(frame, [0.3 * fps, 1.0 * fps], [0, 1], {
+    ...clamp,
+    easing: easeOut,
+  });
+  const out = interpolate(
+    frame,
+    [durationInFrames - 0.6 * fps, durationInFrames - 1],
+    [1, 0],
+    clamp,
+  );
+  return (
+    <AbsoluteFill>
+      <div
+        style={{
+          position: "absolute",
+          left: SAFE.x + 40,
+          bottom: SAFE.y,
+          display: "flex",
+          alignItems: "center",
+          gap: 16,
+          opacity: inn * out,
+          translate: `${interpolate(inn, [0, 1], [-10, 0])}px 0px`,
+        }}
+      >
+        <div
+          style={{
+            width: 28 * inn,
+            height: 2,
+            backgroundColor: COLORS.iceDim,
+            opacity: 0.85,
+          }}
+        />
+        <div
+          style={{
+            fontFamily: DATA_FONT,
+            fontWeight: 400,
+            fontSize: 26,
+            letterSpacing: 0.6,
+            color: COLORS.iceDim,
+            textShadow:
+              "0 1px 3px rgba(0,0,0,0.9), 0 0 18px rgba(6,10,18,0.85)",
+            whiteSpace: "nowrap",
+          }}
+        >
+          {text}
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};

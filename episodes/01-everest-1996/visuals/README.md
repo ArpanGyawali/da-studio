@@ -69,6 +69,7 @@ Every data card carries a source line inside the TV-safe area.
 | 70 | Sherpa roll + credits | `Ep01-SherpaRoll-Credits` | 65.5 s | 14 names one at a time, "Fourteen names.", then a slow credits roll |
 | — | Chapter cards | `Ep01-Chapter-1-TheRule` … `Ep01-Chapter-6-Aftermath` | 4.5 s each | Drop at the beat starts listed below |
 | — | End screen | `Brand-EndScreen` | 20 s | Clear slots for two videos and the subscribe button; "Next episode: Lukla — the runway with no second try" |
+| — | End-screen teaser | `footage/lukla_16x9_teaser.mp4` | 13.5 s | Real Pexels footage of a Twin Otter landing at Lukla and taxiing in (vertical clip centred on a blurred, darkened fill). Place it in the end screen's "Next episode" slot area or just before `Brand-EndScreen` as the teaser for the Lukla episode; it shows Lukla today, not a crash |
 | — | Thumbnails | `Thumb-01-1PMRule`, `Thumb-02-TooLate`, `Thumb-03-2Hours` | still | 1280×720 bases for the three concepts in `script.md` |
 
 ### Rows not built (and why)
@@ -77,6 +78,40 @@ Every data card carries a source line inside the TV-safe area.
   time of day.
 - **11** asked for SRTM 3D terrain; the CC0 shaded-relief map is used instead (no DEM
   pipeline in the repo yet). Row 63 uses the same map.
+
+## Stock footage (Pexels, graded)
+Built by `episodes/01-everest-1996/footage_edit.py` (one shared grade with per-clip exposure;
+`sbatch footage_edit.slurm` re-runs the whole set). Outputs in `renders/01-everest-1996/footage/`
+(1920×1080, 30 fps, H.264 CRF 18, no audio); previews in `visuals/previews/footage_<name>.jpg`.
+Captions are `Ep01-FootageLabel-*` overlays (VP9 WebM alpha, `remotion/src/Extras/Extras.tsx`
+`FootageLabel`); `<name>_labelled.mp4` has the caption burned in. Credits: sources.md, "Stock footage (Pexels)".
+
+| Clip | Length | Shot row | Caption overlay |
+| --- | --- | --- | --- |
+| `trial_establish` | 10 s | 7a | — |
+| `trial_trail` | 6 s | 13 | — |
+| `map_hands` | 4.9 s | 9a | — |
+| `amadablam_clouds` | 11.9 s | 16 | `Ep01-FootageLabel-AmaDablam` "Ama Dablam, Khumbu region" |
+| `trekkers_queue` / `trekkers_setout` | 9.3 s / 4.9 s | 24 | `Ep01-FootageLabel-TrekkersQueue` / `-TrekkersSetout` "Illustrative footage" |
+| `summit_ridge` | 7.7 s | 28a (optional B-roll; not the cold open) | `Ep01-FootageLabel-SummitRidge` "Illustrative footage" |
+| `plane_approach` | 9.5 s | 35 | — (a take-off at an unidentified airport; keep generic) |
+| `heli_airborne` | 4.4 s | 64 | `Ep01-FootageLabel-Heli` "Helicopter in the Himalaya, today · illustrative" |
+| `flags_slowmo` | 10 s | 67 | — |
+| `porters_close` | 4.7 s | 67a | `Ep01-FootageLabel-Porters` "Illustrative footage" |
+| `blizzard_whiteout` | 8 s | 38a ("By four o'clock, snow was falling.") | — |
+| `blizzard_overlay` | 8.8 s loop | over rows 42, 45, 48 (around Flow row 43) | compositing layer, see below |
+| `lukla_16x9_teaser` | 13.5 s | end screen | — |
+| `lukla_vertical_short` | 13.5 s | Shorts | — native 1080×1920 for a Lukla teaser Short or the next episode's Shorts; add captions in the Shorts edit |
+
+**`blizzard_overlay` (compositing layer):** white snowflakes on pure black, 8.8 s, loops seamlessly
+(the last 0.8 s crossfades into the first frame). Put it on a track above a dark card, e.g.
+`Ep01-Map-SouthColNight`, `Ep01-RouteMap-Night`, `Ep01-Stat-Wind`, with blend mode **Screen** (or
+Add / Linear Dodge) at **40–70 % opacity**; black drops out. Loop it end to end for longer cards; scale
+it 110–130 % or flip it horizontally on a second pass for variety. Keep it off text-heavy moments
+where flakes would cross the words, or lower it to ~35 % there.
+
+Not used: `gear backpacking.mp4` (768×432, wrong mood). `blizzard.mp4` is the creator's replacement
+clip (snowfall against a grey sky); the earlier ski-station version was dropped.
 
 ## Overlays (alpha)
 `Ep01-HUD-*`, `Brand-StoryClockHUD` and `Brand-LowerThird-OpenLoop` render as VP9 WebM with

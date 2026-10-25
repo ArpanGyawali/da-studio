@@ -26,7 +26,7 @@ const overlayFormat = process.env.OVERLAY_FORMAT ?? "webm";
 // Which compositions belong to the episode set.
 const inSet = (id) => /^(Ep01-|Brand-|Thumb-)/.test(id);
 // Overlays render with alpha.
-const isOverlay = (id) => /HUD|LowerThird/.test(id);
+const isOverlay = (id) => /HUD|LowerThird|FootageLabel/.test(id);
 // Representative frame for previews: fraction of the duration (default 0.72).
 const PREVIEW_AT = {
   "Ep01-Timeline-Full": 0.97,
@@ -49,6 +49,12 @@ const PREVIEW_AT = {
   "Ep01-Map-SouthColNight": 0.6,
   "Ep01-Map-HelicopterRoute": 0.9,
   "Ep01-Stat-NearlyAnHour": 0.8,
+  "Ep01-FootageLabel-AmaDablam": 0.5,
+  "Ep01-FootageLabel-TrekkersQueue": 0.5,
+  "Ep01-FootageLabel-TrekkersSetout": 0.5,
+  "Ep01-FootageLabel-SummitRidge": 0.5,
+  "Ep01-FootageLabel-Heli": 0.5,
+  "Ep01-FootageLabel-Porters": 0.5,
 };
 
 const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
