@@ -1,7 +1,7 @@
 # Script: Everest 1996: the turnaround time
 
 Target length: ~15 min (~2,300 words at 150 wpm)
-Status: creator-rewritten; fact-checked 25 Oct 2026; 6 hook lines added 25 Oct (need creator rewrite + fact-check)
+Status: creator-rewritten; fact-checked 25 Oct 2026; 6 hook lines added and ~65 s trimmed 25 Oct (hooks need creator rewrite + fact-check)
 Hook type used: decision cold open (log it; next episode must use a different one)
 Protagonist: Rob Hall. Second perspective: Lopsang Jangbu Sherpa.
 
@@ -94,10 +94,6 @@ No faces of real people. No bodies.
 > "We're going to fix line tomorrow morning," Ang Dorje remembers agreeing with Lopsang. "But next morning, he didn't come early." (S7)
 > Lopsang's version is different. He says Hall's team left ahead of his, so the fixing was theirs (S5).
 > And he was busy. He was short-roping one of Fischer's clients, Sandy Hill Pittman, up the mountain on a tether (S1, S40).
-> Krakauer reported claims from two of Fischer's clients that Pittman had promised Lopsang a cash bonus. Pittman denied it (S1).
-> So did Lopsang: "Scott Fischer did not order me, nor did Sandy Pittman offer a 'hefty' cash bonus… I made the decision to short-rope any team member who was having trouble." (S40)
-> Krakauer accepted that point in writing (S40).
-> In the same letter, Lopsang denied being sick or weak that day. On Krakauer's tape of an earlier interview, he says he was "tired and sick" (S40).
 
 > Whatever the reason, the ropes weren't ready.
 > Climbers stacked up at the steep steps for nearly an hour while a guide fixed line (S1, S7).
@@ -135,7 +131,6 @@ No faces of real people. No bodies.
 <!-- HOOK (CREATOR REWRITE) -->
 > The answer isn't only about mountains.
 > Safety researchers have a name for it: plan continuation. People keep following a plan after the conditions that made it safe have changed (R4, R5).
-> When America's accident investigators studied thirty-seven major airline crashes, the most common bad decision was the same one: the captain didn't change the plan when the situation demanded it. Most often, they didn't go around (R3).
 > Researchers at MIT then watched real flights approaching a busy airport through thunderstorms. When a storm was in the way, planes running more than fifteen minutes late flew straight into it about half the time. Planes on schedule? About one time in seven (R2).
 > Close to the goal. Behind the clock. That's when good people keep going.
 > Everest has its own version of this data. A study of every Everest death from 1921 to 2006 found that climbers who died after summiting had reached the top at a median of one to two in the afternoon. Those who survived: nine to ten in the morning (R1).
@@ -160,7 +155,7 @@ No faces of real people. No bodies.
 > Andy Harris was never found (S2, S10).
 
 > Then the storm arrived in full.
-> Winds of around seventy miles an hour (S1). A meteorological study later estimated winds of more than thirty metres a second that afternoon (S70).
+> Winds of around seventy miles an hour (S1).
 > Below, a group of climbers led by Fischer's guide Neal Beidleman got lost on the South Col in the whiteout, unable to find the tents (S1).
 > Eleven people huddled together near the edge of the Kangshung Face, waiting for a gap in the storm (S1).
 > When the sky cleared around midnight, some of them staggered in (S1).
@@ -241,7 +236,7 @@ No faces of real people. No bodies.
 > He flew out Makalu Gau and Beck Weathers (S23). Weathers lost his right hand (S1).
 
 > And Lopsang Jangbu?
-> That August he published his own account. He said Krakauer had written about him without once consulting him; Krakauer says they had spoken three times (S40).
+> That August he published his own account of that night (S40).
 > A month later, on September the twenty-first, an avalanche on the Lhotse Face, on the same route to the South Col, killed him and two other climbers (S96, S91).
 > His body was not found. He left a two-month-old child (S96, S29).
 

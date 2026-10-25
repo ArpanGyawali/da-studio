@@ -13,3 +13,9 @@ __pycache__/
 # AI voice tests (audio is never committed)
 episodes/*/voice_test/**/*.wav
 episodes/*/voice_test/**/*.mp3
+
+# Sound design audio (generated or downloaded; never committed)
+episodes/*/sound/**/*.wav
+episodes/*/sound/**/*.flac
+episodes/*/sound/**/*.mp3
+episodes/*/sound/**/*.ogg

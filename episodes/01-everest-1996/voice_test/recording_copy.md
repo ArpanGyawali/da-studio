@@ -14,6 +14,12 @@ digits (the tool reads 1996 as "nineteen ninety-six").
 
 For your own recording tomorrow: read the same words; at every pause stay silent for that long.
 
+**v2 (25 Oct):** six hook lines from `../script.md` added ("Not all of them would come back down", the falling-pressure
+pair before mid-roll 1, "The answer isn't only about mountains", the weather-study payoff, the first-light pair before
+mid-roll 2, "And high above him, Rob Hall was still alive"). They still need the creator's rewrite and a fact-check.
+The v2 audio adds a pause map on top of the pauses written here (see `full_v2/insertions_v2.csv`); this copy only
+shows the pauses tts.py itself makes.
+
 ### 01_cold_open.wav - Cold open (Option A)
 
 [DELIVERY: suspense] Two-ten in the afternoon. May tenth, 1996.
@@ -57,6 +63,8 @@ Remember his name. He'll tell part of this story in his own words, because he wr
 
 At seven in the evening on May the ninth, the wind on the South Coll suddenly dropped. At eleven-thirty-five, Hall's team clipped on their oxygen and left the tents, fifteen of them: three guides, four Sherpas and eight clients. Fischer's team followed at midnight. That night, thirty-three climbers set out from the Coll for the summit.
 
+[DELIVERY: suspense] Not all of them would come back down.
+
 The plan depended on ropes. The two lead Sherpas, Ang Dorje of Hall's team and Lopsang of Fischer's, were meant to go ahead and fix lines on the steep sections, so the climbers behind wouldn't have to wait. It didn't happen that way.
 
 "We're going to fix line tomorrow morning," Ang Dorje remembers agreeing with Lopsang. "But next morning, he didn't come early." Lopsang's version is different. He says Hall's team left ahead of his, so the fixing was theirs.
@@ -85,11 +93,16 @@ But Hansen had been here before. A year earlier, on Hall's own expedition, he'd 
 
 After three o'clock, Doug Hansen finally reached the summit. The deadline had passed. The summit had been reached. And Hall had now waited more than an hour.
 
+[DELIVERY: suspense] And high above them, something had already begun to change.
+[DELIVERY: suspense] The air pressure over Everest had been falling for days.
+
 (2-second pause)
 
 ### 04_lens1.wav - Lens break 1: plan continuation
 
 So why would the most careful guide on the mountain break his own rule?
+
+The answer isn't only about mountains.
 
 Safety researchers have a name for it: plan continuation. People keep following a plan after the conditions that made it safe have changed.
 
@@ -105,7 +118,7 @@ None of this makes Hall careless. The plan was right when it was made. Each extr
 
 ### 05_turn.wav - The turn
 
-By four o'clock, snow was falling. At around four-fifteen, the accounts say four-fifteen or four-thirty-one, Hall came on the radio from above the Hillary Step. He and Hansen needed oxygen.
+By four o'clock, snow was falling. A weather study would later conclude that the falling pressure "should have provided a warning." At around four-fifteen, the accounts say four-fifteen or four-thirty-one, Hall came on the radio from above the Hillary Step. He and Hansen needed oxygen.
 
 [DELIVERY: suspense] There were full bottles waiting at the South Summit, just below them. But according to Krakauer, Hall's guide Andy Harris, himself starved of oxygen, broke in to say the bottles there were empty.
 
@@ -136,6 +149,9 @@ The Taiwanese team leader Makalu Gau, stranded near them, later described a Sher
 At four-forty-three, Hall called again. He had reached the South Summit. It had taken him more than twelve hours to come down a stretch of ridge that descending climbers usually cover in half an hour.
 
 [DELIVERY: suspense] When base camp asked about Doug, Hall said: "Doug's not with us anymore; Doug's not here."
+
+[DELIVERY: suspense] Down on the Coll, at first light, the survivors would face a decision of their own.
+[DELIVERY: suspense] One no rule could make for them.
 
 (2-second pause)
 
@@ -172,6 +188,8 @@ There were doctors on the Coll, but no hospital, no way to warm anyone, and no t
 (2-second pause)
 
 He walked into camp on his own.
+
+[DELIVERY: suspense] And high above him, Rob Hall was still alive.
 
 ### 08_aftermath.wav - Aftermath
 
