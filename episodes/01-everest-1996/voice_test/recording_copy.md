@@ -18,7 +18,9 @@ For your own recording tomorrow: read the same words; at every pause stay silent
 pair before mid-roll 1, "The answer isn't only about mountains", the weather-study payoff, the first-light pair before
 mid-roll 2, "And high above him, Rob Hall was still alive"). They still need the creator's rewrite and a fact-check.
 The v2 audio adds a pause map on top of the pauses written here (see `full_v2/insertions_v2.csv`); this copy only
-shows the pauses tts.py itself makes.
+shows the pauses tts.py itself makes. Also trimmed in v2 (script commit 3f8551d): the bonus/sick dispute in
+03_climb, the NTSB line in 04_lens1, the metres-per-second wind line in 05_turn and the consultation dispute in
+08_aftermath ("That August he published his own account of that night.").
 
 ### 01_cold_open.wav - Cold open (Option A)
 
@@ -69,11 +71,7 @@ The plan depended on ropes. The two lead Sherpas, Ang Dorje of Hall's team and L
 
 "We're going to fix line tomorrow morning," Ang Dorje remembers agreeing with Lopsang. "But next morning, he didn't come early." Lopsang's version is different. He says Hall's team left ahead of his, so the fixing was theirs.
 
-And he was busy. He was short-roping one of Fischer's clients, Sandy Hill Pittman, up the mountain on a tether. Krakauer reported claims from two of Fischer's clients that Pittman had promised Lopsang a cash bonus. Pittman denied it.
-
-So did Lopsang: "Scott Fischer did not order me, nor did Sandy Pittman offer a hefty cash bonus. I made the decision to short-rope any team member who was having trouble." Krakauer accepted that point in writing.
-
-In the same letter, Lopsang denied being sick or weak that day. On Krakauer's tape of an earlier interview, he says he was "tired and sick."
+And he was busy. He was short-roping one of Fischer's clients, Sandy Hill Pittman, up the mountain on a tether.
 
 [DELIVERY: suspense] Whatever the reason, the ropes weren't ready. Climbers stacked up at the steep steps for nearly an hour while a guide fixed line. And on the mountain, an hour is everything.
 
@@ -106,8 +104,6 @@ The answer isn't only about mountains.
 
 Safety researchers have a name for it: plan continuation. People keep following a plan after the conditions that made it safe have changed.
 
-When America's accident investigators studied thirty-seven major airline crashes, the most common bad decision was the same one: the captain didn't change the plan when the situation demanded it. Most often, they didn't go around.
-
 Researchers at M-I-T then watched real flights approaching a busy airport through thunderstorms. When a storm was in the way, planes running more than fifteen minutes late flew straight into it about half the time. Planes on schedule? About one time in seven.
 
 Close to the goal. Behind the clock. That's when good people keep going.
@@ -132,7 +128,7 @@ From his camp on a nearby peak, Hall's fellow guide Guy Cotter radioed again and
 
 At five-thirty, Lopsang, coming down, saw Andy Harris at the South Summit, climbing back up toward Hall. Lopsang was the last survivor to see him. The next morning, Hall said on the radio that Harris had been with him in the night. Andy Harris was never found.
 
-[DELIVERY: suspense] Then the storm arrived in full. Winds of around seventy miles an hour. A meteorological study later estimated winds of more than thirty metres a second that afternoon.
+[DELIVERY: suspense] Then the storm arrived in full. Winds of around seventy miles an hour.
 
 Below, a group of climbers led by Fischer's guide Neal Beidleman got lost on the South Coll in the whiteout, unable to find the tents. Eleven people huddled together near the edge of the Kangshung Face, waiting for a gap in the storm. When the sky cleared around midnight, some of them staggered in.
 
@@ -217,7 +213,7 @@ On May the thirteenth, a pilot from the Royal Nepalese Army, Lieutenant Colonel 
 
 "There was no place for us to land," he said, "but somehow, we managed and picked up the climbers." He flew out Makalu Gau and Beck Weathers. Weathers lost his right hand.
 
-And Lopsang Jangbu? That August he published his own account. He said Krakauer had written about him without once consulting him; Krakauer says they had spoken three times.
+And Lopsang Jangbu? That August he published his own account of that night.
 
 A month later, on September the twenty-first, an avalanche on the Lhotse Face, on the same route to the South Coll, killed him and two other climbers. His body was not found. He left a two-month-old child.
 

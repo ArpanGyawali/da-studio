@@ -1,7 +1,7 @@
 # Script: Everest 1996: the turnaround time
 
 Target length: ~15 min (~2,300 words at 150 wpm)
-Status: creator-rewritten; fact-checked 25 Oct 2026; 6 hook lines added and ~65 s trimmed 25 Oct (hooks need creator rewrite + fact-check)
+Status: creator-rewritten; fact-checked 25 Oct 2026; 6 hooks (final, written at creator's request) and ~65 s trimmed 25 Oct; hooks need fact-check
 Hook type used: decision cold open (log it; next episode must use a different one)
 Protagonist: Rob Hall. Second perspective: Lopsang Jangbu Sherpa.
 
@@ -85,7 +85,7 @@ No faces of real people. No bodies.
 > At seven in the evening on May the ninth, the wind on the South Col suddenly dropped (S1).
 > At eleven-thirty-five, Hall's team clipped on their oxygen and left the tents, fifteen of them: three guides, four Sherpas and eight clients (S1).
 > Fischer's team followed at midnight. That night, thirty-three climbers set out from the Col for the summit (S1).
-<!-- HOOK (CREATOR REWRITE) -->
+<!-- HOOK (written at creator's request) -->
 > Not all of them would come back down (S1, S10).
 
 > The plan depended on ropes.
@@ -120,15 +120,16 @@ No faces of real people. No bodies.
 > The deadline had passed. The summit had been reached.
 > And Hall had now waited more than an hour. (S1)
 
-<!-- HOOK before mid-roll 1 (CREATOR REWRITE) -->
-> And high above them, something had already begun to change.
+<!-- HOOK before mid-roll 1 (written at creator's request) -->
+> But while Hall waited, something else was changing.
+> Something you can't see.
 > The air pressure over Everest had been falling for days (S70).
 
 [MID-ROLL]
 
 ### Lens break 1: plan continuation (≈1:15)
 > So why would the most careful guide on the mountain break his own rule?
-<!-- HOOK (CREATOR REWRITE) -->
+<!-- HOOK (written at creator's request) -->
 > The answer isn't only about mountains.
 > Safety researchers have a name for it: plan continuation. People keep following a plan after the conditions that made it safe have changed (R4, R5).
 > Researchers at MIT then watched real flights approaching a busy airport through thunderstorms. When a storm was in the way, planes running more than fifteen minutes late flew straight into it about half the time. Planes on schedule? About one time in seven (R2).
@@ -172,9 +173,8 @@ No faces of real people. No bodies.
 > It had taken him more than twelve hours to come down a stretch of ridge that descending climbers usually cover in half an hour (S1).
 > When base camp asked about Doug, Hall said: "Doug's not with us anymore; Doug's not here." (S7)
 
-<!-- HOOK before mid-roll 2 (CREATOR REWRITE) -->
-> Down on the Col, at first light, the survivors would face a decision of their own.
-> One no rule could make for them.
+<!-- HOOK before mid-roll 2 (written at creator's request) -->
+> And at first light, down on the Col, someone would have to decide who could still be saved.
 
 [MID-ROLL]
 
@@ -210,7 +210,7 @@ No faces of real people. No bodies.
 
 > Late that afternoon, Beck Weathers stood up.
 > He walked into camp on his own (S1, S25).
-<!-- HOOK into aftermath (CREATOR REWRITE) -->
+<!-- HOOK into aftermath (written at creator's request) -->
 > And high above him, Rob Hall was still alive (S1).
 
 ---
