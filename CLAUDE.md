@@ -40,7 +40,8 @@ Explainer and data episodes (`death-zone`, `deadliest-peak`) do not fit the 7 be
 - Never show bodies or graphic injury. No shock thumbnails of real victims.
 - Medical content is educational only: naming a drug or treatment is fine (e.g. dexamethasone, supplemental oxygen), but no doses or flow rates, and no "what you should do" advice.
 - No AI persona presented as an expert. The narrator is a narrator.
-- Narration: the creator's own voice for now. A cloned voice may come later; before using one, check YouTube's current disclosure rules for synthetic voice and update this file.
+- Narration (decided 25 Oct 2026): AI narrator voice = Chatterbox voice transfer from the synthetic Kokoro voice am_onyx (no real person cloned; never the creator's own clone). Episodes using it, or any realistic Flow/Veo clips, must tick YouTube's "altered or synthetic content" box.
+- Stock footage (e.g. Pexels) is illustrative only: never label it as a specific place or the real event unless the location is verified.
 
 ## AI and platform rules
 - AI is a tool, not the author. The creator writes or rewrites the cold open, decision points and ending.
