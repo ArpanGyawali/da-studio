@@ -1,7 +1,7 @@
 # Script: Everest 1996: the turnaround time
 
 Target length: ~15 min (~2,300 words at 150 wpm)
-Status: creator-rewritten; fact-checked 25 Oct 2026; 6 hooks (final, written at creator's request) and ~65 s trimmed 25 Oct; hooks need fact-check
+Status: creator-rewritten; fact-checked 25 Oct 2026; 6 hooks (written at creator's request; checked against S1, S10, S70) and ~65 s trimmed 25 Oct
 Hook type used: decision cold open (log it; next episode must use a different one)
 Protagonist: Rob Hall. Second perspective: Lopsang Jangbu Sherpa.
 
