@@ -5,11 +5,16 @@
     $PY mix.py --keep-cues     # use cue_sheet.csv as it is (hand edits survive)
     $PY mix.py --v1 --dev      # v1 narration, listening mp3 + measurements only (no wav / stems;
                                # its cue sheet goes to mix/cue_sheet_dev.csv)
+    $PY mix.py --keep-cues --tag v4_score --music --preview score
+                               # v4: the music slots filled from music/music_slots.json (the original
+                               # score by default); without --music the mix is v3 exactly
 
 Outputs (mix/):
     ep01_mix_<tag>.wav (48 kHz 16-bit stereo, dithered) + .mp3 (256 kbps)
     ep01_preview90_<tag>.mp3   cold open + the storm turn, 90 s
-    stems/ep01_<stem>_<tag>.flac   dialog, ambience, drones, sfx, music_placeholder (silent; slots in markers)
+    stems/ep01_<stem>_<tag>.flac   dialog, ambience, drones, sfx, foley, and music (--music) or
+                                   music_placeholder (silent; slots in markers)
+    ep01_preview120_<tag>.mp3  (--preview score) ~2 min: setup (MUS1), Jan Arnold -> MUS3, names -> end (MUS4)
     markers_<tag>.csv          music slots and key moments with timecodes (30 fps)
     measure_<tag>.json         loudness / true peak / ducking / silence-window report
 
@@ -31,7 +36,7 @@ import numpy as np
 import pyloudnorm as pyln
 import soundfile as sf
 from scipy import signal
-from scipy.ndimage import minimum_filter1d
+from scipy.ndimage import maximum_filter1d, minimum_filter1d
 
 import cues as cuemod
 import timings
@@ -90,6 +95,10 @@ CARVE_BAND_DB, CARVE_BROAD_DB = 6.0, 2.5
 GUARD_DB = 9.0              # foley stays >= this far under the voice while words are spoken
 FOLEY_BUS_CEIL_DB = -8.0    # foley bus peak limiter (pre-master): snap without eating the master's headroom
 GUARD_EVENTS = []
+
+# music (v4): slots filled from music/music_slots.json
+MUSIC_CFG = HERE / "music" / "music_slots.json"
+MUSIC_GUARD_EVENTS = []
 
 
 def peaking(f0, gain_db, q):
@@ -416,17 +425,175 @@ def voice_guard(foley, voice, speech):
     return float(out.min()) if len(out) else 0.0
 
 
+def music_guard(music, voice, speech, guard_db):
+    """Keep the music >= guard_db under the voice (momentary, K-weighted) wherever words are spoken.
+    Cuts at once, recovers over about 0.8 s, so the music still rises in the gaps."""
+    hop = SR // 10
+    bm, bv = block_ms(music), block_ms(voice[:, None])
+    mm, mv = lufs_windows(bm, 4), lufs_windows(bv, 4)
+    mv = maximum_filter1d(mv, 11)  # voice level peak-held over +-0.5 s: no cuts in the troughs between syllables
+    nb = len(mm)
+    sp = np.interp(np.arange(nb) / 10 * FR + 20, np.arange(len(speech)), speech.astype(float)) > 0.5
+    excess = np.where(sp & (mm > -70), mm - (mv - guard_db), 0.0)
+    gdb = minimum_filter1d(-np.clip(excess, 0, 30), 7)
+    out = np.empty_like(gdb)
+    v = 0.0
+    for i, g in enumerate(gdb):
+        v = g if g < v else v + (g - v) * 0.12
+        out[i] = v
+    for i in np.flatnonzero((out < -2) & (np.r_[0, out[:-1]] >= -2)):
+        MUSIC_GUARD_EVENTS.append(dict(t_s=round((i + 2) / 10, 1), max_cut_db=round(float(out[i:i + 30].min()), 1)))
+    music *= (10 ** (np.interp(np.arange(len(music)) / hop, np.arange(nb) + 2.0, out) / 20)).astype(np.float32)[:, None]
+    return float(out.min()) if len(out) else 0.0
+
+
+def music_duck_curve(speech, att_s, rel_s):
+    """The music's own sidechain: same speech detection as duck_curve, but a faster release so the
+    music rises in the ~1 s gaps between lines."""
+    a_att, a_rel = np.exp(-1 / (att_s * FR)), np.exp(-1 / (rel_s * FR))
+    d = np.zeros(len(speech))
+    v = 0.0
+    for i, tgt in enumerate(speech.astype(np.float64)):
+        a = a_att if tgt > v else a_rel
+        v = a * v + (1 - a) * tgt
+        d[i] = v
+    return d
+
+
+def render_music(cue_rows, n_total, duck, voice, speech, tl):
+    """Place each slot's file (music_slots.json) on its MUSn span: gain x fades x ducking, then mute the
+    no-music zones and apply the voice guard."""
+    cfg = json.loads(MUSIC_CFG.read_text())
+    duck = music_duck_curve(speech, float(cfg.get("duck_attack_s", 0.3)), float(cfg.get("duck_release_s", 1.0)))
+    out = np.zeros((n_total, 2), np.float32)
+    info, spans = {}, []
+    for c in cue_rows:
+        sl = cfg["slots"].get(c["cue_id"]) if c["layer"] == "music" else None
+        if not sl or not sl.get("file"):
+            continue
+        s, e = int(float(c["start_s"]) * SR), min(n_total, int(float(c["end_s"]) * SR))
+        x = load(sl["file"])
+        off = int(float(sl.get("offset_s", 0)) * SR)
+        n = e - s
+        seg = x[off:off + n]
+        if sl.get("loop") and 0 < len(seg) < n:
+            seg = np.concatenate([seg] + [x] * int(np.ceil((n - len(seg)) / len(x))))[:n]
+        if len(seg) < n:
+            seg = np.concatenate([seg, np.zeros((n - len(seg), 2), np.float32)])
+        dd = float(sl.get("duck_db", cfg["duck_db"]))
+        t = (s + np.arange(n)) / SR * FR
+        g_db = float(sl["gain_db"]) + dd * np.interp(t, np.arange(len(duck)), duck).astype(np.float32)
+        g = (10 ** (g_db / 20)).astype(np.float32) * fade_curve(n, float(sl.get("fade_in_s", 0)), float(sl.get("fade_out_s", 0)))
+        out[s:e] += seg * g[:, None]
+        spans.append((s, e))
+        info[c["cue_id"]] = dict(file=sl["file"], start_s=round(s / SR, 3), end_s=round(e / SR, 3), slot_seconds=round(n / SR, 3),
+                                 file_seconds=round(len(x) / SR, 3), gain_db=float(sl["gain_db"]), duck_db=dd)
+    zones = []
+    ramp = int(0.25 * SR)
+    for z in cfg.get("no_music_zones", []):
+        a, b = cuemod.A(*z["start"]).resolve(tl)[0], cuemod.A(*z["end"]).resolve(tl)[0]
+        if a is None or b is None:
+            continue
+        i0, i1 = int(a * SR), int(b * SR)
+        g = np.ones(n_total, np.float32)
+        g[i0:i1] = 0
+        g[max(0, i0 - ramp):i0] = np.linspace(1, 0, i0 - max(0, i0 - ramp))
+        g[i1:i1 + ramp] = np.linspace(0, 1, len(g[i1:i1 + ramp]))
+        out *= g[:, None]
+        zones.append((z["name"], a, b))
+    gmin = music_guard(out, voice, speech, float(cfg["guard_db"]))
+    return out, info, spans, zones, gmin, cfg
+
+
+def band_levels(x):
+    f, p = signal.welch(x.astype(np.float64), SR, nperseg=8192)
+    return {str(fc): float(10 * np.log10(p[(f >= fc / np.sqrt(2)) & (f < fc * np.sqrt(2))].sum() + 1e-20))
+            for fc in (63, 125, 250, 500, 1000, 2000, 4000, 8000)}
+
+
 PREVIEWS = {
     "story": None,
     "foley": [("Whatever the reason, the ropes weren't ready", "s", -1.0, "an hour is everything", "e", 2.5),
               ("There were full bottles waiting", "s", -1.5, "From his camp on a nearby peak", "s", 0.5),
               ("Then the storm arrived in full", "s", -3.0, "waiting for a gap in the storm", "e", 1.0),
               ("On May the thirteenth", "s", -1.0, "Weathers lost his right hand", "e", 1.5)],
+    "score": [("In the spring of 1996", "s", -2.5, "One of his clients knew exactly", "s", 3.0),       # MUS1 + motif hint
+              ("Please don't worry too much", "s", -0.3, "India now plans to bring him home", "e", 2.5),  # no music under the call -> MUS3
+              ("Ngawang Topche", "s", -0.6, "__end__", "", 0.0)],                                       # MUS4 names -> resolution
 }
 
 
+def music_report(stems, voice, speech, sp_blk, frac4, frac30, b_bed, info, spans, zones, gmin, cfg, n_total):
+    """v4 checks: music vs voice during words and in the gaps, beds+music under speech, no-music zones,
+    and the spectral balance of the music against the dialog while words are spoken."""
+    nb = len(sp_blk)
+    in_slot = np.zeros(nb, bool)
+    for s, e in spans:
+        in_slot[s // (SR // 10): e // (SR // 10)] = True
+    b_mus = block_ms(stems["music"])
+    mm = lufs_windows(b_mus, 4)
+    mv = lufs_windows(block_ms(voice[:, None]), 4)
+    slot4 = in_slot[:len(mm)] & in_slot[3:3 + len(mm)]
+    act = slot4 & np.isfinite(mm) & (mm > -70)
+    words = act & (frac4 >= 1.0) & np.isfinite(mv)
+    gaps = act & (frac4 == 0.0)
+    d = (mm - mv)[words]
+    vmed = float(np.median(mv[words & (mv > -40)]))
+    loud = words & (mv >= vmed - 6.0)          # windows where a word is actually sounding
+    dl = (mm - mv)[loud]
+    st_all = lufs_windows(b_bed + b_mus, 30)[frac30 >= 0.7]
+    st_mus = lufs_windows(b_mus, 30)
+    per = {}
+    for cid, (s, e) in zip(info, spans):
+        i0, i1 = s // (SR // 10), e // (SR // 10) - 4
+        sel = np.zeros(len(mm), bool)
+        sel[i0:i1] = True
+        w, g = words & sel, gaps & sel
+        per[cid] = dict(info[cid], music_minus_voice_in_words_db=dict(median=round(float(np.median((mm - mv)[w])), 1) if w.any() else None,
+                                                                      max=round(float(np.max((mm - mv)[w])), 1) if w.any() else None),
+                        music_momentary_median_in_words_lufs=round(float(np.median(mm[w])), 1) if w.any() else None,
+                        music_momentary_median_in_gaps_lufs=round(float(np.median(mm[g])), 1) if g.any() else None,
+                        music_momentary_max_lufs=round(float(np.max(mm[sel & act])), 1) if (sel & act).any() else None)
+    zr = {}
+    for name, a, b in zones:
+        seg = stems["music"][int(a * SR): int(b * SR)]
+        pk = float(np.max(np.abs(seg))) if len(seg) else 0.0
+        zr[name] = dict(start_s=round(a, 2), end_s=round(b, 2), music_peak_dbfs=round(20 * np.log10(pk), 1) if pk > 0 else "digital silence")
+    # spectrum while words are spoken inside the slots (10 ms frames)
+    fr = np.zeros(len(speech), bool)
+    for s, e in spans:
+        fr[s // (SR // FR): e // (SR // FR)] = True
+    fr &= speech
+    idx = np.flatnonzero(fr)
+    hop = SR // FR
+    sm = np.concatenate([stems["music"][i * hop:(i + 1) * hop].mean(1) for i in idx]) if len(idx) else np.zeros(1)
+    sv = np.concatenate([voice[i * hop:(i + 1) * hop] for i in idx]) if len(idx) else np.zeros(1)
+    lm, lv = band_levels(sm), band_levels(sv)
+    return dict(
+        config=str(MUSIC_CFG.relative_to(HERE)), duck_db=cfg["duck_db"], guard_db=cfg["guard_db"], slots=per,
+        music_minus_voice_during_words_db=dict(median=round(float(np.median(d)), 1), p5=round(float(np.percentile(d, 5)), 1),
+                                               p95=round(float(np.percentile(d, 95)), 1), max=round(float(d.max()), 1),
+                                               windows=int(len(d)), windows_closer_than_18db=int(np.sum(d > -18.0)),
+                                               rule="about 18-22 dB under the voice during words; never closer than 18 dB"),
+        music_minus_voice_while_a_word_sounds_db=dict(
+            median=round(float(np.median(dl)), 1), p95=round(float(np.percentile(dl, 95)), 1), max=round(float(dl.max()), 1),
+            windows=int(len(dl)), windows_closer_than_18db=int(np.sum(dl > -18.0)),
+            definition=f"400 ms windows fully inside speech with the voice within 6 dB of its median ({vmed:.1f} LUFS-M); "
+                       "the all-speech-windows figure above also counts word tails where the voice itself is quiet"),
+        music_momentary_median_in_words_lufs=round(float(np.median(mm[words])), 1),
+        music_momentary_median_in_gaps_lufs=round(float(np.median(mm[gaps])), 1) if gaps.any() else None,
+        rise_in_gaps_db=round(float(np.median(mm[gaps]) - np.median(mm[words])), 1) if gaps.any() else None,
+        music_short_term_max_lufs=round(float(np.max(st_mus)), 1),
+        beds_plus_music_under_speech=dict(max_short_term_lufs=round(float(st_all.max()), 2), rule="<= -20 LUFS-S",
+                                          pass_=bool(st_all.max() <= -20.0)),
+        no_music_zones=zr,
+        guard_max_reduction_db=round(gmin, 1), guard_events_over_2db=MUSIC_GUARD_EVENTS,
+        music_minus_dialog_by_octave_during_words_db={k: round(lm[k] - lv[k], 1) for k in lm},
+        note="the music level per band relative to the dialog while words are spoken (stems after the master gain)")
+
+
 def main(argv):
-    force_v1, dev, keep = "--v1" in argv, "--dev" in argv, "--keep-cues" in argv
+    force_v1, dev, keep, music = "--v1" in argv, "--dev" in argv, "--keep-cues" in argv, "--music" in argv
     if keep:
         wav, rows, ver = timings.load(force_v1)
         tl = timings.Timeline(rows, timings.wav_seconds(wav))
@@ -463,6 +630,10 @@ def main(argv):
     guard_db = voice_guard(stems["foley"], voice, speech)
     stems["foley"], foley_gr = limiter(stems["foley"], FOLEY_BUS_CEIL_DB, release=0.08)
     print(f"foley: {sum(1 for c in cue_rows if c['layer'] == 'foley')} cues; voice guard max {guard_db:.1f} dB")
+    if music:
+        stems["music"], music_info, music_spans, music_zones, music_gmin, music_cfg = render_music(cue_rows, n_total, duck, voice, speech, tl)
+        _cache.clear()
+        print(f"music: {list(music_info)}; guard max {music_gmin:.1f} dB")
 
     mix = np.stack([voice, voice], 1)
     for k in stems:
@@ -514,7 +685,7 @@ def main(argv):
                            clipped_samples=int(np.sum(np.abs(mix) >= 0.9999))),
                   stems={}, under_speech={}, silence_windows={})
     del bed
-    for name in ("dialog", "ambience", "drones", "sfx", "foley"):
+    for name in ("dialog", "ambience", "drones", "sfx", "foley") + (("music",) if music else ()):
         x = voice[:, None] if name == "dialog" else stems[name]
         b = block_ms(x)
         report["stems"][name] = dict(lufs_i=round(integrated(b), 2), true_peak_dbtp=round(true_peak(x), 2),
@@ -569,6 +740,9 @@ def main(argv):
                                          for e in GUARD_EVENTS],
             foley_bus_limiter_max_gr_db=round(float(foley_gr), 1),
             carve=f"beds dip up to {CARVE_BAND_DB} dB in the foley band + {CARVE_BROAD_DB} dB broadband, following each foley cue")
+    if music:
+        report["music"] = music_report(stems, voice, speech, sp_blk, frac4, frac30, b_bed, music_info, music_spans,
+                                       music_zones, music_gmin, music_cfg, n_total)
     # silence windows: the non-dialog level where the design asks for (near) silence
     def win(name, a, b):
         sa, sb = a.resolve(tl)[0], b.resolve(tl)[0]
@@ -597,7 +771,8 @@ def main(argv):
     if PREVIEWS.get(preview):  # foley-focused preview: listed moments joined with short cross-fades
         prev = None
         for p1, e1, o1, p2, e2, o2 in PREVIEWS[preview]:
-            t0, t1 = A(p1, e1, o1).resolve(tl)[0], A(p2, e2, o2).resolve(tl)[0]
+            t0 = A(p1, e1, o1).resolve(tl)[0]
+            t1 = n_total / SR if p2 == "__end__" else A(p2, e2, o2).resolve(tl)[0]
             seg = mix[int(t0 * SR): int(t1 * SR)]
             prev = seg if prev is None else np.concatenate([prev[:-xf], prev[-xf:] * (1 - w) + seg[:xf] * w, seg[xf:]])
     else:  # 90 s preview: cold open + the storm turn
@@ -609,7 +784,7 @@ def main(argv):
     report["preview_seconds"] = round(len(prev) / SR, 1)
     pv = OUT / f"_preview_{tag}.wav"
     write_wav16(pv, prev)
-    mp3(pv, OUT / f"ep01_preview90_{tag}.mp3")
+    mp3(pv, OUT / (f"ep01_preview120_{tag}.mp3" if preview == "score" else f"ep01_preview90_{tag}.mp3"))
     pv.unlink()
     if dev:
         mix_wav.unlink()
@@ -619,7 +794,10 @@ def main(argv):
         sf.write(sd / f"ep01_dialog_{tag}.flac", np.clip(np.stack([voice, voice], 1), -1, 1), SR, subtype="PCM_16")
         for k in ("ambience", "drones", "sfx", "foley"):
             sf.write(sd / f"ep01_{k}_{tag}.flac", np.clip(stems[k], -1, 1), SR, subtype="PCM_16")
-        sf.write(sd / f"ep01_music_placeholder_{tag}.flac", np.zeros((n_total, 2), np.int16), SR, subtype="PCM_16")
+        if music:
+            sf.write(sd / f"ep01_music_{tag}.flac", np.clip(stems["music"], -1, 1), SR, subtype="PCM_16")
+        else:
+            sf.write(sd / f"ep01_music_placeholder_{tag}.flac", np.zeros((n_total, 2), np.int16), SR, subtype="PCM_16")
     with open(OUT / f"markers_{tag}.csv", "w", newline="") as fh:
         wr = csv.writer(fh)
         wr.writerow(["timecode_30fps", "start_s", "end_s", "marker", "note"])
@@ -628,7 +806,7 @@ def main(argv):
                 wr.writerow([tc(float(c["start_s"])), c["start_s"], c["end_s"], f"{c['cue_id']} {c['layer'].upper()}", c["why"] + (" | " + c["notes"] if c["notes"] else "")])
     report["outputs"] = sorted(str(p.relative_to(HERE)) for p in OUT.rglob(f"*{tag}*"))
     (OUT / f"measure_{tag}.json").write_text(json.dumps(report, indent=2))
-    print(json.dumps({k: report[k] for k in ("mix", "stems", "under_speech", "silence_windows", "foley") if k in report}, indent=1))
+    print(json.dumps({k: report[k] for k in ("mix", "stems", "under_speech", "silence_windows", "foley", "music") if k in report}, indent=1))
 
 
 if __name__ == "__main__":

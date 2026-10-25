@@ -1,0 +1,555 @@
+{
+ "_about": {
+  "narration": "v2",
+  "soundfont": "MuseScore_General.sf2 v0.2 (MIT; Grand Piano samples public domain)",
+  "fluidsynth": "FluidSynth runtime version 2.6.1",
+  "seed": 1996,
+  "cue_target": "-23.0 LUFS-I, <= -3.0 dBTP",
+  "motif": "E B A F# E (+7 -2 -3 -2)"
+ },
+ "MUS3": {
+  "file": "MUS3_eight.wav",
+  "slot_start_s": 810.312,
+  "seconds": 30.24,
+  "samples": 1451520,
+  "bpm": 60,
+  "lufs_i": -23.0,
+  "true_peak_dbtp": -9.32,
+  "compressor_max_gr_db": -3.1,
+  "short_term_p10_p95": [
+   -25.2,
+   -21.3
+  ],
+  "octave_band_energy_pct": {
+   "31.5": 0.0,
+   "63": 1.62,
+   "125": 29.96,
+   "250": 33.2,
+   "500": 27.3,
+   "1000": 6.13,
+   "2000": 1.51,
+   "4000": 0.27,
+   "8000": 0.01,
+   "16000": 0.0
+  },
+  "parts": {
+   "piano": {
+    "notes": 5,
+    "raw_lufs": -47.0,
+    "gain_db": -1.0
+   },
+   "strings": {
+    "notes": 8,
+    "raw_lufs": -49.1,
+    "gain_db": -9.0
+   },
+   "cello": {
+    "notes": 5,
+    "raw_lufs": -40.8,
+    "gain_db": -1.5
+   }
+  },
+  "marks": [
+   [
+    0.22,
+    "motif note 1 (E)"
+   ],
+   [
+    0.62,
+    "motif note 2 (B)"
+   ],
+   [
+    9.98,
+    "motif note 3 (A)"
+   ],
+   [
+    14.21,
+    "motif note 4 (F#)"
+   ],
+   [
+    23.81,
+    "cello E2-B2 rising fifth in the gap after the eight names"
+   ],
+   [
+    28.36,
+    "cello settles on E2 after 'bring him home'; piano answers with B4, not the tonic"
+   ]
+  ]
+ },
+ "MUS1": {
+  "file": "MUS1_setup.wav",
+  "slot_start_s": 49.596,
+  "seconds": 112.09,
+  "samples": 5380320,
+  "bpm": 75,
+  "lufs_i": -23.0,
+  "true_peak_dbtp": -8.49,
+  "compressor_max_gr_db": -4.4,
+  "short_term_p10_p95": [
+   -23.7,
+   -21.8
+  ],
+  "octave_band_energy_pct": {
+   "31.5": 0.65,
+   "63": 22.16,
+   "125": 25.4,
+   "250": 15.23,
+   "500": 22.89,
+   "1000": 8.84,
+   "2000": 3.91,
+   "4000": 0.89,
+   "8000": 0.02,
+   "16000": 0.0
+  },
+  "parts": {
+   "piano": {
+    "notes": 50,
+    "raw_lufs": -51.3,
+    "gain_db": -3.5
+   },
+   "strings": {
+    "notes": 20,
+    "raw_lufs": -44.2,
+    "gain_db": -2.0
+   },
+   "cello": {
+    "notes": 20,
+    "raw_lufs": -38.6,
+    "gain_db": -3.0
+   },
+   "bass": {
+    "notes": 10,
+    "raw_lufs": -46.3,
+    "gain_db": -5.0
+   },
+   "pizz": {
+    "notes": 9,
+    "raw_lufs": -54.8,
+    "gain_db": -9.0
+   }
+  },
+  "marks": [
+   [
+    0.0,
+    "chord Em9"
+   ],
+   [
+    13.42,
+    "piano droplet in gap"
+   ],
+   [
+    19.05,
+    "piano droplet in gap"
+   ],
+   [
+    27.06,
+    "piano droplet in gap"
+   ],
+   [
+    30.39,
+    "piano droplet in gap"
+   ],
+   [
+    30.4,
+    "chord Cmaj7"
+   ],
+   [
+    37.78,
+    "piano droplet in gap"
+   ],
+   [
+    40.0,
+    "chord D69"
+   ],
+   [
+    46.0,
+    "motif note 1 (E)"
+   ],
+   [
+    46.4,
+    "chord Em"
+   ],
+   [
+    46.4,
+    "motif note 2 (B)"
+   ],
+   [
+    47.6,
+    "motif note 3 (A)"
+   ],
+   [
+    53.79,
+    "piano droplet in gap"
+   ],
+   [
+    56.0,
+    "chord Cmaj7"
+   ],
+   [
+    65.24,
+    "piano droplet in gap"
+   ],
+   [
+    65.6,
+    "chord Am9"
+   ],
+   [
+    72.42,
+    "piano droplet in gap"
+   ],
+   [
+    78.4,
+    "chord Em"
+   ],
+   [
+    79.12,
+    "piano droplet in gap"
+   ],
+   [
+    87.89,
+    "piano droplet in gap"
+   ],
+   [
+    91.2,
+    "chord Cmaj7"
+   ],
+   [
+    95.38,
+    "piano droplet in gap"
+   ],
+   [
+    97.6,
+    "chord D69"
+   ],
+   [
+    102.0,
+    "motif note 1 (E)"
+   ],
+   [
+    102.4,
+    "motif note 2 (B)"
+   ],
+   [
+    103.6,
+    "motif note 3 (A)"
+   ],
+   [
+    104.0,
+    "chord Em7"
+   ]
+  ]
+ },
+ "MUS2": {
+  "file": "MUS2_lens1.wav",
+  "slot_start_s": 351.276,
+  "seconds": 73.16,
+  "samples": 3511680,
+  "bpm": 60,
+  "lufs_i": -23.0,
+  "true_peak_dbtp": -8.8,
+  "compressor_max_gr_db": -1.8,
+  "short_term_p10_p95": [
+   -26.0,
+   -21.4
+  ],
+  "octave_band_energy_pct": {
+   "31.5": 1.81,
+   "63": 13.3,
+   "125": 14.58,
+   "250": 14.41,
+   "500": 45.16,
+   "1000": 9.15,
+   "2000": 1.34,
+   "4000": 0.24,
+   "8000": 0.01,
+   "16000": 0.0
+  },
+  "parts": {
+   "piano": {
+    "notes": 115,
+    "raw_lufs": -47.3,
+    "gain_db": -2.0
+   },
+   "strings": {
+    "notes": 31,
+    "raw_lufs": -45.5,
+    "gain_db": -5.0
+   },
+   "cello": {
+    "notes": 36,
+    "raw_lufs": -39.3,
+    "gain_db": -4.5
+   },
+   "sub": {
+    "notes": 0,
+    "raw_lufs": -16.1,
+    "gain_db": -6.0
+   },
+   "pad": {
+    "notes": 0,
+    "raw_lufs": -3.3,
+    "gain_db": -9.0
+   }
+  },
+  "marks": [
+   [
+    -0.65,
+    "bar -9 rel. tick bar: Em9 (quarters)"
+   ],
+   [
+    3.35,
+    "bar -8 rel. tick bar: Em9 (quarters)"
+   ],
+   [
+    7.35,
+    "bar -7 rel. tick bar: Em9 (eighths)"
+   ],
+   [
+    11.35,
+    "bar -6 rel. tick bar: Cmaj7 (eighths)"
+   ],
+   [
+    15.35,
+    "bar -5 rel. tick bar: Em9 (eighths)"
+   ],
+   [
+    19.35,
+    "bar -4 rel. tick bar: Am9 (eighths)"
+   ],
+   [
+    23.35,
+    "bar -3 rel. tick bar: Am9 (eighths)"
+   ],
+   [
+    27.35,
+    "bar -2 rel. tick bar: Cmaj7 (eighths)"
+   ],
+   [
+    31.35,
+    "bar -1 rel. tick bar: Bsus4 (quarters)"
+   ],
+   [
+    35.35,
+    "bar +0 rel. tick bar: Em9 (offbeats)"
+   ],
+   [
+    35.35,
+    "tick bar: music thins to off-beats, no sub pulse"
+   ],
+   [
+    39.35,
+    "bar +1 rel. tick bar: Em9 (offbeats_then_full)"
+   ],
+   [
+    41.35,
+    "swell lands in the pause after 'keep going' (C add9, on the last tick)"
+   ],
+   [
+    43.35,
+    "bar +2 rel. tick bar: Am9 (eighths)"
+   ],
+   [
+    47.35,
+    "bar +3 rel. tick bar: Am9 (eighths)"
+   ],
+   [
+    51.35,
+    "bar +4 rel. tick bar: Cmaj7 (eighths)"
+   ],
+   [
+    55.35,
+    "bar +5 rel. tick bar: Bsus4 (eighths)"
+   ],
+   [
+    59.35,
+    "bar +6 rel. tick bar: G (eighths)"
+   ],
+   [
+    63.35,
+    "bar +7 rel. tick bar: Cmaj7 (quarters)"
+   ],
+   [
+    67.35,
+    "bar +8 rel. tick bar: Em7 (sparse)"
+   ],
+   [
+    71.35,
+    "bar +9 rel. tick bar: Em7 (sparse)"
+   ]
+  ]
+ },
+ "MUS4": {
+  "file": "MUS4_names.wav",
+  "slot_start_s": 952.772,
+  "seconds": 81.677,
+  "samples": 3920496,
+  "bpm": 60,
+  "lufs_i": -23.0,
+  "true_peak_dbtp": -9.07,
+  "compressor_max_gr_db": -3.3,
+  "short_term_p10_p95": [
+   -24.3,
+   -21.0
+  ],
+  "octave_band_energy_pct": {
+   "31.5": 0.01,
+   "63": 16.95,
+   "125": 26.45,
+   "250": 17.28,
+   "500": 28.06,
+   "1000": 6.3,
+   "2000": 4.28,
+   "4000": 0.66,
+   "8000": 0.01,
+   "16000": 0.0
+  },
+  "parts": {
+   "piano": {
+    "notes": 26,
+    "raw_lufs": -46.3,
+    "gain_db": -2.0
+   },
+   "strings": {
+    "notes": 55,
+    "raw_lufs": -41.1,
+    "gain_db": -1.5
+   },
+   "cello": {
+    "notes": 36,
+    "raw_lufs": -38.3,
+    "gain_db": -4.0
+   },
+   "bass": {
+    "notes": 19,
+    "raw_lufs": -47.8,
+    "gain_db": -6.0
+   }
+  },
+  "marks": [
+   [
+    0.0,
+    "chord Cmaj7"
+   ],
+   [
+    9.83,
+    "chord G/B"
+   ],
+   [
+    12.68,
+    "chord Am7"
+   ],
+   [
+    18.88,
+    "chord Em7"
+   ],
+   [
+    21.67,
+    "chord Dsus2"
+   ],
+   [
+    24.67,
+    "chord D"
+   ],
+   [
+    28.64,
+    "chord Cmaj7"
+   ],
+   [
+    31.42,
+    "piano note after 'Ang Dorje'"
+   ],
+   [
+    36.22,
+    "piano note after 'Kami'"
+   ],
+   [
+    38.67,
+    "chord G/B"
+   ],
+   [
+    40.67,
+    "piano note after 'Tenzing'"
+   ],
+   [
+    43.87,
+    "chord Am7"
+   ],
+   [
+    43.92,
+    "piano note after 'Chuldum'"
+   ],
+   [
+    49.18,
+    "piano note after 'Ngawang Topche'"
+   ],
+   [
+    51.91,
+    "chord Em7"
+   ],
+   [
+    54.38,
+    "piano note after 'Ngawang Dorje'"
+   ],
+   [
+    57.19,
+    "chord Dsus2"
+   ],
+   [
+    58.79,
+    "chord D"
+   ],
+   [
+    59.49,
+    "piano note after 'Ngawang Tendi'"
+   ],
+   [
+    61.47,
+    "chord G"
+   ],
+   [
+    61.47,
+    "partial resolution to G after the last name, string swell"
+   ],
+   [
+    66.99,
+    "chord Em7"
+   ],
+   [
+    70.83,
+    "chord Am7"
+   ],
+   [
+    73.83,
+    "motif complete, note 1"
+   ],
+   [
+    74.33,
+    "chord Cmaj7"
+   ],
+   [
+    74.33,
+    "motif complete, note 2"
+   ],
+   [
+    75.83,
+    "chord D"
+   ],
+   [
+    75.83,
+    "motif complete, note 3"
+   ],
+   [
+    76.38,
+    "motif complete, note 4"
+   ],
+   [
+    77.48,
+    "chord E"
+   ],
+   [
+    77.48,
+    "motif complete, note 5"
+   ]
+  ]
+ }
+}

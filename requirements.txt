@@ -7,3 +7,14 @@ dbfread==2.0.7          # read Himalayan Database .DBF exports
 # Sound design (episodes/*/sound/*.py) runs in the existing wap-std chatterbox env, not node22:
 #   /data/gpfs/projects/punim0401/Arpan/wap-std/envs/chatterbox/bin/python
 # numpy==1.26.4  scipy==1.17.1  soundfile==0.14.0  pyloudnorm==0.2.0   (already installed there)
+
+# Score (episodes/*/sound/music/score/compose_score.py) runs in node22:
+mido==1.3.3             # MIDI files
+numpy==2.4.3
+scipy==1.17.1
+soundfile==0.14.0
+pyloudnorm==0.2.0
+# plus the FluidSynth renderer from conda-forge (not pip):
+#   conda install -p /data/gpfs/projects/punim0406/anaconda3/envs/node22 -c conda-forge --override-channels fluidsynth   # 2.6.1
+# SoundFont (MIT, ~216 MB, gitignored): data/raw/soundfonts/MuseScore_General.sf2 from
+#   https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/

@@ -25,6 +25,11 @@ below is a measurement (see "Quality checks").
 | `mix/ep01_preview90_<v>.mp3` | 90-second check: the cold open, then the storm turn |
 | `mix/stems/ep01_{dialog,ambience,drones,sfx,foley,music_placeholder}_<v>.flac` | Stems at mix level (master gain applied, limiter not applied). The foley stem is new in v3 |
 | `mix/cue_sheet_v2.csv` | The v2 cue sheet, kept for A/B. `cue_sheet.csv` is now v3 |
+| `music/score/compose_score.py` | **The original score** (v4): composes MUS1-MUS4 in code (seeded), writes MIDI, renders with FluidSynth + MuseScore_General, masters each cue. See "Score (v4)" |
+| `music/score/MUS{1..4}_*.wav` / `.mp3`, `midi/`, `score_report.json` | The four cues (48 kHz stereo 24-bit, exact slot length, −23 LUFS-I), MP3s for listening, per-part and multi-track MIDI, measurements |
+| `music/music_slots.json` | Which file plays in each slot (default: the score), with gain, offset, fades, ducking and the no-music zones. Swap in library tracks here |
+| `music/candidates/` | Drop YouTube Audio Library candidates here |
+| `mix/ep01_mix_v4_score.*`, `ep01_preview120_v4_score.mp3`, `stems/ep01_music_v4_score.flac` | v4: the v3 mix plus the score, a 2-minute preview (setup, the Jan Arnold call into MUS3, the names to the end), and the music stem |
 | `mix/markers_<v>.csv` | Music slots, impacts and signature moments with 30 fps timecodes, for markers in the editor |
 | `mix/measure_<v>.json` | The measurement report |
 
@@ -83,7 +88,7 @@ first-light hook.
 `Ep01-Radio-*` cards: JustInSight, Oxygen, KeepMoving, DougNotHere and Thermos. The 4:43 am call and
 Cotter's "leave Hansen" get the same treatment. JanArnold gets hiss only.
 
-## Music slots (fill these; the mix leaves them empty)
+## Music slots (v3 leaves them empty; v4 fills them with the original score, see "Score (v4)")
 
 The silent `music_placeholder` stem and `mix/markers_*.csv` mark these spans. Search the **YouTube
 Audio Library** (Studio → Audio Library; filter "Attribution not required" and no vocals).
@@ -288,3 +293,116 @@ All recordings and close-up sounds moved out of the `sfx` layer (v2 cues S01–S
 | Foley vs dialog while words are spoken | Median −20.1 dB, p95 −11.4 dB, **max −9.0 dB**. 0 of 1,264 windows above −8 dB (rule: at least 8 dB under) |
 | Voice guard | Cuts 4.6–14.1 dB on 23 occasions, mostly the breathing and storm fabric under dense lines |
 | Foley bus limiter | At most 3.7 dB of gain reduction |
+
+## Score (v4): original music owned by the channel
+
+Four cues composed in code for this episode (`music/score/compose_score.py`, seed 1996). They do not
+imitate or quote any existing piece or film score. **Nobody has listened to them yet**: everything
+below was checked by measurement (pitch content, MIDI timing, loudness, spectrum), not by ear.
+
+### The leitmotif: "the way down"
+A five-note channel motif, written to come back in later episodes in new arrangements.
+
+| | |
+| --- | --- |
+| Notes (in E) | **E4 – B4 – A4 – F#4 – E4** (transpose freely; MUS1/MUS3 use the octave above) |
+| Intervals | +7 (perfect fifth up), −2, −3, −2 semitones |
+| Rhythm (4/4) | eighth-note pickup, dotted quarter (on the downbeat), eighth, quarter, half or longer |
+| Idea | a leap up to the summit, three falling steps for the descent ("getting down is the trick") |
+| Forms | **hint**: notes 1–3 only, stopping on the 4th degree, a question (MUS1) · **broken**: notes 1–4 scattered across the pauses, the tonic never arrives (MUS3) · **complete**: all five, harmonised C – D – E major (♭VI – ♭VII – I), the resolution (MUS4) |
+| Future use | keep the interval shape and the long second note. Change key, instrument and harmony per episode, so episodes never sound identical |
+
+### Keys and tempos (fit with the drones and the tick)
+Everything is in the E region, so it never clashes with the drones (`drone_tension_01` E1 41.2 Hz,
+`drone_tension_02` D1 36.7 Hz). Each cue that runs into a drone ends on a chord containing D: MUS1 and MUS2 end on Em7.
+Tuning is A = 440 Hz equal temperament, so E1 is 41.20 Hz, the same as the drone.
+
+| Cue | Slot (s) | Key / harmony | Tempo | Instruments | Where the moments land |
+| --- | --- | --- | --- | --- | --- |
+| MUS1 setup | 49.60–161.69 (112.09 s) | E dorian: Em9 → Cmaj7 → D6/9 → Em → Cmaj7 → Am9 → Em → Cmaj7 → D6/9 → Em7 | 75 bpm (a tick tempo); the bar grid puts downbeats in the pauses after "Stick to it." and "…get back down alive." | Contrabass and cello (low open fifths), slow strings (soft, high), piano. Pulse: a soft low piano root every bar, with pizzicato on beat 3 from the second team onward | Motif **hint** E5–B5–A5 in the pause after "…get back down alive." (pickup 95.6 s, B at 96.0 s) and after "…two thousand dollars." (pickup 151.6 s). A soft high piano "droplet" answers the narrator in every other pause. String lift on each hint. Decrescendo to Em7 under "…a month before he died", gone before the re-hook swell |
+| MUS2 lens 1 | 351.28–424.44 (73.16 s) | E minor, suspended: Em9, Cmaj7, Am9, Bsus4, G, Em7. Tension without threat, nothing resolves | 60 bpm, **phase-locked to the K07 tick** (beats fall on every tick; MIDI onsets within 21 ms of the grid) | Piano ostinato (a constant B4 anchor alternating with a moving upper note), synthesised sub pulse on beats 1 and 3 (chord root, octave 1), air pad (detuned saws, low-passed), cello, soft high strings | Quarters at first, eighths from "Safety researchers…", back to quarters on "Planes on schedule?". **The tick bar** ("Close to the goal. Behind the clock."): the sub pulse stops and the ostinato plays only the off-beats between the ticks. **Swell** across "That's when good people keep going", landing on a C add9 chord on the last tick in the 1.5 s pause (392.6 s). The ostinato thins under "…a brain short of oxygen" and ends on Em7 as the D drone comes in |
+| MUS3 the eight | 810.31–840.55 (30.24 s) | E minor: Em → Cmaj7 → Am(add9) → Em | Rubato around 60 bpm | Solo cello (low, long notes), fragile high piano, an almost inaudible string halo | Motif **broken**: E5 and B5 in the pause after "Nobody heard from Rob Hall again" (it starts 1.5 s after the line, after the call and the soft boom), A5 in the pause before "They had radioed…", F#5 after "None of them came down." The tonic never comes. Cello line G2 → F#2 → E2, then a rising fifth E2–B2 in the gap after the eight names. It settles on E2 after "…bring him home", where the piano answers with B4, not the tonic. Faded out by 840.55, as the Madan K.C. line starts |
+| MUS4 names + credits | 952.77–1034.45 (81.68 s) | G major and E dorian: Cmaj7, G/B, Am7, Em7, Dsus2–D, then G after the last name, ending in **E major** | Rubato around 60 bpm | Slow strings, cello, contrabass, piano | Chords change in the pauses: after "…matter of respect", "…made the climb possible", and after Ngawang Norbu, Chuldum, Tashi Tshering and Ngawang Sya Kya. One soft high piano note follows every other name. **String swell and a partial resolution to G** in the pause after the last name ("Big Pemba", 1014.2 s). Then the **complete motif** in the 8 s after "…deserve to be remembered", piano E4–B4–A4–F#4–E4 over C – D – **E major (add9)** at 1030.2 s, ringing into the end-screen fade |
+
+### How it is made
+- **Notes:** written in Python. Times come from `cue_sheet.csv` (the MUS spans and K07) and from
+  phrase anchors in `timings.py`, so a re-timed narration re-aligns the swells, motif notes and chord
+  changes. Re-run `compose_score.py`.
+- **Humanising:**
+  - per-note timing: SD 8 ms for piano, 15–20 ms for strings, clipped to ±30 ms
+  - velocity ±4, length ±4 %
+  - rolled piano chords
+  - the sustain pedal re-pedals on each harmony change
+  - string swells drawn on CC11
+- **Rendering:**
+  - FluidSynth 2.6.1 (conda-forge, in the node22 env) renders each part dry (its own reverb and chorus off) at 48 kHz float.
+  - MUS2 adds two synthesised layers (sub pulse, air pad).
+- **Per-cue master:**
+  - Each part is levelled, then sent to a synthetic stereo hall (RT60: MUS1 2.6 s, MUS2 2.0 s, MUS3 3.4 s, MUS4 3.0 s; highs decay faster).
+  - HPF at 30 Hz.
+  - **Voice-pocket EQ:** −3 dB at 2.5 kHz and −1.5 dB at 250 Hz.
+  - 2:1 compression (at most 1–3 dB).
+  - The cue carries its own musical fades, ending inside its slot.
+  - Normalised to −23 LUFS-I and at most −3 dBTP (measured −8.5 to −9.3), at the exact slot length to the sample.
+- **Voicing under words:** low strings and bass sit under the voice. Piano and high strings sit at 0.5–1 kHz at low velocity.
+  The busy material (motif notes, droplets, swells) is placed in the pauses.
+
+### SoundFont and licence
+- **MuseScore_General.sf2 v0.2**, from https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/.
+  The licence was checked in `MuseScore_General_License.md` in that folder on 25 Oct 2026: **MIT**.
+  - Authors: S. Christian Collins, adapting FluidR3Mono (Michael Cowgill) and FluidR3 (Frank Wen).
+  - The Grand Piano preset is AKAI "Splendid Grand" samples, **public domain** per `MuseScore_General_Sample_Sources.csv`.
+  - The cello, contrabass, slow strings and pizzicato are FluidR3 samples (MIT).
+- **Storage:** outside git, in `data/raw/soundfonts/` (gitignored, 216 MB, sha256 `ee51d2c4b1525e70f19a45909c4fd7a2e26d91d115fa89dbf5a6bc413d8b9bf3`), next to the licence, readme and sample-sources files.
+- **Credit:** the credit line is in `../sources.md`.
+- **Ownership:** the music rendered with it belongs to the channel. MIT only asks that the notice travels with the SoundFont file itself.
+
+### Re-running
+```bash
+cd episodes/01-everest-1996/sound/music/score
+/data/gpfs/projects/punim0406/anaconda3/envs/node22/bin/python compose_score.py        # ~40 s, all four (or: ... MUS3)
+cd ../..
+sbatch mix.slurm --keep-cues --tag v4_score --music --preview score                    # v4 mix + 2-min preview
+sbatch mix.slurm --tag v3 --preview foley                                              # v3 is unchanged without --music
+```
+`compose_score.py` needs mido and FluidSynth, which are in node22 (see `requirements.txt`). `mix.py` still runs in the chatterbox env.
+
+### Swapping in library tracks
+1. Put the YouTube Audio Library candidates in `music/candidates/`.
+2. In `music/music_slots.json`, point a slot's `file` at a candidate, for example `"music/candidates/Track.mp3"`. Then set:
+   - `gain_db`: library tracks are usually −14 to −16 LUFS, so start at about −14. The score cues are −23 LUFS, so they use −5.
+   - `offset_s`: where to start inside the track.
+   - `fade_in_s` / `fade_out_s`: 2–3 s.
+   - `loop`: only if the track is shorter than the slot.
+3. Re-run `sbatch mix.slurm --keep-cues --tag v4_lib --music --preview score`.
+4. Compare `measure_v4_lib.json` → `music` with the score's figures below.
+
+**Handled by the mix, whatever the source:**
+- the slot position, which re-anchors to the narration
+- ducking: −9 dB, 200 ms attack, 500 ms release
+- the voice guard
+- the no-music zones
+
+### Mix v4 (`mix/measure_v4_score.json` → `music`)
+v4 is v3 plus the music stem. Every other cue and gain is unchanged.
+- Adding the music moves the master gain by 0.03 dB (+2.39 → +2.42 dB).
+- The silence windows are identical to v3.
+
+**Level in the slots.** Each slot is the score cue at −23 LUFS, with a gain of −5 (MUS1, MUS2) or −4.5 (MUS3, MUS4).
+- **Ducking:** −9 dB on its own sidechain. The 200 ms attack and 500 ms release are faster than the beds', so the music rises in the gaps.
+- **Guard:** keeps the music 18 dB under the voice, measured against the voice level peak-held over ±0.5 s. It cut 2–7 dB on 19 occasions.
+
+| Check | Result |
+| --- | --- |
+| Mix | **−14.04 LUFS**, **−1.26 dBTP**. Limiter at most 3.5 dB of gain reduction, 0 clipped samples |
+| Music stem | −32.5 LUFS integrated, −11.2 dBTP. Short-term at most −22.4 LUFS-S, at the final E major chord with no voice |
+| Music vs voice while a word sounds | Over 1,929 windows of 400 ms where the voice is within 6 dB of its median: **median −21.0 dB**, p95 −16.2, max −12.6. 279 windows (14 %) come closer than 18 dB, mostly the quieter words |
+| Music vs voice, all speech windows | Median −20.8 dB, p95 −13.3. The maximum (+3.3) is a word tail where the voice itself drops to about −38 LUFS-M |
+| Rise in the gaps | Music momentary median −34.7 LUFS-M during words and −29.1 in the gaps: **+5.7 dB** |
+| Beds + music under speech (rule ≤ −20 LUFS-S) | **Pass: −21.58** (the same as v3; the loudest window is still the accelerating tick, which has no music). Music alone under speech: at most −29.2 LUFS-S |
+| Spectrum vs dialog during words (music minus dialog, per octave) | 63 Hz −10.5 · 125 Hz −21.1 · 250 Hz −22.2 · 500 Hz −22.6 · 1 kHz −21.0 · 2 kHz −20.9 · 4 kHz −19.1 · 8 kHz −30.1 dB. The music is only near the voice below its fundamental, at 63 Hz (bass and sub) |
+| No-music zones | **Digital silence** in the music stem through the Jan Arnold call, the "So he waited" stop and the Weathers near-silence |
+
+**Tighten if needed:** if a listen says the music is still too close on the quieter words, set
+`guard_db` to 20 or `duck_db` to −10 in `music_slots.json` and re-run the mix. Re-composing is not needed.
+
