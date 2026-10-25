@@ -11,7 +11,8 @@
       "y": 1142,
       "dx": 60,
       "dy": 90,
-      "tag": "Hall's team left 11:35 pm, 9 May"
+      "tag": "Hall's team left 11:35 pm, 9 May",
+      "altitude": 7906
     },
     {
       "name": "Balcony",
@@ -32,7 +33,7 @@
       "x": 2438,
       "y": 1015,
       "dx": -20,
-      "dy": -170
+      "dy": -140
     },
     {
       "name": "Summit",
@@ -40,7 +41,8 @@
       "y": 1008,
       "dx": -120,
       "dy": -40,
-      "tag": "Hall: 2:10 pm"
+      "tag": "Hall: 2:10 pm",
+      "altitude": 8848
     }
   ],
   "annotations": [],
@@ -56,6 +58,16 @@
   },
   "drawStart": 3,
   "drawEnd": 10,
+  "camp": {
+    "at": "South Col",
+    "label": "Camp IV"
+  },
+  "altitudeScale": {
+    "side": "left",
+    "heading": "Altitude",
+    "caption": "942 m of climbing",
+    "sourceNote": "Heights as printed on Patterson's map"
+  },
   "durationSeconds": 14,
   "credit": "Map: Tom Patterson, shadedrelief.com (CC0, labels removed) · Route approximate"
 }

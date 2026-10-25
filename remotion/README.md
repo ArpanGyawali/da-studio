@@ -61,7 +61,7 @@ graphics). `/tmp` is node-local: render to GPFS.
 | `TurnaroundTimeline/` | `TurnaroundTimeline` | Hour axis, turnaround line, markers in time order. Two layouts: `axis` (labels stacked above/below one axis) and `rows` (one row per climber, grouped). | grows with markers (+`holdSeconds`) |
 | `StoryClock/` | `StoryClockHUD`, `ClockCard` | Corner clock on alpha that ticks between two story times (handles midnight, an `endText` like "AFTER 3 PM", and an optional "past the turnaround" line); full-frame clock card for cold opens. | `durationSeconds` / 7 s |
 | `ChapterCard/` | `ChapterCard` | `chapter`, `lens` and `title` variants; words rise in, amber rule draws. | `durationSeconds` |
-| `RouteMap/` | `RouteMap` | Ken Burns move over a licensed image; route line draws through waypoints placed in image pixels; labels and time tags land as the line reaches them; `callout` and `range` annotations for hedged facts. Optional `arrowHead` (amber arrow on the moving end) and `labels` (up to four free labels in screen pixels, e.g. "to Kathmandu" at the map edge). Always prints a credit and "Route approximate". | `durationSeconds` |
+| `RouteMap/` | `RouteMap` | Ken Burns move over a licensed image; route line draws through waypoints placed in image pixels; labels and time tags land as the line reaches them; `callout` and `range` annotations for hedged facts. Optional `arrowHead` (amber arrow on the moving end) and `labels` (up to four free labels in screen pixels, e.g. "to Kathmandu" at the map edge). Optional `camp` (tent icon and label at one waypoint, e.g. Camp IV on the South Col) and `altitudeScale` (see below). Always prints a credit and "Route approximate". | `durationSeconds` |
 | `RadioCall/` | `RadioCall` | Radio transmission: stamp, hedge note, words typed like a transcript, animated waveform, flicker and scanlines. `tone: "warm"` drops the static for a private call. | `durationSeconds` |
 | `TwoAccounts/` | `TwoAccounts` | Two accounts side by side with the amber line between; each side marked verbatim (quoted, italic) or paraphrase. | `durationSeconds` |
 | `Stats/` | `CounterCard`, `CompareBars`, `DayDial`, `DotGrid`, `StopwatchCard` | Counting number with optional illustration (summit marks, headlamps, wind); bars drawn to scale with open-ended bars for lower bounds; 24-hour dial with hour bands; N-dot grid with K lit; stopwatch ring that fills to a sourced duration (`fill` < 1 for "nearly"), tick marks only, never a time of day. | `durationSeconds` |
@@ -102,6 +102,27 @@ bound instead of a point, so "after 3 pm" is never plotted as an exact minute. `
 draws a dotted marker and a "~". `neutral` uses a non-red colour for people not bound by
 this turnaround (another team). `group` sets the row heading in the `rows` layout; `side`
 puts a label under the axis in the `axis` layout.
+
+### `RouteMap` extras: `camp` and `altitudeScale`
+
+Both are optional; props files without them render as before.
+
+- `camp: { at, label, dx?, dy? }` draws a small tent (ice outline, amber door) at the waypoint
+  named `at`, with `label` beside it. It fades in with that waypoint. Default offset 50, 14 px
+  (right of the point, clear of a route climbing up-left and a label placed below-right).
+- Waypoints take an optional `altitude` (metres, **sourced**; printed on the scale).
+- `altitudeScale: { side?, heading?, caption?, sourceNote?, marks? }` draws a thin vertical
+  scale inside the TV-safe area (`side` `right` by default, `left` sits under the title
+  block). Its range is the lowest to the highest waypoint with an `altitude`. Waypoints without
+  one get a name-only tick, placed by their vertical position on the map between those two
+  (on the Patterson relief this matches the real heights within about 2%); no number is ever
+  printed for them. Ticks land as the line reaches each waypoint, and an amber marker climbs
+  the scale in step with the line (static maps show it at the last waypoint). Close labels are
+  spread apart with short leaders. `caption` goes under the scale ("942 m of climbing"),
+  `sourceNote` is appended to the credit line, and `marks` (up to two: `{ metres, label,
+  color, appearAt }`) add a labelled tick whose position is **not** printed (e.g. "1995:
+  turned back", 330 ft below the summit). The credit line now wraps, between " · " segments
+  only, instead of running past the right margin.
 
 ## Assets (`public/`)
 

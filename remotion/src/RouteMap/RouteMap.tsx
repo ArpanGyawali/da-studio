@@ -33,6 +33,47 @@ const waypoint = z.object({
   dy: z.number(),
   // Optional sourced time tag under the name, e.g. "Hall: 2:10 pm".
   tag: z.string().optional(),
+  // Optional SOURCED height in metres. Printed on the altitude scale; waypoints
+  // without one get a name-only tick (see altitudeScale below).
+  altitude: z.number().optional(),
+});
+
+// A small tent icon with a label at one waypoint, e.g. Camp IV on the South Col.
+const camp = z.object({
+  // Waypoint name the tent sits at.
+  at: z.string(),
+  label: z.string(),
+  // Tent centre offset from the point, in screen pixels (default 50, 14: right of the point,
+  // clear of the route climbing up-left and of a label placed below-right).
+  dx: z.number().optional(),
+  dy: z.number().optional(),
+});
+
+// Thin vertical altitude scale at one side edge. Its range runs from the
+// lowest to the highest waypoint that has an `altitude`. Waypoints without an
+// altitude are placed on it by their vertical position on the map between
+// those two (on the Patterson relief this matches the real heights within
+// about 2%); they get a name only, never a number. A marker climbs the scale in
+// step with the route line.
+const altitudeMark = z.object({
+  // Position on the scale in metres. NOT printed: only the label is.
+  metres: z.number(),
+  label: z.string(),
+  color: z.enum(["amber", "red", "ice"]),
+  appearAt: z.number().min(0),
+});
+
+const altitudeScale = z.object({
+  // Frame edge for the scale (default "right"). Pick the side the camera
+  // move keeps clear of labels.
+  side: z.enum(["left", "right"]).optional(),
+  heading: z.string().optional(),
+  // Under the scale, e.g. "942 m of climbing".
+  caption: z.string().optional(),
+  // Appended to the credit line, e.g. "Heights as printed on Patterson's map".
+  sourceNote: z.string().optional(),
+  // Extra marks (e.g. where someone turned back), up to two.
+  marks: z.array(altitudeMark).max(2).optional(),
 });
 
 const annotation = z.object({
@@ -85,6 +126,9 @@ export const routeMapSchema = z.object({
   // the line, and free screen-space labels.
   arrowHead: z.boolean().optional(),
   labels: z.array(freeLabel).max(4).optional(),
+  // Optional tent icon at one waypoint, and the altitude scale (both off when absent).
+  camp: camp.optional(),
+  altitudeScale: altitudeScale.optional(),
 });
 
 export type RouteMapProps = z.infer<typeof routeMapSchema>;
@@ -127,6 +171,9 @@ export const RouteMap: React.FC<RouteMapProps> = (p) => {
   // Moving head of the line, and the direction it is travelling.
   let head = pts[0];
   let headAngle = 0;
+  // Segment the head is on and how far along it (for the altitude marker).
+  let headSeg = pts.length - 1;
+  let headF = 1;
   for (let i = 1; i < pts.length; i++) {
     headAngle = Math.atan2(pts[i].y - pts[i - 1].y, pts[i].x - pts[i - 1].x);
     if (drawn <= cum[i] + 1e-6) {
@@ -135,10 +182,18 @@ export const RouteMap: React.FC<RouteMapProps> = (p) => {
         x: pts[i - 1].x + (pts[i].x - pts[i - 1].x) * f,
         y: pts[i - 1].y + (pts[i].y - pts[i - 1].y) * f,
       };
+      headSeg = i;
+      headF = Math.min(Math.max(f, 0), 1);
       break;
     }
     head = pts[i];
   }
+  // Same fade-in for a waypoint's label, tick and tent: as the line reaches it.
+  const reached = (i: number) =>
+    drawn >= 1 ? 1 : interpolate(drawn, [cum[i], cum[i] + 0.05], [0, 1], clamp);
+  const campIdx = p.camp
+    ? p.waypoints.findIndex((w) => w.name === p.camp?.at)
+    : -1;
   const enter = interpolate(frame, [0, 0.8 * fps], [0, 1], clamp);
   const exit = interpolate(
     frame,
@@ -261,10 +316,7 @@ export const RouteMap: React.FC<RouteMapProps> = (p) => {
       {pts.map((q, i) => {
         const w = p.waypoints[i];
         // Each label lands as the line reaches its point (the last one when drawing ends).
-        const o =
-          drawn >= 1
-            ? 1
-            : interpolate(drawn, [cum[i], cum[i] + 0.05], [0, 1], clamp);
+        const o = reached(i);
         const leftSide = w.dx < 0;
         return (
           <div
@@ -294,6 +346,9 @@ export const RouteMap: React.FC<RouteMapProps> = (p) => {
           </div>
         );
       })}
+      {p.camp && campIdx >= 0 ? (
+        <CampMarker c={p.camp} q={pts[campIdx]} opacity={reached(campIdx)} />
+      ) : null}
       {p.annotations.map((a) => (
         <Annotation key={a.text} a={a} toScreen={toScreen} />
       ))}
@@ -327,15 +382,37 @@ export const RouteMap: React.FC<RouteMapProps> = (p) => {
           position: "absolute",
           left: SAFE.x + 80,
           bottom: SAFE.y,
+          // Wraps (growing upward) rather than running past the right margin.
+          maxWidth: width - (SAFE.x + 80) - (SAFE.x + 20),
           fontSize: 24,
+          lineHeight: 1.35,
           color: COLORS.iceDim,
           opacity: enter,
           textShadow: "0 2px 8px rgba(0,0,0,0.9)",
         }}
       >
-        {p.credit}
+        {/* If the line wraps, it breaks only between " · " segments. */}
+        {[
+          ...p.credit.split(" · "),
+          ...(p.altitudeScale?.sourceNote ? [p.altitudeScale.sourceNote] : []),
+        ].map((part, i) => (
+          <React.Fragment key={part}>
+            {i > 0 ? " · " : null}
+            <span style={{ whiteSpace: "nowrap" }}>{part}</span>
+          </React.Fragment>
+        ))}
       </div>
       <Vignette strength={0.7} />
+      {p.altitudeScale ? (
+        <AltitudeScale
+          s={p.altitudeScale}
+          waypoints={p.waypoints}
+          headSeg={headSeg}
+          headF={headF}
+          reached={reached}
+          enter={enter}
+        />
+      ) : null}
       <Grain opacity={0.07} />
       <AbsoluteFill
         style={{
@@ -456,5 +533,319 @@ const FreeLabel: React.FC<{ l: z.infer<typeof freeLabel> }> = ({ l }) => {
     >
       {l.text}
     </div>
+  );
+};
+
+// Tent icon (ice outline, amber door) with a small label to its right.
+const CampMarker: React.FC<{
+  c: z.infer<typeof camp>;
+  q: { x: number; y: number };
+  opacity: number;
+}> = ({ c, q, opacity }) => {
+  const tx = q.x + (c.dx ?? 50);
+  const ty = q.y + (c.dy ?? 14);
+  return (
+    <>
+      <svg
+        width={1920}
+        height={1080}
+        style={{ position: "absolute", left: 0, top: 0, opacity }}
+      >
+        <g transform={`translate(${tx} ${ty})`}>
+          <line
+            x1={-30}
+            y1={16}
+            x2={30}
+            y2={16}
+            stroke={COLORS.iceDim}
+            strokeWidth={3}
+            strokeLinecap="round"
+          />
+          <path
+            d="M -24 16 L 0 -18 L 24 16 Z"
+            fill={COLORS.night}
+            fillOpacity={0.85}
+            stroke={COLORS.ice}
+            strokeWidth={3.5}
+            strokeLinejoin="round"
+          />
+          <path d="M -7 16 L 0 3 L 7 16 Z" fill={COLORS.amber} />
+          <line
+            x1={0}
+            y1={-18}
+            x2={0}
+            y2={-25}
+            stroke={COLORS.ice}
+            strokeWidth={3}
+            strokeLinecap="round"
+          />
+        </g>
+      </svg>
+      <div
+        style={{
+          position: "absolute",
+          left: tx + 36,
+          top: ty - 18,
+          fontSize: 30,
+          fontWeight: 600,
+          lineHeight: 1.2,
+          color: COLORS.ice,
+          opacity,
+          whiteSpace: "nowrap",
+          textShadow: "0 2px 10px rgba(0,0,0,0.95)",
+        }}
+      >
+        {c.label}
+      </div>
+    </>
+  );
+};
+
+const formatMetres = (m: number) =>
+  `${Math.round(m)
+    .toString()
+    .replace(/\B(?=(\d{3})+(?!\d))/g, ",")} m`;
+
+// Scale geometry (screen pixels). Text stays >= 100 px from the side edge;
+// the heading and caption stay well inside the 100 px top/bottom margin. The
+// left variant sits lower, under the title block.
+const SCALE_GEO = {
+  right: { axisX: 1806, top: 180, bottom: 600 },
+  left: { axisX: 114, top: 330, bottom: 790 },
+};
+const LABEL_GAP = 30;
+const MIN_LABEL_SPACING = 38;
+
+const AltitudeScale: React.FC<{
+  s: z.infer<typeof altitudeScale>;
+  waypoints: z.infer<typeof waypoint>[];
+  headSeg: number;
+  headF: number;
+  reached: (i: number) => number;
+  enter: number;
+}> = ({ s, waypoints, headSeg, headF, reached, enter }) => {
+  const frame = useCurrentFrame();
+  const { fps, width } = useVideoConfig();
+  const known = waypoints.filter((w) => w.altitude !== undefined);
+  if (known.length < 2) return null;
+  const lo = known.reduce((a, b) => (b.altitude! < a.altitude! ? b : a));
+  const hi = known.reduce((a, b) => (b.altitude! > a.altitude! ? b : a));
+  const span = hi.altitude! - lo.altitude! || 1;
+  const side = s.side ?? "right";
+  const { axisX, top, bottom } = SCALE_GEO[side];
+  // Labels sit on the inner side of the axis: dir = -1 means to its left.
+  const dir = side === "right" ? -1 : 1;
+  // Text anchored to an x position, growing inward (away from the edge).
+  const anchorInner = (x: number): React.CSSProperties =>
+    side === "right" ? { right: width - x } : { left: x };
+  // Text flush with the outer end of the axis (heading, caption).
+  const anchorOuter: React.CSSProperties =
+    side === "right" ? { right: width - axisX - 14 } : { left: axisX - 14 };
+  // Fraction up the scale: by altitude when sourced, else by map position.
+  const frac = waypoints.map((w) =>
+    w.altitude !== undefined
+      ? (w.altitude - lo.altitude!) / span
+      : Math.min(Math.max((lo.y - w.y) / (lo.y - hi.y || 1), 0), 1),
+  );
+  const yOf = (f: number) => bottom - f * (bottom - top);
+  const markerF =
+    frac[headSeg - 1] + (frac[headSeg] - frac[headSeg - 1]) * headF;
+  const markerY = yOf(markerF);
+
+  type Item = {
+    key: string;
+    tickY: number;
+    name: string;
+    num?: string;
+    color: string;
+    opacity: number;
+    mark?: boolean;
+  };
+  const items: Item[] = [
+    ...waypoints.map((w, i) => ({
+      key: `wp-${i}`,
+      tickY: yOf(frac[i]),
+      name: w.name,
+      num: w.altitude !== undefined ? formatMetres(w.altitude) : undefined,
+      color: COLORS.ice,
+      opacity: reached(i),
+    })),
+    ...(s.marks ?? []).map((m, i) => ({
+      key: `mark-${i}`,
+      tickY: yOf((m.metres - lo.altitude!) / span),
+      name: m.label,
+      color: ANNOT_COLOR[m.color],
+      opacity: interpolate(
+        frame,
+        [m.appearAt * fps, (m.appearAt + 0.8) * fps],
+        [0, 1],
+        { ...clamp, easing: easeOut },
+      ),
+      mark: true,
+    })),
+  ].filter((it) => it.name !== "");
+  // Spread labels so close ticks (South Summit, Hillary Step, Summit) never
+  // overlap; positions use every label, so nothing jumps as they appear.
+  const sorted = [...items].sort((a, b) => a.tickY - b.tickY);
+  const labelY = new Map<string, number>();
+  let prev = -Infinity;
+  for (const it of sorted) {
+    const y = Math.max(it.tickY, prev + MIN_LABEL_SPACING);
+    labelY.set(it.key, y);
+    prev = y;
+  }
+  // If spreading pushed the lowest label past the bottom, shift the stack up.
+  const overflow = prev - bottom;
+  if (overflow > 0) {
+    for (const [k, v] of labelY) labelY.set(k, v - overflow);
+  }
+
+  return (
+    <>
+      <svg
+        width={1920}
+        height={1080}
+        style={{ position: "absolute", left: 0, top: 0, opacity: enter }}
+      >
+        <line
+          x1={axisX}
+          y1={top}
+          x2={axisX}
+          y2={bottom}
+          stroke={COLORS.slate}
+          strokeWidth={3}
+          opacity={0.8}
+        />
+        {[top, bottom].map((y) => (
+          <line
+            key={y}
+            x1={axisX - 7}
+            y1={y}
+            x2={axisX + 7}
+            y2={y}
+            stroke={COLORS.slate}
+            strokeWidth={3}
+          />
+        ))}
+        <line
+          x1={axisX}
+          y1={bottom}
+          x2={axisX}
+          y2={markerY}
+          stroke={COLORS.amber}
+          strokeWidth={5}
+          strokeLinecap="round"
+        />
+        {items.map((it) => {
+          const ly = labelY.get(it.key)!;
+          const inner = axisX + dir * (it.mark ? 18 : 12);
+          return (
+            <g key={it.key} opacity={it.opacity}>
+              <line
+                x1={inner}
+                y1={it.tickY}
+                x2={axisX - dir * (it.mark ? 18 : 0)}
+                y2={it.tickY}
+                stroke={it.color}
+                strokeWidth={it.mark ? 4 : 3}
+              />
+              <line
+                x1={inner}
+                y1={it.tickY}
+                x2={axisX + dir * (LABEL_GAP - 6)}
+                y2={ly}
+                stroke={it.color}
+                strokeWidth={2}
+                opacity={0.7}
+              />
+            </g>
+          );
+        })}
+        <circle
+          cx={axisX}
+          cy={markerY}
+          r={11}
+          fill={COLORS.amber}
+          stroke={COLORS.night}
+          strokeWidth={3}
+        />
+      </svg>
+      {s.heading ? (
+        <div
+          style={{
+            position: "absolute",
+            ...anchorOuter,
+            top: top - 62,
+            fontSize: 22,
+            fontWeight: 600,
+            letterSpacing: 5,
+            textTransform: "uppercase",
+            color: COLORS.slate,
+            opacity: enter,
+            textShadow: "0 2px 8px rgba(0,0,0,0.9)",
+            whiteSpace: "nowrap",
+          }}
+        >
+          {s.heading}
+        </div>
+      ) : null}
+      {items.map((it) => (
+        <div
+          key={`${it.key}-label`}
+          style={{
+            position: "absolute",
+            ...anchorInner(axisX + dir * LABEL_GAP),
+            top: labelY.get(it.key)! - 18,
+            height: 36,
+            display: "flex",
+            flexDirection: side === "right" ? "row" : "row-reverse",
+            alignItems: "center",
+            gap: 12,
+            whiteSpace: "nowrap",
+            opacity: it.opacity * enter,
+            textShadow: "0 2px 10px rgba(0,0,0,0.95)",
+          }}
+        >
+          <span
+            style={{
+              fontSize: 28,
+              fontWeight: it.mark ? 600 : 400,
+              color: it.mark ? it.color : COLORS.iceDim,
+            }}
+          >
+            {it.name}
+          </span>
+          {it.num ? (
+            <span
+              style={{
+                fontSize: 30,
+                fontWeight: 800,
+                color: COLORS.ice,
+                fontVariantNumeric: "tabular-nums",
+              }}
+            >
+              {it.num}
+            </span>
+          ) : null}
+        </div>
+      ))}
+      {s.caption ? (
+        <div
+          style={{
+            position: "absolute",
+            ...anchorOuter,
+            top: bottom + 34,
+            fontSize: 28,
+            fontWeight: 600,
+            color: COLORS.amber,
+            opacity: enter,
+            textShadow: "0 2px 10px rgba(0,0,0,0.95)",
+            whiteSpace: "nowrap",
+          }}
+        >
+          {s.caption}
+        </div>
+      ) : null}
+    </>
   );
 };

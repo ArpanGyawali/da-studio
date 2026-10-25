@@ -10,7 +10,8 @@
       "x": 2740,
       "y": 1142,
       "dx": 60,
-      "dy": 90
+      "dy": 90,
+      "altitude": 7906
     },
     {
       "name": "Balcony",
@@ -40,7 +41,8 @@
       "x": 2402,
       "y": 1008,
       "dx": -120,
-      "dy": -60
+      "dy": -60,
+      "altitude": 8848
     }
   ],
   "annotations": [
@@ -73,6 +75,15 @@
   },
   "drawStart": 0,
   "drawEnd": 0,
+  "camp": {
+    "at": "South Col",
+    "label": "Camp IV"
+  },
+  "altitudeScale": {
+    "heading": "Altitude",
+    "caption": "942 m of climbing",
+    "sourceNote": "Heights as printed on Patterson's map"
+  },
   "durationSeconds": 12,
   "credit": "Map: Tom Patterson, shadedrelief.com (CC0, labels removed) · Route approximate · Sources: Krakauer 1996; FRONTLINE; Himalayan Database"
 }

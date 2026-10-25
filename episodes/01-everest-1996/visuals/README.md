@@ -25,12 +25,12 @@ Every data card carries a source line inside the TV-safe area.
 | 8 | "39 climbers to the summit, 1990–95" | `Ep01-Stat-39Summits` | 7 s | Counter + 39 summit marks |
 | 9 | "$65,000 per client" | `Ep01-Stat-65000` | 6 s | Counter |
 | 10 | Hall's rule quote | `Ep01-Quote-Hall` | 13.1 s | Two pages, typewriter; "get back down alive" in amber |
-| 11 | Map, "330 ft short, 1995" | `Ep01-RouteMap-Hansen1995` | 10 s | CC0 relief map instead of the SRTM 3D terrain (see below) |
+| 11 | Map, "330 ft short, 1995" | `Ep01-RouteMap-Hansen1995` | 10 s | CC0 relief map instead of the SRTM 3D terrain (see below). Camp IV tent; altitude scale (right) with an amber "1995: turned back" tick 330 ft (100.6 m) below the summit, no height printed for it |
 | 12 | Hansen quote | `Ep01-Quote-Hansen` | 12.1 s | Two pages, kinetic words |
 | 14 | Pay bars | `Ep01-Stat-PayGap` | 9 s | $65,000 vs about $2,000, to scale; notes the two were different teams |
 | 15 | Lopsang card | `Ep01-Profile-Lopsang` | 8 s | Sirdar, Fischer's team; 23 (his own account); no bottled oxygen |
 | 18 | Flow clip, night headlamps | `Ep01-HUD-Departure` (overlay) | 8 s | Clock runs 11:35 pm, 9 May → midnight, date flips to 10 May |
-| 19 | Route animation | `Ep01-RouteMap-Ascent` | 14 s | Ken Burns push-in, route draws Col → Balcony → South Summit → Hillary Step → Summit; tags "Hall's team left 11:35 pm, 9 May" and "Hall: 2:10 pm" |
+| 19 | Route animation | `Ep01-RouteMap-Ascent` | 14 s | Ken Burns push-in, route draws Col → Balcony → South Summit → Hillary Step → Summit; tags "Hall's team left 11:35 pm, 9 May" and "Hall: 2:10 pm". Camp IV tent at the South Col; altitude scale on the left (7,906 m → 8,848 m, "942 m of climbing"), marker climbs with the line |
 | 20 | "33 climbers set out" | `Ep01-Stat-33Climbers` | 7 s | Counter + 33 headlamps on a ridge line |
 | 21 | Rope-fixing plan | `Ep01-Diagram-RopePlan` | 12 s | Stylised side profile; Ang Dorje (Hall's team) and Lopsang (Fischer's team) as anonymous icons ahead, fixed line draws on the two steep sections, headlamps behind. At 6.5 s the line goes red and dashed, both figures fade equally (no blame), headlamps bunch under the first step: "The ropes weren't ready." No times |
 | 22 | Ang Dorje vs Lopsang | `Ep01-TwoAccounts-Ropes` | 14 s | Lopsang's side is a paraphrase (marked) |
@@ -53,14 +53,14 @@ Every data card carries a source line inside the TV-safe area.
 | 45 | South Col top-down | `Ep01-Map-SouthColNight` | 15 s | Schematic: tents, the Kangshung edge as a red drop line, the dotted wander of Beidleman's group ending in a huddle of 11 at the edge; storm (haze, wind, snow) from 1.6 s; sky clears at 10 s with "When the sky cleared around midnight, some of them staggered in." Boxed "Positions approximate — schematic"; no distances |
 | 46 | Lopsang on Fischer | `Ep01-Quote-LopsangFischer` | 25.4 s | Three pages, one per narration line |
 | 47 | Gau | `Ep01-Quote-Gau` | 5.6 s | "Scott, move, move!" |
-| 48 | 12+ hours vs 30 minutes | `Ep01-Stat-12Hours` | 9 s | 12+ bar fades out (lower bound) ; or `Ep01-RouteMap-Night` (12 s) |
+| 48 | 12+ hours vs 30 minutes | `Ep01-Stat-12Hours` | 9 s | 12+ bar fades out (lower bound) ; or `Ep01-RouteMap-Night` (12 s; Camp IV tent, altitude scale on the right) |
 | 49 | "Doug's not here" | `Ep01-Radio-DougNotHere` | 8 s | Pair with `Ep01-HUD-Night` (10 s: 2:46 → 4:43 am, 11 May) |
 | 53 | Hypothermia stages | `Ep01-Lens-Hypothermia` (5 s) then `Ep01-Hypothermia-Stages` (12 s) | | III and IV highlighted with the review's wording |
 | 54 | Heartbeat | `Ep01-Hypothermia-Heart` | 12 s | Beats space out; "~50% lower pulse rate at 28 °C body temperature" |
 | 55 | 183 cases | `Ep01-Stat-183Cases` | 9 s | 95 of 183 lit, scattered; 51.9% |
 | 56 | "warm and dead" | `Ep01-Quote-WarmAndDead` | 6.9 s | |
 | 57 | Weathers stood up | `Ep01-Statement-WeathersStood` | 8.6 s | |
-| 58 | Rescue stops 100–200 m short | `Ep01-RouteMap-Rescue` | 11 s | Then `Ep01-Radio-Thermos` (9 s) |
+| 58 | Rescue stops 100–200 m short | `Ep01-RouteMap-Rescue` | 11 s | Then `Ep01-Radio-Thermos` (9 s). Camp IV tent; no altitude scale (the 100–200 m range annotation carries the frame) |
 | 59 | Hall–Arnold call | `Ep01-Radio-JanArnold` | 14 s | Warm, no static, no waveform noise; `Ep01-HUD-LastCall` (8 s, 6:20 pm) if needed |
 | 61 | Eight names | `Ep01-Names-EightDied` | 32 s | 3.5 s per name, white on black |
 | 63 | Helicopter | `Ep01-Map-HelicopterRoute` then `Ep01-Quote-MadanKC` (10.3 s) | 12 s | CC0 relief map: "Above the Khumbu Icefall / about 6,000 m (reports vary)" → Base Camp → off the map, "to Kathmandu"; pilot "Lt. Col. Madan K.C., Royal Nepalese Army"; "13 May 1996". The route runs outward (Gau, S7: from the pickup to Base Camp, then on to Kathmandu); where the helicopter took off from is not in the sources, so no inbound "from Kathmandu" leg is drawn. Positions by the original map's labels (Icefall ~0.52/0.66, Base Camp ~0.50/0.79 of the image), "Route approximate" |
@@ -179,6 +179,7 @@ Chapter cards go at 0:49, 3:06, 5:35, 8:06, 11:09 and 13:52 (lens cards at 6:35 
 | 13 May; Lt. Col. Madan K.C., Royal Nepalese Army; above the Icefall | S1, S7, S23, S99 |
 | about 6,000 m (reports vary); Base Camp, then Kathmandu | S7 (Gau); S23 |
 | Map | Tom Patterson, shadedrelief.com, CC0 (printed labels removed with `remotion/scripts/clean-map.py`) |
+| 7,906 m (South Col), 8,848 m (summit), "942 m of climbing" (8,848 − 7,906) on the route-map altitude scale | Heights as printed on Patterson's map ("South Col 7906", "8848"), credited on screen. Balcony, South Summit and Hillary Step have no sourced heights: ticks with names only, placed by map position |
 | Thumbnail photo | Goutam1962, CC BY-SA 4.0 (`Mount_Everest_a_close_view_with_south_summit_and_yellow_band.jpg`) |
 
 ## Re-render

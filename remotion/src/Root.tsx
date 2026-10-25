@@ -649,10 +649,11 @@ export const RemotionRoot: React.FC = () => {
                 dx: 60,
                 dy: 90,
                 tag: "Hall's team left 11:35 pm, 9 May",
+                altitude: 7906,
               },
               { name: "Balcony", x: 2555, y: 1072, dx: 130, dy: 20 },
               { name: "South Summit", x: 2478, y: 1022, dx: 110, dy: -130 },
-              { name: "Hillary Step", x: 2438, y: 1015, dx: -20, dy: -170 },
+              { name: "Hillary Step", x: 2438, y: 1015, dx: -20, dy: -140 },
               {
                 name: "Summit",
                 x: 2402,
@@ -660,6 +661,7 @@ export const RemotionRoot: React.FC = () => {
                 dx: -120,
                 dy: -40,
                 tag: "Hall: 2:10 pm",
+                altitude: 8848,
               },
             ],
             annotations: [],
@@ -667,6 +669,16 @@ export const RemotionRoot: React.FC = () => {
             cameraTo: { x: 2575, y: 1075, zoom: 1.5 },
             drawStart: 3,
             drawEnd: 10,
+            // Camp IV tent on the South Col.
+            camp: { at: "South Col", label: "Camp IV" },
+            // Heights as printed on Patterson's map (8848 at the summit, "South
+            // Col 7906"); Balcony, South Summit and Hillary Step get names only.
+            altitudeScale: {
+              side: "left",
+              heading: "Altitude",
+              caption: "942 m of climbing",
+              sourceNote: "Heights as printed on Patterson's map",
+            },
             durationSeconds: 14,
             credit:
               "Map: Tom Patterson, shadedrelief.com (CC0, labels removed) · Route approximate",
@@ -688,10 +700,24 @@ export const RemotionRoot: React.FC = () => {
             kicker: "Doug Hansen, 1995",
             title: "So close to the top",
             waypoints: [
-              { name: "South Col", x: 2740, y: 1142, dx: 60, dy: 90 },
+              {
+                name: "South Col",
+                x: 2740,
+                y: 1142,
+                dx: 60,
+                dy: 90,
+                altitude: 7906,
+              },
               { name: "Balcony", x: 2555, y: 1072, dx: 130, dy: 20 },
               { name: "South Summit", x: 2478, y: 1022, dx: 130, dy: -130 },
-              { name: "Summit", x: 2402, y: 1008, dx: -120, dy: -60 },
+              {
+                name: "Summit",
+                x: 2402,
+                y: 1008,
+                dx: -120,
+                dy: -60,
+                altitude: 8848,
+              },
             ],
             annotations: [
               {
@@ -708,6 +734,25 @@ export const RemotionRoot: React.FC = () => {
             cameraTo: { x: 2540, y: 1070, zoom: 1.5 },
             drawStart: 0.8,
             drawEnd: 3,
+            // Camp IV tent on the South Col.
+            camp: { at: "South Col", label: "Camp IV" },
+            // Heights as printed on Patterson's map (8848 at the summit, "South
+            // Col 7906"); Balcony, South Summit and Hillary Step get names only.
+            altitudeScale: {
+              heading: "Altitude",
+              caption: "942 m of climbing",
+              sourceNote: "Heights as printed on Patterson's map",
+              // 330 vertical feet (100.6 m) below the 8,848 m summit (S1).
+              // Position only: no height is printed for it.
+              marks: [
+                {
+                  metres: 8848 - 100.6,
+                  label: "1995: turned back",
+                  color: "amber",
+                  appearAt: 3.5,
+                },
+              ],
+            },
             durationSeconds: 10,
             credit:
               "Map: Tom Patterson, shadedrelief.com (CC0, labels removed) · Route approximate · Source: Krakauer, Outside, Sept 1996",
@@ -729,7 +774,14 @@ export const RemotionRoot: React.FC = () => {
             kicker: "10–11 May",
             title: "The longest half hour",
             waypoints: [
-              { name: "South Col", x: 2740, y: 1142, dx: 60, dy: 90 },
+              {
+                name: "South Col",
+                x: 2740,
+                y: 1142,
+                dx: 60,
+                dy: 90,
+                altitude: 7906,
+              },
               { name: "Balcony", x: 2555, y: 1072, dx: 130, dy: 40 },
               {
                 name: "South Summit",
@@ -747,7 +799,14 @@ export const RemotionRoot: React.FC = () => {
                 dy: -215,
                 tag: "4:15 or 4:31 pm: Hall calls for oxygen",
               },
-              { name: "Summit", x: 2402, y: 1008, dx: -120, dy: -60 },
+              {
+                name: "Summit",
+                x: 2402,
+                y: 1008,
+                dx: -120,
+                dy: -60,
+                altitude: 8848,
+              },
             ],
             annotations: [
               {
@@ -765,6 +824,15 @@ export const RemotionRoot: React.FC = () => {
             cameraTo: { x: 2520, y: 1060, zoom: 1.6 },
             drawStart: 0,
             drawEnd: 0,
+            // Camp IV tent on the South Col.
+            camp: { at: "South Col", label: "Camp IV" },
+            // Heights as printed on Patterson's map (8848 at the summit, "South
+            // Col 7906"); Balcony, South Summit and Hillary Step get names only.
+            altitudeScale: {
+              heading: "Altitude",
+              caption: "942 m of climbing",
+              sourceNote: "Heights as printed on Patterson's map",
+            },
             durationSeconds: 12,
             credit:
               "Map: Tom Patterson, shadedrelief.com (CC0, labels removed) · Route approximate · Sources: Krakauer 1996; FRONTLINE; Himalayan Database",
@@ -786,7 +854,14 @@ export const RemotionRoot: React.FC = () => {
             kicker: "11 May",
             title: "So near, out of reach",
             waypoints: [
-              { name: "South Col", x: 2740, y: 1142, dx: 60, dy: 90 },
+              {
+                name: "South Col",
+                x: 2740,
+                y: 1142,
+                dx: 60,
+                dy: 90,
+                altitude: 7906,
+              },
               { name: "Balcony", x: 2555, y: 1072, dx: 130, dy: 20 },
               {
                 name: "South Summit",
@@ -796,7 +871,14 @@ export const RemotionRoot: React.FC = () => {
                 dy: -170,
                 tag: "Rob Hall",
               },
-              { name: "Summit", x: 2402, y: 1008, dx: -120, dy: -40 },
+              {
+                name: "Summit",
+                x: 2402,
+                y: 1008,
+                dx: -120,
+                dy: -40,
+                altitude: 8848,
+              },
             ],
             annotations: [
               {
@@ -814,6 +896,8 @@ export const RemotionRoot: React.FC = () => {
             cameraTo: { x: 2540, y: 1070, zoom: 1.6 },
             drawStart: 0,
             drawEnd: 0,
+            // Camp IV tent on the South Col.
+            camp: { at: "South Col", label: "Camp IV" },
             durationSeconds: 11,
             credit:
               "Map: Tom Patterson, shadedrelief.com (CC0, labels removed) · Route approximate · Sources: FRONTLINE; Himalayan Database",
