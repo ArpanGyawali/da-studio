@@ -25,3 +25,6 @@ episodes/*/clips/
 episodes/*/visuals/*.mp4
 episodes/*/visuals/*.mov
 episodes/*/footage/
+
+# Flow/Veo clips for the episode cut (large; keep them out of git)
+episodes/*/flow/*.mp4
