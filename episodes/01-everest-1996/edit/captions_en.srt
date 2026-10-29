@@ -30,12 +30,12 @@ And somewhere below him is a client
 Hall talked into coming back,
 
 8
-00:00:29,940 --> 00:00:33,200
+00:00:29,940 --> 00:00:33,220
 a man who has already failed
 on this mountain once.
 
 9
-00:00:33,240 --> 00:00:36,430
+00:00:33,260 --> 00:00:36,430
 Hall has a choice: turn
 him around, or wait.
 
@@ -133,11 +133,11 @@ him to turn around just three hundred
 and thirty vertical feet below the summit.
 
 30
-00:01:55,746 --> 00:01:57,500
+00:01:55,746 --> 00:01:57,520
 Hall had felt sorry for him.
 
 31
-00:01:57,540 --> 00:02:02,086
+00:01:57,560 --> 00:02:02,086
 He talked Hansen into trying again,
 and cut his fee, to make it possible.
 
@@ -175,11 +175,11 @@ And for this expedition, he says he
 took home about two thousand dollars.
 
 39
-00:02:32,406 --> 00:02:33,700
+00:02:32,406 --> 00:02:33,680
 Remember his name.
 
 40
-00:02:33,740 --> 00:02:36,360
+00:02:33,720 --> 00:02:36,360
 He'll tell part of this
 story in his own words,
 
@@ -204,21 +204,21 @@ And near the top, one man would have to
 choose between his rule and his client.
 
 45
-00:02:55,783 --> 00:02:58,000
+00:02:55,783 --> 00:02:57,940
 At seven in the evening on May the ninth,
 
 46
-00:02:58,040 --> 00:03:00,933
+00:02:57,980 --> 00:03:00,933
 the wind on the South
 Col suddenly dropped.
 
 47
-00:03:01,353 --> 00:03:05,480
+00:03:01,353 --> 00:03:05,500
 At eleven-thirty-five, Hall's team clipped
 on their oxygen and left the tents,
 
 48
-00:03:05,520 --> 00:03:09,583
+00:03:05,540 --> 00:03:09,583
 fifteen of them: three guides,
 four Sherpas and eight clients.
 
@@ -245,12 +245,12 @@ The two lead Sherpas, Ang Dorje of
 Hall's team and Lopsang of Fischer's,
 
 54
-00:03:28,840 --> 00:03:31,780
+00:03:28,840 --> 00:03:31,800
 were meant to go ahead and fix
 lines on the steep sections,
 
 55
-00:03:31,820 --> 00:03:34,663
+00:03:31,840 --> 00:03:34,663
 so the climbers behind
 wouldn't have to wait.
 
@@ -259,12 +259,12 @@ wouldn't have to wait.
 It didn't happen that way.
 
 57
-00:03:37,453 --> 00:03:39,520
+00:03:37,453 --> 00:03:39,480
 "We're going to fix
 line tomorrow morning,"
 
 58
-00:03:39,560 --> 00:03:44,523
+00:03:39,520 --> 00:03:44,523
 Ang Dorje remembers agreeing with Lopsang.
 "But next morning, he didn't come early."
 
@@ -282,12 +282,12 @@ of his, so the fixing was theirs.
 And he was busy.
 
 62
-00:03:52,840 --> 00:03:55,300
+00:03:52,840 --> 00:03:55,320
 He was short-roping one
 of Fischer's clients,
 
 63
-00:03:55,340 --> 00:03:58,363
+00:03:55,360 --> 00:03:58,363
 Sandy Hill Pittman, up
 the mountain on a tether.
 
@@ -321,16 +321,16 @@ were worried about the pace.
 Hutchison said later:
 
 70
-00:04:19,520 --> 00:04:20,960
+00:04:19,520 --> 00:04:20,980
 "It seemed increasingly unlikely
 
 71
-00:04:21,000 --> 00:04:24,680
+00:04:21,020 --> 00:04:24,700
 that we would have any chance
 of summiting before the 1 P.M.
 
 72
-00:04:24,720 --> 00:04:27,703
+00:04:24,740 --> 00:04:27,703
 turn-around time dictated by Rob."
 
 73
@@ -385,11 +385,11 @@ Hall had a rule. One o'clock. Turn around.
 But Hansen had been here before.
 
 84
-00:05:12,240 --> 00:05:15,340
+00:05:12,240 --> 00:05:15,400
 A year earlier, on Hall's own expedition,
 
 85
-00:05:15,380 --> 00:05:19,553
+00:05:15,440 --> 00:05:19,553
 he'd been forced to turn back three
 hundred and thirty feet below this summit.
 
@@ -403,12 +403,12 @@ who'd talked Hansen into coming back.
 So he waited.
 
 88
-00:05:28,333 --> 00:05:31,460
+00:05:28,333 --> 00:05:31,440
 After three o'clock, Doug Hansen
 finally reached the summit.
 
 89
-00:05:31,500 --> 00:05:32,843
+00:05:31,480 --> 00:05:32,843
 The deadline had passed.
 
 90
@@ -451,11 +451,11 @@ Researchers at MIT then watched real
 flights approaching a busy airport through
 
 98
-00:06:14,760 --> 00:06:16,020
+00:06:14,760 --> 00:06:15,980
 thunderstorms.
 
 99
-00:06:16,060 --> 00:06:17,780
+00:06:16,020 --> 00:06:17,780
 When a storm was in the way,
 
 100
@@ -532,772 +532,748 @@ that the falling pressure
 "should have provided a warning."
 
 116
-00:07:12,332 --> 00:07:16,760
-At around four-fifteen, the accounts
-say four-fifteen or four-thirty-one,
+00:07:12,332 --> 00:07:16,792
+At around four-fifteen, Hall came on
+the radio from above the Hillary Step.
 
 117
-00:07:16,800 --> 00:07:19,487
-Hall came on the radio from
-above the Hillary Step.
-
-118
-00:07:19,897 --> 00:07:22,347
+00:07:17,202 --> 00:07:19,652
 He and Hansen needed oxygen.
 
-119
-00:07:23,177 --> 00:07:26,500
+118
+00:07:20,482 --> 00:07:23,780
 There were full bottles waiting at
 the South Summit, just below them.
 
-120
-00:07:26,540 --> 00:07:29,500
+119
+00:07:23,820 --> 00:07:26,800
 But according to Krakauer,
 Hall's guide Andy Harris,
 
-121
-00:07:29,540 --> 00:07:34,147
+120
+00:07:26,840 --> 00:07:31,452
 himself starved of oxygen, broke in
 to say the bottles there were empty.
 
-122
-00:07:34,877 --> 00:07:36,077
+121
+00:07:32,182 --> 00:07:33,382
 They weren't.
 
-123
-00:07:38,277 --> 00:07:40,340
+122
+00:07:35,582 --> 00:07:37,640
 From his camp on a nearby peak,
 
-124
-00:07:40,380 --> 00:07:44,200
+123
+00:07:37,680 --> 00:07:41,160
 Hall's fellow guide Guy Cotter
 radioed again and again:
 
-125
-00:07:44,240 --> 00:07:47,957
+124
+00:07:41,200 --> 00:07:45,262
 leave Hansen, save yourself. Hall stayed.
 
-126
-00:07:49,207 --> 00:07:51,560
+125
+00:07:46,512 --> 00:07:48,880
 At five-thirty, Lopsang, coming down,
 
-127
-00:07:51,600 --> 00:07:55,347
+126
+00:07:48,920 --> 00:07:52,652
 saw Andy Harris at the South Summit,
 climbing back up toward Hall.
 
-128
-00:07:55,727 --> 00:07:58,700
+127
+00:07:53,032 --> 00:07:56,000
 Lopsang was the last survivor to see him.
 
-129
-00:07:58,740 --> 00:07:59,940
+128
+00:07:56,040 --> 00:07:57,260
 The next morning,
 
-130
-00:07:59,980 --> 00:08:03,267
+129
+00:07:57,300 --> 00:08:00,572
 Hall said on the radio that Harris
 had been with him in the night.
 
-131
-00:08:03,767 --> 00:08:05,807
+130
+00:08:01,072 --> 00:08:03,112
 Andy Harris was never found.
 
-132
-00:08:08,057 --> 00:08:12,647
+131
+00:08:05,362 --> 00:08:09,952
 Then the storm arrived in full. Winds
 of around seventy miles an hour.
 
-133
-00:08:13,497 --> 00:08:17,160
+132
+00:08:10,802 --> 00:08:14,440
 Below, a group of climbers led
 by Fischer's guide Neal Beidleman
 
-134
-00:08:17,200 --> 00:08:21,537
+133
+00:08:14,480 --> 00:08:18,842
 got lost on the South Col in the
 whiteout, unable to find the tents.
 
-135
-00:08:21,997 --> 00:08:25,680
+134
+00:08:19,302 --> 00:08:23,000
 Eleven people huddled together near
 the edge of the Kangshung Face,
 
-136
-00:08:25,720 --> 00:08:27,920
+135
+00:08:23,040 --> 00:08:25,220
 waiting for a gap in the storm.
 
-137
-00:08:27,960 --> 00:08:31,777
+136
+00:08:25,260 --> 00:08:29,082
 When the sky cleared around
 midnight, some of them staggered in.
 
-138
-00:08:32,617 --> 00:08:35,120
+137
+00:08:29,922 --> 00:08:32,380
 Fischer's other guide, Anatoli Boukreev,
 
-139
-00:08:35,160 --> 00:08:37,360
+138
+00:08:32,420 --> 00:08:34,680
 who had come down early
 and without oxygen,
 
-140
-00:08:37,400 --> 00:08:40,757
+139
+00:08:34,720 --> 00:08:38,062
 went out alone into the storm
 and brought back three of them.
 
-141
-00:08:41,187 --> 00:08:46,757
+140
+00:08:38,492 --> 00:08:44,062
 Two of Hall's clients were left out on
 the ice: Beck Weathers and Yasuko Namba.
 
-142
-00:08:47,587 --> 00:08:51,757
+141
+00:08:44,892 --> 00:08:49,062
 Higher up, Scott Fischer had
 collapsed. Lopsang stayed with him.
 
-143
-00:08:52,107 --> 00:08:53,440
+142
+00:08:49,412 --> 00:08:50,780
 In his own words:
 
-144
-00:08:53,480 --> 00:08:57,220
+143
+00:08:50,820 --> 00:08:54,520
 "From the South Summit I physically
 dragged him down until he could go
 
-145
-00:08:57,260 --> 00:09:02,717
+144
+00:08:54,560 --> 00:09:00,022
 no further. There I waited with
 Scott, determined to save him or die.
 
-146
-00:09:03,547 --> 00:09:05,900
+145
+00:09:00,852 --> 00:09:03,220
 Finally, he threatened me to save myself,
 
-147
-00:09:05,940 --> 00:09:09,887
+146
+00:09:03,260 --> 00:09:07,192
 saying that if I did not go down,
 he would jump to his death."
 
-148
-00:09:10,717 --> 00:09:14,000
+147
+00:09:08,022 --> 00:09:11,320
 The Taiwanese team leader
 Makalu Gau, stranded near them,
 
-149
-00:09:14,040 --> 00:09:18,267
+148
+00:09:11,360 --> 00:09:15,572
 later described a Sherpa dragging
 Fischer, shouting: "Scott, move, move!"
 
-150
-00:09:18,727 --> 00:09:21,360
+149
+00:09:16,032 --> 00:09:18,640
 What isn't disputed: Lopsang went down.
 
-151
-00:09:21,400 --> 00:09:23,997
+150
+00:09:18,680 --> 00:09:21,302
 Fischer and Gau stayed on
 the mountain that night.
 
-152
-00:09:24,837 --> 00:09:28,180
+151
+00:09:22,142 --> 00:09:25,620
 At two-forty-six in the
 morning, Guy Cotter, on Pumori,
 
-153
-00:09:28,220 --> 00:09:30,300
+152
+00:09:25,660 --> 00:09:27,060
 heard a broken transmission.
 
-154
-00:09:30,340 --> 00:09:34,537
+153
+00:09:27,100 --> 00:09:31,842
 It might have been Hall, saying something
 like: "Keep moving! Keep going!"
 
-155
-00:09:35,367 --> 00:09:39,697
+154
+00:09:32,672 --> 00:09:37,002
 At four-forty-three, Hall called
 again. He had reached the South Summit.
 
-156
-00:09:40,047 --> 00:09:43,760
+155
+00:09:37,352 --> 00:09:41,040
 It had taken him more than twelve
 hours to come down a stretch of ridge
 
-157
-00:09:43,800 --> 00:09:47,777
+156
+00:09:41,080 --> 00:09:45,082
 that descending climbers
 usually cover in half an hour.
 
-158
-00:09:48,607 --> 00:09:51,360
+157
+00:09:45,912 --> 00:09:48,140
 When base camp asked
 about Doug, Hall said:
 
-159
-00:09:51,400 --> 00:09:54,197
+158
+00:09:48,180 --> 00:09:51,502
 "Doug's not with us
 anymore; Doug's not here."
 
-160
-00:09:56,447 --> 00:09:59,200
+159
+00:09:53,752 --> 00:09:56,840
 And at first light, down on the Col,
 
-161
-00:09:59,240 --> 00:10:02,677
+160
+00:09:56,880 --> 00:09:59,982
 someone would have to decide
 who could still be saved.
 
-162
-00:10:06,925 --> 00:10:07,860
+161
+00:10:04,230 --> 00:10:05,180
 Early that morning,
 
-163
-00:10:07,900 --> 00:10:08,500
+162
+00:10:05,220 --> 00:10:05,800
 Stuart Hutchison
 
-164
-00:10:08,540 --> 00:10:12,300
+163
+00:10:05,840 --> 00:10:09,580
 and a team of Sherpas went out onto
 the Col to look for Beck Weathers
 
-165
-00:10:12,340 --> 00:10:13,685
+164
+00:10:09,620 --> 00:10:10,990
 and Yasuko Namba.
 
-166
-00:10:14,525 --> 00:10:16,785
+165
+00:10:11,830 --> 00:10:14,090
 He found them. Twenty feet apart.
 
-167
-00:10:17,625 --> 00:10:22,505
+166
+00:10:14,930 --> 00:10:19,810
 Namba's skin was the colour of porcelain.
 Weathers' face was caked in frost.
 
-168
-00:10:22,925 --> 00:10:27,645
+167
+00:10:20,230 --> 00:10:24,950
 "She was very near death," Hutchison
 said. "I didn't know what to do."
 
-169
-00:10:28,025 --> 00:10:29,400
+168
+00:10:25,330 --> 00:10:26,680
 Weathers, he said,
 
-170
-00:10:29,440 --> 00:10:33,495
+169
+00:10:26,720 --> 00:10:30,800
 "was as close to death as a person
 can be and still be breathing."
 
-171
-00:10:34,325 --> 00:10:37,140
+170
+00:10:31,630 --> 00:10:34,440
 Hutchison turned to
 the Sherpas for advice.
 
-172
-00:10:37,180 --> 00:10:41,815
+171
+00:10:34,480 --> 00:10:39,120
 Lhakpa Chhiri, an Everest veteran,
 urged him to leave them where they lay.
 
-173
-00:10:42,305 --> 00:10:44,760
+172
+00:10:39,610 --> 00:10:42,080
 As Krakauer reported his reasoning:
 
-174
-00:10:44,800 --> 00:10:47,500
+173
+00:10:42,120 --> 00:10:44,420
 even if they could be
 dragged back to the tents,
 
-175
-00:10:47,540 --> 00:10:50,240
+174
+00:10:44,460 --> 00:10:47,720
 they would die before they
 could be carried down,
 
-176
-00:10:50,280 --> 00:10:53,585
+175
+00:10:47,760 --> 00:10:50,890
 and trying would put everyone
 else on the Col at risk.
 
-177
-00:10:53,935 --> 00:10:55,795
+176
+00:10:51,240 --> 00:10:53,100
 Hutchison decided he was right.
 
-178
-00:10:56,625 --> 00:10:59,780
+177
+00:10:53,930 --> 00:10:57,140
 But understanding that
 someone is dying is one thing.
 
-179
-00:10:59,820 --> 00:11:02,725
+178
+00:10:57,180 --> 00:11:00,030
 Deciding that nothing more
 can be done is another.
 
-180
-00:11:03,205 --> 00:11:07,780
+179
+00:11:00,510 --> 00:11:04,980
 Most of the climbers on the Col were going
 to struggle just to get themselves down.
 
-181
-00:11:07,820 --> 00:11:09,825
+180
+00:11:05,020 --> 00:11:07,130
 No one had strength to spare.
 
-182
-00:11:10,655 --> 00:11:12,865
+181
+00:11:07,960 --> 00:11:10,170
 They let Weathers and Namba be.
 
-183
-00:11:14,115 --> 00:11:17,980
+182
+00:11:11,420 --> 00:11:15,285
 Jon Krakauer would later call
 it "a classic act of triage."
 
-184
-00:11:18,400 --> 00:11:20,720
+183
+00:11:15,705 --> 00:11:18,040
 And when Hutchison told the others,
 
-185
-00:11:20,760 --> 00:11:24,230
+184
+00:11:18,080 --> 00:11:21,535
 "nobody doubted that it was
 the correct thing to do."
 
-186
-00:11:25,070 --> 00:11:29,820
+185
+00:11:22,375 --> 00:11:27,125
 Nobody doubted the decision. But that
 didn't make it any less devastating.
 
-187
-00:11:31,072 --> 00:11:35,740
+186
+00:11:28,377 --> 00:11:33,100
 Mountain-rescue doctors have a scale
 for what severe cold does to the body.
 
-188
-00:11:35,780 --> 00:11:39,612
+187
+00:11:33,140 --> 00:11:36,917
 At one stage, a person
 is unconscious but alive.
 
-189
-00:11:40,042 --> 00:11:43,400
+188
+00:11:37,347 --> 00:11:40,760
 At the next, the medical
 term is "apparent death":
 
-190
-00:11:43,440 --> 00:11:45,852
+189
+00:11:40,800 --> 00:11:43,157
 no signs of life that anyone can find.
 
-191
-00:11:46,702 --> 00:11:49,880
+190
+00:11:44,007 --> 00:11:47,200
 As body temperature falls
 toward twenty-eight degrees,
 
-192
-00:11:49,920 --> 00:11:51,980
+191
+00:11:47,240 --> 00:11:49,280
 the heart can slow to
 half its normal rate,
 
-193
-00:11:52,020 --> 00:11:55,140
+192
+00:11:49,320 --> 00:11:52,440
 and breathing can become
 so faint it's missed.
 
-194
-00:11:55,180 --> 00:11:58,522
+193
+00:11:52,480 --> 00:11:55,827
 Rescuers today are taught to
 check for up to a full minute.
 
-195
-00:11:59,372 --> 00:12:03,600
-And judging how cold someone is just by
-looking is hard even for trained medics.
-
-196
-00:12:03,640 --> 00:12:06,360
-In one hundred and
-eighty-three published cases,
-
-197
-00:12:06,400 --> 00:12:09,852
-the bedside judgement was
-right only about half the time.
-
-198
-00:12:10,702 --> 00:12:17,192
+194
+00:11:56,677 --> 00:12:03,167
 That's why rescue medicine has a rule: no
 one is dead until they are warm and dead.
 
-199
-00:12:18,042 --> 00:12:22,140
+195
+00:12:04,017 --> 00:12:08,160
 There were doctors on the Col, but
 no hospital, no way to warm anyone,
 
-200
-00:12:22,180 --> 00:12:26,152
+196
+00:12:08,200 --> 00:12:12,127
 and no time. They made the call
 almost anyone would have made.
 
-201
-00:12:27,002 --> 00:12:30,092
+197
+00:12:12,977 --> 00:12:16,067
 Late that afternoon,
 Beck Weathers stood up.
 
-202
-00:12:32,342 --> 00:12:34,182
+198
+00:12:18,317 --> 00:12:20,157
 He walked into camp on his own.
 
-203
-00:12:35,032 --> 00:12:39,162
+199
+00:12:21,007 --> 00:12:25,137
 And high above him, Rob
 Hall was still alive.
 
-204
-00:12:41,412 --> 00:12:42,640
+200
+00:12:27,387 --> 00:12:29,020
 On the morning of the eleventh,
 
-205
-00:12:42,680 --> 00:12:48,382
+201
+00:12:29,060 --> 00:12:34,357
 Ang Dorje and Lhakpa Chhiri climbed back
 up toward Hall with oxygen and a thermos.
 
-206
-00:12:48,802 --> 00:12:53,120
+202
+00:12:34,777 --> 00:12:39,067
 The wind stopped them somewhere between a
 hundred and two hundred metres below him.
 
-207
-00:12:53,160 --> 00:12:54,752
-The accounts differ.
-
-208
-00:12:55,592 --> 00:12:58,040
+203
+00:12:39,917 --> 00:12:42,780
 Hall, on the radio, was
 still trying to sound fine:
 
-209
-00:12:58,080 --> 00:13:02,320
+204
+00:12:42,820 --> 00:12:46,380
 "Just send a couple of the boys up
 with a big thermos of something hot,
 
-210
-00:13:02,360 --> 00:13:03,652
+205
+00:12:46,420 --> 00:12:47,977
 then I'll be fine."
 
-211
-00:13:05,482 --> 00:13:09,460
+206
+00:12:49,807 --> 00:12:53,800
 At six-twenty that evening, base
 camp patched him through to his wife,
 
-212
-00:13:09,500 --> 00:13:13,572
+207
+00:12:53,840 --> 00:12:57,897
 Jan Arnold, in New Zealand. She was seven
 months pregnant with their first child.
 
-213
-00:13:14,412 --> 00:13:18,702
+208
+00:12:58,737 --> 00:13:03,027
 "Hi, my sweetheart," he said. "I hope
 you're tucked up in a nice warm bed."
 
-214
-00:13:19,532 --> 00:13:24,052
+209
+00:13:03,857 --> 00:13:08,377
 His last words to her were: "I love
 you. Sleep well, my sweetheart.
 
-215
-00:13:24,422 --> 00:13:26,042
+210
+00:13:08,747 --> 00:13:10,367
 Please don't worry too much."
 
-216
-00:13:26,782 --> 00:13:29,062
+211
+00:13:11,107 --> 00:13:13,387
 Nobody heard from Rob Hall again.
 
-217
-00:13:31,312 --> 00:13:32,940
+212
+00:13:15,637 --> 00:13:17,220
 On the north side of the mountain,
 
-218
-00:13:32,980 --> 00:13:36,780
+213
+00:13:17,260 --> 00:13:21,100
 the same storm caught three
 climbers from India's border police:
 
-219
-00:13:36,820 --> 00:13:40,392
+214
+00:13:21,140 --> 00:13:24,717
 Tsewang Smanla, Dorje
 Morup and Tsewang Paljor.
 
-220
-00:13:40,892 --> 00:13:44,572
+215
+00:13:25,217 --> 00:13:28,897
 They had radioed that they'd reached
 the top. None of them came down.
 
-221
-00:13:45,402 --> 00:13:49,460
+216
+00:13:29,727 --> 00:13:33,780
 In two days, eight people died on
 Everest: Rob Hall, Andy Harris,
 
-222
-00:13:49,500 --> 00:13:54,222
+217
+00:13:33,820 --> 00:13:38,547
 Doug Hansen, Yasuko Namba, Scott
 Fischer, and the three Indian climbers.
 
-223
-00:13:54,572 --> 00:13:58,802
+218
+00:13:38,897 --> 00:13:43,127
 Dorje Morup is still on the mountain.
 India now plans to bring him home.
 
-224
-00:13:59,632 --> 00:14:03,500
+219
+00:13:43,957 --> 00:13:47,820
 On May the thirteenth, a pilot
 from the Royal Nepalese Army,
 
-225
-00:14:03,540 --> 00:14:05,040
+220
+00:13:47,860 --> 00:13:49,460
 Lieutenant Colonel Madan K.C.,
 
-226
-00:14:05,080 --> 00:14:09,002
+221
+00:13:49,500 --> 00:13:53,327
 flew a stripped-down helicopter
 above the Khumbu Icefall.
 
-227
-00:14:09,472 --> 00:14:12,280
+222
+00:13:53,797 --> 00:13:56,600
 Civilian operators had
 turned the job down.
 
-228
-00:14:12,320 --> 00:14:16,482
+223
+00:13:56,640 --> 00:14:00,807
 He said later he pushed the helicopter
 "beyond its recommended limits."
 
-229
-00:14:17,312 --> 00:14:19,780
+224
+00:14:01,637 --> 00:14:04,180
 "There was no place for
 us to land," he said,
 
-230
-00:14:19,820 --> 00:14:23,100
+225
+00:14:04,220 --> 00:14:07,880
 "but somehow, we managed
 and picked up the climbers."
 
-231
-00:14:23,140 --> 00:14:26,192
+226
+00:14:07,920 --> 00:14:10,517
 He flew out Makalu Gau and Beck Weathers.
 
-232
-00:14:26,622 --> 00:14:28,682
+227
+00:14:10,947 --> 00:14:13,007
 Weathers lost his right hand.
 
-233
-00:14:29,512 --> 00:14:31,332
+228
+00:14:13,837 --> 00:14:15,657
 And Lopsang Jangbu?
 
-234
-00:14:31,682 --> 00:14:35,182
+229
+00:14:16,007 --> 00:14:19,507
 That August he published his
 own account of that night.
 
-235
-00:14:36,032 --> 00:14:38,460
+230
+00:14:20,357 --> 00:14:22,780
 A month later, on
 September the twenty-first,
 
-236
-00:14:38,500 --> 00:14:42,720
+231
+00:14:22,820 --> 00:14:27,020
 an avalanche on the Lhotse Face,
 on the same route to the South Col,
 
-237
-00:14:42,760 --> 00:14:45,062
+232
+00:14:27,060 --> 00:14:29,387
 killed him and two other climbers.
 
-238
-00:14:45,522 --> 00:14:47,237
+233
+00:14:29,847 --> 00:14:31,562
 His body was not found.
 
-239
-00:14:48,487 --> 00:14:50,362
+234
+00:14:32,812 --> 00:14:34,687
 He left a two-month-old child.
 
-240
-00:14:51,612 --> 00:14:55,700
+235
+00:14:35,937 --> 00:14:39,980
 Three of Rob Hall's clients turned
 around because of the one o'clock rule.
 
-241
-00:14:55,740 --> 00:14:57,492
+236
+00:14:40,020 --> 00:14:41,817
 They never reached the summit.
 
-242
-00:14:57,922 --> 00:14:59,232
+237
+00:14:42,247 --> 00:14:43,557
 They all made it home.
 
-243
-00:15:00,082 --> 00:15:03,180
+238
+00:14:44,407 --> 00:14:47,500
 For a month, Hall had
 drilled his team on one rule:
 
-244
-00:15:03,220 --> 00:15:05,820
+239
+00:14:47,540 --> 00:14:50,120
 pick a turnaround time and keep it.
 
-245
-00:15:05,860 --> 00:15:10,212
+240
+00:14:50,160 --> 00:14:54,537
 Getting up takes determination; the
 trick is getting back down alive.
 
-246
-00:15:11,062 --> 00:15:15,040
+241
+00:14:55,387 --> 00:14:59,320
 But at 2:10 p.m., with
 Doug Hansen still climbing,
 
-247
-00:15:15,080 --> 00:15:17,812
+242
+00:14:59,360 --> 00:15:02,137
 Hall faced a choice no
 rule could make for him.
 
-248
-00:15:18,202 --> 00:15:22,672
+243
+00:15:02,527 --> 00:15:06,997
 Turn around. Or wait for the client
 he had talked into coming back.
 
-249
-00:15:23,522 --> 00:15:24,987
+244
+00:15:07,847 --> 00:15:09,312
 He waited.
 
-250
-00:15:27,237 --> 00:15:29,432
+245
+00:15:11,562 --> 00:15:13,757
 And neither man made it home.
 
-251
-00:15:30,282 --> 00:15:34,342
+246
+00:15:14,607 --> 00:15:18,667
 So forget what you know about how this
 story ends. Put yourself on that summit.
 
-252
-00:15:35,192 --> 00:15:38,340
+247
+00:15:19,517 --> 00:15:22,660
 It's 2:10 p.m. The
 turnaround is long gone.
 
-253
-00:15:38,380 --> 00:15:40,902
+248
+00:15:22,700 --> 00:15:25,227
 Clouds are building in the valleys below.
 
-254
-00:15:41,412 --> 00:15:44,592
+249
+00:15:25,737 --> 00:15:28,917
 And Doug Hansen is still
 out there, just below you.
 
-255
-00:15:45,442 --> 00:15:48,332
+250
+00:15:29,767 --> 00:15:32,657
 You can go down. Or you can wait.
 
-256
-00:15:49,082 --> 00:15:50,522
+251
+00:15:33,407 --> 00:15:34,847
 What would you have done?
 
-257
-00:15:53,272 --> 00:15:55,340
+252
+00:15:37,597 --> 00:15:39,760
 There's one last thing worth remembering.
 
-258
-00:15:55,380 --> 00:15:57,120
+253
+00:15:39,800 --> 00:15:41,360
 His widow, Jan Arnold,
 
-259
-00:15:57,160 --> 00:15:58,620
+254
+00:15:41,400 --> 00:15:42,960
 has said Rob Hall insisted
 
-260
-00:15:58,660 --> 00:16:02,532
+255
+00:15:43,000 --> 00:15:46,857
 that everyone on his expedition
 knew the name of every Sherpa.
 
-261
-00:16:02,902 --> 00:16:05,552
+256
+00:15:47,227 --> 00:15:49,877
 For him, it was a matter of respect.
 
-262
-00:16:06,402 --> 00:16:08,660
+257
+00:15:50,727 --> 00:15:52,940
 Not just the guides
 who made the headlines.
 
-263
-00:16:08,700 --> 00:16:11,752
+258
+00:15:52,980 --> 00:15:56,077
 Not just the climbers whose
 stories became famous.
 
-264
-00:16:12,232 --> 00:16:14,542
+259
+00:15:56,557 --> 00:15:58,867
 The people who made the climb possible.
 
-265
-00:16:15,392 --> 00:16:16,660
+260
+00:15:59,717 --> 00:16:00,960
 So before we leave Everest,
 
-266
-00:16:16,700 --> 00:16:21,542
+261
+00:16:01,000 --> 00:16:05,867
 here are the climbing Sherpas of both
 teams, Hall's and Scott Fischer's.
 
-267
-00:16:22,792 --> 00:16:24,292
+262
+00:16:07,117 --> 00:16:08,617
 Ang Dorje.
 
-268
-00:16:25,042 --> 00:16:26,857
+263
+00:16:09,367 --> 00:16:11,182
 Lhakpa Chhiri.
 
-269
-00:16:28,107 --> 00:16:29,307
+264
+00:16:12,432 --> 00:16:13,632
 Kami.
 
-270
-00:16:29,847 --> 00:16:31,597
+265
+00:16:14,172 --> 00:16:15,922
 Ngawang Norbu.
 
-271
-00:16:32,847 --> 00:16:34,047
+266
+00:16:17,172 --> 00:16:18,372
 Tenzing.
 
-272
-00:16:34,297 --> 00:16:35,497
+267
+00:16:18,622 --> 00:16:19,822
 Arita.
 
-273
-00:16:35,852 --> 00:16:37,052
+268
+00:16:20,177 --> 00:16:21,377
 Chuldum.
 
-274
-00:16:38,047 --> 00:16:39,647
+269
+00:16:22,372 --> 00:16:23,972
 Lopsang Jangbu.
 
-275
-00:16:40,397 --> 00:16:42,057
+270
+00:16:24,722 --> 00:16:26,382
 Ngawang Topche.
 
-276
-00:16:43,307 --> 00:16:44,837
+271
+00:16:27,632 --> 00:16:29,162
 Tashi Tshering.
 
-277
-00:16:45,587 --> 00:16:47,252
+272
+00:16:29,912 --> 00:16:31,577
 Ngawang Dorje.
 
-278
-00:16:48,502 --> 00:16:50,117
+273
+00:16:32,827 --> 00:16:34,442
 Ngawang Sya Kya.
 
-279
-00:16:50,867 --> 00:16:52,367
+274
+00:16:35,192 --> 00:16:36,692
 Ngawang Tendi.
 
-280
-00:16:53,117 --> 00:16:54,372
+275
+00:16:37,442 --> 00:16:38,697
 Big Pemba.
 
-281
-00:16:55,622 --> 00:16:59,862
+276
+00:16:39,947 --> 00:16:44,187
 Fourteen names. Not background
 characters. Not footnotes.
 
-282
-00:17:00,712 --> 00:17:03,732
+277
+00:16:45,037 --> 00:16:48,057
 People who were there.
 People who mattered.
 
-283
-00:17:04,172 --> 00:17:06,552
+278
+00:16:48,497 --> 00:16:50,877
 And people who deserve to be remembered.

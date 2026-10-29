@@ -29,11 +29,11 @@ Upload all three in **Test & Compare** (Studio → video → Thumbnail → Test 
 - [ ] Made for kids: **No**.
 - [ ] Category: Education (or Travel & Events). Language: English. Captions language: English.
 - [ ] Location: Mount Everest (optional, helps discovery).
-- [ ] Monetisation: mid-roll ad breaks at **5:48** and **10:02** (the clean dips to black). Turn off automatic ad placement, or remove any break it adds inside a scene. Keep the pre-roll.
+- [ ] Monetisation: mid-roll ad breaks at **5:48** and **10:00** (the clean dips to black). Turn off automatic ad placement, or remove any break it adds inside a scene. Keep the pre-roll.
 - [ ] Comments on; hold potentially inappropriate comments for review.
 - [ ] License: Standard YouTube licence. Allow embedding: on.
 
-## End screen (the last 20 s, from 17:07)
+## End screen (the last 20 s, from 16:52)
 The design leaves room for:
 - **Left, "WATCH NEXT" box:** Element = Video → "Best for viewer" (until episode 2 exists), or your latest upload.
 - **Right, "NEXT EPISODE · Lukla" frame:** don't cover the Lukla teaser. Put the **Subscribe** element bottom-right, below the frame.

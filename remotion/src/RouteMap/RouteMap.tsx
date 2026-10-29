@@ -12,6 +12,7 @@ import {
   Grain,
   Kicker,
   Spindrift,
+  useClean,
   useEmbedded,
   Vignette,
 } from "../brand/Atmosphere";
@@ -142,6 +143,7 @@ export type RouteMapProps = z.infer<typeof routeMapSchema>;
 const ANNOT_COLOR = { amber: COLORS.amber, red: COLORS.red, ice: COLORS.ice };
 
 export const RouteMap: React.FC<RouteMapProps> = (p) => {
+  const clean = useClean();
   const frame = useCurrentFrame();
   const { fps, durationInFrames, width, height } = useVideoConfig();
   const t = interpolate(frame, [0, durationInFrames - 1], [0, 1], {
@@ -387,6 +389,7 @@ export const RouteMap: React.FC<RouteMapProps> = (p) => {
       </div>
       <div
         style={{
+          display: clean ? "none" : undefined,
           position: "absolute",
           left: SAFE.x + 80,
           bottom: SAFE.y,

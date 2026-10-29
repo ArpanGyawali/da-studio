@@ -7,7 +7,7 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
-import { Grain, Spindrift, Vignette } from "../brand/Atmosphere";
+import { Grain, Spindrift, useClean, Vignette } from "../brand/Atmosphere";
 import {
   clamp,
   COLORS,
@@ -144,6 +144,7 @@ export const RowsTimeline: React.FC<TurnaroundTimelineProps> = (props) => {
   const { fps } = useVideoConfig();
   const { rows, headings, bottom, scale, turnaroundX } = layoutRows(props);
   const brandFx = props.brandFx ?? true;
+  const clean = useClean();
   const endOfMarkers = INTRO_SECONDS + rows.length * ARRIVAL_STEP_SECONDS;
   const axisY = bottom + 18;
 
@@ -205,7 +206,7 @@ export const RowsTimeline: React.FC<TurnaroundTimelineProps> = (props) => {
           <Summary text={props.summaryText} />
         </Sequence>
       ) : null}
-      {props.sourceNote ? (
+      {props.sourceNote && !clean ? (
         <div
           style={{
             position: "absolute",

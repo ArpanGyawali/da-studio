@@ -5,8 +5,10 @@ import {
   Audio,
   CalculateMetadataFunction,
   getStaticFiles,
+  interpolate,
   Sequence,
   staticFile,
+  useCurrentFrame,
   useVideoConfig,
 } from "remotion";
 import { z } from "zod";
@@ -20,7 +22,6 @@ import {
   EndScreenView,
   FlowShotView,
   FootageShotView,
-  PhotoCredit,
   PhotoShotView,
   TimeRemap,
 } from "./shots";
@@ -57,8 +58,9 @@ export const episodeMetadata: CalculateMetadataFunction<EpisodeProps> = async ({
   };
 };
 
-// Flow/Veo clips: use episodes/01-everest-1996/flow/{row}.mp4 or the first
-// {row}_take*.mp4 if it is in public/ (symlinked), else the EDL's fallback.
+// Flow/Veo clips: use episodes/01-everest-1996/flow/AI_CLIP_{ID}.mp4 (any case),
+// {row}.mp4 or the first {row}_take*.mp4 if it is in public/ (symlinked), else the
+// EDL's fallback (build_edl.py applies the same order).
 const findFlowFile = (shot: FlowShot): string | null => {
   let names: string[] = [];
   try {
@@ -67,11 +69,14 @@ const findFlowFile = (shot: FlowShot): string | null => {
     names = [];
   }
   const dir = "episodes/01/flow/";
-  const exact = `${dir}${shot.flowRow}.mp4`;
+  const id = shot.flowRow.toLowerCase();
+  const base = (n: string) => n.slice(n.lastIndexOf("/") + 1).toLowerCase();
+  const inDir = names.filter((n) => n.includes(dir));
   const hit =
-    names.find((n) => n.endsWith(exact)) ??
-    names
-      .filter((n) => n.includes(`${dir}${shot.flowRow}_take`) && n.endsWith(".mp4"))
+    inDir.find((n) => base(n) === `ai_clip_${id}.mp4`) ??
+    inDir.find((n) => base(n) === `${id}.mp4`) ??
+    inDir
+      .filter((n) => base(n).startsWith(`${id}_take`) && base(n).endsWith(".mp4"))
       .sort()[0];
   if (hit) {
     const i = hit.indexOf(dir);
@@ -107,8 +112,6 @@ const OverlayView: React.FC<{ o: Overlay }> = ({ o }) => {
       return <Kinetic o={o} />;
     case "name":
       return <NameLowerThird o={o} />;
-    case "credit":
-      return <PhotoCredit text={o.text} />;
     case "comp": {
       const C = COMPONENTS[o.component];
       return (
@@ -138,21 +141,22 @@ export const Episode: React.FC<EpisodeProps> = ({ audioSrc, audioSeconds }) => {
   }, [audioSeconds]);
 
   return (
-    <EpisodeFinishContext.Provider value={{ embedded: true }}>
+    <EpisodeFinishContext.Provider value={{ embedded: true, clean: true }}>
       <AbsoluteFill style={{ backgroundColor: COLORS.night }}>
-        {shots.map((s) => {
+        {shots.map((s, i) => {
           const from = f(s.start);
-          const dur = Math.min(f(s.end) - from, durationInFrames - from);
+          // A cross-dissolve into the next shot keeps this one running underneath.
+          const next = shots[i + 1];
+          const tail = next && next.xfade ? f(next.xfade) : 0;
+          const dur = Math.min(f(s.end) - from + tail, durationInFrames - from);
           if (dur <= 0) return null;
           const bliz = "blizzard" in s ? s.blizzard : undefined;
           return (
             <Sequence key={s.id} from={from} durationInFrames={dur} name={`${s.id} · ${s.note}`}>
-              <ShotView shot={s} />
-              {bliz ? <Blizzard opacity={bliz} /> : null}
-              {s.kind === "footage" && s.label ? (
-                <FootageLabelOverlay text={s.label} />
-              ) : null}
-              {s.kind === "photo" ? <PhotoCredit text={s.credit} /> : null}
+              <FadeIn seconds={s.xfade ?? 0}>
+                <ShotView shot={s} />
+                {bliz ? <Blizzard opacity={bliz} /> : null}
+              </FadeIn>
             </Sequence>
           );
         })}
@@ -163,6 +167,26 @@ export const Episode: React.FC<EpisodeProps> = ({ audioSrc, audioSeconds }) => {
           return (
             <Sequence key={o.id} from={from} durationInFrames={dur} name={`overlay ${o.id}`}>
               <OverlayView o={o} />
+            </Sequence>
+          );
+        })}
+        {/* Labels that must stay legible above any overlay card: "Reconstruction" on
+            every AI clip, and the stock-footage captions (illustrative / place). No
+            photo or map credits on screen: they are in sources.md and the description. */}
+        {shots.map((s) => {
+          const text =
+            s.kind === "flow"
+              ? "Reconstruction"
+              : s.kind === "footage" && s.label
+                ? s.label
+                : null;
+          if (!text) return null;
+          const from = f(s.start);
+          const dur = Math.min(f(s.end) - from, durationInFrames - from);
+          if (dur <= 0) return null;
+          return (
+            <Sequence key={`l-${s.id}`} from={from} durationInFrames={dur} name={`label ${s.id}`}>
+              <FootageLabelOverlay text={text} />
             </Sequence>
           );
         })}
@@ -179,4 +203,18 @@ export const Episode: React.FC<EpisodeProps> = ({ audioSrc, audioSeconds }) => {
 const FootageLabelOverlay: React.FC<{ text: string }> = ({ text }) => {
   const C = COMPONENTS.FootageLabel;
   return <C text={text} durationSeconds={1} />;
+};
+
+const FadeIn: React.FC<{ seconds: number; children: React.ReactNode }> = ({
+  seconds,
+  children,
+}) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  if (!seconds) return <>{children}</>;
+  const o = interpolate(frame, [0, seconds * fps], [0, 1], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+  return <AbsoluteFill style={{ opacity: o }}>{children}</AbsoluteFill>;
 };

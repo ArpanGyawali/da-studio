@@ -8,7 +8,13 @@ import {
   useVideoConfig,
 } from "remotion";
 import { z } from "zod";
-import { CardShell, Kicker, SourceLine, Spindrift } from "../brand/Atmosphere";
+import {
+  CardShell,
+  Kicker,
+  SourceLine,
+  Spindrift,
+  useClean,
+} from "../brand/Atmosphere";
 import {
   clamp,
   COLORS,
@@ -711,6 +717,7 @@ export const SouthColNight: React.FC<SouthColNightProps> = (p) => (
 );
 
 const SouthColContent: React.FC<SouthColNightProps> = (p) => {
+  const clean = useClean();
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const mapIn = interpolate(frame, [0.2 * fps, 1.2 * fps], [0, 1], clamp);
@@ -955,6 +962,7 @@ const SouthColContent: React.FC<SouthColNightProps> = (p) => {
       </div>
       <div
         style={{
+          display: clean ? "none" : undefined,
           position: "absolute",
           right: 120,
           top: 110,

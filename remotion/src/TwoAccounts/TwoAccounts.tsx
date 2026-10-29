@@ -35,6 +35,9 @@ export const twoAccountsSchema = z.object({
   footer: z.string(),
   sourceNote: z.string(),
   durationSeconds: z.number().min(4).max(40),
+  // "split": a clean split screen: name in caps over a few words in large serif,
+  // no source line, no paraphrase tag (use only with verbatim words).
+  variant: z.enum(["paragraphs", "split"]).optional(),
 });
 
 export type TwoAccountsProps = z.infer<typeof twoAccountsSchema>;
@@ -94,8 +97,13 @@ const Content: React.FC<TwoAccountsProps> = (p) => {
           boxShadow: `0 0 18px ${COLORS.amber}88`,
         }}
       />
-      <Side a={p.left} at={leftAt} side="left" />
-      <Side a={p.right} at={rightAt} side="right" />
+      <Side a={p.left} at={leftAt} side="left" split={p.variant === "split"} />
+      <Side
+        a={p.right}
+        at={rightAt}
+        side="right"
+        split={p.variant === "split"}
+      />
       <div
         style={{
           position: "absolute",
@@ -123,13 +131,54 @@ const Side: React.FC<{
   a: z.infer<typeof account>;
   at: number;
   side: "left" | "right";
-}> = ({ a, at, side }) => {
+  split?: boolean;
+}> = ({ a, at, side, split }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const o = interpolate(frame, [at * fps, (at + 0.9) * fps], [0, 1], {
     ...clamp,
     easing: easeOut,
   });
+  if (split) {
+    return (
+      <div
+        style={{
+          position: "absolute",
+          top: 360,
+          width: 720,
+          [side === "left" ? "right" : "left"]: 1010,
+          textAlign: side === "left" ? "right" : "left",
+          opacity: o,
+          translate: `${interpolate(o, [0, 1], [side === "left" ? -30 : 30, 0])}px 0px`,
+        }}
+      >
+        <div
+          style={{
+            fontSize: 40,
+            fontWeight: 700,
+            letterSpacing: 8,
+            color: COLORS.amber,
+          }}
+        >
+          {a.who}
+        </div>
+        <div
+          style={{
+            marginTop: 26,
+            fontFamily: DISPLAY_FONT,
+            fontVariantNumeric: "lining-nums",
+            fontWeight: 700,
+            fontSize: a.text.length > 34 ? 68 : 84,
+            lineHeight: 1.12,
+            color: COLORS.ice,
+            textWrap: "balance",
+          }}
+        >
+          {a.verbatim ? `“${a.text}”` : a.text}
+        </div>
+      </div>
+    );
+  }
   const long = a.text.length > 150;
   return (
     <div

@@ -48,7 +48,7 @@ Explainer and data episodes (`death-zone`, `deadliest-peak`) do not fit the 7 be
 - Vary structure, hooks and thumbnail styles between episodes; never produce near-identical videos.
 - Realistic AI recreations of real events (Flow/Veo) must be disclosed in YouTube's "altered or synthetic content" setting. Maps, charts and diagrams need no label.
 - No recognisable real people generated with AI. No copyrighted film clips, no other creators' footage.
-- AI scenes are welcome in moderation: places, weather, equipment details, and anonymous climbers (masked, from behind, silhouetted or distant), never styled to resemble a specific real person. Keep them to 6–10 clips per episode and use them for the high-tension beats; the bulk of each video is charts, maps, archive photos and the creator's own footage, so the channel never reads as mass-produced AI content (YouTube demonetises that).
+- AI scenes are welcome in moderation: places, weather, equipment details, and anonymous climbers (masked, from behind, silhouetted or distant), never styled to resemble a specific real person. Keep them to about 15 clips per episode, each used at most twice, roughly 2 minutes of AI on screen as a guide rather than a hard cap (raised from 6–10 on 30 Oct 2026), and use them for the high-tension beats. Never show figures that read as bodies; the bulk of each video is charts, maps, archive photos and the creator's own footage, so the channel never reads as mass-produced AI content (YouTube demonetises that).
 - Image licences: public domain or CC licences only, with credit written into `sources.md`.
 
 ## Repo layout

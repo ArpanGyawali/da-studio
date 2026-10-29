@@ -68,6 +68,8 @@ export const storyClockHudSchema = z.object({
   turnaroundTime: clockTime.optional(),
   turnaroundLabel: z.string().optional(),
   corner: z.enum(["top-left", "top-right", "bottom-left", "bottom-right"]),
+  // Altitude readout next to the label, e.g. "8,848 m" (sourced heights only).
+  altitude: z.string().optional(),
 });
 
 export type StoryClockHudProps = z.infer<typeof storyClockHudSchema>;
@@ -168,6 +170,17 @@ export const StoryClockHUD: React.FC<StoryClockHudProps> = (p) => {
           }}
         >
           {p.label}
+          {p.altitude ? (
+            <span
+              style={{
+                color: COLORS.iceDim,
+                marginLeft: 14,
+                textTransform: "none",
+              }}
+            >
+              {p.altitude}
+            </span>
+          ) : null}
         </div>
         {p.turnaroundTime && past > 0 ? (
           <div

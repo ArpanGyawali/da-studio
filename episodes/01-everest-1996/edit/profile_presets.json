@@ -1,0 +1,264 @@
+{
+ "summitDayPhase1": {
+  "kicker": "10 May 1996",
+  "axisFrom": "11:00",
+  "axisTo": "16:00",
+  "turnaroundTime": "13:00",
+  "turnaroundLabel": "Turnaround",
+  "turnaroundHedge": "some recalled 2 pm",
+  "waypoints": [
+   {
+    "id": "summit",
+    "label": "Summit",
+    "level": 1,
+    "altitudeText": "8,848 m"
+   },
+   {
+    "id": "hillaryStep",
+    "label": "Hillary Step",
+    "level": 0.85
+   },
+   {
+    "id": "southSummit",
+    "label": "South Summit",
+    "level": 0.68
+   },
+   {
+    "id": "balcony",
+    "label": "Balcony",
+    "level": 0
+   }
+  ],
+  "people": [
+   {
+    "id": "turnedBack",
+    "name": "Hutchison, Taske,\nKasischke",
+    "color": "#7FB7E6",
+    "events": [
+     {
+      "time": "11:30",
+      "level": 0.4,
+      "softPlace": true,
+      "kind": "turn",
+      "label": "turned back ~11:30"
+     }
+    ]
+   },
+   {
+    "id": "krakauer",
+    "name": "Jon Krakauer",
+    "color": "#EAF1F7",
+    "events": [
+     {
+      "time": "13:17",
+      "at": "summit",
+      "kind": "turn",
+      "label": "left 1:17 pm"
+     }
+    ]
+   },
+   {
+    "id": "hall",
+    "name": "Rob Hall",
+    "color": "#F2A33A",
+    "events": [
+     {
+      "time": "14:10",
+      "timeLate": "14:15",
+      "at": "summit",
+      "kind": "summit",
+      "label": "2:10 or 2:15 pm"
+     }
+    ],
+    "holdUntil": "15:00",
+    "holdLabel": "waited more than an hour",
+    "holdLabelFrom": "15:20"
+   },
+   {
+    "id": "hansen",
+    "name": "Doug Hansen",
+    "color": "#E9C9A1",
+    "events": [
+     {
+      "time": "14:30",
+      "level": 0.93,
+      "softPlace": true,
+      "kind": "arrive",
+      "label": "2:30 “just in sight”",
+      "labelSide": "below"
+     },
+     {
+      "time": "15:00",
+      "at": "summit",
+      "kind": "summit",
+      "label": "after 3 pm"
+     }
+    ]
+   },
+   {
+    "id": "fischer",
+    "name": "Scott Fischer",
+    "color": "#C9D5E1",
+    "labelSide": "below",
+    "events": [
+     {
+      "time": "15:15",
+      "timeLate": "15:30",
+      "at": "summit",
+      "kind": "summit",
+      "label": "~3:15 or 3:30 pm"
+     }
+    ]
+   }
+  ],
+  "clockFrom": "11:00",
+  "clockTo": "14:10",
+  "startAt": 0.3,
+  "pace": [
+   {
+    "at": 1.4,
+    "clock": "13:00"
+   }
+  ],
+  "holdFrom": 5,
+  "hedgeAt": 2.2,
+  "visible": [
+   "turnedBack",
+   "krakauer",
+   "hall"
+  ],
+  "durationSeconds": 7
+ },
+ "summitDayPhase2": {
+  "kicker": "10 May 1996",
+  "axisFrom": "11:00",
+  "axisTo": "16:00",
+  "turnaroundTime": "13:00",
+  "turnaroundLabel": "Turnaround",
+  "turnaroundHedge": "some recalled 2 pm",
+  "waypoints": [
+   {
+    "id": "summit",
+    "label": "Summit",
+    "level": 1,
+    "altitudeText": "8,848 m"
+   },
+   {
+    "id": "hillaryStep",
+    "label": "Hillary Step",
+    "level": 0.85
+   },
+   {
+    "id": "southSummit",
+    "label": "South Summit",
+    "level": 0.68
+   },
+   {
+    "id": "balcony",
+    "label": "Balcony",
+    "level": 0
+   }
+  ],
+  "people": [
+   {
+    "id": "turnedBack",
+    "name": "Hutchison, Taske,\nKasischke",
+    "color": "#7FB7E6",
+    "events": [
+     {
+      "time": "11:30",
+      "level": 0.4,
+      "softPlace": true,
+      "kind": "turn",
+      "label": "turned back ~11:30"
+     }
+    ]
+   },
+   {
+    "id": "krakauer",
+    "name": "Jon Krakauer",
+    "color": "#EAF1F7",
+    "events": [
+     {
+      "time": "13:17",
+      "at": "summit",
+      "kind": "turn",
+      "label": "left 1:17 pm"
+     }
+    ]
+   },
+   {
+    "id": "hall",
+    "name": "Rob Hall",
+    "color": "#F2A33A",
+    "events": [
+     {
+      "time": "14:10",
+      "timeLate": "14:15",
+      "at": "summit",
+      "kind": "summit",
+      "label": "2:10 or 2:15 pm"
+     }
+    ],
+    "holdUntil": "15:00",
+    "holdLabel": "waited more than an hour",
+    "holdLabelFrom": "15:20"
+   },
+   {
+    "id": "hansen",
+    "name": "Doug Hansen",
+    "color": "#E9C9A1",
+    "events": [
+     {
+      "time": "14:30",
+      "level": 0.93,
+      "softPlace": true,
+      "kind": "arrive",
+      "label": "2:30 “just in sight”",
+      "labelSide": "below"
+     },
+     {
+      "time": "15:00",
+      "at": "summit",
+      "kind": "summit",
+      "label": "after 3 pm"
+     }
+    ]
+   },
+   {
+    "id": "fischer",
+    "name": "Scott Fischer",
+    "color": "#C9D5E1",
+    "labelSide": "below",
+    "events": [
+     {
+      "time": "15:15",
+      "timeLate": "15:30",
+      "at": "summit",
+      "kind": "summit",
+      "label": "~3:15 or 3:30 pm"
+     }
+    ]
+   }
+  ],
+  "clockFrom": "14:10",
+  "clockTo": "15:30",
+  "startAt": 0.3,
+  "pace": [
+   {
+    "at": 2.7,
+    "clock": "15:00"
+   }
+  ],
+  "holdFrom": 5,
+  "hedgeAt": 0,
+  "emphasiseGap": true,
+  "visible": [
+   "krakauer",
+   "hall",
+   "hansen",
+   "fischer"
+  ],
+  "durationSeconds": 10.7
+ }
+}

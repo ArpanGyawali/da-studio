@@ -8,13 +8,13 @@ the end screen. There is no NLE project. To change the cut, change `build_edl.py
 
 | File | What it is |
 | --- | --- |
-| `build_edl.py` | **The edit.** Every shot, overlay, lower third, HUD and dip is in here, with a note on why. Times are anchored to narration lines (text match into `timings_v2.csv`) and to words inside them (`words_v2.json`), not typed in by hand. Writes the four files below |
+| `build_edl.py` | **The edit.** Every shot, overlay, lower third, HUD and dip is in here, with a note on why. Times are anchored to narration lines (text match into `voice_test/full_v3/timings_v3.csv`) and to words inside them (`words_v3.json`), not typed in by hand. Writes the four files below |
 | `edl.json` | Edit decision list read by the composition: shots (contiguous), overlays, dips, chapters |
 | `edl_table.md` | The same list as a readable table (start, length, shots.md row, source, note) |
 | `chapters.txt` | YouTube chapters taken from the cut (first at 0:00, each at least 10 s apart, titles = chapter cards) |
 | `captions_en.srt` | English captions from the narration text: at most 2 lines of 42 characters, split on word times, no source IDs |
 | `registry.json` | Every `Ep01-*` / `Brand-*` composition with its component and default props, exported from `Root.tsx` |
-| `word_timings.py` / `.slurm` → `words_v2.json` | Word times for the v2 narration (faster-whisper small.en). Used to land cuts and kinetic type on words |
+| `word_timings.py` / `.slurm` → `words_v3.json` | Word times for the v3 narration (v2 minus three cuts: the 183-cases line and two spoken hedges) (faster-whisper small.en). Used to land cuts and kinetic type on words |
 
 ## Re-render
 
@@ -46,7 +46,7 @@ run. `Html5Video` dropped frames (blank frames) under parallel rendering. See `C
 ## Swap the audio
 
 The mix is the only audio, and it is a single prop: `audioSrc` (default
-`episodes/01/audio/ep01_mix_final.wav`). `public/episodes/01/audio` is a symlink to `sound/mix/`.
+`episodes/01/audio/ep01_mix_v6.wav`, the v3 narration with a 21 s tail; `ep01_mix_final.wav` is the pre-refactor v2 mix). `public/episodes/01/audio` is a symlink to `sound/mix/`.
 - To make the swap permanent, change `defaultProps.audioSrc` of `Ep01-Episode` in `src/Root.tsx`.
 - To swap for one render, set `AUDIO=episodes/01/audio/ep01_mix_v5.wav node scripts/render-cut.mjs …`,
   and use `AUDIO=public/episodes/01/audio/… bash scripts/concat-cut.sh` for the mux.
@@ -56,44 +56,57 @@ The mix is the only audio, and it is a single prop: `audioSrc` (default
 
 ## Drop in the Veo clips
 
-The nine Flow/Veo rows (shots.md 1, 4, 18, 38, 43, 45a, 49a, 52, 59a) currently show a dark placeholder
-card: "AI CLIP {row}" plus a short description, with the "Reconstruction" caption.
-To use a real clip, save it as `episodes/01-everest-1996/flow/{row}.mp4`, for example `flow/45a.mp4`. A file
-named `{row}_take*.mp4` also works, and the first one in name order is used.
+The 15 AI clips (shots.md; final prompts in `../flow/VEO_PROMPTS.md`) show a dark placeholder card,
+"AI CLIP <ID>" plus a short description, until the file exists. Every one carries the "Reconstruction"
+caption, drawn above any overlay card.
+To use a real clip, save it as `episodes/01-everest-1996/flow/AI_CLIP_<ID>.mp4` (any case), for example
+`flow/AI_CLIP_HANSEN_95.mp4`. The older names `{id}.mp4` and `{id}_take*.mp4` still work.
 - Nothing else needs to change. `public/episodes/01/flow` is a symlink to that folder. The episode finds
   the file through `getStaticFiles()` at render time, and also through `build_edl.py`, which records it
-  in `edl.json`. The "Reconstruction" caption stays on.
-- Placements are capped at 8 s, the length of a Veo clip. A placement slightly longer than 8 s plays at
-  0.88–0.99× to fill it. Rows 1, 4, 43 and 52 are used more than once (for example row 1 in the
-  cold open, at "Hall had a rule" and at "Put yourself on that summit"), always from the clip's start.
+  in `edl.json`.
+- Placements are capped at 8 s, the length of a Veo clip; a longer slot plays the clip slightly slowed
+  (never below 0.8×). Each clip is placed at most twice; `build_edl.py` prints the table and reports a
+  PROBLEM if any clip goes over.
 - `episodes/*/flow/*.mp4` is gitignored.
 
 ## Adjust a shot
 
 Find the shot in `edl_table.md` (its note matches the comment in `build_edl.py`), then edit its line in
 `build_edl.py`. The constructors are:
-- `comp(start, "Ep01-…", row, note, offset=, rate=, props={…})` for any composition. `offset` is the
+- `comp(start, "Ep01-…", row, note, offset=, rate=, props={…})` for any full-screen composition. `offset` is the
   number of seconds into the card at which the shot starts, `rate` is its speed, and `props` overrides its defaults.
 - `foot(start, clip, …, trim=, rate=)` for stock footage. A clip that is too short is slowed
   automatically and reported.
 - `photo(start, key, …, kb(s0, s1, x0, y0, x1, y1), grade="cold"|"night"|"dusk")` for a Commons photo.
-  The Ken Burns move is scale plus a focal shift in %. The credit line is shown automatically.
+  The Ken Burns move is scale plus a focal shift in %. Keep each shift within (scale − 1) / 2 × 100 % so no edge shows.
+  Credits are NOT drawn on screen (they are in sources.md and the description).
 - `flow(start, row, …)`, `black(start, …)` and `chapter(start, cid, title)`. A chapter dips to black.
 - Overlays: `keyline(line)` (big serif line, word-timed), `kinetic(...)` (the cold-open type),
   `name(at, end, who, role)` (lower third), `hud(start, end, "Ep01-HUD-…", props)` and `dip(at, …)`.
+  Cards over picture: `hud(start, end, "Ep01-Radio-…", {"background": "none"})` (radio calls),
+  `punch(start, end, "2-5 WORDS", word_time, attribution, quoted=)` (quote punchline on the spoken word),
+  `ovl(start, end, "StatOverlay"|"BarsOverlay"|"OxygenHUD"|"HypoOverlay", props)` (src/Overlays),
+  `research(start, end, "Paal et al., 2016")` (the one short label a lens point gets) and
+  `clock(start, end, "HH:MM", label, end_text=, altitude=, turnaround=)` (summit-day story clock).
+  A shot with `xfade` dissolves from the previous one (the closing montage).
 
 Start times are `A("narration line text", "word", edge="s"|"e", off=seconds)`. Each shot runs until the
 next one starts. Rebuild, render stills around the change, then render.
 
 ## Editorial choices worth knowing
 
+- **Clean screen (30 Oct)**: the episode sets `EpisodeFinishContext.clean`, which hides every source
+  line, photo/map credit, footnote, "schematic" label and medical disclaimer in every card. Kept on
+  screen: "Reconstruction", footage captions, the disputed-fact tags ("some recalled 2 pm", "4:15 or 4:31
+  pm", "100–200 m", "according to Krakauer") and one short research label per lens point.
+
 - **Credits roll is off** (`SherpaRoll` with `namesOnly`). The 14 names appear one at a time as each is
-  spoken and hold through "…deserve to be remembered". Then comes the end screen. Every photo and
-  footage credit is on screen while it is visible, so source credits belong in the description. To
+  spoken and hold through "…deserve to be remembered". Then comes the end screen. Photo, map and
+  footage credits are not on screen (30 Oct): they are in sources.md and the description. To
   restore the roll, drop `namesOnly` and give the shot room.
-- **End screen vs audio**: the mix ends 8 s after the last word (1034.45 s). The end screen needs 20 s,
-  so the last ~13 s of the end screen are silent. A 20 s mix tail (`TAIL` in `sound/cues.py`) fixes this
-  with no change here.
+- **End screen vs audio**: mix v6 runs 21 s after the last word (TAIL 21.0 in `sound/cues.py`), so the
+  20 s end screen has sound to the end. The score cue MUS4 still ends ~8 s after the last word; the rest
+  is the faint air floor. For music to the end, MUS4 must be re-rendered to the longer slot.
 - **Mid-rolls**: black frames at 5:48.3–5:49.1 and 10:02.4–10:03.3 (place the ad breaks there). Dips to
   black are used only there and at the chapter and lens cards.
 - **Key lines** (text over picture): "Not all of them would come back down.", "So he waited.",
@@ -155,8 +168,8 @@ after they are graded into `renders/01-everest-1996/footage/`, added to `FOOT` (
 ## Stills added in the edit (for sources.md)
 
 These Wikimedia Commons photos were downloaded by the edit (no people from 1996, no identifiable people).
-They are in `remotion/public/episodes/01/photos/`, at most 2880 px wide, and each shows its credit line
-bottom-right while it is on screen. Please add them to sources.md, "Images and footage".
+They are in `remotion/public/episodes/01/photos/`, at most 2880 px wide. They are listed in sources.md,
+"Images and footage", and in the description; credits are no longer shown on screen.
 
 | File | Commons page | Licence | Credit line on screen | Used at |
 | --- | --- | --- | --- | --- |

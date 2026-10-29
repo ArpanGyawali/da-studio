@@ -7,7 +7,7 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
-import { Grain, Spindrift, Vignette } from "../brand/Atmosphere";
+import { Grain, Spindrift, useClean, Vignette } from "../brand/Atmosphere";
 import {
   clamp,
   COLORS,
@@ -81,6 +81,7 @@ const AxisTimeline: React.FC<TurnaroundTimelineProps> = (props) => {
   );
   const hasBelow = placed.some((a) => a.side === "below");
   const brandFx = props.brandFx ?? true;
+  const clean = useClean();
   const endOfMarkers = INTRO_SECONDS + placed.length * ARRIVAL_STEP_SECONDS;
 
   return (
@@ -156,7 +157,9 @@ const AxisTimeline: React.FC<TurnaroundTimelineProps> = (props) => {
       {props.legend && props.legend.length ? (
         <Legend lines={props.legend} />
       ) : null}
-      {props.sourceNote ? <SourceNote text={props.sourceNote} /> : null}
+      {props.sourceNote && !clean ? (
+        <SourceNote text={props.sourceNote} />
+      ) : null}
       {brandFx ? <Vignette strength={0.6} /> : null}
       {brandFx ? <Grain opacity={0.06} /> : null}
     </AbsoluteFill>

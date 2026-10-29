@@ -8,7 +8,7 @@ import {
   useVideoConfig,
 } from "remotion";
 import { z } from "zod";
-import { CardShell, Kicker, SourceLine } from "../brand/Atmosphere";
+import { CardShell, Kicker, SourceLine, useClean } from "../brand/Atmosphere";
 import {
   clamp,
   COLORS,
@@ -322,6 +322,7 @@ export const CompareBars: React.FC<CompareBarsProps> = (p) => (
 );
 
 const BarsContent: React.FC<CompareBarsProps> = (p) => {
+  const clean = useClean();
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const max = Math.max(...p.bars.map((b) => b.value));
@@ -411,7 +412,7 @@ const BarsContent: React.FC<CompareBarsProps> = (p) => {
           </div>
         );
       })}
-      {p.footnote ? (
+      {p.footnote && !clean ? (
         <div
           style={{
             position: "absolute",
@@ -475,6 +476,7 @@ const arcPath = (r: number, a0: number, a1: number) => {
 };
 
 const DialContent: React.FC<DayDialProps> = (p) => {
+  const clean = useClean();
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const R = 300;
@@ -646,7 +648,7 @@ const DialContent: React.FC<DayDialProps> = (p) => {
             opacity: interpolate(frame, [5 * fps, 5.8 * fps], [0, 1], clamp),
           }}
         >
-          {p.footnote}
+          {clean ? null : p.footnote}
         </div>
       </div>
     </AbsoluteFill>

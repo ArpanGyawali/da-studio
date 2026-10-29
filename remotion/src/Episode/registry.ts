@@ -3,7 +3,15 @@ import { ChapterCard } from "../ChapterCard/ChapterCard";
 import { OxygenCache, RopePlan, SouthColNight } from "../Diagrams/Diagrams";
 import { EndScreen, FootageLabel, LowerThird } from "../Extras/Extras";
 import { HeartRate, HypothermiaStages } from "../Hypothermia/Hypothermia";
+import { MountainProfile } from "../MountainProfile/MountainProfile";
 import { NamesOneByOne, ProfileCard, SherpaRoll } from "../Names/Names";
+import {
+  BarsOverlay,
+  HypoOverlay,
+  OxygenHUD,
+  ResearchLabel,
+  StatOverlay,
+} from "../Overlays/Overlays";
 import { QuoteCard } from "../QuoteCard/QuoteCard";
 import { RadioCall } from "../RadioCall/RadioCall";
 import { RouteMap } from "../RouteMap/RouteMap";
@@ -24,6 +32,7 @@ import { TwoAccounts } from "../TwoAccounts/TwoAccounts";
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const COMPONENTS: Record<string, React.FC<any>> = {
   ChapterCard,
+  BarsOverlay,
   ClockCard,
   CompareBars,
   CounterCard,
@@ -32,17 +41,22 @@ export const COMPONENTS: Record<string, React.FC<any>> = {
   EndScreen,
   FootageLabel,
   HeartRate,
+  HypoOverlay,
   HypothermiaStages,
   LowerThird,
+  MountainProfile,
   NamesOneByOne,
   OxygenCache,
+  OxygenHUD,
   ProfileCard,
   QuoteCard,
   RadioCall,
+  ResearchLabel,
   RopePlan,
   RouteMap,
   SherpaRoll,
   SouthColNight,
+  StatOverlay,
   StopwatchCard,
   StoryClockHUD,
   TurnaroundTimeline,

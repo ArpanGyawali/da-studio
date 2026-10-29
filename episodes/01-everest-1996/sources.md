@@ -107,6 +107,8 @@ Memoirs (leads and attributed recollections only; any quote needs a page number 
 | R11 | Y. Jiang et al., "A meta-analysis of multidimensional cognitive functions changes in different intensities of high-altitude hypoxia", *Brain and Behavior* 2025 | https://europepmc.org/article/PMC/PMC12451029 | Abstract only: 59 studies; "High-altitude hypoxia significantly impaired overall cognitive function"; significant above 2,500 m. Supporting line only |
 
 ## Images and footage (licence + credit line)
+
+From the 30 Oct 2026 edit, photo, map and footage credits are **no longer shown on screen** (and neither are source lines, "schematic" labels or footnotes): every credit below goes in the YouTube description (`publish/description.txt`, "Photos"). On screen stay only the "Reconstruction" tag on AI clips, the stock-footage captions ("Illustrative footage", place names), the disputed-fact tags and one short research label per lens point.
 | File | Source URL | Licence | Credit line to show |
 | --- | --- | --- | --- |
 | South Col / Everest (2009) | https://commons.wikimedia.org/wiki/File:Everest,_South_Col,_Himalayas.jpg | CC BY 4.0 | © Vyacheslav Argenberg, CC BY 4.0 |

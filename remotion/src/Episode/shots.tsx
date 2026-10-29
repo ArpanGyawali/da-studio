@@ -11,8 +11,8 @@ import {
   useVideoConfig,
 } from "remotion";
 import { Kicker, NightSky, Spindrift } from "../brand/Atmosphere";
-import { clamp, COLORS, DATA_FONT, DISPLAY_ITALIC, SAFE } from "../brand/theme";
-import { END_SLOTS, FootageLabel } from "../Extras/Extras";
+import { clamp, COLORS, DISPLAY_ITALIC } from "../brand/theme";
+import { END_SLOTS } from "../Extras/Extras";
 import { COMPONENTS } from "./registry";
 import type {
   CompShot,
@@ -153,39 +153,6 @@ export const PhotoShotView: React.FC<{ shot: PhotoShot }> = ({ shot }) => {
   );
 };
 
-// Small photo credit, bottom-right inside the TV-safe area (lower thirds and
-// footage captions use the bottom-left).
-export const PhotoCredit: React.FC<{ text: string }> = ({ text }) => {
-  const frame = useCurrentFrame();
-  const { fps, durationInFrames } = useVideoConfig();
-  const o = interpolate(
-    frame,
-    [0.3 * fps, 0.9 * fps, durationInFrames - 0.4 * fps, durationInFrames],
-    [0, 0.92, 0.92, 0],
-    clamp,
-  );
-  return (
-    <AbsoluteFill style={{ pointerEvents: "none" }}>
-      <div
-        style={{
-          position: "absolute",
-          right: SAFE.x + 40,
-          bottom: SAFE.y,
-          fontFamily: DATA_FONT,
-          fontSize: 22,
-          letterSpacing: 0.4,
-          color: COLORS.iceDim,
-          opacity: o,
-          textShadow: "0 1px 3px rgba(0,0,0,0.95), 0 0 16px rgba(6,10,18,0.9)",
-          whiteSpace: "nowrap",
-        }}
-      >
-        {text}
-      </div>
-    </AbsoluteFill>
-  );
-};
-
 // ---------------------------------------------------------------------------
 // Stock footage: graded MP4s from renders/01-everest-1996/footage (via the
 // public/episodes/01/footage symlink). Muted: the mix is the only audio.
@@ -210,8 +177,8 @@ export const FootageShotView: React.FC<{ shot: FootageShot }> = ({ shot }) => {
 
 // ---------------------------------------------------------------------------
 // Flow/Veo rows: a real clip from episodes/01-everest-1996/flow/ when present
-// (public/episodes/01/flow), else a dark placeholder card. Always captioned
-// "Reconstruction".
+// (public/episodes/01/flow), else a dark placeholder card. The episode draws the
+// "Reconstruction" caption above every overlay (Episode.tsx).
 // ---------------------------------------------------------------------------
 export const FlowShotView: React.FC<{ shot: FlowShot; file: string | null }> = ({
   shot,
@@ -229,7 +196,6 @@ export const FlowShotView: React.FC<{ shot: FlowShot; file: string | null }> = (
       ) : (
         <FlowPlaceholder row={shot.flowRow} desc={shot.desc} />
       )}
-      <FootageLabel text="Reconstruction" durationSeconds={1} />
     </AbsoluteFill>
   );
 };

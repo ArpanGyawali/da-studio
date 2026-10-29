@@ -13,6 +13,8 @@ type ShotBase = {
   note: string;
   start: number;
   end: number;
+  // Cross-dissolve from the previous shot over this many seconds (montages).
+  xfade?: number;
 };
 
 export type CompShot = ShotBase & {
@@ -43,6 +45,7 @@ export type FootageShot = ShotBase & {
 export type PhotoShot = ShotBase & {
   kind: "photo";
   src: string;
+  // Licence credit (kept in the EDL for sources.md / the description; not drawn).
   credit: string;
   kb: KenBurns;
   grade?: "cold" | "night" | "dusk";
@@ -132,15 +135,7 @@ export type CompOverlay = {
   offset: number;
 };
 
-export type CreditOverlay = {
-  kind: "credit";
-  id: string;
-  start: number;
-  end: number;
-  text: string;
-};
-
-export type Overlay = KeyLineOverlay | KineticOverlay | NameOverlay | CompOverlay | CreditOverlay;
+export type Overlay = KeyLineOverlay | KineticOverlay | NameOverlay | CompOverlay;
 
 export type Dip = {
   // Picture fades to black over `out` s ending at `at`, holds `hold` s, fades up over `in`.

@@ -33,14 +33,19 @@ export const radioCallSchema = z.object({
   context: z.string(),
   sourceNote: z.string(),
   durationSeconds: z.number().min(3).max(30),
+  // "none": transparent card over the episode's picture (scrim + vignette).
+  background: z.enum(["night", "none"]).optional(),
+  scrim: z.number().min(0).max(1).optional(),
 });
 
 export type RadioCallProps = z.infer<typeof radioCallSchema>;
 
 export const RadioCall: React.FC<RadioCallProps> = (p) => (
   <CardShell
-    snow={p.tone === "static"}
+    snow={p.tone === "static" && p.background !== "none"}
     tint={p.tone === "warm" ? "#1E1A17" : undefined}
+    background={p.background ?? "night"}
+    scrim={p.scrim ?? 0.55}
   >
     {p.tone === "warm" ? <WarmGlow /> : <StaticFlicker />}
     <Waveform tone={p.tone} />

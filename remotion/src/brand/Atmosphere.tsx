@@ -13,10 +13,17 @@ import { clamp, COLORS, DATA_FONT, SAFE } from "./theme";
 // When a card is embedded in the full episode (Ep01-Episode), the episode applies one
 // grain + vignette pass over the whole programme and cuts between shots itself, so
 // the per-card grain, vignette and edge fades switch off. Standalone renders are unchanged.
-export const EpisodeFinishContext = createContext<{ embedded: boolean }>({
+// `clean` (the episode sets it) hides every on-screen bibliographic line, photo/map
+// credit, footnote, schematic label and disclaimer: credits live in sources.md and the
+// YouTube description instead. Disputed-fact tags and "Reconstruction" labels stay.
+export const EpisodeFinishContext = createContext<{
+  embedded: boolean;
+  clean?: boolean;
+}>({
   embedded: false,
 });
 export const useEmbedded = () => useContext(EpisodeFinishContext).embedded;
+export const useClean = () => Boolean(useContext(EpisodeFinishContext).clean);
 
 // Film grain: four pre-baked noise tiles, swapped and shifted every frame.
 // Cheap to render (no per-frame SVG filters) and deterministic.
@@ -167,7 +174,8 @@ export const SourceLine: React.FC<{
 }> = ({ text, color = COLORS.slate, delay = 0.6 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  if (!text) return null;
+  const clean = useClean();
+  if (!text || clean) return null;
   return (
     <div
       style={{
@@ -194,13 +202,29 @@ export const SourceLine: React.FC<{
 
 // Standard full-frame card shell: sky, optional ridge, spindrift, grain, vignette,
 // and a fade to black over the last half second so clips cut cleanly.
+// background "none": transparent card for use as an overlay over footage/stills/AI
+// clips (no sky, no solid colour); a darkening scrim and a heavy vignette keep the
+// text legible over any picture.
 export const CardShell: React.FC<{
   children: React.ReactNode;
   ridge?: boolean;
   snow?: boolean;
   tint?: string;
   fadeOut?: boolean;
-}> = ({ children, ridge = false, snow = true, tint, fadeOut = true }) => {
+  background?: "night" | "none";
+  scrim?: number;
+}> = ({
+  children,
+  ridge = false,
+  snow = true,
+  tint,
+  fadeOut = true,
+  background = "night",
+  scrim = 0.5,
+}) => {
+  if (background === "none") {
+    return <OverlayShell scrim={scrim}>{children}</OverlayShell>;
+  }
   return (
     <AbsoluteFill style={{ backgroundColor: COLORS.night, overflow: "hidden" }}>
       <NightSky tint={tint} />
@@ -255,3 +279,30 @@ export const Kicker: React.FC<{
     {text}
   </div>
 );
+
+// Transparent shell: scrim + heavy vignette fade in over 0.4 s, out over the last 0.4 s.
+export const OverlayShell: React.FC<{
+  children: React.ReactNode;
+  scrim?: number;
+}> = ({ children, scrim = 0.5 }) => {
+  const frame = useCurrentFrame();
+  const { fps, durationInFrames } = useVideoConfig();
+  const o = interpolate(
+    frame,
+    [0, 0.4 * fps, durationInFrames - 0.4 * fps, durationInFrames - 1],
+    [0, 1, 1, 0],
+    clamp,
+  );
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none", opacity: o }}>
+      <AbsoluteFill style={{ backgroundColor: `rgba(3,6,12,${scrim})` }} />
+      <AbsoluteFill
+        style={{
+          background:
+            "radial-gradient(ellipse 75% 70% at 50% 50%, rgba(0,0,0,0) 45%, rgba(0,0,0,0.6) 100%)",
+        }}
+      />
+      {children}
+    </AbsoluteFill>
+  );
+};

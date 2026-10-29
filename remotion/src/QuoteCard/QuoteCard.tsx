@@ -22,7 +22,9 @@ import {
 export const quoteCardSchema = z.object({
   // "typewriter": characters type on. "kinetic": words rise in.
   // "statement": no quotation marks (a narrated fact, not someone's words).
-  style: z.enum(["typewriter", "kinetic", "statement"]),
+  // "punch": 2-5 words, large bold serif, centred, landing on the spoken word
+  // (pageStarts); the attribution is one small name line under it.
+  style: z.enum(["typewriter", "kinetic", "statement", "punch"]),
   kicker: z.string(),
   pages: z.array(z.string()).min(1).max(5),
   // Exact substring to tint amber on whichever page contains it.
@@ -35,6 +37,12 @@ export const quoteCardSchema = z.object({
   // Optional: start of each page in seconds from the card's start, to sync the pages
   // to the narration (the episode cut sets this). The last page then holds to the end.
   pageStarts: z.array(z.number().min(0)).optional(),
+  // "none": transparent card over the episode's picture (scrim + vignette).
+  background: z.enum(["night", "none"]).optional(),
+  // Punch style only: false drops the quotation marks (a paraphrase/statement).
+  quoted: z.boolean().optional(),
+  // Scrim strength for background "none" (0-1).
+  scrim: z.number().min(0).max(1).optional(),
 });
 
 export type QuoteCardProps = z.infer<typeof quoteCardSchema>;
@@ -53,9 +61,16 @@ export const QuoteCard: React.FC<QuoteCardProps> = (p) => {
       ? p.pageStarts
       : null;
   let at = 0.3;
+  const punch = p.style === "punch";
+  const bare = p.background === "none";
   return (
-    <CardShell snow ridge={p.style === "statement"}>
-      <Header kicker={p.kicker} />
+    <CardShell
+      snow={!bare}
+      ridge={p.style === "statement" && !bare}
+      background={p.background ?? "night"}
+      scrim={p.scrim ?? 0.45}
+    >
+      {punch ? null : <Header kicker={p.kicker} />}
       {p.pages.map((text, i) => {
         const isLast = i === p.pages.length - 1;
         const from = Math.round((synced ? synced[i] : at) * fps);
@@ -80,6 +95,8 @@ export const QuoteCard: React.FC<QuoteCardProps> = (p) => {
           >
             <Page
               text={text}
+              quoted={p.quoted ?? true}
+              attribution={punch ? p.attribution : ""}
               style={p.style}
               emphasis={p.emphasis}
               fadeOut={!isLast}
@@ -90,7 +107,9 @@ export const QuoteCard: React.FC<QuoteCardProps> = (p) => {
           </Sequence>
         );
       })}
-      <Attribution attribution={p.attribution} context={p.context} />
+      {punch ? null : (
+        <Attribution attribution={p.attribution} context={p.context} />
+      )}
       <SourceLine text={p.sourceNote} />
     </CardShell>
   );
@@ -162,9 +181,14 @@ const Page: React.FC<{
   emphasis: string;
   fadeOut: boolean;
   pageLabel: string;
-}> = ({ text, style, emphasis, fadeOut, pageLabel }) => {
+  quoted: boolean;
+  attribution: string;
+}> = ({ text, style, emphasis, fadeOut, pageLabel, quoted: q, attribution }) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
+  if (style === "punch") {
+    return <PunchPage text={text} quoted={q} attribution={attribution} />;
+  }
   const quoted = style !== "statement";
   const full = quoted ? `“${text}”` : text;
   const size =
@@ -279,6 +303,69 @@ const Page: React.FC<{
           }}
         >
           {pageLabel}
+        </div>
+      ) : null}
+    </AbsoluteFill>
+  );
+};
+
+// Punchline: a few words, slammed in on the spoken word, held; one small name line.
+const PunchPage: React.FC<{
+  text: string;
+  quoted: boolean;
+  attribution: string;
+}> = ({ text, quoted, attribution }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const inn = interpolate(frame, [0, 0.22 * fps], [0, 1], {
+    ...clamp,
+    easing: easeOut,
+  });
+  const full = quoted ? `“${text}”` : text;
+  const size = full.length > 22 ? 112 : full.length > 15 ? 132 : 150;
+  return (
+    <AbsoluteFill
+      style={{ alignItems: "center", justifyContent: "center", padding: "0 160px" }}
+    >
+      <div
+        style={{
+          fontFamily: DISPLAY_FONT,
+          fontVariantNumeric: "lining-nums",
+          fontWeight: 700,
+          fontSize: size,
+          lineHeight: 1.05,
+          letterSpacing: 1,
+          textAlign: "center",
+          textWrap: "balance",
+          textTransform: "uppercase",
+          color: COLORS.ice,
+          opacity: inn,
+          scale: String(interpolate(inn, [0, 1], [1.12, 1])),
+          textShadow: "0 3px 8px rgba(0,0,0,0.85), 0 10px 50px rgba(0,0,0,0.7)",
+        }}
+      >
+        {/* Words never break inside (e.g. "TURN-AROUND"); lines break between words. */}
+        {full.split(" ").map((w, i) => (
+          <React.Fragment key={i}>
+            {i > 0 ? " " : null}
+            <span style={{ whiteSpace: "nowrap" }}>{w}</span>
+          </React.Fragment>
+        ))}
+      </div>
+      {attribution ? (
+        <div
+          style={{
+            marginTop: 40,
+            fontFamily: DATA_FONT,
+            fontSize: 32,
+            letterSpacing: 1,
+            color: COLORS.iceDim,
+            textShadow: "0 2px 8px rgba(0,0,0,0.9)",
+            opacity: interpolate(frame, [0.5 * fps, 1.2 * fps], [0, 1], clamp),
+          }}
+        >
+          <span style={{ color: COLORS.amber }}>— </span>
+          {attribution}
         </div>
       ) : null}
     </AbsoluteFill>

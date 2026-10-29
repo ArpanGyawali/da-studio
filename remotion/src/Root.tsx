@@ -55,6 +55,11 @@ import {
 import { RadioCall, radioCallSchema } from "./RadioCall/RadioCall";
 import { RouteMap, routeMapSchema } from "./RouteMap/RouteMap";
 import {
+  MountainProfile,
+  mountainProfileSchema,
+} from "./MountainProfile/MountainProfile";
+import { summitDayPhase1 } from "./MountainProfile/presets";
+import {
   CompareBars,
   compareBarsSchema,
   CounterCard,
@@ -143,7 +148,7 @@ export const RemotionRoot: React.FC = () => {
           width={1920}
           height={1080}
           defaultProps={{
-            audioSrc: "episodes/01/audio/ep01_mix_final.wav",
+            audioSrc: "episodes/01/audio/ep01_mix_v6.wav",
           }}
         />
       </Folder>
@@ -285,6 +290,18 @@ export const RemotionRoot: React.FC = () => {
             sourceNote:
               "Sources: Krakauer, Outside, Sept 1996; Boukreev, letter, 31 Jul 1996; Fox, AAJ 1997; Himalayan Database",
           }}
+        />
+        {/* Elevation-vs-time profile; phase 2 = summitDayPhase2 via props. */}
+        <Composition
+          id="Ep01-Profile-SummitDay"
+          component={MountainProfile}
+          schema={mountainProfileSchema}
+          calculateMetadata={bySeconds}
+          durationInFrames={210}
+          fps={30}
+          width={WIDTH}
+          height={HEIGHT}
+          defaultProps={summitDayPhase1}
         />
         <Composition
           id="Ep01-Timeline-ColdOpen"

@@ -27,9 +27,12 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 EP = HERE.parent
 REPO = EP.parent.parent
-TIMINGS = EP / "voice_test/full_v2/timings_v2.csv"
-WORDS = HERE / "words_v2.json"
+TIMINGS = EP / "voice_test/full_v3/timings_v3.csv"
+WORDS = HERE / "words_v3.json"
 REGISTRY = json.loads((HERE / "registry.json").read_text())
+# Ep01-Profile-SummitDay presets (remotion/src/MountainProfile/presets.ts), exported by
+# `node scripts/export-profile-presets.mjs` in remotion/.
+PROFILE = json.loads((HERE / "profile_presets.json").read_text())
 FLOW_DIR = EP / "flow"
 FPS = 30
 
@@ -165,27 +168,43 @@ PHOTO = {
     "lhotse": ("photos/lhotse-horrell.jpg", "Lhotse, 2009 · Photo: Mark Horrell, CC BY-SA 3.0"),
     "sunset3": ("photos/everest-lhotse-makalu-sunset-nicholson.jpg", "Everest, Lhotse and Makalu at sunset, 2009 · Photo: Lindsey Nicholson, CC BY 2.0"),
 }
-# The nine Flow/Veo rows (shots.md); a clip at flow/{row}.mp4 or {row}_take*.mp4 replaces the card.
+# The 15 Flow/Veo clips (shots.md; prompts in ../flow/VEO_PROMPTS.md). Each clip is placed at
+# most twice. A file flow/AI_CLIP_<ID>.mp4 (any case), flow/<id>.mp4 or <id>_take*.mp4 replaces
+# the placeholder card. desc = the short description shown on the placeholder.
 FLOW = {
-    "1": "Summit ridge at 2 pm: wind plume, one anonymous climber from behind, standing still",
+    "1": "Summit ridge at 2 pm: wind plume, one anonymous climber in dark grey from behind, standing still",
     "4": "Frosted wristwatch on a down mitten, hands past 2",
     "18": "Night: a line of headlamps snaking up a snow ridge, stars above",
+    "18B": "Night: two distant anonymous silhouettes, one supporting the other",
     "38": "Oxygen regulator gauge, needle near empty, frost on the hose",
     "43": "Night whiteout on the col: one headlamp, a distant silhouette",
-    "45a": "Night blizzard: anonymous silhouettes crouched together, far away",
-    "49a": "Frost-covered VHF radio in a down mitten, transmit light blinking",
+    "45A": "Night blizzard: anonymous silhouettes crouched together, far away",
+    "49A": "Frost-covered VHF radio in a down mitten, transmit light blinking",
     "52": "Dawn on the South Col: torn tent fabric, empty ground, no people",
-    "59a": "Empty summit ridge at dusk, long wind plume, no people",
+    "59A": "Empty summit ridge at dusk, long wind plume, no people",
+    "HANSEN_95": "Deep snow and late light high on a ridge: a climber turns back (1995), no storm",
+    "ROPES_QUEUE": "A queue of anonymous climbers waiting on fixed ropes below a rock step",
+    "OXYGEN_BOTTLES": "Two orange oxygen cylinders half-buried in snow, no people",
+    "COL_MORNING": "A rescuer from behind, kneeling in fog on the col; no one else visible",
+    "WEATHERS_STANDS": "A lone distant silhouette rises and stumbles toward the tents",
 }
 FLOW_MAX = 8.0  # Veo clips are 8 s: keep each placement at or under this
+FLOW_USES_MAX = 2  # house rule: each AI clip at most twice
 
 
 def flow_file(row: str) -> str | None:
-    exact = FLOW_DIR / f"{row}.mp4"
-    if exact.exists():
-        return f"episodes/01/flow/{row}.mp4"
-    takes = sorted(FLOW_DIR.glob(f"{row}_take*.mp4"))
-    return f"episodes/01/flow/{takes[0].name}" if takes else None
+    files = {f.name.lower(): f.name for f in FLOW_DIR.glob("*.mp4")} if FLOW_DIR.exists() else {}
+    rid = row.lower()
+    for key in (f"ai_clip_{rid}.mp4", f"{rid}.mp4"):
+        if key in files:
+            return f"episodes/01/flow/{files[key]}"
+    takes = sorted(n for k, n in files.items() if k.startswith(f"{rid}_take"))
+    return f"episodes/01/flow/{takes[0]}" if takes else None
+
+
+# Altitudes shown in the story clock: only the two sourced heights (Patterson's map, sources.md).
+ALT_SUMMIT = "8,848 m"
+ALT_COL = "7,906 m"
 
 
 # ---------------------------------------------------------------------------
@@ -289,6 +308,36 @@ def hud(start, end, cid, props=None, offset=0.0):
                      "composition": cid, "component": reg["component"], "props": p, "offset": offset})
 
 
+def ovl(start, end, component, props, note="", offset=0.0):
+    """Transparent overlay drawn by a component (no Root.tsx composition needed)."""
+    OVERLAYS.append({"kind": "comp", "id": f"o{len(OVERLAYS) + 1:03d}", "start": round(start, 3), "end": round(end, 3),
+                     "composition": f"(overlay) {component}", "component": component, "props": props,
+                     "offset": offset, "note": note})
+
+
+def research(start, end, text):
+    """The ONE short research label a lens point gets on screen (bottom-right)."""
+    ovl(start, end, "ResearchLabel", {"text": text}, note="lens research label")
+
+
+def punch(start, end, text, word_t, attribution, quoted=True, note=""):
+    """2-5 punchline words in large serif over the picture, landing on the spoken word.
+    The scrim fades in just before the word, so the picture plays clean until then."""
+    start = max(start, word_t - 0.7)
+    ovl(start, end, "QuoteCard",
+        {"style": "punch", "kicker": "", "pages": [text], "emphasis": "", "attribution": attribution, "context": "",
+         "sourceNote": "", "holdSeconds": 0, "pageStarts": [round(max(0.0, word_t - start), 2)],
+         "background": "none", "quoted": quoted, "scrim": 0.3}, note=note)
+
+
+def clock(start, end, time, label, end_text=None, altitude=None, turnaround=False):
+    """Summit-day story clock (top-left): a fixed, sourced time; hidden by not placing it over cards with clocks."""
+    hud(start, end, "Brand-StoryClockHUD",
+        {"date": "10 MAY 1996", "fromTime": time, "toTime": time, "tickStart": 0, "tickEnd": 0.1, "label": label,
+         "endText": end_text, "altitude": altitude, "turnaroundTime": "13:00" if turnaround else None,
+         "turnaroundLabel": "1 pm" if turnaround else None})
+
+
 def dip(at, out=0.5, hold=0.8, inn=0.5, reason=""):
     DIPS.append({"at": round(at, 3), "out": out, "hold": hold, "in": inn, "reason": reason})
 
@@ -332,10 +381,12 @@ kinetic(A("Seventy minutes past the deadline", off=-0.1), A("And somewhere below
     {"text": "PAST THE DEADLINE", "at": A("Seventy minutes past the deadline", "past"), "size": 54, "y": 590, "font": "data",
      "weight": 600, "spacing": 20, "enter": "rise"},
 ])
-photo(A("And somewhere below him", off=-0.05), "hillary", "39", "'somewhere below him is a client': the ridge below the summit",
-      kb(1.05, 1.16, 3, 2, 5, 0))
-hud(A("And somewhere below him", off=0.2), A("He has spent years", off=-0.35), "Ep01-HUD-ColdOpen")
-flow(A("And somewhere below him", "Hall has a choice", off=-0.3), "1", "'Hall has a choice: turn him around, or wait'")
+# (AI row 1 is kept to two uses, the cold open and the close: the Hillary Step still now
+# holds through "Hall has a choice: turn him around, or wait")
+photo(A("And somewhere below him", off=-0.05), "hillary", "39",
+      "'somewhere below him is a client... Hall has a choice': the ridge below the summit, one long move",
+      kb(1.08, 1.22, 3, 2, 6, -1))
+hud(A("And somewhere below him", off=0.2), A("He has spent years", off=-0.35), "Ep01-HUD-ColdOpen", {"altitude": ALT_SUMMIT})
 foot(A("He has spent years", off=-0.35), "backpack_approach", "—", "'one of Everest's most careful guides': a loaded climber from behind")
 flow(A("Within the next thirty-six hours", off=-0.1), "43", "Flash-forward: the storm, under 'four people on his team will be dead'",
      blizzard=0.35)
@@ -346,27 +397,35 @@ comp(t_title, "Ep01-Title", "5", "Title card, hard cut from the cold open; holds
 CHAPTERS.append((0.0, "Cold open: 2:10 PM"))
 
 # ---- 2. SETUP ----
-# (the title holds under "In the spring of 1996...": the moraine drone is already in the cold open)
-foot(A("In the spring of 1996", "He was a", off=-0.1), "trial_establish", "7a", "Row 7a: the drone glide toward the peaks after the title")
-comp(A("In the spring of 1996", "between"), "Ep01-Stat-39Summits", "8", "Counter to 39 under 'thirty-nine climbers'")
-comp(A("His company, Adventure Consultants", off=-0.1), "Ep01-Stat-65000", "9", "$65,000 a head")
-# ($65,000 card holds under "What clients were really paying for was his judgement")
+# One stat overlay (39 summits, then $65,000) runs over the drone glide and a wide Base Camp still.
+foot(A("In the spring of 1996", "He was a", off=-0.1), "trial_establish", "7a",
+     "Row 7a: the drone glide toward the peaks; '39' lands on the word")
+photo(A("His company, Adventure Consultants", off=-0.1), "basecamp", "8/9",
+      "'$65,000 a head': Base Camp wide, slow drift (stat overlay continues)", kb(1.0, 1.08, 0, 0, 2, 1))
+ovl(A("In the spring of 1996", "39", off=-0.4), A("What clients were really paying for", "one rule", off=0.05), "StatOverlay",
+    {"kicker": "Rob Hall · Adventure Consultants", "joiner": "",
+     "items": [{"at": 0.4, "value": 39, "label": "climbers put on the summit, 1990–95", "color": "amber"},
+               {"at": A("His company, Adventure Consultants", "$65") - A("In the spring of 1996", "39", off=-0.4),
+                "value": 65000, "prefix": "$", "label": "per client", "color": "amber"}]},
+    note="Rows 8+9 merged: 39 summits and $65,000 as one overlay (S1)")
 t_ch1 = A("What clients were really paying for", "one rule", off=0.05)
 chapter(t_ch1, "Ep01-Chapter-1-TheRule", "The Rule", note="Chapter 1 lands on 'one rule'; 'Pick a turnaround time' plays over it")
 foot(A("Pick a turnaround time. Stick", edge="e", off=0.1), "map_hands", "9a", "'Hall told his team it would probably be one in the afternoon'",
      rate=0.95)
-photo(A("Hall told his team it would probably", "no matter", off=-0.1), "hillary", "—",
-      "'no matter how close they were to the top': climbers just below the summit", kb(1.3, 1.42, -8, 6, -10, 7))
-comp(A("With enough determination", off=-0.25), "Ep01-Quote-Hall", "10", "Hall's rule, pages on the spoken sentences",
-     page_words=[("With enough determination", None), ("With enough determination", "The trick")])
-# trial_trail (row 13) is the same drone source as trial_establish 41 s earlier: a still instead (see footage needs)
+photo(A("Hall told his team it would probably", "no matter", off=-0.1), "hillary", "10",
+      "'no matter how close they were to the top': climbers below the summit; Hall's rule lands over it", kb(1.3, 1.46, -8, 6, -11, 8))
+punch(A("With enough determination", off=-0.25), A("One of his clients knew", off=-0.15), "GET BACK DOWN ALIVE",
+      A("With enough determination", "get back down"), "Rob Hall, as Jon Krakauer reported it", note="Row 10: Hall's rule, punchline only (S1)")
+# trial_trail (row 13) is the same drone source as trial_establish: used once, at 5:56 (>3 min away)
 photo(A("One of his clients knew", off=-0.1), "southsummit", "13", "Doug Hansen introduced: the summit he had missed", kb(1.0, 1.1, 0, 0, 0, 3))
 name(A("One of his clients knew", "Doug Hansen", off=-0.05), A("A year earlier, on Hall's 1995", off=-0.4),
      "Doug Hansen", "Client, Hall's team")
 comp(A("A year earlier, on Hall's 1995", off=-0.15), "Ep01-RouteMap-Hansen1995", "11", "330 ft short, 1995")
-foot(A("Hall had felt sorry for him", off=-0.15), "boudhanath_stupa", "6", "'He talked Hansen into trying again': back in Kathmandu")
-comp(A("I want to get this thing done", off=-0.25), "Ep01-Quote-Hansen", "12", "Hansen's words, synced pages",
-     page_words=[("I want to get this thing done", None), ("I want to get this thing done", "I don't want")])
+flow(A("Hall had felt sorry for him", off=-0.15), "HANSEN_95", "1995: deep snow, late light, a climber turning back (in place of boudhanath_stupa)")
+photo(A("I want to get this thing done", off=-0.25), "everest", "12", "Hansen's words over Everest, wide and cold",
+      kb(1.04, 1.12, 0, -2, 0, 0))
+punch(A("I want to get this thing done", off=-0.25), A("A few minutes' walk down the glacier", off=-0.2), "GET THIS THING DONE",
+      A("I want to get this thing done", "get this thing"), "Doug Hansen, to Jon Krakauer, 1996", note="Row 12: punchline only (S1)")
 photo(A("A few minutes' walk down the glacier", off=-0.15), "basecamp", "—", "'a second team, Mountain Madness': tents, tighter",
       kb(1.3, 1.42, -6, -6, -9, -7))
 name(A("A few minutes' walk down the glacier", "Scott Fischer", off=-0.7), A("Its lead Sherpa, the sirdar", off=-0.25),
@@ -383,76 +442,120 @@ t_ch2 = A("And near the top, one man", edge="e", off=-0.45)
 chapter(t_ch2, "Ep01-Chapter-2-TheClimb", "The Climb", note="Chapter 2; 'At seven in the evening...' starts under it")
 photo(A("At seven in the evening", "the wind on the South", off=-0.4), "camp4", "17", "'the wind on the South Col suddenly dropped': dusk at Camp IV",
       kb(1.03, 1.1, 0, 0, -2, 1), grade="dusk")
-foot(A("At eleven-thirty-five, Hall's team", off=-0.05), "headlamp_night", "18", "Departure: headlamps and gear at night (real footage in place of AI row 18)")
+foot(A("At eleven-thirty-five, Hall's team", off=-0.05), "headlamp_night", "18", "Departure: headlamps and gear at night (real footage)")
 hud(A("At eleven-thirty-five, Hall's team", off=0.1), A("Fischer's team followed at midnight", off=-0.45), "Ep01-HUD-Departure",
-    {"tickStart": 1.2, "tickEnd": 6.0})
-comp(A("Fischer's team followed at midnight", off=-0.6), "Ep01-Stat-33Climbers", "20", "33 set out")
+    {"tickStart": 1.2, "tickEnd": 6.0, "altitude": ALT_COL})
+t_33 = A("Fischer's team followed at midnight", off=-0.6)
+flow(t_33, "18", "'thirty-three climbers set out': the line of headlamps (in place of the 33 card)")
+ovl(A("Fischer's team followed at midnight", "thirty", off=-0.3), A("Not all of them would come back down", off=-0.25), "StatOverlay",
+    {"kicker": "South Col, night of 9–10 May", "items": [{"at": 0.3, "value": 33, "label": "climbers set out for the summit", "color": "ice"}]},
+    note="Row 20: the 33 counter over AI row 18 (S1)")
 black(A("Not all of them would come back down", off=-0.25), "—", "Hook line on black")
 keyline("Not all of them would come back down", end=A("The plan depended on ropes", off=-0.1))
 comp(A("The plan depended on ropes", off=-0.05), "Ep01-RouteMap-Ascent", "19", "'fix lines on the steep sections': the route draws",
      props={"drawStart": 0.4, "drawEnd": 5.2})
 t_rope = A("The plan depended on ropes", "were meant", off=-0.3)
-SHOTS[-1]["compSecondsOverride"] = None
-comp(t_rope, "Ep01-Diagram-RopePlan", "21", "Rope plan; the line fails on 'It didn't happen that way'",
-     props={"failAt": round(A("It didn't happen that way") - t_rope, 2)})
-comp(A("We're going to fix line tomorrow", off=-0.3), "Ep01-TwoAccounts-Ropes", "22", "Ang Dorje vs Lopsang")
+flow(t_rope, "ROPES_QUEUE", "Row 21: the queue below the Hillary Step under 'were meant to go ahead and fix lines... It didn't happen'")
+comp(A("We're going to fix line tomorrow", off=-0.3), "Ep01-TwoAccounts-Ropes", "22", "Ang Dorje vs Lopsang: clean split screen, verbatim words",
+     props={"variant": "split", "kicker": "", "footer": "",
+            # S7 (FRONTLINE, Ang Dorje): "But next morning, he didn't come early."
+            "left": {"who": "ANG DORJE", "where": "", "text": "He didn't come early.", "verbatim": True},
+            # S5 / S40 (Lopsang's letters, Aug 1996): "Rob Hall's group left 45 minutes ahead of us."
+            "right": {"who": "LOPSANG JANGBU", "where": "", "text": "Rob Hall's group left 45 minutes ahead of us.", "verbatim": True}})
 foot(A("And he was busy", off=-0.3), "trekkers_queue", "24", "Short-roping / the slope", trim=0.0, rate=0.9)
 comp(A("Whatever the reason, the ropes weren't ready", "Climbers stacked", off=-0.6), "Ep01-Stat-NearlyAnHour", "25",
      "Nearly an hour")
 foot(A("And on the mountain, an hour is everything", off=-0.1), "iceaxe_silhouette", "—", "'an hour is everything': an axe biting into ice")
 foot(A("By half past eleven, three of Hall's clients", off=-0.3), "crampons_fixedrope", "—", "'worried about the pace': crampons on the fixed rope")
-photo(A("By half past eleven, three of Hall's clients", "Stuart Hutchison", off=-0.5), "highcamp", "—", "11:30: the summit still far above the camp",
-      kb(1.04, 1.14, 0, 3, 0, 5))
+t_1130 = A("By half past eleven, three of Hall's clients", "Stuart Hutchison", off=-0.5)
+photo(t_1130, "highcamp", "26", "11:30: the summit still far above the camp; Hutchison's words land over it",
+      kb(1.07, 1.2, 0, 3, 0, 6))
 name(A("By half past eleven, three of Hall's clients", "Stuart Hutchison", off=-0.1), A("Hutchison said later", off=-0.35),
      "Stuart Hutchison", "Client, Hall's team")
-comp(A("Hutchison said later", off=-0.2), "Ep01-Quote-Hutchison", "26", "Hutchison: the 1 P.M. turnaround")
+punch(A("Hutchison said later", off=-0.2), A("Taske did the arithmetic", off=-0.2), "1 P.M. TURN-AROUND TIME",
+      A("Hutchison said later", "one"), "Stuart Hutchison, Hall's client", note="Row 26: punchline only (S1)")
+# Summit-day story clock (top-left) from 11:30 am: times only from sourced events (S1, S7, S11).
+clock(t_1130, A("Taske did the arithmetic", off=-0.2), "11:30", "Summit day", end_text="~11:30 AM")
 comp(A("Taske did the arithmetic", off=-0.2), "Ep01-Timeline-TurnedBack", "27", "Three turned back; 'They all made it home' lands on 'The rule worked'",
      rate=0.9)
 foot(A("At one-seventeen, the journalist", off=-0.3), "summit_ridge", "28a", "Krakauer leaves the summit", trim=0.0, rate=0.9)
+clock(A("At one-seventeen, the journalist", off=-0.1), A("The rule said one o'clock", off=-0.3), "13:17", "Summit",
+      altitude=ALT_SUMMIT, turnaround=True)
 name(A("At one-seventeen, the journalist", "Jon Krakauer", off=-0.1), A("The rule said one o'clock", off=-0.4),
      "Jon Krakauer", "Journalist, Hall's client")
-comp(A("The rule said one o'clock", off=-0.3), "Ep01-Timeline-Full", "29", "Summit clock builds: 1 pm (some heard 2 pm); Hall's marker",
-     offset=0.3, rate=1.0)
+comp(A("The rule said one o'clock", off=-0.3), "Ep01-Profile-SummitDay", "29",
+     "Mountain profile, phase 1: 1 pm lands on 'one o'clock', the hedge on 'heard two', Hall on top (carries its own clock)",
+     props=copy.deepcopy(PROFILE["summitDayPhase1"]))
 t_ch3 = A("Either way, at two-ten", off=-0.25)
 chapter(t_ch3, "Ep01-Chapter-3-210PM", "2:10 PM", note="Chapter 3 card reads 2:10 PM as he says 'at two-ten, Rob Hall was still on top'")
-comp(A("At two-thirty, Hall radioed", off=-0.45), "Ep01-Radio-JustInSight", "30", "'just in sight'")
-flow(A("Hall had a rule. One o'clock", off=-0.15), "1", "The man on the summit, waiting")
+t_jis = A("At two-thirty, Hall radioed", off=-0.45)
+photo(t_jis, "everest", "30", "'just in sight' over the summit; 'Hall had a rule' holds on it (AI row 1 kept to two uses)",
+      kb(1.12, 1.24, 2, 4, 3, 7), grade="dusk")
+hud(t_jis, A("Hall had a rule. One o'clock", off=-0.15), "Ep01-Radio-JustInSight", {"background": "none"})
 hud(A("Hall had a rule. One o'clock", off=0.15), A("And Hall knew it", off=-0.1), "Ep01-HUD-SummitWait",
-    {"fromTime": "14:30", "tickStart": 1.0, "tickEnd": 12.0})
+    {"fromTime": "14:30", "tickStart": 1.0, "tickEnd": 12.0, "altitude": ALT_SUMMIT})
 photo(A("But Hansen had been here before", "A year earlier", off=-0.2), "southsummit", "—",
       "'three hundred and thirty feet below this summit'", kb(1.2, 1.32, 2, -3, 4, -5))
 comp(A("And Hall knew it", off=-0.1), "Ep01-Timeline-ColdOpen", "31", "+70 and counting under the accelerating tick",
      offset=3.0, rate=1.0)
 black(A("So he waited", off=-0.08), "—", "Dead stop: 'So he waited.'")
 keyline("So he waited", end=A("After three o'clock, Doug Hansen", off=-0.05), size=96)
-comp(A("After three o'clock, Doug Hansen", off=-0.05), "Ep01-Timeline-Full", "31", "Hansen after 3 pm; 'Hall waited more than an hour'",
-     offset=5.2, rate=1.12)
+comp(A("After three o'clock, Doug Hansen", off=-0.05), "Ep01-Profile-SummitDay", "31",
+     "Mountain profile, phase 2: Hansen tops out after 3 pm; 'Hall waited more than an hour' (carries its own clock)",
+     props=copy.deepcopy(PROFILE["summitDayPhase2"]))
 # (the ISS still runs from "But while Hall waited": no second Ama Dablam)
 foot(A("But while Hall waited, something else", off=-0.15), "storm_clouds_dark", "—", "'something else was changing': dark cloud building")
 photo(A("The air pressure over Everest", off=-0.2), "iss", "62", "'over Everest': from orbit", kb(1.02, 1.12, 0, 0, 1, 1))
 
 # ---- MID-ROLL 1 ----
 t_mr1 = float([r for r in ROWS if r["kind"] == "midroll"][0]["start_s"])
+clock(A("But while Hall waited, something else", off=0.1), t_mr1 - 0.5, "15:00", "Summit", end_text="AFTER 3 PM",
+      altitude=ALT_SUMMIT, turnaround=True)
 dip(t_mr1, out=0.5, hold=0.8, inn=0.0, reason="MID-ROLL 1 (riser hard-ends on the break)")
 black(t_mr1, "32", "MID-ROLL 1: black")
 
-# ---- LENS 1 ----
+# ---- LENS 1 (out of story time: no story clock) ----
 t_lens1 = t_mr1 + 0.8
 chapter(t_lens1, "Ep01-Lens-PlanContinuation", "Plan continuation", row="33", note="Lens 1 card fades up after the break")
 SHOTS[-1]["minSeconds"] = 6.0
-foot(A("The answer isn't only about mountains", off=-0.2), "plane_approach", "35", "Not only mountains: the take-off")
-comp(A("Safety researchers have a name for it", "People keep", off=-0.3), "Ep01-Statement-Lopsang", "33",
+foot(A("The answer isn't only about mountains", off=-0.2), "trial_trail", "13",
+     "'isn't only about mountains': the drone over the moraine (other section of the trial source, 5 min after trial_establish)")
+t_def = A("Safety researchers have a name for it", off=-0.15)
+comp(t_def, "Ep01-Statement-Lopsang", "33",
      "Definition card: plan continuation (statement in the lens style)",
      props={"style": "statement", "kicker": "Plan continuation",
             "pages": ["People keep following a plan after the conditions that made it safe have changed."],
-            "emphasis": "after the conditions", "sourceNote": "Sources: Orasanu & Martin, NASA Ames, 1998; Orasanu, Fischer & Davison, IFAC 2002",
-            "holdSeconds": 1})
-comp(A("Researchers at M-I-T", off=-0.15), "Ep01-Stat-MITStorms", "36", "51% vs 15%")
+            "emphasis": "after the conditions", "sourceNote": "", "holdSeconds": 1},
+     page_words=[("Safety researchers have a name for it", "People keep")])
+research(t_def, A("Researchers at M-I-T", off=-0.15), "Orasanu & Martin, NASA Ames, 1998")
+t_mit = A("Researchers at M-I-T", off=-0.15)
+# plane_approach is 30 fps: keep it at >= 0.8x (slower judders); a cloud still takes the rest of the slot.
+foot(t_mit, "plane_approach", "35/36", "The take-off, slightly slowed, under the MIT study; the 51% / 15% bars sit over it",
+     rate=0.85)
+photo(t_mit + (FOOT["plane_approach"] - 0.07) / 0.85, "duskclouds", "36", "Cloud tops, tight crop, under the bars (aviation-neutral sky)",
+      kb(1.6, 1.7, 0, -14, 2, -15), grade="night")
+ovl(t_mit, A("Close to the goal. Behind the clock", off=-0.2), "BarsOverlay",
+    {"kicker": "Storm in the way, near the airport", "title": "Flew into it", "max": 60,
+     "bars": [{"at": A("Researchers at M-I-T", "more than 15") - t_mit, "label": "Planes more than 15 minutes late",
+               "value": 51, "display": "51%", "color": "red"},
+              {"at": A("Planes on schedule") - t_mit, "label": "Planes on schedule", "value": 15, "display": "15%",
+               "color": "cold"}]},
+    note="Row 36: R2 bars over the plane footage")
+research(t_mit, A("Close to the goal. Behind the clock", off=-0.2), "MIT Lincoln Lab study, 1999")
 black(A("Close to the goal. Behind the clock", off=-0.2), "—", "Typographic beat: the lens in one line")
 keyline("Close to the goal. Behind the clock", end=A("Everest has its own version", off=-0.2), text="Close to the goal. Behind the clock.", size=84)
 photo(A("Everest has its own version", off=-0.2), "iss_northcol", "—", "'Everest has its own version of this data'",
       kb(1.04, 1.14, 2, 2, -2, -1))
-comp(A("Everest has its own version", "A study", off=-0.2), "Ep01-Stat-SummitDial", "37", "9-10 am vs 1-2 pm")
+t_firth = A("Everest has its own version", "A study", off=-0.2)
+photo(t_firth, "sunset3", "37", "Row 37: Everest, Lhotse and Makalu, cold and wide; one comparison lands on the words",
+      kb(1.04, 1.14, -2, 0, 2, 2))
+t_dial = A("Everest has its own version", "one to two", off=-0.6)
+ovl(t_dial, A("None of this makes Hall careless", off=-0.2), "StatOverlay",
+    {"kicker": "Everest deaths 1921–2006 · median summit time", "joiner": "vs",
+     "items": [{"at": 0.6, "display": "1–2 PM", "label": "climbers who died after summiting", "color": "red"},
+               {"at": A("Those who survived") - t_dial, "display": "9–10 AM", "label": "climbers who survived", "color": "cold"}]},
+    note="Row 37: one bold comparison over the still (R1)")
+research(t_dial, A("None of this makes Hall careless", off=-0.2), "Firth et al., BMJ 2008")
 # (row 4 watch clip runs from "None of this makes Hall careless")
 flow(A("None of this makes Hall careless", off=-0.2), "4", "'The plan was right when it was made. Each extra minute felt small'")
 flow(A("Each extra minute felt small", "And every one", off=-0.2), "38", "'judged by a brain short of oxygen'")
@@ -462,14 +565,25 @@ t_ch4 = A("By four o'clock, snow was falling", off=-0.6)
 chapter(t_ch4, "Ep01-Chapter-4-TheStorm", "The Storm", note="Chapter 4; 'By four o'clock, snow was falling' under it")
 foot(A("A weather study would later", off=-0.25), "blizzard_whiteout", "38a", "Snow falling; 'should have provided a warning'",
      rate=1.0)
-photo(A("At around four-fifteen, the accounts say", off=-0.2), "hillary", "39", "Above the Hillary Step", kb(1.12, 1.24, -3, 3, -6, 4))
-hud(A("At around four-fifteen, the accounts say", off=0.1), A("He and Hansen needed oxygen", off=-0.6), "Ep01-HUD-OxygenCall")
-comp(A("He and Hansen needed oxygen", off=-0.6), "Ep01-Radio-Oxygen", "40", "'He and Hansen need oxygen'")
+clock(A("A weather study would later", off=-0.1), A("At around four-fifteen, Hall came", off=-0.2), "16:00", "Snow falling")
+t_412 = A("At around four-fifteen, Hall came", off=-0.2)
+photo(t_412, "hillary", "39/40", "Above the Hillary Step; Hall's oxygen call lands over it", kb(1.12, 1.28, -3, 3, -7, 5))
+hud(A("At around four-fifteen, Hall came", off=0.1), A("He and Hansen needed oxygen", off=-0.6), "Ep01-HUD-OxygenCall")
+hud(A("He and Hansen needed oxygen", off=-0.6), A("There were full bottles waiting", off=-0.15), "Ep01-Radio-Oxygen",
+    {"background": "none", "stampNote": "Accounts differ"})
 t_oxy = A("There were full bottles waiting", off=-0.15)
-comp(t_oxy, "Ep01-Diagram-OxygenCache", "41", "Full bottles; Harris's report; 'They weren't.' on the word",
-     props={"callAt": round(A("There were full bottles waiting", "Andy Harris") - t_oxy, 2),
-            "revealAt": round(A("They weren't") - t_oxy, 2)})
-flow(A("From his camp on a nearby peak", off=-0.3), "49a", "Cotter's calls: the radio in the mitten")
+flow(t_oxy, "OXYGEN_BOTTLES", "Row 41: two orange cylinders in the snow at the cache")
+photo(t_oxy + 8.0, "southsummit", "41", "The South Summit at night under 'the bottles there were empty... They weren't.'",
+      kb(1.25, 1.34, -4, 2, -5, 3), grade="night")
+ovl(t_oxy, A("From his camp on a nearby peak", off=-0.3), "OxygenHUD",
+    {"calloutAt": 0.5, "callout": "SOUTH SUMMIT CACHE: 2 FULL CYLINDERS",
+     "glitchAt": round(A("There were full bottles waiting", "empty") - t_oxy, 2), "glitchText": "REPORTED AS ‘EMPTY’",
+     "attribution": "Andy Harris, by radio — according to Krakauer",
+     "revealAt": round(A("They weren't") - t_oxy, 2), "revealText": "They weren't."},
+    note="Row 41: HUD callout; Harris's report glitches red; 'They weren't.' on the word (S1)")
+clock(t_oxy, A("From his camp on a nearby peak", "Hall stayed", off=-0.3), "16:15", "Hall's call for oxygen",
+      end_text="4:15 OR 4:31 PM")
+flow(A("From his camp on a nearby peak", off=-0.3), "49A", "Cotter's calls: the radio in the mitten")
 name(A("From his camp on a nearby peak", "Guy Cotter", off=-0.1), A("From his camp on a nearby peak", "Hall stayed", off=-0.45),
      "Guy Cotter", "Guide, on Pumori by radio")
 black(A("From his camp on a nearby peak", "Hall stayed", off=-0.3), "—", "'Hall stayed.' on black")
@@ -485,7 +599,7 @@ flow(A("Below, a group of climbers led by", off=-0.2), "43", "Lost in the whiteo
 t_col = A("Eleven people huddled together", off=-0.4)
 comp(t_col, "Ep01-Map-SouthColNight", "45", "South Col schematic; sky clears on the word", blizzard=0.4,
      props={"stormFrom": 0.8, "clearAt": round(A("Eleven people huddled together", "When the sky") - t_col, 2)})
-flow(A("Fischer's other guide, Anatoli Boukreev", off=-0.2), "45a", "The huddle; Boukreev goes out alone", blizzard=0.35)
+flow(A("Fischer's other guide, Anatoli Boukreev", off=-0.2), "45A", "The huddle; Boukreev goes out alone", blizzard=0.35)
 name(A("Fischer's other guide, Anatoli Boukreev", "Anatoli Boukreev", off=-0.1), A("Two of Hall's clients were left", off=-0.4),
      "Anatoli Boukreev", "Guide, Mountain Madness")
 foot(A("Two of Hall's clients were left", off=-0.25), "tent_frost_wind", "—", "Left out on the ice: a tent in the wind (soft upscale: short cut)", blizzard=0.35)
@@ -494,25 +608,36 @@ photo(A("Two of Hall's clients were left", "Beck Weathers", off=-0.25), "camp4",
 SHOTS[-1]["blizzard"] = 0.45
 name(A("Two of Hall's clients were left", "Beck Weathers", off=-0.1), A("Higher up, Scott Fischer had collapsed", off=-0.35),
      "Beck Weathers", "Client, Hall's team")
-flow(A("Higher up, Scott Fischer had collapsed", off=-0.25), "18", "'Higher up': headlamps on the ridge at night")
-comp(A("In his own words: \"From the South Summit", off=-0.1), "Ep01-Quote-LopsangFischer", "46", "Lopsang's letter, a page per sentence",
-     page_words=[("In his own words: \"From the South Summit", "From the South"),
-                 ("In his own words: \"From the South Summit", "There I waited"),
-                 ("Finally, he threatened me", None)])
-flow(A("The Taiwanese team leader Makalu Gau", off=-0.2), "43", "Gau, stranded near them", blizzard=0.35)
+t_18b = A("Higher up, Scott Fischer had collapsed", off=-0.25)
+flow(t_18b, "18B", "'Higher up': two distant silhouettes, one supporting the other, at night")
+photo(t_18b + 8.0, "southsummit", "46", "'From the South Summit I physically dragged him': the South Summit at night",
+      kb(1.07, 1.18, 3, -2, 1, -4), grade="night")
+punch(A("In his own words: \"From the South Summit", off=-0.1), A("The Taiwanese team leader Makalu Gau", off=-0.3), "SAVE HIM OR DIE",
+      A("In his own words: \"From the South Summit", "save him or die"), "Lopsang Jangbu Sherpa, letter, August 1996",
+      note="Row 46: punchline only (S5, S40)")
+photo(A("The Taiwanese team leader Makalu Gau", off=-0.2), "lhotse", "47", "Gau, stranded near them: night on the ridge (not AI row 43 again)",
+      kb(1.15, 1.26, 2, 4, 0, 6), grade="night")
+SHOTS[-1]["blizzard"] = 0.3
 name(A("The Taiwanese team leader Makalu Gau", "Makalu Gau", off=-0.1), A("The Taiwanese team leader Makalu Gau", "shouting", off=-0.25),
      "Makalu Gau", "Leader, Taiwanese team")
-comp(A("The Taiwanese team leader Makalu Gau", "shouting", off=-0.25), "Ep01-Quote-Gau", "47", "'Scott, move, move!'; held under 'What isn't disputed'")
-photo(A("At two-forty-six in the morning", off=-0.2), "pumori", "—", "2:46 am: Cotter's camp on Pumori", kb(1.05, 1.15, -2, 2, -3, 3), grade="night")
+punch(A("The Taiwanese team leader Makalu Gau", "shouting", off=-0.25), A("At two-forty-six in the morning", off=-0.2),
+      "SCOTT, MOVE, MOVE!", A("The Taiwanese team leader Makalu Gau", "Scott move"), "Makalu Gau, PBS FRONTLINE, 2008",
+      note="Row 47: punchline only (S7)")
+photo(A("At two-forty-six in the morning", off=-0.2), "pumori", "42", "2:46 am: Cotter's camp on Pumori; the broken call lands over it",
+      kb(1.05, 1.2, -2, 2, -4, 4), grade="night")
 hud(A("At two-forty-six in the morning", off=0.1), A("At two-forty-six in the morning", "It might", off=-0.35), "Ep01-HUD-Night",
     {"toTime": "02:46", "tickStart": 0, "tickEnd": 0, "label": "Heard on Pumori"})
-comp(A("At two-forty-six in the morning", "It might", off=-0.35), "Ep01-Radio-KeepMoving", "42", "'Keep moving! Keep going!'")
+hud(A("At two-forty-six in the morning", "It might", off=-0.35), A("At four-forty-three, Hall called again", off=-0.15),
+    "Ep01-Radio-KeepMoving", {"background": "none"})
 photo(A("At four-forty-three, Hall called again", off=-0.15), "startrail", "—", "4:43 am: stars over the Khumbu", kb(1.02, 1.1, 0, 0, 0, 2),
       grade="dusk")
 hud(A("At four-forty-three, Hall called again", off=0.0), A("It had taken him more than twelve hours", off=-0.3), "Ep01-HUD-Night",
     {"tickStart": 0.2, "tickEnd": 1.6})
 comp(A("It had taken him more than twelve hours", off=-0.3), "Ep01-Stat-12Hours", "48", "12+ hours vs half an hour", blizzard=0.3)
-comp(A("When base camp asked about Doug", off=-0.3), "Ep01-Radio-DougNotHere", "49", "'Doug's not here' (the card carries the words)")
+photo(A("When base camp asked about Doug", off=-0.3), "iss", "49", "'Doug's not here': Everest from orbit, at night grade",
+      kb(1.25, 1.35, 1, 3, 2, 4), grade="night")
+hud(A("When base camp asked about Doug", off=-0.3), A("And at first light, down on the Col", off=-0.2), "Ep01-Radio-DougNotHere",
+    {"background": "none"})
 photo(A("And at first light, down on the Col", off=-0.2), "camp4", "51", "Hook into the break: first light from Camp IV",
       kb(1.12, 1.03, 2, 1, 0, 0), grade="dusk")
 hud(A("And at first light, down on the Col", off=0.3), A("And at first light, down on the Col", edge="e", off=-0.2),
@@ -530,47 +655,55 @@ chapter(t_ch5, "Ep01-Chapter-5-FirstLight", "First Light", note="Chapter 5 after
 flow(A("Early that morning, Stuart Hutchison", off=0.1), "52", "Dawn on the col, no people")
 photo(A("He found them. Twenty feet apart", off=-0.15), "duskclouds", "—", "'He found them': cold blue light above the clouds, no people",
       kb(1.0, 1.1, 0, 0, 1, 2), grade="dusk")
-foot(A("Namba's skin was the colour", "Weathers", off=-0.3), "icicles_macro", "—", "'caked in frost': ice, close")
-comp(A("She was very near death", off=-0.3), "Ep01-Quote-Hutchison", "—", "Hutchison's words at the col (new pages, same card)",
-     props={"style": "kinetic", "kicker": "The South Col, 11 May",
-            "pages": ["She was very near death. I didn't know what to do.",
-                      "[Weathers] was as close to death as a person can be and still be breathing."],
-            "emphasis": "", "attribution": "Stuart Hutchison",
-            "context": "on Yasuko Namba and Beck Weathers, as reported by Jon Krakauer",
-            "sourceNote": "Source: Krakauer, Outside, Sept 1996", "holdSeconds": 1},
-     page_words=[("She was very near death", None), ("Weathers, he said", "was as close")])
-flow(A("Hutchison turned to the Sherpas", off=-0.2), "52", "The col in daylight, no people")
-comp(A("As Krakauer reported his reasoning", off=-0.2), "Ep01-Statement-Lopsang", "—",
-     "Lhakpa Chhiri's reasoning as Krakauer reported it (statement, not a quote)",
-     props={"style": "statement", "kicker": "Lhakpa Chhiri's advice, as Krakauer reported it",
-            "pages": ["Even if they could be dragged back to the tents, they would die before they could be carried down.",
-                      "Trying would put everyone else on the Col at risk."],
-            "emphasis": "", "sourceNote": "Source: Krakauer, Outside, Sept 1996", "holdSeconds": 1},
-     page_words=[("As Krakauer reported his reasoning", "even if"), ("As Krakauer reported his reasoning", "and trying")])
+foot(A("Namba's skin was the colour", off=-0.1), "icicles_macro", "—", "'caked in frost': ice, close")
+t_cm = A("Namba's skin was the colour", "Weathers", off=-0.3)
+flow(t_cm, "COL_MORNING", "A rescuer from behind, kneeling in fog; 'very near death' lands over it")
+punch(A("She was very near death", off=-0.3), A("Hutchison turned to the Sherpas", off=-0.2), "VERY NEAR DEATH",
+      A("She was very near death", "very near death"), "Stuart Hutchison, as Jon Krakauer reported it",
+      note="Hutchison at the col: punchline only (S1)")
+photo(t_cm + 8.0, "highcamp", "—", "'as close to death as a person can be' / the Sherpas' advice: tents below the summit",
+      kb(1.12, 1.24, -3, -2, -5, -1), grade="night")
+t_lay = A("Hutchison turned to the Sherpas", "where they lay", off=-0.15)
+photo(A("As Krakauer reported his reasoning", off=-0.2), "duskclouds", "—", "Lhakpa Chhiri's reasoning: cold light above the clouds, a second crop",
+      kb(1.25, 1.35, 4, 3, 6, 4), grade="night")
+punch(t_lay, A("Hutchison decided he was right", off=0.4), "WHERE THEY LAY", t_lay + 0.15,
+      "Lhakpa Chhiri's advice, as Krakauer reported it", quoted=False,
+      note="Lhakpa Chhiri: a paraphrase, no quotation marks (S1)")
 photo(A("But understanding that someone is dying", off=-0.2), "iss_northcol", "—", "'Deciding that nothing more can be done'",
       kb(1.15, 1.26, -3, 2, -5, 1), grade="night")
 foot(A("Most of the climbers on the Coll were going", "No one had", off=-0.6), "trekkers_setout", "24", "'No one had strength to spare' (other section of the trekkers source, 7 min after the queue)", rate=0.8)
 black(A("They let Weathers and Namba be", off=-0.15), "—", "'They let Weathers and Namba be.' on black")
 keyline("They let Weathers and Namba be", end=A("Jon Krakauer would later call it", off=-0.1), size=84)
-comp(A("Jon Krakauer would later call it", off=-0.15), "Ep01-Quote-Hutchison", "—", "Krakauer: 'a classic act of triage'",
-     props={"style": "kinetic", "kicker": "Camp IV, 11 May",
-            "pages": ["a classic act of triage", "nobody doubted that it was the correct thing to do"],
-            "emphasis": "", "attribution": "Jon Krakauer", "context": "Outside, September 1996",
-            "sourceNote": "Source: Krakauer, Outside, Sept 1996", "holdSeconds": 1},
-     page_words=[("Jon Krakauer would later call it", None), ("And when Hutchison told the others", "nobody doubted")])
-photo(A("Nobody doubted the decision", off=-0.2), "lhotse_sunset", "—", "'any less devastating'", kb(1.08, 1.0, -1, 1, 0, 0), grade="dusk")
+photo(A("Jon Krakauer would later call it", off=-0.15), "lhotse_sunset", "—",
+      "'a classic act of triage' ... 'any less devastating': Lhotse at dusk, one long move", kb(1.14, 1.0, -1, 2, 0, 0), grade="dusk")
+punch(A("Jon Krakauer would later call it", off=-0.15), A("Nobody doubted the decision", off=-0.2), "A CLASSIC ACT OF TRIAGE",
+      A("Jon Krakauer would later call it", "a classic"), "Jon Krakauer, Outside, 1996", note="Triage: punchline only (S1)")
 
 # ---- LENS 2 ----
 t_lens2 = A("Mountain-rescue doctors have a scale", off=-0.5)
-chapter(t_lens2, "Ep01-Lens-Hypothermia", "When cold looks like death", row="53", note="Lens 2 card")
-comp(A("Mountain-rescue doctors have a scale", "At one stage", off=-0.3), "Ep01-Hypothermia-Stages", "53", "Stages III / IV")
-comp(A("As body temperature falls toward", off=-0.25), "Ep01-Hypothermia-Heart", "54", "Heart slows")
-comp(A("And judging how cold someone is", off=-0.25), "Ep01-Stat-183Cases", "55", "183 cases, 51.9%")
-comp(A("That's why rescue medicine has a rule", off=-0.2), "Ep01-Quote-WarmAndDead", "56", "'No one is dead until warm and dead'",
-     page_words=[("That's why rescue medicine has a rule", "no one is")])
+chapter(t_lens2, "Ep01-Lens-Hypothermia", "When cold looks like death", row="53", note="Lens 2 card (short)")
+t_hyp = A("Mountain-rescue doctors have a scale", "At one stage", off=-0.3)
+flow(t_hyp, "COL_MORNING", "Rows 53-54: the rescuer in fog under the stages overlay")
+photo(t_hyp + 8.0, "pumori", "54", "Dark still under the slowing heart trace", kb(1.3, 1.4, 4, -3, 5, -4), grade="night")
+ovl(t_hyp, A("That's why rescue medicine has a rule", off=-0.25), "HypoOverlay",
+    {"kicker": "Swiss staging of hypothermia",
+     "stages": [{"at": 0.3, "numeral": "III", "text": "Unconscious; vital signs present"},
+                {"at": A("At the next, the medical term") - t_hyp, "numeral": "IV", "text": "Apparent death; vital signs absent"}],
+     "stagesOut": A("As body temperature falls toward") - t_hyp - 0.2,
+     "ecgAt": A("As body temperature falls toward") - t_hyp, "ecgFigure": "~50%", "ecgText": "lower pulse rate at 28 °C"},
+    note="Rows 53+54 merged: stages III/IV, then the slowing trace (R7)")
+research(t_hyp, A("That's why rescue medicine has a rule", off=-0.25), "Paal et al., 2016")
+# Row 55 (183 cases) removed with its narration (v3 cut).
+photo(A("That's why rescue medicine has a rule", off=-0.25), "startrail", "55/56", "'warm and dead' over the stars",
+      kb(1.2, 1.3, -3, 2, -4, 3), grade="night")
+punch(A("That's why rescue medicine has a rule", off=-0.2), A("There were doctors on the Coll", off=-0.2), "UNTIL WARM AND DEAD",
+      A("That's why rescue medicine has a rule", "until"), "A rule of rescue medicine · Paal et al., 2016",
+      note="Row 56: punchline only (R7)")
 flow(A("There were doctors on the Coll", off=-0.2), "52", "'no hospital, no way to warm anyone, and no time'")
-comp(A("Late that afternoon, Beck Weathers stood up", off=-0.1), "Ep01-Statement-WeathersStood", "57",
-     "The reveal card holds through 'He walked into camp on his own'")
+flow(A("Late that afternoon, Beck Weathers stood up", off=-0.1), "WEATHERS_STANDS",
+     "Row 57: a lone distant silhouette rises and stumbles toward the tents (in place of the statement card)")
+keyline("Late that afternoon, Beck Weathers stood up", position="lower", size=76,
+        end=A("He walked into camp on his own", edge="e", off=0.2))
 # summit_alpenglow is recognisably K2: never under a line about Everest or "the summit", so not used
 photo(A("And high above him, Rob Hall was still alive", off=-0.2), "everest", "—", "High above him: the summit at night",
       kb(1.22, 1.3, -2, 6, -3, 7), grade="night")
@@ -581,11 +714,16 @@ keyline("And high above him, Rob Hall was still alive", position="lower", size=7
 t_ch6 = A("On the morning of the eleventh", off=-0.3)
 chapter(t_ch6, "Ep01-Chapter-6-Aftermath", "Aftermath", note="Chapter 6")
 comp(A("On the morning of the eleventh", "with oxygen", off=-0.3), "Ep01-RouteMap-Rescue", "58", "Stopped 100-200 m short")
-comp(A("Hall, on the radio, was still trying", off=-0.3), "Ep01-Radio-Thermos", "58", "'a big thermos of something hot'")
-photo(A("At six-twenty that evening", off=-0.2), "alpenglow", "59", "6:20 pm: Everest at dusk", kb(1.05, 1.16, 10, 8, 12, 9), grade="dusk")
+photo(A("Hall, on the radio, was still trying", off=-0.3), "hillary", "58", "The ridge above the South Summit at night under the thermos call",
+      kb(1.2, 1.3, 6, -4, 7, -6), grade="night")
+hud(A("Hall, on the radio, was still trying", off=-0.3), A("At six-twenty that evening", off=-0.2), "Ep01-Radio-Thermos",
+    {"background": "none"})
+photo(A("At six-twenty that evening", off=-0.2), "alpenglow", "59", "6:20 pm: Everest at dusk; the Jan Arnold call over it",
+      kb(1.22, 1.34, 9, 7, 11, 8), grade="dusk")
 hud(A("At six-twenty that evening", off=0.15), A("Hi, my sweetheart", off=-0.5), "Ep01-HUD-LastCall")
-comp(A("Hi, my sweetheart", off=-0.5), "Ep01-Radio-JanArnold", "59", "Jan Arnold call, warm, no static")
-flow(A("Nobody heard from Rob Hall again", off=-0.15), "59a", "Empty summit ridge at dusk")
+hud(A("Hi, my sweetheart", off=-0.5), A("Nobody heard from Rob Hall again", off=-0.15), "Ep01-Radio-JanArnold",
+    {"background": "none", "scrim": 0.5})
+flow(A("Nobody heard from Rob Hall again", off=-0.15), "59A", "Empty summit ridge at dusk")
 keyline("Nobody heard from Rob Hall again", end=A("On the north side of the mountain", off=0.6), size=84)
 photo(A("On the north side of the mountain", "three climbers", off=-0.3), "northface", "60", "North side, Tibet",
       kb(1.03, 1.12, 0, 1, -1, -1))
@@ -596,27 +734,42 @@ comp(A("On May the thirteenth, a pilot", off=-0.15), "Ep01-Map-HelicopterRoute",
 foot(A("Civilian operators had turned the job down", "He said later", off=-0.3), "heli_airborne", "64", "Helicopter today, slowed about 1.5x", rate=0.7)
 name(A("Civilian operators had turned the job down", "He said later", off=0.0), A("There was no place for us to land", off=-0.4),
      "Lt. Col. Madan K.C.", "Pilot, Royal Nepalese Army")
-comp(A("There was no place for us to land", off=-0.3), "Ep01-Quote-MadanKC", "63", "Madan K.C. in his words")
-photo(A("Weathers lost his right hand", off=-0.2), "icefall", "65", "Khumbu Icefall with Lhotse", kb(1.1, 1.02, 2, -2, 0, 0))
-comp(A("And Lopsang Jangbu?", off=-0.15), "Ep01-Profile-Lopsang", "15", "Callback: his card returns")
+photo(A("There was no place for us to land", off=-0.3), "icefall", "63/65", "Above the Khumbu Icefall: his words, then 'Weathers lost his right hand'",
+      kb(1.04, 1.18, 2, -2, -1, 1))
+punch(A("There was no place for us to land", off=-0.3), A("Weathers lost his right hand", off=-0.2), "NO PLACE FOR US TO LAND",
+      A("There was no place for us to land", "no place"), "Lt. Col. Madan K.C., to CNN, 1996", note="Row 63: punchline only (S23)")
+photo(A("And Lopsang Jangbu?", off=-0.15), "lhotse_sunset", "15", "Callback: the Lhotse South Face, his name as a lower third (no portrait exists)",
+      kb(1.0, 1.1, 0, 0, 2, -2), grade="cold")
+name(A("And Lopsang Jangbu?", off=0.1), A("A month later, on September the twenty-first", off=-0.4),
+     "Lopsang Jangbu Sherpa", "Sirdar, Mountain Madness")
 photo(A("A month later, on September the twenty-first", off=-0.2), "lhotse", "66", "'an avalanche on the Lhotse Face': the face itself", kb(1.04, 1.16, 0, 2, 0, 4))
 comp(A("A month later, on September the twenty-first", "killed him", off=-0.3), "Ep01-Statement-Lopsang", "66", "21 September 1996")
 # (the Lopsang statement card holds under "He left a two-month-old child")
 
 # ---- 7. CLOSE ----
-comp(A("Three of Rob Hall's clients turned around", off=-0.3), "Ep01-Timeline-TurnedBack", "27",
-     "Callback: they all made it home", offset=1.5, rate=1.1)
-comp(A("For a month, Hall had drilled his team", off=-0.25), "Ep01-Quote-Hall", "10", "Callback: Hall's rule, pages on 'Getting up' and 'the trick'",
-     page_words=[("For a month, Hall had drilled his team", "Getting up"), ("For a month, Hall had drilled his team", "The trick")])
-# (Hall's quote card carries the whole line)
-comp(A("But at two-ten P.M., with Doug Hansen", off=-0.25), "Ep01-Timeline-Full", "68", "The full timeline; the orange line holds",
-     offset=4.0, rate=1.25)
+# Montage under the recap: picture only, slowed, cross-dissolves; the voice-over is unchanged.
+XF = 0.6
+flow(A("Three of Rob Hall's clients turned around", off=-0.3), "ROPES_QUEUE", "Montage: the queue, slowed ('three of Hall's clients turned around')",
+     rate=0.8)
+photo(A("They all made it home", off=-0.3), "basecamp", "27", "Montage: Base Camp at dusk, 'They all made it home'",
+      kb(1.0, 1.06, 0, 0, -1, 1), grade="dusk")
+SHOTS[-1]["xfade"] = XF
+flow(A("For a month, Hall had drilled his team", "Getting up", off=-0.4), "HANSEN_95", "Montage: deep snow, a climber turning back, slowed ('the trick is getting back down')",
+     rate=0.8)
+SHOTS[-1]["xfade"] = XF
+photo(A("But at two-ten P.M., with Doug Hansen", off=-0.25), "sunset3", "68", "Montage: Everest in the last light ('a choice no rule could make for him')",
+      kb(1.12, 1.2, 6, 5, 7, 4), grade="dusk")
+SHOTS[-1]["xfade"] = XF
+flow(A("Turn around. Or wait for the client", off=-0.2), "18B", "Montage: two distant silhouettes, slowed ('Or wait for the client')",
+     rate=0.8)
+SHOTS[-1]["xfade"] = XF
 black(A("He waited.", off=-0.1), "—", "'He waited.' on black")
 keyline("He waited.", end=A("And neither man made it home", off=-0.05), size=96)
 foot(A("And neither man made it home", off=-0.05), "milkyway_camp", "—", "'And neither man made it home': night sky over a peak")
 keyline("And neither man made it home", end=A("So forget what you know", off=-0.1), size=84)
 flow(A("So forget what you know", off=-0.1), "1", "'Put yourself on that summit'")
-hud(A("It's two-ten P.M. The turnaround", off=-0.05), A("You can go down. Or you can wait", edge="e", off=0.3), "Ep01-HUD-ColdOpen")
+hud(A("It's two-ten P.M. The turnaround", off=-0.05), A("You can go down. Or you can wait", edge="e", off=0.3), "Ep01-HUD-ColdOpen",
+    {"altitude": ALT_SUMMIT})
 photo(A("It's two-ten P.M. The turnaround", "Clouds are building", off=-0.25), "camp4", "51",
       "'Clouds are building in the valleys below': the cloud sea from Camp IV", kb(1.0, 1.08, 0, 2, 1, 0), grade="dusk")
 photo(A("And Doug Hansen is still out there", off=-0.2), "hillary", "39", "'just below you... You can go down. Or you can wait.'",
@@ -657,8 +810,10 @@ for i, s in enumerate(SHOTS):
         DIPS.append({"at": s["end"], "out": s["dip_out_after"], "hold": 0.0, "in": 0.3, "reason": f"out of {s['composition']}"})
 
 problems: list[str] = []
-for s in SHOTS:
+for i, s in enumerate(SHOTS):
     slot = round(s["end"] - s["start"], 3)
+    # a cross-dissolve into the next shot keeps this one playing underneath
+    play = slot + (SHOTS[i + 1].get("xfade", 0.0) if i + 1 < len(SHOTS) else 0.0)
     s["seconds"] = slot
     if slot <= 0.2:
         problems.append(f"{s['id']} {s['note']}: slot {slot:.2f} s")
@@ -685,19 +840,32 @@ for s in SHOTS:
         s.pop("compSecondsOverride", None)
     if s["kind"] == "footage":
         avail = FOOT[s["clip"]] - s["trimBefore"] - 0.07
-        if slot * s["rate"] > avail:  # auto-fit: slow the clip just enough
-            s["rate"] = round(avail / slot, 3)
+        if play * s["rate"] > avail:  # auto-fit: slow the clip just enough
+            s["rate"] = round(avail / play, 3)
             s["note"] += f" (slowed to {s['rate']}x to fill the slot)"
         if s["rate"] < 0.55:
             problems.append(f"{s['id']} {s['clip']}: rate {s['rate']} is too slow for a {slot:.2f} s slot")
-    if s["kind"] == "flow" and slot * s["rate"] > FLOW_MAX - 0.05:
-        s["rate"] = round((FLOW_MAX - 0.05) / slot, 3)
+    if s["kind"] == "flow" and play * s["rate"] > FLOW_MAX - 0.05:
+        s["rate"] = round((FLOW_MAX - 0.05) / play, 3)
         if s["rate"] < 0.8:
             problems.append(f"{s['id']} flow {s['flowRow']}: {slot:.2f} s is long for an 8 s Veo clip")
     s.pop("dip_out_after", None)
     s.pop("minSeconds", None)
 
-OVERLAYS.sort(key=lambda o: o["start"])
+# Each AI clip at most twice (house rule), counted over every placement.
+from collections import Counter  # noqa: E402
+FLOW_USES = Counter(s["flowRow"] for s in SHOTS if s["kind"] == "flow")
+for rid, n in FLOW_USES.items():
+    if n > FLOW_USES_MAX:
+        problems.append(f"AI clip {rid} placed {n} times (max {FLOW_USES_MAX})")
+# Graded stock footage: each clip once (creator's rule).
+for clip, n in Counter(s["clip"] for s in SHOTS if s["kind"] == "footage").items():
+    if n > 1:
+        problems.append(f"footage {clip} used {n} times")
+
+# Draw order: cards/scrims first, then the story clock, research labels, names and key lines on top.
+TOP = {"StoryClockHUD", "ResearchLabel"}
+OVERLAYS.sort(key=lambda o: (1 if o["kind"] in ("name", "keyline") or o.get("component") in TOP else 0, o["start"]))
 DIPS.sort(key=lambda d: d["at"])
 CHAPTERS.sort()
 
@@ -858,6 +1026,10 @@ print(f"narration ends {NARRATION_END:.2f} s; end screen from {t_end:.2f} s")
 for s in long:
     print(f"  long shot: {s['id']} {s['seconds']:.1f} s {s['note']}")
 flows = [s for s in SHOTS if s["kind"] == "flow"]
-print(f"flow rows placed: {sorted(set(s['flowRow'] for s in flows))}; with clip files: {[s['flowRow'] for s in flows if s.get('file')]}")
+print(f"AI clips: {len(FLOW_USES)} ids, {sum(FLOW_USES.values())} placements")
+for rid in FLOW:
+    ts_ = ", ".join(mmss(s["start"]) for s in flows if s["flowRow"] == rid)
+    print(f"  {rid:16s} x{FLOW_USES.get(rid, 0)}  {ts_}")
+print(f"with clip files: {[s['flowRow'] for s in flows if s.get('file')]}")
 for p in problems:
     print("  PROBLEM:", p)

@@ -6,7 +6,7 @@
 set -euo pipefail
 FF=/data/gpfs/projects/punim0406/anaconda3/envs/node22/lib/python3.11/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v7.0.2
 DIR=../renders/01-everest-1996/cut
-AUDIO=${AUDIO:-public/episodes/01/audio/ep01_mix_final.wav}
+AUDIO=${AUDIO:-public/episodes/01/audio/ep01_mix_v6.wav}
 OUT=${OUT:-../renders/01-everest-1996/Ep01-Episode_master.mp4}
 LIST=$DIR/chunks/list.txt
 ls "$DIR"/chunks/chunk_*.mp4 | sort | sed "s|^|file '$(pwd)/|; s|$|'|" > "$LIST"

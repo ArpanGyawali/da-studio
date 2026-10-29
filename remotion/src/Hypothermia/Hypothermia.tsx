@@ -6,7 +6,7 @@ import {
   useVideoConfig,
 } from "remotion";
 import { z } from "zod";
-import { CardShell, Kicker, SourceLine } from "../brand/Atmosphere";
+import { CardShell, Kicker, SourceLine, useClean } from "../brand/Atmosphere";
 import {
   clamp,
   COLORS,
@@ -46,6 +46,7 @@ export const HypothermiaStages: React.FC<HypothermiaStagesProps> = (p) => (
 const BAND_COLORS = ["#6E8FB3", "#4F79AA", "#3567A6", "#1D4F95"];
 
 const StagesContent: React.FC<HypothermiaStagesProps> = (p) => {
+  const clean = useClean();
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const tubeTop = 300;
@@ -201,7 +202,7 @@ const StagesContent: React.FC<HypothermiaStagesProps> = (p) => {
           maxWidth: 560,
         }}
       >
-        {p.disclaimer}
+        {clean ? null : p.disclaimer}
       </div>
     </AbsoluteFill>
   );
@@ -246,6 +247,7 @@ const beat = (u: number) => {
 };
 
 const HeartContent: React.FC<HeartRateProps> = (p) => {
+  const clean = useClean();
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
   const W = 1600;
@@ -382,7 +384,7 @@ const HeartContent: React.FC<HeartRateProps> = (p) => {
           </div>
         ))}
         <div style={{ fontSize: 22, color: COLORS.slate, marginTop: 8 }}>
-          {p.disclaimer}
+          {clean ? null : p.disclaimer}
         </div>
       </div>
     </AbsoluteFill>
