@@ -1,0 +1,166 @@
+{
+ "05_turn|0|the accounts say four-fifteen or four-thirty-one,": {
+  "section": "05_turn",
+  "idx": 0,
+  "after_word": "around",
+  "drop_word": "the",
+  "resume_word": "hall",
+  "keep": "At around four-fifteen,",
+  "drop": "the accounts say four-fifteen or four-thirty-one,",
+  "resume": "Hall came on the radio from above the Hillary Step.",
+  "left_quiet": [
+   3.45,
+   3.715
+  ],
+  "resume_at": 6.445,
+  "right_quiet": null,
+  "how": "no quiet run >= 0.06 s: cut at the minimum of the dip before the resume word (-39.6 dBFS at 6.445)",
+  "words": [
+   [
+    "by",
+    0.05,
+    0.25
+   ],
+   [
+    "4",
+    0.25,
+    0.59
+   ],
+   [
+    "o",
+    0.59,
+    0.59
+   ],
+   [
+    "'clock,",
+    0.59,
+    0.95
+   ],
+   [
+    "snow",
+    1.19,
+    1.29
+   ],
+   [
+    "was",
+    1.29,
+    1.51
+   ],
+   [
+    "falling.",
+    1.51,
+    1.91
+   ],
+   [
+    "At",
+    2.19,
+    2.29
+   ],
+   [
+    "around",
+    2.29,
+    2.55
+   ],
+   [
+    "4",
+    2.55,
+    2.85
+   ],
+   [
+    ".15",
+    2.85,
+    3.33
+   ],
+   [
+    "the",
+    3.33,
+    3.79
+   ],
+   [
+    "account",
+    3.79,
+    4.07
+   ],
+   [
+    "say",
+    4.07,
+    4.37
+   ],
+   [
+    "4",
+    4.37,
+    4.65
+   ],
+   [
+    ".15",
+    4.65,
+    5.15
+   ],
+   [
+    "or",
+    5.15,
+    5.53
+   ],
+   [
+    "4",
+    5.53,
+    5.77
+   ],
+   [
+    ".31",
+    5.77,
+    6.29
+   ],
+   [
+    "Hall",
+    6.29,
+    6.69
+   ],
+   [
+    "came",
+    6.69,
+    6.99
+   ],
+   [
+    "on",
+    6.99,
+    7.15
+   ],
+   [
+    "the",
+    7.15,
+    7.27
+   ],
+   [
+    "radio",
+    7.27,
+    7.55
+   ],
+   [
+    "from",
+    7.55,
+    7.81
+   ],
+   [
+    "above",
+    7.81,
+    8.15
+   ],
+   [
+    "the",
+    8.15,
+    8.33
+   ],
+   [
+    "Hillary",
+    8.33,
+    8.59
+   ],
+   [
+    "step.",
+    8.59,
+    8.99
+   ]
+  ]
+ }
+}

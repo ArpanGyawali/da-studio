@@ -10,4 +10,4 @@
 set -euo pipefail
 cd "${SLURM_SUBMIT_DIR:-.}"
 export OMP_NUM_THREADS=${SLURM_CPUS_PER_TASK:-8} HF_HUB_OFFLINE=1 HOME=/home/$USER
-/data/gpfs/projects/punim0401/Arpan/wap-std/wap-studio/.venv/bin/python word_timings.py
+/data/gpfs/projects/punim0401/Arpan/wap-std/wap-studio/.venv/bin/python word_timings.py "$@"

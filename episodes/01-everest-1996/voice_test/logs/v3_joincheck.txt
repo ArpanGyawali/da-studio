@@ -1,0 +1,19 @@
+== 05_turn wcut at 10.535 s (section) / 433.822 s (FULL); removed 2.76 s, inserted 0.065 s
+   removed: the accounts say four-fifteen or four-thirty-one,
+   heard: At around 4 .15, Hall came on the radio from above the Hillary step.
+   words near the join: At[8.93-9.12]  around[9.12-9.41]  4[9.41-9.71]  .15,[9.71-10.19]  Hall[10.79-10.85]  came[10.85-11.15]  on[11.15-11.30]  the[11.30-11.41]  radio[11.41-11.73]  from[11.73-11.96]  above[11.96-12.30]
+   pause at the join (speech edges, -45 dBFS): 10.285 -> 10.605 = 0.320 s
+   join 10.535: RMS 30 ms before -55.9 dBFS, after -56.4 dBFS; max |step| +-10 ms 0.0019 (median 0.0004)
+   join 10.600: RMS 30 ms before -60.0 dBFS, after -39.9 dBFS; max |step| +-10 ms 0.0020 (median 0.0004)
+== 07_lens2 cut at 27.900 s (section) / 716.127 s (FULL); removed 11.33 s, inserted 0.0 s
+   removed: And judging how cold someone is just by looking is hard even for trained medics. In one hundred and eighty-three published cases, the bedside judgement was right only about half the time.
+   heard: As body temperature falls toward 28 degrees, the heart can slow to half its normal rate and breathing can become so faint it's missed. Rescuers today are taught to check for up to a full minute. That's why rescue medicine has a rule. No one is dead until they are warm and dead.
+   words near the join: to[26.32-26.50]  a[26.50-26.64]  full[26.64-26.92]  minute.[26.92-27.28]  That's[28.32-28.70]  why[28.70-29.00]  rescue[29.00-29.42]
+   pause at the join (speech edges, -45 dBFS): 27.350 -> 28.450 = 1.100 s
+   join 27.900: RMS 30 ms before -60.3 dBFS, after -60.3 dBFS; max |step| +-10 ms 0.0016 (median 0.0003)
+== 08_aftermath cut at 11.730 s (section) / 758.967 s (FULL); removed 1.65 s, inserted 0.0 s
+   removed: The accounts differ.
+   heard: The wind stopped them somewhere between a hundred and two hundred meters below him. Hall on the radio was still trying to sound fine. Just send a couple of the boys up with a big thermos of something hot then I'll be fine.
+   words near the join: hundred[10.22-10.52]  meters[10.52-10.82]  below[10.82-11.26]  him.[11.26-11.68]  Hall[12.86-12.96]  on[12.96-13.30]
+   pause at the join (speech edges, -45 dBFS): 11.560 -> 12.710 = 1.150 s
+   join 11.730: RMS 30 ms before -48.0 dBFS, after -49.0 dBFS; max |step| +-10 ms 0.0050 (median 0.0018)

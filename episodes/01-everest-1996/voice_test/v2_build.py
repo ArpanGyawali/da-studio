@@ -3,6 +3,8 @@ regenerating any approved take (run with the wap-std chatterbox env's python).
 
     PY=/data/gpfs/projects/punim0401/Arpan/wap-std/envs/chatterbox/bin/python
     $PY v2_build.py            # full_story/0*.wav + v2_lines/takes/* -> full_v2/
+    $PY v2_build.py v3         # v2 + the three creator-approved cuts of 30 Oct (EDITS_V3) -> full_v3/
+    NARR_OUT=/some/dir $PY v2_build.py v2    # rebuild a version elsewhere (reproducibility check)
 
 Inputs: full_story/0*_*.wav and the newest line rows of full_story/tts_lines.csv (the approved v1);
 full_v2/inchunk_breaks.json (v2_words.py: silences at sentence breaks inside a chunk); the chosen
@@ -15,7 +17,12 @@ Every edit happens in a room-tone gap, never inside speech:
   * hook     -- room tone + the new clip (its speech +-0.10 s of its own bed) + room tone, sized so the
                 quiet before and after the clip has the requested lengths;
   * cut      -- the audio between two kept lines is removed, leaving the requested gap;
-  * replace  -- a cut plus a clip in its place.
+  * replace  -- a cut plus a clip in its place;
+  * wcut     -- (v3) a mid-sentence cut: the words between two comma pauses are removed. Cut points come
+                from full_v3/word_cuts.json (v2_words.py v3): the left side keeps its comma pause (its
+                -48 dBFS quiet run), the right side resumes at the minimum of the dip before the next word;
+                room tone fills the pause up to `pause` s, blended 30 ms on the left and with a short
+                equal-power fade-in of the resumed word (WCUT_XF) on the right.
 Inserted blocks are blended over 30 ms with equal-power fades against the room tone that continues on
 the other side, so the original samples on both sides stay bit-identical (checked below for every kept
 line) and nothing changes length except by the inserted/removed amount.
@@ -25,6 +32,7 @@ slicecheck.py), and after the join (finish.py join) timings_v2.csv with absolute
 import csv
 import hashlib
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -35,7 +43,10 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from finish import SECTION_GAP, SR, read, room_tone, write  # noqa: E402
 
-SRC, OUT = HERE / "full_story", HERE / "full_v2"
+VERSION = sys.argv[1] if len(sys.argv) > 1 else "v2"
+SRC = HERE / "full_story"
+INP = HERE / f"full_{VERSION}"                   # inchunk_breaks.json (+ word_cuts.json for v3)
+OUT = Path(os.environ["NARR_OUT"]) if os.environ.get("NARR_OUT") else INP
 XF = int(0.030 * SR)
 MARGIN = 0.10          # clip audio kept around its speech
 PARA, INPARA = 1.1, 0.8
@@ -101,6 +112,22 @@ EDITS = [
                "Ngawang Sya Kya.", "Ngawang Tendi."]] + [
     ("09_close", "pause", dict(after=t, target=1.5, note="after a Sherpa-name roll line"))
     for t in ["Lhakpa Chhiri.", "Ngawang Norbu.", "Chuldum.", "Ngawang Topche.", "Ngawang Dorje.", "Big Pemba."]]
+
+# v3 (30 Oct 2026): the creator approved three CUTS ONLY (no new audio). Everything in EDITS stays as it is.
+WCUT_XF = 0.025      # fade-in of the resumed word at a mid-sentence cut (it resumes inside a breathy dip)
+EDITS_V3 = [
+    ("05_turn", "wcut", dict(unit="At around four-fifteen,", drop="the accounts say four-fifteen or four-thirty-one,",
+                             pause=0.30, note='mid-sentence cut -> "At around four-fifteen, Hall came on the radio '
+                                              'from above the Hillary Step."')),
+    ("07_lens2", "cut", dict(after="Rescuers today are taught to check for up to a full minute.",
+                             until="That's why rescue medicine has a rule", gap=PARA,
+                             note="script trim: the 183-cases bedside-judgement line (1 chunk)")),
+    ("08_aftermath", "cut", dict(after="The wind stopped them somewhere between a hundred and two hundred metres below him.",
+                                 until="Hall, on the radio,", gap=PARA,
+                                 note='script trim: "The accounts differ." (in-chunk sentence)')),
+]
+VERSIONS = {"v2": EDITS, "v3": EDITS + EDITS_V3}
+EDITS = VERSIONS[VERSION]
 
 MIDROLL_AFTER = {"03_climb": "h_b", "05_turn": "h_e"}
 
@@ -180,11 +207,17 @@ def ramps(n):
 
 
 _seed = [1000]
+_seed3 = [5000]      # v3 edits draw their room tone from their own seeds, so every v2 tone stays identical
 
 
 def tone(n):
     _seed[0] += 1
     return room_tone(max(n, 0), SR, -60.0, seed=_seed[0]).numpy().astype(np.float32)
+
+
+def tone3(n):
+    _seed3[0] += 1
+    return room_tone(max(n, 0), SR, -60.0, seed=_seed3[0]).numpy().astype(np.float32)
 
 
 def block(parts):
@@ -214,7 +247,7 @@ def blend_edges(blk, left_cont, right_prev):
 
 
 # ---------------------------------------------------------------- build one section
-def build(sec, rows, breaks, next_first_start, log):
+def build(sec, rows, breaks, next_first_start, log, wcuts=None):
     x = read(SRC / f"{sec}.wav")
     L = len(x) / SR
     units = units_for(sec, rows, breaks)
@@ -245,6 +278,25 @@ def build(sec, rows, breaks, next_first_start, log):
             ops.append((0.0, 0.0, [tone(int(round(p["secs"] * SR)))], dict(meta, after_line="(start of section)",
                         before_line=units[0]["text"], existing_gap_s="", target_gap_s="", inserted_s=p["secs"],
                         removed_s=0.0, new_lines=[], gap_after_unit=None, extra_before=p["secs"])))
+            continue
+        if kind == "wcut":
+            k = find(units, p["unit"])
+            u = units[k]
+            wc = wcuts[f"{sec}|{u['idx']}|{p['drop']}"]
+            assert f" {p['drop']} " in u["text"], (u["text"], p["drop"])
+            qs1, qe1 = wc["left_quiet"]
+            p0 = min(qe1 - XF / SR, qs1 + p["pause"])      # keep the comma pause; the 30 ms blend stays in quiet
+            p1 = wc["resume_at"]
+            nr = int(round(WCUT_XF * SR))
+            fill = p["pause"] - (p0 - qs1)
+            assert fill >= 0.0 and p1 > p0
+            tn = tone3(int(round(fill * SR)) + nr)       # the fill + the tone that fades out under the word
+            new_text = u["text"].replace(f" {p['drop']} ", " ")
+            ops.append((p0, p1, [tn], dict(meta, after_line=u["text"], before_line=new_text, existing_gap_s="",
+                        target_gap_s=p["pause"], inserted_s=round(fill, 3), removed_s=round(p1 - p0, 3),
+                        removed_text=p["drop"], new_lines=[], gap_after_unit=None, wcut_nr=nr,
+                        note=meta["note"] + f"; left quiet {qs1:.3f}-{qe1:.3f}, cut {p0:.3f} -> {p1:.3f}; {wc['how']}")))
+            u["wcut"], u["text"] = (p0, p1, nr), new_text
             continue
         k = find(units, p["after"])
         u = units[k]
@@ -322,7 +374,15 @@ def build(sec, rows, breaks, next_first_start, log):
         segs.append((cur, p0, out_len))
         out_len += len(keep)
         blk = block(parts) if parts else np.zeros(0, np.float32)
-        if len(blk):
+        if meta["kind"] == "wcut":     # left: 30 ms over the quiet that continued; right: short fade-in of the word
+            nr = meta["wcut_nr"]
+            blk, tail = blk[:-nr].copy(), blk[-nr:]
+            fi, fo = ramps(XF)
+            blk[:XF] = blk[:XF] * fi + x[p0:p0 + XF] * fo
+            fi, fo = ramps(nr)
+            x = x.copy()
+            x[p1:p1 + nr] = x[p1:p1 + nr] * fi + tail * fo
+        elif len(blk):
             left_cont = x[p0:p0 + XF] if p0 + XF <= len(x) else tone(XF)
             right_prev = x[p1 - XF:p1] if p1 - XF >= 0 else tone(XF)
             blk = blend_edges(blk, left_cont, right_prev)
@@ -354,8 +414,9 @@ def build(sec, rows, breaks, next_first_start, log):
             continue
         lines.append(dict(section=sec, text=u["text"], start=omap(u["start"]), end=omap(u["end"]),
                           src=f"v1 {sec}[{u['idx']}]" + (f".{u['part']}" if any(v["idx"] == u["idx"] and v is not u
-                                                                                      for v in units) else ""),
-                          orig=(u["start"], u["end"]), scripted=u["scripted"]))
+                                                                                      for v in units) else "")
+                          + (" word-cut" if u.get("wcut") else ""),
+                          orig=(u["start"], u["end"]), scripted=u["scripted"], wcut=u.get("wcut")))
     for pos, until, parts, meta in ops:
         for cl in meta["new_lines"]:
             o = meta["block_out"] / SR
@@ -369,24 +430,33 @@ def build(sec, rows, breaks, next_first_start, log):
         if ln["orig"] is None:
             continue
         a, b = int(round((ln["orig"][0] - 0.05) * SR)), int(round((ln["orig"][1] + 0.05) * SR))
-        oa = int(round(omap(ln["orig"][0]) * SR)) - (int(round(ln["orig"][0] * SR)) - a)
-        same = np.array_equal(xo[a:b], y[oa:oa + (b - a)])
+        pieces = [(a, b)]
+        if ln.get("wcut"):           # a mid-sentence cut: the two kept pieces (minus the fade-in) must be identical
+            p0, p1, nr = ln["wcut"]
+            pieces = [(a, int(round(p0 * SR))), (int(round(p1 * SR)) + nr, b)]
+        same, h = True, hashlib.sha1()
+        for n_, (a, b) in enumerate(pieces):
+            anc = int(round(ln["orig"][0] * SR)) if n_ == 0 else a     # aligned as in v2: on the line start
+            oa = int(round(omap(anc / SR) * SR)) - (anc - a)
+            same &= bool(np.array_equal(xo[a:b], y[oa:oa + (b - a)]))
+            h.update((np.clip(xo[a:b], -1, 1) * 32767).round().astype("<i2").tobytes())
         ln["identical"] = same
-        ln["sha1"] = hashlib.sha1((np.clip(xo[a:b], -1, 1) * 32767).round().astype("<i2").tobytes()).hexdigest()[:12]
+        ln["sha1"] = h.hexdigest()[:12]
         assert same, (sec, ln["text"])
     write(OUT / f"{sec}.wav", y)
     return y, lines
 
 
 def main():
-    OUT.mkdir(exist_ok=True)
+    OUT.mkdir(exist_ok=True, parents=True)
     rows = latest_rows(SRC / "tts_lines.csv")
-    breaks = json.loads((OUT / "inchunk_breaks.json").read_text())
+    breaks = json.loads((INP / "inchunk_breaks.json").read_text())
+    wcuts = json.loads((INP / "word_cuts.json").read_text()) if (INP / "word_cuts.json").exists() else {}
     log, all_lines, secs = [], [], {}
     firsts = {s: min(float(r["start"]) for (q, i), r in rows.items() if q == s and r["kind"] == "line") for s in SECTIONS}
     for n, sec in enumerate(SECTIONS):
         nfs = firsts[SECTIONS[n + 1]] if n + 1 < len(SECTIONS) else 0.0
-        y, lines = build(sec, rows, breaks, nfs, log)
+        y, lines = build(sec, rows, breaks, nfs, log, wcuts)
         secs[sec] = len(y) / SR
         all_lines += lines
         print(f"{sec}: {secs[sec]:.2f} s ({len(lines)} lines)")
@@ -406,7 +476,7 @@ def main():
     json.dump(dict(offsets=off, total=total), open(OUT / "offsets.json", "w"), indent=1)
 
     # insertion log
-    with open(OUT / "insertions_v2.csv", "w", newline="") as f:
+    with open(OUT / f"insertions_{VERSION}.csv", "w", newline="") as f:
         cols = ["section", "kind", "after_line", "before_line", "existing_gap_s", "target_gap_s", "inserted_s",
                 "removed_s", "at_s_section", "at_s_full", "clip", "removed_text", "note"]
         w = csv.DictWriter(f, fieldnames=cols)
@@ -453,7 +523,7 @@ def main():
                                  inserted_s=round(sum(m["inserted_s"] for m in ins + pre), 3) or "",
                                  source="MID-ROLL (2 s scripted pause + section gap)" if midroll else
                                  "; ".join(m.get("note") or m["kind"] for m in ins + pre)))
-    with open(OUT / "timings_v2.csv", "w", newline="") as f:
+    with open(OUT / f"timings_{VERSION}.csv", "w", newline="") as f:
         cols = ["kind", "section", "line", "start_s", "end_s", "duration_s", "scripted_s", "inserted_s", "source"]
         w = csv.DictWriter(f, fieldnames=cols)
         w.writeheader()
@@ -467,6 +537,41 @@ def main():
                 w.writerow([q["section"], q["text"], f"{q['orig'][0]:.3f}", f"{q['start']:.3f}", q["identical"], q["sha1"]])
     n_id = sum(1 for q in all_lines if q["orig"] and q["identical"])
     print(f"total {total:.2f} s; {n_id} kept v1 lines bit-identical; {sum(1 for q in all_lines if not q['orig'])} new lines")
+    if VERSION != "v2":
+        vs_v2(all_lines)
+
+
+def vs_v2(all_lines):
+    """Every v2 line (v1 audio and hook clips) that v3 keeps unchanged must be sample-identical to v2
+    (+-50 ms; the word-cut line is compared piecewise by the v1 check above). Writes untouched_vs_v2.csv."""
+    V2 = HERE / "full_v2"
+    v2 = [r for r in csv.DictReader(open(V2 / "tts_lines.csv", newline=""))]
+    mine = {}
+    for q in all_lines:
+        mine.setdefault((q["section"], q["text"]), []).append(q)
+    rows, n_same, cache = [], 0, {}
+    for r in v2:
+        sec = r["section"]
+        if sec not in cache:
+            cache[sec] = (read(V2 / f"{sec}.wav"), read(OUT / f"{sec}.wav"))
+        x2, x3 = cache[sec]
+        hit = mine.get((sec, r["text"]))
+        if not hit:
+            rows.append([sec, r["text"], r["start"], "", "removed or changed in " + VERSION])
+            continue
+        q = hit.pop(0)
+        a2, b2 = int(round((float(r["start"]) - 0.05) * SR)), int(round((float(r["end"]) + 0.05) * SR))
+        a3 = int(round((q["start"] - 0.05) * SR))
+        same = np.array_equal(x2[a2:b2], x3[a3:a3 + (b2 - a2)])
+        n_same += same
+        rows.append([sec, r["text"], r["start"], f"{q['start']:.3f}", same])
+        assert same, ("v3 differs from v2", sec, r["text"])
+    with open(OUT / "untouched_vs_v2.csv", "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["section", "line", "v2_start_s", f"{VERSION}_start_s", "identical_samples_vs_v2"])
+        w.writerows(rows)
+    print(f"vs v2: {n_same} of {len(v2)} v2 lines sample-identical in {VERSION}; "
+          f"{sum(1 for r in rows if r[3] == '')} removed/changed: " + "; ".join(r[1][:50] for r in rows if r[3] == ""))
 
 
 if __name__ == "__main__":

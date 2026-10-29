@@ -1,0 +1,2 @@
+FULL_everest_1996_story_v3_dry.mp3: -16.4 LUFS, peak -1.8 dBTP
+FULL_everest_1996_story_v3_fx.mp3: -16.3 LUFS, peak -1.8 dBTP

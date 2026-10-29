@@ -4,6 +4,7 @@ later, as long as a timings CSV exists).
 
     $PY cues.py            # -> cue_sheet.csv (+ music markers) from v2 timings if present, else v1
     $PY cues.py --v1
+    $PY cues.py --narr v3 --out mix/cue_sheet_v6.csv   # another narration version / output file
 
 Anchor = A(phrase, edge, offset): the time where `phrase` starts ("s") or ends ("e") in the
 narration, plus offset seconds. A list of phrases = first one found (v2 hook lines fall back to
@@ -25,9 +26,12 @@ REC = HERE / "sfx" / "rec"
 
 
 class A:
-    def __init__(self, phrase, edge="s", offset=0.0, nth=1):
+    def __init__(self, phrase, edge="s", offset=0.0, nth=1, snap=None):
+        """snap (start edge only): when a speech onset that follows a pause (>= 0.15 s) lies within
+        0.4 s of the estimated phrase start, use that onset + snap instead of estimate + offset
+        (mid-line phrases are otherwise placed by character position)."""
         self.phrases = phrase if isinstance(phrase, list) else [phrase]
-        self.edge, self.offset, self.nth = edge, offset, nth
+        self.edge, self.offset, self.nth, self.snap = edge, offset, nth, snap
 
     def __repr__(self):
         o = f"{self.offset:+.2f}" if self.offset else ""
@@ -37,6 +41,10 @@ class A:
         for p in self.phrases:
             r = tl.find(p, self.nth)
             if r:
+                if self.snap is not None and self.edge == "s":
+                    o = tl.onset_near(r[0])
+                    if o is not None:
+                        return o + self.snap, p
                 return (r[0] if self.edge == "s" else r[1]) + self.offset, p
         return None, None
 
@@ -76,7 +84,10 @@ def C(cid, layer, file, start, end=None, gain=0.0, fin=0.5, fout=1.0, duck=None,
                 fx=fx, pan=pan, rate=rate, dur=dur)
 
 
-TAIL = 8.0  # seconds of mix after the last word (wind dies out under the end screen)
+# seconds of mix after the last word. 21 s since mix v6 (30 Oct): the edit starts the 20 s end screen 1 s
+# after the last word, so the mix now runs to the end of the video. Mixes up to FINAL used 8.0
+# (reproduce them with mix.py --tail 8).
+TAIL = 21.0
 DUCK = {"foley": -4.0, "ambience": -12.0, "drone": -10.0, "sfx": -6.0, "radio": 0.0, "impact": 0.0, "music": -12.0}
 G = "sfx/gen/"
 TICK_STOP = {  # seconds into the file where the heavy last tick lands (make_sfx manifest)
@@ -224,7 +235,8 @@ def design():
           -2.0, 4.0, 0.3, None, "snow and rising wind; drops out for 'They weren't.'", ramp=3.0),
         C("D05", "drone", G + "drone_tension_02.flac", A("By four o'clock, snow was falling", "s", 0.0), A("They weren't", "s", -0.25),
           -8.0, 4.0, 0.2, None, "tension under the oxygen calls; drops out for 'They weren't.'", ramp=3.0),
-        *radio_call("RC2", A("Hall came on the radio", "s", -0.1), A("He and Hansen needed oxygen", "e", 0.2),
+        # v3 word cut "four-fifteen, | Hall": snap puts the key-up in the 0.31 s pause, not on "fifteen"
+        *radio_call("RC2", A("Hall came on the radio", "s", -0.1, snap=-0.05), A("He and Hansen needed oxygen", "e", 0.2),
                     "radio card 4:15 / 4:31 pm oxygen call (Radio-Oxygen)", v=2),
         C("RC3", "radio", G + "radio_crackle_bursts_01.flac", A("broke in to say the bottles there were empty", "s", -0.3), None,
           -12.0, 0.05, 0.3, 0.0, "Harris breaks in on the radio (OxygenCache diagram)"),
@@ -285,7 +297,9 @@ def design():
         C("A16", "ambience", G + "altitude_silence_02.flac", A("They made the call almost anyone", "e", -1.0), A(["And high above him, Rob Hall", "He walked into camp on his own"], "s", 0.0),
           -20.0, 2.0, 1.0, 0.0, "NEAR-SILENCE: everything else is out before 'Late that afternoon, Beck Weathers stood up.'"),
         C("D09", "drone", G + "drone_tension_02.flac", A(["And high above him, Rob Hall", "On the morning of the eleventh"], "s", -0.3),
-          A("The accounts differ", "e", 1.0), -8.0, 2.5, 3.0, None, "'Rob Hall was still alive': tension returns, low"),
+          # v3 cut "The accounts differ.": the drone now ends 1 s after "...metres below him."
+          A(["The accounts differ", "two hundred metres below him"], "e", 1.0), -8.0, 2.5, 3.0, None,
+          "'Rob Hall was still alive': tension returns, low"),
     ])
     # ---------------------------------------------------------------- 6. aftermath
     add([
@@ -459,7 +473,7 @@ FIELDS = ["cue_id", "start_s", "end_s", "layer", "file", "gain_db", "fade_in_s",
 
 def build(force_v1=False, out=HERE / "cue_sheet.csv"):
     wav, rows, ver = timings.load(force_v1)
-    tl = timings.Timeline(rows, timings.wav_seconds(wav))
+    tl = timings.Timeline(rows, timings.wav_seconds(wav), wav)
     import soundfile as sf
     out_rows, missing = [], []
     for c in design():
@@ -511,4 +525,6 @@ def build(force_v1=False, out=HERE / "cue_sheet.csv"):
 
 
 if __name__ == "__main__":
-    build("--v1" in sys.argv)
+    if "--narr" in sys.argv:
+        timings.NARR = sys.argv[sys.argv.index("--narr") + 1]
+    build("--v1" in sys.argv, HERE / sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else HERE / "cue_sheet.csv")

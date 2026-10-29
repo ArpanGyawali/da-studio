@@ -2,6 +2,8 @@
 
     $PY timings.py            # print the table it would use (v2 if present, else v1)
     $PY timings.py --v1       # force v1
+    $PY timings.py --narr v3  # another narration version: full_v3/FULL_everest_1996_story_v3.wav + timings_v3.csv
+                              # (cues.py / mix.py take the same --narr flag; env DA_NARR works too)
 
 v2: voice_test/full_v2/FULL_everest_1996_story_v2.wav + timings_v2.csv (absolute start/end per
     line + pause / mid-roll rows). Column names are matched loosely (start/start_s, end/end_s,
@@ -15,6 +17,7 @@ phrase inside a row's text; a phrase in the middle of a long row gets a time pro
 character position (good to a few hundred ms; v2 rows are single sentences, so exact there).
 """
 import csv
+import os
 import re
 import sys
 import wave
@@ -23,8 +26,15 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 EP = HERE.parent
 VT = EP / "voice_test"
-V2_WAV = VT / "full_v2" / "FULL_everest_1996_story_v2.wav"
-V2_CSV = VT / "full_v2" / "timings_v2.csv"
+NARR = os.environ.get("DA_NARR", "v2")   # narration version (v2, v3, ...); set by --narr in cues.py / mix.py
+
+
+def narr_paths(ver):
+    d = VT / f"full_{ver}"
+    return d / f"FULL_everest_1996_story_{ver}.wav", d / f"timings_{ver}.csv"
+
+
+V2_WAV, V2_CSV = narr_paths("v2")
 V1_DIR = VT / "full_story"
 V1_WAV = V1_DIR / "FULL_everest_1996_story.wav"
 SECTION_GAP = 1.2
@@ -68,9 +78,10 @@ def _pick(r, *names):
     return None
 
 
-def load_v2():
+def load_v2(ver="v2"):
+    wav, csv_path = narr_paths(ver)
     rows = []
-    for r in csv.DictReader(open(V2_CSV, newline="")):
+    for r in csv.DictReader(open(csv_path, newline="")):
         st, en = _pick(r, "start", "start_s", "abs_start", "t0"), _pick(r, "end", "end_s", "abs_end", "t1")
         if st in (None, "") or en in (None, ""):
             continue
@@ -87,7 +98,7 @@ def load_v2():
     rows.sort(key=lambda r: r["start"])
     if not any(r["kind"] == "midroll" for r in rows):
         _mark_midrolls(rows)
-    return V2_WAV, rows, "v2"
+    return wav, rows, ver
 
 
 def _mark_midrolls(rows):
@@ -105,17 +116,42 @@ def _mark_midrolls(rows):
                                                        start=cand[-1]["end"], end=end))
 
 
-def load(force_v1=False):
-    if not force_v1 and V2_WAV.exists() and V2_CSV.exists():
-        return load_v2()
+def load(force_v1=False, ver=None):
+    ver = ver or NARR
+    wav, csv_path = narr_paths(ver)
+    if not force_v1 and wav.exists() and csv_path.exists():
+        return load_v2(ver)
+    if ver != "v2":
+        raise FileNotFoundError(f"narration {ver}: {wav} / {csv_path}")
     return load_v1()
 
 
 class Timeline:
-    def __init__(self, rows, total):
+    def __init__(self, rows, total, wav=None):
         self.rows = rows
         self.total = total
         self.lines = [r for r in rows if r["kind"] == "line"]
+        self.wav, self._db = wav, None
+
+    def onset_near(self, t, win=0.4, min_quiet=0.15, thr=-45.0):
+        """Nearest speech onset to t (+-win s) that follows at least min_quiet s of quiet (10 ms frames
+        below thr dBFS, tts.py's speech-edge level), or None. Needs the narration wav."""
+        if self.wav is None:
+            return None
+        if self._db is None:
+            import numpy as np
+            import soundfile as sf
+            x, sr = sf.read(str(self.wav), dtype="float32", always_2d=True)
+            x = x[:, 0]
+            h = sr // 100
+            fr = x[: len(x) // h * h].reshape(-1, h)
+            self._db = 20 * np.log10(np.sqrt((fr ** 2).mean(1)) + 1e-12)
+        db, q = self._db, int(round(min_quiet * 100))
+        best = None
+        for i in range(max(q, int((t - win) * 100)), min(len(db), int((t + win) * 100) + 1)):
+            if db[i] >= thr and (db[i - q:i] < thr).all() and (best is None or abs(i / 100 - t) < abs(best - t)):
+                best = i / 100
+        return best
 
     def find(self, phrase, nth=1):
         """(start, end) of phrase; nth occurrence over the whole narration."""
@@ -147,6 +183,8 @@ class Timeline:
 
 
 if __name__ == "__main__":
+    if "--narr" in sys.argv:
+        NARR = sys.argv[sys.argv.index("--narr") + 1]
     wav, rows, ver = load("--v1" in sys.argv)
     print(ver, wav, f"{wav_seconds(wav):.2f} s")
     for r in rows:

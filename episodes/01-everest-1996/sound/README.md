@@ -523,3 +523,37 @@ cd episodes/01-everest-1996/sound && sbatch mix.slurm --keep-cues --tag final --
 
 Nobody has listened to FINAL yet. A listening pass is the remaining check, especially Mordor's entry, Viral Dirge's character, and the quieter words in MUS1 and MUS2, where the music comes within 13–18 dB of the voice.
 
+
+## v6 (30 Oct): narration v3 (three cuts) and a 21 s tail
+
+`mix/ep01_mix_v6.wav` / `.mp3` (stems: `mix/stems/ep01_*_v6.flac`; markers: `mix/markers_v6.csv`; report: `mix/measure_v6.json`; preview: `mix/ep01_preview90_v6.mp3`).
+
+FINAL's design is unchanged: the same music set (`music_slots.json`), the same cues and the same gains. Three things differ.
+- **Narration v3** (`voice_test/full_v3/`, 1010.8 s, which is 15.7 s shorter). See the voice_test README, "Narration v3".
+  - Every cue is re-anchored to the new timings (`mix/cue_sheet_v6.csv`).
+  - The tracked `cue_sheet.csv` is untouched. `cues.py` still rebuilds it identically from v2 with `TAIL=8`.
+- **Tail 21 s** (`TAIL` in `cues.py`, previously 8). The edit starts the 20 s end screen 1 s after the last word, and the mix now runs to the end of the video: 1031.8 s, 21.1 s after the last word.
+  - MUS4 (the score) keeps its own ending, about 8 s after the last word.
+  - The last ~13 s carry only the faint air floor (F01, about −48 dBFS RMS), fading out over the final 4 s.
+  - `--tail 8` reproduces the older mixes' tail.
+- **Two anchors changed** (both are no-ops on v2):
+  - **D09** (the low drone after "Rob Hall was still alive") ended 1 s after "The accounts differ". That line is cut, so it now ends 1 s after "…metres below him."
+  - **RC2** (the radio call "Hall came on the radio"): mid-line anchors are placed by character position, which put the PTT key-up on the word "fifteen". A new `snap` option on the anchor moves it to the real speech onset after the 0.31 s pause, so the click now sits in the pause and the static starts 0.05 s before "Hall". On v2 there is no pause there, so nothing moves.
+- **Cue lengths that shrink with the cut lines** (expected):
+  - A15 (room tone) and P03 (the slowing heartbeat) span the cut 183-cases line and are now 11.3 s shorter.
+  - A08 and D05 span the word cut and are 2.7 s shorter.
+
+**Measured** (`measure_v6.json` vs FINAL):
+
+| Check | Result |
+| --- | --- |
+| Mix | −14.04 LUFS, −1.26 dBTP, 0 clipped samples, 3.5 dB maximum limiter gain reduction (same as FINAL) |
+| Music vs voice while a word sounds | Median −21.0 dB, as in FINAL |
+| Silence windows | Within 0.5 dB of FINAL, except the pause before "What would you have done?". There the median is −39.8 LUFS-M (FINAL: −44.8) and the maximum is −24.4 (FINAL: −28.1). The air floor F01 is one looped bed laid from 0 s, so after the cuts a different (gustier) part of its loop falls under that pause. The impact/tick and the music are identical there |
+
+Re-run:
+```bash
+cd episodes/01-everest-1996/sound
+$PY cues.py --narr v3 --out mix/cue_sheet_v6.csv
+sbatch mix.slurm --narr v3 --keep-cues --cues mix/cue_sheet_v6.csv --tag v6 --music --preview final
+```

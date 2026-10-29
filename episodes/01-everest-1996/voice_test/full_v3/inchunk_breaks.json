@@ -1,0 +1,183 @@
+{
+ "01_cold_open|3|It's now two-ten.": {
+  "section": "01_cold_open",
+  "idx": 3,
+  "after": "It's now two-ten.",
+  "quiet_start": 18.77,
+  "quiet_end": 19.09,
+  "whisper_break": [
+   18.64,
+   19.14
+  ],
+  "heard": "It's now 2, 10, 70 minutes past the deadline."
+ },
+ "05_turn|0|By four o'clock, snow was falling.": {
+  "section": "05_turn",
+  "idx": 0,
+  "after": "By four o'clock, snow was falling.",
+  "quiet_start": 1.975,
+  "quiet_end": 2.195,
+  "whisper_break": [
+   1.91,
+   2.19
+  ],
+  "heard": "By 4 o 'clock, snow was falling. At around 4 .15, the account say 4 .15, or 4 .31, Hall came on the radio from above the Hillary step."
+ },
+ "06_triage|10|They let Weathers and Namba be.": {
+  "section": "06_triage",
+  "idx": 10,
+  "after": "They let Weathers and Namba be.",
+  "quiet_start": 65.84,
+  "quiet_end": 66.195,
+  "whisper_break": [
+   65.72,
+   66.3
+  ],
+  "heard": "They let weathers and namba be. John Krakow would later call it a classic act of triage."
+ },
+ "08_aftermath|21|His body was not found.": {
+  "section": "08_aftermath",
+  "idx": 21,
+  "after": "His body was not found.",
+  "quiet_start": 129.555,
+  "quiet_end": 129.935,
+  "whisper_break": [
+   129.45,
+   129.91
+  ],
+  "heard": "His body was not found. He left a two month old child."
+ },
+ "09_close|5|He waited.": {
+  "section": "09_close",
+  "idx": 5,
+  "after": "He waited.",
+  "quiet_start": 33.275,
+  "quiet_end": 33.955,
+  "whisper_break": [
+   33.08,
+   33.92
+  ],
+  "heard": "He waited, and neither man made it home."
+ },
+ "09_close|19|Ang Dorje.": {
+  "section": "09_close",
+  "idx": 19,
+  "after": "Ang Dorje.",
+  "quiet_start": 90.76,
+  "quiet_end": 91.175,
+  "whisper_break": [
+   90.75,
+   91.27
+  ],
+  "heard": "Ang Dorje, Lhakpa Chhiri."
+ },
+ "09_close|21|Kami.": {
+  "section": "09_close",
+  "idx": 21,
+  "after": "Kami.",
+  "quiet_start": 94.48,
+  "quiet_end": 94.88,
+  "whisper_break": [
+   94.32,
+   95.1
+  ],
+  "heard": "Kami, Ngawang Norbu,"
+ },
+ "09_close|23|Tenzing.": {
+  "section": "09_close",
+  "idx": 23,
+  "after": "Tenzing.",
+  "quiet_start": 97.83,
+  "quiet_end": 98.195,
+  "whisper_break": [
+   97.84,
+   98.26
+  ],
+  "heard": "Tenzing, Arita, Chuldum."
+ },
+ "09_close|23|Tenzing. Arita.": {
+  "section": "09_close",
+  "idx": 23,
+  "after": "Tenzing. Arita.",
+  "quiet_start": 98.75,
+  "quiet_end": 98.995,
+  "whisper_break": [
+   98.84,
+   98.98
+  ],
+  "heard": "Tenzing, Arita, Chuldum."
+ },
+ "09_close|25|Lopsang Jangbu.": {
+  "section": "09_close",
+  "idx": 25,
+  "after": "Lopsang Jangbu.",
+  "quiet_start": 102.04,
+  "quiet_end": 102.24,
+  "whisper_break": [
+   101.93,
+   102.37
+  ],
+  "heard": "Lopsang Jangbu, Ngawang Topche"
+ },
+ "09_close|27|Tashi Tshering.": {
+  "section": "09_close",
+  "idx": 27,
+  "after": "Tashi Tshering.",
+  "quiet_start": 105.93,
+  "quiet_end": 106.255,
+  "whisper_break": [
+   106.05,
+   106.45
+  ],
+  "heard": "Tashi Tshering, Ngawang Dorje."
+ },
+ "09_close|29|Ngawang Sya Kya.": {
+  "section": "09_close",
+  "idx": 29,
+  "after": "Ngawang Sya Kya.",
+  "quiet_start": 110.035,
+  "quiet_end": 110.485,
+  "whisper_break": [
+   110.07,
+   110.67
+  ],
+  "heard": "Ngawang Sya Kya, Ngawang Tendi, Big Pemba."
+ },
+ "09_close|29|Ngawang Sya Kya. Ngawang Tendi.": {
+  "section": "09_close",
+  "idx": 29,
+  "after": "Ngawang Sya Kya. Ngawang Tendi.",
+  "quiet_start": 111.735,
+  "quiet_end": 112.055,
+  "whisper_break": [
+   111.69,
+   112.25
+  ],
+  "heard": "Ngawang Sya Kya, Ngawang Tendi, Big Pemba."
+ },
+ "08_aftermath|18|And Lopsang Jangbu?": {
+  "section": "08_aftermath",
+  "idx": 18,
+  "after": "And Lopsang Jangbu?",
+  "quiet_start": 108.3,
+  "quiet_end": 108.735,
+  "whisper_break": [
+   108.21,
+   108.51
+  ],
+  "heard": "And Lopsang Jangbu, that August he published his own account."
+ },
+ "08_aftermath|1|The wind stopped them somewhere between a hundred and two hundred metres below him.": {
+  "section": "08_aftermath",
+  "idx": 1,
+  "after": "The wind stopped them somewhere between a hundred and two hundred metres below him.",
+  "quiet_start": 11.58,
+  "quiet_end": 11.88,
+  "whisper_break": [
+   11.58,
+   11.9
+  ],
+  "heard": "The winds stop them somewhere between 100 and 200 meters below him, the accounts differ.",
+  "version": "v3"
+ }
+}

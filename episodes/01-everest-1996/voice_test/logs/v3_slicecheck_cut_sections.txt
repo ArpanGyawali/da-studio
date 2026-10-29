@@ -1,0 +1,6 @@
+08_aftermath [01] wind -> winds
+      want: The wind stopped them somewhere between a hundred and two hundred metres below him.
+      got:  The winds stopped them somewhere between 100 and 200 meters below him.
+
+round file lines (section reroll-list):
+08_aftermath 1

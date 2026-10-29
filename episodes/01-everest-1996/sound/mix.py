@@ -6,6 +6,9 @@
     $PY mix.py --v1 --dev      # v1 narration, listening mp3 + measurements only (no wav / stems;
                                # its cue sheet goes to mix/cue_sheet_dev.csv)
     $PY mix.py --keep-cues --tag v4_score --music --preview score
+    $PY mix.py --narr v3 --cues mix/cue_sheet_v6.csv --tag v6 --music --preview final
+                               # v6: narration v3, cue sheet rebuilt into its own file (cue_sheet.csv untouched),
+                               # 21 s tail (cues.TAIL); --tail 8 reproduces the tail of the mixes up to FINAL
                                # v4: the music slots filled from music/music_slots.json (the original
                                # score by default); without --music the mix is v3 exactly
 
@@ -613,16 +616,21 @@ def music_report(stems, voice, speech, sp_blk, frac4, frac30, b_bed, info, spans
 
 def main(argv):
     force_v1, dev, keep, music = "--v1" in argv, "--dev" in argv, "--keep-cues" in argv, "--music" in argv
+    if "--narr" in argv:     # narration version (default v2)
+        timings.NARR = argv[argv.index("--narr") + 1]
+    if "--tail" in argv:     # seconds after the last word (default cues.TAIL)
+        cuemod.TAIL = float(argv[argv.index("--tail") + 1])
+    cues_csv = HERE / argv[argv.index("--cues") + 1] if "--cues" in argv else HERE / "cue_sheet.csv"
     if "--music-config" in argv:  # e.g. music/music_slots_v4.json (score only) for A/B
         global MUSIC_CFG
         MUSIC_CFG = HERE / argv[argv.index("--music-config") + 1]
     if keep:
         wav, rows, ver = timings.load(force_v1)
         tl = timings.Timeline(rows, timings.wav_seconds(wav))
-        cue_rows = list(csv.DictReader(open(HERE / "cue_sheet.csv")))
+        cue_rows = list(csv.DictReader(open(cues_csv)))
     else:
         # dev / v1 runs never overwrite the real cue sheet
-        out = HERE / "cue_sheet.csv" if not (dev or force_v1) else OUT / "cue_sheet_dev.csv"
+        out = cues_csv if not (dev or force_v1) else OUT / "cue_sheet_dev.csv"
         OUT.mkdir(exist_ok=True)
         cue_rows, tl, wav, ver = cuemod.build(force_v1, out)
     tag = ver + ("dev" if dev else "")

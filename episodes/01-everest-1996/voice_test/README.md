@@ -194,6 +194,43 @@ $PY finish.py join full_v2 FULL_everest_1996_story_v2.wav && $PY fx.py full_v2/F
 rm full_v2/FULL_everest_1996_story_v2_fx.wav
 ```
 
+## Narration v3 (30 Oct): three creator-approved cuts (`full_v3/`)
+
+v3 is v2 with three cuts. **No new audio was generated.** Every other v2 edit (hooks, pauses, cuts, mid-roll pauses) is unchanged.
+
+| Cut | Section | Removed | Net change |
+| --- | --- | --- | --- |
+| The whole line "And judging how cold someone is … right only about half the time." (183 cases) | 07_lens2 | 1 chunk; the gap stays the usual 1.1 s PARA | −11.33 s |
+| "The accounts differ." (in-chunk sentence; v2_words.py now has a break after "…below him.") | 08_aftermath | the sentence; then a 1.1 s PARA before "Hall, on the radio, …" | −1.65 s |
+| "…four-fifteen, ~~the accounts say four-fifteen or four-thirty-one,~~ Hall came on the radio…" (new `wcut` kind: a mid-sentence word cut) | 05_turn | the clause; it leaves a 0.30 s comma pause | −2.70 s |
+
+- **Length:** 1010.77 s (16.85 min), down from 1026.45 s. That is −15.68 s, with 165 lines.
+- **Untouched audio:**
+  - All 157 kept v1 lines are sample-identical to v1 (`full_v3/untouched_check.csv`). The word-cut line is compared in its two kept pieces.
+  - 163 of the 166 v2 lines are sample-identical to v2 (`full_v3/untouched_vs_v2.csv`). The other 3 are the three cut lines.
+  - Sections 01–04, 06 and 09 are byte-identical to v2.
+  - v3's own room tone comes from separate seeds, so `v2_build.py v2` still rebuilds v2 bit for bit (checked).
+
+**How the word cut is made.** `v2_words.py v3` finds the cut points with faster-whisper word timestamps and 10 ms RMS frames, and writes them to `full_v3/word_cuts.json`:
+- **Left side:** it keeps the comma pause after "four-fifteen," (the −48 dBFS quiet run at 3.450–3.715 s in v1 05_turn). The cut is at 3.685 s, and the 30 ms blend stays in room tone.
+- **Right side:** in v1, "thirty-one, Hall" has no pause. Between the two words there is only a breathy, voiced dip of about −37 dBFS at 6.425–6.48 s.
+  - Resuming at the dip's left edge left an "uh". Whisper heard it as "the hole" or "the haul".
+  - So the cut resumes at the dip's minimum (6.445 s, −39.6 dBFS) with a 25 ms equal-power fade-in over room tone (`logs/v3_wcut_resume_test.txt`).
+- **Fill:** 0.065 s of room tone between the two sides, so the pause is 0.30 s.
+- **Hook d:** it sits in the earlier in-chunk gap after "snow was falling.". Both edits apply in one pass, with no overlap.
+
+**Checks.** See `logs/v3_joincheck.txt`, `logs/v3_slicecheck_cut_sections.txt` and `logs/v3_wcut_resume_test.txt`.
+
+**Rebuild:**
+```bash
+HF_HUB_OFFLINE=1 $W/.venv/bin/python v2_words.py v3      # v2 breaks + the new break + word_cuts.json -> full_v3/
+$PY v2_build.py v3                                       # EDITS + EDITS_V3 -> full_v3/ (+ untouched_vs_v2.csv)
+$PY finish.py join full_v3 FULL_everest_1996_story_v3.wav && $PY fx.py full_v3/FULL_everest_1996_story_v3.wav
+rm full_v3/FULL_everest_1996_story_v3_fx.wav
+HF_HUB_OFFLINE=1 $W/.venv/bin/python v3_joincheck.py    # transcripts, pause lengths and RMS at the joins
+cd ../edit && sbatch word_timings.slurm v3 --fill-from v2   # -> edit/words_v3.json
+```
+
 ## Names check (`names_check/`)
 
 `names_check_dry.mp3` (81 s) reads all 42 names and places once each, with 0.8 s between them. They use the spellings in `recording_copy.md`, so the South Col is "South Coll".
