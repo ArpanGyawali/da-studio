@@ -80,10 +80,17 @@ import {
 import { TwoAccounts, twoAccountsSchema } from "./TwoAccounts/TwoAccounts";
 import { durationInSeconds, HEIGHT, WIDTH } from "./TurnaroundTimeline/layout";
 import { TurnaroundTimeline } from "./TurnaroundTimeline/TurnaroundTimeline";
+import { ShortsCompositions } from "./Shorts";
 import {
   turnaroundTimelineSchema,
   type TurnaroundTimelineProps,
 } from "./TurnaroundTimeline/schema";
+import {
+  LongThumb,
+  longThumbSchema,
+  ShortCover,
+  shortCoverSchema,
+} from "./Thumbs/Thumbs";
 
 // Length grows with the number of arrivals.
 const timelineMetadata: CalculateMetadataFunction<TurnaroundTimelineProps> = ({
@@ -148,7 +155,7 @@ export const RemotionRoot: React.FC = () => {
           width={1920}
           height={1080}
           defaultProps={{
-            audioSrc: "episodes/01/audio/ep01_mix_v6.wav",
+            audioSrc: "episodes/01/audio/ep01_mix_v9.wav",
           }}
         />
       </Folder>
@@ -2332,6 +2339,31 @@ export const RemotionRoot: React.FC = () => {
           }}
         />
       </Folder>
+      <Folder name="Thumbnails-v2">
+        {(["watch", "storm", "night", "climberTime", "climberWait"] as const).map((v, i) => (
+          <Still
+            key={v}
+            id={`Thumb2-0${i + 1}-${v}`}
+            component={LongThumb}
+            schema={longThumbSchema}
+            width={1280}
+            height={720}
+            defaultProps={{ variant: v }}
+          />
+        ))}
+        {(["rule", "bottles", "leftfordead", "lopsang"] as const).map((v, i) => (
+          <Still
+            key={v}
+            id={`ShortCover-${i + 1}-${v}`}
+            component={ShortCover}
+            schema={shortCoverSchema}
+            width={1080}
+            height={1920}
+            defaultProps={{ id: v }}
+          />
+        ))}
+      </Folder>
+      <ShortsCompositions />
     </>
   );
 };

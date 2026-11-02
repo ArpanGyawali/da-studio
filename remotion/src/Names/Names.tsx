@@ -32,6 +32,13 @@ export const namesOneByOneSchema = z.object({
   perNameSeconds: z.number().min(1.5).max(8),
   closing: z.string(),
   sourceNote: z.string(),
+  // "list": the names build up into one centred column and stay, so the full list
+  // holds together at the end. `nameAt` (seconds from the card's start, one per
+  // name) lands each name on its spoken word; a name's row is reserved even when
+  // it lands after a later one. `header` is a quiet line above the list.
+  layout: z.enum(["oneByOne", "list"]).optional(),
+  nameAt: z.array(z.number().min(0)).optional(),
+  header: z.string().optional(),
 });
 
 export type NamesOneByOneProps = z.infer<typeof namesOneByOneSchema>;
@@ -41,6 +48,7 @@ export const namesDurationSeconds = (p: NamesOneByOneProps) =>
 
 export const NamesOneByOne: React.FC<NamesOneByOneProps> = (p) => {
   const { fps } = useVideoConfig();
+  if (p.layout === "list") return <NamesList {...p} />;
   const introS = p.intro ? 3 : 0;
   return (
     <AbsoluteFill style={{ backgroundColor: "#000" }}>
@@ -83,6 +91,84 @@ export const NamesOneByOne: React.FC<NamesOneByOneProps> = (p) => {
           />
         </Sequence>
       ) : null}
+      <SourceLine text={p.sourceNote} color="#5A6676" delay={1} />
+      <Vignette strength={0.5} />
+      <Grain opacity={0.05} />
+    </AbsoluteFill>
+  );
+};
+
+// The list layout: white on black, one centred column, each name fading up in place.
+const NamesList: React.FC<NamesOneByOneProps> = (p) => {
+  const frame = useCurrentFrame();
+  const { fps, durationInFrames } = useVideoConfig();
+  const n = p.names.length;
+  // Kept above the bottom ~18 % of the frame, where YouTube draws captions.
+  const rowH = n > 8 ? 64 : 76;
+  const size = n > 8 ? 50 : 58;
+  const top = 520 - (n * rowH) / 2 + (p.header ? 20 : 0);
+  const out = interpolate(
+    frame,
+    [durationInFrames - 0.7 * fps, durationInFrames],
+    [1, 0],
+    clamp,
+  );
+  return (
+    <AbsoluteFill style={{ backgroundColor: "#000" }}>
+      <AbsoluteFill style={{ opacity: out }}>
+        {p.header ? (
+          <div
+            style={{
+              position: "absolute",
+              left: 160,
+              right: 160,
+              top: top - 96,
+              textAlign: "center",
+              opacity: interpolate(frame, [0.2 * fps, 1.2 * fps], [0, 1], clamp),
+            }}
+          >
+            <Kicker
+              text={p.header}
+              color={COLORS.slate}
+              style={{ fontSize: 26, letterSpacing: 8 }}
+            />
+          </div>
+        ) : null}
+        {p.names.map((name, i) => {
+          const at =
+            (p.nameAt && p.nameAt.length === n
+              ? p.nameAt[i]
+              : 0.6 + i * p.perNameSeconds) * fps;
+          const o = interpolate(frame, [at, at + 1.0 * fps], [0, 1], {
+            ...clamp,
+            easing: easeOut,
+          });
+          return (
+            <div
+              key={name}
+              style={{
+                position: "absolute",
+                left: 160,
+                right: 160,
+                top: top + i * rowH,
+                height: rowH,
+                lineHeight: `${rowH}px`,
+                textAlign: "center",
+                fontFamily: DISPLAY_FONT,
+                fontVariantNumeric: "lining-nums",
+                fontWeight: 400,
+                fontSize: size,
+                letterSpacing: 1,
+                color: COLORS.ice,
+                opacity: o,
+                translate: `0px ${interpolate(o, [0, 1], [12, 0])}px`,
+              }}
+            >
+              {name}
+            </div>
+          );
+        })}
+      </AbsoluteFill>
       <SourceLine text={p.sourceNote} color="#5A6676" delay={1} />
       <Vignette strength={0.5} />
       <Grain opacity={0.05} />

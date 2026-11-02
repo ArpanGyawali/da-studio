@@ -8,13 +8,13 @@ the end screen. There is no NLE project. To change the cut, change `build_edl.py
 
 | File | What it is |
 | --- | --- |
-| `build_edl.py` | **The edit.** Every shot, overlay, lower third, HUD and dip is in here, with a note on why. Times are anchored to narration lines (text match into `voice_test/full_v3/timings_v3.csv`) and to words inside them (`words_v3.json`), not typed in by hand. Writes the four files below |
+| `build_edl.py` | **The edit.** Every shot, overlay, lower third, HUD and dip is in here, with a note on why. Times are anchored to narration lines (text match into `voice_test/full_v4/timings_v4.csv`) and to words inside them (`words_v4.json`), not typed in by hand. Writes the four files below |
 | `edl.json` | Edit decision list read by the composition: shots (contiguous), overlays, dips, chapters |
 | `edl_table.md` | The same list as a readable table (start, length, shots.md row, source, note) |
 | `chapters.txt` | YouTube chapters taken from the cut (first at 0:00, each at least 10 s apart, titles = chapter cards) |
 | `captions_en.srt` | English captions from the narration text: at most 2 lines of 42 characters, split on word times, no source IDs |
 | `registry.json` | Every `Ep01-*` / `Brand-*` composition with its component and default props, exported from `Root.tsx` |
-| `word_timings.py` / `.slurm` → `words_v3.json` | Word times for the v3 narration (v2 minus three cuts: the 183-cases line and two spoken hedges) (faster-whisper small.en). Used to land cuts and kinetic type on words |
+| `word_timings.py` / `.slurm` → `words_v4.json` | Word times for the v4 narration (v2 minus three cuts, plus the promise line after the cold open) (faster-whisper small.en). Used to land cuts and kinetic type on words |
 
 ## Re-render
 
@@ -46,7 +46,7 @@ run. `Html5Video` dropped frames (blank frames) under parallel rendering. See `C
 ## Swap the audio
 
 The mix is the only audio, and it is a single prop: `audioSrc` (default
-`episodes/01/audio/ep01_mix_v6.wav`, the v3 narration with a 21 s tail; `ep01_mix_final.wav` is the pre-refactor v2 mix). `public/episodes/01/audio` is a symlink to `sound/mix/`.
+`episodes/01/audio/ep01_mix_v7.wav`, the v4 narration with a 21 s tail; `ep01_mix_final.wav` is the pre-refactor v2 mix). `public/episodes/01/audio` is a symlink to `sound/mix/`.
 - To make the swap permanent, change `defaultProps.audioSrc` of `Ep01-Episode` in `src/Root.tsx`.
 - To swap for one render, set `AUDIO=episodes/01/audio/ep01_mix_v5.wav node scripts/render-cut.mjs …`,
   and use `AUDIO=public/episodes/01/audio/… bash scripts/concat-cut.sh` for the mux.
@@ -68,6 +68,13 @@ To use a real clip, save it as `episodes/01-everest-1996/flow/AI_CLIP_<ID>.mp4` 
   (never below 0.8×). Each clip is placed at most twice; `build_edl.py` prints the table and reports a
   PROBLEM if any clip goes over.
 - `episodes/*/flow/*.mp4` is gitignored.
+
+**Film borders and the shared film look.** Some Veo takes come back with a fake film-strip border
+(sprocket holes, garbled numbers) or a 4:3 pillarbox. `FLOW_CROP` in `remotion/src/Episode/shots.tsx`
+zooms past it per clip ID (scale + centre of the clean picture). Every AI clip then gets the same
+`FilmLook` (faded warm grade, grain, gentle gate weave, light vignette), so the 1990s feel is uniform and
+never comes from text baked into a clip. Prefer regenerating without "35mm film" wording, which is what
+triggers the borders.
 
 ## Adjust a shot
 
@@ -100,14 +107,28 @@ next one starts. Rebuild, render stills around the change, then render.
   screen: "Reconstruction", footage captions, the disputed-fact tags ("some recalled 2 pm", "4:15 or 4:31
   pm", "100–200 m", "according to Krakauer") and one short research label per lens point.
 
+- **Holds for the graphics (2 Nov)**: every information graphic now gets its build plus reading time,
+  without moving narration: the route map runs to ~9.7 s (draw ends at 6 s; the AI queue is 5.5 s), the
+  pay gap 7.3 s, "nearly an hour" 8 s (from "Whatever the reason"), the wind stat 6.8 s (no detail
+  sentence), the South Col map 12.7 s, the rescue map 9.3 s, Chapter 4 4.0 s, the oxygen radio card ~1 s
+  earlier with a shorter context line. **Chapter 3 is folded into the summit-day profile** (kicker
+  "Chapter 3 · 2:10 PM", a dip into it, chapter mark at 5:04; the clock reaches 2:10 on "two-ten"). The
+  cold-open timeline plays at 1.2x so "+70" lands ~1.6 s before the dead stop; the cold-open clock card
+  drops its hedge line (the timeline shows "some recalled 2 pm").
+- **The eight names** (`NamesOneByOne`, `layout: "list"`) build into one column, each on its spoken word;
+  Dorje Morup's row waits for "Dorje Morup is still on the mountain"; all eight hold ~3.5 s.
+- **Subscribe tag** (`SubscribeTag` in `src/Extras`, an `ovl`): once, top-right, silent, ~4 s at the end of
+  Lens 1 (7:14–7:18), before the dip into Chapter 4. The closing question card carries one small line,
+  "Turn around or wait? Tell us in the comments." (QuoteCard `secondary`). The end screen's subscribe
+  slot is unchanged.
 - **Credits roll is off** (`SherpaRoll` with `namesOnly`). The 14 names appear one at a time as each is
   spoken and hold through "…deserve to be remembered". Then comes the end screen. Photo, map and
   footage credits are not on screen (30 Oct): they are in sources.md and the description. To
   restore the roll, drop `namesOnly` and give the shot room.
-- **End screen vs audio**: mix v6 runs 21 s after the last word (TAIL 21.0 in `sound/cues.py`), so the
+- **End screen vs audio**: mix v7 runs 21 s after the last word (TAIL 21.0 in `sound/cues.py`), so the
   20 s end screen has sound to the end. The score cue MUS4 still ends ~8 s after the last word; the rest
   is the faint air floor. For music to the end, MUS4 must be re-rendered to the longer slot.
-- **Mid-rolls**: black frames at 5:48.3–5:49.1 and 10:02.4–10:03.3 (place the ad breaks there). Dips to
+- **Mid-rolls**: black frames at 6:03.95–6:04.75 and 10:24.82–10:25.72 (final cut, narration v6) (place the ad breaks there). Dips to
   black are used only there and at the chapter and lens cards.
 - **Key lines** (text over picture): "Not all of them would come back down.", "So he waited.",
   "Hall stayed.", "They let Weathers and Namba be.", "And high above him, Rob Hall was still alive.",
@@ -129,8 +150,8 @@ crop, move and grade) and the AI rows.
   - crampons compilation: 4:07 and 10:20
   - globe/crampons compilation: 4:11 only. `summit_alpenglow` is recognisably K2, so it never goes under
     a line about Everest or "the summit", and it is not used.
-  - mountain trial: `trial_establish` only. `trial_trail` (row 13) is not used, because it would sit
-    41 s after `trial_establish`.
+  - mountain trial: 1:07 (`trial_establish`) and 6:11 (`trial_trail`, row 13, under "The answer isn't
+    only about mountains"; a different section of the source, 5 min later).
 - `blizzard_overlay` is a looping compositing layer (snow screened over dark cards), not a shot. It is
   at 0:43, 8:08, 8:13, 8:22, 8:32, 8:41, 9:11, 9:40.
 - The end screen plays `lukla_16x9_teaser` once, in the "Next episode" frame.
@@ -150,6 +171,7 @@ crop, move and grade) and the AI rows.
 | `crampons_fixedrope` (+ caption) | globe and crampons and more useful.mp4 | 4:11 | 2.3 s | 1.0 | 'worried about the pace': crampons on the fixed rope |
 | `summit_ridge` (+ caption) | summit.mp4 | 4:41 | 7.6 s | 0.9 | Krakauer leaves the summit |
 | `storm_clouds_dark` | dark_timelapse.mp4 | 5:39 | 5.8 s | 1.0 | 'something else was changing': dark cloud building |
+| `trial_trail` | mountain trial.mp4 | 6:11 | 3.6 s | 1.0 | 'isn't only about mountains': the drone over the moraine |
 | `plane_approach` | plane.mp4 | 5:56 | 7.8 s | 1.0 | Not only mountains: the take-off |
 | `blizzard_whiteout` | blizzard.mp4 | 7:06 | 6.3 s | 1.0 | Snow falling; 'should have provided a warning' |
 | `clouds_peak_storm` | snow_blowing.mp4 | 7:55 | 12.5 s | 0.982 | 'Andy Harris was never found': cloud boiling over a peak (slowed to 0.982x to fill the slot) |
@@ -183,10 +205,16 @@ They are in `remotion/public/episodes/01/photos/`, at most 2880 px wide. They ar
 | `lhotse-horrell.jpg` | https://commons.wikimedia.org/wiki/File:Lhotse.jpg | CC BY-SA 3.0 | Lhotse, 2009 · Photo: Mark Horrell, CC BY-SA 3.0 | 14:36 (Lhotse Face) |
 | `everest-lhotse-makalu-sunset-nicholson.jpg` | https://commons.wikimedia.org/wiki/File:Everest_Lhotse_Makalu_sunset.jpg | CC BY 2.0 | Everest, Lhotse and Makalu at sunset, 2009 · Photo: Lindsey Nicholson, CC BY 2.0 | 7:49 (5:30 pm) |
 
+**Second batch (2 Nov 2026)**: 15 more Commons stills from `new_photos/CANDIDATES.md` replace repeats
+(keys `lhotse_face_climbers`, `everest_kp_gille`, `everest_kp_argenberg`, `basecamp_glacier`, `makalu_8500`,
+`everest_dusk_glow`, `southcol_above` (8:57, night), `cwm_everest_lhotse` (10:55, daylight), `everest_pyramid`, `climber_dusk`, `sherpa_trail`,
+`everest_cloud_aerial`, `summit_ridge`, `basecamp_pan`, `icefall_climbers`); each is used once, credits in
+sources.md. `sherpa_trail` is framed on the peaks so the walker is out of shot under Lopsang's name;
+`everest_cloud_aerial` is framed above the aircraft wing; the Camp IV tents photo (#10) is not used (a climber in shot under Weathers' name, brand lettering on the tents); `summit_ridge` is never called the Hillary Step.
+
 The original nine stills were downloaded from the Commons API at the URLs in sources.md and scaled to at
 most 2880 px wide. The thumbnail photo `everest-south-summit-goutam1962.jpg` was already in public/.
-Still reuse now: Everest (south) ×4, Hillary Step ×4, Camp IV ×4, Base Camp ×3, Icefall ×3, all others
-×1–2. Each reuse has a different crop, move or grade.
+Still reuse now: no still more than twice, and repeats are at least 2:19 apart. Each reuse has a different crop, move or grade.
 
 ## Where more real footage would still help the pacing
 

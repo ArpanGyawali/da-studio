@@ -91,6 +91,9 @@ Gaps in IDs (S41, S43, S44, S45, S47, S49) are duplicates merged into S29, S8, S
 
 Memoirs (leads and attributed recollections only; any quote needs a page number checked against a copy): Krakauer, *Into Thin Air* (1997); Boukreev & DeWalt, *The Climb* (1997); Weathers, *Left for Dead* (2000); Gammelgaard, *Climbing High* (1999); Breashears, *High Exposure* (1999).
 
+### Closing teaser (narration v5)
+- "Lukla, the runway with no second try": no go-around procedure exists at Tenzing-Hillary Airport; aircraft land on the first attempt or not at all (high terrain beyond the north end, a ~610 m drop at the south end). https://en.wikipedia.org/wiki/Tenzing-Hillary_Airport (checked 2 Nov 2026). `[VERIFY with a primary source (Nepal CAAN AIP aerodrome chart) in the episode 2 dossier]`
+
 ## Research for the lens
 | ID | Study / report | URL | Finding used |
 | --- | --- | --- | --- |
@@ -135,10 +138,32 @@ From the 30 Oct 2026 edit, photo, map and footage credits are **no longer shown 
 | Pumori in cloud, 2009 | https://commons.wikimedia.org/wiki/File:Pumori_Peak_in_clouds,_Nepal.jpg | CC BY 4.0 | © Vyacheslav Argenberg, CC BY 4.0 |
 | Lhotse, 2009 | https://commons.wikimedia.org/wiki/File:Lhotse.jpg | CC BY-SA 3.0 | Photo: Mark Horrell, CC BY-SA 3.0 |
 | Everest, Lhotse and Makalu at sunset, 2009 | https://commons.wikimedia.org/wiki/File:Everest_Lhotse_Makalu_sunset.jpg | CC BY 2.0 | Photo: Lindsey Nicholson, CC BY 2.0 |
+| Climbers on the Lhotse Face above Camp III, 2026 (added 2 Nov 2026; illustrative, not 1996) | https://commons.wikimedia.org/wiki/File:Climbers_above_7300m.jpg | CC BY-SA 4.0 | Photo: AngeliSherpa, CC BY-SA 4.0 |
+| Everest from Kala Patthar, 2005 (added 2 Nov 2026; illustrative, not 1996) | https://commons.wikimedia.org/wiki/File:Everest-fromKalarPatar.jpg | CC BY-SA 3.0 | Photo: Uwe Gille, CC BY-SA 3.0 |
+| Everest from Kala Patthar, 2009 (added 2 Nov 2026; illustrative, not 1996) | https://commons.wikimedia.org/wiki/File:Mount_Everest,_Nepal,_Himalayas.jpg | CC BY 4.0 | Photo: Vyacheslav Argenberg, CC BY 4.0 |
+| Everest Base Camp on the Khumbu Glacier, 2024 (added 2 Nov 2026; illustrative, not 1996) | https://commons.wikimedia.org/wiki/File:Everest_Base_Camp_sits_on_top_of_melting_glacier.jpg | CC BY-SA 4.0 | Photo: Nirojsedhai, CC BY-SA 4.0 |
+| Makalu from about 8,500 m on Everest, 2026 (added 2 Nov 2026; illustrative, not 1996) | https://commons.wikimedia.org/wiki/File:Mt._Makalu_photographed_from_8500m.jpg | CC BY-SA 4.0 | Photo: AngeliSherpa, CC BY-SA 4.0 |
+| Last light on Everest, 2024 (added 2 Nov 2026; illustrative, not 1996) | https://commons.wikimedia.org/wiki/File:Sunset_Glow_on_Mount_Everest.jpg | CC BY-SA 4.0 | Photo: Megaurab09, CC BY-SA 4.0 |
+| Everest and Lhotse from 6,300 m in the Western Cwm, 2026 (added 2 Nov 2026; illustrative, not 1996) | https://commons.wikimedia.org/wiki/File:Mount_Everest_and_Mount_Lhotse.jpg | CC BY-SA 4.0 | Photo: AngeliSherpa, CC BY-SA 4.0 |
+| The South Col and Lhotse from above 8,500 m, 2026 (added 2 Nov 2026; illustrative, not 1996) | https://commons.wikimedia.org/wiki/File:Mt_Lhotse_and_Mt._Everest_South_Cole.jpg | CC BY-SA 4.0 | Photo: AngeliSherpa, CC BY-SA 4.0 |
+| Everest summit pyramid from Kala Patthar (added 2 Nov 2026; illustrative, not 1996) | https://commons.wikimedia.org/wiki/File:Mount_Everest_from_Kala_Patther.jpg | CC BY-SA 4.0 | Photo: Goutam1962, CC BY-SA 4.0 |
+| A climber near 7,800 m at dusk, 2026 (added 2 Nov 2026; illustrative, not 1996) | https://commons.wikimedia.org/wiki/File:Dreamers_life.jpg | CC BY-SA 4.0 | Photo: AngeliSherpa, CC BY-SA 4.0 |
+| A Sherpa on the way to Everest Base Camp (added 2 Nov 2026; illustrative, not 1996) | https://commons.wikimedia.org/wiki/File:Sherpa_on_his_way_to_Everest_Base_Camp.jpg | CC BY-SA 4.0 | Photo: Goutam1962, CC BY-SA 4.0 |
+| Everest with its summit in cloud, from a flight, 2013 (added 2 Nov 2026; illustrative, not 1996) | https://commons.wikimedia.org/wiki/File:MOUNT_EVEREST_FROM_SIMRIK_AIR_FLIGHT_SMA301_9N-AGL_FLYING_EAST_FROM_KATHMANDU_AT_21000_FEET_NEPAL_FEB2013_(8497707390).jpg | CC BY-SA 2.0 | Photo: calflier001, CC BY-SA 2.0 |
+| Everest summit ridge, summit push, 2022 `[VERIFY exact spot; never 'Hillary Step']` (added 2 Nov 2026; illustrative, not 1996) | https://commons.wikimedia.org/wiki/File:Struggle_in_the_death_zone.jpg | CC BY-SA 4.0 | Photo: AngeliSherpa, CC BY-SA 4.0 |
+| Everest Base Camp, 2007 (added 2 Nov 2026; illustrative, not 1996) | https://commons.wikimedia.org/wiki/File:Nepal_-_Sagamartha_Trek_-_EBC_Pan_(497691292).jpg | CC BY 2.0 | Photo: McKay Savage, CC BY 2.0 |
+| Climbers on the Icefall route toward Camp I, 2022 (added 2 Nov 2026; illustrative, not 1996) | https://commons.wikimedia.org/wiki/File:Icefall_work.jpg | CC BY-SA 4.0 | Photo: AngeliSherpa, CC BY-SA 4.0 |
+| Lukla Airport, 2026 (added 2 Nov 2026; next-episode teaser under the closing line) | https://commons.wikimedia.org/wiki/File:Yeti_Airlines_Flight_at_Lukla_Airport.jpg | CC BY-SA 4.0 | Photo: Nabin K. Sapkota, CC BY-SA 4.0 |
+| Everest from a scenic flight, 2019 (added 2 Nov 2026; under the mid-video subscribe line) | https://commons.wikimedia.org/wiki/File:That_is_Mt._Everest_in_all_it%27s_glory_-_Flickr_-_shankar_s..jpg | CC BY 2.0 | Photo: shankar s., CC BY 2.0 |
 | DEM: SRTM 1 arc-second (~30 m) | https://www.usgs.gov/centers/eros/science/usgs-eros-archive-digital-elevation-shuttle-radar-topography-mission-srtm-1 | Public domain | "SRTM data courtesy of NASA/USGS" |
 | DEM: Copernicus GLO-30 | https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_DEM_GLO30_2024_1 | Free, notice required | "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved" |
 
 No usable-licence photos of the 1996 climbers or Sherpas were found. Real 1996 footage (IMAX, FRONTLINE) is copyrighted: do not use.
+
+### Thumbnail images (added 3 Nov 2026)
+- `remotion/public/episodes/01/thumbs/storm_climber.jpg` (original `data/strom_climber.jpg`, 2752×1536): **AI-generated image (Google Gemini), made by the creator for the channel.** A lone anonymous climber, seen from behind, on a summit ridge under a storm. It is not a photo of the event or of any real person. Used in thumbnails v2.1 A and B (`publish/thumbnails_v2.md`). No licence or credit line is needed; the video's "altered or synthetic content" box already covers it.
+- `data/watch_210.jpg` (Gemini): **not used**. Its hands read about 1:10, not 2:10.
+- The other thumbnail and Shorts-cover frames are stills from the episode's own Veo clips (`publish/make_thumb_frames.py`). In `watch_210.jpg` from clip 4, the dial was repainted to read 2:10.
 
 ## Stock footage (Pexels)
 Source files in `clips/` (kept unmodified); cut and graded by `footage_edit.py`. No attribution is required, but a courtesy credit ("Footage: Pexels") in the description is fine once the creators' names are known.
@@ -197,6 +222,33 @@ Everything in `sound/sfx/gen/` (wind, radio, clock ticks, drones, pulses, risers
 | sound/candidates/Love's Aftermath - Asher Fulero.mp3 | YouTube Audio Library (YouTube Studio → Audio Library) | Asher Fulero | YouTube Audio Library — Love's Aftermath by Asher Fulero — **not used in the final mix** (auditioned in v5 only for the Lopsang passage; the final keeps the pad-only treatment there) | none needed (not used) | not used |
 
 Not used: BBC Sound Effects, any CC BY-NC / non-commercial or Sampling+ sound, YouTube rips. No real crampon recording with a CC0/PD licence was found (see `sound/manual_downloads.md`).
+
+## Shorts (episode 01)
+Four vertical Shorts (`shorts/`) reuse the episode's v6 narration line for line (each reused line keeps the source IDs it has above; per-line IDs in `shorts/shorts_scripts.md`). Four new spoken lines were recorded for them, approved by the creator on 2 Nov 2026:
+
+| Short | New line (as spoken) | Source | What the source says |
+| --- | --- | --- | --- |
+| ② Two full bottles | "Two full bottles were waiting for them." | S1 p11 | "Two full bottles were waiting for them at the South Summit" (4:31 pm; earlier that afternoon S1 p9 counts "six full bottles" there) |
+| ③ Left for dead | "Yasuko Namba died there, on the South Col." | S1 p11; S10 | S1 p11: "while Yasuko Namba lay dying on the South Col"; S10: died 11 May 1996, South Col, age 47 (her memorial card) |
+| ③ Left for dead | "Was it the right call?" | (question, no claim) | |
+| ④ Save him or die | ~~"You may never have heard his name."~~ (recorded; dropped from ④ in the 2 Nov script revision) | (framing, no claim) | |
+| ① His own rule | "Somewhere below him is Doug Hansen, a client Hall talked into coming back." | S1 p5, p11; S6 | Hall talked Hansen into trying again (S1 p5); Hansen was still below the summit at 2:10 (S1 p11) |
+| ① His own rule | "A year earlier, Hansen had turned back just three hundred and thirty feet below the summit." | S1 p5 | "forced to turn around 330 vertical feet below the summit" on Hall's 1995 expedition (on screen: "330 FT · BELOW THE SUMMIT (1995)") |
+| ② Two full bottles | "Near the top of Everest, two men are running out of oxygen." | S1 p11; S6; S11 | Hall radioed from above the Hillary Step that he and Hansen needed oxygen (4:15 pm S6/S11, 4:31 pm S1) |
+| ③ Left for dead | "After a night in the storm, two climbers lay in the snow, near death." | S1 p10, p11 | Weathers and Namba were left out on the Col through the storm; at dawn Hutchison found them "very near death" |
+| ② Two full bottles | "May 1996. Near the top of Everest, two men are running out of oxygen." (3 Nov: dated opener, re-recorded whole; replaces the line above) | S1 p11; S6; S11 | 10 May 1996; Hall radioed from above the Hillary Step that he and Hansen needed oxygen (4:15 pm S6/S11, 4:31 pm S1) |
+| ③ Left for dead | "May 1996. After a night in the storm, two climbers lay in the snow, near death." (3 Nov: dated opener, re-recorded whole; replaces the line above) | S1 p10, p11 | The night of 10–11 May 1996; Weathers and Namba lay out on the Col through the storm; at dawn Hutchison found them "very near death" |
+| ① His own rule | "May tenth, 1996." (3 Nov: not new speech; cut from the episode's cold-open line "Two-ten in the afternoon. May tenth, 1996.") | S1 p11; S10 | The summit day, 10 May 1996 |
+| ④ Save him or die | "May 1996. A storm hits Everest. High on the mountain, expedition leader Scott Fischer collapses." | S1 p10, p11; S12 | The storm of 10 May; Fischer collapsed below the summit, above the Balcony |
+| ④ Save him or die | "His lead Sherpa, Lopsang Jangbu, stays with him." | S8 (sirdar); S40; S1 p11 | Lopsang stayed with Fischer (his letter, S40) |
+| ④ Save him or die | "Lopsang went down. Scott Fischer died on the mountain." | S1 p11; S10; S48 | Lopsang descended; Fischer died on 11 May (S10) where he lay, beside Makalu Gau (S48) |
+| ④ Save him or die | "Four months later, an avalanche on the same route killed Lopsang too." | S96; S91 | 21 September 1996, an avalanche on the Lhotse Face, on the route to the South Col (not "the same face": factcheck #12); 10 May → 21 Sep = four months |
+
+Sound (3 Nov revision): ②③④ now use only the channel's own `sound/sfx/gen` library (static, mask breathing, heartbeat, drones, wind, pads); "Love's Aftermath", "Viral Dirge" and MUS3 are no longer used in the Shorts. ① keeps MUS1 (original score).
+
+On-screen only: ④ trims Lopsang's letter (S40) to its own words with the elision marked: "I physically dragged him down… determined to save him or die." ④ uses "Love's Aftermath" (Asher Fulero, YouTube Audio Library; no attribution required, creator confirmed 70e5481) under the letter; ② uses "Viral Dirge" (as the episode). SFX are the channel's own `sound/sfx/gen` library; ③ closes on the original score cue MUS3.
+
+On-screen text added in the cold-audience revision (2 Nov 2026): context pill "MOUNT EVEREST · MAY 1996 · 8,848 m" (8,848 m = the summit height printed on the CC map credited above under Images; dates S1, S10); ① story clock "2:10 PM" (S1 p11; it never advances); ② hook "2 FULL OXYGEN TANKS… Reported as 'empty'" (S1 p11, attributed to Krakauer on the HUD); ④ hook sub "Without bottled oxygen" (S5; S1 p8) and end card "Lopsang Jangbu Sherpa · died 21 September 1996" (S96, S91).
 
 ## Description block (paste into YouTube description)
 Sources:

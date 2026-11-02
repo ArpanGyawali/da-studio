@@ -11,126 +11,128 @@
 | s007 | 0:21 (21.17) | 25.70 | 4.5 | — | black | Kinetic: SEVENTY MINUTES PAST THE DEADLINE |
 | s008 | 0:26 (25.70) | 36.93 | 11.2 | 39 | hillary | 'somewhere below him is a client... Hall has a choice': the ridge below the summit, one long move |
 | s009 | 0:37 (36.93) | 43.21 | 6.3 | — | backpack_approach | 'one of Everest's most careful guides': a loaded climber from behind |
-| s010 | 0:43 (43.21) | 49.35 | 6.1 | 43 | flow 43 | Flash-forward: the storm, under 'four people on his team will be dead' |
-| s011 | 0:49 (49.35) | 54.86 | 5.5 | 5 | Ep01-Title | Title card, hard cut from the cold open; holds under the first setup line |
-| s012 | 0:55 (54.86) | 63.40 | 8.5 | 7a | trial_establish | Row 7a: the drone glide toward the peaks; '39' lands on the word |
-| s013 | 1:03 (63.40) | 75.63 | 12.2 | 8/9 | basecamp | '$65,000 a head': Base Camp wide, slow drift (stat overlay continues) |
-| s014 | 1:16 (75.63) | 79.91 | 4.3 | — | Ep01-Chapter-1-TheRule | Chapter 1 lands on 'one rule'; 'Pick a turnaround time' plays over it |
-| s015 | 1:20 (79.91) | 83.60 | 3.7 | 9a | map_hands | 'Hall told his team it would probably be one in the afternoon' |
-| s016 | 1:24 (83.60) | 96.17 | 12.6 | 10 | hillary | 'no matter how close they were to the top': climbers below the summit; Hall's rule lands over it |
-| s017 | 1:36 (96.17) | 103.67 | 7.5 | 13 | southsummit | Doug Hansen introduced: the summit he had missed |
-| s018 | 1:44 (103.67) | 115.60 | 11.9 | 11 | Ep01-RouteMap-Hansen1995 | 330 ft short, 1995 |
-| s019 | 1:56 (115.60) | 122.31 | 6.7 | HANSEN_95 | flow HANSEN_95 | 1995: deep snow, late light, a climber turning back (in place of boudhanath_stupa) |
-| s020 | 2:02 (122.31) | 129.48 | 7.2 | 12 | everest | Hansen's words over Everest, wide and cold |
-| s021 | 2:09 (129.48) | 137.78 | 8.3 | — | basecamp | 'a second team, Mountain Madness': tents, tighter |
-| s022 | 2:18 (137.78) | 147.24 | 9.5 | 15 | Ep01-Profile-Lopsang | Lopsang: sirdar, no bottled oxygen, 23 |
-| s023 | 2:27 (147.24) | 152.06 | 4.8 | 14 | Ep01-Stat-PayGap | $65,000 vs about $2,000 |
-| s024 | 2:32 (152.06) | 161.12 | 9.1 | — | icefall | 'Remember his name': the Icefall, his route |
-| s025 | 2:41 (161.12) | 173.84 | 12.7 | 16 | amadablam_clouds | Re-hook: the weather building |
-| s026 | 2:54 (173.84) | 177.58 | 3.7 | — | Ep01-Chapter-2-TheClimb | Chapter 2; 'At seven in the evening...' starts under it |
-| s027 | 2:58 (177.58) | 181.30 | 3.7 | 17 | camp4 | 'the wind on the South Col suddenly dropped': dusk at Camp IV |
-| s028 | 3:01 (181.30) | 189.35 | 8.1 | 18 | headlamp_night | Departure: headlamps and gear at night (real footage) |
-| s029 | 3:09 (189.35) | 196.86 | 7.5 | 18 | flow 18 | 'thirty-three climbers set out': the line of headlamps (in place of the 33 card) |
-| s030 | 3:17 (196.86) | 201.90 | 5.0 | — | black | Hook line on black |
-| s031 | 3:22 (201.90) | 208.54 | 6.6 | 19 | Ep01-RouteMap-Ascent | 'fix lines on the steep sections': the route draws |
-| s032 | 3:29 (208.54) | 217.15 | 8.6 | ROPES_QUEUE | flow ROPES_QUEUE | Row 21: the queue below the Hillary Step under 'were meant to go ahead and fix lines... It didn't happen' |
-| s033 | 3:37 (217.15) | 231.47 | 14.3 | 22 | Ep01-TwoAccounts-Ropes | Ang Dorje vs Lopsang: clean split screen, verbatim words |
-| s034 | 3:51 (231.47) | 241.46 | 10.0 | 24 | trekkers_queue | Short-roping / the slope |
-| s035 | 4:01 (241.46) | 247.11 | 5.7 | 25 | Ep01-Stat-NearlyAnHour | Nearly an hour |
-| s036 | 4:07 (247.11) | 250.69 | 3.6 | — | iceaxe_silhouette | 'an hour is everything': an axe biting into ice |
-| s037 | 4:11 (250.69) | 252.96 | 2.3 | — | crampons_fixedrope | 'worried about the pace': crampons on the fixed rope |
-| s038 | 4:13 (252.96) | 268.33 | 15.4 | 26 | highcamp | 11:30: the summit still far above the camp; Hutchison's words land over it |
-| s039 | 4:28 (268.33) | 280.60 | 12.3 | 27 | Ep01-Timeline-TurnedBack | Three turned back; 'They all made it home' lands on 'The rule worked' |
-| s040 | 4:41 (280.60) | 288.19 | 7.6 | 28a | summit_ridge | Krakauer leaves the summit |
-| s041 | 4:48 (288.19) | 295.06 | 6.9 | 29 | Ep01-Profile-SummitDay | Mountain profile, phase 1: 1 pm lands on 'one o'clock', the hedge on 'heard two', Hall on top (carries its own clock) |
-| s042 | 4:55 (295.06) | 299.57 | 4.5 | — | Ep01-Chapter-3-210PM | Chapter 3 card reads 2:10 PM as he says 'at two-ten, Rob Hall was still on top' |
-| s043 | 5:00 (299.57) | 312.04 | 12.5 | 30 | everest | 'just in sight' over the summit; 'Hall had a rule' holds on it (AI row 1 kept to two uses) |
-| s044 | 5:12 (312.04) | 319.88 | 7.8 | — | southsummit | 'three hundred and thirty feet below this summit' |
-| s045 | 5:20 (319.88) | 324.94 | 5.1 | 31 | Ep01-Timeline-ColdOpen | +70 and counting under the accelerating tick |
-| s046 | 5:25 (324.94) | 328.28 | 3.3 | — | black | Dead stop: 'So he waited.' |
-| s047 | 5:28 (328.28) | 338.90 | 10.6 | 31 | Ep01-Profile-SummitDay | Mountain profile, phase 2: Hansen tops out after 3 pm; 'Hall waited more than an hour' (carries its own clock) |
-| s048 | 5:39 (338.90) | 344.72 | 5.8 | — | storm_clouds_dark | 'something else was changing': dark cloud building |
-| s049 | 5:45 (344.72) | 348.27 | 3.5 | 62 | iss | 'over Everest': from orbit |
-| s050 | 5:48 (348.27) | 349.07 | 0.8 | 32 | black | MID-ROLL 1: black |
-| s051 | 5:49 (349.07) | 355.80 | 6.7 | 33 | Ep01-Lens-PlanContinuation | Lens 1 card fades up after the break |
-| s052 | 5:56 (355.80) | 359.40 | 3.6 | 13 | trial_trail | 'isn't only about mountains': the drone over the moraine (other section of the trial source, 5 min after trial_establish) |
-| s053 | 5:59 (359.40) | 369.87 | 10.5 | 33 | Ep01-Statement-Lopsang | Definition card: plan continuation (statement in the lens style) |
-| s054 | 6:10 (369.87) | 381.00 | 11.1 | 35/36 | plane_approach | The take-off, slightly slowed, under the MIT study; the 51% / 15% bars sit over it |
-| s055 | 6:21 (381.00) | 386.73 | 5.7 | 36 | duskclouds | Cloud tops, tight crop, under the bars (aviation-neutral sky) |
-| s056 | 6:27 (386.73) | 393.46 | 6.7 | — | black | Typographic beat: the lens in one line |
-| s057 | 6:33 (393.46) | 395.72 | 2.3 | — | iss_northcol | 'Everest has its own version of this data' |
-| s058 | 6:36 (395.72) | 410.73 | 15.0 | 37 | sunset3 | Row 37: Everest, Lhotse and Makalu, cold and wide; one comparison lands on the words |
-| s059 | 6:51 (410.73) | 416.90 | 6.2 | 4 | flow 4 | 'The plan was right when it was made. Each extra minute felt small' |
-| s060 | 6:57 (416.90) | 422.84 | 5.9 | 38 | flow 38 | 'judged by a brain short of oxygen' |
-| s061 | 7:03 (422.84) | 425.81 | 3.0 | — | Ep01-Chapter-4-TheStorm | Chapter 4; 'By four o'clock, snow was falling' under it |
-| s062 | 7:06 (425.81) | 432.13 | 6.3 | 38a | blizzard_whiteout | Snow falling; 'should have provided a warning' |
-| s063 | 7:12 (432.13) | 440.33 | 8.2 | 39/40 | hillary | Above the Hillary Step; Hall's oxygen call lands over it |
-| s064 | 7:20 (440.33) | 448.33 | 8.0 | OXYGEN_BOTTLES | flow OXYGEN_BOTTLES | Row 41: two orange cylinders in the snow at the cache |
-| s065 | 7:28 (448.33) | 455.28 | 7.0 | 41 | southsummit | The South Summit at night under 'the bottles there were empty... They weren't.' |
-| s066 | 7:35 (455.28) | 464.06 | 8.8 | 49A | flow 49A | Cotter's calls: the radio in the mitten |
-| s067 | 7:44 (464.06) | 466.41 | 2.4 | — | black | 'Hall stayed.' on black |
-| s068 | 7:46 (466.41) | 472.73 | 6.3 | — | sunset3 | 5:30 pm: the last light on Everest |
-| s069 | 7:53 (472.73) | 485.26 | 12.5 | — | clouds_peak_storm | 'Andy Harris was never found': cloud boiling over a peak (slowed to 0.982x to fill the slot) |
-| s070 | 8:05 (485.26) | 490.60 | 5.3 | 44 | Ep01-Stat-Wind | ~70 mph |
-| s071 | 8:11 (490.60) | 498.90 | 8.3 | 43 | flow 43 | Lost in the whiteout |
-| s072 | 8:19 (498.90) | 509.72 | 10.8 | 45 | Ep01-Map-SouthColNight | South Col schematic; sky clears on the word |
-| s073 | 8:30 (509.72) | 518.24 | 8.5 | 45A | flow 45A | The huddle; Boukreev goes out alone |
-| s074 | 8:38 (518.24) | 521.17 | 2.9 | — | tent_frost_wind | Left out on the ice: a tent in the wind (soft upscale: short cut) |
-| s075 | 8:41 (521.17) | 524.64 | 3.5 | — | camp4 | Beck Weathers and Yasuko Namba named: Camp IV at night, blizzard layer |
-| s076 | 8:45 (524.64) | 532.64 | 8.0 | 18B | flow 18B | 'Higher up': two distant silhouettes, one supporting the other, at night |
-| s077 | 8:53 (532.64) | 547.82 | 15.2 | 46 | southsummit | 'From the South Summit I physically dragged him': the South Summit at night |
-| s078 | 9:08 (547.82) | 561.94 | 14.1 | 47 | lhotse | Gau, stranded near them: night on the ridge (not AI row 43 again) |
-| s079 | 9:22 (561.94) | 572.52 | 10.6 | 42 | pumori | 2:46 am: Cotter's camp on Pumori; the broken call lands over it |
-| s080 | 9:33 (572.52) | 577.05 | 4.5 | — | startrail | 4:43 am: stars over the Khumbu |
-| s081 | 9:37 (577.05) | 585.61 | 8.6 | 48 | Ep01-Stat-12Hours | 12+ hours vs half an hour |
-| s082 | 9:46 (585.61) | 593.55 | 7.9 | 49 | iss | 'Doug's not here': Everest from orbit, at night grade |
-| s083 | 9:54 (593.55) | 599.73 | 6.2 | 51 | camp4 | Hook into the break: first light from Camp IV |
-| s084 | 10:00 (599.73) | 600.63 | 0.9 | 50 | black | MID-ROLL 2: black |
-| s085 | 10:01 (600.63) | 604.33 | 3.7 | — | Ep01-Chapter-5-FirstLight | Chapter 5 after the break |
-| s086 | 10:04 (604.33) | 611.68 | 7.3 | 52 | flow 52 | Dawn on the col, no people |
-| s087 | 10:12 (611.68) | 614.83 | 3.1 | — | duskclouds | 'He found them': cold blue light above the clouds, no people |
-| s088 | 10:15 (614.83) | 617.19 | 2.4 | — | icicles_macro | 'caked in frost': ice, close |
-| s089 | 10:17 (617.19) | 625.19 | 8.0 | COL_MORNING | flow COL_MORNING | A rescuer from behind, kneeling in fog; 'very near death' lands over it |
-| s090 | 10:25 (625.19) | 639.41 | 14.2 | — | highcamp | 'as close to death as a person can be' / the Sherpas' advice: tents below the summit |
-| s091 | 10:39 (639.41) | 653.73 | 14.3 | — | duskclouds | Lhakpa Chhiri's reasoning: cold light above the clouds, a second crop |
-| s092 | 10:54 (653.73) | 664.42 | 10.7 | — | iss_northcol | 'Deciding that nothing more can be done' |
-| s093 | 11:04 (664.42) | 667.81 | 3.4 | 24 | trekkers_setout | 'No one had strength to spare' (other section of the trekkers source, 7 min after the queue) |
-| s094 | 11:08 (667.81) | 671.27 | 3.5 | — | black | 'They let Weathers and Namba be.' on black |
-| s095 | 11:11 (671.27) | 687.88 | 16.6 | — | lhotse_sunset | 'a classic act of triage' ... 'any less devastating': Lhotse at dusk, one long move |
-| s096 | 11:28 (687.88) | 692.84 | 5.0 | 53 | Ep01-Lens-Hypothermia | Lens 2 card (short) |
-| s097 | 11:33 (692.84) | 700.84 | 8.0 | COL_MORNING | flow COL_MORNING | Rows 53-54: the rescuer in fog under the stages overlay |
-| s098 | 11:41 (700.84) | 716.43 | 15.6 | 54 | pumori | Dark still under the slowing heart trace |
-| s099 | 11:56 (716.43) | 723.82 | 7.4 | 55/56 | startrail | 'warm and dead' over the stars |
-| s100 | 12:04 (723.82) | 732.88 | 9.1 | 52 | flow 52 | 'no hospital, no way to warm anyone, and no time' |
-| s101 | 12:13 (732.88) | 740.81 | 7.9 | WEATHERS_STANDS | flow WEATHERS_STANDS | Row 57: a lone distant silhouette rises and stumbles toward the tents (in place of the statement card) |
-| s102 | 12:21 (740.81) | 747.09 | 6.3 | — | everest | High above him: the summit at night |
-| s103 | 12:27 (747.09) | 751.72 | 4.6 | — | Ep01-Chapter-6-Aftermath | Chapter 6 |
-| s104 | 12:32 (751.72) | 759.62 | 7.9 | 58 | Ep01-RouteMap-Rescue | Stopped 100-200 m short |
-| s105 | 12:40 (759.62) | 769.61 | 10.0 | 58 | hillary | The ridge above the South Summit at night under the thermos call |
-| s106 | 12:50 (769.61) | 790.96 | 21.4 | 59 | alpenglow | 6:20 pm: Everest at dusk; the Jan Arnold call over it |
-| s107 | 13:11 (790.96) | 798.12 | 7.2 | 59A | flow 59A | Empty summit ridge at dusk |
-| s108 | 13:18 (798.12) | 809.33 | 11.2 | 60 | northface | North side, Tibet |
-| s109 | 13:29 (809.33) | 823.81 | 14.5 | 61 | Ep01-Names-EightDied | Eight names, white on black; Dorje Morup's name lands on 'Dorje Morup is still on the mountain' |
-| s110 | 13:44 (823.81) | 836.34 | 12.5 | 63 | Ep01-Map-HelicopterRoute | The helicopter route |
-| s111 | 13:56 (836.34) | 841.34 | 5.0 | 64 | heli_airborne | Helicopter today, slowed about 1.5x |
-| s112 | 14:01 (841.34) | 853.69 | 12.3 | 63/65 | icefall | Above the Khumbu Icefall: his words, then 'Weathers lost his right hand' |
-| s113 | 14:14 (853.69) | 860.16 | 6.5 | 15 | lhotse_sunset | Callback: the Lhotse South Face, his name as a lower third (no portrait exists) |
-| s114 | 14:20 (860.16) | 866.76 | 6.6 | 66 | lhotse | 'an avalanche on the Lhotse Face': the face itself |
-| s115 | 14:27 (866.76) | 875.64 | 8.9 | 66 | Ep01-Statement-Lopsang | 21 September 1996 |
-| s116 | 14:36 (875.64) | 881.95 | 6.3 | ROPES_QUEUE | flow ROPES_QUEUE | Montage: the queue, slowed ('three of Hall's clients turned around') |
-| s117 | 14:42 (881.95) | 889.76 | 7.8 | 27 | basecamp | Montage: Base Camp at dusk, 'They all made it home' |
-| s118 | 14:50 (889.76) | 895.14 | 5.4 | HANSEN_95 | flow HANSEN_95 | Montage: deep snow, a climber turning back, slowed ('the trick is getting back down') |
-| s119 | 14:55 (895.14) | 902.33 | 7.2 | 68 | sunset3 | Montage: Everest in the last light ('a choice no rule could make for him') |
-| s120 | 15:02 (902.33) | 907.75 | 5.4 | 18B | flow 18B | Montage: two distant silhouettes, slowed ('Or wait for the client') |
-| s121 | 15:08 (907.75) | 911.51 | 3.8 | — | black | 'He waited.' on black |
-| s122 | 15:12 (911.51) | 914.51 | 3.0 | — | milkyway_camp | 'And neither man made it home': night sky over a peak |
-| s123 | 15:15 (914.51) | 922.45 | 7.9 | 1 | flow 1 | 'Put yourself on that summit' |
-| s124 | 15:22 (922.45) | 925.54 | 3.1 | 51 | camp4 | 'Clouds are building in the valleys below': the cloud sea from Camp IV |
-| s125 | 15:26 (925.54) | 933.01 | 7.5 | 39 | hillary | 'just below you... You can go down. Or you can wait.' |
-| s126 | 15:33 (933.01) | 937.40 | 4.4 | 69 | Ep01-Statement-WhatWouldYouDo | The question, in silence |
-| s127 | 15:37 (937.40) | 946.98 | 9.6 | 67 | flags_slowmo | Prayer flags (2x slow motion in the grade) |
-| s128 | 15:47 (946.98) | 956.26 | 9.3 | — | basecamp | 'guides who made the headlines... climbers whose stories became famous': the camp, slow drift |
-| s129 | 15:56 (956.26) | 960.12 | 3.9 | 67a | porters_close | 'The people who made the climb possible' |
-| s130 | 16:00 (960.12) | 964.62 | 4.5 | — | icefall | 'the climbing Sherpas of both teams': the Icefall, their route |
-| s131 | 16:05 (964.62) | 1011.63 | 47.0 | 70 | Ep01-SherpaRoll-Credits | The fourteen names, each as it is spoken; held through the last lines |
-| s132 | 16:52 (1011.63) | 1031.63 | 20.0 | — | endscreen | End screen with the Lukla teaser in the 'Next episode' frame |
+| s010 | 0:43 (43.21) | 50.00 | 6.8 | 43 | flow 43 | Flash-forward: the storm, under 'four people on his team will be dead' |
+| s011 | 0:50 (50.00) | 55.38 | 5.4 | 5a | northface | 'A storm is coming... eight people will be dead on this mountain': the mountain, dark, snow blowing across |
+| s012 | 0:55 (55.38) | 67.37 | 12.0 | 5 | Ep01-Title | Title card on 'This is the story of the one decision...'; holds into the first setup line |
+| s013 | 1:07 (67.37) | 79.07 | 11.7 | 7a | trial_establish | Row 7a: the drone glide toward the peaks; '39' lands on the word (slowed to 0.851x to fill the slot) |
+| s014 | 1:19 (79.07) | 91.31 | 12.2 | 8/9 | basecamp | '$65,000 a head': Base Camp wide, slow drift (stat overlay continues) |
+| s015 | 1:31 (91.31) | 95.58 | 4.3 | — | Ep01-Chapter-1-TheRule | Chapter 1 lands on 'one rule'; 'Pick a turnaround time' plays over it |
+| s016 | 1:36 (95.58) | 99.28 | 3.7 | 9a | map_hands | 'Hall told his team it would probably be one in the afternoon' |
+| s017 | 1:39 (99.28) | 111.84 | 12.6 | 10 | lhotse_face_climbers | 'no matter how close they were to the top': climbers on fixed ropes (Lhotse Face, today); Hall's rule lands over it |
+| s018 | 1:52 (111.84) | 119.34 | 7.5 | 13 | everest_kp_gille | Doug Hansen introduced: the summit he had missed (Everest from Kala Patthar) |
+| s019 | 1:59 (119.34) | 131.27 | 11.9 | 11 | Ep01-RouteMap-Hansen1995 | 330 ft short, 1995 |
+| s020 | 2:11 (131.27) | 137.98 | 6.7 | HANSEN_95 | flow HANSEN_95 | 1995: deep snow, late light, a climber turning back (in place of boudhanath_stupa) |
+| s021 | 2:18 (137.98) | 145.15 | 7.2 | 12 | everest_kp_argenberg | Hansen's words over Everest, wide and cold |
+| s022 | 2:25 (145.15) | 153.45 | 8.3 | — | basecamp_glacier | 'a second team, Mountain Madness': tents on the glacier below the Icefall (today) |
+| s023 | 2:33 (153.45) | 163.26 | 9.8 | 15 | Ep01-Profile-Lopsang | Lopsang: sirdar, no bottled oxygen, 23 |
+| s024 | 2:43 (163.26) | 170.22 | 7.0 | 14 | Ep01-Stat-PayGap | $65,000 vs about $2,000 |
+| s025 | 2:50 (170.22) | 176.79 | 6.6 | — | icefall | 'Remember his name': the Icefall, his route |
+| s026 | 2:57 (176.79) | 189.51 | 12.7 | 16 | amadablam_clouds | Re-hook: the weather building |
+| s027 | 3:10 (189.51) | 193.24 | 3.7 | — | Ep01-Chapter-2-TheClimb | Chapter 2; 'At seven in the evening...' starts under it |
+| s028 | 3:13 (193.24) | 196.98 | 3.7 | 17 | camp4 | 'the wind on the South Col suddenly dropped': dusk at Camp IV |
+| s029 | 3:17 (196.98) | 205.03 | 8.1 | 18 | headlamp_night | Departure: headlamps and gear at night (real footage) |
+| s030 | 3:25 (205.03) | 212.54 | 7.5 | 18 | flow 18 | 'thirty-three climbers set out': the line of headlamps (in place of the 33 card) |
+| s031 | 3:33 (212.54) | 217.58 | 5.0 | — | black | Hook line on black |
+| s032 | 3:38 (217.58) | 227.30 | 9.7 | 19 | Ep01-RouteMap-Ascent | 'fix lines on the steep sections': the route draws |
+| s033 | 3:47 (227.30) | 232.83 | 5.5 | ROPES_QUEUE | flow ROPES_QUEUE | Row 21: the queue below the Hillary Step under 'were meant to go ahead and fix lines... It didn't happen' |
+| s034 | 3:53 (232.83) | 247.15 | 14.3 | 22 | Ep01-TwoAccounts-Ropes | Ang Dorje vs Lopsang: clean split screen, verbatim words |
+| s035 | 4:07 (247.15) | 254.84 | 7.7 | 24 | trekkers_queue | Short-roping / the slope |
+| s036 | 4:15 (254.84) | 262.79 | 8.0 | 25 | Ep01-Stat-NearlyAnHour | Nearly an hour |
+| s037 | 4:23 (262.79) | 266.37 | 3.6 | — | iceaxe_silhouette | 'an hour is everything': an axe biting into ice |
+| s038 | 4:26 (266.37) | 268.62 | 2.3 | — | crampons_fixedrope | 'worried about the pace': crampons on the fixed rope |
+| s039 | 4:29 (268.62) | 284.01 | 15.4 | 26 | highcamp | 11:30: the summit still far above the camp; Hutchison's words land over it |
+| s040 | 4:44 (284.01) | 296.28 | 12.3 | 27 | Ep01-Timeline-TurnedBack | Three turned back; 'They all made it home' lands on 'The rule worked' |
+| s041 | 4:56 (296.28) | 303.87 | 7.6 | 28a | summit_ridge | Krakauer leaves the summit |
+| s042 | 5:04 (303.87) | 315.25 | 11.4 | 29 | Ep01-Profile-SummitDay | Chapter 3 + mountain profile, phase 1: 1 pm lands on 'one o'clock', the hedge on 'heard two', Hall on top at 'two-ten' (carries its own clock) |
+| s043 | 5:15 (315.25) | 327.74 | 12.5 | 30 | everest | 'just in sight' over the summit; 'Hall had a rule' holds on it (AI row 1 kept to two uses) |
+| s044 | 5:28 (327.74) | 335.56 | 7.8 | — | southsummit | 'three hundred and thirty feet below this summit' |
+| s045 | 5:36 (335.56) | 340.62 | 5.1 | 31 | Ep01-Timeline-ColdOpen | +70 and counting under the accelerating tick |
+| s046 | 5:41 (340.62) | 343.96 | 3.3 | — | black | Dead stop: 'So he waited.' |
+| s047 | 5:44 (343.96) | 354.58 | 10.6 | 31 | Ep01-Profile-SummitDay | Mountain profile, phase 2: Hansen tops out after 3 pm; 'Hall waited more than an hour' (carries its own clock) |
+| s048 | 5:55 (354.58) | 360.40 | 5.8 | — | storm_clouds_dark | 'something else was changing': dark cloud building |
+| s049 | 6:00 (360.40) | 363.95 | 3.5 | 62 | iss | 'over Everest': from orbit |
+| s050 | 6:04 (363.95) | 364.75 | 0.8 | 32 | black | MID-ROLL 1: black |
+| s051 | 6:05 (364.75) | 371.47 | 6.7 | 33 | Ep01-Lens-PlanContinuation | Lens 1 card fades up after the break |
+| s052 | 6:11 (371.47) | 375.07 | 3.6 | 13 | trial_trail | 'isn't only about mountains': the drone over the moraine (other section of the trial source, 5 min after trial_establish) |
+| s053 | 6:15 (375.07) | 385.54 | 10.5 | 33 | Ep01-Statement-Lopsang | Definition card: plan continuation (statement in the lens style) |
+| s054 | 6:26 (385.54) | 396.67 | 11.1 | 35/36 | plane_approach | The take-off, slightly slowed, under the MIT study; the 51% / 15% bars sit over it |
+| s055 | 6:37 (396.67) | 402.40 | 5.7 | 36 | duskclouds | Cloud tops, tight crop, under the bars (aviation-neutral sky) |
+| s056 | 6:42 (402.40) | 409.13 | 6.7 | — | black | Typographic beat: the lens in one line |
+| s057 | 6:49 (409.13) | 411.44 | 2.3 | — | iss_northcol | 'Everest has its own version of this data' |
+| s058 | 6:51 (411.44) | 427.88 | 16.4 | 37 | sunset3 | Row 37: Everest, Lhotse and Makalu, cold and wide; one comparison lands on the words |
+| s059 | 7:08 (427.88) | 433.04 | 5.2 | 4 | flow 4 | 'The plan was right when it was made. Each extra minute felt small' |
+| s060 | 7:13 (433.04) | 438.36 | 5.3 | 38 | flow 38 | 'judged by a brain short of oxygen' |
+| s061 | 7:18 (438.36) | 447.92 | 9.6 | — | everest_aerial | Mid-video subscribe line, then 'Now, back to the mountain': the range from the air, slow push toward the summit |
+| s062 | 7:28 (447.92) | 451.90 | 4.0 | — | Ep01-Chapter-4-TheStorm | Chapter 4; 'By four o'clock, snow was falling' under it |
+| s063 | 7:32 (451.90) | 457.22 | 5.3 | 38a | blizzard_whiteout | Snow falling; 'should have provided a warning' |
+| s064 | 7:37 (457.22) | 465.42 | 8.2 | 39/40 | hillary | Above the Hillary Step; Hall's oxygen call lands over it |
+| s065 | 7:45 (465.42) | 473.42 | 8.0 | OXYGEN_BOTTLES | flow OXYGEN_BOTTLES | Row 41: two orange cylinders in the snow at the cache |
+| s066 | 7:53 (473.42) | 480.37 | 7.0 | 41 | makalu_8500 | The view from about 8,500 m (Makalu, cloud sea) under 'the bottles there were empty... They weren't.' |
+| s067 | 8:00 (480.37) | 489.12 | 8.8 | 49A | flow 49A | Cotter's calls: the radio in the mitten |
+| s068 | 8:09 (489.12) | 491.50 | 2.4 | — | black | 'Hall stayed.' on black |
+| s069 | 8:11 (491.50) | 497.82 | 6.3 | — | everest_dusk_glow | 5:30 pm: the last light on Everest |
+| s070 | 8:18 (497.82) | 510.35 | 12.5 | — | clouds_peak_storm | 'Andy Harris was never found': cloud boiling over a peak (slowed to 0.982x to fill the slot) |
+| s071 | 8:30 (510.35) | 517.12 | 6.8 | 44 | Ep01-Stat-Wind | ~70 mph |
+| s072 | 8:37 (517.12) | 523.99 | 6.9 | 43 | flow 43 | Lost in the whiteout |
+| s073 | 8:44 (523.99) | 536.70 | 12.7 | 45 | Ep01-Map-SouthColNight | South Col schematic; sky clears on the word |
+| s074 | 8:57 (536.70) | 543.33 | 6.6 | 45A | flow 45A | The huddle; Boukreev goes out alone |
+| s075 | 9:03 (543.33) | 546.25 | 2.9 | — | tent_frost_wind | Left out on the ice: a tent in the wind (soft upscale: short cut) |
+| s076 | 9:06 (546.25) | 549.73 | 3.5 | — | southcol_above | Beck Weathers and Yasuko Namba named: the South Col from above (today), night grade, blizzard layer |
+| s077 | 9:10 (549.73) | 557.73 | 8.0 | 18B | flow 18B | 'Higher up': two distant silhouettes, one supporting the other, at night |
+| s078 | 9:18 (557.73) | 572.91 | 15.2 | 46 | southsummit | 'From the South Summit I physically dragged him': the South Summit at night |
+| s079 | 9:33 (572.91) | 587.03 | 14.1 | 47 | lhotse | Gau, stranded near them: night on the ridge (not AI row 43 again) |
+| s080 | 9:47 (587.03) | 597.61 | 10.6 | 42 | pumori | 2:46 am: Cotter's camp on Pumori; the broken call lands over it |
+| s081 | 9:58 (597.61) | 602.14 | 4.5 | — | startrail | 4:43 am: stars over the Khumbu |
+| s082 | 10:02 (602.14) | 610.70 | 8.6 | 48 | Ep01-Stat-12Hours | 12+ hours vs half an hour |
+| s083 | 10:11 (610.70) | 618.64 | 7.9 | 49 | iss | 'Doug's not here': Everest from orbit, at night grade |
+| s084 | 10:19 (618.64) | 624.82 | 6.2 | 51 | camp4 | Hook into the break: first light from Camp IV |
+| s085 | 10:25 (624.82) | 625.72 | 0.9 | 50 | black | MID-ROLL 2: black |
+| s086 | 10:26 (625.72) | 629.41 | 3.7 | — | Ep01-Chapter-5-FirstLight | Chapter 5 after the break |
+| s087 | 10:29 (629.41) | 636.76 | 7.3 | 52 | flow 52 | Dawn on the col, no people |
+| s088 | 10:37 (636.76) | 639.91 | 3.1 | — | duskclouds | 'He found them': cold blue light above the clouds, no people |
+| s089 | 10:40 (639.91) | 642.44 | 2.5 | — | icicles_macro | 'caked in frost': ice, close |
+| s090 | 10:42 (642.44) | 650.44 | 8.0 | COL_MORNING | flow COL_MORNING | A rescuer from behind, kneeling in fog; 'very near death' lands over it |
+| s091 | 10:50 (650.44) | 664.49 | 14.1 | — | highcamp | 'as close to death as a person can be' / the Sherpas' advice: tents below the summit |
+| s092 | 11:04 (664.49) | 678.81 | 14.3 | — | cwm_everest_lhotse | Lhakpa Chhiri's reasoning: Everest and Lhotse above the Western Cwm in daylight (breaks the dark run) |
+| s093 | 11:19 (678.81) | 689.62 | 10.8 | — | iss_northcol | 'Deciding that nothing more can be done' |
+| s094 | 11:30 (689.62) | 692.89 | 3.3 | 24 | trekkers_setout | 'No one had strength to spare' (other section of the trekkers source, 7 min after the queue) |
+| s095 | 11:33 (692.89) | 696.35 | 3.5 | — | black | 'They let Weathers and Namba be.' on black |
+| s096 | 11:36 (696.35) | 712.96 | 16.6 | — | lhotse_sunset | 'a classic act of triage' ... 'any less devastating': Lhotse at dusk, one long move |
+| s097 | 11:53 (712.96) | 717.96 | 5.0 | 53 | Ep01-Lens-Hypothermia | Lens 2 card (short) |
+| s098 | 11:58 (717.96) | 725.96 | 8.0 | COL_MORNING | flow COL_MORNING | Rows 53-54: the rescuer in fog under the stages overlay |
+| s099 | 12:06 (725.96) | 741.51 | 15.6 | 54 | pumori | Dark still under the slowing heart trace |
+| s100 | 12:22 (741.51) | 748.90 | 7.4 | 55/56 | startrail | 'warm and dead' over the stars |
+| s101 | 12:29 (748.90) | 757.96 | 9.1 | 52 | flow 52 | 'no hospital, no way to warm anyone, and no time' |
+| s102 | 12:38 (757.96) | 765.89 | 7.9 | WEATHERS_STANDS | flow WEATHERS_STANDS | Row 57: a lone distant silhouette rises and stumbles toward the tents (in place of the statement card) |
+| s103 | 12:46 (765.89) | 772.17 | 6.3 | — | everest_pyramid | High above him: the summit pyramid, night grade |
+| s104 | 12:52 (772.17) | 776.02 | 3.8 | — | Ep01-Chapter-6-Aftermath | Chapter 6 |
+| s105 | 12:56 (776.02) | 785.30 | 9.3 | 58 | Ep01-RouteMap-Rescue | Stopped 100-200 m short |
+| s106 | 13:05 (785.30) | 794.69 | 9.4 | 58 | climber_dusk | A distant anonymous climber at dusk above the cloud sea (night grade) under the thermos call |
+| s107 | 13:15 (794.69) | 816.04 | 21.4 | 59 | alpenglow | 6:20 pm: Everest at dusk; the Jan Arnold call over it |
+| s108 | 13:36 (816.04) | 823.16 | 7.1 | 59A | flow 59A | Empty summit ridge at dusk |
+| s109 | 13:43 (823.16) | 834.41 | 11.3 | 60 | northface | North side, Tibet |
+| s110 | 13:54 (834.41) | 848.89 | 14.5 | 61 | Ep01-Names-EightDied | Eight names build into a list, white on black, each on its word; Dorje Morup's lands on 'Dorje Morup is still on the mountain'; the eight hold together |
+| s111 | 14:09 (848.89) | 861.42 | 12.5 | 63 | Ep01-Map-HelicopterRoute | The helicopter route |
+| s112 | 14:21 (861.42) | 866.42 | 5.0 | 64 | heli_airborne | Helicopter today, slowed about 1.5x |
+| s113 | 14:26 (866.42) | 878.77 | 12.3 | 63/65 | icefall | Above the Khumbu Icefall: his words, then 'Weathers lost his right hand' |
+| s114 | 14:39 (878.77) | 885.24 | 6.5 | 15 | sherpa_trail | Callback: peaks above the trail to Base Camp (the walker cropped out), his name as a lower third (no portrait exists) |
+| s115 | 14:45 (885.24) | 891.86 | 6.6 | 66 | lhotse | 'an avalanche on the Lhotse Face': the face itself |
+| s116 | 14:52 (891.86) | 900.72 | 8.9 | 66 | Ep01-Statement-Lopsang | 21 September 1996 |
+| s117 | 15:01 (900.72) | 907.03 | 6.3 | ROPES_QUEUE | flow ROPES_QUEUE | Montage: the queue, slowed ('three of Hall's clients turned around') |
+| s118 | 15:07 (907.03) | 914.84 | 7.8 | 27 | basecamp | Montage: Base Camp at dusk, 'They all made it home' |
+| s119 | 15:15 (914.84) | 920.22 | 5.4 | HANSEN_95 | flow HANSEN_95 | Montage: deep snow, a climber turning back, slowed ('the trick is getting back down') |
+| s120 | 15:20 (920.22) | 927.41 | 7.2 | 68 | sunset3 | Montage: Everest in the last light ('a choice no rule could make for him') |
+| s121 | 15:27 (927.41) | 932.83 | 5.4 | 18B | flow 18B | Montage: two distant silhouettes, slowed ('Or wait for the client') |
+| s122 | 15:33 (932.83) | 936.60 | 3.8 | — | black | 'He waited.' on black |
+| s123 | 15:37 (936.60) | 939.59 | 3.0 | — | milkyway_camp | 'And neither man made it home': night sky over a peak |
+| s124 | 15:40 (939.59) | 947.47 | 7.9 | 1 | flow 1 | 'Put yourself on that summit' |
+| s125 | 15:47 (947.47) | 950.62 | 3.1 | 51 | everest_cloud_aerial | 'Clouds are building in the valleys below': Everest's summit in cloud from a flight, cropped to the top band (no wing) |
+| s126 | 15:51 (950.62) | 957.84 | 7.2 | 39 | summit_ridge | 'just below you... You can go down. Or you can wait.': the summit ridge, tiny climbers (today) |
+| s127 | 15:58 (957.84) | 962.38 | 4.5 | 69 | Ep01-Statement-WhatWouldYouDo | The question, in silence; the comment prompt fades up ~1.5 s after it |
+| s128 | 16:02 (962.38) | 971.58 | 9.2 | — | lukla | 'Next on Decision Altitude: Lukla, the runway with no second try': Lukla's sloping runway, slow push |
+| s129 | 16:12 (971.58) | 981.16 | 9.6 | 67 | flags_slowmo | Prayer flags (2x slow motion in the grade) |
+| s130 | 16:21 (981.16) | 990.44 | 9.3 | — | basecamp_pan | 'guides who made the headlines... climbers whose stories became famous': the camp, slow drift |
+| s131 | 16:30 (990.44) | 994.30 | 3.9 | 67a | porters_close | 'The people who made the climb possible' |
+| s132 | 16:34 (994.30) | 998.80 | 4.5 | — | icefall_climbers | 'the climbing Sherpas of both teams': climbers on the Icefall route (today) |
+| s133 | 16:39 (998.80) | 1045.81 | 47.0 | 70 | Ep01-SherpaRoll-Credits | The fourteen names, each as it is spoken; held through the last lines |
+| s134 | 17:26 (1045.81) | 1065.81 | 20.0 | — | endscreen | End screen with the Lukla teaser in the 'Next episode' frame |

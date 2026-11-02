@@ -5,12 +5,13 @@ import {
   Freeze,
   Img,
   interpolate,
+  random,
   Sequence,
   staticFile,
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
-import { Kicker, NightSky, Spindrift } from "../brand/Atmosphere";
+import { Grain, Kicker, NightSky, Spindrift, Vignette } from "../brand/Atmosphere";
 import { clamp, COLORS, DISPLAY_ITALIC } from "../brand/theme";
 import { END_SLOTS } from "../Extras/Extras";
 import { COMPONENTS } from "./registry";
@@ -180,19 +181,67 @@ export const FootageShotView: React.FC<{ shot: FootageShot }> = ({ shot }) => {
 // (public/episodes/01/flow), else a dark placeholder card. The episode draws the
 // "Reconstruction" caption above every overlay (Episode.tsx).
 // ---------------------------------------------------------------------------
+// Some Veo takes came back with a fake film-strip border (sprocket holes, garbled
+// numbers). Zoom past it: `cx`/`cy` = centre of the clean picture in source pixels
+// (1920x1080), `s` = scale that pushes every border edge out of frame.
+const FLOW_CROP: Record<string, { s: number; cx: number; cy: number }> = {
+  "1": { s: 1.19, cx: 1002, cy: 542 },
+  "4": { s: 1.45, cx: 1050, cy: 650 }, // tighter on the dial, past the lettered cuff label (top right)
+  "18": { s: 1.34, cx: 960, cy: 560 }, // 4:3 pillarbox, not a border: fill the width
+  "59A": { s: 1.07, cx: 960, cy: 540 },
+  "18B": { s: 1.33, cx: 957, cy: 535 },
+  OXYGEN_BOTTLES: { s: 1.26, cx: 1037, cy: 535 },
+  WEATHERS_STANDS: { s: 1.2, cx: 995, cy: 540 },
+};
+
+// One shared "1990s film" treatment for every AI clip, so the look is
+// consistent and never comes from text baked into a clip: faded warm grade,
+// grain and a gentle gate weave (sub-pixel jitter, changing every 2 frames).
+const FilmLook: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  const frame = useCurrentFrame();
+  const k = Math.floor(frame / 2);
+  const wx = (random(`weave-x-${k}`) - 0.5) * 2.4;
+  const wy = (random(`weave-y-${k}`) - 0.5) * 1.6;
+  return (
+    <AbsoluteFill>
+      <AbsoluteFill
+        style={{
+          transform: `translate(${wx}px, ${wy}px) scale(1.01)`,
+          filter: "sepia(0.14) saturate(0.86) contrast(0.94) brightness(0.97)",
+        }}
+      >
+        {children}
+      </AbsoluteFill>
+      <AbsoluteFill
+        style={{ backgroundColor: "rgba(40,30,20,0.05)", mixBlendMode: "screen" }}
+      />
+      <Grain opacity={0.11} force />
+      <Vignette strength={0.45} force />
+    </AbsoluteFill>
+  );
+};
+
 export const FlowShotView: React.FC<{ shot: FlowShot; file: string | null }> = ({
   shot,
   file,
 }) => {
+  const crop = FLOW_CROP[shot.flowRow];
+  const cropStyle: React.CSSProperties = crop
+    ? { transform: `scale(${crop.s}) translate(${960 - crop.cx}px, ${540 - crop.cy}px)` }
+    : {};
   return (
     <AbsoluteFill style={{ backgroundColor: COLORS.night, overflow: "hidden" }}>
       {file ? (
-        <ClipVideo
-          src={staticFile(file)}
-          muted
-          playbackRate={shot.rate}
-          style={{ width: "100%", height: "100%", objectFit: "cover" }}
-        />
+        <FilmLook>
+          <AbsoluteFill style={cropStyle}>
+            <ClipVideo
+              src={staticFile(file)}
+              muted
+              playbackRate={shot.rate}
+              style={{ width: "100%", height: "100%", objectFit: "cover" }}
+            />
+          </AbsoluteFill>
+        </FilmLook>
       ) : (
         <FlowPlaceholder row={shot.flowRow} desc={shot.desc} />
       )}

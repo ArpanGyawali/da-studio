@@ -43,6 +43,10 @@ export const quoteCardSchema = z.object({
   quoted: z.boolean().optional(),
   // Scrim strength for background "none" (0-1).
   scrim: z.number().min(0).max(1).optional(),
+  // Statement style only: a small, quiet line under the text that fades up at
+  // `secondaryAt` seconds (e.g. the closing question's comment prompt).
+  secondary: z.string().optional(),
+  secondaryAt: z.number().min(0).optional(),
 });
 
 export type QuoteCardProps = z.infer<typeof quoteCardSchema>;
@@ -110,6 +114,9 @@ export const QuoteCard: React.FC<QuoteCardProps> = (p) => {
       {punch ? null : (
         <Attribution attribution={p.attribution} context={p.context} />
       )}
+      {p.secondary && !punch ? (
+        <Secondary text={p.secondary} at={p.secondaryAt ?? 1.5} />
+      ) : null}
       <SourceLine text={p.sourceNote} />
     </CardShell>
   );
@@ -161,6 +168,33 @@ const Attribution: React.FC<{ attribution: string; context: string }> = ({
           {context}
         </div>
       ) : null}
+    </div>
+  );
+};
+
+const Secondary: React.FC<{ text: string; at: number }> = ({ text, at }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const o = interpolate(frame, [at * fps, (at + 0.8) * fps], [0, 1], {
+    ...clamp,
+    easing: easeOut,
+  });
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: 200,
+        right: 200,
+        top: 640,
+        fontFamily: DATA_FONT,
+        fontSize: 34,
+        letterSpacing: 0.5,
+        color: COLORS.slate,
+        opacity: o,
+        translate: `0px ${interpolate(o, [0, 1], [10, 0])}px`,
+      }}
+    >
+      {text}
     </div>
   );
 };

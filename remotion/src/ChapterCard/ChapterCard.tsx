@@ -5,6 +5,7 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
+import { loadFont as loadDevanagari } from "@remotion/google-fonts/NotoSansDevanagari";
 import { z } from "zod";
 import { CardShell, Kicker } from "../brand/Atmosphere";
 import {
@@ -15,12 +16,19 @@ import {
   easeOut,
 } from "../brand/theme";
 
+// Devanagari glyphs for the language note ("Audio also in Hindi (हिंदी)"); Inter has none.
+const { fontFamily: DEVANAGARI } = loadDevanagari("normal", { weights: ["500"], subsets: ["devanagari", "latin"] });
+
 export const chapterCardSchema = z.object({
   // "chapter": numbered beat card. "lens": the research break. "title": episode title.
   variant: z.enum(["chapter", "lens", "title"]),
   kicker: z.string(),
   title: z.string(),
   subtitle: z.string(),
+  // Optional quiet line under the subtitle (title variant), e.g. "Audio also in Hindi (हिंदी)".
+  note: z.string().optional(),
+  // Optional small line under the kicker rule (title variant), e.g. "Presents".
+  presents: z.string().optional(),
   durationSeconds: z.number().min(2).max(15),
 });
 
@@ -70,6 +78,23 @@ const ChapterContent: React.FC<ChapterCardProps> = (p) => {
             boxShadow: `0 0 18px ${COLORS.amber}88`,
           }}
         />
+        {p.presents ? (
+          <div
+            style={{
+              marginTop: -12,
+              marginBottom: 22,
+              fontFamily: DATA_FONT,
+              fontWeight: 500,
+              fontSize: 22,
+              letterSpacing: 12,
+              textTransform: "uppercase",
+              color: COLORS.amber,
+              opacity: interpolate(frame, [0.7 * fps, 1.3 * fps], [0, 0.8], clamp),
+            }}
+          >
+            {p.presents}
+          </div>
+        ) : null}
         <div
           style={{
             fontFamily: DISPLAY_FONT,
@@ -122,6 +147,26 @@ const ChapterContent: React.FC<ChapterCardProps> = (p) => {
             }}
           >
             {p.subtitle}
+          </div>
+        ) : null}
+        {p.note ? (
+          <div
+            style={{
+              marginTop: 34,
+              fontFamily: `${DATA_FONT}, ${DEVANAGARI}`,
+              fontWeight: 500,
+              fontSize: 30,
+              letterSpacing: 2,
+              color: COLORS.iceDim,
+              opacity: interpolate(
+                frame,
+                [2.6 * fps, 3.3 * fps, 7.5 * fps, 8.3 * fps],
+                [0, 0.85, 0.85, 0],
+                clamp,
+              ),
+            }}
+          >
+            {p.note}
           </div>
         ) : null}
       </div>

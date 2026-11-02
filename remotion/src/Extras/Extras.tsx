@@ -705,3 +705,147 @@ export const FootageLabel: React.FC<FootageLabelProps> = ({ text }) => {
     </AbsoluteFill>
   );
 };
+
+// ---------------------------------------------------------------------------
+// Subscribe tag, on transparency: a small, silent channel prompt in the story-
+// clock look (thin amber rule, small caps, dark glass). Slides in from the right,
+// the bell gives one small swing, then it slides out. Placed once per episode,
+// top-right, clear of captions (bottom 18 %), "Reconstruction" (bottom-left) and
+// research labels (bottom-right). The bell is drawn here: no logos, no
+// platform marks.
+// ---------------------------------------------------------------------------
+
+export const subscribeTagSchema = z.object({
+  line: z.string(),
+  cta: z.string(),
+});
+
+export type SubscribeTagProps = z.infer<typeof subscribeTagSchema>;
+
+const Bell: React.FC<{ size: number; color: string; swing: number }> = ({
+  size,
+  color,
+  swing,
+}) => (
+  <svg
+    width={size}
+    height={size}
+    viewBox="0 0 24 24"
+    style={{ rotate: `${swing}deg`, transformOrigin: "50% 8%" }}
+  >
+    <path
+      d="M12 3.2c-3.1 0-5.4 2.4-5.4 5.5v3.6c0 1.1-.5 2.2-1.3 3l-.9.9h15.2l-.9-.9c-.8-.8-1.3-1.9-1.3-3V8.7c0-3.1-2.3-5.5-5.4-5.5z"
+      fill="none"
+      stroke={color}
+      strokeWidth={2}
+      strokeLinejoin="round"
+    />
+    <path
+      d="M9.8 18.6a2.3 2.3 0 0 0 4.4 0"
+      fill="none"
+      stroke={color}
+      strokeWidth={2}
+      strokeLinecap="round"
+    />
+    <circle cx={12} cy={2.4} r={1.1} fill={color} />
+  </svg>
+);
+
+export const SubscribeTag: React.FC<SubscribeTagProps> = ({ line, cta }) => {
+  const frame = useCurrentFrame();
+  const { fps, durationInFrames } = useVideoConfig();
+  const enter = interpolate(frame, [0, 0.7 * fps], [0, 1], {
+    ...clamp,
+    easing: easeOut,
+  });
+  const exit = interpolate(
+    frame,
+    [durationInFrames - 0.6 * fps, durationInFrames - 1],
+    [1, 0],
+    clamp,
+  );
+  const rule = interpolate(frame, [0.2 * fps, 0.9 * fps], [0, 1], {
+    ...clamp,
+    easing: easeOut,
+  });
+  const pill = interpolate(frame, [0.6 * fps, 1.1 * fps], [0, 1], {
+    ...clamp,
+    easing: easeOut,
+  });
+  // One damped swing of the bell after the pill lands.
+  const st = frame / fps - 1.2;
+  const swing =
+    st > 0 && st < 1.4 ? 16 * Math.exp(-3 * st) * Math.sin(st * 14) : 0;
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      <div
+        style={{
+          position: "absolute",
+          right: SAFE.x + 20,
+          top: SAFE.y,
+          display: "flex",
+          flexDirection: "column",
+          alignItems: "flex-end",
+          gap: 14,
+          padding: "18px 26px 18px 30px",
+          borderRight: `5px solid ${COLORS.amber}`,
+          borderRadius: 6,
+          background:
+            "linear-gradient(270deg, rgba(6,10,18,0.72), rgba(6,10,18,0.45))",
+          opacity: enter * exit,
+          translate: `${interpolate(enter * exit, [0, 1], [40, 0])}px 0px`,
+          textShadow: "0 2px 8px rgba(0,0,0,0.6)",
+        }}
+      >
+        <div
+          style={{
+            fontFamily: DATA_FONT,
+            fontSize: 24,
+            fontWeight: 600,
+            letterSpacing: 5,
+            textTransform: "uppercase",
+            color: COLORS.iceDim,
+            whiteSpace: "nowrap",
+          }}
+        >
+          {line}
+        </div>
+        <div
+          style={{
+            width: 120 * rule,
+            height: 2,
+            backgroundColor: COLORS.amber,
+            opacity: 0.85,
+          }}
+        />
+        <div
+          style={{
+            display: "flex",
+            alignItems: "center",
+            gap: 16,
+            opacity: pill,
+            translate: `0px ${interpolate(pill, [0, 1], [8, 0])}px`,
+          }}
+        >
+          <Bell size={34} color={COLORS.ice} swing={swing} />
+          <div
+            style={{
+              fontFamily: DATA_FONT,
+              fontSize: 22,
+              fontWeight: 800,
+              letterSpacing: 4,
+              textTransform: "uppercase",
+              color: COLORS.night,
+              backgroundColor: COLORS.amber,
+              borderRadius: 999,
+              padding: "9px 24px 9px 28px",
+              textShadow: "none",
+            }}
+          >
+            {cta}
+          </div>
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};

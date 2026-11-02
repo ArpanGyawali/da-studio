@@ -405,3 +405,12 @@ Translation is sense-for-sense (spoken documentary register), not word-for-word.
 10. **213–215** Hall's words to Jan in intimate तिमी register ("मेरी प्यारी", "धेरै चिन्ता नगर है") — please read these aloud; they carry the most emotional weight in the episode.
 11. **228** "He said later he pushed the helicopter \"beyond its recommended limits\"" → "पछि उनले भने, हेलिकप्टरलाई \"सिफारिस गरिएको सीमाभन्दा पर\" धकेलेँ।" — slides from reported into first-person speech, which is normal in spoken Nepali; switch to "धकेलेका थिए" if you prefer it strictly reported.
 12. **107–108** wording of the 1921–2006 study result (who died after summiting vs. when they summited).
+
+## Added 31 Oct 2026 (narration v4): cues 13–15, the promise line after the cold open
+New translations written for this line (not yet reviewed by a native speaker). Please check cues 13–15 in `captions_ne.srt`.
+
+## Added 2 Nov 2026 (narration v5): cues 255–256, the closing "Next on Decision Altitude: Lukla… Subscribe" line
+New translations, not yet reviewed by a native speaker.
+
+## Added 2 Nov 2026 (narration v6): cues 116–118, the mid-video subscribe line before Chapter 4
+New translations, not yet reviewed by a native speaker.

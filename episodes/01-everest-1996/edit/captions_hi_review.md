@@ -406,3 +406,12 @@ Validation (scripted): both files parse; 283 = 283 cues; every number and timest
 | 281 | 16:55.622–16:59.862 | Fourteen names. Not background / characters. Not footnotes. | 14 नाम। सिर्फ़ पृष्ठभूमि के किरदार नहीं। / हाशिये पर लिखे नाम नहीं। |
 | 282 | 17:00.712–17:03.732 | People who were there. / People who mattered. | वो लोग, जो वहाँ थे। / वो लोग, जो मायने रखते थे। |
 | 283 | 17:04.172–17:06.552 | And people who deserve to be remembered. | और वो लोग, जिन्हें याद रखा जाना चाहिए। |
+
+## Added 31 Oct 2026 (narration v4): cues 13–15, the promise line after the cold open
+New translations written for this line (not yet reviewed by a native speaker). Please check cues 13–15 in `captions_hi.srt`.
+
+## Added 2 Nov 2026 (narration v5): cues 255–256, the closing "Next on Decision Altitude: Lukla… Subscribe" line
+New translations, not yet reviewed by a native speaker.
+
+## Added 2 Nov 2026 (narration v6): cues 116–118, the mid-video subscribe line before Chapter 4
+New translations, not yet reviewed by a native speaker.

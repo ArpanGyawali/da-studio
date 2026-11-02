@@ -49,6 +49,7 @@ export type PhotoShot = ShotBase & {
   credit: string;
   kb: KenBurns;
   grade?: "cold" | "night" | "dusk";
+  blizzard?: number;
 };
 
 export type FlowShot = ShotBase & {

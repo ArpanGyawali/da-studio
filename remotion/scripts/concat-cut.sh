@@ -5,11 +5,11 @@
 # Env: AUDIO (default: the final mix), OUT (default: renders/01-everest-1996/Ep01-Episode_master.mp4)
 set -euo pipefail
 FF=/data/gpfs/projects/punim0406/anaconda3/envs/node22/lib/python3.11/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v7.0.2
-DIR=../renders/01-everest-1996/cut
-AUDIO=${AUDIO:-public/episodes/01/audio/ep01_mix_v6.wav}
+DIR=${DIR:-../renders/01-everest-1996/cut}  # set DIR to a punim0406 path when punim0401 is short of space
+AUDIO=${AUDIO:-public/episodes/01/audio/ep01_mix_v9.wav}
 OUT=${OUT:-../renders/01-everest-1996/Ep01-Episode_master.mp4}
 LIST=$DIR/chunks/list.txt
-ls "$DIR"/chunks/chunk_*.mp4 | sort | sed "s|^|file '$(pwd)/|; s|$|'|" > "$LIST"
+ls "$DIR"/chunks/chunk_*.mp4 | sort | while read -r f; do case "$f" in /*) echo "file '$f'";; *) echo "file '$(pwd)/$f'";; esac; done > "$LIST"
 cat "$LIST"
 # 1) lossless join (same codec settings in every chunk; each starts on an IDR frame)
 $FF -hide_banner -y -f concat -safe 0 -i "$LIST" -c copy "$DIR/video_only.mp4"

@@ -1,7 +1,7 @@
 import type React from "react";
 import { ChapterCard } from "../ChapterCard/ChapterCard";
 import { OxygenCache, RopePlan, SouthColNight } from "../Diagrams/Diagrams";
-import { EndScreen, FootageLabel, LowerThird } from "../Extras/Extras";
+import { EndScreen, FootageLabel, LowerThird, SubscribeTag } from "../Extras/Extras";
 import { HeartRate, HypothermiaStages } from "../Hypothermia/Hypothermia";
 import { MountainProfile } from "../MountainProfile/MountainProfile";
 import { NamesOneByOne, ProfileCard, SherpaRoll } from "../Names/Names";
@@ -59,6 +59,7 @@ export const COMPONENTS: Record<string, React.FC<any>> = {
   StatOverlay,
   StopwatchCard,
   StoryClockHUD,
+  SubscribeTag,
   TurnaroundTimeline,
   TwoAccounts,
 };
