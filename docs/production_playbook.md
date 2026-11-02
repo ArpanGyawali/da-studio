@@ -1,0 +1,106 @@
+# Decision Altitude: production playbook
+
+Standing decisions made by the creator while finishing episode 01 (Everest 1996, Oct–Nov 2026). Apply them to every
+episode unless the creator changes them. `CLAUDE.md` holds the non-negotiable house rules; this file holds the
+production craft. Episode 01 is the worked example: `episodes/01-everest-1996/edit/README.md`, `build_edl.py`.
+
+## 1. Structure and narration
+
+- **Promise line after the cold open, before the title.** One spoken line that tells the viewer what this video is and
+  why to stay (ep 01: "A storm is coming. Before it's over, eight people will be dead on this mountain. This is the story
+  of the one decision everything turned on: why a careful man made it, and what you would have done in his place.").
+  The title card lands on "This is the story of…". Facts in it must be sourced (ep 01 nearly said "eight died that May";
+  another climber died on 9 May, so it became "before it's over").
+- **Hedges:** say a disputed fact once in speech where it matters; elsewhere keep a small on-screen tag
+  ("some recalled 2 pm", "4:15 or 4:31 pm", "100–200 m"). Never pick an outlier source to sound cleaner.
+- **Narration changes:** prefer cuts of existing takes (no regeneration). New lines go in as versioned hooks
+  (narration vN, mix vN+3 …): all other lines must stay sample-identical; slicecheck every take; pick from several takes.
+- **No hard-coded programme times** in the edit script. Read music markers from the current mix's markers file
+  (ep 01 bug: a typed-in 948.43 put the question card 9 s early after a new line was added).
+
+## 2. Subscribe and engagement (creator-approved pattern)
+
+- **Mid-video spoken ask**, once, at the end of the first lens break, right before the "turn" chapter:
+  "Every episode, we stop at one decision like this. Subscribe, and you'll be there for the next one. Now, back to the
+  mountain." The last sentence turns the tone back to tension. The `SubscribeTag` card ("One real decision. Every
+  episode." + Subscribe) rides the spoken words. Say "every episode", never "every week" unless a weekly schedule is real.
+- **Closing ask BEFORE any memorial or credits** (viewers leave when the story ends): right after "What would you have
+  done?" + its 3 s silence: "Next on Decision Altitude: <next episode>, <hook>. Subscribe, so you're there for the next
+  decision." over a photo of the next episode's place, with the tag. Then "There's one last thing worth remembering…"
+  leads into the memorial, which is never interrupted.
+- **Comment prompt** under the question card ("Turn around or wait? Tell us in the comments."). Pinned comment repeats
+  the question.
+- End screen keeps its silent Subscribe slot and the next-episode teaser.
+
+## 3. Picture
+
+- **Clean frame:** no source lines, footnotes, "schematic" labels or photo credits on screen. KEEP: the
+  "Reconstruction" tag on AI clips, disputed-fact tags, attributions ("according to Krakauer"), and one short research
+  label per lens point ("MIT Lincoln Lab study, 1999").
+- **Quotes become punchlines:** 2–5 verbatim words over footage, attribution in small type. Paraphrase never gets
+  quotation marks ("as Krakauer reported it").
+- **Hold times:** every information graphic stays on screen ≥ build time + 2.5 s after it is fully drawn (+ ~0.3 s per
+  label for maps/charts). Borrow from neighbouring shots, never move narration. Audit before every final render.
+- **Stills:** each used at most twice, never within 90 s of itself; no long runs of near-identical dark stills.
+  Never put a visible person under a name lower third (it reads as that person). No legible brand logos. Caption stock
+  honestly (never as the real place/event/person/year). Licence-check every Commons file page before use.
+- **Names of the dead** build up as a list and hold together ≥3 s.
+- **Radio calls / quote cards** render over darkened footage (CardShell `background:"none"`), not flat black.
+
+## 4. AI (Veo) clips
+
+- About 15 per episode, each used at most twice, ~2 min total as a guide (CLAUDE.md).
+- Files: `episodes/NN/flow/AI_CLIP_<ID>.mp4`. Check every upload decodes fully (a missing "moov atom" = broken upload;
+  advise uploading under a temp name then renaming).
+- **Prompting lessons:** start with "Full-frame documentary footage, no border, no on-screen text"; do NOT write
+  "35mm film" (it adds fake film-strip borders with garbled numbers). Describe emptiness positively ("deserted", "the only
+  object is…"); never write "body/no bodies"; "kneeling" makes Veo invent someone on the ground. Small groups: say
+  "five or six", expect one more. Clock/watch faces: make a still first (Imagen/Nano Banana), check the dial, then
+  "Frames to video" with almost no motion. Real people only as small distant anonymous silhouettes; never a name card
+  over an AI figure. An anonymous AI climber (face not recognisable) may play under narration that names a real
+  person when it is clearly atmosphere, not a portrait (creator decision, 2 Nov 2026: ep 01 keeps clip 43 under
+  "Including Rob Hall himself" in the long video).
+- In the edit: `FLOW_CROP` zooms past baked-in borders/pillarbox; `FilmLook` gives every AI clip the same subtle
+  1990s grade (grain, warm fade, gate weave). Inspect frames of every clip before the final render.
+
+## 5. Languages
+
+- **Hindi dub** (CLAUDE.md): Chatterbox Multilingual "hi" with an hm_psi reference; conversational documentary Hindi
+  (Hinglish loanwords where Indians use them), same calm tone, no new facts. Phrase-level direction; each Hindi line
+  starts within ~0.3 s of its English line; time-stretch ≤8%, otherwise tighten wording; best-of-N takes with ASR check.
+  Native-speaker review of every wording change. Uploaded via Studio → Languages → Add dub (one video).
+- **On-screen tag** on the title card, only once the Hindi track is actually uploaded: "Audio also in Hindi (हिंदी)" —
+  the line only, no settings instructions.
+- Publish kit adds a Hindi title + description (Studio → Languages) and a "हिंदी में देखें" line at the top of the
+  description and in the pinned comment.
+- Shorts may not support dub tracks; Hindi Shorts would be separate uploads (decide after the long-video Hindi data).
+- **Nepali:** no local TTS speaks Nepali; the preferred route is the creator narrating the Nepali track in their own
+  voice (allowed: recording, not cloning). Not yet decided.
+- Subtitles: English + Nepali + Hindi SRTs; new lines in NE/HI are flagged in the review sheets for a native speaker.
+
+## 6. Shorts (see the shorts-cutter skill)
+
+Four Shorts per episode, one decision each, each a different emotion; the long video on day 1, Shorts days 2–5
+(strongest two on days 2–3). 32–40 s, Shorts rhythm, hook in 2 s, loop ending, question ending, no spoken subscribe.
+
+## 7. Publishing
+
+- Photo credits live in the **pinned comment** (post and pin immediately after publishing; re-post if it disappears);
+  the description points to it. Description < 5,000 characters.
+- Chapters, mid-roll times and the end-screen time come from the final build (`edit/chapters.txt`, `edl_table.md`) and
+  must be re-synced after any narration change.
+- Upload the master named in `publish/README.md`; rename superseded masters ("…OLD-do-not-upload") rather than leave
+  two candidates.
+
+## 8. Infrastructure
+
+- punim0401 (this repo) is nearly full. Large intermediates (render chunks, dub takes, Shorts renders, Hindi preview)
+  go to punim0406 (`/data/gpfs/projects/punim0406/…`). After every master join, delete the render chunk MP4s and
+  `cut/video_only.mp4` (regenerated by every render).
+- Never "splice" a re-rendered chunk into an existing master with ffmpeg's segment muxer + concat: it broke the
+  video timestamps after the join (ep 01, 3 Nov 2026). Re-render all chunks and join with `concat-cut.sh`, into a
+  candidate file; replace the master only after the frame count matches AND every video DTS step is exactly 3000
+  (90 kHz / 30 fps). Clean up chunks only after a successful, verified join.
+- Model weights for new tools go in `/data/gpfs/projects/punim0406/hf_cache_da`, never in wap-std.
+- Work in parallel agents, but give each its own files; integrate and verify centrally (stills of every change,
+  frame counts, lint).

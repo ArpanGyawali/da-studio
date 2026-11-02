@@ -1,6 +1,6 @@
 # Survival channel — house rules for Claude Code
 
-This repo produces a YouTube documentary channel about real survival and disaster stories, Himalaya first. The creator lives in Kathmandu. Audience: US, UK, Canada, Australia, mostly 35+, often watching on TV.
+This repo produces a YouTube documentary channel about real survival and disaster stories, Himalaya first. The creator lives in Kathmandu. Audience (updated 3 Nov 2026): global — episodes carry a Hindi dub and Nepali subtitles, so South Asia and younger viewers matter too. Priority stays the high-paying markets: US, UK, Canada, Australia, often 35+, often watching on TV. Design for both TV and small phone screens; on-screen English kept simple (no idioms) so non-native speakers follow.
 
 ## The promise
 Real people, impossible situations, and the decision that decided everything. Every episode must deliver on that line.
@@ -41,6 +41,7 @@ Explainer and data episodes (`death-zone`, `deadliest-peak`) do not fit the 7 be
 - Medical content is educational only: naming a drug or treatment is fine (e.g. dexamethasone, supplemental oxygen), but no doses or flow rates, and no "what you should do" advice.
 - No AI persona presented as an expert. The narrator is a narrator.
 - Narration (decided 25 Oct 2026): AI narrator voice = Chatterbox voice transfer from the synthetic Kokoro voice am_onyx (no real person cloned; never the creator's own clone). Episodes using it, or any realistic Flow/Veo clips, must tick YouTube's "altered or synthetic content" box.
+- Hindi dub narrator (decided 2 Nov 2026, pilot B chosen): Chatterbox Multilingual (language "hi") using a clean render of the synthetic Kokoro voice hm_psi as its voice reference (no real person cloned), with phrase-level directed pacing. Spoken, conversational Hindi adapted from the English, never a literal translation; same calm, serious tone; no new facts.
 - Stock footage (e.g. Pexels) is illustrative only: never label it as a specific place or the real event unless the location is verified.
 
 ## AI and platform rules
@@ -50,6 +51,16 @@ Explainer and data episodes (`death-zone`, `deadliest-peak`) do not fit the 7 be
 - No recognisable real people generated with AI. No copyrighted film clips, no other creators' footage.
 - AI scenes are welcome in moderation: places, weather, equipment details, and anonymous climbers (masked, from behind, silhouetted or distant), never styled to resemble a specific real person. Keep them to about 15 clips per episode, each used at most twice, roughly 2 minutes of AI on screen as a guide rather than a hard cap (raised from 6–10 on 30 Oct 2026), and use them for the high-tension beats. Never show figures that read as bodies; the bulk of each video is charts, maps, archive photos and the creator's own footage, so the channel never reads as mass-produced AI content (YouTube demonetises that).
 - Image licences: public domain or CC licences only, with credit written into `sources.md`.
+
+## Production playbook (decided on episode 01)
+Standing production decisions live in `docs/production_playbook.md`: read it before scripting, editing, dubbing or cutting Shorts. In short:
+- Promise line after the cold open; mid-video subscribe line at the end of the first lens break; closing next-episode + subscribe line after "What would you have done?" and before any memorial; comment prompt under the question. "Every episode", never "every week".
+- Clean frame: no on-screen source lines or photo credits (credits go in the pinned comment); keep "Reconstruction", disputed-fact tags, attributions and one short research label per lens. Quotes as 2–5 word verbatim punchlines.
+- Graphics hold ≥ build + 2.5 s; stills ≤2 uses, ≥90 s apart; never a visible person under a name card; honest captions.
+- Hindi dub on the same video (Studio → Languages → Add dub) with the title-card line "Audio also in Hindi (हिंदी)" once the track is uploaded.
+- Four Shorts per episode (one decision each, 32–40 s), long video day 1, Shorts days 2–5.
+- Large renders and intermediates go to punim0406; delete render chunks after each master join.
+- The creator approves the wording of every new narration line, and wants a plan (with analysis) before creative changes.
 
 ## Repo layout
 - `episodes/NN-slug/` — one folder per episode, copied from `episodes/_template/`

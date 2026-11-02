@@ -21,10 +21,16 @@ description: Draft a 15–22 minute episode script in the channel's 7-beat struc
 4. End every factual sentence with its source ID, e.g. (S3) or (R1).
 5. Insert `[MID-ROLL]` after a reveal roughly every 3–4 minutes and a re-hook between minutes 1 and 3.
 6. Propose 3 titles (under 60 characters, specific, curiosity gap, no clickbait lies) and 3 thumbnail concepts (one big object or place, ≤4 words of text, no real victims' faces).
-7. Fill `shots.md`: one visual per 10–20 seconds of script, mixing Remotion charts/maps, archive photos, own footage and at most 6–10 Flow clips.
+7. Fill `shots.md`: one visual per 10–20 seconds of script, mixing Remotion charts/maps, archive photos, own footage and about 15 Flow/Veo clips (each used at most twice; prompts per `docs/production_playbook.md` §4).
+8. Build in the channel's engagement beats (`docs/production_playbook.md` §1–2), marked `<!-- CREATOR APPROVES WORDING -->`:
+   - a spoken **promise line** after the cold open and before the title (what this video is, why stay; sourced facts only);
+   - the **mid-video subscribe line** at the end of the first lens break, before the turn chapter ("Every episode, we stop at one decision like this. Subscribe, and you'll be there for the next one. Now, back to the …");
+   - the **closing next-episode + subscribe line** right after "What would you have done?" and before any memorial;
+   - quotes written so a 2–5 word verbatim punchline can carry them on screen.
 
 ## Rules
 - Leave the cold open, decision points and close clearly marked `<!-- CREATOR REWRITE -->`. The creator rewrites them in their own words.
 - Never invent quotes, times or numbers. Missing facts become `[VERIFY]`.
 - Memoir-only quotes are attributed on screen as recollection ("as X recalled in *Book*") and stay `[VERIFY]` until the creator checks them against the book.
 - Vary structure details between episodes so no two videos feel templated.
+- Say a disputed fact once in narration where it matters; elsewhere rely on a small on-screen tag. Never choose an outlier source to sound cleaner.

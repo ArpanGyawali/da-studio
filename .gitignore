@@ -28,3 +28,15 @@ episodes/*/footage/
 
 # Flow/Veo clips for the episode cut (large; keep them out of git)
 episodes/*/flow/*.mp4
+
+# Audio/video outputs of the dubbing and Shorts pipelines (regenerable; large)
+episodes/*/dub_hi/**/*.wav
+episodes/*/dub_hi/**/*.mp4
+episodes/*/dub_hi/**/*.mp3
+episodes/*/dub_hi/**/*.flac
+episodes/*/dub_hi/**/*.m4a
+episodes/*/shorts/voice/**/*.wav
+# Image candidates not used on screen, and local screenshots / Gemini originals
+episodes/*/edit/new_photos/
+data/*.png
+data/*.jpg
