@@ -1,0 +1,64 @@
+{
+ "slug": "short3_leftfordead",
+ "seconds": 43.833,
+ "lufs_i": -14.12,
+ "true_peak_dbtp": -1.73,
+ "voice_ref_db": -24.61,
+ "bed_minus_voice_lu": -10.1,
+ "joins": [
+  {
+   "seg": "a0",
+   "kind": "NEW",
+   "at": 0.25,
+   "end": 6.75
+  },
+  {
+   "seg": "b",
+   "kind": "REUSE",
+   "at": 7.15,
+   "end": 11.78
+  },
+  {
+   "seg": "hq",
+   "kind": "REUSE",
+   "at": 12.18,
+   "end": 16.65
+  },
+  {
+   "seg": "d",
+   "kind": "REUSE",
+   "at": 17.05,
+   "end": 28.08
+  },
+  {
+   "seg": "e",
+   "kind": "REUSE",
+   "at": 28.48,
+   "end": 30.44
+  },
+  {
+   "seg": "f",
+   "kind": "REUSE",
+   "at": 31.04,
+   "end": 33.88
+  },
+  {
+   "seg": "g",
+   "kind": "REUSE",
+   "at": 34.28,
+   "end": 35.87
+  },
+  {
+   "seg": "h",
+   "kind": "NEW",
+   "at": 36.27,
+   "end": 39.348
+  },
+  {
+   "seg": "i",
+   "kind": "NEW",
+   "at": 40.348,
+   "end": 41.619
+  }
+ ]
+}

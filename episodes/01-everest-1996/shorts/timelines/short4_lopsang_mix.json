@@ -1,0 +1,52 @@
+{
+ "slug": "short4_lopsang",
+ "seconds": 43.067,
+ "lufs_i": -14.2,
+ "true_peak_dbtp": -1.73,
+ "voice_ref_db": -24.61,
+ "bed_minus_voice_lu": -9.8,
+ "joins": [
+  {
+   "seg": "a0",
+   "kind": "NEW",
+   "at": 0.25,
+   "end": 8.342
+  },
+  {
+   "seg": "a1",
+   "kind": "NEW",
+   "at": 8.742,
+   "end": 12.861
+  },
+  {
+   "seg": "c",
+   "kind": "REUSE",
+   "at": 13.261,
+   "end": 23.621
+  },
+  {
+   "seg": "d",
+   "kind": "REUSE",
+   "at": 24.021,
+   "end": 30.111
+  },
+  {
+   "seg": "n4c",
+   "kind": "NEW",
+   "at": 30.511,
+   "end": 33.864
+  },
+  {
+   "seg": "n4d",
+   "kind": "NEW",
+   "at": 34.364,
+   "end": 38.608
+  },
+  {
+   "seg": "h",
+   "kind": "REUSE",
+   "at": 39.608,
+   "end": 40.658
+  }
+ ]
+}

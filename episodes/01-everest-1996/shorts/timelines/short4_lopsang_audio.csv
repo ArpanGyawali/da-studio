@@ -1,0 +1,8 @@
+seg,kind,at_s,src,src_in_s,src_out_s,dur_s,text
+a0,NEW,0.25,,,,8.092,"May 1996. A storm hits Everest. High on the mountain, expedition leader Scott Fischer collapses."
+a1,NEW,8.742,,,,4.119,"His lead Sherpa, Lopsang Jangbu, stays with him."
+c,REUSE,13.261,episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav,554.496,564.856,10.36,"In his own words: ""From the South Summit I physically dragged him down until he could go no further. There I waited with Scott, determined to save him or die."
+d,REUSE,24.021,episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav,565.936,572.026,6.09,"Finally, he threatened me to save myself, saying that if I did not go down, he would jump to his death."""
+n4c,NEW,30.511,,,,3.353,Lopsang went down. Scott Fischer died on the mountain.
+n4d,NEW,34.364,,,,4.244,"Four months later, an avalanche on the same route killed Lopsang too."
+h,REUSE,39.608,episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav,168.08,169.13,1.05,Remember his name.

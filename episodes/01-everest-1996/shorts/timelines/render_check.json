@@ -1,0 +1,70 @@
+{
+ "Ep01-Short-1-Rule": {
+  "seconds": 36.27,
+  "video": [
+   "h264",
+   "1080",
+   "1920",
+   "30"
+  ],
+  "audio": [
+   "aac",
+   "48000",
+   "stereo"
+  ],
+  "lufs_i": -14.1,
+  "true_peak_dbtp": -1.58,
+  "first_sound_s": 0.025
+ },
+ "Ep01-Short-2-Bottles": {
+  "seconds": 38.67,
+  "video": [
+   "h264",
+   "1080",
+   "1920",
+   "30"
+  ],
+  "audio": [
+   "aac",
+   "48000",
+   "stereo"
+  ],
+  "lufs_i": -14.08,
+  "true_peak_dbtp": -1.58,
+  "first_sound_s": 0.0
+ },
+ "Ep01-Short-3-LeftForDead": {
+  "seconds": 43.83,
+  "video": [
+   "h264",
+   "1080",
+   "1920",
+   "30"
+  ],
+  "audio": [
+   "aac",
+   "48000",
+   "stereo"
+  ],
+  "lufs_i": -14.14,
+  "true_peak_dbtp": -1.62,
+  "first_sound_s": 0.0
+ },
+ "Ep01-Short-4-Lopsang": {
+  "seconds": 43.07,
+  "video": [
+   "h264",
+   "1080",
+   "1920",
+   "30"
+  ],
+  "audio": [
+   "aac",
+   "48000",
+   "stereo"
+  ],
+  "lufs_i": -14.21,
+  "true_peak_dbtp": -1.62,
+  "first_sound_s": 0.0
+ }
+}

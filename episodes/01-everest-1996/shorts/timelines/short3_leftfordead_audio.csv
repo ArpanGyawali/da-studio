@@ -1,0 +1,10 @@
+seg,kind,at_s,src,src_in_s,src_out_s,dur_s,text
+a0,NEW,0.25,,,,6.5,"May 1996. After a night in the storm, two climbers lay in the snow, near death."
+b,REUSE,7.15,episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav,640.014,644.644,4.63,Namba's skin was the colour of porcelain. Weathers' face was caked in frost.
+hq,REUSE,12.18,episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav,645.314,649.784,4.47,"""She was very near death,"" Hutchison said. ""I didn't know what to do."""
+d,REUSE,17.05,episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav,664.694,675.724,11.03,"As Krakauer reported his reasoning: even if they could be dragged back to the tents, they would die before they could be carried down, and trying would put everyone else on the Coll at risk."
+e,REUSE,28.48,episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav,693.044,695.004,1.96,They let Weathers and Namba be.
+f,REUSE,31.04,episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav,758.061,760.901,2.84,"Late that afternoon, Beck Weathers stood up."
+g,REUSE,34.28,episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav,763.401,764.991,1.59,He walked into camp on his own.
+h,NEW,36.27,,,,3.078,"Yasuko Namba died there, on the South Col."
+i,NEW,40.348,,,,1.271,Was it the right call?

@@ -1,0 +1,1759 @@
+{
+ "_readme": "The only file to edit for the Shorts. Run build_shorts.py after any change; Remotion reads timelines/*.json. Anchors: see build_shorts.py docstring.",
+ "fps": 30,
+ "narration": "episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav",
+ "timings": "voice_test/full_v6/timings_v6.csv",
+ "words": "edit/words_v6.json",
+ "long_timings": "voice_test/full_v6/timings_v6.csv",
+ "gap": 0.32,
+ "shorts": [
+  {
+   "id": "Ep01-Short-1-Rule",
+   "slug": "short1_rule",
+   "num": "①",
+   "name": "His own rule",
+   "post_day": 2,
+   "decision": "Hall at 2:10 pm on the summit: turn Doug Hansen around, or wait.",
+   "hook_text": "THE 1 PM RULE ON EVEREST",
+   "title": "Everest 1996: His Own Rule Said Turn Back at 1 PM",
+   "loop_note": "End card \"What would you have done?\" → frame 1: the watch, \"May tenth, 1996. Rob Hall is standing on the highest point on Earth.\" The watch tick runs under both ends.",
+   "pinned": "▼ Full documentary ↗ [link]\nRob Hall's rule said turn back at one. At 2:10 he was still on the summit, and Doug Hansen was still climbing. Turn back at 1 PM, or wait for him? What would you have done?\nNext on Decision Altitude: Episode 2, Lukla — the runway with no second try. Subscribe so you don't miss it.",
+   "fb": "Everest, 10 May 1996. Rob Hall's rule: turn around at one o'clock, however close you are. At 2:10 he was still on the summit, and his client was still climbing. Turn him around, or wait? What would you have done?\nFull story: Decision Altitude, episode 1 (link in comments).\nAI reconstructions are labelled on screen; narration is an AI voice.\n#Everest #Everest1996 #mountaineering #survival",
+   "flags": [
+    "The 1 pm turnaround is disputed (Hall said \"probably\" 1 pm; some recalled 2 pm; S1 p7, S7, S16). \"Seventy minutes past the deadline\" assumes 1 pm, so the hedge tag \"Turnaround: 1 PM (some recalled 2 PM)\" stays on screen from \"One o'clock\" through the 70-minute card, as in the episode (factcheck W1).",
+    "\"Within the next thirty-six hours\": 14:10 on 10 May to about 02:10 on 12 May covers Harris, Hansen, Namba and Hall (S10, S73; factcheck appendix).",
+    "No name card ever sits on an AI figure: \"Doug Hansen\" is shown over a photo of the Hillary Step area, not over AI clip HANSEN_95 (an AI climber labelled with a real name would read as a depiction of him).",
+    "Hook title \"THE 1 PM RULE ON EVEREST\" states 1 pm; the hedge tag \"Turnaround: 1 PM (some recalled 2 PM)\" is on screen from 0.8 s (W1).",
+    "Script v3 (creator, 3 Nov): two new Hansen lines replace the episode's client line; S1 p5 (\"forced to turn around 330 vertical feet below the summit\", Hall's 1995 expedition). The \"330 FT · BELOW THE SUMMIT (1995)\" card holds for the whole line.",
+    "Opener (creator, 3 Nov): \"May tenth, 1996.\" is cut from the episode's own cold-open line \"Two-ten in the afternoon. May tenth, 1996.\" (S1 p11; S10), at a word boundary (2.48 s in the v6 WAV, inside the nasal murmur between \"afternoon\" and \"May\"; 40 ms fade-in)."
+   ],
+   "lead": 0.25,
+   "tail": 2.3,
+   "segments": [
+    {
+     "id": "o0",
+     "reuse": "Two-ten in the afternoon. May tenth, 1996.",
+     "words": [
+      4,
+      null
+     ],
+     "cut_in": 2.48,
+     "caption": "May 10, 1996.",
+     "gap": 0.25,
+     "src": [
+      "S1 p11",
+      "S10"
+     ],
+     "note": "date only, cut from the cold-open line at 2.48 s in the v6 WAV: \"afternoon\" runs straight into \"May\" (one nasal murmur, no pause); 2.48 s is the dip in that murmur (-27 dB) after which whisper hears no trace of \"afternoon\" (2.38/2.42 still give \"in\"); 40 ms fade-in",
+     "fade_in": 0.04
+    },
+    {
+     "id": "o",
+     "reuse": "Rob Hall is standing on the highest point on Earth.",
+     "src": [
+      "S1 p11"
+     ],
+     "gap": 0.35
+    },
+    {
+     "id": "b",
+     "reuse": "It's now two-ten.",
+     "caption": "It's now 2:10.",
+     "gap": 0.45,
+     "src": [
+      "S1 p11"
+     ]
+    },
+    {
+     "id": "c",
+     "reuse": "Seventy minutes past the deadline.",
+     "caption": "70 minutes past the deadline.",
+     "gap": 0.45,
+     "src": [
+      "S1 p7, p11 (assumes 1 pm: W1)"
+     ]
+    },
+    {
+     "id": "a",
+     "reuse": "Hall had a rule. One o'clock. Turn around.",
+     "caption": "Hall had a rule. 1 o'clock. Turn around.",
+     "src": [
+      "S1 p7",
+      "hedge: S7, S16"
+     ],
+     "alt": "NEW \"His own rule said: turn back at one.\"",
+     "gap": 0.45
+    },
+    {
+     "id": "n1a",
+     "new": "Somewhere below him is Doug Hansen, a client Hall talked into coming back.",
+     "id_take": "n1a",
+     "est": 4.2,
+     "gap": 0.45,
+     "src": [
+      "S1 p5, p11",
+      "S6"
+     ]
+    },
+    {
+     "id": "n1b",
+     "new": "A year earlier, Hansen had turned back just three hundred and thirty feet below the summit.",
+     "id_take": "n1b",
+     "est": 5.0,
+     "gap": 0.45,
+     "caption": "A year earlier, Hansen had turned back just 330 feet below the summit.",
+     "src": [
+      "S1 p5"
+     ]
+    },
+    {
+     "id": "d2",
+     "reuse": "And somewhere below him is a client Hall talked into coming back, a man who has already failed on this mountain once. Hall has a choice: turn him around, or wait.",
+     "words": [
+      22,
+      null
+     ],
+     "gap": 0.45,
+     "src": [
+      "S1 p11"
+     ]
+    },
+    {
+     "id": "f",
+     "reuse": "Within the next thirty-six hours, four people on his team will be dead. Including Rob Hall himself.",
+     "caption": "Within the next 36 hours, four people on his team will be dead.",
+     "gap": 0.45,
+     "src": [
+      "S1 p11",
+      "S10",
+      "S73"
+     ],
+     "words": [
+      0,
+      12
+     ],
+     "note": "cut after \"dead\" with its natural tail (47.25 s in the v6 WAV, in the quiet before \"Including\"; checked on the waveform)",
+     "cut_out": 47.25
+    },
+    {
+     "id": "g",
+     "reuse": "What would you have done?",
+     "gap": 1.0,
+     "nocap": true,
+     "src": [
+      "(question)"
+     ]
+    }
+   ],
+   "visuals": [
+    {
+     "from": 0,
+     "kind": "flow",
+     "clip": "4",
+     "focus": [
+      1050,
+      650
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ]
+    },
+    {
+     "from": "b",
+     "kind": "flow",
+     "clip": "1",
+     "focus": [
+      1000,
+      560
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    },
+    {
+     "from": "a",
+     "kind": "photo",
+     "src": "episodes/01/photos/everest-summit-pyramid-kala-patthar-goutam1962.jpg",
+     "focus": [
+      0.52,
+      0.4
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "grade": "dusk"
+    },
+    {
+     "from": "n1a",
+     "kind": "photo",
+     "src": "episodes/01/photos/hillary-step-debasish.jpg",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "grade": "night"
+    },
+    {
+     "from": "n1b",
+     "kind": "photo",
+     "src": "episodes/01/photos/hillary-step-area-summit-ridge-angelisherpa.jpg",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "grade": "night"
+    },
+    {
+     "from": "d2",
+     "kind": "photo",
+     "src": "episodes/01/photos/everest-summit-pyramid-kala-patthar-goutam1962.jpg",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "zoom": [
+      1.04,
+      1.1
+     ],
+     "grade": "night"
+    },
+    {
+     "from": "f",
+     "kind": "flow",
+     "clip": "43",
+     "focus": [
+      700,
+      620
+     ],
+     "zoom": [
+      1.0,
+      1.04
+     ],
+     "rate": 0.45
+    },
+    {
+     "from": "f.w:team",
+     "kind": "photo",
+     "src": "episodes/01/photos/everest-dusk-clouds-megaurab09.jpg",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "grade": "night"
+    }
+   ],
+   "cards": [
+    {
+     "kind": "hook",
+     "text": "THE 1 PM RULE\nON EVEREST",
+     "color": "amber",
+     "accent": "1 PM",
+     "accentColor": "red",
+     "sub": "It's 2:10. He's still at the top.",
+     "from": 0,
+     "to": "c",
+     "lockTo": "THE 1 PM RULE\nON EVEREST"
+    },
+    {
+     "kind": "clock",
+     "text": "2:10 PM",
+     "from": "b",
+     "to": "g"
+    },
+    {
+     "kind": "tag",
+     "text": "Turnaround: 1 PM (some recalled 2 PM)",
+     "from": 0.8,
+     "to": "n1a"
+    },
+    {
+     "kind": "punch",
+     "text": "+70 MIN",
+     "sub": "past the turnaround",
+     "from": "c",
+     "to": "a",
+     "pos": "upper",
+     "color": "red",
+     "slam": true,
+     "size": 200
+    },
+    {
+     "kind": "name",
+     "name": "Doug Hansen",
+     "role": "Hall's client, Seattle postal worker",
+     "from": "n1a",
+     "to": "n1b"
+    },
+    {
+     "kind": "date",
+     "text": "330 FT",
+     "sub": "below the summit (1995)",
+     "from": "n1b",
+     "to": "d2",
+     "size": 200
+    },
+    {
+     "kind": "split",
+     "a": "TURN BACK",
+     "b": "WAIT",
+     "from": "d2",
+     "to": "f",
+     "aAt": "d2.w:turn",
+     "bAt": "d2.w:wait"
+    },
+    {
+     "kind": "date",
+     "text": "36 HOURS",
+     "from": "f",
+     "to": "f.e"
+    },
+    {
+     "kind": "question",
+     "text": "What would you have done?",
+     "sub": "COMMENT: TURN HIM AROUND — OR WAIT?",
+     "pointer": "▼ FULL DOCUMENTARY BELOW",
+     "from": "g",
+     "to": "end"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.1,
+     "what": "deep sub-bass hit as the context pill snaps in"
+    },
+    {
+     "at": "b-0.2",
+     "what": "signature 2:10 clock (K09 tick) + low heartbeat, steady ~1 tick/s"
+    },
+    {
+     "at": "d2.e",
+     "what": "tick and heartbeat accelerate (1 → 3.6 ticks/s) under the 36-hours line"
+    },
+    {
+     "at": "f.e",
+     "what": "HARD CUT after \"dead\": 1.0 s of digital silence"
+    },
+    {
+     "at": "g",
+     "what": "dark pad swells with the question and the end card, resolves into the loop"
+    }
+   ],
+   "bed": [
+    {
+     "file": "impact_sub_01.flac",
+     "from": 0.1,
+     "gain": -7,
+     "loop": false,
+     "fade_in": 0,
+     "fade_out": 0
+    },
+    {
+     "file": "wind_calm_01.flac",
+     "from": 0,
+     "to": "f.e",
+     "gain": -13,
+     "duck_db": 5,
+     "fade_in": 0.3,
+     "fade_out": 0.01
+    },
+    {
+     "file": "@ticks",
+     "from": "b-0.2",
+     "accelFrom": "d2.e",
+     "to": "f.e",
+     "r0": 1.0,
+     "r1": 3.6,
+     "gain": -11,
+     "heartGain": -13,
+     "duck_db": 5
+    },
+    {
+     "file": "MUS1_setup.wav",
+     "from": "a",
+     "to": "f.e",
+     "gain": -10,
+     "duck_db": 7,
+     "fade_in": 1.2,
+     "fade_out": 0.01,
+     "offset": 20
+    },
+    {
+     "file": "drone_tension_01.flac",
+     "from": "d2.e",
+     "to": "f.e",
+     "gain": -11,
+     "duck_db": 3,
+     "fade_in": 1.0,
+     "fade_out": 0.01
+    },
+    {
+     "file": "pad_dark_01.flac",
+     "from": "g",
+     "to": "end",
+     "gain": -3,
+     "duck_db": 3,
+     "fade_in": 1.0,
+     "fade_out": 0.3
+    }
+   ],
+   "held": "1.0 s of digital silence after \"…will be dead\", before \"What would you have done?\"",
+   "pillIn": 0.1,
+   "silence": [
+    [
+     "f.e",
+     "g"
+    ]
+   ]
+  },
+  {
+   "id": "Ep01-Short-2-Bottles",
+   "slug": "short2_bottles",
+   "num": "②",
+   "name": "Two full bottles",
+   "post_day": 4,
+   "decision": "Hall, out of oxygen above the Hillary Step, told the cache is empty: stay with Hansen or save himself.",
+   "hook_text": "2 FULL OXYGEN TANKS ON EVEREST",
+   "title": "Everest 1996: Two Full Oxygen Tanks, Reported Empty",
+   "loop_note": "End card → frame 1: the two bottles, \"May 1996. Near the top of Everest, two men are running out of oxygen.\" Radio static bridges the seam.",
+   "pinned": "▼ Full documentary ↗ [link]\nAccording to Jon Krakauer, two full oxygen bottles were waiting at the South Summit, but a radio call said they were empty. Would you have trusted the radio?\nNext on Decision Altitude: Episode 2, Lukla — the runway with no second try. Subscribe so you don't miss it.",
+   "fb": "Everest, 10 May 1996. Rob Hall and Doug Hansen needed oxygen. Two full bottles were waiting just below them. Over the radio, according to Jon Krakauer, came word that they were empty. They weren't. Why would anyone say that?\nFull story: Decision Altitude, episode 1 (link in comments).\nAI reconstructions are labelled on screen; narration is an AI voice.\n#Everest #Everest1996 #mountaineering #survival",
+   "flags": [
+    "\"Two full bottles\" is Krakauer's figure for 4:31 pm (S1 p11: \"Two full bottles were waiting for them at the South Summit\"). Earlier that afternoon he and Groom found \"six full bottles\" there (S1 p9); the drop is the descending climbers taking theirs. The NEW line follows p11 word for word.",
+    "Radio-call time: 4:15 pm (S6, S11) or 4:31 pm (S1). The radio card carries \"about 4:15 PM (also reported 4:31)\" (factcheck W4).",
+    "Harris's \"empty\" report comes only from Krakauer, who was not on that radio exchange (factcheck W5). The narration keeps \"according to Krakauer\" and \"himself starved of oxygen\"; the red HUD carries \"according to Krakauer\". The end question is open, not an accusation; the episode's answer is hypoxia.",
+    "Cotter's calls: S1 p11 gives 5:36 and 5:57 pm, \"urging his mate to leave Hansen and come down alone\". \"Save yourself\" is the episode's paraphrase, so it appears only as caption, never in quotation marks.",
+    "Hook sub \"Reported as 'empty'\" (creator's wording) is passive; the attribution \"according to Krakauer\" is spoken in the same Short and printed on the red HUD where the report is shown.",
+    "OXYGEN_BOTTLES only at the hook; the radio call plays over AI 49A (radio in a mitten) and the \"empty\" report over AI 38 (frosted regulator gauge). The gauge reads low: the red HUD's \"REPORTED … according to Krakauer\" and \"They weren't.\" frame it as the claim, not the fact.",
+    "Opener (creator, 3 Nov): \"May 1996.\" added to the opening line, re-recorded whole (n2c; S1 p11, S6, S11). Sound: radio static + mask breathing build from Hall's radio call and cut hard after \"Hall stayed.\" into 1.0 s of silence; the earlier \"They weren't.\" beat is shortened to 0.6 s so the Short has one held beat."
+   ],
+   "lead": 0.25,
+   "tail": 4.3,
+   "segments": [
+    {
+     "id": "a0",
+     "new": "May 1996. Near the top of Everest, two men are running out of oxygen.",
+     "id_take": "n2c",
+     "est": 4.4,
+     "src": [
+      "S1 p11",
+      "S6",
+      "S11"
+     ],
+     "gap": 0.25
+    },
+    {
+     "id": "a",
+     "new": "Two full bottles were waiting for them.",
+     "est": 2.5,
+     "src": [
+      "S1 p11"
+     ],
+     "gap": 0.4,
+     "id_take": "n2"
+    },
+    {
+     "id": "b",
+     "reuse": "At around four-fifteen, Hall came on the radio from above the Hillary Step.",
+     "caption": "At around 4:15, Hall came on the radio from above the Hillary Step.",
+     "gap": 0.4,
+     "src": [
+      "S6, S11 (4:15)",
+      "S1 p11 (4:31)"
+     ]
+    },
+    {
+     "id": "c",
+     "reuse": "He and Hansen needed oxygen.",
+     "gap": 0.4,
+     "src": [
+      "S1 p11",
+      "S6"
+     ]
+    },
+    {
+     "id": "d",
+     "reuse": "There were full bottles waiting at the South Summit, just below them. But according to Krakauer, Hall's guide Andy Harris, himself starved of oxygen, broke in to say the bottles there were empty.",
+     "words": [
+      12,
+      null
+     ],
+     "gap": 0.4,
+     "src": [
+      "S1 p11 (attributed: W5)"
+     ]
+    },
+    {
+     "id": "e",
+     "reuse": "They weren't.",
+     "gap": 0.6,
+     "nocap": true,
+     "src": [
+      "S1 p9, p11"
+     ]
+    },
+    {
+     "id": "f1",
+     "reuse": "From his camp on a nearby peak, Hall's fellow guide Guy Cotter radioed again and again: leave Hansen, save yourself. Hall stayed.",
+     "words": [
+      0,
+      20
+     ],
+     "gap": 0.4,
+     "src": [
+      "S1 p11",
+      "S7"
+     ]
+    },
+    {
+     "id": "f2",
+     "reuse": "From his camp on a nearby peak, Hall's fellow guide Guy Cotter radioed again and again: leave Hansen, save yourself. Hall stayed.",
+     "words": [
+      20,
+      null
+     ],
+     "gap": 0.5,
+     "nocap": true,
+     "src": [
+      "S1 p11"
+     ]
+    }
+   ],
+   "visuals": [
+    {
+     "from": 0,
+     "kind": "flow",
+     "clip": "OXYGEN_BOTTLES",
+     "focus": [
+      560,
+      620
+     ],
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    },
+    {
+     "from": "b",
+     "kind": "flow",
+     "clip": "49A",
+     "focus": [
+      1150,
+      520
+     ],
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    },
+    {
+     "from": "c",
+     "kind": "photo",
+     "src": "episodes/01/photos/hillary-step-debasish.jpg",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "grade": "night"
+    },
+    {
+     "from": "d",
+     "kind": "flow",
+     "clip": "38",
+     "focus": [
+      930,
+      520
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    },
+    {
+     "from": "e",
+     "kind": "black"
+    },
+    {
+     "from": "f1",
+     "kind": "photo",
+     "src": "episodes/01/photos/pumori-clouds-argenberg.jpg",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": [
+      1.0,
+      1.07
+     ],
+     "grade": "cold"
+    },
+    {
+     "from": "f2",
+     "kind": "photo",
+     "src": "episodes/01/photos/hillary-step-area-summit-ridge-angelisherpa.jpg",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": [
+      1.06,
+      1.0
+     ],
+     "grade": "night"
+    }
+   ],
+   "cards": [
+    {
+     "kind": "hook",
+     "text": "2 FULL\nOXYGEN TANKS\nON EVEREST",
+     "sub": "Reported as \"empty\"",
+     "from": 0,
+     "to": "a.e",
+     "color": "amber",
+     "accent": "2 FULL",
+     "accentColor": "red",
+     "lockTo": "THE 1 PM RULE\nON EVEREST"
+    },
+    {
+     "kind": "radio",
+     "label": "ROB HALL · BY RADIO",
+     "sub": "about 4:15 PM (also reported 4:31)",
+     "from": "b",
+     "to": "c"
+    },
+    {
+     "kind": "name",
+     "name": "Rob Hall · Doug Hansen",
+     "role": "expedition leader and client",
+     "from": "c",
+     "to": "d"
+    },
+    {
+     "kind": "name",
+     "name": "Andy Harris",
+     "role": "guide, Hall's team",
+     "from": "d.w:Andy",
+     "to": "d.w:empty"
+    },
+    {
+     "kind": "hud",
+     "head": "SOUTH SUMMIT CACHE",
+     "a": "2 FULL OXYGEN BOTTLES",
+     "b": "REPORTED: \"EMPTY\"",
+     "note": "according to Krakauer",
+     "from": "d",
+     "to": "e",
+     "flipAt": "d.w:empty"
+    },
+    {
+     "kind": "punch",
+     "text": "They weren't.",
+     "from": "e",
+     "to": "f1",
+     "pos": "center",
+     "color": "ice",
+     "size": 170
+    },
+    {
+     "kind": "radio",
+     "label": "GUY COTTER · RADIO, PUMORI",
+     "sub": "5:36 and 5:57 PM",
+     "from": "f1",
+     "to": "f2"
+    },
+    {
+     "kind": "punch",
+     "text": "Hall stayed.",
+     "from": "f2",
+     "to": "f2.e+1.0",
+     "pos": "center",
+     "color": "ice",
+     "size": 170
+    },
+    {
+     "kind": "question",
+     "text": "Why would anyone say they were empty?",
+     "sub": "COMMENT: WOULD YOU HAVE TRUSTED THE RADIO?",
+     "pointer": "▼ FULL DOCUMENTARY BELOW",
+     "from": "f2.e+1.0",
+     "to": "end"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.1,
+     "what": "deep sub-bass hit as the context pill snaps in; radio squelch burst"
+    },
+    {
+     "at": "b",
+     "what": "radio squelch; static + laboured mask breathing enter (the episode's oxygen-regulator breath, 0.32 breaths/s)"
+    },
+    {
+     "at": "d.w:empty",
+     "what": "crackle burst + soft low hit as the HUD flips red"
+    },
+    {
+     "at": "e",
+     "what": "static dips under \"They weren't.\"; the breathing carries on"
+    },
+    {
+     "at": "f1",
+     "what": "radio squelch; static, breathing (faster, more strained) and a low drone build under Cotter's calls"
+    },
+    {
+     "at": "f2.e",
+     "what": "HARD CUT after \"Hall stayed.\": 1.0 s of digital silence"
+    },
+    {
+     "at": "f2.e+1.0",
+     "what": "dark pad swells with the end card; static rises again over the loop seam"
+    }
+   ],
+   "bed": [
+    {
+     "file": "impact_sub_01.flac",
+     "from": 0.1,
+     "gain": -7,
+     "loop": false,
+     "fade_in": 0,
+     "fade_out": 0
+    },
+    {
+     "file": "radio_squelch_open_01.flac",
+     "from": 0,
+     "gain": -11,
+     "loop": false,
+     "fade_in": 0,
+     "fade_out": 0
+    },
+    {
+     "file": "radio_static_bed_01.flac",
+     "from": 0,
+     "to": "b",
+     "gain": -11,
+     "duck_db": 7,
+     "fade_in": 0,
+     "fade_out": 0.3
+    },
+    {
+     "file": "wind_storm_01.flac",
+     "from": 0,
+     "to": "f2.e",
+     "gain": -14,
+     "duck_db": 6,
+     "fade_in": 0,
+     "fade_out": 0.01
+    },
+    {
+     "file": "radio_squelch_open_02.flac",
+     "from": "b-0.15",
+     "gain": -10,
+     "loop": false,
+     "fade_in": 0,
+     "fade_out": 0
+    },
+    {
+     "file": "radio_static_bed_02.flac",
+     "from": "b",
+     "to": "f2.e",
+     "gain": -13,
+     "duck_db": 6,
+     "fade_in": 0.1,
+     "fade_out": 0.01,
+     "ramp": [
+      [
+       "b",
+       -5
+      ],
+      [
+       "d",
+       -3
+      ],
+      [
+       "e-0.1",
+       -1
+      ],
+      [
+       "e",
+       -9
+      ],
+      [
+       "f1",
+       -4
+      ],
+      [
+       "f2.e",
+       3
+      ]
+     ]
+    },
+    {
+     "file": "@pulse",
+     "sample": "oxygen_regulator_breath_loop_01.flac",
+     "slice": [
+      0.0,
+      2.85
+     ],
+     "from": "b+0.3",
+     "to": "f2.e",
+     "duck_db": 6,
+     "keys": [
+      [
+       "b",
+       0.32,
+       -21,
+       1.0
+      ],
+      [
+       "d",
+       0.36,
+       -18,
+       1.02
+      ],
+      [
+       "f1",
+       0.44,
+       -15,
+       1.06
+      ],
+      [
+       "f2.e",
+       0.62,
+       -11,
+       1.14
+      ]
+     ]
+    },
+    {
+     "file": "radio_crackle_bursts_01.flac",
+     "from": "d.w:empty",
+     "to": "d.e+0.4",
+     "gain": -10,
+     "duck_db": 0,
+     "fade_in": 0,
+     "fade_out": 0.2
+    },
+    {
+     "file": "impact_soft_01.flac",
+     "from": "d.w:empty",
+     "gain": -14,
+     "loop": false,
+     "fade_in": 0,
+     "fade_out": 0
+    },
+    {
+     "file": "radio_squelch_open_03.flac",
+     "from": "f1-0.15",
+     "gain": -10,
+     "loop": false,
+     "fade_in": 0,
+     "fade_out": 0
+    },
+    {
+     "file": "drone_tension_01.flac",
+     "from": "f1",
+     "to": "f2.e",
+     "gain": -11,
+     "duck_db": 3,
+     "fade_in": 1.0,
+     "fade_out": 0.01,
+     "ramp": [
+      [
+       "f1",
+       -8
+      ],
+      [
+       "f2.e",
+       2
+      ]
+     ]
+    },
+    {
+     "file": "pad_dark_01.flac",
+     "from": "f2.e+1.0",
+     "to": "end",
+     "gain": -3,
+     "duck_db": 3,
+     "fade_in": 1.0,
+     "fade_out": 0.3
+    },
+    {
+     "file": "radio_static_bed_02.flac",
+     "from": "end-0.7",
+     "to": "end",
+     "gain": -7,
+     "fade_in": 0.6,
+     "fade_out": 0
+    }
+   ],
+   "held": "1.0 s of digital silence after \"Hall stayed.\"",
+   "pillIn": 0.1,
+   "silence": [
+    [
+     "f2.e",
+     "f2.e+1.0"
+    ]
+   ]
+  },
+  {
+   "id": "Ep01-Short-3-LeftForDead",
+   "slug": "short3_leftfordead",
+   "num": "③",
+   "name": "Left for dead",
+   "post_day": 3,
+   "decision": "Dawn on the South Col: try to save Weathers and Namba, or leave them and save everyone else's strength.",
+   "hook_text": "LEFT FOR DEAD ON EVEREST",
+   "title": "Everest 1996: Left for Dead on the South Col",
+   "loop_note": "End card → frame 1: the shredded tent at dawn, \"May 1996. After a night in the storm, two climbers lay in the snow, near death.\" Wind bridges the seam.",
+   "pinned": "▼ Full documentary ↗ [link]\nAt dawn on the South Col, the search party left Beck Weathers and Yasuko Namba where they lay. Weathers stood up that afternoon; Yasuko Namba died there. Triage to save the rest, or never leave them? Was it the right call?\nNext on Decision Altitude: Episode 2, Lukla — the runway with no second try. Subscribe so you don't miss it.",
+   "fb": "South Col, Everest, 11 May 1996. At dawn, a search party found two climbers who had been out all night in the storm. The decision: leave them. That afternoon, one of them stood up and walked into camp. Was it the right call?\nIn memory of Yasuko Namba.\nFull story: Decision Altitude, episode 1 (link in comments).\nAI reconstructions are labelled on screen; narration is an AI voice.\n#Everest #Everest1996 #mountaineering #survival",
+   "flags": [
+    "\"Yasuko Namba never came home\" (the plan's wording) is NOT used: our sources (S1 p11, S10) say she died on the South Col, and say nothing about her remains, which some later accounts say were brought down in 1997. \"Never came home\" could read as false. Approved NEW line instead: \"Yasuko Namba died there, on the South Col.\" (S1 p11: \"while Yasuko Namba lay dying on the South Col\"; S10). Her memorial card gives her age, 47 (S10).",
+    "Segment a reuses the episode's own hook \"at first light\" (the search left \"early on the morning of May 11\" per S1 p11; factcheck #9 moved Hutchison's line to \"Early that morning\"). \"At first light\" is acceptable as the time of the decision but is looser than the source. If strict: swap a for the NEW \"At dawn, someone had to decide who could still be saved.\"",
+    "Hook text \"THEY LEFT HIM FOR DEAD.\" names only Weathers; Namba is named on screen from 8 s and gets her own card. Weathers was in fact left for dead twice (Boukreev reported both dead in the night; S1 p10), so the hook is accurate.",
+    "Lhakpa Chhiri's advice is given with Krakauer's reasoning in full (\"as Krakauer reported\" tag), so the Sherpa's advice never reads as callous; no blame on anyone.",
+    "Tightened to ~40 s: \"Hutchison turned to the Sherpas for advice.\" is cut (Hutchison's name card carries it); Krakauer's account of the reasoning stays whole.",
+    "Frame 1 is now AI clip 52 (shredded tent at dawn, no people) under the hook title; COL_MORNING (anonymous rescuer from behind, no name card) moves under Krakauer's account of the reasoning.",
+    "Under \"Namba's skin… Weathers' face was caked in frost\": graded stock macro of icicles (Pexels, illustrative), never a face or a person.",
+    "\"As Krakauer reported his reasoning\": the Lhakpa Chhiri name card is on screen as the line starts, so \"his\" reads as Lhakpa Chhiri's (the line that named him is not in this cut).",
+    "Opener (creator, 3 Nov): \"May 1996.\" added to the opening line, re-recorded whole (n3d; S1 p10, p11). Sound: drone + a heartbeat that slows through the cold (~63 → 36 bpm), building into the decision, cut hard after \"Yasuko Namba died there, on the South Col.\" into 1.0 s of silence; MUS3 no longer used. The earlier held beat before \"Late that afternoon\" is shortened to 0.6 s."
+   ],
+   "lead": 0.25,
+   "tail": 2.2,
+   "segments": [
+    {
+     "id": "a0",
+     "new": "May 1996. After a night in the storm, two climbers lay in the snow, near death.",
+     "id_take": "n3d",
+     "est": 5.0,
+     "src": [
+      "S1 p10, p11"
+     ],
+     "gap": 0.25
+    },
+    {
+     "id": "b",
+     "reuse": "Namba's skin was the colour of porcelain. Weathers' face was caked in frost.",
+     "gap": 0.4,
+     "src": [
+      "S1 p11"
+     ]
+    },
+    {
+     "id": "hq",
+     "reuse": "\"She was very near death,\" Hutchison said. \"I didn't know what to do.\"",
+     "src": [
+      "S1 p11"
+     ],
+     "gap": 0.4
+    },
+    {
+     "id": "d",
+     "reuse": "As Krakauer reported his reasoning: even if they could be dragged back to the tents, they would die before they could be carried down, and trying would put everyone else on the Coll at risk.",
+     "gap": 0.4,
+     "src": [
+      "S1 p11"
+     ]
+    },
+    {
+     "id": "e",
+     "reuse": "They let Weathers and Namba be.",
+     "gap": 0.4,
+     "nocap": true,
+     "src": [
+      "S1 p11"
+     ]
+    },
+    {
+     "id": "f",
+     "reuse": "Late that afternoon, Beck Weathers stood up.",
+     "gap": 0.6,
+     "src": [
+      "S1 p11 (about 4:30 pm)",
+      "S25"
+     ]
+    },
+    {
+     "id": "g",
+     "reuse": "He walked into camp on his own.",
+     "gap": 0.4,
+     "src": [
+      "S1 p11",
+      "S25"
+     ]
+    },
+    {
+     "id": "h",
+     "new": "Yasuko Namba died there, on the South Col.",
+     "est": 2.7,
+     "gap": 0.4,
+     "nocap": true,
+     "src": [
+      "S1 p11",
+      "S10"
+     ],
+     "id_take": "n3a"
+    },
+    {
+     "id": "i",
+     "new": "Was it the right call?",
+     "est": 1.5,
+     "gap": 1.0,
+     "nocap": true,
+     "src": [
+      "(question)"
+     ],
+     "id_take": "n3b"
+    }
+   ],
+   "visuals": [
+    {
+     "from": 0,
+     "kind": "flow",
+     "clip": "52",
+     "focus": [
+      960,
+      560
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    },
+    {
+     "from": "b",
+     "kind": "footage",
+     "src": "episodes/01/footage/icicles_macro.mp4",
+     "focus": [
+      960,
+      540
+     ],
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    },
+    {
+     "from": "hq",
+     "kind": "photo",
+     "src": "episodes/01/photos/south-col-argenberg.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "grade": "cold"
+    },
+    {
+     "from": "d",
+     "kind": "photo",
+     "src": "episodes/01/photos/south-col-from-above-8500m-angelisherpa.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": [
+      1.08,
+      1.0
+     ],
+     "grade": "cold"
+    },
+    {
+     "from": "e",
+     "kind": "black"
+    },
+    {
+     "from": "f-0.4",
+     "kind": "flow",
+     "clip": "WEATHERS_STANDS",
+     "focus": [
+      995,
+      560
+     ],
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    },
+    {
+     "from": "h-0.4",
+     "kind": "night"
+    }
+   ],
+   "cards": [
+    {
+     "kind": "hook",
+     "text": "LEFT FOR DEAD\nON EVEREST",
+     "from": 0,
+     "to": "a0.e",
+     "color": "amber",
+     "accent": "DEAD",
+     "accentColor": "red",
+     "lockTo": "THE 1 PM RULE\nON EVEREST"
+    },
+    {
+     "kind": "name",
+     "name": "Beck Weathers · Yasuko Namba",
+     "role": "Hall's clients, out all night",
+     "from": "b",
+     "to": "hq"
+    },
+    {
+     "kind": "name",
+     "name": "Stuart Hutchison",
+     "role": "Hall's client, led the search",
+     "from": "hq",
+     "to": "d"
+    },
+    {
+     "kind": "name",
+     "name": "Lhakpa Chhiri",
+     "role": "Sherpa, Everest veteran",
+     "from": "d",
+     "to": "d.w:even"
+    },
+    {
+     "kind": "tag",
+     "text": "As reported by Jon Krakauer",
+     "from": "d.w:even",
+     "to": "e"
+    },
+    {
+     "kind": "punch",
+     "text": "They let Weathers\nand Namba be.",
+     "from": "e",
+     "to": "f-0.4",
+     "pos": "center",
+     "color": "ice",
+     "size": 120
+    },
+    {
+     "kind": "memorial",
+     "name": "Yasuko Namba",
+     "role": "47 · died on the South Col, 11 May 1996",
+     "from": "h",
+     "to": "i"
+    },
+    {
+     "kind": "question",
+     "text": "Was it the right call?",
+     "sub": "COMMENT: TRIAGE TO SAVE THE REST — OR NEVER LEAVE THEM?",
+     "pointer": "▼ FULL DOCUMENTARY BELOW",
+     "from": "i",
+     "to": "end"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.1,
+     "what": "deep sub-bass hit as the context pill snaps in; wind gust + tent fabric"
+    },
+    {
+     "at": 0.3,
+     "what": "low drone and a heartbeat (63 bpm)"
+    },
+    {
+     "at": "b",
+     "what": "the heartbeat slows through the cold (porcelain skin, frost, \"very near death\") to ~36 bpm"
+    },
+    {
+     "at": "d",
+     "what": "tension rises into the decision: the drone builds, the slow heart comes forward"
+    },
+    {
+     "at": "f",
+     "what": "wind drops away; drone and the slow heart carry on, still building"
+    },
+    {
+     "at": "h.e",
+     "what": "HARD CUT after \"…on the South Col.\": 1.0 s of digital silence"
+    },
+    {
+     "at": "i",
+     "what": "dark pad swells with \"Was it the right call?\" and the end card; wind returns over the loop seam"
+    }
+   ],
+   "bed": [
+    {
+     "file": "impact_sub_01.flac",
+     "from": 0.1,
+     "gain": -7,
+     "loop": false,
+     "fade_in": 0,
+     "fade_out": 0
+    },
+    {
+     "file": "wind_gusty_01.flac",
+     "from": 0,
+     "to": "e",
+     "gain": -10,
+     "duck_db": 6,
+     "fade_in": 0,
+     "fade_out": 0.4
+    },
+    {
+     "file": "tent_flap_01.flac",
+     "from": 0,
+     "to": "b",
+     "gain": -14,
+     "duck_db": 4,
+     "fade_in": 0,
+     "fade_out": 0.5
+    },
+    {
+     "file": "drone_tension_02.flac",
+     "from": 0.3,
+     "to": "h.e",
+     "gain": -12,
+     "duck_db": 3,
+     "fade_in": 1.5,
+     "fade_out": 0.01,
+     "ramp": [
+      [
+       0.3,
+       -9
+      ],
+      [
+       "hq.e",
+       -6
+      ],
+      [
+       "d",
+       -5
+      ],
+      [
+       "e",
+       -1
+      ],
+      [
+       "f",
+       -1
+      ],
+      [
+       "h.e",
+       3
+      ]
+     ]
+    },
+    {
+     "file": "@pulse",
+     "sample": "pulse_heart_55bpm.flac",
+     "slice": [
+      0.0,
+      1.09
+     ],
+     "from": 0.5,
+     "to": "h.e",
+     "duck_db": 4,
+     "keys": [
+      [
+       0.5,
+       1.05,
+       -15
+      ],
+      [
+       "b",
+       0.95,
+       -15
+      ],
+      [
+       "hq",
+       0.75,
+       -16
+      ],
+      [
+       "hq.e",
+       0.6,
+       -16
+      ],
+      [
+       "d",
+       0.6,
+       -14
+      ],
+      [
+       "e",
+       0.62,
+       -11
+      ],
+      [
+       "f",
+       0.58,
+       -14
+      ],
+      [
+       "h.e",
+       0.52,
+       -13
+      ]
+     ]
+    },
+    {
+     "file": "wind_calm_02.flac",
+     "from": "e-0.2",
+     "to": "f",
+     "gain": -11,
+     "duck_db": 3,
+     "fade_in": 0.3,
+     "fade_out": 0.5
+    },
+    {
+     "file": "altitude_silence_02.flac",
+     "from": "f-0.3",
+     "to": "h.e",
+     "gain": -9,
+     "duck_db": 2,
+     "fade_in": 0.5,
+     "fade_out": 0.01
+    },
+    {
+     "file": "pad_dark_01.flac",
+     "from": "i",
+     "to": "end",
+     "gain": -3,
+     "duck_db": 3,
+     "fade_in": 1.0,
+     "fade_out": 0.3
+    },
+    {
+     "file": "wind_gusty_01.flac",
+     "from": "end-0.8",
+     "to": "end",
+     "gain": -8,
+     "fade_in": 0.7,
+     "fade_out": 0
+    }
+   ],
+   "held": "1.0 s of digital silence after \"Yasuko Namba died there, on the South Col.\"",
+   "pillIn": 0.1,
+   "silence": [
+    [
+     "h.e",
+     "i"
+    ]
+   ]
+  },
+  {
+   "id": "Ep01-Short-4-Lopsang",
+   "slug": "short4_lopsang",
+   "num": "④",
+   "name": "Save him or die",
+   "post_day": 5,
+   "decision": "Lopsang Jangbu with the collapsed Scott Fischer: stay and try to save him, or go down.",
+   "hook_text": "HE WOULDN'T LEAVE HIS LEADER",
+   "title": "Everest 1996: The Sherpa Who Wouldn't Leave Him",
+   "loop_note": "End card \"Lopsang Jangbu Sherpa · died 21 September 1996\" → frame 1: two silhouettes in the storm, \"May 1996. A storm hits Everest.\" Wind bridges the seam.",
+   "pinned": "▼ Full documentary ↗ [link]\nLopsang Jangbu Sherpa was Scott Fischer's sirdar. He climbed without bottled oxygen, stayed with Fischer on the night of 10 May 1996, and wrote down what happened, a month before he died on the Lhotse Face. Had you heard his name?\nNext on Decision Altitude: Episode 2, Lukla — the runway with no second try. Subscribe so you don't miss it.",
+   "fb": "Everest, 10 May 1996. Scott Fischer had collapsed high on the mountain. His lead Sherpa, Lopsang Jangbu, stayed with him: \"determined to save him or die\", in his own words. That September, an avalanche on the Lhotse Face killed him. Remember his name.\nFull story: Decision Altitude, episode 1 (link in comments).\nAI reconstructions are labelled on screen; narration is an AI voice.\n#Everest #Everest1996 #Sherpa #mountaineering",
+   "flags": [
+    "Lopsang's quotes are verbatim S40 (letter, 24/29 Aug 1996; S5 has a variant). The letter card says \"In his own words · Lopsang Jangbu Sherpa, letter, August 1996\", so it is clearly his account. \"What isn't disputed: Lopsang went down.\" keeps the episode's own hedge.",
+    "Avalanche line is the fact-checked wording (\"on the Lhotse Face, on the same route to the South Col\"; S96, S91), not the old \"same face\" error (factcheck #12). Date 21 September (S96, S91/S10; S29's 25 September rejected).",
+    "The Lhotse Face photo is from 2026 (AngeliSherpa, CC BY-SA 4.0): the tag says \"Lhotse Face · photo 2026, not 1996\".",
+    "No name card sits on an AI figure: the 18B silhouettes carry only the hook text; \"Scott Fischer\" and \"Lopsang Jangbu Sherpa\" appear over a summit-ridge photo.",
+    "Hook sub \"Without bottled oxygen\" is Lopsang's own climb (S5; S1 p8), shown before he is named; his name card follows on \"Lopsang stayed with him\".",
+    "Script v2 (creator, 2 Nov): four new lines carry the setup and the outcome; the letter is back in full. \"Four months later\" = 10 May → 21 September 1996 (S96, S91); \"on the same route\" is the fact-checked wording (the Lhotse Face is on the route to the South Col), not \"same face\".",
+    "Sound (creator, 3 Nov): storm wind + deep drone build from the letter and cut hard after \"…killed Lopsang too.\" into 1.0 s of silence (picture cuts to black with it); \"Love's Aftermath\" is no longer used in ④."
+   ],
+   "lead": 0.25,
+   "tail": 2.4,
+   "segments": [
+    {
+     "id": "a0",
+     "new": "May 1996. A storm hits Everest. High on the mountain, expedition leader Scott Fischer collapses.",
+     "id_take": "n4a",
+     "est": 6.0,
+     "src": [
+      "S1 p10, p11",
+      "S12"
+     ],
+     "gap": 0.25
+    },
+    {
+     "id": "a1",
+     "new": "His lead Sherpa, Lopsang Jangbu, stays with him.",
+     "id_take": "n4b",
+     "est": 2.8,
+     "src": [
+      "S8",
+      "S40",
+      "S1 p11"
+     ],
+     "gap": 0.4
+    },
+    {
+     "id": "c",
+     "reuse": "In his own words: \"From the South Summit I physically dragged him down until he could go no further. There I waited with Scott, determined to save him or die.",
+     "src": [
+      "S40 (verbatim)",
+      "S5 (variant)"
+     ],
+     "gap": 0.4
+    },
+    {
+     "id": "d",
+     "reuse": "Finally, he threatened me to save myself, saying that if I did not go down, he would jump to his death.\"",
+     "gap": 0.4,
+     "src": [
+      "S40 (verbatim)"
+     ]
+    },
+    {
+     "id": "n4c",
+     "new": "Lopsang went down. Scott Fischer died on the mountain.",
+     "id_take": "n4c",
+     "est": 3.3,
+     "src": [
+      "S1 p11",
+      "S10",
+      "S48"
+     ],
+     "gap": 0.4
+    },
+    {
+     "id": "n4d",
+     "new": "Four months later, an avalanche on the same route killed Lopsang too.",
+     "id_take": "n4d",
+     "est": 3.8,
+     "src": [
+      "S96",
+      "S91"
+     ],
+     "gap": 0.5
+    },
+    {
+     "id": "h",
+     "reuse": "Remember his name. He'll tell part of this story in his own words, because he wrote them down, a month before he died.",
+     "words": [
+      0,
+      3
+     ],
+     "gap": 1.0,
+     "nocap": true,
+     "src": [
+      "name spelling: S8, S5"
+     ]
+    }
+   ],
+   "visuals": [
+    {
+     "from": 0,
+     "kind": "flow",
+     "clip": "18B",
+     "focus": [
+      957,
+      560
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ]
+    },
+    {
+     "from": "a1",
+     "kind": "photo",
+     "src": "episodes/01/photos/hillary-step-area-summit-ridge-angelisherpa.jpg",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "grade": "night"
+    },
+    {
+     "from": "c",
+     "kind": "photo",
+     "src": "episodes/01/photos/everest-dusk-clouds-megaurab09.jpg",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "grade": "night"
+    },
+    {
+     "from": "n4c",
+     "kind": "night"
+    },
+    {
+     "from": "n4d-0.5",
+     "kind": "photo",
+     "src": "episodes/01/photos/lhotse-face-climbers-above-camp3-angelisherpa.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "grade": "cold"
+    },
+    {
+     "from": "n4d.e",
+     "kind": "black"
+    }
+   ],
+   "cards": [
+    {
+     "kind": "hook",
+     "text": "HE WOULDN'T\nLEAVE\nHIS LEADER",
+     "sub": "Without bottled oxygen",
+     "from": 0,
+     "to": "a1",
+     "color": "amber",
+     "accent": [
+      "WOULDN'T",
+      "LEAVE"
+     ],
+     "accentColor": "red",
+     "lockTo": "THE 1 PM RULE\nON EVEREST"
+    },
+    {
+     "kind": "name",
+     "name": "Lopsang Jangbu Sherpa",
+     "role": "Fischer's sirdar (lead Sherpa)",
+     "from": "a1",
+     "to": "c"
+    },
+    {
+     "kind": "quote",
+     "kicker": "IN HIS OWN WORDS",
+     "attr": "Lopsang Jangbu Sherpa, letter, August 1996",
+     "from": "c",
+     "to": "n4c"
+    },
+    {
+     "kind": "punch",
+     "text": "SAVE HIM\nOR DIE",
+     "from": "c.w:save",
+     "to": "d",
+     "pos": "upper",
+     "color": "amber",
+     "slam": true,
+     "size": 150,
+     "y": 470
+    },
+    {
+     "kind": "date",
+     "text": "21 SEPTEMBER 1996",
+     "from": "n4d.w:avalanche",
+     "to": "h"
+    },
+    {
+     "kind": "tag",
+     "text": "Lhotse Face · photo 2026, not 1996",
+     "from": "n4d-0.5",
+     "to": "n4d.e"
+    },
+    {
+     "kind": "name",
+     "name": "Lopsang Jangbu Sherpa",
+     "role": "Mountain Madness sirdar, 1996",
+     "from": "h",
+     "to": "h.e"
+    },
+    {
+     "kind": "question",
+     "text": "Lopsang Jangbu Sherpa",
+     "line2": "died 21 September 1996",
+     "sub": "COMMENT: HAD YOU HEARD HIS NAME?",
+     "pointer": "▼ FULL DOCUMENTARY BELOW",
+     "from": "h.e",
+     "to": "end",
+     "size": 88
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.1,
+     "what": "deep sub-bass hit as the context pill snaps in; storm wind"
+    },
+    {
+     "at": "c",
+     "what": "the letter: storm wind and a deep drone start low and build line by line"
+    },
+    {
+     "at": "c.w:save",
+     "what": "single soft low hit"
+    },
+    {
+     "at": "n4d.w:avalanche",
+     "what": "distant low rumble; wind and drone at their peak"
+    },
+    {
+     "at": "n4d.e",
+     "what": "HARD CUT after \"…killed Lopsang too.\" (picture to black): 1.0 s of digital silence"
+    },
+    {
+     "at": "h",
+     "what": "dark pad swells with \"Remember his name.\" and the end card; wind returns over the loop seam"
+    }
+   ],
+   "bed": [
+    {
+     "file": "impact_sub_01.flac",
+     "from": 0.1,
+     "gain": -7,
+     "loop": false,
+     "fade_in": 0,
+     "fade_out": 0
+    },
+    {
+     "file": "wind_storm_02.flac",
+     "from": 0,
+     "to": "n4d.e",
+     "gain": -9,
+     "duck_db": 7,
+     "fade_in": 0,
+     "fade_out": 0.01,
+     "ramp": [
+      [
+       0,
+       0
+      ],
+      [
+       "a1",
+       -3
+      ],
+      [
+       "c",
+       -7
+      ],
+      [
+       "d",
+       -4
+      ],
+      [
+       "n4c",
+       -2
+      ],
+      [
+       "n4d.e",
+       3
+      ]
+     ]
+    },
+    {
+     "file": "drone_tension_02.flac",
+     "from": "c-0.3",
+     "to": "n4d.e",
+     "gain": -11,
+     "duck_db": 3,
+     "fade_in": 1.5,
+     "fade_out": 0.01,
+     "ramp": [
+      [
+       "c",
+       -9
+      ],
+      [
+       "d",
+       -5
+      ],
+      [
+       "n4c",
+       -2
+      ],
+      [
+       "n4d.e",
+       3
+      ]
+     ]
+    },
+    {
+     "file": "pad_dark_02.flac",
+     "from": "c",
+     "to": "n4d.e",
+     "gain": -14,
+     "duck_db": 4,
+     "fade_in": 2.0,
+     "fade_out": 0.01,
+     "ramp": [
+      [
+       "c",
+       -8
+      ],
+      [
+       "n4c",
+       -3
+      ],
+      [
+       "n4d.e",
+       2
+      ]
+     ]
+    },
+    {
+     "file": "impact_soft_01.flac",
+     "from": "c.w:save",
+     "gain": -14,
+     "loop": false,
+     "fade_in": 0,
+     "fade_out": 0
+    },
+    {
+     "file": "impact_sub_03.flac",
+     "from": "n4d.w:avalanche",
+     "to": "n4d.e",
+     "gain": -18,
+     "loop": false,
+     "fade_in": 0.15,
+     "fade_out": 0.01
+    },
+    {
+     "file": "pad_dark_01.flac",
+     "from": "h",
+     "to": "end",
+     "gain": -3,
+     "duck_db": 3,
+     "fade_in": 1.0,
+     "fade_out": 0.3
+    },
+    {
+     "file": "wind_storm_02.flac",
+     "from": "end-0.9",
+     "to": "end",
+     "gain": -8,
+     "fade_in": 0.8,
+     "fade_out": 0
+    }
+   ],
+   "held": "1.0 s of digital silence after \"…killed Lopsang too.\"",
+   "pillIn": 0.1,
+   "silence": [
+    [
+     "n4d.e",
+     "h"
+    ]
+   ]
+  }
+ ],
+ "pill": "MOUNT EVEREST · MAY 1996 · 8,848 m"
+}

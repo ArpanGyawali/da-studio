@@ -1,0 +1,11 @@
+seg,kind,at_s,src,src_in_s,src_out_s,dur_s,text
+o0,REUSE,0.25,episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav,2.48,4.45,1.97,"May tenth, 1996."
+o,REUSE,2.57,episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav,5.13,7.71,2.58,Rob Hall is standing on the highest point on Earth.
+b,REUSE,5.6,episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav,17.7,19.77,2.07,It's now two-ten.
+c,REUSE,8.12,episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav,21.27,23.25,1.98,Seventy minutes past the deadline.
+a,REUSE,10.55,episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav,321.917,324.637,2.72,Hall had a rule. One o'clock. Turn around.
+n1a,NEW,13.72,,,,4.17,"Somewhere below him is Doug Hansen, a client Hall talked into coming back."
+n1b,NEW,18.34,,,,5.229,"A year earlier, Hansen had turned back just three hundred and thirty feet below the summit."
+d2,REUSE,24.019,episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav,32.825,36.18,3.355,"Hall has a choice: turn him around, or wait."
+f,REUSE,27.824,episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav,43.31,47.25,3.94,"Within the next thirty-six hours, four people on his team will be"
+g,REUSE,32.764,episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav,958.49,959.68,1.19,What would you have done?

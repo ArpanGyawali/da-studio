@@ -1,0 +1,943 @@
+{
+ "id": "Ep01-Short-4-Lopsang",
+ "slug": "short4_lopsang",
+ "fps": 30,
+ "duration": 43.058,
+ "audio": [
+  {
+   "seg": "a0",
+   "kind": "NEW",
+   "at": 0.25,
+   "dur": 8.092,
+   "text": "May 1996. A storm hits Everest. High on the mountain, expedition leader Scott Fischer collapses.",
+   "file": "n4a_s4007.wav"
+  },
+  {
+   "seg": "a1",
+   "kind": "NEW",
+   "at": 8.742,
+   "dur": 4.119,
+   "text": "His lead Sherpa, Lopsang Jangbu, stays with him.",
+   "file": "n4b_s3007.wav"
+  },
+  {
+   "seg": "c",
+   "kind": "REUSE",
+   "at": 13.261,
+   "src": "episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav",
+   "srcIn": 554.496,
+   "srcOut": 564.856,
+   "text": "In his own words: \"From the South Summit I physically dragged him down until he could go no further. There I waited with Scott, determined to save him or die."
+  },
+  {
+   "seg": "d",
+   "kind": "REUSE",
+   "at": 24.021,
+   "src": "episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav",
+   "srcIn": 565.936,
+   "srcOut": 572.026,
+   "text": "Finally, he threatened me to save myself, saying that if I did not go down, he would jump to his death.\""
+  },
+  {
+   "seg": "n4c",
+   "kind": "NEW",
+   "at": 30.511,
+   "dur": 3.353,
+   "text": "Lopsang went down. Scott Fischer died on the mountain.",
+   "file": "n4c_s6007.wav"
+  },
+  {
+   "seg": "n4d",
+   "kind": "NEW",
+   "at": 34.364,
+   "dur": 4.244,
+   "text": "Four months later, an avalanche on the same route killed Lopsang too.",
+   "file": "n4d_s3007.wav"
+  },
+  {
+   "seg": "h",
+   "kind": "REUSE",
+   "at": 39.608,
+   "src": "episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav",
+   "srcIn": 168.08,
+   "srcOut": 169.13,
+   "text": "Remember his name."
+  }
+ ],
+ "visuals": [
+  {
+   "kind": "flow",
+   "clip": "18B",
+   "focus": [
+    957,
+    560
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "start": 0.0,
+   "end": 8.742
+  },
+  {
+   "kind": "photo",
+   "src": "episodes/01/photos/hillary-step-area-summit-ridge-angelisherpa.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "grade": "night",
+   "start": 8.742,
+   "end": 13.261
+  },
+  {
+   "kind": "photo",
+   "src": "episodes/01/photos/everest-dusk-clouds-megaurab09.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "grade": "night",
+   "start": 13.261,
+   "end": 30.511
+  },
+  {
+   "kind": "night",
+   "start": 30.511,
+   "end": 33.864
+  },
+  {
+   "kind": "photo",
+   "src": "episodes/01/photos/lhotse-face-climbers-above-camp3-angelisherpa.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "grade": "cold",
+   "start": 33.864,
+   "end": 38.608
+  },
+  {
+   "kind": "black",
+   "start": 38.608,
+   "end": 43.058
+  }
+ ],
+ "cards": [
+  {
+   "kind": "hook",
+   "text": "HE WOULDN'T\nLEAVE\nHIS LEADER",
+   "sub": "Without bottled oxygen",
+   "color": "amber",
+   "accent": [
+    "WOULDN'T",
+    "LEAVE"
+   ],
+   "accentColor": "red",
+   "lockTo": "THE 1 PM RULE\nON EVEREST",
+   "start": 0.0,
+   "end": 8.742
+  },
+  {
+   "kind": "name",
+   "name": "Lopsang Jangbu Sherpa",
+   "role": "Fischer's sirdar (lead Sherpa)",
+   "start": 8.742,
+   "end": 13.261
+  },
+  {
+   "kind": "quote",
+   "kicker": "IN HIS OWN WORDS",
+   "attr": "Lopsang Jangbu Sherpa, letter, August 1996",
+   "start": 13.261,
+   "end": 30.511
+  },
+  {
+   "kind": "punch",
+   "text": "SAVE HIM\nOR DIE",
+   "pos": "upper",
+   "color": "amber",
+   "slam": true,
+   "size": 150,
+   "y": 470,
+   "start": 22.145,
+   "end": 24.021
+  },
+  {
+   "kind": "date",
+   "text": "21 SEPTEMBER 1996",
+   "start": 35.744,
+   "end": 39.608
+  },
+  {
+   "kind": "tag",
+   "text": "Lhotse Face · photo 2026, not 1996",
+   "start": 33.864,
+   "end": 38.608
+  },
+  {
+   "kind": "name",
+   "name": "Lopsang Jangbu Sherpa",
+   "role": "Mountain Madness sirdar, 1996",
+   "start": 39.608,
+   "end": 40.658
+  },
+  {
+   "kind": "question",
+   "text": "Lopsang Jangbu Sherpa",
+   "line2": "died 21 September 1996",
+   "sub": "COMMENT: HAD YOU HEARD HIS NAME?",
+   "pointer": "▼ FULL DOCUMENTARY BELOW",
+   "size": 88,
+   "start": 40.658,
+   "end": 43.058
+  }
+ ],
+ "captions": [
+  {
+   "s": 0.2,
+   "e": 2.14,
+   "words": [
+    {
+     "w": "May",
+     "s": 0.25
+    },
+    {
+     "w": "1996.",
+     "s": 0.69
+    }
+   ]
+  },
+  {
+   "s": 2.62,
+   "e": 4.32,
+   "words": [
+    {
+     "w": "A",
+     "s": 2.67
+    },
+    {
+     "w": "storm",
+     "s": 2.69
+    },
+    {
+     "w": "hits",
+     "s": 3.17
+    },
+    {
+     "w": "Everest.",
+     "s": 3.55
+    }
+   ]
+  },
+  {
+   "s": 4.76,
+   "e": 6.02,
+   "words": [
+    {
+     "w": "High",
+     "s": 4.81
+    },
+    {
+     "w": "on",
+     "s": 5.05
+    },
+    {
+     "w": "the",
+     "s": 5.19
+    },
+    {
+     "w": "mountain,",
+     "s": 5.31
+    }
+   ]
+  },
+  {
+   "s": 6.14,
+   "e": 7.14,
+   "words": [
+    {
+     "w": "expedition",
+     "s": 6.19
+    },
+    {
+     "w": "leader",
+     "s": 6.41
+    },
+    {
+     "w": "Scott",
+     "s": 6.87
+    }
+   ]
+  },
+  {
+   "s": 7.14,
+   "e": 8.34,
+   "words": [
+    {
+     "w": "Fischer",
+     "s": 7.19
+    },
+    {
+     "w": "collapses.",
+     "s": 7.55
+    }
+   ]
+  },
+  {
+   "s": 8.692,
+   "e": 10.572,
+   "words": [
+    {
+     "w": "His",
+     "s": 8.742
+    },
+    {
+     "w": "lead",
+     "s": 8.942
+    },
+    {
+     "w": "Sherpa,",
+     "s": 9.922
+    }
+   ]
+  },
+  {
+   "s": 10.652,
+   "e": 11.912,
+   "words": [
+    {
+     "w": "Lopsang",
+     "s": 10.702
+    },
+    {
+     "w": "Jangbu,",
+     "s": 11.162
+    }
+   ]
+  },
+  {
+   "s": 11.912,
+   "e": 13.032,
+   "words": [
+    {
+     "w": "stays",
+     "s": 11.962
+    },
+    {
+     "w": "with",
+     "s": 12.342
+    },
+    {
+     "w": "him.",
+     "s": 12.622
+    }
+   ]
+  },
+  {
+   "s": 13.211,
+   "e": 14.475,
+   "words": [
+    {
+     "w": "In",
+     "s": 13.261
+    },
+    {
+     "w": "his",
+     "s": 13.385
+    },
+    {
+     "w": "own",
+     "s": 13.525
+    },
+    {
+     "w": "words:",
+     "s": 13.725
+    }
+   ]
+  },
+  {
+   "s": 14.575,
+   "e": 15.615,
+   "words": [
+    {
+     "w": "\"From",
+     "s": 14.625
+    },
+    {
+     "w": "the",
+     "s": 14.785
+    },
+    {
+     "w": "South",
+     "s": 14.985
+    },
+    {
+     "w": "Summit",
+     "s": 15.205
+    }
+   ]
+  },
+  {
+   "s": 15.615,
+   "e": 17.135,
+   "words": [
+    {
+     "w": "I",
+     "s": 15.665
+    },
+    {
+     "w": "physically",
+     "s": 15.905
+    },
+    {
+     "w": "dragged",
+     "s": 16.385
+    },
+    {
+     "w": "him",
+     "s": 16.925
+    }
+   ]
+  },
+  {
+   "s": 17.135,
+   "e": 18.135,
+   "words": [
+    {
+     "w": "down",
+     "s": 17.185
+    },
+    {
+     "w": "until",
+     "s": 17.545
+    },
+    {
+     "w": "he",
+     "s": 17.865
+    },
+    {
+     "w": "could",
+     "s": 18.045
+    }
+   ]
+  },
+  {
+   "s": 18.135,
+   "e": 19.215,
+   "words": [
+    {
+     "w": "go",
+     "s": 18.185
+    },
+    {
+     "w": "no",
+     "s": 18.405
+    },
+    {
+     "w": "further.",
+     "s": 18.605
+    }
+   ]
+  },
+  {
+   "s": 19.555,
+   "e": 20.335,
+   "words": [
+    {
+     "w": "There",
+     "s": 19.605
+    },
+    {
+     "w": "I",
+     "s": 19.885
+    },
+    {
+     "w": "waited",
+     "s": 20.065
+    }
+   ]
+  },
+  {
+   "s": 20.335,
+   "e": 21.295,
+   "words": [
+    {
+     "w": "with",
+     "s": 20.385
+    },
+    {
+     "w": "Scott,",
+     "s": 20.725
+    }
+   ]
+  },
+  {
+   "s": 21.375,
+   "e": 22.375,
+   "words": [
+    {
+     "w": "determined",
+     "s": 21.425
+    },
+    {
+     "w": "to",
+     "s": 21.805
+    },
+    {
+     "w": "save",
+     "s": 22.145
+    }
+   ]
+  },
+  {
+   "s": 22.375,
+   "e": 23.755,
+   "words": [
+    {
+     "w": "him",
+     "s": 22.425
+    },
+    {
+     "w": "or",
+     "s": 22.685
+    },
+    {
+     "w": "die.",
+     "s": 23.105
+    }
+   ]
+  },
+  {
+   "s": 24.395,
+   "e": 24.655,
+   "words": [
+    {
+     "w": "Finally,",
+     "s": 24.445
+    }
+   ]
+  },
+  {
+   "s": 24.655,
+   "e": 25.235,
+   "words": [
+    {
+     "w": "he",
+     "s": 24.705
+    },
+    {
+     "w": "threatened",
+     "s": 24.785
+    },
+    {
+     "w": "me",
+     "s": 25.045
+    }
+   ]
+  },
+  {
+   "s": 25.235,
+   "e": 26.375,
+   "words": [
+    {
+     "w": "to",
+     "s": 25.285
+    },
+    {
+     "w": "save",
+     "s": 25.405
+    },
+    {
+     "w": "myself,",
+     "s": 25.685
+    }
+   ]
+  },
+  {
+   "s": 26.375,
+   "e": 27.095,
+   "words": [
+    {
+     "w": "saying",
+     "s": 26.425
+    },
+    {
+     "w": "that",
+     "s": 26.725
+    },
+    {
+     "w": "if",
+     "s": 26.885
+    },
+    {
+     "w": "I",
+     "s": 27.025
+    }
+   ]
+  },
+  {
+   "s": 27.095,
+   "e": 28.315,
+   "words": [
+    {
+     "w": "did",
+     "s": 27.145
+    },
+    {
+     "w": "not",
+     "s": 27.405
+    },
+    {
+     "w": "go",
+     "s": 27.665
+    },
+    {
+     "w": "down,",
+     "s": 27.885
+    }
+   ]
+  },
+  {
+   "s": 28.315,
+   "e": 29.115,
+   "words": [
+    {
+     "w": "he",
+     "s": 28.365
+    },
+    {
+     "w": "would",
+     "s": 28.505
+    },
+    {
+     "w": "jump",
+     "s": 28.765
+    }
+   ]
+  },
+  {
+   "s": 29.115,
+   "e": 30.295,
+   "words": [
+    {
+     "w": "to",
+     "s": 29.165
+    },
+    {
+     "w": "his",
+     "s": 29.485
+    },
+    {
+     "w": "death.\"",
+     "s": 29.685
+    }
+   ]
+  },
+  {
+   "s": 30.461,
+   "e": 32.021,
+   "words": [
+    {
+     "w": "Lopsang",
+     "s": 30.511
+    },
+    {
+     "w": "went",
+     "s": 31.131
+    },
+    {
+     "w": "down.",
+     "s": 31.331
+    }
+   ]
+  },
+  {
+   "s": 32.101,
+   "e": 33.021,
+   "words": [
+    {
+     "w": "Scott",
+     "s": 32.151
+    },
+    {
+     "w": "Fischer",
+     "s": 32.311
+    },
+    {
+     "w": "died",
+     "s": 32.651
+    }
+   ]
+  },
+  {
+   "s": 33.021,
+   "e": 33.861,
+   "words": [
+    {
+     "w": "on",
+     "s": 33.071
+    },
+    {
+     "w": "the",
+     "s": 33.291
+    },
+    {
+     "w": "mountain.",
+     "s": 33.391
+    }
+   ]
+  },
+  {
+   "s": 34.314,
+   "e": 35.534,
+   "words": [
+    {
+     "w": "Four",
+     "s": 34.364
+    },
+    {
+     "w": "months",
+     "s": 34.584
+    },
+    {
+     "w": "later,",
+     "s": 34.844
+    }
+   ]
+  },
+  {
+   "s": 35.574,
+   "e": 36.454,
+   "words": [
+    {
+     "w": "an",
+     "s": 35.624
+    },
+    {
+     "w": "avalanche",
+     "s": 35.744
+    },
+    {
+     "w": "on",
+     "s": 36.264
+    }
+   ]
+  },
+  {
+   "s": 36.454,
+   "e": 37.154,
+   "words": [
+    {
+     "w": "the",
+     "s": 36.504
+    },
+    {
+     "w": "same",
+     "s": 36.604
+    },
+    {
+     "w": "route",
+     "s": 36.884
+    }
+   ]
+  },
+  {
+   "s": 37.154,
+   "e": 38.714,
+   "words": [
+    {
+     "w": "killed",
+     "s": 37.204
+    },
+    {
+     "w": "Lopsang",
+     "s": 37.564
+    },
+    {
+     "w": "too.",
+     "s": 38.124
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "at": 0.1,
+   "what": "deep sub-bass hit as the context pill snaps in; storm wind"
+  },
+  {
+   "at": 13.261,
+   "what": "the letter: storm wind and a deep drone start low and build line by line"
+  },
+  {
+   "at": 22.145,
+   "what": "single soft low hit"
+  },
+  {
+   "at": 35.744,
+   "what": "distant low rumble; wind and drone at their peak"
+  },
+  {
+   "at": 38.608,
+   "what": "HARD CUT after \"…killed Lopsang too.\" (picture to black): 1.0 s of digital silence"
+  },
+  {
+   "at": 39.608,
+   "what": "dark pad swells with \"Remember his name.\" and the end card; wind returns over the loop seam"
+  }
+ ],
+ "bed": [
+  {
+   "file": "impact_sub_01.flac",
+   "gain": -7,
+   "loop": false,
+   "fade_in": 0,
+   "fade_out": 0,
+   "start": 0.1,
+   "end": null
+  },
+  {
+   "file": "wind_storm_02.flac",
+   "gain": -9,
+   "duck_db": 7,
+   "fade_in": 0,
+   "fade_out": 0.01,
+   "ramp": [
+    [
+     0.0,
+     0
+    ],
+    [
+     8.742,
+     -3
+    ],
+    [
+     13.261,
+     -7
+    ],
+    [
+     24.021,
+     -4
+    ],
+    [
+     30.511,
+     -2
+    ],
+    [
+     38.608,
+     3
+    ]
+   ],
+   "start": 0.0,
+   "end": 38.608
+  },
+  {
+   "file": "drone_tension_02.flac",
+   "gain": -11,
+   "duck_db": 3,
+   "fade_in": 1.5,
+   "fade_out": 0.01,
+   "ramp": [
+    [
+     13.261,
+     -9
+    ],
+    [
+     24.021,
+     -5
+    ],
+    [
+     30.511,
+     -2
+    ],
+    [
+     38.608,
+     3
+    ]
+   ],
+   "start": 12.961,
+   "end": 38.608
+  },
+  {
+   "file": "pad_dark_02.flac",
+   "gain": -14,
+   "duck_db": 4,
+   "fade_in": 2.0,
+   "fade_out": 0.01,
+   "ramp": [
+    [
+     13.261,
+     -8
+    ],
+    [
+     30.511,
+     -3
+    ],
+    [
+     38.608,
+     2
+    ]
+   ],
+   "start": 13.261,
+   "end": 38.608
+  },
+  {
+   "file": "impact_soft_01.flac",
+   "gain": -14,
+   "loop": false,
+   "fade_in": 0,
+   "fade_out": 0,
+   "start": 22.145,
+   "end": null
+  },
+  {
+   "file": "impact_sub_03.flac",
+   "gain": -18,
+   "loop": false,
+   "fade_in": 0.15,
+   "fade_out": 0.01,
+   "start": 35.744,
+   "end": 38.608
+  },
+  {
+   "file": "pad_dark_01.flac",
+   "gain": -3,
+   "duck_db": 3,
+   "fade_in": 1.0,
+   "fade_out": 0.3,
+   "start": 39.608,
+   "end": 43.058
+  },
+  {
+   "file": "wind_storm_02.flac",
+   "gain": -8,
+   "fade_in": 0.8,
+   "fade_out": 0,
+   "start": 42.158,
+   "end": 43.058
+  }
+ ],
+ "loop": true,
+ "pill": "MOUNT EVEREST · MAY 1996 · 8,848 m",
+ "title": "Everest 1996: The Sherpa Who Wouldn't Leave Him",
+ "pillIn": 0.1,
+ "silence": [
+  [
+   38.608,
+   39.608
+  ]
+ ]
+}

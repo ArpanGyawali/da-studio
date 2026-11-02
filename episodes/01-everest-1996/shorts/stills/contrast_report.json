@@ -1,0 +1,5705 @@
+{
+ "Ep01-Short-1-Rule_t00.0": [
+  {
+   "box": [
+    65,
+    189,
+    988,
+    352
+   ],
+   "ratio": 19.23,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.005
+  },
+  {
+   "box": [
+    42,
+    379,
+    335,
+    513
+   ],
+   "ratio": 10.53,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.05
+  },
+  {
+   "box": [
+    680,
+    380,
+    1040,
+    510
+   ],
+   "ratio": 16.08,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.015
+  },
+  {
+   "box": [
+    430,
+    381,
+    666,
+    512
+   ],
+   "ratio": 12.91,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.031
+  },
+  {
+   "box": [
+    347,
+    382,
+    422,
+    512
+   ],
+   "ratio": 9.59,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.06
+  },
+  {
+   "box": [
+    98,
+    514,
+    332,
+    653
+   ],
+   "ratio": 5.02,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.159
+  },
+  {
+   "box": [
+    337,
+    514,
+    979,
+    653
+   ],
+   "ratio": 6.46,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.112
+  },
+  {
+   "box": [
+    122,
+    666,
+    958,
+    762
+   ],
+   "ratio": 14.94,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.02,
+   "surround_lum": 1.0
+  }
+ ],
+ "Ep01-Short-1-Rule_t01.0": [
+  {
+   "box": [
+    66,
+    189,
+    988,
+    352
+   ],
+   "ratio": 19.33,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    69,
+    379,
+    347,
+    505
+   ],
+   "ratio": 9.9,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.056
+  },
+  {
+   "box": [
+    357,
+    380,
+    429,
+    504
+   ],
+   "ratio": 7.72,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.086
+  },
+  {
+   "box": [
+    436,
+    380,
+    658,
+    504
+   ],
+   "ratio": 11.07,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.045
+  },
+  {
+   "box": [
+    671,
+    381,
+    1011,
+    502
+   ],
+   "ratio": 16.34,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.014
+  },
+  {
+   "box": [
+    123,
+    506,
+    344,
+    637
+   ],
+   "ratio": 5.17,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.153
+  },
+  {
+   "box": [
+    349,
+    506,
+    956,
+    636
+   ],
+   "ratio": 6.31,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.116
+  },
+  {
+   "box": [
+    146,
+    649,
+    934,
+    740
+   ],
+   "ratio": 15.33,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.019,
+   "surround_lum": 1.0
+  },
+  {
+   "box": [
+    66,
+    1218,
+    936,
+    1506
+   ],
+   "ratio": 18.31,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.905,
+   "surround_lum": 0.002
+  }
+ ],
+ "Ep01-Short-1-Rule_t02.9": [
+  {
+   "box": [
+    65,
+    190,
+    984,
+    352
+   ],
+   "ratio": 19.31,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    68,
+    378,
+    346,
+    505
+   ],
+   "ratio": 8.49,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.074
+  },
+  {
+   "box": [
+    436,
+    378,
+    661,
+    504
+   ],
+   "ratio": 8.47,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.074
+  },
+  {
+   "box": [
+    355,
+    379,
+    429,
+    504
+   ],
+   "ratio": 7.7,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.086
+  },
+  {
+   "box": [
+    668,
+    380,
+    1011,
+    504
+   ],
+   "ratio": 14.09,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.025
+  },
+  {
+   "box": [
+    123,
+    505,
+    344,
+    637
+   ],
+   "ratio": 5.25,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.15
+  },
+  {
+   "box": [
+    349,
+    506,
+    956,
+    636
+   ],
+   "ratio": 6.0,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.125
+  },
+  {
+   "box": [
+    146,
+    649,
+    934,
+    740
+   ],
+   "ratio": 15.33,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.019,
+   "surround_lum": 1.0
+  },
+  {
+   "box": [
+    66,
+    1218,
+    826,
+    1291
+   ],
+   "ratio": 17.17,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.006
+  },
+  {
+   "box": [
+    158,
+    1377,
+    844,
+    1506
+   ],
+   "ratio": 20.14,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.002
+  }
+ ],
+ "Ep01-Short-1-Rule_t03.0": [
+  {
+   "box": [
+    64,
+    189,
+    942,
+    352
+   ],
+   "ratio": 19.31,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    68,
+    378,
+    346,
+    505
+   ],
+   "ratio": 8.47,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.074
+  },
+  {
+   "box": [
+    436,
+    378,
+    661,
+    504
+   ],
+   "ratio": 8.32,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.076
+  },
+  {
+   "box": [
+    355,
+    379,
+    429,
+    504
+   ],
+   "ratio": 7.61,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.088
+  },
+  {
+   "box": [
+    668,
+    380,
+    1011,
+    504
+   ],
+   "ratio": 14.2,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.024
+  },
+  {
+   "box": [
+    123,
+    505,
+    344,
+    637
+   ],
+   "ratio": 5.19,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.152
+  },
+  {
+   "box": [
+    349,
+    506,
+    957,
+    636
+   ],
+   "ratio": 5.92,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.127
+  },
+  {
+   "box": [
+    146,
+    649,
+    934,
+    740
+   ],
+   "ratio": 15.33,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.019,
+   "surround_lum": 1.0
+  },
+  {
+   "box": [
+    66,
+    1218,
+    826,
+    1291
+   ],
+   "ratio": 17.17,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.006
+  },
+  {
+   "box": [
+    158,
+    1377,
+    844,
+    1506
+   ],
+   "ratio": 13.73,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.687,
+   "surround_lum": 0.004
+  }
+ ],
+ "Ep01-Short-1-Rule_t06.1": [
+  {
+   "box": [
+    67,
+    190,
+    858,
+    273
+   ],
+   "ratio": 19.66,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    278,
+    407,
+    352
+   ],
+   "ratio": 17.97,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    801,
+    278,
+    1014,
+    352
+   ],
+   "ratio": 9.39,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    93,
+    366,
+    987,
+    596
+   ],
+   "ratio": 5.19,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.234,
+   "surround_lum": 0.005
+  },
+  {
+   "box": [
+    240,
+    600,
+    840,
+    678
+   ],
+   "ratio": 17.72,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    82,
+    1218,
+    826,
+    1291
+   ],
+   "ratio": 18.15,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.003
+  }
+ ],
+ "Ep01-Short-1-Rule_t07.0": [
+  {
+   "box": [
+    411,
+    188,
+    858,
+    275
+   ],
+   "ratio": 19.57,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    68,
+    190,
+    424,
+    266
+   ],
+   "ratio": 19.81,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    278,
+    407,
+    352
+   ],
+   "ratio": 17.98,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    801,
+    278,
+    1014,
+    352
+   ],
+   "ratio": 9.39,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    93,
+    366,
+    987,
+    596
+   ],
+   "ratio": 5.26,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.234,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    256,
+    600,
+    840,
+    678
+   ],
+   "ratio": 17.83,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    81,
+    1218,
+    825,
+    1291
+   ],
+   "ratio": 18.15,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.003
+  }
+ ],
+ "Ep01-Short-1-Rule_t09.6": [
+  {
+   "box": [
+    90,
+    207,
+    424,
+    247
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    801,
+    278,
+    1014,
+    352
+   ],
+   "ratio": 9.55,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    826,
+    295,
+    919,
+    336
+   ],
+   "ratio": 9.55,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    920,
+    295,
+    989,
+    335
+   ],
+   "ratio": 9.55,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    1218,
+    826,
+    1291
+   ],
+   "ratio": 17.93,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    271,
+    1377,
+    731,
+    1506
+   ],
+   "ratio": 9.65,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.002
+  }
+ ],
+ "Ep01-Short-1-Rule_t14.9": [
+  {
+   "box": [
+    90,
+    190,
+    424,
+    265
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    801,
+    278,
+    1014,
+    352
+   ],
+   "ratio": 9.47,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    826,
+    295,
+    919,
+    336
+   ],
+   "ratio": 9.55,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    920,
+    295,
+    989,
+    335
+   ],
+   "ratio": 9.55,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    1146,
+    92,
+    1291
+   ],
+   "ratio": 9.51,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    1146,
+    936,
+    1506
+   ],
+   "ratio": 20.76,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.001
+  },
+  {
+   "box": [
+    100,
+    1166,
+    321,
+    1273
+   ],
+   "ratio": 19.91,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    254,
+    1166,
+    465,
+    1219
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  }
+ ],
+ "Ep01-Short-1-Rule_t15.2": [
+  {
+   "box": [
+    90,
+    190,
+    424,
+    267
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    801,
+    278,
+    1014,
+    352
+   ],
+   "ratio": 9.47,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    826,
+    295,
+    919,
+    336
+   ],
+   "ratio": 9.55,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    920,
+    295,
+    989,
+    335
+   ],
+   "ratio": 9.55,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    1146,
+    90,
+    1291
+   ],
+   "ratio": 9.51,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    171,
+    1146,
+    936,
+    1506
+   ],
+   "ratio": 20.63,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.001
+  },
+  {
+   "box": [
+    100,
+    1164,
+    321,
+    1273
+   ],
+   "ratio": 19.91,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    254,
+    1166,
+    465,
+    1219
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  }
+ ],
+ "Ep01-Short-1-Rule_t17.6": [
+  {
+   "box": [
+    90,
+    207,
+    424,
+    247
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    801,
+    278,
+    1014,
+    352
+   ],
+   "ratio": 9.61,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.002
+  },
+  {
+   "box": [
+    826,
+    295,
+    919,
+    336
+   ],
+   "ratio": 9.55,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    920,
+    295,
+    989,
+    335
+   ],
+   "ratio": 9.55,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    366,
+    1014,
+    778
+   ],
+   "ratio": 13.9,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.79,
+   "surround_lum": 0.01
+  },
+  {
+   "box": [
+    687,
+    393,
+    856,
+    431
+   ],
+   "ratio": 19.93,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    929,
+    486,
+    989,
+    548
+   ],
+   "ratio": 9.13,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.431,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    104,
+    611,
+    223,
+    651
+   ],
+   "ratio": 9.13,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.431,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    1284,
+    936,
+    1506
+   ],
+   "ratio": 9.86,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.001
+  }
+ ],
+ "Ep01-Short-1-Rule_t17.8": [
+  {
+   "box": [
+    90,
+    207,
+    424,
+    247
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    801,
+    278,
+    1014,
+    352
+   ],
+   "ratio": 9.58,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    826,
+    295,
+    919,
+    336
+   ],
+   "ratio": 9.55,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    920,
+    295,
+    989,
+    335
+   ],
+   "ratio": 9.55,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    366,
+    1014,
+    778
+   ],
+   "ratio": 14.42,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.822,
+   "surround_lum": 0.01
+  },
+  {
+   "box": [
+    687,
+    393,
+    856,
+    431
+   ],
+   "ratio": 19.93,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    929,
+    486,
+    989,
+    548
+   ],
+   "ratio": 9.56,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    104,
+    611,
+    223,
+    651
+   ],
+   "ratio": 9.56,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    1284,
+    936,
+    1506
+   ],
+   "ratio": 9.84,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.001
+  }
+ ],
+ "Ep01-Short-1-Rule_t20.8": [
+  {
+   "box": [
+    90,
+    207,
+    424,
+    264
+   ],
+   "ratio": 19.81,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.81,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.81,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    801,
+    278,
+    1014,
+    352
+   ],
+   "ratio": 9.51,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    366,
+    532,
+    678
+   ],
+   "ratio": 9.16,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.441,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    117,
+    1377,
+    881,
+    1506
+   ],
+   "ratio": 20.23,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.973,
+   "surround_lum": 0.001
+  }
+ ],
+ "Ep01-Short-1-Rule_t24.9": [
+  {
+   "box": [
+    90,
+    200,
+    424,
+    247
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    801,
+    278,
+    1014,
+    352
+   ],
+   "ratio": 9.51,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    102,
+    293,
+    400,
+    334
+   ],
+   "ratio": 18.18,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    826,
+    295,
+    919,
+    336
+   ],
+   "ratio": 9.55,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    265,
+    380,
+    412,
+    478
+   ],
+   "ratio": 19.36,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    428,
+    380,
+    819,
+    478
+   ],
+   "ratio": 19.21,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.005
+  },
+  {
+   "box": [
+    90,
+    1377,
+    912,
+    1506
+   ],
+   "ratio": 18.59,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.006
+  }
+ ],
+ "Ep01-Short-1-Rule_t27.6": [
+  {
+   "box": [
+    90,
+    207,
+    424,
+    247
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    0,
+    414,
+    1080,
+    1403
+   ],
+   "ratio": 19.49,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    105,
+    1425,
+    897,
+    1522
+   ],
+   "ratio": 20.89,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.0
+  }
+ ],
+ "Ep01-Short-1-Rule_t29.6": [
+  {
+   "box": [
+    90,
+    207,
+    424,
+    247
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    0,
+    401,
+    1080,
+    1417
+   ],
+   "ratio": 19.49,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    105,
+    1421,
+    897,
+    1518
+   ],
+   "ratio": 20.89,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.0
+  }
+ ],
+ "Ep01-Short-2-Bottles_t00.0": [
+  {
+   "box": [
+    66,
+    189,
+    989,
+    352
+   ],
+   "ratio": 19.21,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.005
+  },
+  {
+   "box": [
+    34,
+    375,
+    1052,
+    561
+   ],
+   "ratio": 13.58,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.027
+  },
+  {
+   "box": [
+    217,
+    570,
+    863,
+    667
+   ],
+   "ratio": 19.12,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.005
+  }
+ ],
+ "Ep01-Short-2-Bottles_t01.0": [
+  {
+   "box": [
+    66,
+    189,
+    989,
+    352
+   ],
+   "ratio": 19.21,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.005
+  },
+  {
+   "box": [
+    61,
+    374,
+    1023,
+    551
+   ],
+   "ratio": 13.36,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.029
+  },
+  {
+   "box": [
+    235,
+    559,
+    845,
+    650
+   ],
+   "ratio": 19.16,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.005
+  },
+  {
+   "box": [
+    240,
+    1377,
+    762,
+    1506
+   ],
+   "ratio": 20.34,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.002
+  }
+ ],
+ "Ep01-Short-2-Bottles_t03.0": [
+  {
+   "box": [
+    66,
+    189,
+    943,
+    352
+   ],
+   "ratio": 18.59,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.006
+  },
+  {
+   "box": [
+    61,
+    373,
+    1025,
+    551
+   ],
+   "ratio": 11.6,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.041
+  },
+  {
+   "box": [
+    235,
+    559,
+    845,
+    650
+   ],
+   "ratio": 18.31,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.007
+  },
+  {
+   "box": [
+    164,
+    1377,
+    838,
+    1506
+   ],
+   "ratio": 9.75,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.002
+  }
+ ],
+ "Ep01-Short-2-Bottles_t08.7": [
+  {
+   "box": [
+    67,
+    190,
+    856,
+    269
+   ],
+   "ratio": 19.78,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    278,
+    407,
+    352
+   ],
+   "ratio": 17.97,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    66,
+    366,
+    1014,
+    688
+   ],
+   "ratio": 11.09,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.561,
+   "surround_lum": 0.005
+  }
+ ],
+ "Ep01-Short-2-Bottles_t09.9": [
+  {
+   "box": [
+    67,
+    190,
+    856,
+    269
+   ],
+   "ratio": 19.78,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    278,
+    407,
+    352
+   ],
+   "ratio": 17.98,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    66,
+    366,
+    1014,
+    688
+   ],
+   "ratio": 11.17,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.561,
+   "surround_lum": 0.005
+  },
+  {
+   "box": [
+    130,
+    1377,
+    872,
+    1506
+   ],
+   "ratio": 19.35,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.004
+  }
+ ],
+ "Ep01-Short-2-Bottles_t12.3": [
+  {
+   "box": [
+    90,
+    190,
+    424,
+    264
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    1146,
+    98,
+    1291
+   ],
+   "ratio": 9.51,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    514,
+    1146,
+    754,
+    1291
+   ],
+   "ratio": 19.69,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    101,
+    1166,
+    211,
+    1219
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    215,
+    1166,
+    325,
+    1219
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    292,
+    1166,
+    590,
+    1267
+   ],
+   "ratio": 15.96,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.792,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    99,
+    1226,
+    291,
+    1274
+   ],
+   "ratio": 15.96,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.792,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    129,
+    1377,
+    873,
+    1506
+   ],
+   "ratio": 14.03,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.658,
+   "surround_lum": 0.0
+  }
+ ],
+ "Ep01-Short-2-Bottles_t17.8": [
+  {
+   "box": [
+    90,
+    190,
+    445,
+    264
+   ],
+   "ratio": 19.81,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    190,
+    645,
+    264
+   ],
+   "ratio": 19.81,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    198,
+    854,
+    264
+   ],
+   "ratio": 19.81,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    102,
+    278,
+    407,
+    352
+   ],
+   "ratio": 18.17,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    366,
+    1014,
+    688
+   ],
+   "ratio": 9.4,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    66,
+    1146,
+    936,
+    1506
+   ],
+   "ratio": 19.45,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.004
+  }
+ ],
+ "Ep01-Short-2-Bottles_t18.1": [
+  {
+   "box": [
+    90,
+    190,
+    430,
+    264
+   ],
+   "ratio": 19.81,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    190,
+    645,
+    264
+   ],
+   "ratio": 19.81,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    199,
+    855,
+    264
+   ],
+   "ratio": 19.81,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    102,
+    278,
+    407,
+    352
+   ],
+   "ratio": 18.17,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    366,
+    1014,
+    688
+   ],
+   "ratio": 9.4,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    66,
+    1146,
+    936,
+    1506
+   ],
+   "ratio": 19.48,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.004
+  }
+ ],
+ "Ep01-Short-2-Bottles_t20.2": [
+  {
+   "box": [
+    90,
+    190,
+    445,
+    264
+   ],
+   "ratio": 19.81,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    190,
+    645,
+    264
+   ],
+   "ratio": 19.81,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    198,
+    855,
+    264
+   ],
+   "ratio": 19.81,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.81,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    102,
+    278,
+    407,
+    352
+   ],
+   "ratio": 18.17,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    366,
+    1014,
+    688
+   ],
+   "ratio": 9.4,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    66,
+    1146,
+    456,
+    1291
+   ],
+   "ratio": 14.64,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.798,
+   "surround_lum": 0.008
+  },
+  {
+   "box": [
+    84,
+    1377,
+    918,
+    1506
+   ],
+   "ratio": 20.04,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.002
+  }
+ ],
+ "Ep01-Short-2-Bottles_t22.7": [
+  {
+   "box": [
+    90,
+    207,
+    424,
+    247
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    70,
+    799,
+    448,
+    952
+   ],
+   "ratio": 20.78,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.001
+  },
+  {
+   "box": [
+    935,
+    799,
+    972,
+    858
+   ],
+   "ratio": 20.78,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.001
+  },
+  {
+   "box": [
+    973,
+    806,
+    1074,
+    922
+   ],
+   "ratio": 20.78,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.001
+  },
+  {
+   "box": [
+    474,
+    825,
+    931,
+    922
+   ],
+   "ratio": 20.78,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.001
+  }
+ ],
+ "Ep01-Short-2-Bottles_t27.7": [
+  {
+   "box": [
+    66,
+    190,
+    856,
+    267
+   ],
+   "ratio": 19.78,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    366,
+    1014,
+    688
+   ],
+   "ratio": 11.17,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.561,
+   "surround_lum": 0.005
+  },
+  {
+   "box": [
+    70,
+    1377,
+    932,
+    1506
+   ],
+   "ratio": 20.52,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.001
+  }
+ ],
+ "Ep01-Short-2-Bottles_t32.6": [
+  {
+   "box": [
+    65,
+    175,
+    856,
+    288
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    0,
+    183,
+    1080,
+    1667
+   ],
+   "ratio": 18.67,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.006
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  }
+ ],
+ "Ep01-Short-2-Bottles_t33.8": [
+  {
+   "box": [
+    0,
+    130,
+    1080,
+    1741
+   ],
+   "ratio": 19.58,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  }
+ ],
+ "Ep01-Short-2-Bottles_t35.8": [
+  {
+   "box": [
+    0,
+    144,
+    1080,
+    1719
+   ],
+   "ratio": 19.58,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    789,
+    185,
+    831,
+    246
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    204,
+    545,
+    246
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  }
+ ],
+ "Ep01-Short-3-LeftForDead_t00.0": [
+  {
+   "box": [
+    66,
+    189,
+    990,
+    352
+   ],
+   "ratio": 19.08,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.005
+  },
+  {
+   "box": [
+    375,
+    378,
+    657,
+    508
+   ],
+   "ratio": 9.79,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.057
+  },
+  {
+   "box": [
+    663,
+    378,
+    1045,
+    507
+   ],
+   "ratio": 11.92,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.038
+  },
+  {
+   "box": [
+    35,
+    379,
+    367,
+    635
+   ],
+   "ratio": 10.73,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.048
+  },
+  {
+   "box": [
+    348,
+    507,
+    960,
+    640
+   ],
+   "ratio": 16.38,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.014
+  }
+ ],
+ "Ep01-Short-3-LeftForDead_t01.0": [
+  {
+   "box": [
+    66,
+    189,
+    990,
+    352
+   ],
+   "ratio": 19.08,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.005
+  },
+  {
+   "box": [
+    383,
+    377,
+    650,
+    496
+   ],
+   "ratio": 9.96,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.055
+  },
+  {
+   "box": [
+    62,
+    378,
+    378,
+    496
+   ],
+   "ratio": 10.33,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.052
+  },
+  {
+   "box": [
+    656,
+    378,
+    1018,
+    498
+   ],
+   "ratio": 12.06,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.037
+  },
+  {
+   "box": [
+    357,
+    500,
+    937,
+    624
+   ],
+   "ratio": 16.85,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.012
+  },
+  {
+   "box": [
+    147,
+    504,
+    354,
+    624
+   ],
+   "ratio": 15.93,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.016
+  },
+  {
+   "box": [
+    201,
+    1377,
+    801,
+    1506
+   ],
+   "ratio": 20.18,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.002
+  }
+ ],
+ "Ep01-Short-3-LeftForDead_t02.1": [
+  {
+   "box": [
+    66,
+    189,
+    989,
+    352
+   ],
+   "ratio": 19.08,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.005
+  },
+  {
+   "box": [
+    64,
+    377,
+    373,
+    497
+   ],
+   "ratio": 18.49,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.007
+  },
+  {
+   "box": [
+    384,
+    377,
+    647,
+    497
+   ],
+   "ratio": 18.39,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.007
+  },
+  {
+   "box": [
+    657,
+    378,
+    1018,
+    497
+   ],
+   "ratio": 17.49,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.01
+  },
+  {
+   "box": [
+    145,
+    500,
+    351,
+    623
+   ],
+   "ratio": 11.25,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.043
+  },
+  {
+   "box": [
+    359,
+    500,
+    940,
+    623
+   ],
+   "ratio": 11.72,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.04
+  },
+  {
+   "box": [
+    122,
+    1377,
+    880,
+    1506
+   ],
+   "ratio": 9.61,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.002
+  }
+ ],
+ "Ep01-Short-3-LeftForDead_t03.0": [
+  {
+   "box": [
+    66,
+    189,
+    944,
+    352
+   ],
+   "ratio": 19.22,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.005
+  },
+  {
+   "box": [
+    659,
+    378,
+    1020,
+    498
+   ],
+   "ratio": 14.9,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.02
+  },
+  {
+   "box": [
+    65,
+    379,
+    376,
+    497
+   ],
+   "ratio": 13.9,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.026
+  },
+  {
+   "box": [
+    386,
+    379,
+    648,
+    496
+   ],
+   "ratio": 14.9,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.02
+  },
+  {
+   "box": [
+    144,
+    502,
+    351,
+    623
+   ],
+   "ratio": 10.73,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.048
+  },
+  {
+   "box": [
+    359,
+    502,
+    936,
+    625
+   ],
+   "ratio": 12.65,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.033
+  },
+  {
+   "box": [
+    214,
+    1377,
+    788,
+    1506
+   ],
+   "ratio": 9.89,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.484,
+   "surround_lum": 0.004
+  }
+ ],
+ "Ep01-Short-3-LeftForDead_t07.1": [
+  {
+   "box": [
+    77,
+    190,
+    856,
+    270
+   ],
+   "ratio": 19.79,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    1087,
+    936,
+    1506
+   ],
+   "ratio": 19.89,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  }
+ ],
+ "Ep01-Short-3-LeftForDead_t09.8": [
+  {
+   "box": [
+    90,
+    207,
+    424,
+    247
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    1146,
+    604,
+    1291
+   ],
+   "ratio": 19.31,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    161,
+    1377,
+    841,
+    1506
+   ],
+   "ratio": 19.72,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  }
+ ],
+ "Ep01-Short-3-LeftForDead_t12.0": [
+  {
+   "box": [
+    90,
+    207,
+    424,
+    247
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    1146,
+    604,
+    1291
+   ],
+   "ratio": 19.31,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    138,
+    1377,
+    864,
+    1506
+   ],
+   "ratio": 19.8,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  }
+ ],
+ "Ep01-Short-3-LeftForDead_t15.8": [
+  {
+   "box": [
+    90,
+    207,
+    424,
+    247
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    1146,
+    553,
+    1291
+   ],
+   "ratio": 19.66,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    169,
+    1377,
+    833,
+    1506
+   ],
+   "ratio": 19.8,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  }
+ ],
+ "Ep01-Short-3-LeftForDead_t20.7": [
+  {
+   "box": [
+    90,
+    207,
+    424,
+    247
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    1218,
+    643,
+    1291
+   ],
+   "ratio": 17.92,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    98,
+    1377,
+    904,
+    1506
+   ],
+   "ratio": 19.83,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  }
+ ],
+ "Ep01-Short-3-LeftForDead_t21.5": [
+  {
+   "box": [
+    90,
+    207,
+    424,
+    247
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    1218,
+    643,
+    1291
+   ],
+   "ratio": 17.92,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    112,
+    1377,
+    890,
+    1506
+   ],
+   "ratio": 19.8,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  }
+ ],
+ "Ep01-Short-3-LeftForDead_t27.2": [
+  {
+   "box": [
+    90,
+    207,
+    424,
+    247
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    69,
+    755,
+    355,
+    874
+   ],
+   "ratio": 20.78,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.001
+  },
+  {
+   "box": [
+    376,
+    755,
+    520,
+    852
+   ],
+   "ratio": 20.78,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.001
+  },
+  {
+   "box": [
+    538,
+    755,
+    1076,
+    852
+   ],
+   "ratio": 20.78,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.001
+  },
+  {
+   "box": [
+    162,
+    868,
+    371,
+    964
+   ],
+   "ratio": 20.78,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.001
+  },
+  {
+   "box": [
+    398,
+    868,
+    787,
+    964
+   ],
+   "ratio": 20.78,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.001
+  },
+  {
+   "box": [
+    813,
+    868,
+    981,
+    965
+   ],
+   "ratio": 20.78,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.001
+  }
+ ],
+ "Ep01-Short-3-LeftForDead_t35.8": [
+  {
+   "box": [
+    90,
+    207,
+    424,
+    247
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    450,
+    704,
+    552,
+    721
+   ],
+   "ratio": 14.25,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.7,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    150,
+    755,
+    855,
+    850
+   ],
+   "ratio": 20.22,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.002
+  },
+  {
+   "box": [
+    176,
+    878,
+    276,
+    925
+   ],
+   "ratio": 16.39,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.809,
+   "surround_lum": 0.002
+  },
+  {
+   "box": [
+    424,
+    879,
+    557,
+    925
+   ],
+   "ratio": 16.32,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.809,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    560,
+    879,
+    652,
+    933
+   ],
+   "ratio": 16.32,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.809,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    805,
+    879,
+    917,
+    925
+   ],
+   "ratio": 16.32,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.809,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    85,
+    880,
+    149,
+    924
+   ],
+   "ratio": 16.41,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.809,
+   "surround_lum": 0.002
+  },
+  {
+   "box": [
+    342,
+    880,
+    422,
+    925
+   ],
+   "ratio": 16.32,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.809,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    655,
+    880,
+    700,
+    924
+   ],
+   "ratio": 16.32,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.809,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    704,
+    880,
+    804,
+    934
+   ],
+   "ratio": 16.32,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.809,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    279,
+    887,
+    341,
+    925
+   ],
+   "ratio": 16.32,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.809,
+   "surround_lum": 0.003
+  }
+ ],
+ "Ep01-Short-3-LeftForDead_t38.0": [
+  {
+   "box": [
+    90,
+    207,
+    424,
+    247
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    280,
+    637,
+    734,
+    849
+   ],
+   "ratio": 20.28,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.002
+  },
+  {
+   "box": [
+    190,
+    873,
+    376,
+    941
+   ],
+   "ratio": 9.61,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.002
+  },
+  {
+   "box": [
+    589,
+    876,
+    690,
+    930
+   ],
+   "ratio": 9.61,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.002
+  },
+  {
+   "box": [
+    378,
+    879,
+    444,
+    930
+   ],
+   "ratio": 9.61,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.002
+  },
+  {
+   "box": [
+    695,
+    879,
+    813,
+    930
+   ],
+   "ratio": 9.61,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.002
+  },
+  {
+   "box": [
+    447,
+    886,
+    587,
+    930
+   ],
+   "ratio": 9.61,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.002
+  },
+  {
+   "box": [
+    643,
+    939,
+    828,
+    994
+   ],
+   "ratio": 9.61,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.002
+  },
+  {
+   "box": [
+    484,
+    940,
+    641,
+    994
+   ],
+   "ratio": 9.61,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.002
+  },
+  {
+   "box": [
+    242,
+    950,
+    310,
+    994
+   ],
+   "ratio": 9.63,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.002
+  },
+  {
+   "box": [
+    313,
+    950,
+    481,
+    994
+   ],
+   "ratio": 9.61,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.002
+  },
+  {
+   "box": [
+    105,
+    1425,
+    897,
+    1522
+   ],
+   "ratio": 20.9,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.0
+  }
+ ],
+ "Ep01-Short-3-LeftForDead_t40.0": [
+  {
+   "box": [
+    90,
+    207,
+    424,
+    247
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    280,
+    636,
+    734,
+    849
+   ],
+   "ratio": 20.28,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.002
+  },
+  {
+   "box": [
+    190,
+    873,
+    376,
+    941
+   ],
+   "ratio": 9.61,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.002
+  },
+  {
+   "box": [
+    589,
+    876,
+    690,
+    930
+   ],
+   "ratio": 9.61,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.002
+  },
+  {
+   "box": [
+    378,
+    879,
+    444,
+    930
+   ],
+   "ratio": 9.61,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.002
+  },
+  {
+   "box": [
+    695,
+    879,
+    813,
+    930
+   ],
+   "ratio": 9.61,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.002
+  },
+  {
+   "box": [
+    447,
+    886,
+    587,
+    930
+   ],
+   "ratio": 9.61,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.002
+  },
+  {
+   "box": [
+    643,
+    939,
+    828,
+    994
+   ],
+   "ratio": 9.61,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.002
+  },
+  {
+   "box": [
+    484,
+    940,
+    641,
+    994
+   ],
+   "ratio": 9.61,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.002
+  },
+  {
+   "box": [
+    242,
+    950,
+    310,
+    994
+   ],
+   "ratio": 9.63,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.002
+  },
+  {
+   "box": [
+    313,
+    950,
+    481,
+    994
+   ],
+   "ratio": 9.61,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.002
+  },
+  {
+   "box": [
+    105,
+    1421,
+    897,
+    1518
+   ],
+   "ratio": 20.9,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.0
+  }
+ ],
+ "Ep01-Short-4-Lopsang_t00.0": [
+  {
+   "box": [
+    66,
+    190,
+    988,
+    352
+   ],
+   "ratio": 19.72,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    180,
+    377,
+    725,
+    469
+   ],
+   "ratio": 18.28,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.007
+  },
+  {
+   "box": [
+    34,
+    378,
+    172,
+    470
+   ],
+   "ratio": 18.37,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.007
+  },
+  {
+   "box": [
+    732,
+    378,
+    928,
+    467
+   ],
+   "ratio": 18.94,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.005
+  },
+  {
+   "box": [
+    908,
+    378,
+    1048,
+    467
+   ],
+   "ratio": 19.64,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    259,
+    474,
+    431,
+    568
+   ],
+   "ratio": 17.28,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.011
+  },
+  {
+   "box": [
+    439,
+    474,
+    823,
+    567
+   ],
+   "ratio": 18.1,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.008
+  },
+  {
+   "box": [
+    185,
+    584,
+    895,
+    682
+   ],
+   "ratio": 19.73,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  }
+ ],
+ "Ep01-Short-4-Lopsang_t01.0": [
+  {
+   "box": [
+    66,
+    190,
+    988,
+    352
+   ],
+   "ratio": 19.72,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    199,
+    376,
+    715,
+    467
+   ],
+   "ratio": 18.09,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.008
+  },
+  {
+   "box": [
+    59,
+    377,
+    195,
+    470
+   ],
+   "ratio": 14.96,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.02
+  },
+  {
+   "box": [
+    722,
+    377,
+    1020,
+    468
+   ],
+   "ratio": 18.7,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.006
+  },
+  {
+   "box": [
+    271,
+    468,
+    439,
+    560
+   ],
+   "ratio": 15.17,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.019
+  },
+  {
+   "box": [
+    443,
+    468,
+    808,
+    558
+   ],
+   "ratio": 17.95,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.009
+  },
+  {
+   "box": [
+    205,
+    572,
+    875,
+    664
+   ],
+   "ratio": 19.07,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.005
+  },
+  {
+   "box": [
+    251,
+    1377,
+    751,
+    1506
+   ],
+   "ratio": 9.97,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.001
+  }
+ ],
+ "Ep01-Short-4-Lopsang_t03.0": [
+  {
+   "box": [
+    66,
+    190,
+    942,
+    277
+   ],
+   "ratio": 19.14,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.005
+  },
+  {
+   "box": [
+    66,
+    278,
+    407,
+    352
+   ],
+   "ratio": 17.97,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    59,
+    375,
+    196,
+    470
+   ],
+   "ratio": 13.06,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.03
+  },
+  {
+   "box": [
+    198,
+    376,
+    808,
+    563
+   ],
+   "ratio": 14.56,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.022
+  },
+  {
+   "box": [
+    720,
+    377,
+    1022,
+    465
+   ],
+   "ratio": 18.56,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.007
+  },
+  {
+   "box": [
+    205,
+    572,
+    875,
+    664
+   ],
+   "ratio": 18.01,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.008
+  },
+  {
+   "box": [
+    66,
+    1284,
+    936,
+    1506
+   ],
+   "ratio": 20.63,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.001
+  }
+ ],
+ "Ep01-Short-4-Lopsang_t04.4": [
+  {
+   "box": [
+    66,
+    190,
+    856,
+    272
+   ],
+   "ratio": 19.69,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    278,
+    407,
+    352
+   ],
+   "ratio": 17.74,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.004
+  },
+  {
+   "box": [
+    59,
+    375,
+    195,
+    469
+   ],
+   "ratio": 13.81,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.026
+  },
+  {
+   "box": [
+    198,
+    375,
+    1021,
+    563
+   ],
+   "ratio": 11.93,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.038
+  },
+  {
+   "box": [
+    205,
+    572,
+    875,
+    664
+   ],
+   "ratio": 18.01,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.008
+  }
+ ],
+ "Ep01-Short-4-Lopsang_t11.0": [
+  {
+   "box": [
+    641,
+    190,
+    788,
+    254
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    191,
+    645,
+    247
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    90,
+    207,
+    424,
+    264
+   ],
+   "ratio": 19.81,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    1146,
+    759,
+    1291
+   ],
+   "ratio": 19.78,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    104,
+    1377,
+    896,
+    1506
+   ],
+   "ratio": 9.96,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.001
+  }
+ ],
+ "Ep01-Short-4-Lopsang_t14.9": [
+  {
+   "box": [
+    90,
+    207,
+    424,
+    247
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    142,
+    382,
+    195,
+    422
+   ],
+   "ratio": 18.25,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    202,
+    382,
+    284,
+    423
+   ],
+   "ratio": 18.25,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    290,
+    382,
+    405,
+    423
+   ],
+   "ratio": 18.25,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    412,
+    382,
+    584,
+    423
+   ],
+   "ratio": 18.25,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    1218,
+    936,
+    1506
+   ],
+   "ratio": 20.63,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.001
+  }
+ ],
+ "Ep01-Short-4-Lopsang_t21.9": [
+  {
+   "box": [
+    90,
+    207,
+    424,
+    247
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    142,
+    382,
+    195,
+    422
+   ],
+   "ratio": 18.25,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    202,
+    382,
+    284,
+    423
+   ],
+   "ratio": 18.25,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    290,
+    382,
+    405,
+    423
+   ],
+   "ratio": 18.25,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    412,
+    382,
+    584,
+    423
+   ],
+   "ratio": 18.25,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    1218,
+    936,
+    1506
+   ],
+   "ratio": 20.63,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.001
+  }
+ ],
+ "Ep01-Short-4-Lopsang_t23.1": [
+  {
+   "box": [
+    90,
+    207,
+    424,
+    247
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    142,
+    382,
+    195,
+    422
+   ],
+   "ratio": 18.25,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    202,
+    382,
+    284,
+    423
+   ],
+   "ratio": 18.25,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    290,
+    382,
+    405,
+    423
+   ],
+   "ratio": 18.25,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    412,
+    382,
+    584,
+    423
+   ],
+   "ratio": 18.25,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    143,
+    464,
+    937,
+    794
+   ],
+   "ratio": 9.52,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    1218,
+    922,
+    1291
+   ],
+   "ratio": 18.16,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.003
+  }
+ ],
+ "Ep01-Short-4-Lopsang_t27.4": [
+  {
+   "box": [
+    90,
+    207,
+    424,
+    247
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.89,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    142,
+    382,
+    195,
+    422
+   ],
+   "ratio": 18.25,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    202,
+    382,
+    284,
+    423
+   ],
+   "ratio": 18.25,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    290,
+    382,
+    405,
+    423
+   ],
+   "ratio": 18.25,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    412,
+    382,
+    584,
+    423
+   ],
+   "ratio": 18.25,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    1218,
+    922,
+    1291
+   ],
+   "ratio": 18.16,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    117,
+    1377,
+    885,
+    1506
+   ],
+   "ratio": 20.76,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.001
+  }
+ ],
+ "Ep01-Short-4-Lopsang_t36.8": [
+  {
+   "box": [
+    90,
+    207,
+    424,
+    247
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    144,
+    380,
+    263,
+    473
+   ],
+   "ratio": 20.51,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.001
+  },
+  {
+   "box": [
+    280,
+    380,
+    941,
+    474
+   ],
+   "ratio": 20.51,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.001
+  },
+  {
+   "box": [
+    409,
+    489,
+    674,
+    585
+   ],
+   "ratio": 20.54,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.001
+  },
+  {
+   "box": [
+    66,
+    1218,
+    755,
+    1291
+   ],
+   "ratio": 18.06,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    126,
+    1377,
+    876,
+    1506
+   ],
+   "ratio": 20.51,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.001
+  }
+ ],
+ "Ep01-Short-4-Lopsang_t37.7": [
+  {
+   "box": [
+    90,
+    207,
+    424,
+    247
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    144,
+    380,
+    263,
+    473
+   ],
+   "ratio": 20.51,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.001
+  },
+  {
+   "box": [
+    280,
+    380,
+    941,
+    474
+   ],
+   "ratio": 20.51,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.001
+  },
+  {
+   "box": [
+    409,
+    489,
+    674,
+    585
+   ],
+   "ratio": 20.54,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.001
+  },
+  {
+   "box": [
+    66,
+    1218,
+    755,
+    1291
+   ],
+   "ratio": 18.06,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.913,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    71,
+    1377,
+    931,
+    1506
+   ],
+   "ratio": 18.71,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 0.914,
+   "surround_lum": 0.001
+  }
+ ],
+ "Ep01-Short-4-Lopsang_t40.0": [
+  {
+   "box": [
+    90,
+    207,
+    424,
+    247
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    66,
+    1146,
+    783,
+    1291
+   ],
+   "ratio": 19.91,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  }
+ ],
+ "Ep01-Short-4-Lopsang_t41.1": [
+  {
+   "box": [
+    90,
+    207,
+    424,
+    247
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    447,
+    207,
+    545,
+    246
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    544,
+    207,
+    645,
+    247
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    667,
+    207,
+    788,
+    254
+   ],
+   "ratio": 19.91,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.003
+  },
+  {
+   "box": [
+    317,
+    648,
+    686,
+    743
+   ],
+   "ratio": 20.75,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.001
+  },
+  {
+   "box": [
+    514,
+    740,
+    824,
+    835
+   ],
+   "ratio": 20.75,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.001
+  },
+  {
+   "box": [
+    177,
+    741,
+    503,
+    836
+   ],
+   "ratio": 20.75,
+   "need": 3.0,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.001
+  },
+  {
+   "box": [
+    237,
+    846,
+    341,
+    893
+   ],
+   "ratio": 17.11,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.831,
+   "surround_lum": 0.001
+  },
+  {
+   "box": [
+    342,
+    847,
+    398,
+    892
+   ],
+   "ratio": 17.11,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.831,
+   "surround_lum": 0.001
+  },
+  {
+   "box": [
+    399,
+    847,
+    765,
+    901
+   ],
+   "ratio": 17.11,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.831,
+   "surround_lum": 0.001
+  },
+  {
+   "box": [
+    562,
+    939,
+    654,
+    996
+   ],
+   "ratio": 9.79,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.001
+  },
+  {
+   "box": [
+    658,
+    941,
+    852,
+    996
+   ],
+   "ratio": 9.79,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.001
+  },
+  {
+   "box": [
+    151,
+    942,
+    268,
+    996
+   ],
+   "ratio": 9.79,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.001
+  },
+  {
+   "box": [
+    390,
+    942,
+    557,
+    996
+   ],
+   "ratio": 9.79,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.001
+  },
+  {
+   "box": [
+    271,
+    952,
+    384,
+    1007
+   ],
+   "ratio": 9.79,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.454,
+   "surround_lum": 0.001
+  },
+  {
+   "box": [
+    105,
+    1424,
+    897,
+    1521
+   ],
+   "ratio": 14.38,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 0.694,
+   "surround_lum": 0.002
+  },
+  {
+   "box": [
+    317,
+    1448,
+    689,
+    1494
+   ],
+   "ratio": 20.99,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.0
+  },
+  {
+   "box": [
+    691,
+    1448,
+    863,
+    1494
+   ],
+   "ratio": 20.99,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.0
+  },
+  {
+   "box": [
+    194,
+    1449,
+    314,
+    1494
+   ],
+   "ratio": 20.99,
+   "need": 4.5,
+   "pass": true,
+   "glyph_lum": 1.0,
+   "surround_lum": 0.0
+  }
+ ],
+ "Ep01-Short-4-Lopsang_t42.9": []
+}

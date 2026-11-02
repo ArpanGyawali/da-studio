@@ -1,0 +1,58 @@
+{
+ "slug": "short2_bottles",
+ "seconds": 38.667,
+ "lufs_i": -14.08,
+ "true_peak_dbtp": -1.73,
+ "voice_ref_db": -24.61,
+ "bed_minus_voice_lu": -9.5,
+ "joins": [
+  {
+   "seg": "a0",
+   "kind": "NEW",
+   "at": 0.25,
+   "end": 5.28
+  },
+  {
+   "seg": "a",
+   "kind": "NEW",
+   "at": 5.68,
+   "end": 7.755
+  },
+  {
+   "seg": "b",
+   "kind": "REUSE",
+   "at": 8.155,
+   "end": 12.365
+  },
+  {
+   "seg": "c",
+   "kind": "REUSE",
+   "at": 12.765,
+   "end": 14.965
+  },
+  {
+   "seg": "d",
+   "kind": "REUSE",
+   "at": 15.365,
+   "end": 22.861
+  },
+  {
+   "seg": "e",
+   "kind": "REUSE",
+   "at": 23.461,
+   "end": 24.361
+  },
+  {
+   "seg": "f1",
+   "kind": "REUSE",
+   "at": 24.761,
+   "end": 32.915
+  },
+  {
+   "seg": "f2",
+   "kind": "REUSE",
+   "at": 33.415,
+   "end": 34.361
+  }
+ ]
+}

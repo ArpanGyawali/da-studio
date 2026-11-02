@@ -1,0 +1,949 @@
+{
+ "id": "Ep01-Short-2-Bottles",
+ "slug": "short2_bottles",
+ "fps": 30,
+ "duration": 38.661,
+ "audio": [
+  {
+   "seg": "a0",
+   "kind": "NEW",
+   "at": 0.25,
+   "dur": 5.03,
+   "text": "May 1996. Near the top of Everest, two men are running out of oxygen.",
+   "file": "n2c_s7007.wav"
+  },
+  {
+   "seg": "a",
+   "kind": "NEW",
+   "at": 5.68,
+   "dur": 2.075,
+   "text": "Two full bottles were waiting for them.",
+   "file": "n2_s1007.wav"
+  },
+  {
+   "seg": "b",
+   "kind": "REUSE",
+   "at": 8.155,
+   "src": "episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav",
+   "srcIn": 457.416,
+   "srcOut": 461.626,
+   "text": "At around four-fifteen, Hall came on the radio from above the Hillary Step."
+  },
+  {
+   "seg": "c",
+   "kind": "REUSE",
+   "at": 12.765,
+   "src": "episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav",
+   "srcIn": 462.286,
+   "srcOut": 464.486,
+   "text": "He and Hansen needed oxygen."
+  },
+  {
+   "seg": "d",
+   "kind": "REUSE",
+   "at": 15.365,
+   "src": "episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav",
+   "srcIn": 468.79,
+   "srcOut": 476.286,
+   "text": "But according to Krakauer, Hall's guide Andy Harris, himself starved of oxygen, broke in to say the bottles there were empty."
+  },
+  {
+   "seg": "e",
+   "kind": "REUSE",
+   "at": 23.461,
+   "src": "episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav",
+   "srcIn": 477.266,
+   "srcOut": 478.166,
+   "text": "They weren't."
+  },
+  {
+   "seg": "f1",
+   "kind": "REUSE",
+   "at": 24.761,
+   "src": "episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav",
+   "srcIn": 480.666,
+   "srcOut": 488.82,
+   "text": "From his camp on a nearby peak, Hall's fellow guide Guy Cotter radioed again and again: leave Hansen, save yourself."
+  },
+  {
+   "seg": "f2",
+   "kind": "REUSE",
+   "at": 33.415,
+   "src": "episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav",
+   "srcIn": 489.15,
+   "srcOut": 490.096,
+   "text": "Hall stayed."
+  }
+ ],
+ "visuals": [
+  {
+   "kind": "flow",
+   "clip": "OXYGEN_BOTTLES",
+   "focus": [
+    560,
+    620
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "start": 0.0,
+   "end": 8.155
+  },
+  {
+   "kind": "flow",
+   "clip": "49A",
+   "focus": [
+    1150,
+    520
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "start": 8.155,
+   "end": 12.765
+  },
+  {
+   "kind": "photo",
+   "src": "episodes/01/photos/hillary-step-debasish.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "grade": "night",
+   "start": 12.765,
+   "end": 15.365
+  },
+  {
+   "kind": "flow",
+   "clip": "38",
+   "focus": [
+    930,
+    520
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "start": 15.365,
+   "end": 23.461
+  },
+  {
+   "kind": "black",
+   "start": 23.461,
+   "end": 24.761
+  },
+  {
+   "kind": "photo",
+   "src": "episodes/01/photos/pumori-clouds-argenberg.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "grade": "cold",
+   "start": 24.761,
+   "end": 33.415
+  },
+  {
+   "kind": "photo",
+   "src": "episodes/01/photos/hillary-step-area-summit-ridge-angelisherpa.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.06,
+    1.0
+   ],
+   "grade": "night",
+   "start": 33.415,
+   "end": 38.661
+  }
+ ],
+ "cards": [
+  {
+   "kind": "hook",
+   "text": "2 FULL\nOXYGEN TANKS\nON EVEREST",
+   "sub": "Reported as \"empty\"",
+   "color": "amber",
+   "accent": "2 FULL",
+   "accentColor": "red",
+   "lockTo": "THE 1 PM RULE\nON EVEREST",
+   "start": 0.0,
+   "end": 7.755
+  },
+  {
+   "kind": "radio",
+   "label": "ROB HALL · BY RADIO",
+   "sub": "about 4:15 PM (also reported 4:31)",
+   "start": 8.155,
+   "end": 12.765
+  },
+  {
+   "kind": "name",
+   "name": "Rob Hall · Doug Hansen",
+   "role": "expedition leader and client",
+   "start": 12.765,
+   "end": 15.365
+  },
+  {
+   "kind": "name",
+   "name": "Andy Harris",
+   "role": "guide, Hall's team",
+   "start": 17.595,
+   "end": 22.255
+  },
+  {
+   "kind": "hud",
+   "head": "SOUTH SUMMIT CACHE",
+   "a": "2 FULL OXYGEN BOTTLES",
+   "b": "REPORTED: \"EMPTY\"",
+   "note": "according to Krakauer",
+   "flipAt": 6.89,
+   "start": 15.365,
+   "end": 23.461
+  },
+  {
+   "kind": "punch",
+   "text": "They weren't.",
+   "pos": "center",
+   "color": "ice",
+   "size": 170,
+   "start": 23.461,
+   "end": 24.761
+  },
+  {
+   "kind": "radio",
+   "label": "GUY COTTER · RADIO, PUMORI",
+   "sub": "5:36 and 5:57 PM",
+   "start": 24.761,
+   "end": 33.415
+  },
+  {
+   "kind": "punch",
+   "text": "Hall stayed.",
+   "pos": "center",
+   "color": "ice",
+   "size": 170,
+   "start": 33.415,
+   "end": 35.361
+  },
+  {
+   "kind": "question",
+   "text": "Why would anyone say they were empty?",
+   "sub": "COMMENT: WOULD YOU HAVE TRUSTED THE RADIO?",
+   "pointer": "▼ FULL DOCUMENTARY BELOW",
+   "start": 35.361,
+   "end": 38.661
+  }
+ ],
+ "captions": [
+  {
+   "s": 0.2,
+   "e": 2.02,
+   "words": [
+    {
+     "w": "May",
+     "s": 0.25
+    },
+    {
+     "w": "1996.",
+     "s": 0.63
+    }
+   ]
+  },
+  {
+   "s": 2.36,
+   "e": 2.8,
+   "words": [
+    {
+     "w": "Near",
+     "s": 2.41
+    },
+    {
+     "w": "the",
+     "s": 2.49
+    },
+    {
+     "w": "top",
+     "s": 2.65
+    }
+   ]
+  },
+  {
+   "s": 2.8,
+   "e": 3.54,
+   "words": [
+    {
+     "w": "of",
+     "s": 2.85
+    },
+    {
+     "w": "Everest,",
+     "s": 3.05
+    }
+   ]
+  },
+  {
+   "s": 3.54,
+   "e": 4.24,
+   "words": [
+    {
+     "w": "two",
+     "s": 3.59
+    },
+    {
+     "w": "men",
+     "s": 3.63
+    },
+    {
+     "w": "are",
+     "s": 3.85
+    },
+    {
+     "w": "running",
+     "s": 4.01
+    }
+   ]
+  },
+  {
+   "s": 4.24,
+   "e": 5.22,
+   "words": [
+    {
+     "w": "out",
+     "s": 4.29
+    },
+    {
+     "w": "of",
+     "s": 4.57
+    },
+    {
+     "w": "oxygen.",
+     "s": 4.69
+    }
+   ]
+  },
+  {
+   "s": 5.63,
+   "e": 6.91,
+   "words": [
+    {
+     "w": "Two",
+     "s": 5.68
+    },
+    {
+     "w": "full",
+     "s": 6.0
+    },
+    {
+     "w": "bottles",
+     "s": 6.38
+    },
+    {
+     "w": "were",
+     "s": 6.74
+    }
+   ]
+  },
+  {
+   "s": 6.91,
+   "e": 7.97,
+   "words": [
+    {
+     "w": "waiting",
+     "s": 6.96
+    },
+    {
+     "w": "for",
+     "s": 7.22
+    },
+    {
+     "w": "them.",
+     "s": 7.56
+    }
+   ]
+  },
+  {
+   "s": 8.105,
+   "e": 9.869,
+   "words": [
+    {
+     "w": "At",
+     "s": 8.155
+    },
+    {
+     "w": "around",
+     "s": 8.239
+    },
+    {
+     "w": "4:15,",
+     "s": 8.499
+    }
+   ]
+  },
+  {
+   "s": 9.869,
+   "e": 10.489,
+   "words": [
+    {
+     "w": "Hall",
+     "s": 9.919
+    },
+    {
+     "w": "came",
+     "s": 9.919
+    },
+    {
+     "w": "on",
+     "s": 10.259
+    },
+    {
+     "w": "the",
+     "s": 10.439
+    }
+   ]
+  },
+  {
+   "s": 10.489,
+   "e": 11.369,
+   "words": [
+    {
+     "w": "radio",
+     "s": 10.539
+    },
+    {
+     "w": "from",
+     "s": 10.779
+    },
+    {
+     "w": "above",
+     "s": 11.079
+    }
+   ]
+  },
+  {
+   "s": 11.369,
+   "e": 12.549,
+   "words": [
+    {
+     "w": "the",
+     "s": 11.419
+    },
+    {
+     "w": "Hillary",
+     "s": 11.599
+    },
+    {
+     "w": "Step.",
+     "s": 11.899
+    }
+   ]
+  },
+  {
+   "s": 12.829,
+   "e": 13.469,
+   "words": [
+    {
+     "w": "He",
+     "s": 12.879
+    },
+    {
+     "w": "and",
+     "s": 12.959
+    },
+    {
+     "w": "Hansen",
+     "s": 13.139
+    }
+   ]
+  },
+  {
+   "s": 13.469,
+   "e": 15.029,
+   "words": [
+    {
+     "w": "needed",
+     "s": 13.519
+    },
+    {
+     "w": "oxygen.",
+     "s": 14.179
+    }
+   ]
+  },
+  {
+   "s": 15.425,
+   "e": 17.045,
+   "words": [
+    {
+     "w": "But",
+     "s": 15.475
+    },
+    {
+     "w": "according",
+     "s": 15.855
+    },
+    {
+     "w": "to",
+     "s": 16.115
+    },
+    {
+     "w": "Krakauer,",
+     "s": 16.395
+    }
+   ]
+  },
+  {
+   "s": 17.045,
+   "e": 18.465,
+   "words": [
+    {
+     "w": "Hall's",
+     "s": 17.095
+    },
+    {
+     "w": "guide",
+     "s": 17.415
+    },
+    {
+     "w": "Andy",
+     "s": 17.595
+    },
+    {
+     "w": "Harris,",
+     "s": 18.035
+    }
+   ]
+  },
+  {
+   "s": 18.465,
+   "e": 20.245,
+   "words": [
+    {
+     "w": "himself",
+     "s": 18.515
+    },
+    {
+     "w": "starved",
+     "s": 18.895
+    },
+    {
+     "w": "of",
+     "s": 19.335
+    },
+    {
+     "w": "oxygen,",
+     "s": 19.535
+    }
+   ]
+  },
+  {
+   "s": 20.385,
+   "e": 21.025,
+   "words": [
+    {
+     "w": "broke",
+     "s": 20.435
+    },
+    {
+     "w": "in",
+     "s": 20.675
+    },
+    {
+     "w": "to",
+     "s": 20.955
+    }
+   ]
+  },
+  {
+   "s": 21.025,
+   "e": 21.685,
+   "words": [
+    {
+     "w": "say",
+     "s": 21.075
+    },
+    {
+     "w": "the",
+     "s": 21.255
+    },
+    {
+     "w": "bottles",
+     "s": 21.435
+    }
+   ]
+  },
+  {
+   "s": 21.685,
+   "e": 22.985,
+   "words": [
+    {
+     "w": "there",
+     "s": 21.735
+    },
+    {
+     "w": "were",
+     "s": 22.035
+    },
+    {
+     "w": "empty.",
+     "s": 22.255
+    }
+   ]
+  },
+  {
+   "s": 24.711,
+   "e": 25.465,
+   "words": [
+    {
+     "w": "From",
+     "s": 24.761
+    },
+    {
+     "w": "his",
+     "s": 24.875
+    },
+    {
+     "w": "camp",
+     "s": 25.075
+    },
+    {
+     "w": "on",
+     "s": 25.335
+    }
+   ]
+  },
+  {
+   "s": 25.465,
+   "e": 26.605,
+   "words": [
+    {
+     "w": "a",
+     "s": 25.515
+    },
+    {
+     "w": "nearby",
+     "s": 25.675
+    },
+    {
+     "w": "peak,",
+     "s": 25.955
+    }
+   ]
+  },
+  {
+   "s": 26.805,
+   "e": 27.685,
+   "words": [
+    {
+     "w": "Hall's",
+     "s": 26.855
+    },
+    {
+     "w": "fellow",
+     "s": 27.095
+    },
+    {
+     "w": "guide",
+     "s": 27.355
+    }
+   ]
+  },
+  {
+   "s": 27.685,
+   "e": 29.245,
+   "words": [
+    {
+     "w": "Guy",
+     "s": 27.735
+    },
+    {
+     "w": "Cotter",
+     "s": 28.155
+    },
+    {
+     "w": "radioed",
+     "s": 28.755
+    }
+   ]
+  },
+  {
+   "s": 29.245,
+   "e": 30.665,
+   "words": [
+    {
+     "w": "again",
+     "s": 29.295
+    },
+    {
+     "w": "and",
+     "s": 29.615
+    },
+    {
+     "w": "again:",
+     "s": 29.975
+    }
+   ]
+  },
+  {
+   "s": 30.705,
+   "e": 32.005,
+   "words": [
+    {
+     "w": "leave",
+     "s": 30.755
+    },
+    {
+     "w": "Hansen,",
+     "s": 31.095
+    }
+   ]
+  },
+  {
+   "s": 32.005,
+   "e": 33.025,
+   "words": [
+    {
+     "w": "save",
+     "s": 32.055
+    },
+    {
+     "w": "yourself.",
+     "s": 32.175
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "at": 0.1,
+   "what": "deep sub-bass hit as the context pill snaps in; radio squelch burst"
+  },
+  {
+   "at": 8.155,
+   "what": "radio squelch; static + laboured mask breathing enter (the episode's oxygen-regulator breath, 0.32 breaths/s)"
+  },
+  {
+   "at": 22.255,
+   "what": "crackle burst + soft low hit as the HUD flips red"
+  },
+  {
+   "at": 23.461,
+   "what": "static dips under \"They weren't.\"; the breathing carries on"
+  },
+  {
+   "at": 24.761,
+   "what": "radio squelch; static, breathing (faster, more strained) and a low drone build under Cotter's calls"
+  },
+  {
+   "at": 34.361,
+   "what": "HARD CUT after \"Hall stayed.\": 1.0 s of digital silence"
+  },
+  {
+   "at": 35.361,
+   "what": "dark pad swells with the end card; static rises again over the loop seam"
+  }
+ ],
+ "bed": [
+  {
+   "file": "impact_sub_01.flac",
+   "gain": -7,
+   "loop": false,
+   "fade_in": 0,
+   "fade_out": 0,
+   "start": 0.1,
+   "end": null
+  },
+  {
+   "file": "radio_squelch_open_01.flac",
+   "gain": -11,
+   "loop": false,
+   "fade_in": 0,
+   "fade_out": 0,
+   "start": 0.0,
+   "end": null
+  },
+  {
+   "file": "radio_static_bed_01.flac",
+   "gain": -11,
+   "duck_db": 7,
+   "fade_in": 0,
+   "fade_out": 0.3,
+   "start": 0.0,
+   "end": 8.155
+  },
+  {
+   "file": "wind_storm_01.flac",
+   "gain": -14,
+   "duck_db": 6,
+   "fade_in": 0,
+   "fade_out": 0.01,
+   "start": 0.0,
+   "end": 34.361
+  },
+  {
+   "file": "radio_squelch_open_02.flac",
+   "gain": -10,
+   "loop": false,
+   "fade_in": 0,
+   "fade_out": 0,
+   "start": 8.005,
+   "end": null
+  },
+  {
+   "file": "radio_static_bed_02.flac",
+   "gain": -13,
+   "duck_db": 6,
+   "fade_in": 0.1,
+   "fade_out": 0.01,
+   "ramp": [
+    [
+     8.155,
+     -5
+    ],
+    [
+     15.365,
+     -3
+    ],
+    [
+     23.361,
+     -1
+    ],
+    [
+     23.461,
+     -9
+    ],
+    [
+     24.761,
+     -4
+    ],
+    [
+     34.361,
+     3
+    ]
+   ],
+   "start": 8.155,
+   "end": 34.361
+  },
+  {
+   "file": "@pulse",
+   "sample": "oxygen_regulator_breath_loop_01.flac",
+   "slice": [
+    0.0,
+    2.85
+   ],
+   "duck_db": 6,
+   "keys": [
+    [
+     8.155,
+     0.32,
+     -21,
+     1.0
+    ],
+    [
+     15.365,
+     0.36,
+     -18,
+     1.02
+    ],
+    [
+     24.761,
+     0.44,
+     -15,
+     1.06
+    ],
+    [
+     34.361,
+     0.62,
+     -11,
+     1.14
+    ]
+   ],
+   "start": 8.455,
+   "end": 34.361
+  },
+  {
+   "file": "radio_crackle_bursts_01.flac",
+   "gain": -10,
+   "duck_db": 0,
+   "fade_in": 0,
+   "fade_out": 0.2,
+   "start": 22.255,
+   "end": 23.261
+  },
+  {
+   "file": "impact_soft_01.flac",
+   "gain": -14,
+   "loop": false,
+   "fade_in": 0,
+   "fade_out": 0,
+   "start": 22.255,
+   "end": null
+  },
+  {
+   "file": "radio_squelch_open_03.flac",
+   "gain": -10,
+   "loop": false,
+   "fade_in": 0,
+   "fade_out": 0,
+   "start": 24.611,
+   "end": null
+  },
+  {
+   "file": "drone_tension_01.flac",
+   "gain": -11,
+   "duck_db": 3,
+   "fade_in": 1.0,
+   "fade_out": 0.01,
+   "ramp": [
+    [
+     24.761,
+     -8
+    ],
+    [
+     34.361,
+     2
+    ]
+   ],
+   "start": 24.761,
+   "end": 34.361
+  },
+  {
+   "file": "pad_dark_01.flac",
+   "gain": -3,
+   "duck_db": 3,
+   "fade_in": 1.0,
+   "fade_out": 0.3,
+   "start": 35.361,
+   "end": 38.661
+  },
+  {
+   "file": "radio_static_bed_02.flac",
+   "gain": -7,
+   "fade_in": 0.6,
+   "fade_out": 0,
+   "start": 37.961,
+   "end": 38.661
+  }
+ ],
+ "loop": true,
+ "pill": "MOUNT EVEREST · MAY 1996 · 8,848 m",
+ "title": "Everest 1996: Two Full Oxygen Tanks, Reported Empty",
+ "pillIn": 0.1,
+ "silence": [
+  [
+   34.361,
+   35.361
+  ]
+ ]
+}

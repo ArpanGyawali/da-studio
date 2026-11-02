@@ -1,0 +1,9 @@
+seg,kind,at_s,src,src_in_s,src_out_s,dur_s,text
+a0,NEW,0.25,,,,5.03,"May 1996. Near the top of Everest, two men are running out of oxygen."
+a,NEW,5.68,,,,2.075,Two full bottles were waiting for them.
+b,REUSE,8.155,episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav,457.416,461.626,4.21,"At around four-fifteen, Hall came on the radio from above the Hillary Step."
+c,REUSE,12.765,episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav,462.286,464.486,2.2,He and Hansen needed oxygen.
+d,REUSE,15.365,episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav,468.79,476.286,7.496,"But according to Krakauer, Hall's guide Andy Harris, himself starved of oxygen, broke in to say the bottles there were empty."
+e,REUSE,23.461,episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav,477.266,478.166,0.9,They weren't.
+f1,REUSE,24.761,episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav,480.666,488.82,8.154,"From his camp on a nearby peak, Hall's fellow guide Guy Cotter radioed again and again: leave Hansen, save yourself."
+f2,REUSE,33.415,episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav,489.15,490.096,0.946,Hall stayed.

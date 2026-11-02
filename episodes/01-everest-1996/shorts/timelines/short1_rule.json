@@ -1,0 +1,842 @@
+{
+ "id": "Ep01-Short-1-Rule",
+ "slug": "short1_rule",
+ "fps": 30,
+ "duration": 36.254,
+ "audio": [
+  {
+   "seg": "o0",
+   "kind": "REUSE",
+   "at": 0.25,
+   "src": "episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav",
+   "srcIn": 2.48,
+   "srcOut": 4.45,
+   "text": "May tenth, 1996.",
+   "fadeIn": 0.04
+  },
+  {
+   "seg": "o",
+   "kind": "REUSE",
+   "at": 2.57,
+   "src": "episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav",
+   "srcIn": 5.13,
+   "srcOut": 7.71,
+   "text": "Rob Hall is standing on the highest point on Earth."
+  },
+  {
+   "seg": "b",
+   "kind": "REUSE",
+   "at": 5.6,
+   "src": "episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav",
+   "srcIn": 17.7,
+   "srcOut": 19.77,
+   "text": "It's now two-ten."
+  },
+  {
+   "seg": "c",
+   "kind": "REUSE",
+   "at": 8.12,
+   "src": "episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav",
+   "srcIn": 21.27,
+   "srcOut": 23.25,
+   "text": "Seventy minutes past the deadline."
+  },
+  {
+   "seg": "a",
+   "kind": "REUSE",
+   "at": 10.55,
+   "src": "episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav",
+   "srcIn": 321.917,
+   "srcOut": 324.637,
+   "text": "Hall had a rule. One o'clock. Turn around."
+  },
+  {
+   "seg": "n1a",
+   "kind": "NEW",
+   "at": 13.72,
+   "dur": 4.17,
+   "text": "Somewhere below him is Doug Hansen, a client Hall talked into coming back.",
+   "file": "n1a_s3007.wav"
+  },
+  {
+   "seg": "n1b",
+   "kind": "NEW",
+   "at": 18.34,
+   "dur": 5.229,
+   "text": "A year earlier, Hansen had turned back just three hundred and thirty feet below the summit.",
+   "file": "n1b_s7007.wav"
+  },
+  {
+   "seg": "d2",
+   "kind": "REUSE",
+   "at": 24.019,
+   "src": "episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav",
+   "srcIn": 32.825,
+   "srcOut": 36.18,
+   "text": "Hall has a choice: turn him around, or wait."
+  },
+  {
+   "seg": "f",
+   "kind": "REUSE",
+   "at": 27.824,
+   "src": "episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav",
+   "srcIn": 43.31,
+   "srcOut": 47.25,
+   "text": "Within the next thirty-six hours, four people on his team will be"
+  },
+  {
+   "seg": "g",
+   "kind": "REUSE",
+   "at": 32.764,
+   "src": "episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav",
+   "srcIn": 958.49,
+   "srcOut": 959.68,
+   "text": "What would you have done?"
+  }
+ ],
+ "visuals": [
+  {
+   "kind": "flow",
+   "clip": "4",
+   "focus": [
+    1050,
+    650
+   ],
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "start": 0.0,
+   "end": 5.6
+  },
+  {
+   "kind": "flow",
+   "clip": "1",
+   "focus": [
+    1000,
+    560
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "start": 5.6,
+   "end": 10.55
+  },
+  {
+   "kind": "photo",
+   "src": "episodes/01/photos/everest-summit-pyramid-kala-patthar-goutam1962.jpg",
+   "focus": [
+    0.52,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "grade": "dusk",
+   "start": 10.55,
+   "end": 13.72
+  },
+  {
+   "kind": "photo",
+   "src": "episodes/01/photos/hillary-step-debasish.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "grade": "night",
+   "start": 13.72,
+   "end": 18.34
+  },
+  {
+   "kind": "photo",
+   "src": "episodes/01/photos/hillary-step-area-summit-ridge-angelisherpa.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "grade": "night",
+   "start": 18.34,
+   "end": 24.019
+  },
+  {
+   "kind": "photo",
+   "src": "episodes/01/photos/everest-summit-pyramid-kala-patthar-goutam1962.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "zoom": [
+    1.04,
+    1.1
+   ],
+   "grade": "night",
+   "start": 24.019,
+   "end": 27.824
+  },
+  {
+   "kind": "flow",
+   "clip": "43",
+   "focus": [
+    700,
+    620
+   ],
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "rate": 0.45,
+   "start": 27.824,
+   "end": 30.474
+  },
+  {
+   "kind": "photo",
+   "src": "episodes/01/photos/everest-dusk-clouds-megaurab09.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "grade": "night",
+   "start": 30.474,
+   "end": 36.254
+  }
+ ],
+ "cards": [
+  {
+   "kind": "hook",
+   "text": "THE 1 PM RULE\nON EVEREST",
+   "color": "amber",
+   "accent": "1 PM",
+   "accentColor": "red",
+   "sub": "It's 2:10. He's still at the top.",
+   "lockTo": "THE 1 PM RULE\nON EVEREST",
+   "start": 0.0,
+   "end": 8.12
+  },
+  {
+   "kind": "clock",
+   "text": "2:10 PM",
+   "start": 5.6,
+   "end": 32.764
+  },
+  {
+   "kind": "tag",
+   "text": "Turnaround: 1 PM (some recalled 2 PM)",
+   "start": 0.8,
+   "end": 13.72
+  },
+  {
+   "kind": "punch",
+   "text": "+70 MIN",
+   "sub": "past the turnaround",
+   "pos": "upper",
+   "color": "red",
+   "slam": true,
+   "size": 200,
+   "start": 8.12,
+   "end": 10.55
+  },
+  {
+   "kind": "name",
+   "name": "Doug Hansen",
+   "role": "Hall's client, Seattle postal worker",
+   "start": 13.72,
+   "end": 18.34
+  },
+  {
+   "kind": "date",
+   "text": "330 FT",
+   "sub": "below the summit (1995)",
+   "size": 200,
+   "start": 18.34,
+   "end": 24.019
+  },
+  {
+   "kind": "split",
+   "a": "TURN BACK",
+   "b": "WAIT",
+   "aAt": 1.595,
+   "bAt": 2.835,
+   "start": 24.019,
+   "end": 27.824
+  },
+  {
+   "kind": "date",
+   "text": "36 HOURS",
+   "start": 27.824,
+   "end": 31.764
+  },
+  {
+   "kind": "question",
+   "text": "What would you have done?",
+   "sub": "COMMENT: TURN HIM AROUND — OR WAIT?",
+   "pointer": "▼ FULL DOCUMENTARY BELOW",
+   "start": 32.764,
+   "end": 36.254
+  }
+ ],
+ "captions": [
+  {
+   "s": 0.38,
+   "e": 2.26,
+   "words": [
+    {
+     "w": "May",
+     "s": 0.43
+    },
+    {
+     "w": "10,",
+     "s": 0.49
+    },
+    {
+     "w": "1996.",
+     "s": 1.13
+    }
+   ]
+  },
+  {
+   "s": 2.65,
+   "e": 3.57,
+   "words": [
+    {
+     "w": "Rob",
+     "s": 2.7
+    },
+    {
+     "w": "Hall",
+     "s": 2.8
+    },
+    {
+     "w": "is",
+     "s": 3.0
+    },
+    {
+     "w": "standing",
+     "s": 3.24
+    }
+   ]
+  },
+  {
+   "s": 3.57,
+   "e": 4.27,
+   "words": [
+    {
+     "w": "on",
+     "s": 3.62
+    },
+    {
+     "w": "the",
+     "s": 3.88
+    },
+    {
+     "w": "highest",
+     "s": 4.02
+    }
+   ]
+  },
+  {
+   "s": 4.27,
+   "e": 5.37,
+   "words": [
+    {
+     "w": "point",
+     "s": 4.32
+    },
+    {
+     "w": "on",
+     "s": 4.66
+    },
+    {
+     "w": "Earth.",
+     "s": 4.88
+    }
+   ]
+  },
+  {
+   "s": 5.55,
+   "e": 7.79,
+   "words": [
+    {
+     "w": "It's",
+     "s": 5.6
+    },
+    {
+     "w": "now",
+     "s": 5.78
+    },
+    {
+     "w": "2:10.",
+     "s": 6.08
+    }
+   ]
+  },
+  {
+   "s": 8.28,
+   "e": 9.22,
+   "words": [
+    {
+     "w": "70",
+     "s": 8.33
+    },
+    {
+     "w": "minutes",
+     "s": 8.57
+    },
+    {
+     "w": "past",
+     "s": 8.97
+    }
+   ]
+  },
+  {
+   "s": 9.22,
+   "e": 10.2,
+   "words": [
+    {
+     "w": "the",
+     "s": 9.27
+    },
+    {
+     "w": "deadline.",
+     "s": 9.51
+    }
+   ]
+  },
+  {
+   "s": 10.543,
+   "e": 11.603,
+   "words": [
+    {
+     "w": "Hall",
+     "s": 10.593
+    },
+    {
+     "w": "had",
+     "s": 10.753
+    },
+    {
+     "w": "a",
+     "s": 10.973
+    },
+    {
+     "w": "rule.",
+     "s": 11.133
+    }
+   ]
+  },
+  {
+   "s": 11.603,
+   "e": 12.543,
+   "words": [
+    {
+     "w": "1",
+     "s": 11.653
+    },
+    {
+     "w": "o'clock.",
+     "s": 11.793
+    }
+   ]
+  },
+  {
+   "s": 12.543,
+   "e": 13.383,
+   "words": [
+    {
+     "w": "Turn",
+     "s": 12.593
+    },
+    {
+     "w": "around.",
+     "s": 12.753
+    }
+   ]
+  },
+  {
+   "s": 13.67,
+   "e": 14.59,
+   "words": [
+    {
+     "w": "Somewhere",
+     "s": 13.72
+    },
+    {
+     "w": "below",
+     "s": 14.1
+    },
+    {
+     "w": "him",
+     "s": 14.42
+    }
+   ]
+  },
+  {
+   "s": 14.59,
+   "e": 15.75,
+   "words": [
+    {
+     "w": "is",
+     "s": 14.64
+    },
+    {
+     "w": "Doug",
+     "s": 14.86
+    },
+    {
+     "w": "Hansen,",
+     "s": 15.1
+    }
+   ]
+  },
+  {
+   "s": 15.83,
+   "e": 16.89,
+   "words": [
+    {
+     "w": "a",
+     "s": 15.88
+    },
+    {
+     "w": "client",
+     "s": 15.96
+    },
+    {
+     "w": "Hall",
+     "s": 16.24
+    },
+    {
+     "w": "talked",
+     "s": 16.58
+    }
+   ]
+  },
+  {
+   "s": 16.89,
+   "e": 18.09,
+   "words": [
+    {
+     "w": "into",
+     "s": 16.94
+    },
+    {
+     "w": "coming",
+     "s": 17.22
+    },
+    {
+     "w": "back.",
+     "s": 17.46
+    }
+   ]
+  },
+  {
+   "s": 18.39,
+   "e": 19.275,
+   "words": [
+    {
+     "w": "A",
+     "s": 18.44
+    },
+    {
+     "w": "year",
+     "s": 18.58
+    },
+    {
+     "w": "earlier,",
+     "s": 18.859
+    }
+   ]
+  },
+  {
+   "s": 19.275,
+   "e": 20.811,
+   "words": [
+    {
+     "w": "Hansen",
+     "s": 19.325
+    },
+    {
+     "w": "had",
+     "s": 19.697
+    },
+    {
+     "w": "turned",
+     "s": 20.303
+    },
+    {
+     "w": "back",
+     "s": 20.582
+    }
+   ]
+  },
+  {
+   "s": 20.811,
+   "e": 22.162,
+   "words": [
+    {
+     "w": "just",
+     "s": 20.861
+    },
+    {
+     "w": "330",
+     "s": 21.187
+    },
+    {
+     "w": "feet",
+     "s": 21.839
+    }
+   ]
+  },
+  {
+   "s": 22.162,
+   "e": 23.719,
+   "words": [
+    {
+     "w": "below",
+     "s": 22.212
+    },
+    {
+     "w": "the",
+     "s": 22.491
+    },
+    {
+     "w": "summit.",
+     "s": 22.817
+    }
+   ]
+  },
+  {
+   "s": 24.384,
+   "e": 25.384,
+   "words": [
+    {
+     "w": "Hall",
+     "s": 24.434
+    },
+    {
+     "w": "has",
+     "s": 24.454
+    },
+    {
+     "w": "a",
+     "s": 24.674
+    },
+    {
+     "w": "choice:",
+     "s": 24.854
+    }
+   ]
+  },
+  {
+   "s": 25.564,
+   "e": 26.224,
+   "words": [
+    {
+     "w": "turn",
+     "s": 25.614
+    },
+    {
+     "w": "him",
+     "s": 25.774
+    },
+    {
+     "w": "around,",
+     "s": 25.914
+    }
+   ]
+  },
+  {
+   "s": 26.224,
+   "e": 27.444,
+   "words": [
+    {
+     "w": "or",
+     "s": 26.274
+    },
+    {
+     "w": "wait.",
+     "s": 26.854
+    }
+   ]
+  },
+  {
+   "s": 27.774,
+   "e": 28.144,
+   "words": [
+    {
+     "w": "Within",
+     "s": 27.824
+    },
+    {
+     "w": "the",
+     "s": 27.824
+    },
+    {
+     "w": "next",
+     "s": 28.014
+    }
+   ]
+  },
+  {
+   "s": 28.144,
+   "e": 28.884,
+   "words": [
+    {
+     "w": "36",
+     "s": 28.194
+    },
+    {
+     "w": "hours,",
+     "s": 28.394
+    }
+   ]
+  },
+  {
+   "s": 28.884,
+   "e": 30.424,
+   "words": [
+    {
+     "w": "four",
+     "s": 28.934
+    },
+    {
+     "w": "people",
+     "s": 29.394
+    },
+    {
+     "w": "on",
+     "s": 29.954
+    },
+    {
+     "w": "his",
+     "s": 30.314
+    }
+   ]
+  },
+  {
+   "s": 30.424,
+   "e": 31.444,
+   "words": [
+    {
+     "w": "team",
+     "s": 30.474
+    },
+    {
+     "w": "will",
+     "s": 30.594
+    },
+    {
+     "w": "be",
+     "s": 30.834
+    },
+    {
+     "w": "dead.",
+     "s": 31.014
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "at": 0.1,
+   "what": "deep sub-bass hit as the context pill snaps in"
+  },
+  {
+   "at": 5.4,
+   "what": "signature 2:10 clock (K09 tick) + low heartbeat, steady ~1 tick/s"
+  },
+  {
+   "at": 27.374,
+   "what": "tick and heartbeat accelerate (1 → 3.6 ticks/s) under the 36-hours line"
+  },
+  {
+   "at": 31.764,
+   "what": "HARD CUT after \"dead\": 1.0 s of digital silence"
+  },
+  {
+   "at": 32.764,
+   "what": "dark pad swells with the question and the end card, resolves into the loop"
+  }
+ ],
+ "bed": [
+  {
+   "file": "impact_sub_01.flac",
+   "gain": -7,
+   "loop": false,
+   "fade_in": 0,
+   "fade_out": 0,
+   "start": 0.1,
+   "end": null
+  },
+  {
+   "file": "wind_calm_01.flac",
+   "gain": -13,
+   "duck_db": 5,
+   "fade_in": 0.3,
+   "fade_out": 0.01,
+   "start": 0.0,
+   "end": 31.764
+  },
+  {
+   "file": "@ticks",
+   "accelFrom": 27.374,
+   "r0": 1.0,
+   "r1": 3.6,
+   "gain": -11,
+   "heartGain": -13,
+   "duck_db": 5,
+   "start": 5.4,
+   "end": 31.764
+  },
+  {
+   "file": "MUS1_setup.wav",
+   "gain": -10,
+   "duck_db": 7,
+   "fade_in": 1.2,
+   "fade_out": 0.01,
+   "offset": 20,
+   "start": 10.55,
+   "end": 31.764
+  },
+  {
+   "file": "drone_tension_01.flac",
+   "gain": -11,
+   "duck_db": 3,
+   "fade_in": 1.0,
+   "fade_out": 0.01,
+   "start": 27.374,
+   "end": 31.764
+  },
+  {
+   "file": "pad_dark_01.flac",
+   "gain": -3,
+   "duck_db": 3,
+   "fade_in": 1.0,
+   "fade_out": 0.3,
+   "start": 32.764,
+   "end": 36.254
+  }
+ ],
+ "loop": true,
+ "pill": "MOUNT EVEREST · MAY 1996 · 8,848 m",
+ "title": "Everest 1996: His Own Rule Said Turn Back at 1 PM",
+ "pillIn": 0.1,
+ "silence": [
+  [
+   31.764,
+   32.764
+  ]
+ ]
+}

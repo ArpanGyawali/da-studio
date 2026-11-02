@@ -1,0 +1,971 @@
+{
+ "id": "Ep01-Short-3-LeftForDead",
+ "slug": "short3_leftfordead",
+ "fps": 30,
+ "duration": 43.819,
+ "audio": [
+  {
+   "seg": "a0",
+   "kind": "NEW",
+   "at": 0.25,
+   "dur": 6.5,
+   "text": "May 1996. After a night in the storm, two climbers lay in the snow, near death.",
+   "file": "n3d_s4007.wav"
+  },
+  {
+   "seg": "b",
+   "kind": "REUSE",
+   "at": 7.15,
+   "src": "episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav",
+   "srcIn": 640.014,
+   "srcOut": 644.644,
+   "text": "Namba's skin was the colour of porcelain. Weathers' face was caked in frost."
+  },
+  {
+   "seg": "hq",
+   "kind": "REUSE",
+   "at": 12.18,
+   "src": "episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav",
+   "srcIn": 645.314,
+   "srcOut": 649.784,
+   "text": "\"She was very near death,\" Hutchison said. \"I didn't know what to do.\""
+  },
+  {
+   "seg": "d",
+   "kind": "REUSE",
+   "at": 17.05,
+   "src": "episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav",
+   "srcIn": 664.694,
+   "srcOut": 675.724,
+   "text": "As Krakauer reported his reasoning: even if they could be dragged back to the tents, they would die before they could be carried down, and trying would put everyone else on the Coll at risk."
+  },
+  {
+   "seg": "e",
+   "kind": "REUSE",
+   "at": 28.48,
+   "src": "episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav",
+   "srcIn": 693.044,
+   "srcOut": 695.004,
+   "text": "They let Weathers and Namba be."
+  },
+  {
+   "seg": "f",
+   "kind": "REUSE",
+   "at": 31.04,
+   "src": "episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav",
+   "srcIn": 758.061,
+   "srcOut": 760.901,
+   "text": "Late that afternoon, Beck Weathers stood up."
+  },
+  {
+   "seg": "g",
+   "kind": "REUSE",
+   "at": 34.28,
+   "src": "episodes/01/voice/full_v6/FULL_everest_1996_story_v6.wav",
+   "srcIn": 763.401,
+   "srcOut": 764.991,
+   "text": "He walked into camp on his own."
+  },
+  {
+   "seg": "h",
+   "kind": "NEW",
+   "at": 36.27,
+   "dur": 3.078,
+   "text": "Yasuko Namba died there, on the South Col.",
+   "file": "n3a_s1007.wav"
+  },
+  {
+   "seg": "i",
+   "kind": "NEW",
+   "at": 40.348,
+   "dur": 1.271,
+   "text": "Was it the right call?",
+   "file": "n3b_s7007.wav"
+  }
+ ],
+ "visuals": [
+  {
+   "kind": "flow",
+   "clip": "52",
+   "focus": [
+    960,
+    560
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "start": 0.0,
+   "end": 7.15
+  },
+  {
+   "kind": "footage",
+   "src": "episodes/01/footage/icicles_macro.mp4",
+   "focus": [
+    960,
+    540
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "start": 7.15,
+   "end": 12.18
+  },
+  {
+   "kind": "photo",
+   "src": "episodes/01/photos/south-col-argenberg.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "grade": "cold",
+   "start": 12.18,
+   "end": 17.05
+  },
+  {
+   "kind": "photo",
+   "src": "episodes/01/photos/south-col-from-above-8500m-angelisherpa.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "grade": "cold",
+   "start": 17.05,
+   "end": 28.48
+  },
+  {
+   "kind": "black",
+   "start": 28.48,
+   "end": 30.64
+  },
+  {
+   "kind": "flow",
+   "clip": "WEATHERS_STANDS",
+   "focus": [
+    995,
+    560
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "start": 30.64,
+   "end": 35.87
+  },
+  {
+   "kind": "night",
+   "start": 35.87,
+   "end": 43.819
+  }
+ ],
+ "cards": [
+  {
+   "kind": "hook",
+   "text": "LEFT FOR DEAD\nON EVEREST",
+   "color": "amber",
+   "accent": "DEAD",
+   "accentColor": "red",
+   "lockTo": "THE 1 PM RULE\nON EVEREST",
+   "start": 0.0,
+   "end": 6.75
+  },
+  {
+   "kind": "name",
+   "name": "Beck Weathers · Yasuko Namba",
+   "role": "Hall's clients, out all night",
+   "start": 7.15,
+   "end": 12.18
+  },
+  {
+   "kind": "name",
+   "name": "Stuart Hutchison",
+   "role": "Hall's client, led the search",
+   "start": 12.18,
+   "end": 17.05
+  },
+  {
+   "kind": "name",
+   "name": "Lhakpa Chhiri",
+   "role": "Sherpa, Everest veteran",
+   "start": 17.05,
+   "end": 19.716
+  },
+  {
+   "kind": "tag",
+   "text": "As reported by Jon Krakauer",
+   "start": 19.716,
+   "end": 28.48
+  },
+  {
+   "kind": "punch",
+   "text": "They let Weathers\nand Namba be.",
+   "pos": "center",
+   "color": "ice",
+   "size": 120,
+   "start": 28.48,
+   "end": 30.64
+  },
+  {
+   "kind": "memorial",
+   "name": "Yasuko Namba",
+   "role": "47 · died on the South Col, 11 May 1996",
+   "start": 36.27,
+   "end": 40.348
+  },
+  {
+   "kind": "question",
+   "text": "Was it the right call?",
+   "sub": "COMMENT: TRIAGE TO SAVE THE REST — OR NEVER LEAVE THEM?",
+   "pointer": "▼ FULL DOCUMENTARY BELOW",
+   "start": 40.348,
+   "end": 43.819
+  }
+ ],
+ "captions": [
+  {
+   "s": 0.2,
+   "e": 2.18,
+   "words": [
+    {
+     "w": "May",
+     "s": 0.25
+    },
+    {
+     "w": "1996.",
+     "s": 0.65
+    }
+   ]
+  },
+  {
+   "s": 2.58,
+   "e": 3.16,
+   "words": [
+    {
+     "w": "After",
+     "s": 2.63
+    },
+    {
+     "w": "a",
+     "s": 2.83
+    },
+    {
+     "w": "night",
+     "s": 3.01
+    }
+   ]
+  },
+  {
+   "s": 3.16,
+   "e": 4.1,
+   "words": [
+    {
+     "w": "in",
+     "s": 3.21
+    },
+    {
+     "w": "the",
+     "s": 3.37
+    },
+    {
+     "w": "storm,",
+     "s": 3.47
+    }
+   ]
+  },
+  {
+   "s": 4.1,
+   "e": 5.08,
+   "words": [
+    {
+     "w": "two",
+     "s": 4.15
+    },
+    {
+     "w": "climbers",
+     "s": 4.29
+    },
+    {
+     "w": "lay",
+     "s": 4.75
+    }
+   ]
+  },
+  {
+   "s": 5.08,
+   "e": 5.94,
+   "words": [
+    {
+     "w": "in",
+     "s": 5.13
+    },
+    {
+     "w": "the",
+     "s": 5.29
+    },
+    {
+     "w": "snow,",
+     "s": 5.41
+    }
+   ]
+  },
+  {
+   "s": 5.94,
+   "e": 6.96,
+   "words": [
+    {
+     "w": "near",
+     "s": 5.99
+    },
+    {
+     "w": "death.",
+     "s": 6.25
+    }
+   ]
+  },
+  {
+   "s": 7.1,
+   "e": 8.386,
+   "words": [
+    {
+     "w": "Namba's",
+     "s": 7.15
+    },
+    {
+     "w": "skin",
+     "s": 7.676
+    },
+    {
+     "w": "was",
+     "s": 8.016
+    },
+    {
+     "w": "the",
+     "s": 8.276
+    }
+   ]
+  },
+  {
+   "s": 8.386,
+   "e": 9.426,
+   "words": [
+    {
+     "w": "colour",
+     "s": 8.436
+    },
+    {
+     "w": "of",
+     "s": 8.676
+    },
+    {
+     "w": "porcelain.",
+     "s": 8.916
+    }
+   ]
+  },
+  {
+   "s": 9.426,
+   "e": 10.626,
+   "words": [
+    {
+     "w": "Weathers'",
+     "s": 9.476
+    },
+    {
+     "w": "face",
+     "s": 10.196
+    },
+    {
+     "w": "was",
+     "s": 10.376
+    }
+   ]
+  },
+  {
+   "s": 10.626,
+   "e": 11.846,
+   "words": [
+    {
+     "w": "caked",
+     "s": 10.676
+    },
+    {
+     "w": "in",
+     "s": 11.036
+    },
+    {
+     "w": "frost.",
+     "s": 11.256
+    }
+   ]
+  },
+  {
+   "s": 12.13,
+   "e": 13.096,
+   "words": [
+    {
+     "w": "\"She",
+     "s": 12.18
+    },
+    {
+     "w": "was",
+     "s": 12.426
+    },
+    {
+     "w": "very",
+     "s": 12.626
+    }
+   ]
+  },
+  {
+   "s": 13.096,
+   "e": 14.116,
+   "words": [
+    {
+     "w": "near",
+     "s": 13.146
+    },
+    {
+     "w": "death,\"",
+     "s": 13.406
+    }
+   ]
+  },
+  {
+   "s": 14.196,
+   "e": 15.156,
+   "words": [
+    {
+     "w": "Hutchison",
+     "s": 14.246
+    },
+    {
+     "w": "said.",
+     "s": 14.546
+    }
+   ]
+  },
+  {
+   "s": 15.276,
+   "e": 15.756,
+   "words": [
+    {
+     "w": "\"I",
+     "s": 15.326
+    },
+    {
+     "w": "didn't",
+     "s": 15.406
+    },
+    {
+     "w": "know",
+     "s": 15.626
+    }
+   ]
+  },
+  {
+   "s": 15.756,
+   "e": 16.9,
+   "words": [
+    {
+     "w": "what",
+     "s": 15.806
+    },
+    {
+     "w": "to",
+     "s": 15.986
+    },
+    {
+     "w": "do.\"",
+     "s": 16.206
+    }
+   ]
+  },
+  {
+   "s": 17.0,
+   "e": 18.306,
+   "words": [
+    {
+     "w": "As",
+     "s": 17.05
+    },
+    {
+     "w": "Krakauer",
+     "s": 17.296
+    },
+    {
+     "w": "reported",
+     "s": 17.816
+    }
+   ]
+  },
+  {
+   "s": 18.306,
+   "e": 19.326,
+   "words": [
+    {
+     "w": "his",
+     "s": 18.356
+    },
+    {
+     "w": "reasoning:",
+     "s": 18.596
+    }
+   ]
+  },
+  {
+   "s": 19.666,
+   "e": 20.206,
+   "words": [
+    {
+     "w": "even",
+     "s": 19.716
+    },
+    {
+     "w": "if",
+     "s": 19.716
+    },
+    {
+     "w": "they",
+     "s": 19.956
+    },
+    {
+     "w": "could",
+     "s": 20.096
+    }
+   ]
+  },
+  {
+   "s": 20.206,
+   "e": 21.206,
+   "words": [
+    {
+     "w": "be",
+     "s": 20.256
+    },
+    {
+     "w": "dragged",
+     "s": 20.456
+    },
+    {
+     "w": "back",
+     "s": 20.916
+    }
+   ]
+  },
+  {
+   "s": 21.206,
+   "e": 22.166,
+   "words": [
+    {
+     "w": "to",
+     "s": 21.256
+    },
+    {
+     "w": "the",
+     "s": 21.436
+    },
+    {
+     "w": "tents,",
+     "s": 21.596
+    }
+   ]
+  },
+  {
+   "s": 22.366,
+   "e": 23.046,
+   "words": [
+    {
+     "w": "they",
+     "s": 22.416
+    },
+    {
+     "w": "would",
+     "s": 22.476
+    },
+    {
+     "w": "die",
+     "s": 22.656
+    }
+   ]
+  },
+  {
+   "s": 23.046,
+   "e": 23.786,
+   "words": [
+    {
+     "w": "before",
+     "s": 23.096
+    },
+    {
+     "w": "they",
+     "s": 23.476
+    },
+    {
+     "w": "could",
+     "s": 23.676
+    }
+   ]
+  },
+  {
+   "s": 23.786,
+   "e": 24.966,
+   "words": [
+    {
+     "w": "be",
+     "s": 23.836
+    },
+    {
+     "w": "carried",
+     "s": 24.016
+    },
+    {
+     "w": "down,",
+     "s": 24.316
+    }
+   ]
+  },
+  {
+   "s": 24.966,
+   "e": 26.106,
+   "words": [
+    {
+     "w": "and",
+     "s": 25.016
+    },
+    {
+     "w": "trying",
+     "s": 25.276
+    },
+    {
+     "w": "would",
+     "s": 25.696
+    },
+    {
+     "w": "put",
+     "s": 25.936
+    }
+   ]
+  },
+  {
+   "s": 26.106,
+   "e": 27.186,
+   "words": [
+    {
+     "w": "everyone",
+     "s": 26.156
+    },
+    {
+     "w": "else",
+     "s": 26.616
+    },
+    {
+     "w": "on",
+     "s": 26.896
+    },
+    {
+     "w": "the",
+     "s": 27.076
+    }
+   ]
+  },
+  {
+   "s": 27.186,
+   "e": 28.286,
+   "words": [
+    {
+     "w": "Col",
+     "s": 27.236
+    },
+    {
+     "w": "at",
+     "s": 27.456
+    },
+    {
+     "w": "risk.",
+     "s": 27.656
+    }
+   ]
+  },
+  {
+   "s": 30.99,
+   "e": 32.549,
+   "words": [
+    {
+     "w": "Late",
+     "s": 31.04
+    },
+    {
+     "w": "that",
+     "s": 31.319
+    },
+    {
+     "w": "afternoon,",
+     "s": 31.639
+    }
+   ]
+  },
+  {
+   "s": 32.749,
+   "e": 34.13,
+   "words": [
+    {
+     "w": "Beck",
+     "s": 32.799
+    },
+    {
+     "w": "Weathers",
+     "s": 32.859
+    },
+    {
+     "w": "stood",
+     "s": 33.359
+    },
+    {
+     "w": "up.",
+     "s": 33.599
+    }
+   ]
+  },
+  {
+   "s": 34.23,
+   "e": 35.109,
+   "words": [
+    {
+     "w": "He",
+     "s": 34.28
+    },
+    {
+     "w": "walked",
+     "s": 34.399
+    },
+    {
+     "w": "into",
+     "s": 34.619
+    },
+    {
+     "w": "camp",
+     "s": 34.899
+    }
+   ]
+  },
+  {
+   "s": 35.109,
+   "e": 36.049,
+   "words": [
+    {
+     "w": "on",
+     "s": 35.159
+    },
+    {
+     "w": "his",
+     "s": 35.319
+    },
+    {
+     "w": "own.",
+     "s": 35.459
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "at": 0.1,
+   "what": "deep sub-bass hit as the context pill snaps in; wind gust + tent fabric"
+  },
+  {
+   "at": 0.3,
+   "what": "low drone and a heartbeat (63 bpm)"
+  },
+  {
+   "at": 7.15,
+   "what": "the heartbeat slows through the cold (porcelain skin, frost, \"very near death\") to ~36 bpm"
+  },
+  {
+   "at": 17.05,
+   "what": "tension rises into the decision: the drone builds, the slow heart comes forward"
+  },
+  {
+   "at": 31.04,
+   "what": "wind drops away; drone and the slow heart carry on, still building"
+  },
+  {
+   "at": 39.348,
+   "what": "HARD CUT after \"…on the South Col.\": 1.0 s of digital silence"
+  },
+  {
+   "at": 40.348,
+   "what": "dark pad swells with \"Was it the right call?\" and the end card; wind returns over the loop seam"
+  }
+ ],
+ "bed": [
+  {
+   "file": "impact_sub_01.flac",
+   "gain": -7,
+   "loop": false,
+   "fade_in": 0,
+   "fade_out": 0,
+   "start": 0.1,
+   "end": null
+  },
+  {
+   "file": "wind_gusty_01.flac",
+   "gain": -10,
+   "duck_db": 6,
+   "fade_in": 0,
+   "fade_out": 0.4,
+   "start": 0.0,
+   "end": 28.48
+  },
+  {
+   "file": "tent_flap_01.flac",
+   "gain": -14,
+   "duck_db": 4,
+   "fade_in": 0,
+   "fade_out": 0.5,
+   "start": 0.0,
+   "end": 7.15
+  },
+  {
+   "file": "drone_tension_02.flac",
+   "gain": -12,
+   "duck_db": 3,
+   "fade_in": 1.5,
+   "fade_out": 0.01,
+   "ramp": [
+    [
+     0.3,
+     -9
+    ],
+    [
+     16.65,
+     -6
+    ],
+    [
+     17.05,
+     -5
+    ],
+    [
+     28.48,
+     -1
+    ],
+    [
+     31.04,
+     -1
+    ],
+    [
+     39.348,
+     3
+    ]
+   ],
+   "start": 0.3,
+   "end": 39.348
+  },
+  {
+   "file": "@pulse",
+   "sample": "pulse_heart_55bpm.flac",
+   "slice": [
+    0.0,
+    1.09
+   ],
+   "duck_db": 4,
+   "keys": [
+    [
+     0.5,
+     1.05,
+     -15
+    ],
+    [
+     7.15,
+     0.95,
+     -15
+    ],
+    [
+     12.18,
+     0.75,
+     -16
+    ],
+    [
+     16.65,
+     0.6,
+     -16
+    ],
+    [
+     17.05,
+     0.6,
+     -14
+    ],
+    [
+     28.48,
+     0.62,
+     -11
+    ],
+    [
+     31.04,
+     0.58,
+     -14
+    ],
+    [
+     39.348,
+     0.52,
+     -13
+    ]
+   ],
+   "start": 0.5,
+   "end": 39.348
+  },
+  {
+   "file": "wind_calm_02.flac",
+   "gain": -11,
+   "duck_db": 3,
+   "fade_in": 0.3,
+   "fade_out": 0.5,
+   "start": 28.28,
+   "end": 31.04
+  },
+  {
+   "file": "altitude_silence_02.flac",
+   "gain": -9,
+   "duck_db": 2,
+   "fade_in": 0.5,
+   "fade_out": 0.01,
+   "start": 30.74,
+   "end": 39.348
+  },
+  {
+   "file": "pad_dark_01.flac",
+   "gain": -3,
+   "duck_db": 3,
+   "fade_in": 1.0,
+   "fade_out": 0.3,
+   "start": 40.348,
+   "end": 43.819
+  },
+  {
+   "file": "wind_gusty_01.flac",
+   "gain": -8,
+   "fade_in": 0.7,
+   "fade_out": 0,
+   "start": 43.019,
+   "end": 43.819
+  }
+ ],
+ "loop": true,
+ "pill": "MOUNT EVEREST · MAY 1996 · 8,848 m",
+ "title": "Everest 1996: Left for Dead on the South Col",
+ "pillIn": 0.1,
+ "silence": [
+  [
+   39.348,
+   40.348
+  ]
+ ]
+}

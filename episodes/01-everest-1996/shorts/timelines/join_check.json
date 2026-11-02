@@ -1,0 +1,254 @@
+{
+ "short1_rule": [
+  {
+   "seg": "o0",
+   "kind": "REUSE",
+   "ok": true,
+   "heard": "May 10, 1996.",
+   "diff": []
+  },
+  {
+   "seg": "o",
+   "kind": "REUSE",
+   "ok": true,
+   "heard": "Rob Hall is standing on the highest point on earth.",
+   "diff": []
+  },
+  {
+   "seg": "b",
+   "kind": "REUSE",
+   "ok": true,
+   "heard": "It's now 2-10.",
+   "diff": []
+  },
+  {
+   "seg": "c",
+   "kind": "REUSE",
+   "ok": true,
+   "heard": "70 minutes past the deadline.",
+   "diff": []
+  },
+  {
+   "seg": "a",
+   "kind": "REUSE",
+   "ok": true,
+   "heard": "Hall had a rule, one o'clock. Turn around.",
+   "diff": []
+  },
+  {
+   "seg": "n1a",
+   "kind": "NEW",
+   "ok": true,
+   "heard": "Somewhere below him is Doug Hansen, a client hall talked into coming back.",
+   "diff": []
+  },
+  {
+   "seg": "n1b",
+   "kind": "NEW",
+   "ok": true,
+   "heard": "A year earlier, Hansen had turned back just 330 feet below the summit.",
+   "diff": []
+  },
+  {
+   "seg": "d2",
+   "kind": "REUSE",
+   "ok": true,
+   "heard": "Hall has a choice. Turn him around or wait.",
+   "diff": []
+  },
+  {
+   "seg": "f",
+   "kind": "REUSE",
+   "ok": false,
+   "heard": "Within the next 36 hours, 4 people on his team will be dead.",
+   "diff": [
+    "- -> dead"
+   ]
+  },
+  {
+   "seg": "g",
+   "kind": "REUSE",
+   "ok": true,
+   "heard": "What would you have done?",
+   "diff": []
+  }
+ ],
+ "short2_bottles": [
+  {
+   "seg": "a0",
+   "kind": "NEW",
+   "ok": true,
+   "heard": "May 1996. Near the top of Everest, two men are running out of oxygen.",
+   "diff": []
+  },
+  {
+   "seg": "a",
+   "kind": "NEW",
+   "ok": true,
+   "heard": "Two full bottles were waiting for them.",
+   "diff": []
+  },
+  {
+   "seg": "b",
+   "kind": "REUSE",
+   "ok": true,
+   "heard": "At around 4.15, Hall came on the radio from above the Hillary step.",
+   "diff": []
+  },
+  {
+   "seg": "c",
+   "kind": "REUSE",
+   "ok": true,
+   "heard": "He and Hansen needed oxygen.",
+   "diff": []
+  },
+  {
+   "seg": "d",
+   "kind": "REUSE",
+   "ok": true,
+   "heard": "But according to Krakauer, Hall's guide Andy Harris, himself starved of oxygen, broke in to say the bottles there were empty.",
+   "diff": []
+  },
+  {
+   "seg": "e",
+   "kind": "REUSE",
+   "ok": true,
+   "heard": "They weren't.",
+   "diff": []
+  },
+  {
+   "seg": "f1",
+   "kind": "REUSE",
+   "ok": true,
+   "heard": "From his camp on a nearby peak, Hall's fellow guide Guy Cotter radioed again and again, Leave Hansen! Save yourself!",
+   "diff": []
+  },
+  {
+   "seg": "f2",
+   "kind": "REUSE",
+   "ok": true,
+   "heard": "Hall stayed.",
+   "diff": []
+  }
+ ],
+ "short3_leftfordead": [
+  {
+   "seg": "a0",
+   "kind": "NEW",
+   "ok": true,
+   "heard": "May 1996. After a night in the storm, two climbers lay in the snow near death.",
+   "diff": []
+  },
+  {
+   "seg": "b",
+   "kind": "REUSE",
+   "ok": false,
+   "heard": "Namba's skin was the colour of porcelain, Wither's face was caked in frost.",
+   "diff": [
+    "weathers -> withers"
+   ]
+  },
+  {
+   "seg": "hq",
+   "kind": "REUSE",
+   "ok": true,
+   "heard": "She was very near death, Hutchison said. I didn't know what to do.",
+   "diff": []
+  },
+  {
+   "seg": "d",
+   "kind": "REUSE",
+   "ok": true,
+   "heard": "As Krakauer reported his reasoning, even if they could be dragged back to the tents, they would die before they could be carried down and trying would put everyone else on the call at risk.",
+   "diff": []
+  },
+  {
+   "seg": "e",
+   "kind": "REUSE",
+   "ok": false,
+   "heard": "They let weathers in Namba be.",
+   "diff": [
+    "and -> in"
+   ]
+  },
+  {
+   "seg": "f",
+   "kind": "REUSE",
+   "ok": true,
+   "heard": "Late that afternoon, Beck Weathers stood up.",
+   "diff": []
+  },
+  {
+   "seg": "g",
+   "kind": "REUSE",
+   "ok": true,
+   "heard": "He walked into camp on his own.",
+   "diff": []
+  },
+  {
+   "seg": "h",
+   "kind": "NEW",
+   "ok": true,
+   "heard": "Yasuko Namba died there on the South Coll.",
+   "diff": []
+  },
+  {
+   "seg": "i",
+   "kind": "NEW",
+   "ok": true,
+   "heard": "Was it the right call?",
+   "diff": []
+  }
+ ],
+ "short4_lopsang": [
+  {
+   "seg": "a0",
+   "kind": "NEW",
+   "ok": true,
+   "heard": "May 1996, a storm hits Everest. High on the mountain, expedition leader Scott Fischer collapses.",
+   "diff": []
+  },
+  {
+   "seg": "a1",
+   "kind": "NEW",
+   "ok": true,
+   "heard": "His lead, Sherpa, Lopsang Jangbu, stays with him.",
+   "diff": []
+  },
+  {
+   "seg": "c",
+   "kind": "REUSE",
+   "ok": true,
+   "heard": "In his own words, from the South Summit I physically dragged him down until he could go no further. There I waited with Scott, determined to save him or die.",
+   "diff": []
+  },
+  {
+   "seg": "d",
+   "kind": "REUSE",
+   "ok": true,
+   "heard": "Finally, he threatened me to save myself, saying that if I did not go down, he would jump to his death.",
+   "diff": []
+  },
+  {
+   "seg": "n4c",
+   "kind": "NEW",
+   "ok": true,
+   "heard": "Lopsang went down. Scott Fischer died on the mountain.",
+   "diff": []
+  },
+  {
+   "seg": "n4d",
+   "kind": "NEW",
+   "ok": true,
+   "heard": "Four months later, an avalanche on the same route killed Lopsang too.",
+   "diff": []
+  },
+  {
+   "seg": "h",
+   "kind": "REUSE",
+   "ok": true,
+   "heard": "Remember his name.",
+   "diff": []
+  }
+ ]
+}
