@@ -1,0 +1,51 @@
+job 34174622 on spartan-gpgpu116.hpc.unimelb.edu.au at 2026-11-02T05:49:49+11:00: hooks configs/story/cb_am_onyx_s3.json 4007 5007 6007 8007 v5_lines
+NVIDIA A100 80GB PCIe
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+h_i: Closing line (09_close, 2.5 s after "And people who deserve to be remembered.")
+  [00] <calm> Next on Decision Altitude: Lukla, the runway with no second try. Subscribe, so you're there for the next decision.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  -> h_i.wav: 7.5 s of audio in 3 s (130 s audio per minute)
+h_iw: Closing line, warm delivery (alternative)
+  [00] <warm> Next on Decision Altitude: Lukla, the runway with no second try. Subscribe, so you're there for the next decision.
+  -> h_iw.wav: 7.9 s of audio in 4 s (133 s audio per minute)
+Done: 15 s of audio in 7 s on NVIDIA A100 80GB PCIe (131 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+h_i: Closing line (09_close, 2.5 s after "And people who deserve to be remembered.")
+  [00] <calm> Next on Decision Altitude: Lukla, the runway with no second try. Subscribe, so you're there for the next decision.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  -> h_i.wav: 7.7 s of audio in 4 s (126 s audio per minute)
+h_iw: Closing line, warm delivery (alternative)
+  [00] <warm> Next on Decision Altitude: Lukla, the runway with no second try. Subscribe, so you're there for the next decision.
+  -> h_iw.wav: 7.1 s of audio in 3 s (135 s audio per minute)
+Done: 15 s of audio in 7 s on NVIDIA A100 80GB PCIe (131 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+h_i: Closing line (09_close, 2.5 s after "And people who deserve to be remembered.")
+  [00] <calm> Next on Decision Altitude: Lukla, the runway with no second try. Subscribe, so you're there for the next decision.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  -> h_i.wav: 7.4 s of audio in 3 s (128 s audio per minute)
+h_iw: Closing line, warm delivery (alternative)
+  [00] <warm> Next on Decision Altitude: Lukla, the runway with no second try. Subscribe, so you're there for the next decision.
+  -> h_iw.wav: 7.8 s of audio in 4 s (134 s audio per minute)
+Done: 15 s of audio in 7 s on NVIDIA A100 80GB PCIe (131 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+h_i: Closing line (09_close, 2.5 s after "And people who deserve to be remembered.")
+  [00] <calm> Next on Decision Altitude: Lukla, the runway with no second try. Subscribe, so you're there for the next decision.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  -> h_i.wav: 7.2 s of audio in 3 s (128 s audio per minute)
+h_iw: Closing line, warm delivery (alternative)
+  [00] <warm> Next on Decision Altitude: Lukla, the runway with no second try. Subscribe, so you're there for the next decision.
+  -> h_iw.wav: 8.4 s of audio in 4 s (136 s audio per minute)
+Done: 16 s of audio in 7 s on NVIDIA A100 80GB PCIe (132 s of audio per minute of compute)
+wall time: 94 s

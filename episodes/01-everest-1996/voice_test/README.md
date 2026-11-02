@@ -231,6 +231,105 @@ HF_HUB_OFFLINE=1 $W/.venv/bin/python v3_joincheck.py    # transcripts, pause len
 cd ../edit && sbatch word_timings.slurm v3 --fill-from v2   # -> edit/words_v3.json
 ```
 
+## Narration v4 (30 Oct): v3 plus hook h after the cold open (`full_v4/`)
+
+v4 adds one new line, approved by the creator, right after "Including Rob Hall himself.":
+
+> A storm is coming. Before it's over, eight people will be dead on this mountain. This is the story of the one decision everything turned on: why a careful man made it, and what you would have done in his place.
+
+**How the takes were made.** The text is in `v4_lines/recording_copy.md`. There are 10 takes, one per seed: 7, 1007, …, 10007 (jobs 34052859 and 34052860 on gpu-a100). They use the same onyx s3 config and "calm" delivery as the v2 hooks. Results:
+- **8 match exactly** under `slicecheck.py` (`logs/v4_slicecheck_hooks.txt`). s5007 and s9007 say "The storm".
+- **Usable for phrasing:** s4007, s6007, s8007 and s10007 run the colon or the sentence breaks together.
+
+**The take used: s7.**
+- **Read:** the calmest pitch movement of the clean takes (spread 2.3 st, against 3.2 for the cold open), so it is the least "salesy".
+- **Pauses:** the clearest after "coming." (0.48 s); 0.30 s at the colon after "turned on"; 0.40 s after "made it,".
+- **Length and level:** 13.0 s of speech, at −23.5 dBFS (cold-open lines measure −19.2 to −23.9).
+- **Runner-up:** s1007.
+
+**The edit** is in `EDITS_V4` (`hook`):
+- 1.3 s of quiet after "himself.", then the clip.
+- Then 1.5 s of quiet in the section, plus the 1.2 s section gap and 02_setup's 0.15 s lead-in (2.85 s to "In the spring of 1996").
+- Its room tone uses its own seeds.
+
+**Results:**
+- **Length:** inserted 15.674 s, total 1026.45 s (17.11 min).
+- **Untouched:** 165 of 165 v3 lines are sample-identical (`untouched_vs_v3.csv`). Sections 02–09 are byte-identical to v3, and `v2_build.py v2` and `v3` still rebuild bit for bit.
+- **Word check:** `slicecheck.py full_v4 01_cold_open` matches exactly (`logs/v4_slicecheck_cold_open.txt`).
+
+**Rebuild** (`full_v4/inchunk_breaks.json` and `word_cuts.json` are copies of v3's):
+```bash
+sbatch -p gpu-a100 make_story.sh hooks configs/story/cb_am_onyx_s3.json "7 1007 2007" v4_lines
+$PY v2_build.py v4 && $PY finish.py join full_v4 FULL_everest_1996_story_v4.wav && $PY fx.py full_v4/FULL_everest_1996_story_v4.wav
+cd ../edit && sbatch word_timings.slurm v4 --fill-from v3
+```
+
+## Narration v5 (2 Nov): the closing line (`full_v5/`)
+
+v5 is v4 plus one line, approved by the creator, in 09_close:
+
+> Next on Decision Altitude: Lukla, the runway with no second try. Subscribe, so you're there for the next decision.
+
+It sits after the scripted 3.0 s silence that follows "What would you have done?" (kept whole). After it come 1.5 s of room tone, then "There's one last thing worth remembering."
+
+**Takes.** The text is in `v5_lines/recording_copy.md`. There are 16 takes: seeds 7, 1007, …, 8007, each in two deliveries, `h_i` (calm, as the hooks) and `h_iw` (warm). Jobs 34174621 and 34174622 ran on gpu-a100. Results (`logs/v5_slicecheck_takes.txt`):
+- **14 match exactly.** In s6007 and s8007, the warm take says "Decision Attitude".
+- **Several mispronounce Lukla:** whisper heard "Luke La", "Leuchler" or "Luchla".
+
+**The take used: s2007 calm (`h_i`).**
+- **Lukla:** whisper hears it as "Lukla" in context.
+- **Pauses:** 0.21 s at the colon and 0.27 s after "try.".
+- **Lift on "Subscribe":** +4.4 st above the line's median, a slight lift. Other takes run +5 to +6.4.
+- **Length and level:** 7.6 s, at −21.4 dBFS (the question measures −19.9).
+- None of the takes pauses after "Subscribe," except s7 calm, whose "Lukla" is less clear.
+
+**The edit** is `EDITS_V5`, a `replace` with nothing spoken removed:
+- The clip goes in the middle of the 3 s room-tone gap, and 0.75 s of that gap's room tone is taken out.
+- The quiet is 3.0 s before the line and 1.5 s after it.
+- Its room tone uses its own seeds.
+
+**Results:**
+- **Length:** inserted 9.10 s net, total 1035.55 s (17.26 min).
+- **Untouched:** all 167 v4 lines are sample-identical (`untouched_vs_v4.csv`), and every section except 09_close is byte-identical.
+- **Word check:** `logs/v5_slicecheck_close.txt`.
+
+**Rebuild:**
+```bash
+$PY v2_build.py v5 && $PY finish.py join full_v5 FULL_everest_1996_story_v5.wav && $PY fx.py full_v5/FULL_everest_1996_story_v5.wav
+cd ../edit && sbatch word_timings.slurm v5 --fill-from v4
+```
+
+## Narration v6 (2 Nov): the mid-video line at the end of 04_lens1 (`full_v6/`)
+
+v6 is v5 plus one line, approved by the creator. It sits 1.0 s after "…judged by a brain short of oxygen.", and the quiet after it runs 1.5 s through the section gap to "By four o'clock, snow was falling.":
+
+> Every episode, we stop at one decision like this. Subscribe, and you'll be there for the next one. Now, back to the mountain.
+
+No mid-roll or scripted pause is touched.
+
+**Takes.** The text is in `v6_lines/recording_copy.md`. There are 24 takes: 8 seeds × 3 deliveries (`h_j` calm; `h_jw` warm, then "Now, back to the mountain." as suspense; `h_jc` calm, then suspense). Jobs 34207382 and 34207383 ran on gpu-a100.
+- **21 match exactly** (`logs/v6_slicecheck_takes.txt`).
+- **Rejected on words:** s1007 adds "Why go?" or says "stop a"; s8007 calm says "mountains".
+
+**The take used: s4007 `h_jw`.**
+- **"Subscribe":** lifts +5.4 st above the line's median.
+- **"Now, back to the mountain.":** 1.8 st below the rest of the line and the slowest of all the takes (2.0 words/s against 3.1). It follows a 1.1 s beat.
+- **Length and level:** 8.4 s, at −23.6 dBFS.
+- **Runner-up:** s5007 calm.
+
+**The edit** is `EDITS_V6` (`hook`). `after_gap` 1.501 is the minimum here: the clip's 0.1 s margin, 0.05 s of section tail, the 1.2 s gap and the 0.15 s lead-in.
+
+**Results:**
+- **Length:** inserted 9.41 s, total 1044.96 s (17.42 min).
+- **Untouched:** all 168 v5 lines are sample-identical, and only 04_lens1 differs.
+- **Word check:** `slicecheck full_v6 04_lens1` matches exactly.
+
+**Rebuild:**
+```bash
+$PY v2_build.py v6 && $PY finish.py join full_v6 FULL_everest_1996_story_v6.wav && $PY fx.py full_v6/FULL_everest_1996_story_v6.wav
+cd ../edit && sbatch word_timings.slurm v6 --fill-from v5
+```
+
 ## Names check (`names_check/`)
 
 `names_check_dry.mp3` (81 s) reads all 42 names and places once each, with 0.8 s between them. They use the spellings in `recording_copy.md`, so the South Col is "South Coll".

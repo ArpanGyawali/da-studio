@@ -1,0 +1,30 @@
+== v4_lines/takes/s10007
+all chunks match
+== v4_lines/takes/s1007
+all chunks match
+== v4_lines/takes/s2007
+all chunks match
+== v4_lines/takes/s3007
+all chunks match
+== v4_lines/takes/s4007
+all chunks match
+== v4_lines/takes/s5007
+h_h [00] a -> the
+      want: A storm is coming. Before it's over, eight people will be dead on this mountain.
+      got:  The storm is coming. Before it's over, eight people will be dead on this mountain.
+
+round file lines (section reroll-list):
+h_h 0
+== v4_lines/takes/s6007
+all chunks match
+== v4_lines/takes/s7
+all chunks match
+== v4_lines/takes/s8007
+all chunks match
+== v4_lines/takes/s9007
+h_h [00] a -> the
+      want: A storm is coming. Before it's over, eight people will be dead on this mountain.
+      got:  The storm is coming. Before it's over, eight people will be dead on this mountain.
+
+round file lines (section reroll-list):
+h_h 0

@@ -1,0 +1,53 @@
+job 34052859 on spartan-gpgpu123.hpc.unimelb.edu.au at 2026-10-30T21:01:44+11:00: hooks configs/story/cb_am_onyx_s3.json 7 1007 2007 3007 4007 v4_lines
+NVIDIA A100 80GB PCIe
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 12 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+h_h: Hook h (01_cold_open, after "Including Rob Hall himself.", before the title card)
+  [00] <calm> A storm is coming. Before it's over, eight people will be dead on this mountain.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [01] <calm> This is the story of the one decision everything turned on: why a careful man made it, and what you would have done in his place.
+  -> h_h.wav: 13.3 s of audio in 6 s (126 s audio per minute)
+Done: 13 s of audio in 6 s on NVIDIA A100 80GB PCIe (126 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+h_h: Hook h (01_cold_open, after "Including Rob Hall himself.", before the title card)
+  [00] <calm> A storm is coming. Before it's over, eight people will be dead on this mountain.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [01] <calm> This is the story of the one decision everything turned on: why a careful man made it, and what you would have done in his place.
+  -> h_h.wav: 13.3 s of audio in 6 s (132 s audio per minute)
+Done: 13 s of audio in 6 s on NVIDIA A100 80GB PCIe (132 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+h_h: Hook h (01_cold_open, after "Including Rob Hall himself.", before the title card)
+  [00] <calm> A storm is coming. Before it's over, eight people will be dead on this mountain.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [01] <calm> This is the story of the one decision everything turned on: why a careful man made it, and what you would have done in his place.
+  -> h_h.wav: 12.6 s of audio in 6 s (130 s audio per minute)
+Done: 13 s of audio in 6 s on NVIDIA A100 80GB PCIe (130 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+h_h: Hook h (01_cold_open, after "Including Rob Hall himself.", before the title card)
+  [00] <calm> A storm is coming. Before it's over, eight people will be dead on this mountain.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [01] <calm> This is the story of the one decision everything turned on: why a careful man made it, and what you would have done in his place.
+  -> h_h.wav: 14.0 s of audio in 6 s (134 s audio per minute)
+Done: 14 s of audio in 6 s on NVIDIA A100 80GB PCIe (134 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+h_h: Hook h (01_cold_open, after "Including Rob Hall himself.", before the title card)
+  [00] <calm> A storm is coming. Before it's over, eight people will be dead on this mountain.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [01] <calm> This is the story of the one decision everything turned on: why a careful man made it, and what you would have done in his place.
+  -> h_h.wav: 12.9 s of audio in 6 s (129 s audio per minute)
+Done: 13 s of audio in 6 s on NVIDIA A100 80GB PCIe (129 s of audio per minute of compute)
+wall time: 121 s

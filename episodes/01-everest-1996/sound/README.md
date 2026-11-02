@@ -557,3 +557,50 @@ cd episodes/01-everest-1996/sound
 $PY cues.py --narr v3 --out mix/cue_sheet_v6.csv
 sbatch mix.slurm --narr v3 --keep-cues --cues mix/cue_sheet_v6.csv --tag v6 --music --preview final
 ```
+
+## v7 (30 Oct): narration v4 (hook h after the cold open)
+
+`mix/ep01_mix_v7.*`, `cue_sheet_v7.csv`, `measure_v7.json`, `stems/*_v7.flac`. Re-run:
+```bash
+$PY cues.py --narr v4 --out mix/cue_sheet_v7.csv
+sbatch mix.slurm --narr v4 --keep-cues --cues mix/cue_sheet_v7.csv --tag v7 --music --preview final
+```
+
+- **Hook line:** D01 (the tension drone) and A02 (wind over the title card) used to end 4 s and 6 s after "Including Rob Hall himself." They now end the same distance after the new line, so the drone carries under it and the wind still covers the title card. On v2/v3 the old phrase is used, so the times are unchanged.
+- **Air floor F01** was the one cue keyed to absolute time (a loop from 0 s). On v3 and later it is split at four lines inside speech (`FLOOR_SYNC`), with 0.5 s cross-fades. Each piece plays the loop from the point v2 played at the same narration moment. Every dead stop and silence window now measures as in FINAL:
+  - the pause before "What would you have done?" is back to −44.8 LUFS-M (median; v6: −39.8);
+  - the "So he waited" maximum reads −20.8 against −25.9. The stems are identical there: the reading is the tick tail at the window edge, on a shifted block grid.
+- **All other cues** shift by exactly +15.674 s.
+- **Mix:** 1047.45 s, −14.04 LUFS, −1.20 dBTP, 0 clipped samples. Music against voice while a word sounds: median −21.0 dB.
+
+## v8 (2 Nov): narration v5 (the closing "Next on Decision Altitude" line)
+
+`mix/ep01_mix_v8.*`, `cue_sheet_v8.csv`, `measure_v8.json`, `stems/*_v8.flac`. Re-run:
+```bash
+$PY cues.py --narr v5 --out mix/cue_sheet_v8.csv
+sbatch mix.slurm --narr v5 --keep-cues --cues mix/cue_sheet_v8.csv --tag v8 --music --preview final
+```
+
+- **The new line** comes after "What would you have done?" and its 3 s silence.
+  - A22 (calm wind from the question to the Sherpa names) and FL33 (prayer flags) now also run under it, ducked.
+  - MUS4 still enters 0.5 s before "There's one last thing worth remembering." The score and its anchors are unchanged.
+- **Air floor:** `FLOOR_SYNC` gained "There's one last thing worth remembering", so the air floor after the line stays on v2's loop phase. This changes nothing on v2–v4.
+- **All cues after the line** shift by +9.10 s.
+- **Tail:** 21 s after the last word, as in v7. The mix ends at 1056.55 s.
+- **Measured:** −14.04 LUFS, −1.20 dBTP, 0 clipped samples. Music vs voice median −21.0 dB. Every silence window is the same as v7.
+
+## v9 (2 Nov): narration v6 (the mid-video line at the end of lens 1)
+
+`mix/ep01_mix_v9.*`, `cue_sheet_v9.csv`, `measure_v9.json`, `stems/*_v9.flac`. Re-run:
+```bash
+$PY cues.py --narr v6 --out mix/cue_sheet_v9.csv
+sbatch mix.slurm --narr v6 --keep-cues --cues mix/cue_sheet_v9.csv --tag v9 --music --preview final
+```
+
+- **Chapter 4 cues:** A08 and D05 stay locked to "By four o'clock, snow was falling."
+- **Lens-1 cues** are still tied to their payoff line, so they end as before:
+  - MUS2's score ending runs 2.5 s past the payoff, about 1.5 s into the new line, ducked.
+  - A07 (room tone) and FL15 (breathing) end before the line or during its first second.
+- **Air floor:** `FLOOR_SYNC` gained "By four o'clock, snow was falling", so the floor keeps v2's loop phase. The phase tolerance is now 5 ms, and v7/v8 regenerate identically.
+- **Mix:** 1065.96 s (21 s after the end of the narration, as in v7/v8). −14.04 LUFS, −1.20 dBTP, 0 clipped samples. Music vs voice median −21.0 dB.
+- **Silence windows:** the same as v8, except the maximum before "What would you have done?" (−26.8 against −28.3; median −44.2 against −44.8).

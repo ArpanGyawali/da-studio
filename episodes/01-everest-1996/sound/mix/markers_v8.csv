@@ -1,0 +1,22 @@
+timecode_30fps,start_s,end_s,marker,note
+00:00:05:22,5.722,18.220,K01 SFX,SIGNATURE: tick accelerates through the 1 pm rule line and stops dead on 'It's now 2:10' (HUD-ColdOpen / ClockCard)
+00:00:17:19,17.620,22.120,I01 IMPACT,reveal 1: 'It's now 2:10 / seventy minutes past the deadline' lands with the dead stop
+00:01:05:08,65.270,177.360,MUS1 MUSIC,"MUSIC SLOT 1: restrained documentary underscore for the setup | mood: restrained, curious, slow pulse, low strings/piano, no big melody | YouTube Audio Library: 'documentary', 'cinematic ambient', 'calm suspense'; Mood=Dark or Calm; no vocals"
+00:05:24:27,324.895,341.217,K06 SFX,"SIGNATURE: accelerates 90 -> 210 bpm through 'just in sight' and the Hansen backstory, stops dead on 'So he waited'"
+00:05:55:28,355.947,363.947,R02 SFX,RISER into mid-roll 1 hook ('falling for days'); hard end on the break
+00:06:06:28,366.950,440.110,MUS2 MUSIC,"MUSIC SLOT 2: lens break 1 (plan continuation): thinking music, tension without threat | mood: minimal pulse, analytical, low synth/piano ostinato | YouTube Audio Library: 'cinematic tension', 'minimal', 'pulse', 'thriller ambient'; Mood=Dark; no vocals"
+00:07:47:24,467.807,471.807,I02 IMPACT,"reveal 2: 'They weren't.' (bottles were full); beds are out, boom only"
+00:08:20:28,500.937,521.314,A10 AMBIENCE,"FULL STORM: ~70 mph; whiteout on the Col (Stat-Wind, Map-SouthColNight)"
+00:10:07:04,607.127,612.627,I03 IMPACT,reveal 3: 'Doug's not here' -- boom lands after the words
+00:10:10:12,610.407,615.407,R04 SFX,RISER into mid-roll 2 hook ('at first light ... who could still be saved'); hard end on the break
+00:13:14:00,794.011,806.391,RC10 RADIO,"JAN ARNOLD CALL: faint satellite-line hiss only -- no drones, no wind, no music (Radio-JanArnold)"
+00:13:29:02,809.061,815.061,I04 IMPACT,reveal 4 (soft): 'Nobody heard from Rob Hall again'
+00:13:30:09,810.311,840.551,MUS3 MUSIC,"MUSIC SLOT 3: grief, the eight who died | mood: sorrowful, sparse, slow piano or solo cello, lots of space | YouTube Audio Library: 'sorrowful piano', 'sad', 'melancholy', 'requiem'; Mood=Sad; no vocals"
+00:15:34:18,934.591,948.431,K09 SFX,SIGNATURE reprise: the 2:10 clock; stops dead before the question
+00:16:01:26,961.871,1056.549,MUS4 MUSIC,"MUSIC SLOT 4: the Sherpa names and credits | mood: reflective, warm, quietly hopeful; slow piano/strings, resolves at the end | YouTube Audio Library: 'reflective', 'hopeful piano', 'emotional ambient', 'memories'; Mood=Calm or Inspirational; no vocals"
+00:01:05:08,65.270,177.360,MUS1 MUSIC PLACED,original score
+00:04:14:27,254.887,297.977,MUS_CLIMB MUSIC PLACED,The Road To Mordor - Ezra Lipp (YouTube Audio Library)
+00:06:06:28,366.950,440.110,MUS2 MUSIC PLACED,original score
+00:08:19:25,499.837,541.567,MUS_STORM MUSIC PLACED,Viral Dirge - Ryan Stasik (YouTube Audio Library)
+00:13:30:09,810.311,840.551,MUS3 MUSIC PLACED,original score
+00:16:01:26,961.871,1056.549,MUS4 MUSIC PLACED,original score

@@ -158,11 +158,13 @@ def design():
           sync=ts["clock_tick_accel_stop_01"]),
         C("I01", "impact", G + "impact_sub_01.flac", A("It's now two-ten", "s", -0.08), None, -11.0, 0, 0.5, 0.0,
           "reveal 1: 'It's now 2:10 / seventy minutes past the deadline' lands with the dead stop"),
+        # v4 hook h ("A storm is coming. ... in his place.") follows "Including Rob Hall himself.": the drone
+        # and the wind now carry through it to the title card (on v2/v3 the second phrase is used, as before)
         C("D01", "drone", G + "drone_tension_01.flac", A("And somewhere below him", "s", -1.2),
-          A("Including Rob Hall himself", "e", 4.0), -2.0, 3.0, 4.0, None,
+          A(["what you would have done in his place", "Including Rob Hall himself"], "e", 4.0), -2.0, 3.0, 4.0, None,
           "low tension under Hall's choice and the 'four people will be dead' promise", ramp=3.0),
         C("A02", "ambience", G + "wind_gusty_01.flac", A("And somewhere below him", "s", -1.5),
-          A("Including Rob Hall himself", "e", 6.0), -2.5, 2.5, 4.0, None,
+          A(["what you would have done in his place", "Including Rob Hall himself"], "e", 6.0), -2.5, 2.5, 4.0, None,
           "wind returns after the stop; carries over the title card (5.5 s, wind only)", offset=20.0),
     ])
     # ---------------------------------------------------------------- 2. setup (+ re-hook)
@@ -471,12 +473,42 @@ FIELDS = ["cue_id", "start_s", "end_s", "layer", "file", "gain_db", "fade_in_s",
           "file_offset_s", "loop", "ramp_db", "fx", "pan", "rate_start", "rate_end", "start_anchor", "end_anchor", "why", "notes"]
 
 
+# Narration edits after v2 (v3 cuts, v4 hook) move whole stretches of the story. Every cue follows its text,
+# but the air floor F01 is one loop laid from 0 s, so a different (gustier or calmer) part of it would fall
+# under each dead stop. On v3+ F01 is split at these lines (all inside speech, where the floor is masked):
+# each piece plays the loop from the point v2 played at the same narration moment, with 0.5 s cross-fades.
+FLOOR_SYNC = ["In the spring of 1996", "By four o'clock, snow was falling", "He and Hansen needed oxygen", "That's why rescue medicine has a rule",
+              "Hall, on the radio, was still trying", "There's one last thing worth remembering"]
+
+
+def floor_segments(c, tl, ver):
+    if ver in ("v1", "v2"):
+        return [c]
+    w2, r2, _ = timings.load(ver="v2")
+    tl2 = timings.Timeline(r2, timings.wav_seconds(w2))
+    segs = [(0.0, 0.0)]                                  # (start here, shift vs v2)
+    for ph in FLOOR_SYNC:
+        t, t2 = tl.find(ph)[0], tl2.find(ph)[0]
+        if abs((t - t2) - segs[-1][1]) > 0.005:      # a few ms of loop phase do not matter
+            segs.append((t, t - t2))
+    if len(segs) == 1:
+        return [c]
+    out = []
+    for i, (s, sh) in enumerate(segs):
+        last = i + 1 == len(segs)
+        out.append(dict(c, cue_id=c["cue_id"] + ("" if i == 0 else "abcdefgh"[i - 1]), start=T(s),
+                        end=c["end"] if last else T(segs[i + 1][0] + 0.5), offset=c["offset"] + s - sh,
+                        fin=c["fin"] if i == 0 else 0.5, fout=c["fout"] if last else 0.5,
+                        notes=f"air floor kept on v2's loop phase (shift {sh:+.3f} s vs v2)"))
+    return out
+
+
 def build(force_v1=False, out=HERE / "cue_sheet.csv"):
     wav, rows, ver = timings.load(force_v1)
     tl = timings.Timeline(rows, timings.wav_seconds(wav), wav)
     import soundfile as sf
     out_rows, missing = [], []
-    for c in design():
+    for c in [q for c0 in design() for q in (floor_segments(c0, tl, ver) if c0["cue_id"] == "F01" else [c0])]:
         if c["require"] and not tl.find(c["require"]):
             missing.append(f"{c['cue_id']} skipped (no '{c['require']}' in {ver})")
             continue

@@ -1,0 +1,26 @@
+== v5_lines/takes/s1007
+all chunks match
+== v5_lines/takes/s2007
+all chunks match
+== v5_lines/takes/s3007
+all chunks match
+== v5_lines/takes/s4007
+all chunks match
+== v5_lines/takes/s5007
+all chunks match
+== v5_lines/takes/s6007
+h_iw [00] altitude -> attitude
+      want: Next on Decision Altitude: Lukla, the runway with no second try. Subscribe, so you're there for the next decision.
+      got:  Next on Decision Attitude, Lukla, the runway with no second try. Subscribe so you're there for the next decision.
+
+round file lines (section reroll-list):
+h_iw 0
+== v5_lines/takes/s7
+all chunks match
+== v5_lines/takes/s8007
+h_iw [00] altitude -> attitude
+      want: Next on Decision Altitude: Lukla, the runway with no second try. Subscribe, so you're there for the next decision.
+      got:  Next on Decision Attitude, Lukla, the runway with no second try. Subscribe so you're there for the next decision.
+
+round file lines (section reroll-list):
+h_iw 0

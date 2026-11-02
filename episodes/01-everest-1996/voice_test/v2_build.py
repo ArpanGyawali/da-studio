@@ -4,6 +4,9 @@ regenerating any approved take (run with the wap-std chatterbox env's python).
     PY=/data/gpfs/projects/punim0401/Arpan/wap-std/envs/chatterbox/bin/python
     $PY v2_build.py            # full_story/0*.wav + v2_lines/takes/* -> full_v2/
     $PY v2_build.py v3         # v2 + the three creator-approved cuts of 30 Oct (EDITS_V3) -> full_v3/
+    $PY v2_build.py v4         # v3 + hook h after the cold open (EDITS_V4, clip from v4_lines/) -> full_v4/
+    $PY v2_build.py v5         # v4 + the closing "Next on Decision Altitude" line (EDITS_V5, v5_lines/) -> full_v5/
+    $PY v2_build.py v6         # v5 + the mid-video subscribe line at the end of 04_lens1 (EDITS_V6, v6_lines/) -> full_v6/
     NARR_OUT=/some/dir $PY v2_build.py v2    # rebuild a version elsewhere (reproducibility check)
 
 Inputs: full_story/0*_*.wav and the newest line rows of full_story/tts_lines.csv (the approved v1);
@@ -54,6 +57,9 @@ PARA, INPARA = 1.1, 0.8
 CLIPS = {   # hook -> take folder (all word-checked clean by slicecheck.py; see README v2)
     "h_a": "s19007", "h_b": "s12007", "h_c": "s13007", "h_d": "s1007",
     "h_e": "s20007", "h_f": "s5007", "h_g": "s12007",
+    "h_h": "v4_lines/takes/s7",        # v4 (a path: the take lives in v4_lines/; chosen of 10, README v4)
+    "h_i": "v5_lines/takes/s2007",     # v5 (calm delivery; chosen of 16 takes, README v5)
+    "h_jw": "v6_lines/takes/s4007",    # v6 (warm, then the turn back to tension; chosen of 24 takes, README v6)
 }
 
 SECTIONS = ["01_cold_open", "02_setup", "03_climb", "04_lens1", "05_turn", "06_triage", "07_lens2",
@@ -126,7 +132,35 @@ EDITS_V3 = [
                                  until="Hall, on the radio,", gap=PARA,
                                  note='script trim: "The accounts differ." (in-chunk sentence)')),
 ]
-VERSIONS = {"v2": EDITS, "v3": EDITS + EDITS_V3}
+# v4 (30 Oct 2026): one new hook line after the cold open, approved by the creator. A beat of silence
+# after "Including Rob Hall himself.", the line, then 1.5 s of quiet before the section gap (after_gap
+# counts through the 1.2 s section gap and 02_setup's 0.15 s lead-in: 1.5 + 1.2 + 0.15).
+EDITS_V4 = [
+    ("01_cold_open", "hook", dict(after="Including Rob Hall himself.", clip="h_h", before_gap=1.3, after_gap=2.85,
+                                  pm_after=True, _ver="v4",
+                                  note="hook h (v4): 1.3 s beat, the new line, 1.5 s before the section gap / title card")),
+]
+# v5 (2 Nov 2026): the closing line, approved by the creator, after the scripted 3 s silence that follows
+# "What would you have done?" (kept whole) and 1.5 s before "There's one last thing worth remembering."
+# A `replace` with nothing spoken removed: the clip goes in the middle of that 3 s room-tone gap and 0.75 s
+# of the gap's own room tone is taken out, so the quiet before the line is 3.0 s and after it 1.5 s.
+EDITS_V5 = [
+    ("09_close", "replace", dict(after="What would you have done?", until="There's one last thing worth remembering.",
+                                 clip="h_i", before_gap=3.0, after_gap=1.5, pm_after=True, _ver="v5",
+                                 note='closing line (v5): "Next on Decision Altitude: Lukla, ..." after the 3 s pause')),
+]
+# v6 (2 Nov 2026): the mid-video line, approved by the creator, at the end of 04_lens1: 1.0 s after "...judged
+# by a brain short of oxygen.", then the line; after_gap 1.5 = the quiet to "By four o'clock" through the 1.2 s
+# section gap and 05_turn's 0.15 s lead-in (the minimum here: the clip's 0.1 s margin + 0.05 s of section tail).
+EDITS_V6 = [
+    ("04_lens1", "hook", dict(after="judged by a brain short of oxygen.", clip="h_jw", before_gap=1.0, after_gap=1.501,
+                              _ver="v6", note="mid-video line (v6): subscribe, then back to the mountain")),
+]
+for _s, _k, _p in EDITS_V3:
+    _p["_ver"] = "v3"
+VERSIONS = {"v2": EDITS, "v3": EDITS + EDITS_V3, "v4": EDITS + EDITS_V3 + EDITS_V4,
+            "v5": EDITS + EDITS_V3 + EDITS_V4 + EDITS_V5, "v6": EDITS + EDITS_V3 + EDITS_V4 + EDITS_V5 + EDITS_V6}
+PREV = {"v3": "v2", "v4": "v3", "v5": "v4", "v6": "v5"}     # untouched_vs_<prev>.csv: every line kept from the previous version
 EDITS = VERSIONS[VERSION]
 
 MIDROLL_AFTER = {"03_climb": "h_b", "05_turn": "h_e"}
@@ -182,7 +216,7 @@ def find(units, text):
 
 
 def load_clip(name):
-    d = HERE / "v2_lines/takes" / CLIPS[name]
+    d = HERE / CLIPS[name] if "/" in CLIPS[name] else HERE / "v2_lines/takes" / CLIPS[name]
     x = read(d / f"{name}.wav")
     rows = [r for r in csv.DictReader(open(d / "tts_lines.csv", newline=""))
             if r["section"] == name and r["kind"] == "line"]
@@ -207,20 +241,21 @@ def ramps(n):
 
 
 _seed = [1000]
-_seed3 = [5000]      # v3 edits draw their room tone from their own seeds, so every v2 tone stays identical
+# each later version's edits draw their room tone from their own seeds, so every earlier tone stays identical
+_seedv = {"v3": [5000], "v4": [6000], "v5": [7000], "v6": [8000]}
 
 
-def tone(n):
-    _seed[0] += 1
-    return room_tone(max(n, 0), SR, -60.0, seed=_seed[0]).numpy().astype(np.float32)
+def tone(n, ver=None):
+    sd = _seedv[ver] if ver else _seed
+    sd[0] += 1
+    return room_tone(max(n, 0), SR, -60.0, seed=sd[0]).numpy().astype(np.float32)
 
 
 def tone3(n):
-    _seed3[0] += 1
-    return room_tone(max(n, 0), SR, -60.0, seed=_seed3[0]).numpy().astype(np.float32)
+    return tone(n, "v3")
 
 
-def block(parts):
+def block(parts, ver=None):
     """Concatenate pieces (room tone / clip) with 30 ms equal-power blends at their joins, without
     changing the total length: the incoming piece's head is blended with a fresh room-tone tail."""
     out = []
@@ -228,7 +263,7 @@ def block(parts):
         p = p.copy()
         if out and len(p) > XF:
             fi, fo = ramps(XF)
-            p[:XF] = p[:XF] * fi + tone(XF) * fo
+            p[:XF] = p[:XF] * fi + tone(XF, ver) * fo
         out.append(p)
     return np.concatenate(out) if out else np.zeros(0, np.float32)
 
@@ -273,7 +308,7 @@ def build(sec, rows, breaks, next_first_start, log, wcuts=None):
     for s, kind, p in EDITS:
         if s != sec:
             continue
-        meta = dict(section=sec, kind=kind, note=p.get("note", ""))
+        meta = dict(section=sec, kind=kind, note=p.get("note", ""), ver=p.get("_ver"))
         if kind == "prepend":
             ops.append((0.0, 0.0, [tone(int(round(p["secs"] * SR)))], dict(meta, after_line="(start of section)",
                         before_line=units[0]["text"], existing_gap_s="", target_gap_s="", inserted_s=p["secs"],
@@ -345,7 +380,7 @@ def build(sec, rows, breaks, next_first_start, log, wcuts=None):
             ra = p["before_gap"] - (pos - a_end) - MARGIN
             rb = after_gap - MARGIN - (min(b_start, virt_end) - until)
             assert ra >= 0.03 and rb >= 0.0, (sec, kind, p, ra, rb)
-            parts = [tone(int(round(ra * SR))), clip, tone(int(round(rb * SR)))]
+            parts = [tone(int(round(ra * SR)), p.get("_ver")), clip, tone(int(round(rb * SR)), p.get("_ver"))]
             for cl in clines:
                 cl["block_off"] = ra + cl["start"], ra + cl["end"]
             if p["after_gap"] is None and kind == "hook":      # the scripted pause now follows the clip
@@ -373,7 +408,7 @@ def build(sec, rows, breaks, next_first_start, log, wcuts=None):
         pieces.append(keep)
         segs.append((cur, p0, out_len))
         out_len += len(keep)
-        blk = block(parts) if parts else np.zeros(0, np.float32)
+        blk = block(parts, meta.get("ver")) if parts else np.zeros(0, np.float32)
         if meta["kind"] == "wcut":     # left: 30 ms over the quiet that continued; right: short fade-in of the word
             nr = meta["wcut_nr"]
             blk, tail = blk[:-nr].copy(), blk[-nr:]
@@ -537,14 +572,15 @@ def main():
                 w.writerow([q["section"], q["text"], f"{q['orig'][0]:.3f}", f"{q['start']:.3f}", q["identical"], q["sha1"]])
     n_id = sum(1 for q in all_lines if q["orig"] and q["identical"])
     print(f"total {total:.2f} s; {n_id} kept v1 lines bit-identical; {sum(1 for q in all_lines if not q['orig'])} new lines")
-    if VERSION != "v2":
-        vs_v2(all_lines)
+    if VERSION in PREV:
+        vs_prev(all_lines, PREV[VERSION])
 
 
-def vs_v2(all_lines):
-    """Every v2 line (v1 audio and hook clips) that v3 keeps unchanged must be sample-identical to v2
-    (+-50 ms; the word-cut line is compared piecewise by the v1 check above). Writes untouched_vs_v2.csv."""
-    V2 = HERE / "full_v2"
+def vs_prev(all_lines, prev):
+    """Every line of the previous version (v1 audio and hook clips) that this version keeps unchanged must be
+    sample-identical to it (+-50 ms; a word-cut line is compared piecewise by the v1 check above).
+    Writes untouched_vs_<prev>.csv."""
+    V2 = HERE / f"full_{prev}"
     v2 = [r for r in csv.DictReader(open(V2 / "tts_lines.csv", newline=""))]
     mine = {}
     for q in all_lines:
@@ -565,12 +601,12 @@ def vs_v2(all_lines):
         same = np.array_equal(x2[a2:b2], x3[a3:a3 + (b2 - a2)])
         n_same += same
         rows.append([sec, r["text"], r["start"], f"{q['start']:.3f}", same])
-        assert same, ("v3 differs from v2", sec, r["text"])
-    with open(OUT / "untouched_vs_v2.csv", "w", newline="") as f:
+        assert same, (f"{VERSION} differs from {prev}", sec, r["text"])
+    with open(OUT / f"untouched_vs_{prev}.csv", "w", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["section", "line", "v2_start_s", f"{VERSION}_start_s", "identical_samples_vs_v2"])
+        w.writerow(["section", "line", f"{prev}_start_s", f"{VERSION}_start_s", f"identical_samples_vs_{prev}"])
         w.writerows(rows)
-    print(f"vs v2: {n_same} of {len(v2)} v2 lines sample-identical in {VERSION}; "
+    print(f"vs {prev}: {n_same} of {len(v2)} {prev} lines sample-identical in {VERSION}; "
           f"{sum(1 for r in rows if r[3] == '')} removed/changed: " + "; ".join(r[1][:50] for r in rows if r[3] == ""))
 
 

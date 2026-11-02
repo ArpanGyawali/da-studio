@@ -1,0 +1,7 @@
+section,idx,kind,role,delivery,text,spoken,start,end,seed
+h_j,0,line,host,calm,"Every episode, we stop at one decision like this. Subscribe, and you'll be there for the next one.","Every episode, we stop at one decision like this. Subscribe, and you'll be there for the next one.",0.15,6.63,4007
+h_j,1,line,host,calm,"Now, back to the mountain.","Now, back to the mountain.",7.27,8.70,4008
+h_jw,0,line,host,warm,"Every episode, we stop at one decision like this. Subscribe, and you'll be there for the next one.","Every episode, we stop at one decision like this. Subscribe, and you'll be there for the next one.",0.15,5.52,4007
+h_jw,1,line,host,suspense,"Now, back to the mountain.","Now, back to the mountain.",6.62,8.56,4008
+h_jc,0,line,host,calm,"Every episode, we stop at one decision like this. Subscribe, and you'll be there for the next one.","Every episode, we stop at one decision like this. Subscribe, and you'll be there for the next one.",0.15,6.63,4007
+h_jc,1,line,host,suspense,"Now, back to the mountain.","Now, back to the mountain.",7.73,9.67,4008

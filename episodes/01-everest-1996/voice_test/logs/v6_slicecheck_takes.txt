@@ -1,0 +1,33 @@
+== v6_lines/takes/s7
+all chunks match
+== v6_lines/takes/s1007
+h_jc [01] - -> why go
+      want: Now, back to the mountain.
+      got:  Now, back to the mountain. Why go?
+h_jw [00] at -> a
+      want: Every episode, we stop at one decision like this. Subscribe, and you'll be there for the next one.
+      got:  Every episode, we stop a one decision like this. Subscribe and you'll be there for the next one.
+h_jw [01] - -> why go
+      want: Now, back to the mountain.
+      got:  Now, back to the mountain. Why go?
+
+round file lines (section reroll-list):
+h_jc 1
+h_jw 0,1
+== v6_lines/takes/s2007
+all chunks match
+== v6_lines/takes/s3007
+all chunks match
+== v6_lines/takes/s4007
+all chunks match
+== v6_lines/takes/s5007
+all chunks match
+== v6_lines/takes/s6007
+all chunks match
+== v6_lines/takes/s8007
+h_j [01] mountain -> mountains
+      want: Now, back to the mountain.
+      got:  Now, back to the mountains.
+
+round file lines (section reroll-list):
+h_j 1

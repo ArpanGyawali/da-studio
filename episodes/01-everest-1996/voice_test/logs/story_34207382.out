@@ -1,0 +1,75 @@
+job 34207382 on spartan-gpgpu103.hpc.unimelb.edu.au at 2026-11-02T16:37:23+11:00: hooks configs/story/cb_am_onyx_s3.json 7 1007 2007 3007 v6_lines
+NVIDIA A100 80GB PCIe
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 12 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+h_j: Mid-video line (04_lens1, after "...judged by a brain short of oxygen."), calm throughout
+  [00] <calm> Every episode, we stop at one decision like this. Subscribe, and you'll be there for the next one.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [01] <calm> Now, back to the mountain.
+  -> h_j.wav: 8.4 s of audio in 4 s (119 s audio per minute)
+h_jw: Same line: warm, then the turn back to tension
+  [00] <warm> Every episode, we stop at one decision like this. Subscribe, and you'll be there for the next one.
+  [01] <suspense> Now, back to the mountain.
+  -> h_jw.wav: 8.9 s of audio in 4 s (138 s audio per minute)
+h_jc: Same line: calm, then the turn back to tension
+  [00] <calm> Every episode, we stop at one decision like this. Subscribe, and you'll be there for the next one.
+  [01] <suspense> Now, back to the mountain.
+  -> h_jc.wav: 9.2 s of audio in 4 s (142 s audio per minute)
+Done: 27 s of audio in 12 s on NVIDIA A100 80GB PCIe (132 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+h_j: Mid-video line (04_lens1, after "...judged by a brain short of oxygen."), calm throughout
+  [00] <calm> Every episode, we stop at one decision like this. Subscribe, and you'll be there for the next one.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [01] <calm> Now, back to the mountain.
+  -> h_j.wav: 8.6 s of audio in 4 s (125 s audio per minute)
+h_jw: Same line: warm, then the turn back to tension
+  [00] <warm> Every episode, we stop at one decision like this. Subscribe, and you'll be there for the next one.
+  [01] <suspense> Now, back to the mountain.
+  -> h_jw.wav: 10.5 s of audio in 5 s (137 s audio per minute)
+h_jc: Same line: calm, then the turn back to tension
+  [00] <calm> Every episode, we stop at one decision like this. Subscribe, and you'll be there for the next one.
+  [01] <suspense> Now, back to the mountain.
+  -> h_jc.wav: 10.3 s of audio in 5 s (137 s audio per minute)
+Done: 29 s of audio in 13 s on NVIDIA A100 80GB PCIe (133 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+h_j: Mid-video line (04_lens1, after "...judged by a brain short of oxygen."), calm throughout
+  [00] <calm> Every episode, we stop at one decision like this. Subscribe, and you'll be there for the next one.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [01] <calm> Now, back to the mountain.
+  -> h_j.wav: 8.5 s of audio in 4 s (125 s audio per minute)
+h_jw: Same line: warm, then the turn back to tension
+  [00] <warm> Every episode, we stop at one decision like this. Subscribe, and you'll be there for the next one.
+  [01] <suspense> Now, back to the mountain.
+  -> h_jw.wav: 8.3 s of audio in 4 s (133 s audio per minute)
+h_jc: Same line: calm, then the turn back to tension
+  [00] <calm> Every episode, we stop at one decision like this. Subscribe, and you'll be there for the next one.
+  [01] <suspense> Now, back to the mountain.
+  -> h_jc.wav: 9.0 s of audio in 4 s (139 s audio per minute)
+Done: 26 s of audio in 12 s on NVIDIA A100 80GB PCIe (132 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA A100 80GB PCIe in 10 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+h_j: Mid-video line (04_lens1, after "...judged by a brain short of oxygen."), calm throughout
+  [00] <calm> Every episode, we stop at one decision like this. Subscribe, and you'll be there for the next one.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  [01] <calm> Now, back to the mountain.
+  -> h_j.wav: 8.1 s of audio in 4 s (126 s audio per minute)
+h_jw: Same line: warm, then the turn back to tension
+  [00] <warm> Every episode, we stop at one decision like this. Subscribe, and you'll be there for the next one.
+  [01] <suspense> Now, back to the mountain.
+  -> h_jw.wav: 8.5 s of audio in 4 s (134 s audio per minute)
+h_jc: Same line: calm, then the turn back to tension
+  [00] <calm> Every episode, we stop at one decision like this. Subscribe, and you'll be there for the next one.
+  [01] <suspense> Now, back to the mountain.
+  -> h_jc.wav: 8.5 s of audio in 4 s (137 s audio per minute)
+Done: 25 s of audio in 11 s on NVIDIA A100 80GB PCIe (132 s of audio per minute of compute)
+wall time: 126 s

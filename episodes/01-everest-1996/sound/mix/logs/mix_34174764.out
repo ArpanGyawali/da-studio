@@ -1,0 +1,597 @@
+narration v5: 1035.5 s, mix 1056.5 s; speech frames 80 %
+foley: 35 cues; voice guard max -17.4 dB
+music (music_slots.json): ['MUS1', 'MUS_CLIMB', 'MUS2', 'MUS_STORM', 'MUS3', 'MUS4']; guard max -7.1 dB
+pre-master -16.31 LUFS -> gain +2.31 dB
+limiter ceiling -1.50 dBFS, max gain reduction -3.5 dB, mix -14.04 LUFS, TP -1.20 dBTP
+{
+ "mix": {
+  "lufs_i": -14.04,
+  "true_peak_dbtp": -1.2,
+  "limiter_ceiling_dbfs": -1.5,
+  "max_gain_reduction_db": -3.52,
+  "master_gain_db": 2.44,
+  "clipped_samples": 0
+ },
+ "stems": {
+  "dialog": {
+   "lufs_i": -13.78,
+   "true_peak_dbtp": -1.0,
+   "max_short_term": -10.74
+  },
+  "ambience": {
+   "lufs_i": -33.56,
+   "true_peak_dbtp": -9.19,
+   "max_short_term": -22.28
+  },
+  "drones": {
+   "lufs_i": -33.89,
+   "true_peak_dbtp": -8.65,
+   "max_short_term": -25.12
+  },
+  "sfx": {
+   "lufs_i": -26.92,
+   "true_peak_dbtp": -3.65,
+   "max_short_term": -20.18
+  },
+  "foley": {
+   "lufs_i": -31.56,
+   "true_peak_dbtp": -3.17,
+   "max_short_term": -23.8
+  },
+  "music": {
+   "lufs_i": -32.64,
+   "true_peak_dbtp": -11.21,
+   "max_short_term": -22.37
+  }
+ },
+ "under_speech": {
+  "ambience": {
+   "max_short_term_lufs": -22.53
+  },
+  "drones": {
+   "max_short_term_lufs": -25.12
+  },
+  "sfx": {
+   "max_short_term_lufs": -21.87
+  },
+  "foley": {
+   "max_short_term_lufs": -27.24
+  },
+  "music": {
+   "max_short_term_lufs": -28.98
+  },
+  "all_beds": {
+   "max_short_term_lufs": -21.69,
+   "median_short_term_lufs": -34.69,
+   "rule": "<= -20 LUFS-S",
+   "pass_": true,
+   "momentary_median_in_speech": -35.75,
+   "momentary_median_in_gaps": -35.33,
+   "duck_curve_mean_in_speech": 0.959,
+   "duck_depth_db_in_speech": {
+    "ambience": -11.5,
+    "drones": -9.6,
+    "ticks/sfx": -3.8
+   }
+  },
+  "loudest_windows_over_-22": [
+   {
+    "window_s": "337.9-340.9",
+    "bed_short_term_lufs": -21.7,
+    "cues": [
+     "F01a",
+     "D03",
+     "A05b",
+     "FL12",
+     "FL13",
+     "P01",
+     "K06"
+    ]
+   },
+   {
+    "window_s": "42.1-45.1",
+    "bed_short_term_lufs": -21.7,
+    "cues": [
+     "F01",
+     "A02",
+     "D01"
+    ]
+   }
+  ]
+ },
+ "silence_windows": {
+  "before/under 'Beck Weathers stood up'": {
+   "start_s": 748.07,
+   "end_s": 753.99,
+   "bed_momentary_max_lufs": -35.3,
+   "bed_momentary_median_lufs": -36.7
+  },
+  "Jan Arnold call (hiss only)": {
+   "start_s": 785.48,
+   "end_s": 805.79,
+   "bed_momentary_max_lufs": -33.9,
+   "bed_momentary_median_lufs": -41.5
+  },
+  "dead stop 'It's now two-ten' (impact tail only)": {
+   "start_s": 18.2,
+   "end_s": 24.25,
+   "bed_momentary_max_lufs": -24.4,
+   "bed_momentary_median_lufs": -46.1
+  },
+  "dead stop 'So he waited'": {
+   "start_s": 340.8,
+   "end_s": 343.61,
+   "bed_momentary_max_lufs": -20.9,
+   "bed_momentary_median_lufs": -46.8
+  },
+  "'They weren't.' (impact only)": {
+   "start_s": 467.86,
+   "end_s": 470.66,
+   "bed_momentary_max_lufs": -16.3,
+   "bed_momentary_median_lufs": -27.6
+  },
+  "mid-roll 1 break": {
+   "start_s": 364.25,
+   "end_s": 367.15,
+   "bed_momentary_max_lufs": -46.3,
+   "bed_momentary_median_lufs": -46.9
+  },
+  "pause before 'What would you have done?'": {
+   "start_s": 948.53,
+   "end_s": 949.08,
+   "bed_momentary_max_lufs": -28.3,
+   "bed_momentary_median_lufs": -44.8
+  }
+ },
+ "foley": {
+  "cues": 35,
+  "momentary_max_lufs": -16.6,
+  "momentary_median_active_lufs": -34.0,
+  "momentary_median_in_gaps_lufs": -31.9,
+  "foley_minus_beds_db": {
+   "median": 0.5,
+   "p10": -8.5,
+   "p90": 9.6
+  },
+  "foley_minus_dialog_during_speech_db": {
+   "median": -19.9,
+   "p95": -11.4,
+   "max": -9.0,
+   "windows": 1317,
+   "windows_over_minus8": 0,
+   "rule": "<= -8 dB"
+  },
+  "voice_guard_max_reduction_db": -17.4,
+  "voice_guard_events_over_4db": [
+   {
+    "t_s": 94.1,
+    "max_cut_db": -5.7,
+    "cues": [
+     "FL01"
+    ]
+   },
+   {
+    "t_s": 149.8,
+    "max_cut_db": -4.8,
+    "cues": [
+     "FL03"
+    ]
+   },
+   {
+    "t_s": 200.0,
+    "max_cut_db": -7.6,
+    "cues": [
+     "FL04",
+     "FL05",
+     "FL06"
+    ]
+   },
+   {
+    "t_s": 201.8,
+    "max_cut_db": -7.6,
+    "cues": [
+     "FL06"
+    ]
+   },
+   {
+    "t_s": 207.2,
+    "max_cut_db": -13.0,
+    "cues": [
+     "FL06",
+     "FL07"
+    ]
+   },
+   {
+    "t_s": 258.4,
+    "max_cut_db": -4.5,
+    "cues": [
+     "FL08",
+     "FL09",
+     "FL10"
+    ]
+   },
+   {
+    "t_s": 264.4,
+    "max_cut_db": -10.5,
+    "cues": [
+     "FL08",
+     "FL09",
+     "FL10"
+    ]
+   },
+   {
+    "t_s": 327.4,
+    "max_cut_db": -12.2,
+    "cues": [
+     "FL12",
+     "FL13"
+    ]
+   },
+   {
+    "t_s": 335.4,
+    "max_cut_db": -5.9,
+    "cues": [
+     "FL12",
+     "FL13"
+    ]
+   },
+   {
+    "t_s": 340.3,
+    "max_cut_db": -6.1,
+    "cues": [
+     "FL12",
+     "FL13"
+    ]
+   },
+   {
+    "t_s": 463.9,
+    "max_cut_db": -12.0,
+    "cues": [
+     "FL16"
+    ]
+   },
+   {
+    "t_s": 512.3,
+    "max_cut_db": -17.4,
+    "cues": [
+     "FL21",
+     "FL22"
+    ]
+   },
+   {
+    "t_s": 518.1,
+    "max_cut_db": -9.5,
+    "cues": [
+     "FL21",
+     "FL22"
+    ]
+   },
+   {
+    "t_s": 527.7,
+    "max_cut_db": -6.7,
+    "cues": [
+     "FL23",
+     "FL24"
+    ]
+   },
+   {
+    "t_s": 533.1,
+    "max_cut_db": -6.0,
+    "cues": [
+     "FL24"
+    ]
+   },
+   {
+    "t_s": 537.4,
+    "max_cut_db": -9.0,
+    "cues": [
+     "FL25"
+    ]
+   },
+   {
+    "t_s": 855.9,
+    "max_cut_db": -7.0,
+    "cues": [
+     "FL32"
+    ]
+   },
+   {
+    "t_s": 866.2,
+    "max_cut_db": -11.9,
+    "cues": [
+     "FL32"
+    ]
+   },
+   {
+    "t_s": 957.6,
+    "max_cut_db": -6.4,
+    "cues": [
+     "FL33"
+    ]
+   },
+   {
+    "t_s": 962.0,
+    "max_cut_db": -7.6,
+    "cues": [
+     "FL33"
+    ]
+   },
+   {
+    "t_s": 963.8,
+    "max_cut_db": -5.2,
+    "cues": [
+     "FL33"
+    ]
+   },
+   {
+    "t_s": 974.1,
+    "max_cut_db": -5.0,
+    "cues": [
+     "FL33"
+    ]
+   },
+   {
+    "t_s": 983.1,
+    "max_cut_db": -4.6,
+    "cues": [
+     "FL34",
+     "FL35"
+    ]
+   }
+  ],
+  "foley_bus_limiter_max_gr_db": -4.2,
+  "carve": "beds dip up to 6.0 dB in the foley band + 2.5 dB broadband, following each foley cue"
+ },
+ "music": {
+  "config": "music/music_slots.json",
+  "duck_db": -9.0,
+  "guard_db": 18.0,
+  "slots": {
+   "MUS1": {
+    "file": "music/score/MUS1_setup.wav",
+    "start_s": 65.27,
+    "end_s": 177.36,
+    "slot_seconds": 112.09,
+    "file_seconds": 112.09,
+    "gain_db": -5.0,
+    "duck_db": -9.0,
+    "music_minus_voice_in_words_db": {
+     "median": -20.7,
+     "max": 1.9
+    },
+    "music_momentary_median_in_words_lufs": -34.7,
+    "music_momentary_median_in_gaps_lufs": -28.9,
+    "music_momentary_max_lufs": -24.5
+   },
+   "MUS_CLIMB": {
+    "file": "music/library/MUS_CLIMB_final_road_to_mordor.wav",
+    "start_s": 254.887,
+    "end_s": 297.977,
+    "slot_seconds": 43.09,
+    "file_seconds": 43.09,
+    "gain_db": -7.0,
+    "duck_db": -9.0,
+    "music_minus_voice_in_words_db": {
+     "median": -21.6,
+     "max": -5.9
+    },
+    "music_momentary_median_in_words_lufs": -35.3,
+    "music_momentary_median_in_gaps_lufs": -31.5,
+    "music_momentary_max_lufs": -27.1
+   },
+   "MUS2": {
+    "file": "music/score/MUS2_lens1.wav",
+    "start_s": 366.95,
+    "end_s": 440.11,
+    "slot_seconds": 73.16,
+    "file_seconds": 73.16,
+    "gain_db": -5.0,
+    "duck_db": -9.0,
+    "music_minus_voice_in_words_db": {
+     "median": -20.7,
+     "max": 3.9
+    },
+    "music_momentary_median_in_words_lufs": -34.6,
+    "music_momentary_median_in_gaps_lufs": -31.5,
+    "music_momentary_max_lufs": -23.0
+   },
+   "MUS_STORM": {
+    "file": "music/library/MUS_STORM_viral_dirge.wav",
+    "start_s": 499.837,
+    "end_s": 541.567,
+    "slot_seconds": 41.73,
+    "file_seconds": 41.73,
+    "gain_db": -4.0,
+    "duck_db": -9.0,
+    "music_minus_voice_in_words_db": {
+     "median": -20.1,
+     "max": 5.5
+    },
+    "music_momentary_median_in_words_lufs": -33.4,
+    "music_momentary_median_in_gaps_lufs": -30.5,
+    "music_momentary_max_lufs": -26.6
+   },
+   "MUS3": {
+    "file": "music/score/MUS3_eight.wav",
+    "start_s": 810.311,
+    "end_s": 840.551,
+    "slot_seconds": 30.24,
+    "file_seconds": 30.24,
+    "gain_db": -4.5,
+    "duck_db": -9.0,
+    "music_minus_voice_in_words_db": {
+     "median": -20.8,
+     "max": 2.6
+    },
+    "music_momentary_median_in_words_lufs": -34.9,
+    "music_momentary_median_in_gaps_lufs": -27.9,
+    "music_momentary_max_lufs": -23.2
+   },
+   "MUS4": {
+    "file": "music/score/MUS4_names.wav",
+    "start_s": 961.871,
+    "end_s": 1056.549,
+    "slot_seconds": 94.678,
+    "file_seconds": 81.677,
+    "gain_db": -4.5,
+    "duck_db": -9.0,
+    "music_minus_voice_in_words_db": {
+     "median": -20.7,
+     "max": -1.6
+    },
+    "music_momentary_median_in_words_lufs": -34.7,
+    "music_momentary_median_in_gaps_lufs": -28.7,
+    "music_momentary_max_lufs": -20.7
+   }
+  },
+  "music_minus_voice_during_words_db": {
+   "median": -20.7,
+   "p5": -27.9,
+   "p95": -13.1,
+   "max": 5.5,
+   "windows": 2759,
+   "windows_closer_than_18db": 572,
+   "rule": "about 18-22 dB under the voice during words; never closer than 18 dB"
+  },
+  "music_minus_voice_while_a_word_sounds_db": {
+   "median": -21.0,
+   "p95": -16.3,
+   "max": -12.6,
+   "windows": 2537,
+   "windows_closer_than_18db": 362,
+   "definition": "400 ms windows fully inside speech with the voice within 6 dB of its median (-14.0 LUFS-M); the all-speech-windows figure above also counts word tails where the voice itself is quiet"
+  },
+  "music_momentary_median_in_words_lufs": -34.6,
+  "music_momentary_median_in_gaps_lufs": -29.1,
+  "rise_in_gaps_db": 5.6,
+  "music_short_term_max_lufs": -22.4,
+  "beds_plus_music_under_speech": {
+   "max_short_term_lufs": -21.69,
+   "rule": "<= -20 LUFS-S",
+   "pass_": true
+  },
+  "no_music_zones": {
+   "Jan Arnold call": {
+    "start_s": 793.41,
+    "end_s": 806.79,
+    "music_peak_dbfs": "digital silence"
+   },
+   "'So he waited' dead stop": {
+    "start_s": 340.2,
+    "end_s": 343.61,
+    "music_peak_dbfs": "digital silence"
+   },
+   "Weathers near-silence": {
+    "start_s": 745.57,
+    "end_s": 753.99,
+    "music_peak_dbfs": "digital silence"
+   }
+  },
+  "guard_max_reduction_db": -7.1,
+  "guard_events_over_2db": [
+   {
+    "t_s": 105.1,
+    "max_cut_db": -7.0
+   },
+   {
+    "t_s": 111.6,
+    "max_cut_db": -2.8
+   },
+   {
+    "t_s": 129.9,
+    "max_cut_db": -6.2
+   },
+   {
+    "t_s": 273.4,
+    "max_cut_db": -7.1
+   },
+   {
+    "t_s": 283.8,
+    "max_cut_db": -4.6
+   },
+   {
+    "t_s": 290.4,
+    "max_cut_db": -3.6
+   },
+   {
+    "t_s": 402.2,
+    "max_cut_db": -2.1
+   },
+   {
+    "t_s": 409.0,
+    "max_cut_db": -5.6
+   },
+   {
+    "t_s": 426.2,
+    "max_cut_db": -3.0
+   },
+   {
+    "t_s": 429.9,
+    "max_cut_db": -2.5
+   },
+   {
+    "t_s": 500.7,
+    "max_cut_db": -2.3
+   },
+   {
+    "t_s": 525.2,
+    "max_cut_db": -2.0
+   },
+   {
+    "t_s": 810.9,
+    "max_cut_db": -2.6
+   },
+   {
+    "t_s": 975.1,
+    "max_cut_db": -2.0
+   },
+   {
+    "t_s": 982.6,
+    "max_cut_db": -6.9
+   },
+   {
+    "t_s": 990.1,
+    "max_cut_db": -5.7
+   },
+   {
+    "t_s": 991.5,
+    "max_cut_db": -5.7
+   },
+   {
+    "t_s": 996.8,
+    "max_cut_db": -4.2
+   },
+   {
+    "t_s": 1006.8,
+    "max_cut_db": -3.1
+   },
+   {
+    "t_s": 1012.0,
+    "max_cut_db": -5.5
+   },
+   {
+    "t_s": 1014.3,
+    "max_cut_db": -3.8
+   },
+   {
+    "t_s": 1017.2,
+    "max_cut_db": -2.9
+   },
+   {
+    "t_s": 1024.3,
+    "max_cut_db": -5.5
+   }
+  ],
+  "music_minus_dialog_by_octave_during_words_db": {
+   "63": -8.4,
+   "125": -20.3,
+   "250": -23.0,
+   "500": -23.6,
+   "1000": -21.2,
+   "2000": -21.7,
+   "4000": -19.2,
+   "8000": -22.6
+  },
+  "note": "the music level per band relative to the dialog while words are spoken (stems after the master gain)"
+ }
+}
