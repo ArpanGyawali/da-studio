@@ -1,0 +1,146 @@
+{
+ "1": {
+  "ref": "दो बजकर दस। दस मई, सन छियानवे।",
+  "hi": "दो बच्कर दस, दस मैं, संच्यानवे",
+  "en": "Doh Bachkar Das, Das Mai, Sanjhyaanwe.",
+  "word_acc": 0.444,
+  "cer": 0.235
+ },
+ "2": {
+  "ref": "रॉब हॉल, दुनिया की चोटी पर खड़े हैं।",
+  "hi": "रोब होल, दूनिया की चोटी पर कहडे है",
+  "en": "Rob Hall is standing on the tip of the world.",
+  "word_acc": 0.923,
+  "cer": 0.133
+ },
+ "3": {
+  "ref": "महीने भर से, क्लाइंट्स को एक ही बात: टर्नअराउंड टाइम, एक बजे। चोटी कितनी भी पास हो, लौटना है।",
+  "hi": "महीने बर से, कलाईन्द को एक ही बात टरन औराून ताईम, एक बजे, चोटी कितनी भी पास हो, लोटना है.",
+  "en": "Clients have to turn around at 1 o'clock every month. No matter how close they are, they have to return.",
+  "word_acc": 0.636,
+  "cer": 0.205
+ },
+ "4": {
+  "ref": "और अब, दो बजकर दस।",
+  "hi": "और दो बच्कर दस",
+  "en": "and now doh bhajkar das",
+  "word_acc": 0.4,
+  "cer": 0.273
+ },
+ "5": {
+  "ref": "डेडलाइन को गुज़रे सत्तर मिनट।",
+  "hi": "देडलाएन को गुजरे सत्टर मिनात",
+  "en": "Deadline Ko Guzre 70 Minutes",
+  "word_acc": 0.5,
+  "cer": 0.25
+ },
+ "6": {
+  "ref": "नीचे एक क्लाइंट है, जिसे हॉल मनाकर फिर लाए, जो यहाँ एक बार नाकाम हो चुके हैं। हॉल के सामने दो रास्ते: लौटाएँ, या इंतज़ार करें।",
+  "hi": "निचे एक client है, जिसे haul मनाकर फिर लाई, जो यहा एद बार नाकाम हो चुके है, haul के सामने दो रास्ते, लोटाएं या इंतदार करें.",
+  "en": "There is a client down there, who has refused to go to the hall and brought it back, which has been useless for the last 8 times. There are two ways in front of the hall. Come back or wait.",
+  "word_acc": 0.766,
+  "cer": 0.309
+ },
+ "7": {
+  "ref": "बरसों में उन्होंने, एवरेस्ट के सबसे सावधान गाइड्स में साख बनाई है।",
+  "hi": "बरसो में उनहुने अवरेष्ट के सबसे सावदान गाईट्स में साक बनाई है",
+  "en": "In the last few years, he has been one of the most important guides of Everest.",
+  "word_acc": 0.682,
+  "cer": 0.188
+ },
+ "8": {
+  "ref": "छत्तीस घंटों में, उनकी टीम के चार लोग मर चुके होंगे। ख़ुद रॉब हॉल भी।",
+  "hi": "उनकी ठीमके चारलोग मर चुके होंगे खॉड्राब हाल भी",
+  "en": "In 36 hours, four of their team members must have died. Even Rob Hall himself.",
+  "word_acc": 0.538,
+  "cer": 0.3
+ },
+ "9": {
+  "ref": "तूफ़ान आ रहा है। थमने तक, आठ लोग मर चुके होंगे।",
+  "hi": "तूफान आँराहा है, तमने तक आर्ट लोग मर चुके हूंगे",
+  "en": "Tufan a raha hai. Thamne tak aath log mar chuke honge.",
+  "word_acc": 0.688,
+  "cer": 0.136
+ },
+ "10": {
+  "ref": "ये कहानी है उस एक फ़ैसले की, जिस पर सब टिका था: एक सावधान इंसान ने वो क्यों किया, उनकी जगह आप होते, तो क्या करते?",
+  "hi": "ये कहानी है उसे एक फैषले की, जिस पर सब दिका था, एक सावदान अनसान ने वो क्यों किया, उनकी जग आप होते, तो क्या करते?",
+  "en": "This is the story of a decision that was made by a common man. What would you do if you were in their place?",
+  "word_acc": 0.842,
+  "cer": 0.113
+ },
+ "11": {
+  "ref": "सन छियानवे के वसंत में, एवरेस्ट पर भरोसे का नाम था, रॉब हॉल। पैंतीस साल के न्यूज़ीलैंडर, जो नब्बे से पंचानवे तक, उनतालीस लोगों को चोटी पहुँचा चुके थे।",
+  "hi": "सन च्यानवे के वसन्त में एव्रेस पर भरोसे का नाम था रोब होल प्यटीस साल के नूजिलेंटर जो नबबे से पन्चानवे तक उन तालीस लोगो को चोटी पहुचा चुके ते",
+  "en": "At the time of San Jhiyanwe, he was the name of the trustee on Everest, Rob Hall. The 35-year-old New Zealander, who had reached 40 people in the last 90-55 years, had been injured.",
+  "word_acc": 0.741,
+  "cer": 0.132
+ },
+ "12": {
+  "ref": "उनकी कंपनी, एडवेंचर कंसल्टेंट्स, हर क्लाइंट से लेती थी, पैंसठ हज़ार डॉलर।",
+  "hi": "उनकी कमपनी अद्वेंच्या कंसर्टेन्स हर ट्लाएंच से लेती ती पैंसेट हजार डालर.",
+  "en": "Their company, Adventure Concerts, used to buy from every client for $65,000.",
+  "word_acc": 0.48,
+  "cer": 0.306
+ },
+ "13": {
+  "ref": "पर असल में क्लाइंट्स पैसा दे रहे थे, उनकी सूझबूझ के लिए। और उस सूझबूझ का निचोड़ था, एक नियम।",
+  "hi": "अपर असल में क्लाँईच पैसा दे रहे दे उनकी सुजबुच के लिए और उस सुजबुच का निचोड ता एक नियम",
+  "en": "But actually, clients were paying for their thoughts. And that thought was a rule.",
+  "word_acc": 0.697,
+  "cer": 0.222
+ },
+ "14": {
+  "ref": "वापसी का वक़्त तय करो, उस पर टिको।",
+  "hi": "वापसी का वक्त ताए करो उस पर टिको",
+  "en": "Try to return to it and stick to it.",
+  "word_acc": 0.818,
+  "cer": 0.059
+ },
+ "15": {
+  "ref": "हॉल ने टीम से कहा, ये शायद दोपहर एक बजे होगा, और चोटी कितनी भी पास हो, सब लौटेंगे।",
+  "hi": "अल ने team से कहा, ये शायत दोपहर एक बजे होगा और चोटी कितनी पी पास हो, सब लाटेंगे",
+  "en": "Hall said to the team that it might be 2 p.m. at 1 p.m. and no matter how close they are, they will return.",
+  "word_acc": 0.793,
+  "cer": 0.184
+ },
+ "16": {
+  "ref": "इरादा पक्का हो, उन्होंने कहा, तो कोई भी बेवक़ूफ़ ये पहाड़ चढ़ जाए। असली हुनर है, ज़िंदा लौटना।",
+  "hi": "इरादा पक्का हो, उनो ने कहा, तो कोई भी बेवकुफ ये पहार चवट जाए, आसली हुनर है, जिन्दा लोटना.",
+  "en": "irada pakka ho. Ono ne kaha, to koi bhi bevakuf ye pahaar chad jaye. Asli hunar hai, zinda lotna.",
+  "word_acc": 0.833,
+  "cer": 0.146
+ },
+ "17": {
+  "ref": "एक क्लाइंट ये चुभन ख़ूब जानता था। डग हैन्सन, सिएटल के छियालीस साल के डाक कर्मचारी।",
+  "hi": "एक ख्लाएंट ये चुबहन खुब जानता था दुग हेंसन सीईटल के च्याली साल के दाख कर्मचारी",
+  "en": "A client, he knew Dug Henson, a 46-year-old C.A.T.L. dark karmachari.",
+  "word_acc": 0.656,
+  "cer": 0.268
+ },
+ "18": {
+  "ref": "एक साल पहले, हॉल के सन पंचानवे के एक्सपीडिशन में, गहरी बर्फ़ और देर की वजह से, उन्हें चोटी से बस तीन सौ तीस फ़ुट नीचे से, लौटना पड़ा था।",
+  "hi": "एक साल पहले, हाल के सन्ट पन्चानवे के एकस्पिटिषन में ग़री बर्फ और देर की वज़ा से उनहे चोटी से बस तींसो तीस फुट नीचे से लोटना पडा था.",
+  "en": "One year ago, Hall's son, Gharibarf and Deir had to return from Chhoti at 330 feet.",
+  "word_acc": 0.761,
+  "cer": 0.109
+ },
+ "19": {
+  "ref": "हॉल को उनके लिए बुरा लगा। हैन्सन को दोबारा मनाया, और फ़ीस भी घटाई।",
+  "hi": "रोई को उनके लिए बूरा लगा हैंसन को दोबारा मनाया और फीज भी गताई",
+  "en": "Huy felt bad for them. Henson again celebrated. And fees were also reduced.",
+  "word_acc": 0.792,
+  "cer": 0.194
+ },
+ "20": {
+  "ref": "ये काम निपटाकर, इससे छुटकारा चाहता हूँ, वो बोले। दोबारा यहाँ न आना पड़े।",
+  "hi": "ये काम निप्ताकर, इस से चुटकारा चाहता हूँ, वो बोले, दोबारा यहान ना आना पड़े.",
+  "en": "I want to get rid of this work by saying that I don't have to come here again.",
+  "word_acc": 0.739,
+  "cer": 0.094
+ },
+ "mean": {
+  "word_acc": 0.686,
+  "cer": 0.193
+ }
+}

@@ -1,0 +1,1158 @@
+{
+ "engine": "kokoro hm_psi",
+ "gen_s": 75.2,
+ "audio_s": 549.7,
+ "lines": {
+  "1": {
+   "n": 1,
+   "start": 1.15,
+   "win": 3.73,
+   "win_end": 4.88,
+   "eng_dur": 3.3,
+   "total": 3.54,
+   "slack": 0.19,
+   "fits": true,
+   "gap_scale": 1.0,
+   "step": 0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "दो बजकर दस।",
+     "tag": "NUM",
+     "speed": 0.95,
+     "start": 0.0,
+     "dur": 1.235,
+     "gap_after": 0.5,
+     "level_gain_db": -2.8,
+     "ps": "dˈoː bˈʌɟkəɾ dˈʌs.",
+     "g2p_notes": [
+      "बजकर: bˈʌɟəkˌəɾ -> bˈʌɟkəɾ"
+     ]
+    },
+    {
+     "i": 1,
+     "text": "दस मई, सन छियानवे।",
+     "tag": "NUM",
+     "speed": 0.95,
+     "start": 1.735,
+     "dur": 1.805,
+     "gap_after": 0.0,
+     "level_gain_db": -1.4,
+     "ps": "dˈʌs mˈʌi, sˈʌn cʰɪjˈaːnʋˌeː.",
+     "g2p_notes": []
+    }
+   ],
+   "text": "दो बजकर दस। दस मई, सन छियानवे।",
+   "why": "0.25 s breath before next line"
+  },
+  "2": {
+   "n": 2,
+   "start": 5.13,
+   "win": 3.43,
+   "win_end": 8.56,
+   "eng_dur": 2.58,
+   "total": 2.97,
+   "slack": 0.46,
+   "fits": true,
+   "gap_scale": 1.0,
+   "step": 0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "रॉब हॉल,",
+     "tag": "NARR",
+     "speed": 1.04,
+     "start": 0.0,
+     "dur": 0.785,
+     "gap_after": 0.28,
+     "level_gain_db": -2.6,
+     "ps": "ɾˈɔb hˈɔl,",
+     "g2p_notes": []
+    },
+    {
+     "i": 1,
+     "text": "दुनिया की चोटी पर खड़े हैं।",
+     "tag": "NARR",
+     "speed": 1.04,
+     "start": 1.065,
+     "dur": 1.905,
+     "gap_after": 0.0,
+     "level_gain_db": -2.0,
+     "ps": "dˈʊnɪjˌaː ki cˈoːʈi pˈʌɾ kʰˈʌɽeː hɛ̃.",
+     "g2p_notes": []
+    }
+   ],
+   "text": "रॉब हॉल, दुनिया की चोटी पर खड़े हैं।",
+   "why": "0.25 s breath before next line"
+  },
+  "3": {
+   "n": 3,
+   "start": 8.81,
+   "win": 8.64,
+   "win_end": 17.45,
+   "eng_dur": 7.79,
+   "total": 8.545,
+   "slack": 0.095,
+   "fits": true,
+   "gap_scale": 0.75,
+   "step": 1,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "महीने भर से,",
+     "tag": "NARR",
+     "speed": 1.05,
+     "start": 0.0,
+     "dur": 1.155,
+     "gap_after": 0.11,
+     "level_gain_db": -1.9,
+     "ps": "məhˈiːneː bʰˈʌɾ seː,",
+     "g2p_notes": []
+    },
+    {
+     "i": 1,
+     "text": "क्लाइंट्स को एक ही बात:",
+     "tag": "NARR",
+     "speed": 1.05,
+     "start": 1.265,
+     "dur": 1.665,
+     "gap_after": 0.255,
+     "level_gain_db": -2.0,
+     "ps": "klaːˈɪnʈs koː ˈeːk hˈi bˈaːt:",
+     "g2p_notes": []
+    },
+    {
+     "i": 2,
+     "text": "टर्नअराउंड टाइम,",
+     "tag": "NARR",
+     "speed": 1.05,
+     "start": 3.185,
+     "dur": 1.085,
+     "gap_after": 0.11,
+     "level_gain_db": -2.3,
+     "ps": "ʈˈʌɾnəɾˌaːʊnɖ ʈˈaːɪm,",
+     "g2p_notes": [
+      "टर्नअराउंड: ʈˌərnəˌəɾaːˈʊɳɖ -> ʈˈʌɾnəɾˌaːʊnɖ"
+     ]
+    },
+    {
+     "i": 3,
+     "text": "एक बजे।",
+     "tag": "NUM",
+     "speed": 0.96,
+     "start": 4.38,
+     "dur": 0.845,
+     "gap_after": 0.465,
+     "level_gain_db": -3.3,
+     "ps": "ˈeːk bˈʌɟeː.",
+     "g2p_notes": []
+    },
+    {
+     "i": 4,
+     "text": "चोटी कितनी भी पास हो,",
+     "tag": "NARR",
+     "speed": 1.05,
+     "start": 5.69,
+     "dur": 1.665,
+     "gap_after": 0.255,
+     "level_gain_db": -2.2,
+     "ps": "cˈoːʈi kˈɪtnˌi bʰˈi pˈaːs hoː,",
+     "g2p_notes": []
+    },
+    {
+     "i": 5,
+     "text": "लौटना है।",
+     "tag": "HOOK",
+     "speed": 0.93,
+     "start": 7.61,
+     "dur": 0.935,
+     "gap_after": 0.0,
+     "level_gain_db": -2.8,
+     "ps": "lˈɔːʈnˌaː hɛː.",
+     "g2p_notes": []
+    }
+   ],
+   "text": "महीने भर से, क्लाइंट्स को एक ही बात: टर्नअराउंड टाइम, एक बजे। चोटी कितनी भी पास हो, लौटना है।",
+   "why": "0.25 s breath before next line"
+  },
+  "4": {
+   "n": 4,
+   "start": 17.7,
+   "win": 2.77,
+   "win_end": 20.47,
+   "eng_dur": 2.07,
+   "total": 2.57,
+   "slack": 0.2,
+   "fits": true,
+   "gap_scale": 1.0,
+   "step": 0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "और अब,",
+     "tag": "HOOK",
+     "speed": 0.92,
+     "start": 0.0,
+     "dur": 0.795,
+     "gap_after": 0.5,
+     "level_gain_db": -3.0,
+     "ps": "ɔːɾ ˈʌb,",
+     "g2p_notes": []
+    },
+    {
+     "i": 1,
+     "text": "दो बजकर दस।",
+     "tag": "HOOK",
+     "speed": 0.92,
+     "start": 1.295,
+     "dur": 1.275,
+     "gap_after": 0.0,
+     "level_gain_db": -2.8,
+     "ps": "dˈoː bˈʌɟkəɾ dˈʌs.",
+     "g2p_notes": [
+      "बजकर: bˈʌɟəkˌəɾ -> bˈʌɟkəɾ"
+     ]
+    }
+   ],
+   "text": "और अब, दो बजकर दस।",
+   "why": "hook/visual pause: keep >= 0.8 s"
+  },
+  "5": {
+   "n": 5,
+   "start": 21.27,
+   "win": 2.48,
+   "win_end": 23.75,
+   "eng_dur": 1.98,
+   "total": 2.445,
+   "slack": 0.035,
+   "fits": true,
+   "gap_scale": 1.0,
+   "step": 0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "डेडलाइन को गुज़रे सत्तर मिनट।",
+     "tag": "HOOK",
+     "speed": 0.92,
+     "start": 0.0,
+     "dur": 2.445,
+     "gap_after": 0.0,
+     "level_gain_db": -1.7,
+     "ps": "ɖˌeːɖlˈaːɪn koː ɡˈʊzɾˌeː sˈʌtːəɾ mˈɪnəʈ.",
+     "g2p_notes": []
+    }
+   ],
+   "text": "डेडलाइन को गुज़रे सत्तर मिनट।",
+   "why": "scripted 2.0 s pause kept"
+  },
+  "6": {
+   "n": 6,
+   "start": 25.75,
+   "win": 11.28,
+   "win_end": 37.03,
+   "eng_dur": 10.43,
+   "total": 11.09,
+   "slack": 0.19,
+   "fits": true,
+   "gap_scale": 0.0,
+   "step": 4,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "नीचे एक क्लाइंट है,",
+     "tag": "NARR",
+     "speed": 1.08,
+     "start": 0.0,
+     "dur": 1.435,
+     "gap_after": 0.18,
+     "level_gain_db": -2.5,
+     "ps": "nˈiːceː ˈeːk klaːˈɪnʈ hɛː,",
+     "g2p_notes": []
+    },
+    {
+     "i": 1,
+     "text": "जिसे हॉल मनाकर फिर लाए,",
+     "tag": "NARR",
+     "speed": 1.08,
+     "start": 1.615,
+     "dur": 1.925,
+     "gap_after": 0.18,
+     "level_gain_db": -1.4,
+     "ps": "ɟˈɪseː hˈɔl mənˈaːkəɾ pʰˈɪɾ lˈaːeː,",
+     "g2p_notes": []
+    },
+    {
+     "i": 2,
+     "text": "जो यहाँ एक बार नाकाम हो चुके हैं।",
+     "tag": "NARR",
+     "speed": 1.08,
+     "start": 3.72,
+     "dur": 2.435,
+     "gap_after": 0.36,
+     "level_gain_db": -1.4,
+     "ps": "ɟˈoː jˈʌhã ˈeːk bˈaːɾ naːkˈaːm hoː cˈʊkeː hɛ̃.",
+     "g2p_notes": []
+    },
+    {
+     "i": 3,
+     "text": "हॉल के सामने दो रास्ते:",
+     "tag": "NARR",
+     "speed": 1.08,
+     "start": 6.515,
+     "dur": 1.795,
+     "gap_after": 0.35,
+     "level_gain_db": -1.6,
+     "ps": "hˈɔl keː sˈaːmnˌeː dˈoː ɾˈaːsteː:",
+     "g2p_notes": []
+    },
+    {
+     "i": 4,
+     "text": "लौटाएँ,",
+     "tag": "HOOK",
+     "speed": 0.96,
+     "start": 8.66,
+     "dur": 0.825,
+     "gap_after": 0.18,
+     "level_gain_db": -3.1,
+     "ps": "lɔːʈˈaːj,",
+     "g2p_notes": []
+    },
+    {
+     "i": 5,
+     "text": "या इंतज़ार करें।",
+     "tag": "HOOK",
+     "speed": 0.96,
+     "start": 9.665,
+     "dur": 1.425,
+     "gap_after": 0.0,
+     "level_gain_db": -2.1,
+     "ps": "jˈaː ˌĩtzˈaːɾ kˈʌɾẽː.",
+     "g2p_notes": []
+    }
+   ],
+   "text": "नीचे एक क्लाइंट है, जिसे हॉल मनाकर फिर लाए, जो यहाँ एक बार नाकाम हो चुके हैं। हॉल के सामने दो रास्ते: लौटाएँ, या इंतज़ार करें।",
+   "why": "0.25 s breath before next line"
+  },
+  "7": {
+   "n": 7,
+   "start": 37.28,
+   "win": 5.78,
+   "win_end": 43.06,
+   "eng_dur": 4.93,
+   "total": 5.13,
+   "slack": 0.65,
+   "fits": true,
+   "gap_scale": 1.0,
+   "step": 0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "बरसों में उन्होंने,",
+     "tag": "NARR",
+     "speed": 1.04,
+     "start": 0.0,
+     "dur": 1.355,
+     "gap_after": 0.12,
+     "level_gain_db": -1.8,
+     "ps": "bˈʌɾsˌõ mẽː ʊnhˈõneː,",
+     "g2p_notes": []
+    },
+    {
+     "i": 1,
+     "text": "एवरेस्ट के सबसे सावधान गाइड्स में साख बनाई है।",
+     "tag": "NARR",
+     "speed": 1.04,
+     "start": 1.475,
+     "dur": 3.655,
+     "gap_after": 0.0,
+     "level_gain_db": -0.7,
+     "ps": "ˌeːʋɾˈeːsʈ keː sˈʌbsˌeː sˌaːʋdʰˈaːn ɡaːˈɪɖs mẽː sˈaːkʰ bənˈaːi hɛː.",
+     "g2p_notes": []
+    }
+   ],
+   "text": "बरसों में उन्होंने, एवरेस्ट के सबसे सावधान गाइड्स में साख बनाई है।",
+   "why": "0.25 s breath before next line"
+  },
+  "8": {
+   "n": 8,
+   "start": 43.31,
+   "win": 6.84,
+   "win_end": 50.15,
+   "eng_dur": 5.79,
+   "total": 6.455,
+   "slack": 0.385,
+   "fits": true,
+   "gap_scale": 1.0,
+   "step": 0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "छत्तीस घंटों में,",
+     "tag": "NUM",
+     "speed": 0.95,
+     "start": 0.0,
+     "dur": 1.515,
+     "gap_after": 0.28,
+     "level_gain_db": -2.1,
+     "ps": "cʰətːˈiːs ɡʰˈʌɳʈõ mˈẽː,",
+     "g2p_notes": []
+    },
+    {
+     "i": 1,
+     "text": "उनकी टीम के चार लोग मर चुके होंगे।",
+     "tag": "NARR",
+     "speed": 1.04,
+     "start": 1.795,
+     "dur": 2.695,
+     "gap_after": 0.5,
+     "level_gain_db": -1.3,
+     "ps": "ˌʊnkˌi ʈˈiːm keː cˈaːɾ lˈoːɡ mˈʌɾ cˈʊkeː hˈõɡeː.",
+     "g2p_notes": []
+    },
+    {
+     "i": 2,
+     "text": "ख़ुद रॉब हॉल भी।",
+     "tag": "HOOK",
+     "speed": 0.92,
+     "start": 4.99,
+     "dur": 1.465,
+     "gap_after": 0.0,
+     "level_gain_db": -2.3,
+     "ps": "xˈʊd ɾˈɔb hˈɔl bʰˈi.",
+     "g2p_notes": []
+    }
+   ],
+   "text": "छत्तीस घंटों में, उनकी टीम के चार लोग मर चुके होंगे। ख़ुद रॉब हॉल भी।",
+   "why": "0.25 s breath before next line"
+  },
+  "9": {
+   "n": 9,
+   "start": 50.4,
+   "win": 4.98,
+   "win_end": 55.38,
+   "eng_dur": 4.55,
+   "total": 4.89,
+   "slack": 0.09,
+   "fits": true,
+   "gap_scale": 1.0,
+   "step": 0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "तूफ़ान आ रहा है।",
+     "tag": "HOOK",
+     "speed": 0.92,
+     "start": 0.0,
+     "dur": 1.475,
+     "gap_after": 0.7,
+     "level_gain_db": -1.6,
+     "ps": "tuːfˈaːn ˈaː ɾˌəhaː hɛː.",
+     "g2p_notes": []
+    },
+    {
+     "i": 1,
+     "text": "थमने तक, आठ लोग मर चुके होंगे।",
+     "tag": "HOOK",
+     "speed": 0.92,
+     "start": 2.175,
+     "dur": 2.715,
+     "gap_after": 0.0,
+     "level_gain_db": -1.2,
+     "ps": "tʰˈʌmnˌeː tˌək, ˈaːʈʰ lˈoːɡ mˈʌɾ cˈʊkeː hˈõɡeː.",
+     "g2p_notes": []
+    }
+   ],
+   "text": "तूफ़ान आ रहा है। थमने तक, आठ लोग मर चुके होंगे।",
+   "why": "0.25 s breath before next line"
+  },
+  "10": {
+   "n": 10,
+   "start": 55.63,
+   "win": 9.84,
+   "win_end": 65.47,
+   "eng_dur": 7.79,
+   "total": 9.685,
+   "slack": 0.155,
+   "fits": true,
+   "gap_scale": 0.75,
+   "step": 1,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "ये कहानी है उस एक फ़ैसले की,",
+     "tag": "NARR",
+     "speed": 1.05,
+     "start": 0.0,
+     "dur": 2.235,
+     "gap_after": 0.255,
+     "level_gain_db": -1.8,
+     "ps": "jeː kəhˈaːni hɛː ˈʊs ˈeːk fˈɛːslˌeː ki,",
+     "g2p_notes": []
+    },
+    {
+     "i": 1,
+     "text": "जिस पर सब टिका था:",
+     "tag": "NARR",
+     "speed": 1.05,
+     "start": 2.49,
+     "dur": 1.555,
+     "gap_after": 0.465,
+     "level_gain_db": -1.9,
+     "ps": "ɟˈɪs pˈʌɾ sˈʌb ʈˈɪkaː tʰaː:",
+     "g2p_notes": []
+    },
+    {
+     "i": 2,
+     "text": "एक सावधान इंसान ने वो क्यों किया,",
+     "tag": "NARR",
+     "speed": 1.05,
+     "start": 4.51,
+     "dur": 2.335,
+     "gap_after": 0.255,
+     "level_gain_db": -1.0,
+     "ps": "ˈeːk sˌaːʋdʰˈaːn ĩsˈaːn nˈeː ʋoː kːjˈõ kˈɪjaː,",
+     "g2p_notes": []
+    },
+    {
+     "i": 3,
+     "text": "उनकी जगह आप होते, तो क्या करते?",
+     "tag": "Q",
+     "speed": 0.95,
+     "start": 7.1,
+     "dur": 2.585,
+     "gap_after": 0.0,
+     "level_gain_db": -1.3,
+     "ps": "ˌʊnkˌi ɟˈʌɡəh ˌaːp hˈoːteː, tˈoː kːjaː kˈʌɾtˌeː?",
+     "g2p_notes": []
+    }
+   ],
+   "text": "ये कहानी है उस एक फ़ैसले की, जिस पर सब टिका था: एक सावधान इंसान ने वो क्यों किया, उनकी जगह आप होते, तो क्या करते?",
+   "why": "hook/visual pause: keep >= 0.8 s"
+  },
+  "11": {
+   "n": 11,
+   "start": 66.27,
+   "win": 12.65,
+   "win_end": 78.92,
+   "eng_dur": 12.24,
+   "total": 12.62,
+   "slack": 0.03,
+   "fits": true,
+   "gap_scale": 0.0,
+   "step": 5,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "सन छियानवे के वसंत में,",
+     "tag": "NUM",
+     "speed": 1.0,
+     "start": 0.0,
+     "dur": 1.945,
+     "gap_after": 0.18,
+     "level_gain_db": -1.4,
+     "ps": "sˈʌn cʰɪjˈaːnʋˌeː keː ʋəsˈʌnt mˈẽː,",
+     "g2p_notes": []
+    },
+    {
+     "i": 1,
+     "text": "एवरेस्ट पर भरोसे का नाम था,",
+     "tag": "NARR",
+     "speed": 1.09,
+     "start": 2.125,
+     "dur": 2.175,
+     "gap_after": 0.35,
+     "level_gain_db": -1.4,
+     "ps": "ˌeːʋɾˈeːsʈ pˈʌɾ bʰəɾˈoːseː kaː nˈaːm tʰaː,",
+     "g2p_notes": []
+    },
+    {
+     "i": 2,
+     "text": "रॉब हॉल।",
+     "tag": "NARR",
+     "speed": 1.09,
+     "start": 4.65,
+     "dur": 0.735,
+     "gap_after": 0.36,
+     "level_gain_db": -2.8,
+     "ps": "ɾˈɔb hˈɔl.",
+     "g2p_notes": []
+    },
+    {
+     "i": 3,
+     "text": "पैंतीस साल के न्यूज़ीलैंडर,",
+     "tag": "NARR",
+     "speed": 1.09,
+     "start": 5.745,
+     "dur": 1.925,
+     "gap_after": 0.18,
+     "level_gain_db": -1.1,
+     "ps": "pɛ̃tˈiːs sˈaːl keː njuːzˈiːlɛːnɖəɾ,",
+     "g2p_notes": [
+      "न्यूज़ीलैंडर: njˌuːzilˈɛ̃ɖəɾ -> njuːzˈiːlɛːnɖəɾ"
+     ]
+    },
+    {
+     "i": 4,
+     "text": "जो नब्बे से पंचानवे तक,",
+     "tag": "NARR",
+     "speed": 1.09,
+     "start": 7.85,
+     "dur": 1.755,
+     "gap_after": 0.18,
+     "level_gain_db": -1.8,
+     "ps": "ɟˈoː nˈʌbbeː seː pəɲcˈaːnʋˌeː tˌək,",
+     "g2p_notes": []
+    },
+    {
+     "i": 5,
+     "text": "उनतालीस लोगों को चोटी पहुँचा चुके थे।",
+     "tag": "NARR",
+     "speed": 1.09,
+     "start": 9.785,
+     "dur": 2.835,
+     "gap_after": 0.0,
+     "level_gain_db": -1.3,
+     "ps": "ˌʊntaːlˈiːs lˈoːɡõ koː cˈoːʈi pəhˈũncaː cˈʊkeː tʰeː.",
+     "g2p_notes": []
+    }
+   ],
+   "text": "सन छियानवे के वसंत में, एवरेस्ट पर भरोसे का नाम था, रॉब हॉल। पैंतीस साल के न्यूज़ीलैंडर, जो नब्बे से पंचानवे तक, उनतालीस लोगों को चोटी पहुँचा चुके थे।",
+   "why": "0.25 s breath before next line"
+  },
+  "12": {
+   "n": 12,
+   "start": 79.17,
+   "win": 5.8,
+   "win_end": 84.97,
+   "eng_dur": 4.97,
+   "total": 5.695,
+   "slack": 0.105,
+   "fits": true,
+   "gap_scale": 0.0,
+   "step": 4,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "उनकी कंपनी, एडवेंचर कंसल्टेंट्स,",
+     "tag": "NARR",
+     "speed": 1.08,
+     "start": 0.0,
+     "dur": 2.415,
+     "gap_after": 0.18,
+     "level_gain_db": -1.2,
+     "ps": "ˌʊnkˌi kˈʌmpənˌi, ɛːɖʋˈeːnʧəɾ kənsˈʌlʈənʈs,",
+     "g2p_notes": [
+      "कंसल्टेंट्स: kˌənsəlʈˈẽːʈs -> kənsˈʌlʈənʈs",
+      "एडवेंचर: ˌeːɖʋˈẽːcəɾ -> ɛːɖʋˈeːnʧəɾ"
+     ]
+    },
+    {
+     "i": 1,
+     "text": "हर क्लाइंट से लेती थी,",
+     "tag": "NARR",
+     "speed": 1.08,
+     "start": 2.595,
+     "dur": 1.525,
+     "gap_after": 0.08,
+     "level_gain_db": -1.9,
+     "ps": "hˈʌɾ klaːˈɪnʈ seː lˈeːti tʰi,",
+     "g2p_notes": []
+    },
+    {
+     "i": 2,
+     "text": "पैंसठ हज़ार डॉलर।",
+     "tag": "NUM",
+     "speed": 0.99,
+     "start": 4.2,
+     "dur": 1.495,
+     "gap_after": 0.0,
+     "level_gain_db": -1.8,
+     "ps": "pˈɛ̃səʈʰ həzˈaːɾ ɖˈɔləɾ.",
+     "g2p_notes": []
+    }
+   ],
+   "text": "उनकी कंपनी, एडवेंचर कंसल्टेंट्स, हर क्लाइंट से लेती थी, पैंसठ हज़ार डॉलर।",
+   "why": "0.25 s breath before next line"
+  },
+  "13": {
+   "n": 13,
+   "start": 85.22,
+   "win": 7.76,
+   "win_end": 92.98,
+   "eng_dur": 6.93,
+   "total": 7.74,
+   "slack": 0.02,
+   "fits": true,
+   "gap_scale": 0.0,
+   "step": 5,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "पर असल में क्लाइंट्स पैसा दे रहे थे,",
+     "tag": "NARR",
+     "speed": 1.09,
+     "start": 0.0,
+     "dur": 2.475,
+     "gap_after": 0.08,
+     "level_gain_db": -0.7,
+     "ps": "pˈʌɾ ˈʌsəl mẽː klaːˈɪnʈs pˈɛːsaː dˈeː ɾˌəheː tʰeː,",
+     "g2p_notes": []
+    },
+    {
+     "i": 1,
+     "text": "उनकी सूझबूझ के लिए।",
+     "tag": "NARR",
+     "speed": 1.09,
+     "start": 2.555,
+     "dur": 1.585,
+     "gap_after": 0.36,
+     "level_gain_db": -1.5,
+     "ps": "ˌʊnkˌi sˌuːɟʰbˈuːɟʰ keː lˈɪeː.",
+     "g2p_notes": []
+    },
+    {
+     "i": 2,
+     "text": "और उस सूझबूझ का निचोड़ था,",
+     "tag": "NARR",
+     "speed": 1.09,
+     "start": 4.5,
+     "dur": 1.995,
+     "gap_after": 0.35,
+     "level_gain_db": -1.5,
+     "ps": "ɔːɾ ˈʊs sˌuːɟʰbˈuːɟʰ kaː nɪcˈoːɽ tʰaː,",
+     "g2p_notes": []
+    },
+    {
+     "i": 3,
+     "text": "एक नियम।",
+     "tag": "HOOK",
+     "speed": 0.97,
+     "start": 6.845,
+     "dur": 0.895,
+     "gap_after": 0.0,
+     "level_gain_db": -3.1,
+     "ps": "ˈeːk nˈɪjəm.",
+     "g2p_notes": []
+    }
+   ],
+   "text": "पर असल में क्लाइंट्स पैसा दे रहे थे, उनकी सूझबूझ के लिए। और उस सूझबूझ का निचोड़ था, एक नियम।",
+   "why": "0.25 s breath before next line"
+  },
+  "14": {
+   "n": 14,
+   "start": 93.23,
+   "win": 2.62,
+   "win_end": 95.85,
+   "eng_dur": 2.25,
+   "total": 2.605,
+   "slack": 0.015,
+   "fits": true,
+   "gap_scale": 0.0,
+   "step": 5,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "वापसी का वक़्त तय करो, उस पर टिको।",
+     "tag": "NARR",
+     "speed": 1.09,
+     "start": 0.0,
+     "dur": 2.605,
+     "gap_after": 0.0,
+     "level_gain_db": -0.9,
+     "ps": "ʋˈaːpsˌi kaː ʋˈʌqt tˈʌɛj kˈʌɾoː, ˈʊs pˈʌɾ ʈˈɪkoː.",
+     "g2p_notes": []
+    }
+   ],
+   "text": "वापसी का वक़्त तय करो, उस पर टिको।",
+   "why": "0.25 s breath before next line"
+  },
+  "15": {
+   "n": 15,
+   "start": 96.1,
+   "win": 7.26,
+   "win_end": 103.36,
+   "eng_dur": 6.77,
+   "total": 7.205,
+   "slack": 0.055,
+   "fits": true,
+   "gap_scale": 0.25,
+   "step": 3,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "हॉल ने टीम से कहा,",
+     "tag": "NARR",
+     "speed": 1.07,
+     "start": 0.0,
+     "dur": 1.335,
+     "gap_after": 0.205,
+     "level_gain_db": -2.6,
+     "ps": "hˈɔl nˈeː ʈˈiːm seː kˈʌhaː,",
+     "g2p_notes": []
+    },
+    {
+     "i": 1,
+     "text": "ये शायद दोपहर एक बजे होगा,",
+     "tag": "NARR",
+     "speed": 1.07,
+     "start": 1.54,
+     "dur": 2.305,
+     "gap_after": 0.205,
+     "level_gain_db": -1.3,
+     "ps": "jeː ʃˈaːjəd dˈoːpəhˌəɾ ˈeːk bˈʌɟeː hˈoːɡaː,",
+     "g2p_notes": []
+    },
+    {
+     "i": 2,
+     "text": "और चोटी कितनी भी पास हो,",
+     "tag": "NARR",
+     "speed": 1.07,
+     "start": 4.05,
+     "dur": 1.885,
+     "gap_after": 0.205,
+     "level_gain_db": -2.0,
+     "ps": "ɔːɾ cˈoːʈi kˈɪtnˌi bʰˈi pˈaːs hoː,",
+     "g2p_notes": []
+    },
+    {
+     "i": 3,
+     "text": "सब लौटेंगे।",
+     "tag": "NARR",
+     "speed": 1.07,
+     "start": 6.14,
+     "dur": 1.065,
+     "gap_after": 0.0,
+     "level_gain_db": -2.6,
+     "ps": "sˈʌb lɔːʈˈẽːɡeː.",
+     "g2p_notes": []
+    }
+   ],
+   "text": "हॉल ने टीम से कहा, ये शायद दोपहर एक बजे होगा, और चोटी कितनी भी पास हो, सब लौटेंगे।",
+   "why": "0.25 s breath before next line"
+  },
+  "16": {
+   "n": 16,
+   "start": 103.61,
+   "win": 8.08,
+   "win_end": 111.69,
+   "eng_dur": 7.24,
+   "total": 7.995,
+   "slack": 0.085,
+   "fits": true,
+   "gap_scale": 0.0,
+   "step": 4,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "'इरादा पक्का हो,'",
+     "tag": "QUOTE",
+     "speed": 1.02,
+     "start": 0.0,
+     "dur": 1.165,
+     "gap_after": 0.08,
+     "level_gain_db": -2.5,
+     "ps": "ɪɾˈaːdaː pˈʌkːaː hoː,",
+     "g2p_notes": []
+    },
+    {
+     "i": 1,
+     "text": "उन्होंने कहा,",
+     "tag": "ATTR",
+     "speed": 1.12,
+     "start": 1.245,
+     "dur": 0.855,
+     "gap_after": 0.25,
+     "level_gain_db": -3.0,
+     "ps": "ʊnhˈõneː kˈʌhaː,",
+     "g2p_notes": []
+    },
+    {
+     "i": 2,
+     "text": "'तो कोई भी बेवक़ूफ़ ये पहाड़ चढ़ जाए।",
+     "tag": "QUOTE",
+     "speed": 1.02,
+     "start": 2.35,
+     "dur": 2.665,
+     "gap_after": 0.36,
+     "level_gain_db": -1.4,
+     "ps": "tˈoː kˈoːi bʰˈi bˌeːʋqˈuːf jeː pəhˈaːɽ cˈʌɽh ɟˈaːeː.",
+     "g2p_notes": []
+    },
+    {
+     "i": 3,
+     "text": "असली हुनर है,",
+     "tag": "QUOTE",
+     "speed": 1.02,
+     "start": 5.375,
+     "dur": 1.115,
+     "gap_after": 0.35,
+     "level_gain_db": -2.1,
+     "ps": "ˈʌslˌi hˈʊnəɾ hɛː,",
+     "g2p_notes": []
+    },
+    {
+     "i": 4,
+     "text": "ज़िंदा लौटना।'",
+     "tag": "HOOK",
+     "speed": 0.96,
+     "start": 6.84,
+     "dur": 1.155,
+     "gap_after": 0.0,
+     "level_gain_db": -2.4,
+     "ps": "zˈĩdaː lˈɔːʈnˌaː.",
+     "g2p_notes": []
+    }
+   ],
+   "text": "'इरादा पक्का हो,' उन्होंने कहा, 'तो कोई भी बेवक़ूफ़ ये पहाड़ चढ़ जाए। असली हुनर है, ज़िंदा लौटना।'",
+   "why": "0.25 s breath before next line"
+  },
+  "17": {
+   "n": 17,
+   "start": 111.94,
+   "win": 7.3,
+   "win_end": 119.24,
+   "eng_dur": 6.94,
+   "total": 7.265,
+   "slack": 0.035,
+   "fits": true,
+   "gap_scale": 0.75,
+   "step": 1,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "एक क्लाइंट ये चुभन ख़ूब जानता था।",
+     "tag": "NARR",
+     "speed": 1.05,
+     "start": 0.0,
+     "dur": 2.615,
+     "gap_after": 0.465,
+     "level_gain_db": -1.6,
+     "ps": "ˈeːk klaːˈɪnʈ jeː cˈʊbʰən xˈuːb ɟˈaːntˌaː tʰaː.",
+     "g2p_notes": []
+    },
+    {
+     "i": 1,
+     "text": "डग हैन्सन,",
+     "tag": "NARR",
+     "speed": 1.05,
+     "start": 3.08,
+     "dur": 1.015,
+     "gap_after": 0.255,
+     "level_gain_db": -2.2,
+     "ps": "ɖˈʌɡ hˈɛːnsən,",
+     "g2p_notes": []
+    },
+    {
+     "i": 2,
+     "text": "सिएटल के छियालीस साल के डाक कर्मचारी।",
+     "tag": "NARR",
+     "speed": 1.05,
+     "start": 4.35,
+     "dur": 2.915,
+     "gap_after": 0.0,
+     "level_gain_db": -0.8,
+     "ps": "sɪˈɛːʈəl keː cʰˌɪjaːlˈiːs sˈaːl keː ɖˈaːk kˌərməcˈaːɾi.",
+     "g2p_notes": [
+      "सिएटल: sɪˈeːʈəl -> sɪˈɛːʈəl"
+     ]
+    }
+   ],
+   "text": "एक क्लाइंट ये चुभन ख़ूब जानता था। डग हैन्सन, सिएटल के छियालीस साल के डाक कर्मचारी।",
+   "why": "0.25 s breath before next line"
+  },
+  "18": {
+   "n": 18,
+   "start": 119.49,
+   "win": 11.68,
+   "win_end": 131.17,
+   "eng_dur": 10.84,
+   "total": 11.66,
+   "slack": 0.02,
+   "fits": true,
+   "gap_scale": 0.75,
+   "step": 1,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "एक साल पहले,",
+     "tag": "NARR",
+     "speed": 1.05,
+     "start": 0.0,
+     "dur": 1.055,
+     "gap_after": 0.255,
+     "level_gain_db": -2.4,
+     "ps": "ˈeːk sˈaːl pˈʌhəlˌeː,",
+     "g2p_notes": []
+    },
+    {
+     "i": 1,
+     "text": "हॉल के सन पंचानवे के एक्सपीडिशन में,",
+     "tag": "NUM",
+     "speed": 0.96,
+     "start": 1.31,
+     "dur": 2.885,
+     "gap_after": 0.255,
+     "level_gain_db": -1.2,
+     "ps": "hˈɔl keː sˈʌn pəɲcˈaːnʋˌeː keː ˌeːkspɪɖˈɪʃən mˈẽː,",
+     "g2p_notes": [
+      "एक्सपीडिशन: ˈeːksəpˌiːɖɪʃˌən -> ˌeːkspɪɖˈɪʃən"
+     ]
+    },
+    {
+     "i": 2,
+     "text": "गहरी बर्फ़ और देर की वजह से,",
+     "tag": "NARR",
+     "speed": 1.05,
+     "start": 4.45,
+     "dur": 2.235,
+     "gap_after": 0.255,
+     "level_gain_db": -1.4,
+     "ps": "ɡˈʌhəɾˌi bˈʌrf ɔːɾ dˈeːɾ ki ʋˈʌɟəh seː,",
+     "g2p_notes": []
+    },
+    {
+     "i": 3,
+     "text": "उन्हें चोटी से बस तीन सौ तीस फ़ुट नीचे से,",
+     "tag": "NUM",
+     "speed": 0.96,
+     "start": 6.94,
+     "dur": 3.435,
+     "gap_after": 0.11,
+     "level_gain_db": -1.2,
+     "ps": "ˈʊnhẽː cˈoːʈi seː bˈʌs tˈiːn sˈɔː tˈiːs fˈʊʈ nˈiːceː seː,",
+     "g2p_notes": []
+    },
+    {
+     "i": 4,
+     "text": "लौटना पड़ा था।",
+     "tag": "NARR",
+     "speed": 1.05,
+     "start": 10.485,
+     "dur": 1.175,
+     "gap_after": 0.0,
+     "level_gain_db": -2.3,
+     "ps": "lˈɔːʈnˌaː pˈʌɽaː tʰaː.",
+     "g2p_notes": []
+    }
+   ],
+   "text": "एक साल पहले, हॉल के सन पंचानवे के एक्सपीडिशन में, गहरी बर्फ़ और देर की वजह से, उन्हें चोटी से बस तीन सौ तीस फ़ुट नीचे से, लौटना पड़ा था।",
+   "why": "0.25 s breath before next line"
+  },
+  "19": {
+   "n": 19,
+   "start": 131.42,
+   "win": 6.56,
+   "win_end": 137.98,
+   "eng_dur": 6.09,
+   "total": 6.045,
+   "slack": 0.515,
+   "fits": true,
+   "gap_scale": 1.0,
+   "step": 0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "हॉल को उनके लिए बुरा लगा।",
+     "tag": "NARR",
+     "speed": 1.04,
+     "start": 0.0,
+     "dur": 1.905,
+     "gap_after": 0.5,
+     "level_gain_db": -1.8,
+     "ps": "hˈɔl koː ˌʊnkˌeː lˈɪeː bˈʊɾaː lˈʌɡaː.",
+     "g2p_notes": []
+    },
+    {
+     "i": 1,
+     "text": "हैन्सन को दोबारा मनाया,",
+     "tag": "NARR",
+     "speed": 1.04,
+     "start": 2.405,
+     "dur": 1.885,
+     "gap_after": 0.28,
+     "level_gain_db": -1.2,
+     "ps": "hˈɛːnsən koː doːbˈaːɾaː mənˈaːjaː,",
+     "g2p_notes": []
+    },
+    {
+     "i": 2,
+     "text": "और फ़ीस भी घटाई।",
+     "tag": "NARR",
+     "speed": 1.04,
+     "start": 4.57,
+     "dur": 1.475,
+     "gap_after": 0.0,
+     "level_gain_db": -2.1,
+     "ps": "ɔːɾ fˈiːs bʰˈi ɡʰəʈˈaːi.",
+     "g2p_notes": []
+    }
+   ],
+   "text": "हॉल को उनके लिए बुरा लगा। हैन्सन को दोबारा मनाया, और फ़ीस भी घटाई।",
+   "why": "0.25 s breath before next line"
+  },
+  "20": {
+   "n": 20,
+   "start": 138.23,
+   "win": 6.82,
+   "win_end": 145.05,
+   "eng_dur": 5.98,
+   "total": 6.71,
+   "slack": 0.11,
+   "fits": true,
+   "gap_scale": 1.0,
+   "step": 0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "'ये काम निपटाकर,",
+     "tag": "QUOTE",
+     "speed": 0.98,
+     "start": 0.0,
+     "dur": 1.355,
+     "gap_after": 0.12,
+     "level_gain_db": -2.7,
+     "ps": "jeː kˈaːm nˌɪpʈˈaːkəɾ,",
+     "g2p_notes": []
+    },
+    {
+     "i": 1,
+     "text": "इससे छुटकारा चाहता हूँ,'",
+     "tag": "QUOTE",
+     "speed": 0.98,
+     "start": 1.475,
+     "dur": 1.985,
+     "gap_after": 0.12,
+     "level_gain_db": -1.5,
+     "ps": "ˈɪssˌeː cʰˌʊʈkˈaːɾaː cˈaːhətˌaː hũ,",
+     "g2p_notes": []
+    },
+    {
+     "i": 2,
+     "text": "वो बोले।",
+     "tag": "ATTR",
+     "speed": 1.1,
+     "start": 3.58,
+     "dur": 0.735,
+     "gap_after": 0.32,
+     "level_gain_db": -3.3,
+     "ps": "ʋoː bˈoːleː.",
+     "g2p_notes": []
+    },
+    {
+     "i": 3,
+     "text": "'दोबारा यहाँ न आना पड़े।'",
+     "tag": "QUOTE",
+     "speed": 0.98,
+     "start": 4.635,
+     "dur": 2.075,
+     "gap_after": 0.0,
+     "level_gain_db": -1.5,
+     "ps": "doːbˈaːɾaː jˈʌhã nˈə ˈaːnaː pˈʌɽeː.",
+     "g2p_notes": []
+    }
+   ],
+   "text": "'ये काम निपटाकर, इससे छुटकारा चाहता हूँ,' वो बोले। 'दोबारा यहाँ न आना पड़े।'",
+   "why": "0.25 s breath before next line"
+  }
+ }
+}

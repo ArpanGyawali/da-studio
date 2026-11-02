@@ -1,0 +1,12 @@
+d1_cur 2.25 s 0.39 s gen
+d1_slow 2.375 s 0.3 s gen
+d1_ps 2.1 s 0.27 s gen
+d1_dopahar 2.85 s 0.34 s gen
+d1_theek 2.675 s 0.35 s gen
+d4_cur 2.875 s 0.35 s gen
+d4_merge_nocomma 2.85 s 0.3 s gen
+tay_cur 3.5 s 0.48 s gen
+tay_ps 3.3 s 0.49 s gen
+tay_ps2 3.325 s 0.38 s gen
+toofan 2.375 s 0.26 s gen
+toofan_ps 2.375 s 0.24 s gen

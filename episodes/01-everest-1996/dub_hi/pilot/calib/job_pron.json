@@ -1,0 +1,120 @@
+{
+"out_dir": "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/dub_hi/pilot/calib/pron",
+"items": [
+{
+"id": "turn_espeak",
+"speed": 1.0,
+"text": "हमारा टर्नअराउंड टाइम, एक बजे।",
+"ipa": false
+},
+{
+"id": "turn_hyphen",
+"speed": 1.0,
+"text": "हमारा टर्न-अराउंड टाइम, एक बजे।",
+"ipa": false
+},
+{
+"id": "turn_space",
+"speed": 1.0,
+"text": "हमारा टर्न अराउंड टाइम, एक बजे।",
+"ipa": false
+},
+{
+"id": "turn_ipaA",
+"speed": 1.0,
+"text": "हमारा टर्नअराउंड टाइम, एक बजे।"
+},
+{
+"id": "turn_ipaB",
+"speed": 1.0,
+"ps": "həmˌaːɾaː ʈˈəɾnəɾaʊnɖ ʈˈaːɪm, ˈeːk bˈʌɟeː."
+},
+{
+"id": "clients_orig",
+"speed": 1.0,
+"text": "वो क्लाइंट्स से एक ही बात कहते आए हैं।",
+"ipa": false
+},
+{
+"id": "clients_fix",
+"speed": 1.0,
+"text": "वो क्लाइन्ट्स से एक ही बात कहते आए हैं।"
+},
+{
+"id": "flap_rdot",
+"speed": 1.0,
+"text": "रॉब हॉल, दुनिया की चोटी पर खड़े हैं।",
+"flap": false
+},
+{
+"id": "flap_fix",
+"speed": 1.0,
+"text": "रॉब हॉल, दुनिया की चोटी पर खड़े हैं।"
+},
+{
+"id": "adv_orig",
+"speed": 1.0,
+"text": "उनकी कंपनी, एडवेंचर कंसल्टेंट्स, हर क्लाइन्ट से लेती थी पैंसठ हज़ार डॉलर।",
+"ipa": false
+},
+{
+"id": "adv_fix",
+"speed": 1.0,
+"text": "उनकी कंपनी, एडवेंचर कंसल्टेंट्स, हर क्लाइन्ट से लेती थी पैंसठ हज़ार डॉलर।"
+},
+{
+"id": "hansen_orig",
+"speed": 1.0,
+"text": "डग हैन्सन, सिएटल के छियालीस साल के डाक कर्मचारी।",
+"ipa": false
+},
+{
+"id": "hansen_fix",
+"speed": 1.0,
+"text": "डग हैन्सन, सिएटल के छियालीस साल के डाक कर्मचारी।"
+},
+{
+"id": "nz_orig",
+"speed": 1.0,
+"text": "पैंतीस साल के न्यूज़ीलैंडर।",
+"ipa": false
+},
+{
+"id": "nz_fix",
+"speed": 1.0,
+"text": "पैंतीस साल के न्यूज़ीलैंडर।"
+},
+{
+"id": "exp_orig",
+"speed": 1.0,
+"text": "हॉल के उन्नीस सौ पंचानवे के एक्सपीडिशन में।",
+"ipa": false
+},
+{
+"id": "exp_fix",
+"speed": 1.0,
+"text": "हॉल के उन्नीस सौ पंचानवे के एक्सपीडिशन में।"
+},
+{
+"id": "krak_orig",
+"speed": 1.0,
+"text": "पत्रकार जॉन क्राकाउर, हॉल के एक क्लाइन्ट।",
+"ipa": false
+},
+{
+"id": "krak_ipa",
+"speed": 1.0,
+"ps": "pətɾəkˈaːɾ ɟˈɔn kɾˈɛːkaːʊəɾ, hˈɔl keː ˈeːk klaːˈɪnʈ."
+},
+{
+"id": "q_rise",
+"speed": 1.0,
+"text": "और उनकी जगह आप होते, तो क्या करते?"
+},
+{
+"id": "q_flat",
+"speed": 1.0,
+"text": "और उनकी जगह आप होते, तो क्या करते।"
+}
+]
+}

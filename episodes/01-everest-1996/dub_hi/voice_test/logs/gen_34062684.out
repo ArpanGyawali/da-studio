@@ -1,0 +1,75 @@
+NVIDIA A100 80GB PCIe
+kokoro_hm_omega_a_t1.wav 11.1 s in 8.13 s
+kokoro_hm_omega_a_t2.wav 10.25 s in 7.82 s
+kokoro_hm_omega_b_t1.wav 12.95 s in 9.61 s
+kokoro_hm_omega_b_t2.wav 11.82 s in 8.82 s
+kokoro_hm_omega_c_t1.wav 12.85 s in 9.58 s
+kokoro_hm_omega_c_t2.wav 11.9 s in 8.93 s
+kokoro_hm_psi_a_t1.wav 11.5 s in 8.53 s
+kokoro_hm_psi_a_t2.wav 10.5 s in 7.57 s
+kokoro_hm_psi_b_t1.wav 13.03 s in 9.82 s
+kokoro_hm_psi_b_t2.wav 11.93 s in 8.31 s
+kokoro_hm_psi_c_t1.wav 12.97 s in 9.12 s
+kokoro_hm_psi_c_t2.wav 12.1 s in 8.3 s
+WARNING:chatterbox.models.tokenizers.tokenizer:Could not load Cangjie mapping: An error happened while trying to locate the file on the Hub and we cannot find the requested files in the local cache. Please check your connection and try again or make sure your Internet connection is on.
+Downloading: "https://github.com/explosion/spacy-pkuseg/releases/download/v0.0.26/spacy_ontonotes.zip" to /home/gsharma/.pkuseg/spacy_ontonotes.zip
+  0%|          | 0/34567143 [00:00<?, ?it/s] 71%|███████   | 24576000/34567143 [00:00<00:00, 245536609.49it/s]100%|██████████| 34567143/34567143 [00:00<00:00, 244246323.55it/s]
+loaded PerthNet (Implicit) at step 250,000
+loaded in 15s on cuda
+The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:🚨 Detected 2x repetition of token 6405
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cb_onyx_a_t1.wav 8.68 s audio in 6.2 s
+cb_onyx_a_t2.wav 9.72 s audio in 5.2 s
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:🚨 Detected 2x repetition of token 6405
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cb_onyx_b_t1.wav 9.64 s audio in 5.1 s
+cb_onyx_b_t2.wav 9.04 s audio in 4.9 s
+cb_onyx_c_t1.wav 11.64 s audio in 6.1 s
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
+cb_onyx_c_t2.wav 10.0 s audio in 5.3 s
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
+cb_default_a_t1.wav 7.36 s audio in 3.9 s
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
+cb_default_a_t2.wav 8.44 s audio in 4.4 s
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:🚨 Detected 2x repetition of token 6486
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cb_default_b_t1.wav 7.64 s audio in 4.1 s
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
+cb_default_b_t2.wav 7.4 s audio in 4.0 s
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:🚨 Detected 2x repetition of token 6486
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cb_default_c_t1.wav 7.4 s audio in 3.9 s
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
+cb_default_c_t2.wav 7.88 s audio in 4.2 s
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:🚨 Detected 2x repetition of token 6405
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cb_onyx_cfg0_a_t1.wav 10.08 s audio in 5.5 s
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:🚨 Detected 2x repetition of token 6405
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cb_onyx_cfg0_a_t2.wav 9.52 s audio in 5.3 s
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
+cb_onyx_cfg0_b_t1.wav 10.08 s audio in 5.5 s
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
+cb_onyx_cfg0_b_t2.wav 12.52 s audio in 6.8 s
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:🚨 Detected 2x repetition of token 6405
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cb_onyx_cfg0_c_t1.wav 12.32 s audio in 6.7 s
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:🚨 Detected 2x repetition of token 6405
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cb_onyx_cfg0_c_t2.wav 11.6 s audio in 6.3 s
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:🚨 Detected 2x repetition of token 6405
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cb_onyx_x05c05_a_t1.wav 8.96 s audio in 5.0 s
+cb_onyx_x05c05_a_t2.wav 9.6 s audio in 5.4 s
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:🚨 Detected 2x repetition of token 6405
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cb_onyx_x05c05_b_t1.wav 9.16 s audio in 5.2 s
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
+cb_onyx_x05c05_b_t2.wav 10.0 s audio in 5.6 s
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:🚨 Detected 2x repetition of token 6405
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cb_onyx_x05c05_c_t1.wav 10.08 s audio in 5.6 s
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:🚨 Detected 2x repetition of token 6405
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+cb_onyx_x05c05_c_t2.wav 8.92 s audio in 5.1 s

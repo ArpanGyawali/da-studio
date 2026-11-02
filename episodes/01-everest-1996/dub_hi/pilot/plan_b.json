@@ -1,0 +1,905 @@
+{
+ "engine": "chatterbox multilingual, ref psi_ref.wav",
+ "lines": {
+  "1": {
+   "n": 1,
+   "start": 1.15,
+   "win": 3.73,
+   "total": 3.525,
+   "slack": 0.205,
+   "fits": true,
+   "extra_tempo": 1.0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "दो बजकर दस।",
+     "tag": "NUM",
+     "take": "L01_p0_s7.wav",
+     "tempo": 0.943,
+     "start": 0.0,
+     "dur": 1.218,
+     "gap_after": 0.5
+    },
+    {
+     "i": 1,
+     "text": "दस मई, सन छियानवे।",
+     "tag": "NUM",
+     "take": "L01_p1_s2007.wav",
+     "tempo": 1.061,
+     "start": 1.718,
+     "dur": 1.807,
+     "gap_after": 0.0
+    }
+   ]
+  },
+  "2": {
+   "n": 2,
+   "start": 5.13,
+   "win": 3.43,
+   "total": 2.96,
+   "slack": 0.47,
+   "fits": true,
+   "extra_tempo": 1.0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "रॉब हॉल,",
+     "tag": "NARR",
+     "take": "L02_p0_s7.wav",
+     "tempo": 0.987,
+     "start": 0.0,
+     "dur": 0.775,
+     "gap_after": 0.28
+    },
+    {
+     "i": 1,
+     "text": "दुनिया की चोटी पर खड़े हैं।",
+     "tag": "NARR",
+     "take": "L02_p1_s2007.wav",
+     "tempo": 1.01,
+     "start": 1.055,
+     "dur": 1.905,
+     "gap_after": 0.0
+    }
+   ]
+  },
+  "3": {
+   "n": 3,
+   "start": 8.81,
+   "win": 8.64,
+   "total": 8.511,
+   "slack": 0.129,
+   "fits": true,
+   "extra_tempo": 1.0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "महीने भर से,",
+     "tag": "NARR",
+     "take": "L03_p0_s3007.wav",
+     "tempo": 0.948,
+     "start": 0.0,
+     "dur": 1.143,
+     "gap_after": 0.11
+    },
+    {
+     "i": 1,
+     "text": "क्लाइंट्स को एक ही बात:",
+     "tag": "NARR",
+     "take": "L03_p1_s1007.wav",
+     "tempo": 0.952,
+     "start": 1.253,
+     "dur": 1.651,
+     "gap_after": 0.255
+    },
+    {
+     "i": 2,
+     "text": "टर्नअराउंड टाइम,",
+     "tag": "NARR",
+     "take": "L03_p2_s4007.wav",
+     "tempo": 1.028,
+     "start": 3.159,
+     "dur": 1.089,
+     "gap_after": 0.11
+    },
+    {
+     "i": 3,
+     "text": "एक बजे।",
+     "tag": "NUM",
+     "take": "L03_p3_s2007.wav",
+     "tempo": 0.882,
+     "start": 4.358,
+     "dur": 0.827,
+     "gap_after": 0.465
+    },
+    {
+     "i": 4,
+     "text": "चोटी कितनी भी पास हो,",
+     "tag": "NARR",
+     "take": "L03_p4_s7.wav",
+     "tempo": 1.024,
+     "start": 5.65,
+     "dur": 1.672,
+     "gap_after": 0.255
+    },
+    {
+     "i": 5,
+     "text": "लौटना है।",
+     "tag": "HOOK",
+     "take": "L03_p5_s1007.wav",
+     "tempo": 1.0,
+     "start": 7.576,
+     "dur": 0.935,
+     "gap_after": 0.0
+    }
+   ]
+  },
+  "4": {
+   "n": 4,
+   "start": 17.7,
+   "win": 2.77,
+   "total": 2.547,
+   "slack": 0.223,
+   "fits": true,
+   "extra_tempo": 1.0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "और अब,",
+     "tag": "HOOK",
+     "take": "L04_p0_s1007.wav",
+     "tempo": 0.874,
+     "start": 0.0,
+     "dur": 0.776,
+     "gap_after": 0.5
+    },
+    {
+     "i": 1,
+     "text": "दो बजकर दस।",
+     "tag": "HOOK",
+     "take": "L04_p1_s7.wav",
+     "tempo": 0.914,
+     "start": 1.276,
+     "dur": 1.271,
+     "gap_after": 0.0
+    }
+   ]
+  },
+  "5": {
+   "n": 5,
+   "start": 21.27,
+   "win": 2.48,
+   "total": 2.204,
+   "slack": 0.276,
+   "fits": true,
+   "extra_tempo": 1.0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "डेडलाइन को गुज़रे सत्तर मिनट।",
+     "tag": "HOOK",
+     "take": "L05_p0_s1007.wav",
+     "tempo": 0.87,
+     "start": 0.0,
+     "dur": 2.204,
+     "gap_after": 0.0
+    }
+   ]
+  },
+  "6": {
+   "n": 6,
+   "start": 25.75,
+   "win": 11.28,
+   "total": 10.959,
+   "slack": 0.321,
+   "fits": true,
+   "extra_tempo": 1.0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "नीचे एक क्लाइंट है,",
+     "tag": "NARR",
+     "take": "L06_p0_s3007.wav",
+     "tempo": 0.972,
+     "start": 0.0,
+     "dur": 1.422,
+     "gap_after": 0.18
+    },
+    {
+     "i": 1,
+     "text": "जिसे हॉल मनाकर फिर लाए,",
+     "tag": "NARR",
+     "take": "L06_p1_s1007.wav",
+     "tempo": 0.87,
+     "start": 1.602,
+     "dur": 1.909,
+     "gap_after": 0.18
+    },
+    {
+     "i": 2,
+     "text": "जो यहाँ एक बार नाकाम हो चुके हैं।",
+     "tag": "NARR",
+     "take": "L06_p2_s4007.wav",
+     "tempo": 0.959,
+     "start": 3.69,
+     "dur": 2.419,
+     "gap_after": 0.36
+    },
+    {
+     "i": 3,
+     "text": "हॉल के सामने दो रास्ते:",
+     "tag": "NARR",
+     "take": "L06_p3_s4007.wav",
+     "tempo": 0.967,
+     "start": 6.469,
+     "dur": 1.778,
+     "gap_after": 0.35
+    },
+    {
+     "i": 4,
+     "text": "लौटाएँ,",
+     "tag": "HOOK",
+     "take": "L06_p4_s5007.wav",
+     "tempo": 0.915,
+     "start": 8.597,
+     "dur": 0.818,
+     "gap_after": 0.18
+    },
+    {
+     "i": 5,
+     "text": "या इंतज़ार करें।",
+     "tag": "HOOK",
+     "take": "L06_p5_s2007.wav",
+     "tempo": 0.87,
+     "start": 9.595,
+     "dur": 1.364,
+     "gap_after": 0.0
+    }
+   ]
+  },
+  "7": {
+   "n": 7,
+   "start": 37.28,
+   "win": 5.78,
+   "total": 5.082,
+   "slack": 0.698,
+   "fits": true,
+   "extra_tempo": 1.0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "बरसों में उन्होंने,",
+     "tag": "NARR",
+     "take": "L07_p0_s7.wav",
+     "tempo": 0.882,
+     "start": 0.0,
+     "dur": 1.34,
+     "gap_after": 0.12
+    },
+    {
+     "i": 1,
+     "text": "एवरेस्ट के सबसे सावधान गाइड्स में साख बनाई है।",
+     "tag": "NARR",
+     "take": "L07_p1_s2007.wav",
+     "tempo": 0.87,
+     "start": 1.46,
+     "dur": 3.622,
+     "gap_after": 0.0
+    }
+   ]
+  },
+  "8": {
+   "n": 8,
+   "start": 43.31,
+   "win": 6.84,
+   "total": 6.29,
+   "slack": 0.55,
+   "fits": true,
+   "extra_tempo": 1.0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "छत्तीस घंटों में,",
+     "tag": "NUM",
+     "take": "L08_p0_s4007.wav",
+     "tempo": 0.87,
+     "start": 0.0,
+     "dur": 1.415,
+     "gap_after": 0.28
+    },
+    {
+     "i": 1,
+     "text": "उनकी टीम के चार लोग मर चुके होंगे।",
+     "tag": "NARR",
+     "take": "L08_p1_s2007.wav",
+     "tempo": 0.967,
+     "start": 1.695,
+     "dur": 2.688,
+     "gap_after": 0.5
+    },
+    {
+     "i": 2,
+     "text": "ख़ुद रॉब हॉल भी।",
+     "tag": "HOOK",
+     "take": "L08_p2_s5007.wav",
+     "tempo": 0.87,
+     "start": 4.884,
+     "dur": 1.406,
+     "gap_after": 0.0
+    }
+   ]
+  },
+  "9": {
+   "n": 9,
+   "start": 50.4,
+   "win": 4.98,
+   "total": 4.829,
+   "slack": 0.151,
+   "fits": true,
+   "extra_tempo": 1.0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "तूफ़ान आ रहा है।",
+     "tag": "HOOK",
+     "take": "L09_p0_s3007.wav",
+     "tempo": 0.87,
+     "start": 0.0,
+     "dur": 1.434,
+     "gap_after": 0.7
+    },
+    {
+     "i": 1,
+     "text": "थमने तक, आठ लोग मर चुके होंगे।",
+     "tag": "HOOK",
+     "take": "L09_p1_s4007.wav",
+     "tempo": 0.897,
+     "start": 2.134,
+     "dur": 2.696,
+     "gap_after": 0.0
+    }
+   ]
+  },
+  "10": {
+   "n": 10,
+   "start": 55.63,
+   "win": 9.84,
+   "total": 9.642,
+   "slack": 0.198,
+   "fits": true,
+   "extra_tempo": 1.0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "ये कहानी है उस एक फ़ैसले की,",
+     "tag": "NARR",
+     "take": "L10_p0_s7.wav",
+     "tempo": 0.919,
+     "start": 0.0,
+     "dur": 2.222,
+     "gap_after": 0.255
+    },
+    {
+     "i": 1,
+     "text": "जिस पर सब टिका था:",
+     "tag": "NARR",
+     "take": "L10_p1_s1007.wav",
+     "tempo": 0.884,
+     "start": 2.477,
+     "dur": 1.548,
+     "gap_after": 0.465
+    },
+    {
+     "i": 2,
+     "text": "एक सावधान इंसान ने वो क्यों किया,",
+     "tag": "NARR",
+     "take": "L10_p2_s7.wav",
+     "tempo": 0.966,
+     "start": 4.49,
+     "dur": 2.321,
+     "gap_after": 0.255
+    },
+    {
+     "i": 3,
+     "text": "उनकी जगह आप होते, तो क्या करते?",
+     "tag": "Q",
+     "take": "L10_p3_s7.wav",
+     "tempo": 0.981,
+     "start": 7.066,
+     "dur": 2.576,
+     "gap_after": 0.0
+    }
+   ]
+  },
+  "11": {
+   "n": 11,
+   "start": 66.27,
+   "win": 12.65,
+   "total": 12.514,
+   "slack": 0.136,
+   "fits": true,
+   "extra_tempo": 1.1,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "सन छियानवे के वसंत में,",
+     "tag": "NUM",
+     "take": "L11_p0_s7.wav",
+     "tempo": 1.004,
+     "start": 0.0,
+     "dur": 1.775,
+     "gap_after": 0.18
+    },
+    {
+     "i": 1,
+     "text": "एवरेस्ट पर भरोसे का नाम था,",
+     "tag": "NARR",
+     "take": "L11_p1_s3007.wav",
+     "tempo": 0.957,
+     "start": 1.955,
+     "dur": 1.895,
+     "gap_after": 0.35
+    },
+    {
+     "i": 2,
+     "text": "रॉब हॉल।",
+     "tag": "NARR",
+     "take": "L11_p2_s2007.wav",
+     "tempo": 1.265,
+     "start": 4.2,
+     "dur": 1.846,
+     "gap_after": 0.36
+    },
+    {
+     "i": 3,
+     "text": "पैंतीस साल के न्यूज़ीलैंडर,",
+     "tag": "NARR",
+     "take": "L11_p3_s4007.wav",
+     "tempo": 0.957,
+     "start": 6.405,
+     "dur": 1.573,
+     "gap_after": 0.18
+    },
+    {
+     "i": 4,
+     "text": "जो नब्बे से पंचानवे तक,",
+     "tag": "NARR",
+     "take": "L11_p4_s5007.wav",
+     "tempo": 1.113,
+     "start": 8.159,
+     "dur": 1.598,
+     "gap_after": 0.18
+    },
+    {
+     "i": 5,
+     "text": "उनतालीस लोगों को चोटी पहुँचा चुके थे।",
+     "tag": "NARR",
+     "take": "L11_p5_s3007.wav",
+     "tempo": 1.007,
+     "start": 9.937,
+     "dur": 2.577,
+     "gap_after": 0.0
+    }
+   ]
+  },
+  "12": {
+   "n": 12,
+   "start": 79.17,
+   "win": 5.8,
+   "total": 5.56,
+   "slack": 0.24,
+   "fits": true,
+   "extra_tempo": 1.0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "उनकी कंपनी, एडवेंचर कंसल्टेंट्स,",
+     "tag": "NARR",
+     "take": "L12_p0_s2007.wav",
+     "tempo": 1.149,
+     "start": 0.0,
+     "dur": 2.431,
+     "gap_after": 0.18
+    },
+    {
+     "i": 1,
+     "text": "हर क्लाइंट से लेती थी,",
+     "tag": "NARR",
+     "take": "L12_p1_s2007.wav",
+     "tempo": 0.928,
+     "start": 2.611,
+     "dur": 1.51,
+     "gap_after": 0.08
+    },
+    {
+     "i": 2,
+     "text": "पैंसठ हज़ार डॉलर।",
+     "tag": "NUM",
+     "take": "L12_p2_s2007.wav",
+     "tempo": 0.87,
+     "start": 4.201,
+     "dur": 1.358,
+     "gap_after": 0.0
+    }
+   ]
+  },
+  "13": {
+   "n": 13,
+   "start": 85.22,
+   "win": 7.76,
+   "total": 7.685,
+   "slack": 0.075,
+   "fits": true,
+   "extra_tempo": 1.0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "पर असल में क्लाइंट्स पैसा दे रहे थे,",
+     "tag": "NARR",
+     "take": "L13_p0_s2007.wav",
+     "tempo": 0.972,
+     "start": 0.0,
+     "dur": 2.466,
+     "gap_after": 0.08
+    },
+    {
+     "i": 1,
+     "text": "उनकी सूझबूझ के लिए।",
+     "tag": "NARR",
+     "take": "L13_p1_s2007.wav",
+     "tempo": 0.943,
+     "start": 2.546,
+     "dur": 1.575,
+     "gap_after": 0.36
+    },
+    {
+     "i": 2,
+     "text": "और उस सूझबूझ का निचोड़ था,",
+     "tag": "NARR",
+     "take": "L13_p2_s1007.wav",
+     "tempo": 0.93,
+     "start": 4.481,
+     "dur": 1.977,
+     "gap_after": 0.35
+    },
+    {
+     "i": 3,
+     "text": "एक नियम।",
+     "tag": "HOOK",
+     "take": "L13_p3_s2007.wav",
+     "tempo": 0.87,
+     "start": 6.809,
+     "dur": 0.876,
+     "gap_after": 0.0
+    }
+   ]
+  },
+  "14": {
+   "n": 14,
+   "start": 93.23,
+   "win": 2.62,
+   "total": 2.621,
+   "slack": -0.001,
+   "fits": true,
+   "extra_tempo": 1.0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "वापसी का वक़्त तय करो, उस पर टिको।",
+     "tag": "NARR",
+     "take": "L14_p0_s2007.wav",
+     "tempo": 1.111,
+     "start": 0.0,
+     "dur": 2.621,
+     "gap_after": 0.0
+    }
+   ]
+  },
+  "15": {
+   "n": 15,
+   "start": 96.1,
+   "win": 7.26,
+   "total": 7.021,
+   "slack": 0.239,
+   "fits": true,
+   "extra_tempo": 1.0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "हॉल ने टीम से कहा,",
+     "tag": "NARR",
+     "take": "L15_p0_s7.wav",
+     "tempo": 0.873,
+     "start": 0.0,
+     "dur": 1.318,
+     "gap_after": 0.205
+    },
+    {
+     "i": 1,
+     "text": "ये शायद दोपहर एक बजे होगा,",
+     "tag": "NARR",
+     "take": "L15_p1_s5007.wav",
+     "tempo": 0.978,
+     "start": 1.523,
+     "dur": 2.292,
+     "gap_after": 0.205
+    },
+    {
+     "i": 2,
+     "text": "और चोटी कितनी भी पास हो,",
+     "tag": "NARR",
+     "take": "L15_p2_s5007.wav",
+     "tempo": 1.005,
+     "start": 4.02,
+     "dur": 1.885,
+     "gap_after": 0.205
+    },
+    {
+     "i": 3,
+     "text": "सब लौटेंगे।",
+     "tag": "NARR",
+     "take": "L15_p3_s4007.wav",
+     "tempo": 0.87,
+     "start": 6.11,
+     "dur": 0.91,
+     "gap_after": 0.0
+    }
+   ]
+  },
+  "16": {
+   "n": 16,
+   "start": 103.61,
+   "win": 8.08,
+   "total": 7.933,
+   "slack": 0.147,
+   "fits": true,
+   "extra_tempo": 1.0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "'इरादा पक्का हो,'",
+     "tag": "QUOTE",
+     "take": "L16_p0_s7.wav",
+     "tempo": 0.991,
+     "start": 0.0,
+     "dur": 1.153,
+     "gap_after": 0.08
+    },
+    {
+     "i": 1,
+     "text": "उन्होंने कहा,",
+     "tag": "ATTR",
+     "take": "L16_p1_s2007.wav",
+     "tempo": 0.942,
+     "start": 1.233,
+     "dur": 0.842,
+     "gap_after": 0.25
+    },
+    {
+     "i": 2,
+     "text": "'तो कोई भी बेवक़ूफ़ ये पहाड़ चढ़ जाए।",
+     "tag": "QUOTE",
+     "take": "L16_p2_s1007.wav",
+     "tempo": 0.921,
+     "start": 2.326,
+     "dur": 2.647,
+     "gap_after": 0.36
+    },
+    {
+     "i": 3,
+     "text": "असली हुनर है,",
+     "tag": "QUOTE",
+     "take": "L16_p3_s7.wav",
+     "tempo": 0.883,
+     "start": 5.333,
+     "dur": 1.101,
+     "gap_after": 0.35
+    },
+    {
+     "i": 4,
+     "text": "ज़िंदा लौटना।'",
+     "tag": "HOOK",
+     "take": "L16_p4_s7.wav",
+     "tempo": 1.009,
+     "start": 6.784,
+     "dur": 1.149,
+     "gap_after": 0.0
+    }
+   ]
+  },
+  "17": {
+   "n": 17,
+   "start": 111.94,
+   "win": 7.3,
+   "total": 7.102,
+   "slack": 0.198,
+   "fits": true,
+   "extra_tempo": 1.0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "एक क्लाइंट ये चुभन ख़ूब जानता था।",
+     "tag": "NARR",
+     "take": "L17_p0_s3007.wav",
+     "tempo": 0.87,
+     "start": 0.0,
+     "dur": 2.468,
+     "gap_after": 0.465
+    },
+    {
+     "i": 1,
+     "text": "डग हैन्सन,",
+     "tag": "NARR",
+     "take": "L17_p1_s3007.wav",
+     "tempo": 1.0,
+     "start": 2.933,
+     "dur": 1.015,
+     "gap_after": 0.255
+    },
+    {
+     "i": 2,
+     "text": "सिएटल के छियालीस साल के डाक कर्मचारी।",
+     "tag": "NARR",
+     "take": "L17_p2_s1007.wav",
+     "tempo": 0.969,
+     "start": 4.203,
+     "dur": 2.899,
+     "gap_after": 0.0
+    }
+   ]
+  },
+  "18": {
+   "n": 18,
+   "start": 119.49,
+   "win": 11.68,
+   "total": 11.651,
+   "slack": 0.029,
+   "fits": true,
+   "extra_tempo": 1.0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "एक साल पहले,",
+     "tag": "NARR",
+     "take": "L18_p0_s1007.wav",
+     "tempo": 0.972,
+     "start": 0.0,
+     "dur": 1.051,
+     "gap_after": 0.255
+    },
+    {
+     "i": 1,
+     "text": "हॉल के सन पंचानवे के एक्सपीडिशन में,",
+     "tag": "NUM",
+     "take": "L18_p1_s1007.wav",
+     "tempo": 1.024,
+     "start": 1.306,
+     "dur": 2.895,
+     "gap_after": 0.255
+    },
+    {
+     "i": 2,
+     "text": "गहरी बर्फ़ और देर की वजह से,",
+     "tag": "NARR",
+     "take": "L18_p2_s7.wav",
+     "tempo": 1.004,
+     "start": 4.456,
+     "dur": 2.245,
+     "gap_after": 0.255
+    },
+    {
+     "i": 3,
+     "text": "उन्हें चोटी से बस तीन सौ तीस फ़ुट नीचे से,",
+     "tag": "NUM",
+     "take": "L18_p3_s2007.wav",
+     "tempo": 0.87,
+     "start": 6.956,
+     "dur": 3.421,
+     "gap_after": 0.11
+    },
+    {
+     "i": 4,
+     "text": "लौटना पड़ा था।",
+     "tag": "NARR",
+     "take": "L18_p4_s2007.wav",
+     "tempo": 0.915,
+     "start": 10.487,
+     "dur": 1.164,
+     "gap_after": 0.0
+    }
+   ]
+  },
+  "19": {
+   "n": 19,
+   "start": 131.42,
+   "win": 6.56,
+   "total": 5.84,
+   "slack": 0.72,
+   "fits": true,
+   "extra_tempo": 1.0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "हॉल को उनके लिए बुरा लगा।",
+     "tag": "NARR",
+     "take": "L19_p0_s1007.wav",
+     "tempo": 0.87,
+     "start": 0.0,
+     "dur": 1.819,
+     "gap_after": 0.5
+    },
+    {
+     "i": 1,
+     "text": "हैन्सन को दोबारा मनाया,",
+     "tag": "NARR",
+     "take": "L19_p1_s1007.wav",
+     "tempo": 0.87,
+     "start": 2.319,
+     "dur": 1.855,
+     "gap_after": 0.28
+    },
+    {
+     "i": 2,
+     "text": "और फ़ीस भी घटाई।",
+     "tag": "NARR",
+     "take": "L19_p2_s2007.wav",
+     "tempo": 0.87,
+     "start": 4.454,
+     "dur": 1.387,
+     "gap_after": 0.0
+    }
+   ]
+  },
+  "20": {
+   "n": 20,
+   "start": 138.23,
+   "win": 6.82,
+   "total": 6.174,
+   "slack": 0.646,
+   "fits": true,
+   "extra_tempo": 1.0,
+   "phrases": [
+    {
+     "i": 0,
+     "text": "'ये काम निपटाकर,",
+     "tag": "QUOTE",
+     "take": "L20_p0_s7.wav",
+     "tempo": 0.87,
+     "start": 0.0,
+     "dur": 1.228,
+     "gap_after": 0.12
+    },
+    {
+     "i": 1,
+     "text": "इससे छुटकारा चाहता हूँ,'",
+     "tag": "QUOTE",
+     "take": "L20_p1_s7.wav",
+     "tempo": 0.87,
+     "start": 1.348,
+     "dur": 1.767,
+     "gap_after": 0.12
+    },
+    {
+     "i": 2,
+     "text": "वो बोले।",
+     "tag": "ATTR",
+     "take": "L20_p2_s1007.wav",
+     "tempo": 0.959,
+     "start": 3.235,
+     "dur": 0.724,
+     "gap_after": 0.32
+    },
+    {
+     "i": 3,
+     "text": "'दोबारा यहाँ न आना पड़े।'",
+     "tag": "QUOTE",
+     "take": "L20_p3_s2007.wav",
+     "tempo": 0.87,
+     "start": 4.279,
+     "dur": 1.895,
+     "gap_after": 0.0
+    }
+   ]
+  }
+ }
+}

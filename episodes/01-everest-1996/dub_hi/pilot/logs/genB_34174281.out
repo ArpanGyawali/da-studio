@@ -1,0 +1,55 @@
+WARNING:chatterbox.models.tokenizers.tokenizer:Could not load Cangjie mapping: An error happened while trying to locate the file on the Hub and we cannot find the requested files in the local cache. Please check your connection and try again or make sure your Internet connection is on.
+loaded PerthNet (Implicit) at step 250,000
+The following generation flags are not valid and may be ignored: ['output_attentions']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+L11_p0_s7.wav 2.32 s in 1.73
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
+L11_p0_s1007.wav 5.8 s in 3.12
+L11_p0_s2007.wav 2.2 s in 1.42
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
+L11_p1_s7.wav 3.16 s in 1.88
+L11_p1_s1007.wav 2.12 s in 1.4
+L11_p1_s2007.wav 2.32 s in 1.44
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
+L11_p2_s7.wav 2.56 s in 1.61
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
+L11_p2_s1007.wav 2.32 s in 1.44
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
+L11_p2_s2007.wav 2.48 s in 1.58
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
+L11_p3_s7.wav 2.36 s in 1.53
+L11_p3_s1007.wav 2.12 s in 1.37
+L11_p3_s2007.wav 2.12 s in 1.37
+L11_p4_s7.wav 2.28 s in 1.49
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
+L11_p4_s1007.wav 2.8 s in 1.74
+L11_p4_s2007.wav 2.16 s in 1.44
+L11_p5_s7.wav 2.84 s in 1.79
+L11_p5_s1007.wav 2.96 s in 1.85
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
+L11_p5_s2007.wav 4.68 s in 2.7
+L18_p0_s7.wav 1.48 s in 1.14
+L18_p0_s1007.wav 1.48 s in 1.09
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
+L18_p0_s2007.wav 1.88 s in 1.33
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:🚨 Detected 2x repetition of token 6405
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+L18_p1_s7.wav 3.28 s in 2.03
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:🚨 Detected 2x repetition of token 4218
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+L18_p1_s1007.wav 4.0 s in 2.38
+L18_p1_s2007.wav 3.0 s in 1.89
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
+L18_p2_s7.wav 3.2 s in 1.99
+L18_p2_s1007.wav 2.6 s in 1.69
+L18_p2_s2007.wav 2.72 s in 1.76
+L18_p3_s7.wav 3.56 s in 2.2
+L18_p3_s1007.wav 3.52 s in 2.18
+L18_p3_s2007.wav 3.52 s in 2.14
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(True), alignment_repetition=tensor(False), token_repetition=False
+L18_p4_s7.wav 4.96 s in 2.91
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:🚨 Detected 2x repetition of token 6405
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+L18_p4_s1007.wav 7.48 s in 4.27
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:🚨 Detected 2x repetition of token 4137
+WARNING:chatterbox.models.t3.inference.alignment_stream_analyzer:forcing EOS token, long_tail=tensor(False), alignment_repetition=tensor(False), token_repetition=True
+L18_p4_s2007.wav 1.32 s in 1.08

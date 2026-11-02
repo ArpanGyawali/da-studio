@@ -1,0 +1,2942 @@
+{
+ "L01_p0_s7.wav": {
+  "text": "दो बजकर दस।",
+  "tag": "NUM",
+  "seed": 7,
+  "gen_s": 1.35,
+  "audio_s": 1.56,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L01_p0_s1007.wav": {
+  "text": "दो बजकर दस।",
+  "tag": "NUM",
+  "seed": 1007,
+  "gen_s": 1.44,
+  "audio_s": 2.28,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L01_p0_s2007.wav": {
+  "text": "दो बजकर दस।",
+  "tag": "NUM",
+  "seed": 2007,
+  "gen_s": 1.13,
+  "audio_s": 1.6,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L01_p1_s7.wav": {
+  "text": "दस मई, सन छियानवे।",
+  "tag": "NUM",
+  "seed": 7,
+  "gen_s": 1.5,
+  "audio_s": 2.4,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L01_p1_s1007.wav": {
+  "text": "दस मई, सन छियानवे।",
+  "tag": "NUM",
+  "seed": 1007,
+  "gen_s": 2.58,
+  "audio_s": 4.68,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L01_p1_s2007.wav": {
+  "text": "दस मई, सन छियानवे।",
+  "tag": "NUM",
+  "seed": 2007,
+  "gen_s": 1.38,
+  "audio_s": 2.16,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L02_p0_s7.wav": {
+  "text": "रॉब हॉल,",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 0.98,
+  "audio_s": 1.24,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L02_p0_s1007.wav": {
+  "text": "रॉब हॉल,",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 0.94,
+  "audio_s": 1.2,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L02_p0_s2007.wav": {
+  "text": "रॉब हॉल,",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 1.2,
+  "audio_s": 1.72,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L02_p1_s7.wav": {
+  "text": "दुनिया की चोटी पर खड़े हैं।",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 1.84,
+  "audio_s": 3.04,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L02_p1_s1007.wav": {
+  "text": "दुनिया की चोटी पर खड़े हैं।",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 1.54,
+  "audio_s": 2.48,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L02_p1_s2007.wav": {
+  "text": "दुनिया की चोटी पर खड़े हैं।",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 1.49,
+  "audio_s": 2.4,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p0_s7.wav": {
+  "text": "महीने भर से,",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 1.09,
+  "audio_s": 1.56,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p0_s1007.wav": {
+  "text": "महीने भर से,",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 1.07,
+  "audio_s": 1.4,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p0_s2007.wav": {
+  "text": "महीने भर से,",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 1.32,
+  "audio_s": 1.96,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p1_s7.wav": {
+  "text": "क्लाइन्ट्स को एक ही बात:",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 1.18,
+  "audio_s": 1.72,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p1_s1007.wav": {
+  "text": "क्लाइन्ट्स को एक ही बात:",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 1.26,
+  "audio_s": 1.84,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p1_s2007.wav": {
+  "text": "क्लाइन्ट्स को एक ही बात:",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 1.24,
+  "audio_s": 1.76,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p2_s7.wav": {
+  "text": "टर्नअराउंड टाइम,",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 1.11,
+  "audio_s": 1.48,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p2_s1007.wav": {
+  "text": "टर्नअराउंड टाइम,",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 1.03,
+  "audio_s": 1.4,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p2_s2007.wav": {
+  "text": "टर्नअराउंड टाइम,",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 1.38,
+  "audio_s": 2.04,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p3_s7.wav": {
+  "text": "एक बजे।",
+  "tag": "NUM",
+  "seed": 7,
+  "gen_s": 0.94,
+  "audio_s": 1.12,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p3_s1007.wav": {
+  "text": "एक बजे।",
+  "tag": "NUM",
+  "seed": 1007,
+  "gen_s": 4.67,
+  "audio_s": 8.56,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p3_s2007.wav": {
+  "text": "एक बजे।",
+  "tag": "NUM",
+  "seed": 2007,
+  "gen_s": 0.9,
+  "audio_s": 1.12,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p4_s7.wav": {
+  "text": "चोटी कितनी भी पास हो,",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 1.48,
+  "audio_s": 2.2,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p4_s1007.wav": {
+  "text": "चोटी कितनी भी पास हो,",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 1.85,
+  "audio_s": 2.96,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p4_s2007.wav": {
+  "text": "चोटी कितनी भी पास हो,",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 1.34,
+  "audio_s": 1.92,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p5_s7.wav": {
+  "text": "लौटना है।",
+  "tag": "HOOK",
+  "seed": 7,
+  "gen_s": 2.72,
+  "audio_s": 4.72,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p5_s1007.wav": {
+  "text": "लौटना है।",
+  "tag": "HOOK",
+  "seed": 1007,
+  "gen_s": 0.93,
+  "audio_s": 1.2,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p5_s2007.wav": {
+  "text": "लौटना है।",
+  "tag": "HOOK",
+  "seed": 2007,
+  "gen_s": 1.85,
+  "audio_s": 2.92,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L04_p0_s7.wav": {
+  "text": "और अब,",
+  "tag": "HOOK",
+  "seed": 7,
+  "gen_s": 1.06,
+  "audio_s": 1.36,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L04_p0_s1007.wav": {
+  "text": "और अब,",
+  "tag": "HOOK",
+  "seed": 1007,
+  "gen_s": 1.03,
+  "audio_s": 1.36,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L04_p0_s2007.wav": {
+  "text": "और अब,",
+  "tag": "HOOK",
+  "seed": 2007,
+  "gen_s": 0.86,
+  "audio_s": 0.92,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L04_p1_s7.wav": {
+  "text": "दो बजकर दस।",
+  "tag": "HOOK",
+  "seed": 7,
+  "gen_s": 1.13,
+  "audio_s": 1.56,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L04_p1_s1007.wav": {
+  "text": "दो बजकर दस।",
+  "tag": "HOOK",
+  "seed": 1007,
+  "gen_s": 1.49,
+  "audio_s": 2.28,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L04_p1_s2007.wav": {
+  "text": "दो बजकर दस।",
+  "tag": "HOOK",
+  "seed": 2007,
+  "gen_s": 1.16,
+  "audio_s": 1.6,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L05_p0_s7.wav": {
+  "text": "डेडलाइन को गुज़रे सत्तर मिनट।",
+  "tag": "HOOK",
+  "seed": 7,
+  "gen_s": 1.58,
+  "audio_s": 2.36,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L05_p0_s1007.wav": {
+  "text": "डेडलाइन को गुज़रे सत्तर मिनट।",
+  "tag": "HOOK",
+  "seed": 1007,
+  "gen_s": 1.57,
+  "audio_s": 2.4,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L05_p0_s2007.wav": {
+  "text": "डेडलाइन को गुज़रे सत्तर मिनट।",
+  "tag": "HOOK",
+  "seed": 2007,
+  "gen_s": 1.47,
+  "audio_s": 2.2,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p0_s7.wav": {
+  "text": "नीचे एक क्लाइन्ट है,",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 2.13,
+  "audio_s": 3.4,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p0_s1007.wav": {
+  "text": "नीचे एक क्लाइन्ट है,",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 2.18,
+  "audio_s": 3.48,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p0_s2007.wav": {
+  "text": "नीचे एक क्लाइन्ट है,",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 2.37,
+  "audio_s": 3.84,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p1_s7.wav": {
+  "text": "जिसे हॉल मनाकर फिर लाए,",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 1.48,
+  "audio_s": 2.12,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p1_s1007.wav": {
+  "text": "जिसे हॉल मनाकर फिर लाए,",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 1.49,
+  "audio_s": 2.2,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p1_s2007.wav": {
+  "text": "जिसे हॉल मनाकर फिर लाए,",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 1.48,
+  "audio_s": 2.2,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p2_s7.wav": {
+  "text": "जो यहाँ एक बार नाकाम हो चुके हैं।",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 1.74,
+  "audio_s": 2.64,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p2_s1007.wav": {
+  "text": "जो यहाँ एक बार नाकाम हो चुके हैं।",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 1.77,
+  "audio_s": 2.68,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p2_s2007.wav": {
+  "text": "जो यहाँ एक बार नाकाम हो चुके हैं।",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 1.88,
+  "audio_s": 2.84,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p3_s7.wav": {
+  "text": "हॉल के सामने दो रास्ते:",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 1.75,
+  "audio_s": 2.56,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p3_s1007.wav": {
+  "text": "हॉल के सामने दो रास्ते:",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 2.27,
+  "audio_s": 3.56,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p3_s2007.wav": {
+  "text": "हॉल के सामने दो रास्ते:",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 1.5,
+  "audio_s": 2.2,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p4_s7.wav": {
+  "text": "लौटाएँ,",
+  "tag": "HOOK",
+  "seed": 7,
+  "gen_s": 3.76,
+  "audio_s": 6.4,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p4_s1007.wav": {
+  "text": "लौटाएँ,",
+  "tag": "HOOK",
+  "seed": 1007,
+  "gen_s": 1.38,
+  "audio_s": 1.96,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p4_s2007.wav": {
+  "text": "लौटाएँ,",
+  "tag": "HOOK",
+  "seed": 2007,
+  "gen_s": 1.26,
+  "audio_s": 1.72,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p5_s7.wav": {
+  "text": "या इंतज़ार करें।",
+  "tag": "HOOK",
+  "seed": 7,
+  "gen_s": 1.18,
+  "audio_s": 1.56,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p5_s1007.wav": {
+  "text": "या इंतज़ार करें।",
+  "tag": "HOOK",
+  "seed": 1007,
+  "gen_s": 1.96,
+  "audio_s": 3.04,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p5_s2007.wav": {
+  "text": "या इंतज़ार करें।",
+  "tag": "HOOK",
+  "seed": 2007,
+  "gen_s": 1.2,
+  "audio_s": 1.6,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L07_p0_s7.wav": {
+  "text": "बरसों में उन्होंने,",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 1.1,
+  "audio_s": 1.4,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L07_p0_s1007.wav": {
+  "text": "बरसों में उन्होंने,",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 1.19,
+  "audio_s": 1.56,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L07_p0_s2007.wav": {
+  "text": "बरसों में उन्होंने,",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 5.54,
+  "audio_s": 9.4,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L07_p1_s7.wav": {
+  "text": "एवरेस्ट के सबसे सावधान गाइड्स में साख बनाई है।",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 2.36,
+  "audio_s": 3.6,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L07_p1_s1007.wav": {
+  "text": "एवरेस्ट के सबसे सावधान गाइड्स में साख बनाई है।",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 2.15,
+  "audio_s": 3.2,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L07_p1_s2007.wav": {
+  "text": "एवरेस्ट के सबसे सावधान गाइड्स में साख बनाई है।",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 2.29,
+  "audio_s": 3.56,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L08_p0_s7.wav": {
+  "text": "छत्तीस घंटों में,",
+  "tag": "NUM",
+  "seed": 7,
+  "gen_s": 1.16,
+  "audio_s": 1.48,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L08_p0_s1007.wav": {
+  "text": "छत्तीस घंटों में,",
+  "tag": "NUM",
+  "seed": 1007,
+  "gen_s": 1.6,
+  "audio_s": 2.24,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L08_p0_s2007.wav": {
+  "text": "छत्तीस घंटों में,",
+  "tag": "NUM",
+  "seed": 2007,
+  "gen_s": 1.29,
+  "audio_s": 1.68,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L08_p1_s7.wav": {
+  "text": "उनकी टीम के चार लोग मर चुके होंगे।",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 1.97,
+  "audio_s": 2.96,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L08_p1_s1007.wav": {
+  "text": "उनकी टीम के चार लोग मर चुके होंगे।",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 1.94,
+  "audio_s": 2.92,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L08_p1_s2007.wav": {
+  "text": "उनकी टीम के चार लोग मर चुके होंगे।",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 2.1,
+  "audio_s": 3.12,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L08_p2_s7.wav": {
+  "text": "ख़ुद रॉब हॉल भी।",
+  "tag": "HOOK",
+  "seed": 7,
+  "gen_s": 2.3,
+  "audio_s": 3.56,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L08_p2_s1007.wav": {
+  "text": "ख़ुद रॉब हॉल भी।",
+  "tag": "HOOK",
+  "seed": 1007,
+  "gen_s": 1.35,
+  "audio_s": 1.84,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L08_p2_s2007.wav": {
+  "text": "ख़ुद रॉब हॉल भी।",
+  "tag": "HOOK",
+  "seed": 2007,
+  "gen_s": 2.49,
+  "audio_s": 3.8,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L09_p0_s7.wav": {
+  "text": "तूफ़ान आ रहा है।",
+  "tag": "HOOK",
+  "seed": 7,
+  "gen_s": 5.66,
+  "audio_s": 9.32,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L09_p0_s1007.wav": {
+  "text": "तूफ़ान आ रहा है।",
+  "tag": "HOOK",
+  "seed": 1007,
+  "gen_s": 1.6,
+  "audio_s": 2.28,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L09_p0_s2007.wav": {
+  "text": "तूफ़ान आ रहा है।",
+  "tag": "HOOK",
+  "seed": 2007,
+  "gen_s": 2.48,
+  "audio_s": 3.84,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L09_p1_s7.wav": {
+  "text": "थमने तक, आठ लोग मर चुके होंगे।",
+  "tag": "HOOK",
+  "seed": 7,
+  "gen_s": 2.11,
+  "audio_s": 3.08,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L09_p1_s1007.wav": {
+  "text": "थमने तक, आठ लोग मर चुके होंगे।",
+  "tag": "HOOK",
+  "seed": 1007,
+  "gen_s": 2.06,
+  "audio_s": 3.04,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L09_p1_s2007.wav": {
+  "text": "थमने तक, आठ लोग मर चुके होंगे।",
+  "tag": "HOOK",
+  "seed": 2007,
+  "gen_s": 2.35,
+  "audio_s": 3.56,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L10_p0_s7.wav": {
+  "text": "ये कहानी है उस एक फ़ैसले की,",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 1.8,
+  "audio_s": 2.52,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L10_p0_s1007.wav": {
+  "text": "ये कहानी है उस एक फ़ैसले की,",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 1.76,
+  "audio_s": 2.52,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L10_p0_s2007.wav": {
+  "text": "ये कहानी है उस एक फ़ैसले की,",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 2.28,
+  "audio_s": 3.32,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L10_p1_s7.wav": {
+  "text": "जिस पर सब टिका था:",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 1.46,
+  "audio_s": 1.96,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L10_p1_s1007.wav": {
+  "text": "जिस पर सब टिका था:",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 1.77,
+  "audio_s": 2.44,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L10_p1_s2007.wav": {
+  "text": "जिस पर सब टिका था:",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 1.36,
+  "audio_s": 1.76,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L10_p2_s7.wav": {
+  "text": "एक सावधान इंसान ने वो क्यों किया,",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 1.94,
+  "audio_s": 2.72,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L10_p2_s1007.wav": {
+  "text": "एक सावधान इंसान ने वो क्यों किया,",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 2.49,
+  "audio_s": 3.68,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L10_p2_s2007.wav": {
+  "text": "एक सावधान इंसान ने वो क्यों किया,",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 1.87,
+  "audio_s": 2.68,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L10_p3_s7.wav": {
+  "text": "उनकी जगह आप होते, तो क्या करते?",
+  "tag": "Q",
+  "seed": 7,
+  "gen_s": 2.04,
+  "audio_s": 2.96,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L10_p3_s1007.wav": {
+  "text": "उनकी जगह आप होते, तो क्या करते?",
+  "tag": "Q",
+  "seed": 1007,
+  "gen_s": 2.2,
+  "audio_s": 3.2,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L10_p3_s2007.wav": {
+  "text": "उनकी जगह आप होते, तो क्या करते?",
+  "tag": "Q",
+  "seed": 2007,
+  "gen_s": 2.05,
+  "audio_s": 2.96,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p0_s7.wav": {
+  "text": "सन छियानवे के वसंत में,",
+  "tag": "NUM",
+  "seed": 7,
+  "gen_s": 1.73,
+  "audio_s": 2.32,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p0_s1007.wav": {
+  "text": "सन छियानवे के वसंत में,",
+  "tag": "NUM",
+  "seed": 1007,
+  "gen_s": 3.12,
+  "audio_s": 5.8,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p0_s2007.wav": {
+  "text": "सन छियानवे के वसंत में,",
+  "tag": "NUM",
+  "seed": 2007,
+  "gen_s": 1.42,
+  "audio_s": 2.2,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p1_s7.wav": {
+  "text": "एवरेस्ट पर भरोसे का नाम था,",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 1.88,
+  "audio_s": 3.16,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p1_s1007.wav": {
+  "text": "एवरेस्ट पर भरोसे का नाम था,",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 1.4,
+  "audio_s": 2.12,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p1_s2007.wav": {
+  "text": "एवरेस्ट पर भरोसे का नाम था,",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 1.44,
+  "audio_s": 2.32,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p2_s7.wav": {
+  "text": "रॉब हॉल।",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 1.61,
+  "audio_s": 2.56,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p2_s1007.wav": {
+  "text": "रॉब हॉल।",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 1.44,
+  "audio_s": 2.32,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p2_s2007.wav": {
+  "text": "रॉब हॉल।",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 1.58,
+  "audio_s": 2.48,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p3_s7.wav": {
+  "text": "पैंतीस साल के न्यूज़ीलैंडर,",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 1.53,
+  "audio_s": 2.36,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p3_s1007.wav": {
+  "text": "पैंतीस साल के न्यूज़ीलैंडर,",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 1.37,
+  "audio_s": 2.12,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p3_s2007.wav": {
+  "text": "पैंतीस साल के न्यूज़ीलैंडर,",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 1.37,
+  "audio_s": 2.12,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p4_s7.wav": {
+  "text": "जो नब्बे से पंचानवे तक,",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 1.49,
+  "audio_s": 2.28,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p4_s1007.wav": {
+  "text": "जो नब्बे से पंचानवे तक,",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 1.74,
+  "audio_s": 2.8,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p4_s2007.wav": {
+  "text": "जो नब्बे से पंचानवे तक,",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 1.44,
+  "audio_s": 2.16,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p5_s7.wav": {
+  "text": "उनतालीस लोगों को चोटी पहुँचा चुके थे।",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 1.79,
+  "audio_s": 2.84,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p5_s1007.wav": {
+  "text": "उनतालीस लोगों को चोटी पहुँचा चुके थे।",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 1.85,
+  "audio_s": 2.96,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p5_s2007.wav": {
+  "text": "उनतालीस लोगों को चोटी पहुँचा चुके थे।",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 2.7,
+  "audio_s": 4.68,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L12_p0_s7.wav": {
+  "text": "उनकी कंपनी, एडवेंचर कंसल्टेंट्स,",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 2.13,
+  "audio_s": 2.96,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L12_p0_s1007.wav": {
+  "text": "उनकी कंपनी, एडवेंचर कंसल्टेंट्स,",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 2.13,
+  "audio_s": 2.88,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L12_p0_s2007.wav": {
+  "text": "उनकी कंपनी, एडवेंचर कंसल्टेंट्स,",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 2.28,
+  "audio_s": 3.2,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L12_p1_s7.wav": {
+  "text": "हर क्लाइन्ट से लेती थी,",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 1.96,
+  "audio_s": 2.68,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L12_p1_s1007.wav": {
+  "text": "हर क्लाइन्ट से लेती थी,",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 1.64,
+  "audio_s": 2.16,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L12_p1_s2007.wav": {
+  "text": "हर क्लाइन्ट से लेती थी,",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 1.53,
+  "audio_s": 1.96,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L12_p2_s7.wav": {
+  "text": "पैंसठ हज़ार डॉलर।",
+  "tag": "NUM",
+  "seed": 7,
+  "gen_s": 2.41,
+  "audio_s": 3.4,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L12_p2_s1007.wav": {
+  "text": "पैंसठ हज़ार डॉलर।",
+  "tag": "NUM",
+  "seed": 1007,
+  "gen_s": 2.42,
+  "audio_s": 3.4,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L12_p2_s2007.wav": {
+  "text": "पैंसठ हज़ार डॉलर।",
+  "tag": "NUM",
+  "seed": 2007,
+  "gen_s": 2.11,
+  "audio_s": 2.88,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L13_p0_s7.wav": {
+  "text": "पर असल में क्लाइन्ट्स पैसा दे रहे थे,",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 2.15,
+  "audio_s": 2.92,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L13_p0_s1007.wav": {
+  "text": "पर असल में क्लाइन्ट्स पैसा दे रहे थे,",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 2.13,
+  "audio_s": 2.88,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L13_p0_s2007.wav": {
+  "text": "पर असल में क्लाइन्ट्स पैसा दे रहे थे,",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 2.55,
+  "audio_s": 3.52,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L13_p1_s7.wav": {
+  "text": "उनकी सूझबूझ के लिए।",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 2.84,
+  "audio_s": 4.0,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L13_p1_s1007.wav": {
+  "text": "उनकी सूझबूझ के लिए।",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 5.27,
+  "audio_s": 7.8,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L13_p1_s2007.wav": {
+  "text": "उनकी सूझबूझ के लिए।",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 1.53,
+  "audio_s": 1.92,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L13_p2_s7.wav": {
+  "text": "और उस सूझबूझ का निचोड़ था,",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 2.25,
+  "audio_s": 3.08,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L13_p2_s1007.wav": {
+  "text": "और उस सूझबूझ का निचोड़ था,",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 1.61,
+  "audio_s": 2.04,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L13_p2_s2007.wav": {
+  "text": "और उस सूझबूझ का निचोड़ था,",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 1.85,
+  "audio_s": 2.44,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L13_p3_s7.wav": {
+  "text": "एक नियम।",
+  "tag": "HOOK",
+  "seed": 7,
+  "gen_s": 1.03,
+  "audio_s": 1.04,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L13_p3_s1007.wav": {
+  "text": "एक नियम।",
+  "tag": "HOOK",
+  "seed": 1007,
+  "gen_s": 1.0,
+  "audio_s": 0.96,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L13_p3_s2007.wav": {
+  "text": "एक नियम।",
+  "tag": "HOOK",
+  "seed": 2007,
+  "gen_s": 1.55,
+  "audio_s": 1.96,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L14_p0_s7.wav": {
+  "text": "वापसी का वक़्त तय करो, उस पर टिको।",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 2.36,
+  "audio_s": 3.2,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L14_p0_s1007.wav": {
+  "text": "वापसी का वक़्त तय करो, उस पर टिको।",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 7.69,
+  "audio_s": 11.36,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L14_p0_s2007.wav": {
+  "text": "वापसी का वक़्त तय करो, उस पर टिको।",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 2.5,
+  "audio_s": 3.4,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L15_p0_s7.wav": {
+  "text": "हॉल ने टीम से कहा,",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 1.58,
+  "audio_s": 1.88,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L15_p0_s1007.wav": {
+  "text": "हॉल ने टीम से कहा,",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 4.75,
+  "audio_s": 6.84,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L15_p0_s2007.wav": {
+  "text": "हॉल ने टीम से कहा,",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 1.36,
+  "audio_s": 1.6,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L15_p1_s7.wav": {
+  "text": "ये शायद दोपहर एक बजे होगा,",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 1.94,
+  "audio_s": 2.52,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L15_p1_s1007.wav": {
+  "text": "ये शायद दोपहर एक बजे होगा,",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 1.86,
+  "audio_s": 2.4,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L15_p1_s2007.wav": {
+  "text": "ये शायद दोपहर एक बजे होगा,",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 1.91,
+  "audio_s": 2.48,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L15_p2_s7.wav": {
+  "text": "और चोटी कितनी भी पास हो,",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 1.82,
+  "audio_s": 2.32,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L15_p2_s1007.wav": {
+  "text": "और चोटी कितनी भी पास हो,",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 1.9,
+  "audio_s": 2.44,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L15_p2_s2007.wav": {
+  "text": "और चोटी कितनी भी पास हो,",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 1.66,
+  "audio_s": 2.04,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L15_p3_s7.wav": {
+  "text": "सब लौटेंगे।",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 2.47,
+  "audio_s": 3.24,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L15_p3_s1007.wav": {
+  "text": "सब लौटेंगे।",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 2.89,
+  "audio_s": 3.92,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L15_p3_s2007.wav": {
+  "text": "सब लौटेंगे।",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 2.34,
+  "audio_s": 3.0,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L16_p0_s7.wav": {
+  "text": "इरादा पक्का हो,",
+  "tag": "QUOTE",
+  "seed": 7,
+  "gen_s": 1.76,
+  "audio_s": 2.2,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L16_p0_s1007.wav": {
+  "text": "इरादा पक्का हो,",
+  "tag": "QUOTE",
+  "seed": 1007,
+  "gen_s": 1.39,
+  "audio_s": 1.6,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L16_p0_s2007.wav": {
+  "text": "इरादा पक्का हो,",
+  "tag": "QUOTE",
+  "seed": 2007,
+  "gen_s": 1.37,
+  "audio_s": 1.52,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L16_p1_s7.wav": {
+  "text": "उन्होंने कहा,",
+  "tag": "ATTR",
+  "seed": 7,
+  "gen_s": 5.01,
+  "audio_s": 7.08,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L16_p1_s1007.wav": {
+  "text": "उन्होंने कहा,",
+  "tag": "ATTR",
+  "seed": 1007,
+  "gen_s": 3.82,
+  "audio_s": 5.32,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L16_p1_s2007.wav": {
+  "text": "उन्होंने कहा,",
+  "tag": "ATTR",
+  "seed": 2007,
+  "gen_s": 1.26,
+  "audio_s": 1.4,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L16_p2_s7.wav": {
+  "text": "तो कोई भी बेवक़ूफ़ ये पहाड़ चढ़ जाए।",
+  "tag": "QUOTE",
+  "seed": 7,
+  "gen_s": 2.27,
+  "audio_s": 2.88,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L16_p2_s1007.wav": {
+  "text": "तो कोई भी बेवक़ूफ़ ये पहाड़ चढ़ जाए।",
+  "tag": "QUOTE",
+  "seed": 1007,
+  "gen_s": 2.22,
+  "audio_s": 2.84,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L16_p2_s2007.wav": {
+  "text": "तो कोई भी बेवक़ूफ़ ये पहाड़ चढ़ जाए।",
+  "tag": "QUOTE",
+  "seed": 2007,
+  "gen_s": 2.24,
+  "audio_s": 2.88,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L16_p3_s7.wav": {
+  "text": "असली हुनर है,",
+  "tag": "QUOTE",
+  "seed": 7,
+  "gen_s": 1.32,
+  "audio_s": 1.48,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L16_p3_s1007.wav": {
+  "text": "असली हुनर है,",
+  "tag": "QUOTE",
+  "seed": 1007,
+  "gen_s": 1.32,
+  "audio_s": 1.48,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L16_p3_s2007.wav": {
+  "text": "असली हुनर है,",
+  "tag": "QUOTE",
+  "seed": 2007,
+  "gen_s": 1.33,
+  "audio_s": 1.52,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L16_p4_s7.wav": {
+  "text": "ज़िंदा लौटना।",
+  "tag": "HOOK",
+  "seed": 7,
+  "gen_s": 1.38,
+  "audio_s": 1.56,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L16_p4_s1007.wav": {
+  "text": "ज़िंदा लौटना।",
+  "tag": "HOOK",
+  "seed": 1007,
+  "gen_s": 2.22,
+  "audio_s": 2.84,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L16_p4_s2007.wav": {
+  "text": "ज़िंदा लौटना।",
+  "tag": "HOOK",
+  "seed": 2007,
+  "gen_s": 2.03,
+  "audio_s": 2.56,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L17_p0_s7.wav": {
+  "text": "एक क्लाइन्ट ये चुभन ख़ूब जानता था।",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 1.99,
+  "audio_s": 2.48,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L17_p0_s1007.wav": {
+  "text": "एक क्लाइन्ट ये चुभन ख़ूब जानता था।",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 2.13,
+  "audio_s": 2.68,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L17_p0_s2007.wav": {
+  "text": "एक क्लाइन्ट ये चुभन ख़ूब जानता था।",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 2.25,
+  "audio_s": 2.84,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L17_p1_s7.wav": {
+  "text": "डग हैन्सन,",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 1.25,
+  "audio_s": 1.36,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L17_p1_s1007.wav": {
+  "text": "डग हैन्सन,",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 1.28,
+  "audio_s": 1.4,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L17_p1_s2007.wav": {
+  "text": "डग हैन्सन,",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 1.19,
+  "audio_s": 1.24,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L17_p2_s7.wav": {
+  "text": "सिएटल के छियालीस साल के डाक कर्मचारी।",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 2.55,
+  "audio_s": 3.24,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L17_p2_s1007.wav": {
+  "text": "सिएटल के छियालीस साल के डाक कर्मचारी।",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 2.61,
+  "audio_s": 3.28,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L17_p2_s2007.wav": {
+  "text": "सिएटल के छियालीस साल के डाक कर्मचारी।",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 2.59,
+  "audio_s": 3.28,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L18_p0_s7.wav": {
+  "text": "एक साल पहले,",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 1.14,
+  "audio_s": 1.48,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L18_p0_s1007.wav": {
+  "text": "एक साल पहले,",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 1.09,
+  "audio_s": 1.48,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L18_p0_s2007.wav": {
+  "text": "एक साल पहले,",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 1.33,
+  "audio_s": 1.88,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L18_p1_s7.wav": {
+  "text": "हॉल के सन पंचानवे के एक्सपीडिशन में,",
+  "tag": "NUM",
+  "seed": 7,
+  "gen_s": 2.03,
+  "audio_s": 3.28,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L18_p1_s1007.wav": {
+  "text": "हॉल के सन पंचानवे के एक्सपीडिशन में,",
+  "tag": "NUM",
+  "seed": 1007,
+  "gen_s": 2.38,
+  "audio_s": 4.0,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L18_p1_s2007.wav": {
+  "text": "हॉल के सन पंचानवे के एक्सपीडिशन में,",
+  "tag": "NUM",
+  "seed": 2007,
+  "gen_s": 1.89,
+  "audio_s": 3.0,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L18_p2_s7.wav": {
+  "text": "गहरी बर्फ़ और देर की वजह से,",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 1.99,
+  "audio_s": 3.2,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L18_p2_s1007.wav": {
+  "text": "गहरी बर्फ़ और देर की वजह से,",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 1.69,
+  "audio_s": 2.6,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L18_p2_s2007.wav": {
+  "text": "गहरी बर्फ़ और देर की वजह से,",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 1.76,
+  "audio_s": 2.72,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L18_p3_s7.wav": {
+  "text": "उन्हें चोटी से बस तीन सौ तीस फ़ुट नीचे से,",
+  "tag": "NUM",
+  "seed": 7,
+  "gen_s": 2.2,
+  "audio_s": 3.56,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L18_p3_s1007.wav": {
+  "text": "उन्हें चोटी से बस तीन सौ तीस फ़ुट नीचे से,",
+  "tag": "NUM",
+  "seed": 1007,
+  "gen_s": 2.18,
+  "audio_s": 3.52,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L18_p3_s2007.wav": {
+  "text": "उन्हें चोटी से बस तीन सौ तीस फ़ुट नीचे से,",
+  "tag": "NUM",
+  "seed": 2007,
+  "gen_s": 2.14,
+  "audio_s": 3.52,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L18_p4_s7.wav": {
+  "text": "लौटना पड़ा था।",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 2.91,
+  "audio_s": 4.96,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L18_p4_s1007.wav": {
+  "text": "लौटना पड़ा था।",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 4.27,
+  "audio_s": 7.48,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L18_p4_s2007.wav": {
+  "text": "लौटना पड़ा था।",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 1.08,
+  "audio_s": 1.32,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L19_p0_s7.wav": {
+  "text": "हॉल को उनके लिए बुरा लगा।",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 3.14,
+  "audio_s": 3.96,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L19_p0_s1007.wav": {
+  "text": "हॉल को उनके लिए बुरा लगा।",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 1.72,
+  "audio_s": 1.96,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L19_p0_s2007.wav": {
+  "text": "हॉल को उनके लिए बुरा लगा।",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 5.1,
+  "audio_s": 6.68,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L19_p1_s7.wav": {
+  "text": "हैन्सन को दोबारा मनाया,",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 3.37,
+  "audio_s": 4.28,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L19_p1_s1007.wav": {
+  "text": "हैन्सन को दोबारा मनाया,",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 2.13,
+  "audio_s": 2.56,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L19_p1_s2007.wav": {
+  "text": "हैन्सन को दोबारा मनाया,",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 3.9,
+  "audio_s": 5.04,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L19_p2_s7.wav": {
+  "text": "और फ़ीस भी घटाई।",
+  "tag": "NARR",
+  "seed": 7,
+  "gen_s": 2.64,
+  "audio_s": 3.28,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L19_p2_s1007.wav": {
+  "text": "और फ़ीस भी घटाई।",
+  "tag": "NARR",
+  "seed": 1007,
+  "gen_s": 2.67,
+  "audio_s": 3.32,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L19_p2_s2007.wav": {
+  "text": "और फ़ीस भी घटाई।",
+  "tag": "NARR",
+  "seed": 2007,
+  "gen_s": 1.55,
+  "audio_s": 1.64,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L20_p0_s7.wav": {
+  "text": "ये काम निपटाकर,",
+  "tag": "QUOTE",
+  "seed": 7,
+  "gen_s": 1.45,
+  "audio_s": 1.56,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L20_p0_s1007.wav": {
+  "text": "ये काम निपटाकर,",
+  "tag": "QUOTE",
+  "seed": 1007,
+  "gen_s": 2.06,
+  "audio_s": 2.44,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L20_p0_s2007.wav": {
+  "text": "ये काम निपटाकर,",
+  "tag": "QUOTE",
+  "seed": 2007,
+  "gen_s": 2.46,
+  "audio_s": 3.0,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L20_p1_s7.wav": {
+  "text": "इससे छुटकारा चाहता हूँ,",
+  "tag": "QUOTE",
+  "seed": 7,
+  "gen_s": 1.81,
+  "audio_s": 2.04,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L20_p1_s1007.wav": {
+  "text": "इससे छुटकारा चाहता हूँ,",
+  "tag": "QUOTE",
+  "seed": 1007,
+  "gen_s": 1.85,
+  "audio_s": 2.12,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L20_p1_s2007.wav": {
+  "text": "इससे छुटकारा चाहता हूँ,",
+  "tag": "QUOTE",
+  "seed": 2007,
+  "gen_s": 1.74,
+  "audio_s": 1.96,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L20_p2_s7.wav": {
+  "text": "वो बोले।",
+  "tag": "ATTR",
+  "seed": 7,
+  "gen_s": 1.65,
+  "audio_s": 1.84,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L20_p2_s1007.wav": {
+  "text": "वो बोले।",
+  "tag": "ATTR",
+  "seed": 1007,
+  "gen_s": 1.23,
+  "audio_s": 1.16,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L20_p2_s2007.wav": {
+  "text": "वो बोले।",
+  "tag": "ATTR",
+  "seed": 2007,
+  "gen_s": 2.12,
+  "audio_s": 2.52,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L20_p3_s7.wav": {
+  "text": "दोबारा यहाँ न आना पड़े।",
+  "tag": "QUOTE",
+  "seed": 7,
+  "gen_s": 2.9,
+  "audio_s": 3.56,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L20_p3_s1007.wav": {
+  "text": "दोबारा यहाँ न आना पड़े।",
+  "tag": "QUOTE",
+  "seed": 1007,
+  "gen_s": 1.89,
+  "audio_s": 2.12,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L20_p3_s2007.wav": {
+  "text": "दोबारा यहाँ न आना पड़े।",
+  "tag": "QUOTE",
+  "seed": 2007,
+  "gen_s": 1.95,
+  "audio_s": 2.2,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p0_s3007.wav": {
+  "text": "महीने भर से,",
+  "tag": "NARR",
+  "seed": 3007,
+  "gen_s": 1.58,
+  "audio_s": 2.28,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p0_s4007.wav": {
+  "text": "महीने भर से,",
+  "tag": "NARR",
+  "seed": 4007,
+  "gen_s": 2.25,
+  "audio_s": 4.0,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p0_s5007.wav": {
+  "text": "महीने भर से,",
+  "tag": "NARR",
+  "seed": 5007,
+  "gen_s": 1.13,
+  "audio_s": 1.6,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p1_s3007.wav": {
+  "text": "क्लाइन्ट्स को एक ही बात:",
+  "tag": "NARR",
+  "seed": 3007,
+  "gen_s": 1.23,
+  "audio_s": 1.84,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p1_s4007.wav": {
+  "text": "क्लाइन्ट्स को एक ही बात:",
+  "tag": "NARR",
+  "seed": 4007,
+  "gen_s": 2.13,
+  "audio_s": 3.76,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p1_s5007.wav": {
+  "text": "क्लाइन्ट्स को एक ही बात:",
+  "tag": "NARR",
+  "seed": 5007,
+  "gen_s": 1.61,
+  "audio_s": 2.68,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p2_s3007.wav": {
+  "text": "टर्नअराउंड टाइम,",
+  "tag": "NARR",
+  "seed": 3007,
+  "gen_s": 1.03,
+  "audio_s": 1.4,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p2_s4007.wav": {
+  "text": "टर्नअराउंड टाइम,",
+  "tag": "NARR",
+  "seed": 4007,
+  "gen_s": 1.07,
+  "audio_s": 1.48,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p2_s5007.wav": {
+  "text": "टर्नअराउंड टाइम,",
+  "tag": "NARR",
+  "seed": 5007,
+  "gen_s": 3.91,
+  "audio_s": 7.32,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p3_s3007.wav": {
+  "text": "एक बजे।",
+  "tag": "NUM",
+  "seed": 3007,
+  "gen_s": 0.94,
+  "audio_s": 1.16,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p3_s4007.wav": {
+  "text": "एक बजे।",
+  "tag": "NUM",
+  "seed": 4007,
+  "gen_s": 0.97,
+  "audio_s": 1.24,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p3_s5007.wav": {
+  "text": "एक बजे।",
+  "tag": "NUM",
+  "seed": 5007,
+  "gen_s": 0.94,
+  "audio_s": 1.2,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p4_s3007.wav": {
+  "text": "चोटी कितनी भी पास हो,",
+  "tag": "NARR",
+  "seed": 3007,
+  "gen_s": 1.44,
+  "audio_s": 2.24,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p4_s4007.wav": {
+  "text": "चोटी कितनी भी पास हो,",
+  "tag": "NARR",
+  "seed": 4007,
+  "gen_s": 1.49,
+  "audio_s": 2.36,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p4_s5007.wav": {
+  "text": "चोटी कितनी भी पास हो,",
+  "tag": "NARR",
+  "seed": 5007,
+  "gen_s": 1.31,
+  "audio_s": 1.96,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p5_s3007.wav": {
+  "text": "लौटना है।",
+  "tag": "HOOK",
+  "seed": 3007,
+  "gen_s": 2.51,
+  "audio_s": 4.44,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p5_s4007.wav": {
+  "text": "लौटना है।",
+  "tag": "HOOK",
+  "seed": 4007,
+  "gen_s": 1.07,
+  "audio_s": 1.44,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L03_p5_s5007.wav": {
+  "text": "लौटना है।",
+  "tag": "HOOK",
+  "seed": 5007,
+  "gen_s": 1.23,
+  "audio_s": 1.76,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p0_s3007.wav": {
+  "text": "नीचे एक क्लाइन्ट है,",
+  "tag": "NARR",
+  "seed": 3007,
+  "gen_s": 1.18,
+  "audio_s": 1.76,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p0_s4007.wav": {
+  "text": "नीचे एक क्लाइन्ट है,",
+  "tag": "NARR",
+  "seed": 4007,
+  "gen_s": 1.48,
+  "audio_s": 2.32,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p0_s5007.wav": {
+  "text": "नीचे एक क्लाइन्ट है,",
+  "tag": "NARR",
+  "seed": 5007,
+  "gen_s": 1.14,
+  "audio_s": 1.56,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p1_s3007.wav": {
+  "text": "जिसे हॉल मनाकर फिर लाए,",
+  "tag": "NARR",
+  "seed": 3007,
+  "gen_s": 2.82,
+  "audio_s": 5.04,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p1_s4007.wav": {
+  "text": "जिसे हॉल मनाकर फिर लाए,",
+  "tag": "NARR",
+  "seed": 4007,
+  "gen_s": 1.43,
+  "audio_s": 2.24,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p1_s5007.wav": {
+  "text": "जिसे हॉल मनाकर फिर लाए,",
+  "tag": "NARR",
+  "seed": 5007,
+  "gen_s": 1.91,
+  "audio_s": 3.12,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p2_s3007.wav": {
+  "text": "जो यहाँ एक बार नाकाम हो चुके हैं।",
+  "tag": "NARR",
+  "seed": 3007,
+  "gen_s": 1.66,
+  "audio_s": 2.64,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p2_s4007.wav": {
+  "text": "जो यहाँ एक बार नाकाम हो चुके हैं।",
+  "tag": "NARR",
+  "seed": 4007,
+  "gen_s": 1.73,
+  "audio_s": 2.76,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p2_s5007.wav": {
+  "text": "जो यहाँ एक बार नाकाम हो चुके हैं।",
+  "tag": "NARR",
+  "seed": 5007,
+  "gen_s": 3.25,
+  "audio_s": 5.84,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p3_s3007.wav": {
+  "text": "हॉल के सामने दो रास्ते:",
+  "tag": "NARR",
+  "seed": 3007,
+  "gen_s": 3.15,
+  "audio_s": 5.6,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p3_s4007.wav": {
+  "text": "हॉल के सामने दो रास्ते:",
+  "tag": "NARR",
+  "seed": 4007,
+  "gen_s": 1.56,
+  "audio_s": 2.4,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p3_s5007.wav": {
+  "text": "हॉल के सामने दो रास्ते:",
+  "tag": "NARR",
+  "seed": 5007,
+  "gen_s": 1.41,
+  "audio_s": 2.08,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p4_s3007.wav": {
+  "text": "लौटाएँ,",
+  "tag": "HOOK",
+  "seed": 3007,
+  "gen_s": 0.89,
+  "audio_s": 1.0,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p4_s4007.wav": {
+  "text": "लौटाएँ,",
+  "tag": "HOOK",
+  "seed": 4007,
+  "gen_s": 0.89,
+  "audio_s": 1.04,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p4_s5007.wav": {
+  "text": "लौटाएँ,",
+  "tag": "HOOK",
+  "seed": 5007,
+  "gen_s": 0.95,
+  "audio_s": 1.12,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p5_s3007.wav": {
+  "text": "या इंतज़ार करें।",
+  "tag": "HOOK",
+  "seed": 3007,
+  "gen_s": 1.2,
+  "audio_s": 1.64,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p5_s4007.wav": {
+  "text": "या इंतज़ार करें।",
+  "tag": "HOOK",
+  "seed": 4007,
+  "gen_s": 1.07,
+  "audio_s": 1.44,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L06_p5_s5007.wav": {
+  "text": "या इंतज़ार करें।",
+  "tag": "HOOK",
+  "seed": 5007,
+  "gen_s": 1.14,
+  "audio_s": 1.52,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L08_p0_s3007.wav": {
+  "text": "छत्तीस घंटों में,",
+  "tag": "NUM",
+  "seed": 3007,
+  "gen_s": 1.22,
+  "audio_s": 1.68,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L08_p0_s4007.wav": {
+  "text": "छत्तीस घंटों में,",
+  "tag": "NUM",
+  "seed": 4007,
+  "gen_s": 1.18,
+  "audio_s": 1.68,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L08_p0_s5007.wav": {
+  "text": "छत्तीस घंटों में,",
+  "tag": "NUM",
+  "seed": 5007,
+  "gen_s": 1.38,
+  "audio_s": 2.0,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L08_p1_s3007.wav": {
+  "text": "उनकी टीम के चार लोग मर चुके होंगे।",
+  "tag": "NARR",
+  "seed": 3007,
+  "gen_s": 2.09,
+  "audio_s": 3.32,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L08_p1_s4007.wav": {
+  "text": "उनकी टीम के चार लोग मर चुके होंगे।",
+  "tag": "NARR",
+  "seed": 4007,
+  "gen_s": 1.94,
+  "audio_s": 3.0,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L08_p1_s5007.wav": {
+  "text": "उनकी टीम के चार लोग मर चुके होंगे।",
+  "tag": "NARR",
+  "seed": 5007,
+  "gen_s": 1.92,
+  "audio_s": 2.88,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L08_p2_s3007.wav": {
+  "text": "ख़ुद रॉब हॉल भी।",
+  "tag": "HOOK",
+  "seed": 3007,
+  "gen_s": 1.29,
+  "audio_s": 1.76,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L08_p2_s4007.wav": {
+  "text": "ख़ुद रॉब हॉल भी।",
+  "tag": "HOOK",
+  "seed": 4007,
+  "gen_s": 1.73,
+  "audio_s": 2.56,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L08_p2_s5007.wav": {
+  "text": "ख़ुद रॉब हॉल भी।",
+  "tag": "HOOK",
+  "seed": 5007,
+  "gen_s": 1.34,
+  "audio_s": 1.8,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L09_p0_s3007.wav": {
+  "text": "तूफ़ान आ रहा है।",
+  "tag": "HOOK",
+  "seed": 3007,
+  "gen_s": 1.48,
+  "audio_s": 2.04,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L09_p0_s4007.wav": {
+  "text": "तूफ़ान आ रहा है।",
+  "tag": "HOOK",
+  "seed": 4007,
+  "gen_s": 4.36,
+  "audio_s": 7.4,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L09_p0_s5007.wav": {
+  "text": "तूफ़ान आ रहा है।",
+  "tag": "HOOK",
+  "seed": 5007,
+  "gen_s": 2.1,
+  "audio_s": 3.24,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L09_p1_s3007.wav": {
+  "text": "थमने तक, आठ लोग मर चुके होंगे।",
+  "tag": "HOOK",
+  "seed": 3007,
+  "gen_s": 1.97,
+  "audio_s": 2.96,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L09_p1_s4007.wav": {
+  "text": "थमने तक, आठ लोग मर चुके होंगे।",
+  "tag": "HOOK",
+  "seed": 4007,
+  "gen_s": 2.02,
+  "audio_s": 3.04,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L09_p1_s5007.wav": {
+  "text": "थमने तक, आठ लोग मर चुके होंगे।",
+  "tag": "HOOK",
+  "seed": 5007,
+  "gen_s": 2.28,
+  "audio_s": 3.56,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p0_s3007.wav": {
+  "text": "सन छियानवे के वसंत में,",
+  "tag": "NUM",
+  "seed": 3007,
+  "gen_s": 1.65,
+  "audio_s": 2.36,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p0_s4007.wav": {
+  "text": "सन छियानवे के वसंत में,",
+  "tag": "NUM",
+  "seed": 4007,
+  "gen_s": 1.58,
+  "audio_s": 2.2,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p0_s5007.wav": {
+  "text": "सन छियानवे के वसंत में,",
+  "tag": "NUM",
+  "seed": 5007,
+  "gen_s": 1.65,
+  "audio_s": 2.4,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p1_s3007.wav": {
+  "text": "एवरेस्ट पर भरोसे का नाम था,",
+  "tag": "NARR",
+  "seed": 3007,
+  "gen_s": 1.59,
+  "audio_s": 2.28,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p1_s4007.wav": {
+  "text": "एवरेस्ट पर भरोसे का नाम था,",
+  "tag": "NARR",
+  "seed": 4007,
+  "gen_s": 1.78,
+  "audio_s": 2.52,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p1_s5007.wav": {
+  "text": "एवरेस्ट पर भरोसे का नाम था,",
+  "tag": "NARR",
+  "seed": 5007,
+  "gen_s": 1.46,
+  "audio_s": 1.92,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p2_s3007.wav": {
+  "text": "रॉब हॉल।",
+  "tag": "NARR",
+  "seed": 3007,
+  "gen_s": 3.96,
+  "audio_s": 6.44,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p2_s4007.wav": {
+  "text": "रॉब हॉल।",
+  "tag": "NARR",
+  "seed": 4007,
+  "gen_s": 1.23,
+  "audio_s": 1.6,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p2_s5007.wav": {
+  "text": "रॉब हॉल।",
+  "tag": "NARR",
+  "seed": 5007,
+  "gen_s": 1.15,
+  "audio_s": 1.44,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p3_s3007.wav": {
+  "text": "पैंतीस साल के न्यूज़ीलैंडर,",
+  "tag": "NARR",
+  "seed": 3007,
+  "gen_s": 1.6,
+  "audio_s": 2.16,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p3_s4007.wav": {
+  "text": "पैंतीस साल के न्यूज़ीलैंडर,",
+  "tag": "NARR",
+  "seed": 4007,
+  "gen_s": 1.4,
+  "audio_s": 1.96,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p3_s5007.wav": {
+  "text": "पैंतीस साल के न्यूज़ीलैंडर,",
+  "tag": "NARR",
+  "seed": 5007,
+  "gen_s": 1.58,
+  "audio_s": 2.28,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p4_s3007.wav": {
+  "text": "जो नब्बे से पंचानवे तक,",
+  "tag": "NARR",
+  "seed": 3007,
+  "gen_s": 1.64,
+  "audio_s": 2.4,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p4_s4007.wav": {
+  "text": "जो नब्बे से पंचानवे तक,",
+  "tag": "NARR",
+  "seed": 4007,
+  "gen_s": 1.56,
+  "audio_s": 2.24,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p4_s5007.wav": {
+  "text": "जो नब्बे से पंचानवे तक,",
+  "tag": "NARR",
+  "seed": 5007,
+  "gen_s": 1.9,
+  "audio_s": 2.8,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p5_s3007.wav": {
+  "text": "उनतालीस लोगों को चोटी पहुँचा चुके थे।",
+  "tag": "NARR",
+  "seed": 3007,
+  "gen_s": 2.08,
+  "audio_s": 3.08,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p5_s4007.wav": {
+  "text": "उनतालीस लोगों को चोटी पहुँचा चुके थे।",
+  "tag": "NARR",
+  "seed": 4007,
+  "gen_s": 1.99,
+  "audio_s": 2.92,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L11_p5_s5007.wav": {
+  "text": "उनतालीस लोगों को चोटी पहुँचा चुके थे।",
+  "tag": "NARR",
+  "seed": 5007,
+  "gen_s": 2.0,
+  "audio_s": 3.0,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L15_p0_s3007.wav": {
+  "text": "हॉल ने टीम से कहा,",
+  "tag": "NARR",
+  "seed": 3007,
+  "gen_s": 1.35,
+  "audio_s": 1.84,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L15_p0_s4007.wav": {
+  "text": "हॉल ने टीम से कहा,",
+  "tag": "NARR",
+  "seed": 4007,
+  "gen_s": 1.81,
+  "audio_s": 2.68,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L15_p0_s5007.wav": {
+  "text": "हॉल ने टीम से कहा,",
+  "tag": "NARR",
+  "seed": 5007,
+  "gen_s": 5.28,
+  "audio_s": 8.72,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L15_p1_s3007.wav": {
+  "text": "ये शायद दोपहर एक बजे होगा,",
+  "tag": "NARR",
+  "seed": 3007,
+  "gen_s": 1.73,
+  "audio_s": 2.52,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L15_p1_s4007.wav": {
+  "text": "ये शायद दोपहर एक बजे होगा,",
+  "tag": "NARR",
+  "seed": 4007,
+  "gen_s": 1.74,
+  "audio_s": 2.48,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L15_p1_s5007.wav": {
+  "text": "ये शायद दोपहर एक बजे होगा,",
+  "tag": "NARR",
+  "seed": 5007,
+  "gen_s": 1.79,
+  "audio_s": 2.64,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L15_p2_s3007.wav": {
+  "text": "और चोटी कितनी भी पास हो,",
+  "tag": "NARR",
+  "seed": 3007,
+  "gen_s": 1.79,
+  "audio_s": 2.64,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L15_p2_s4007.wav": {
+  "text": "और चोटी कितनी भी पास हो,",
+  "tag": "NARR",
+  "seed": 4007,
+  "gen_s": 1.48,
+  "audio_s": 2.04,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L15_p2_s5007.wav": {
+  "text": "और चोटी कितनी भी पास हो,",
+  "tag": "NARR",
+  "seed": 5007,
+  "gen_s": 1.66,
+  "audio_s": 2.36,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L15_p3_s3007.wav": {
+  "text": "सब लौटेंगे।",
+  "tag": "NARR",
+  "seed": 3007,
+  "gen_s": 1.74,
+  "audio_s": 2.44,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L15_p3_s4007.wav": {
+  "text": "सब लौटेंगे।",
+  "tag": "NARR",
+  "seed": 4007,
+  "gen_s": 1.01,
+  "audio_s": 1.12,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L15_p3_s5007.wav": {
+  "text": "सब लौटेंगे।",
+  "tag": "NARR",
+  "seed": 5007,
+  "gen_s": 2.29,
+  "audio_s": 3.36,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L17_p0_s3007.wav": {
+  "text": "एक क्लाइन्ट ये चुभन ख़ूब जानता था।",
+  "tag": "NARR",
+  "seed": 3007,
+  "gen_s": 1.82,
+  "audio_s": 2.64,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L17_p0_s4007.wav": {
+  "text": "एक क्लाइन्ट ये चुभन ख़ूब जानता था।",
+  "tag": "NARR",
+  "seed": 4007,
+  "gen_s": 1.81,
+  "audio_s": 2.56,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L17_p0_s5007.wav": {
+  "text": "एक क्लाइन्ट ये चुभन ख़ूब जानता था।",
+  "tag": "NARR",
+  "seed": 5007,
+  "gen_s": 1.92,
+  "audio_s": 2.76,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L17_p1_s3007.wav": {
+  "text": "डग हैन्सन,",
+  "tag": "NARR",
+  "seed": 3007,
+  "gen_s": 1.15,
+  "audio_s": 1.4,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L17_p1_s4007.wav": {
+  "text": "डग हैन्सन,",
+  "tag": "NARR",
+  "seed": 4007,
+  "gen_s": 3.68,
+  "audio_s": 5.8,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L17_p1_s5007.wav": {
+  "text": "डग हैन्सन,",
+  "tag": "NARR",
+  "seed": 5007,
+  "gen_s": 1.17,
+  "audio_s": 1.44,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L17_p2_s3007.wav": {
+  "text": "सिएटल के छियालीस साल के डाक कर्मचारी।",
+  "tag": "NARR",
+  "seed": 3007,
+  "gen_s": 2.12,
+  "audio_s": 3.04,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L17_p2_s4007.wav": {
+  "text": "सिएटल के छियालीस साल के डाक कर्मचारी।",
+  "tag": "NARR",
+  "seed": 4007,
+  "gen_s": 2.23,
+  "audio_s": 3.2,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "L17_p2_s5007.wav": {
+  "text": "सिएटल के छियालीस साल के डाक कर्मचारी।",
+  "tag": "NARR",
+  "seed": 5007,
+  "gen_s": 2.1,
+  "audio_s": 3.04,
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ }
+}

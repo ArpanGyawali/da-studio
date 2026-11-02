@@ -1,0 +1,434 @@
+{
+ "cb_default_a_take1": {
+  "final_s": 7.87,
+  "tempo": 0.92,
+  "mp3_lufs": -16.8,
+  "f0_median_hz": 169.7
+ },
+ "cb_default_a_take2": {
+  "final_s": 9.48,
+  "tempo": 0.92,
+  "mp3_lufs": -16.8,
+  "f0_median_hz": 159.3
+ },
+ "cb_default_b_take1": {
+  "final_s": 8.3,
+  "tempo": 0.92,
+  "mp3_lufs": -16.5,
+  "f0_median_hz": 155.6
+ },
+ "cb_default_b_take2": {
+  "final_s": 7.5,
+  "tempo": 0.92,
+  "mp3_lufs": -16.6,
+  "f0_median_hz": 179.8
+ },
+ "cb_default_c_take1": {
+  "final_s": 8.04,
+  "tempo": 0.92,
+  "mp3_lufs": -16.6,
+  "f0_median_hz": 146.5
+ },
+ "cb_default_c_take2": {
+  "final_s": 8.69,
+  "tempo": 0.92,
+  "mp3_lufs": -17.0,
+  "f0_median_hz": 188.8
+ },
+ "cb_default_da_take1": {
+  "final_s": 7.48,
+  "tempo": 0.92,
+  "mp3_lufs": -16.5,
+  "f0_median_hz": 156.5
+ },
+ "cb_default_da_take2": {
+  "final_s": 6.73,
+  "tempo": 0.92,
+  "mp3_lufs": -16.3,
+  "f0_median_hz": 161.1
+ },
+ "cb_default_db_take1": {
+  "final_s": 6.9,
+  "tempo": 0.92,
+  "mp3_lufs": -16.6,
+  "f0_median_hz": 176.7
+ },
+ "cb_default_db_take2": {
+  "final_s": 8.33,
+  "tempo": 0.92,
+  "mp3_lufs": -16.7,
+  "f0_median_hz": 141.9
+ },
+ "cb_default_dc_take1": {
+  "final_s": 12.21,
+  "tempo": 0.92,
+  "mp3_lufs": -16.6,
+  "f0_median_hz": 171.7
+ },
+ "cb_default_dc_take2": {
+  "final_s": 12.39,
+  "tempo": 0.92,
+  "mp3_lufs": -16.6,
+  "f0_median_hz": 157.4
+ },
+ "cb_onyx_a_take1": {
+  "final_s": 9.66,
+  "tempo": 0.92,
+  "mp3_lufs": -17.3,
+  "f0_median_hz": 98.6
+ },
+ "cb_onyx_a_take2": {
+  "final_s": 10.34,
+  "tempo": 0.92,
+  "mp3_lufs": -17.4,
+  "f0_median_hz": 102.1
+ },
+ "cb_onyx_b_take1": {
+  "final_s": 10.45,
+  "tempo": 0.92,
+  "mp3_lufs": -18.1,
+  "f0_median_hz": 90.4
+ },
+ "cb_onyx_b_take2": {
+  "final_s": 9.59,
+  "tempo": 0.92,
+  "mp3_lufs": -18.1,
+  "f0_median_hz": 90.4
+ },
+ "cb_onyx_c_take1": {
+  "final_s": 12.49,
+  "tempo": 0.92,
+  "mp3_lufs": -17.4,
+  "f0_median_hz": 92.5
+ },
+ "cb_onyx_c_take2": {
+  "final_s": 11.11,
+  "tempo": 0.92,
+  "mp3_lufs": -17.6,
+  "f0_median_hz": 96.4
+ },
+ "cb_onyx_cfg0_a_take1": {
+  "final_s": 11.15,
+  "tempo": 0.92,
+  "mp3_lufs": -17.1,
+  "f0_median_hz": 95.2
+ },
+ "cb_onyx_cfg0_a_take2": {
+  "final_s": 10.43,
+  "tempo": 0.92,
+  "mp3_lufs": -17.7,
+  "f0_median_hz": 90.9
+ },
+ "cb_onyx_cfg0_b_take1": {
+  "final_s": 11.22,
+  "tempo": 0.92,
+  "mp3_lufs": -17.1,
+  "f0_median_hz": 90.4
+ },
+ "cb_onyx_cfg0_b_take2": {
+  "final_s": 13.85,
+  "tempo": 0.92,
+  "mp3_lufs": -18.6,
+  "f0_median_hz": 92.5
+ },
+ "cb_onyx_cfg0_c_take1": {
+  "final_s": 13.35,
+  "tempo": 0.92,
+  "mp3_lufs": -17.4,
+  "f0_median_hz": 88.4
+ },
+ "cb_onyx_cfg0_c_take2": {
+  "final_s": 12.47,
+  "tempo": 0.92,
+  "mp3_lufs": -18.3,
+  "f0_median_hz": 86.8
+ },
+ "cb_onyx_cfg0_da_take1": {
+  "final_s": 8.3,
+  "tempo": 0.92,
+  "mp3_lufs": -17.3,
+  "f0_median_hz": 89.9
+ },
+ "cb_onyx_cfg0_da_take2": {
+  "final_s": 9.98,
+  "tempo": 0.92,
+  "mp3_lufs": -17.3,
+  "f0_median_hz": 97.5
+ },
+ "cb_onyx_cfg0_db_take1": {
+  "final_s": 10.1,
+  "tempo": 0.92,
+  "mp3_lufs": -17.2,
+  "f0_median_hz": 89.9
+ },
+ "cb_onyx_cfg0_db_take2": {
+  "final_s": 10.01,
+  "tempo": 0.92,
+  "mp3_lufs": -18.2,
+  "f0_median_hz": 90.4
+ },
+ "cb_onyx_cfg0_dc_take1": {
+  "final_s": 15.72,
+  "tempo": 0.92,
+  "mp3_lufs": -17.0,
+  "f0_median_hz": 89.4
+ },
+ "cb_onyx_cfg0_dc_take2": {
+  "final_s": 17.11,
+  "tempo": 0.92,
+  "mp3_lufs": -17.1,
+  "f0_median_hz": 95.2
+ },
+ "cb_onyx_da_take1": {
+  "final_s": 7.37,
+  "tempo": 0.92,
+  "mp3_lufs": -17.0,
+  "f0_median_hz": 98.0
+ },
+ "cb_onyx_da_take2": {
+  "final_s": 7.32,
+  "tempo": 0.92,
+  "mp3_lufs": -17.3,
+  "f0_median_hz": 94.7
+ },
+ "cb_onyx_db_take1": {
+  "final_s": 9.94,
+  "tempo": 0.92,
+  "mp3_lufs": -17.0,
+  "f0_median_hz": 92.8
+ },
+ "cb_onyx_db_take2": {
+  "final_s": 10.58,
+  "tempo": 0.92,
+  "mp3_lufs": -17.3,
+  "f0_median_hz": 91.5
+ },
+ "cb_onyx_dc_take1": {
+  "final_s": 16.53,
+  "tempo": 0.92,
+  "mp3_lufs": -17.1,
+  "f0_median_hz": 88.9
+ },
+ "cb_onyx_dc_take2": {
+  "final_s": 16.02,
+  "tempo": 0.92,
+  "mp3_lufs": -17.6,
+  "f0_median_hz": 92.5
+ },
+ "cb_onyx_x05c05_a_take1": {
+  "final_s": 9.87,
+  "tempo": 0.92,
+  "mp3_lufs": -17.2,
+  "f0_median_hz": 102.1
+ },
+ "cb_onyx_x05c05_a_take2": {
+  "final_s": 10.22,
+  "tempo": 0.92,
+  "mp3_lufs": -17.6,
+  "f0_median_hz": 88.4
+ },
+ "cb_onyx_x05c05_b_take1": {
+  "final_s": 9.94,
+  "tempo": 0.92,
+  "mp3_lufs": -18.9,
+  "f0_median_hz": 89.4
+ },
+ "cb_onyx_x05c05_b_take2": {
+  "final_s": 10.61,
+  "tempo": 0.92,
+  "mp3_lufs": -17.9,
+  "f0_median_hz": 92.5
+ },
+ "cb_onyx_x05c05_c_take1": {
+  "final_s": 11.15,
+  "tempo": 0.92,
+  "mp3_lufs": -17.4,
+  "f0_median_hz": 90.4
+ },
+ "cb_onyx_x05c05_c_take2": {
+  "final_s": 9.87,
+  "tempo": 0.92,
+  "mp3_lufs": -17.2,
+  "f0_median_hz": 98.6
+ },
+ "cb_onyx_x05c05_da_take1": {
+  "final_s": 6.86,
+  "tempo": 0.92,
+  "mp3_lufs": -18.6,
+  "f0_median_hz": 94.2
+ },
+ "cb_onyx_x05c05_da_take2": {
+  "final_s": 7.0,
+  "tempo": 0.92,
+  "mp3_lufs": -17.9,
+  "f0_median_hz": 96.9
+ },
+ "cb_onyx_x05c05_db_take1": {
+  "final_s": 9.27,
+  "tempo": 0.92,
+  "mp3_lufs": -17.1,
+  "f0_median_hz": 90.4
+ },
+ "cb_onyx_x05c05_db_take2": {
+  "final_s": 8.78,
+  "tempo": 0.92,
+  "mp3_lufs": -17.5,
+  "f0_median_hz": 95.2
+ },
+ "cb_onyx_x05c05_dc_take1": {
+  "final_s": 14.42,
+  "tempo": 0.92,
+  "mp3_lufs": -17.4,
+  "f0_median_hz": 99.2
+ },
+ "cb_onyx_x05c05_dc_take2": {
+  "final_s": 15.07,
+  "tempo": 0.92,
+  "mp3_lufs": -17.7,
+  "f0_median_hz": 96.4
+ },
+ "kokoro_hm_omega_a_take1": {
+  "final_s": 10.36,
+  "tempo": 1.0,
+  "mp3_lufs": -16.7,
+  "f0_median_hz": 124.6
+ },
+ "kokoro_hm_omega_a_take2": {
+  "final_s": 9.62,
+  "tempo": 1.0,
+  "mp3_lufs": -16.8,
+  "f0_median_hz": 128.6
+ },
+ "kokoro_hm_omega_b_take1": {
+  "final_s": 12.22,
+  "tempo": 1.0,
+  "mp3_lufs": -16.6,
+  "f0_median_hz": 127.9
+ },
+ "kokoro_hm_omega_b_take2": {
+  "final_s": 11.22,
+  "tempo": 1.0,
+  "mp3_lufs": -16.7,
+  "f0_median_hz": 127.1
+ },
+ "kokoro_hm_omega_c_take1": {
+  "final_s": 12.18,
+  "tempo": 1.0,
+  "mp3_lufs": -16.7,
+  "f0_median_hz": 127.9
+ },
+ "kokoro_hm_omega_c_take2": {
+  "final_s": 11.3,
+  "tempo": 1.0,
+  "mp3_lufs": -16.7,
+  "f0_median_hz": 126.4
+ },
+ "kokoro_hm_omega_da_take1": {
+  "final_s": 7.4,
+  "tempo": 1.0,
+  "mp3_lufs": -16.6,
+  "f0_median_hz": 125.0
+ },
+ "kokoro_hm_omega_da_take2": {
+  "final_s": 6.95,
+  "tempo": 1.0,
+  "mp3_lufs": -16.7,
+  "f0_median_hz": 127.9
+ },
+ "kokoro_hm_omega_db_take1": {
+  "final_s": 10.6,
+  "tempo": 1.0,
+  "mp3_lufs": -16.6,
+  "f0_median_hz": 130.9
+ },
+ "kokoro_hm_omega_db_take2": {
+  "final_s": 9.7,
+  "tempo": 1.0,
+  "mp3_lufs": -16.6,
+  "f0_median_hz": 127.9
+ },
+ "kokoro_hm_omega_dc_take1": {
+  "final_s": 16.49,
+  "tempo": 1.0,
+  "mp3_lufs": -16.5,
+  "f0_median_hz": 126.4
+ },
+ "kokoro_hm_omega_dc_take2": {
+  "final_s": 15.55,
+  "tempo": 1.0,
+  "mp3_lufs": -16.6,
+  "f0_median_hz": 125.0
+ },
+ "kokoro_hm_psi_a_take1": {
+  "final_s": 10.81,
+  "tempo": 1.0,
+  "mp3_lufs": -17.0,
+  "f0_median_hz": 130.9
+ },
+ "kokoro_hm_psi_a_take2": {
+  "final_s": 9.89,
+  "tempo": 1.0,
+  "mp3_lufs": -17.1,
+  "f0_median_hz": 132.4
+ },
+ "kokoro_hm_psi_b_take1": {
+  "final_s": 12.33,
+  "tempo": 1.0,
+  "mp3_lufs": -16.8,
+  "f0_median_hz": 126.4
+ },
+ "kokoro_hm_psi_b_take2": {
+  "final_s": 11.3,
+  "tempo": 1.0,
+  "mp3_lufs": -16.9,
+  "f0_median_hz": 127.1
+ },
+ "kokoro_hm_psi_c_take1": {
+  "final_s": 12.31,
+  "tempo": 1.0,
+  "mp3_lufs": -17.1,
+  "f0_median_hz": 124.2
+ },
+ "kokoro_hm_psi_c_take2": {
+  "final_s": 11.54,
+  "tempo": 1.0,
+  "mp3_lufs": -17.1,
+  "f0_median_hz": 127.9
+ },
+ "kokoro_hm_psi_da_take1": {
+  "final_s": 7.38,
+  "tempo": 1.0,
+  "mp3_lufs": -17.0,
+  "f0_median_hz": 137.8
+ },
+ "kokoro_hm_psi_da_take2": {
+  "final_s": 6.87,
+  "tempo": 1.0,
+  "mp3_lufs": -17.1,
+  "f0_median_hz": 138.2
+ },
+ "kokoro_hm_psi_db_take1": {
+  "final_s": 10.49,
+  "tempo": 1.0,
+  "mp3_lufs": -16.9,
+  "f0_median_hz": 130.9
+ },
+ "kokoro_hm_psi_db_take2": {
+  "final_s": 9.83,
+  "tempo": 1.0,
+  "mp3_lufs": -17.0,
+  "f0_median_hz": 130.1
+ },
+ "kokoro_hm_psi_dc_take1": {
+  "final_s": 16.66,
+  "tempo": 1.0,
+  "mp3_lufs": -17.0,
+  "f0_median_hz": 127.9
+ },
+ "kokoro_hm_psi_dc_take2": {
+  "final_s": 15.57,
+  "tempo": 1.0,
+  "mp3_lufs": -17.0,
+  "f0_median_hz": 125.7
+ }
+}

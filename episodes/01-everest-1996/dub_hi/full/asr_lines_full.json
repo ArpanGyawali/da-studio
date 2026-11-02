@@ -1,0 +1,1362 @@
+{
+ "1": {
+  "text": "दो बजकर दस। दस मई, सन छियानवे।",
+  "hi": "दो बचकर दस, दस मैं, संच्यानवे",
+  "en": "Doh Bachkar Das, Das Mai, Sanjhyaanwe.",
+  "word_acc": 0.556,
+  "cer": 0.235,
+  "mtime": 1793607903.6569455
+ },
+ "5": {
+  "text": "डेडलाइन को गुज़रे सत्तर मिनट।",
+  "hi": "देडलाएन को गुजरे सत्तर मिनाद",
+  "en": "Deadline Ko Guzre 70 Minutes",
+  "word_acc": 0.6,
+  "cer": 0.188,
+  "mtime": 1793607903.72837
+ },
+ "9": {
+  "text": "तूफ़ान आ रहा है। थमने तक, आठ लोग मर चुके होंगे।",
+  "hi": "तूफान आरहा है, तमने तक आर्ट लोग मल चुके होंगे",
+  "en": "The storm is coming. 8 people must have died by the storm.",
+  "word_acc": 0.625,
+  "cer": 0.182,
+  "mtime": 1793607903.8030798
+ },
+ "13": {
+  "text": "पर असल में क्लाइंट्स पैसा दे रहे थे, उनकी सूझबूझ के लिए। और उस सूझबूझ का निचोड़ था, एक नियम।",
+  "hi": "पर असल में ट्लाइंच पैसा दे रहे थे, उनकी सुज्बुच के लिए, और उस सुज्बुच का निचोड था, एक नियम।",
+  "en": "But actually, they were paying clients for their Sujjbhuj and that Sujjbhuj was a rule.",
+  "word_acc": 0.727,
+  "cer": 0.156,
+  "mtime": 1793607903.896535
+ },
+ "17": {
+  "text": "एक क्लाइंट ये चुभन ख़ूब जानता था। डग हैन्सन, सिएटल के छियालीस साल के डाक कर्मचारी।",
+  "hi": "एक ख्लाँईट ये चुबहन खुब जानता था दॉग हैंसन, सीआटल के च्यालिष साल के दाक कर्मचारी",
+  "en": "A client used to know this very well. Doug Hansen, a 46-year-old doctor at Seattle.",
+  "word_acc": 0.656,
+  "cer": 0.244,
+  "mtime": 1793607903.9679809
+ },
+ "21": {
+  "text": "ग्लेशियर पर, पैदल कुछ ही मिनट नीचे, एक दूसरी टीम थी: माउंटेन मैडनेस, जिसके लीडर थे अमेरिकी स्कॉट फ़िशर।",
+  "hi": "गलेशेर पर पैदल कुछी मिनेट नीचे एक दूसरी तीम फीटी मांटेन माटनिस, जसके लीटर �the America Scott Fisher",
+  "en": "There was another team a few minutes below the paddle on Glacier. Mountain Madness, whose leader was American Scott Fisher.",
+  "word_acc": 0.425,
+  "cer": 0.353,
+  "mtime": 1793607904.0461373
+ },
+ "25": {
+  "text": "अगले छत्तीस घंटों में, हॉल अपना ही नियम तोड़ेंगे। एक तूफ़ान, बीस से ज़्यादा लोगों को ऊपर फँसा देगा।",
+  "hi": "अगले चात्टिज गड़ो में, हाल अपना ही नियम तोडेंगे एक तूफान, बीज से जाडा लोगो को उपर फसा रेगा",
+  "en": "In the next 36 hours, the hall will break its own rules. A storm will trap more than 20 people.",
+  "word_acc": 0.676,
+  "cer": 0.233,
+  "mtime": 1793607904.2458272
+ },
+ "29": {
+  "text": "आधी रात को फ़िशर की टीम भी निकली। उस रात, साउथ कोल से तैंतीस पर्वतारोही चोटी की ओर बढ़े।",
+  "hi": "आदी राद को फीशर की तीम भी निकली उस राद, साउत कोल से तैंटिस परवतार हो ही चोटी की योर बड़े",
+  "en": "Aadhi Raad Ko Fischer ki team bhi nikli, us Raad, South Kohl se 33 parvata Rohe Choti ki aur badhe.",
+  "word_acc": 0.625,
+  "cer": 0.22,
+  "mtime": 1793607904.3571925
+ },
+ "33": {
+  "text": "आंग दोरजे के मुताबिक़, लोपसांग से तय था: कल सुबह रस्सी लगाएँगे। पर सुबह, वो जल्दी नहीं आया।",
+  "hi": "आन दूर्जे के मुताभिक, लोप्सांग से तैठा, कर सुबहर रस्सी लगाएंगे, पर सुबह वो जल्दी नहीं आया.",
+  "en": "According to Andorje, it was decided by Lopsang that tomorrow morning he will apply the ration, but he did not come early in the morning.",
+  "word_acc": 0.645,
+  "cer": 0.14,
+  "mtime": 1793607904.4249144
+ },
+ "37": {
+  "text": "और पहाड़ पर, एक घंटा मतलब सब कुछ।",
+  "hi": "और पहाड पर एक गन्डा मतलप सब गुच",
+  "en": "And on the mountain, an hour means everything.",
+  "word_acc": 0.545,
+  "cer": 0.316,
+  "mtime": 1793607904.512598
+ },
+ "41": {
+  "text": "तीनों लौट गए। याद रखिए। जिन्होंने नियम माना, उनके लिए वो काम आया।",
+  "hi": "तीनो लोडगे, याद रखिए, जिन हुने नियम माना उनके लिए वो काम आया.",
+  "en": "The three returned. Remember, those who have accepted the rules, they have come to their senses.",
+  "word_acc": 0.917,
+  "cer": 0.067,
+  "mtime": 1793607904.6157157
+ },
+ "45": {
+  "text": "जो भी हो, दो बजकर दस पर, रॉब हॉल अब भी चोटी पर थे।",
+  "hi": "जो भी हो, दो बचकर दस पर, रोब हाल अभी चोटी पल ते",
+  "en": "The Rob Hall was still small at 2.10 am.",
+  "word_acc": 0.706,
+  "cer": 0.167,
+  "mtime": 1793607904.6933239
+ },
+ "49": {
+  "text": "और हॉल ये जानते थे। हैन्सन को वापस, उन्होंने ही मनाया था।",
+  "hi": "और हूल ये जानते ते, हैंसन को वापस उनहो नहीं ही मनाया था",
+  "en": "and Hall used to know that Henson was once again convinced by them.",
+  "word_acc": 0.75,
+  "cer": 0.115,
+  "mtime": 1793607904.768189
+ },
+ "53": {
+  "text": "पर इस इंतज़ार में, कुछ और बदल रहा था। कुछ ऐसा, जो दिखता नहीं।",
+  "hi": "पर इस इन्तजार में कुछ और बडल रहा था कुछ एसा जो दिकता नहीं",
+  "en": "But something else was changing in this wait, something that cannot be seen.",
+  "word_acc": 0.789,
+  "cer": 0.138,
+  "mtime": 1793607904.8525934
+ },
+ "57": {
+  "text": "सेफ़्टी रिसर्चर इसे एक नाम देते हैं: प्लान कंटिन्युएशन। जिन हालात में प्लान सुरक्षित था, वो बदल जाते हैं, फिर भी लोग उसी पर चलते रहते हैं।",
+  "hi": "सेझ्टी लिसर्चर इसे एक नाम देते है, प्लान, कन्तिनूएशन, जिन हालात में प्लान सुरक्षिट था, वो बडल जाते है, फिर भी लोग उसी पर चलते रहेते है.",
+  "en": "Safety researcher gives it a name, Plan Continuation. The situation in which the plan was safe, it changes. Still, people continue to follow it.",
+  "word_acc": 0.82,
+  "cer": 0.108,
+  "mtime": 1793607904.958311
+ },
+ "61": {
+  "text": "तभी अच्छे-भले लोग भी चलते जाते हैं।",
+  "hi": "तभी अच्छे भले लोब भी चलते जाते है",
+  "en": "then good people also go away.",
+  "word_acc": 0.909,
+  "cer": 0.062,
+  "mtime": 1793607905.061954
+ },
+ "65": {
+  "text": "हर एक्स्ट्रा मिनट छोटा लगता था। और हर उस मिनट को तौल रहा था, ऑक्सीजन की कमी से जूझता एक दिमाग़।",
+  "hi": "हर एकस्ट्रा मिनेट चोटा लक्ता ता और हर उस मिनेट को ताल रहा ता अक्सीजन की कमी से जुस्ता एक दिमाग",
+  "en": "Every extra minute seemed to be short, and every minute was running out. Oxygen was not enough for a single brain.",
+  "word_acc": 0.576,
+  "cer": 0.125,
+  "mtime": 1793607905.2021933
+ },
+ "69": {
+  "text": "मौसम की एक स्टडी ने बाद में कहा, गिरते दबाव से चेतावनी मिल जानी चाहिए थी।",
+  "hi": "मोसम की एक स्टडी ने बाद में कहा, गिरते दबाओ से चेटाउनी मिल जानी चाहे थी.",
+  "en": "A study of the weather later said that you should be able to feel the pressure from falling pressure.",
+  "word_acc": 0.852,
+  "cer": 0.118,
+  "mtime": 1793607905.2581477
+ },
+ "73": {
+  "text": "वो ख़ाली नहीं थे।",
+  "hi": "वो खाली नहीं ते",
+  "en": "It was not empty.",
+  "word_acc": 0.8,
+  "cer": 0.167,
+  "mtime": 1793607905.3159475
+ },
+ "77": {
+  "text": "एंडी हैरिस का कभी पता नहीं चला।",
+  "hi": "अंदी हेरिस का कभी पता नहीं चला",
+  "en": "Andy Harris never came to know.",
+  "word_acc": 0.8,
+  "cer": 0.143,
+  "mtime": 1793607905.4433522
+ },
+ "81": {
+  "text": "फ़िशर के दूसरे गाइड अनातोली बुक्रीव, जो जल्दी, बिना ऑक्सीजन उतरे थे, अकेले तूफ़ान में गए, और तीन को ले आए।",
+  "hi": "फिशर के दुस्रे गाएद अनातोली बुक्रीव, जो जल्दी, बिना अक्सीजन उत्रे ते, अकेले तूफान में गाए, और तीन को लेयाए.",
+  "en": "Fisher's second guide Anatoly Bukriv, who quickly, without oxygen, went into the storm alone and brought three.",
+  "word_acc": 0.703,
+  "cer": 0.1,
+  "mtime": 1793607905.5184252
+ },
+ "85": {
+  "text": "आख़िर उन्होंने धमकाया, कि जान बचाऊँ; कहा, मैं नीचे न गया, तो वो कूदकर जान दे देंगे।",
+  "hi": "अखिर उन्हुने दंखाया कि जान बचाँ। कहा, मैं निचे नगया, तो वो कुदकर जान दे देंगे।",
+  "en": "After all, he threatened to save his life, saying that if I don't go down, he will jump and kill me.",
+  "word_acc": 0.778,
+  "cer": 0.139,
+  "mtime": 1793607905.6102986
+ },
+ "89": {
+  "text": "चार तैंतालीस पर फिर कॉल आई। हॉल साउथ समिट पहुँच चुके थे।",
+  "hi": "चार तैटालिस पर फिर कोलाई हाल सावद समिट पहोट चुके ते",
+  "en": "Call came again at 4.43. Hall South Summit had reached.",
+  "word_acc": 0.783,
+  "cer": 0.214,
+  "mtime": 1793607905.7197273
+ },
+ "93": {
+  "text": "उस सुबह, स्टुअर्ट हचिसन शेरपाओं की एक टीम के साथ, बेक वेदर्स और यासुको नाम्बा को ढूँढने निकले।",
+  "hi": "उस्सुबह, स्टूर्ट हाचिसन शेर्पाँकी एक तीम के साथ, बेग वेदर्स और यासुको नामभा को दूननिकले.",
+  "en": "In the morning, with a team of Stuart Hutchison Sherpaugh and a team of Baker Wethers and Yasuko Namba, they went out to look for them.",
+  "word_acc": 0.667,
+  "cer": 0.149,
+  "mtime": 1793607905.7920246
+ },
+ "97": {
+  "text": "वेदर्स, उनके शब्दों में, मौत के उतने पास थे, जितना कोई साँस लेते हुए हो सकता है।",
+  "hi": "वेदज उनके शब्दों में मुद के उतने पास ते जितना कोई सास लेते हो सकता है.",
+  "en": "Vedas, in their words, were as close to death as a breath.",
+  "word_acc": 0.778,
+  "cer": 0.167,
+  "mtime": 1793607905.8846483
+ },
+ "101": {
+  "text": "पर ये समझना कि कोई मर रहा है, एक बात है। ये तय करना कि कुछ नहीं हो सकता, दूसरी।",
+  "hi": "पर ये समजना की कोई मर रहा है एक बात है ये तैकरना की कुछ नहीं हो सकता तुस्री",
+  "en": "But it is a matter of understanding that someone is dying. One thing is to decide that something else cannot happen.",
+  "word_acc": 0.792,
+  "cer": 0.079,
+  "mtime": 1793607905.9855146
+ },
+ "105": {
+  "text": "और जब हचिसन ने बाक़ियों को बताया, किसी को शक नहीं था, कि यही सही था।",
+  "hi": "और जब हाची सन ने बाकियों को बताया, किसी को शक नहीं ता की यही सहीं ता.",
+  "en": "And when Hachishan told the rest, no one had any doubt that this was the right place.",
+  "word_acc": 0.81,
+  "cer": 0.067,
+  "mtime": 1793607906.0574775
+ },
+ "109": {
+  "text": "शरीर का तापमान अट्ठाईस डिग्री की ओर गिरे, तो धड़कन आधी रह सकती है, और साँस इतनी धीमी, कि पकड़ में न आए। आज रेस्क्यू वालों को सिखाते हैं, पूरे एक मिनट तक जाँचें।",
+  "hi": "शरीर का ताप्मान अट्टाइस दिगरी की और गिरे, तो ददकन आदी रे सकती है. और सास इत्मी दिमी की पकड में ना आई. आज रेस्क्यूवालो को सिखाते है, पूरे एक मिनेद तक जाचें.",
+  "en": "If the body temperature drops to 28 degrees, then the heartbeat can be half and the breath should not be so slow. Today, let's teach the rescuers to go for a minute.",
+  "word_acc": 0.679,
+  "cer": 0.16,
+  "mtime": 1793607906.138258
+ },
+ "113": {
+  "text": "और ख़ुद चलकर कैंप पहुँचे।",
+  "hi": "और खुद चलकर कैम पहुचे",
+  "en": "and himself went to the camp.",
+  "word_acc": 0.875,
+  "cer": 0.077,
+  "mtime": 1793607906.1985798
+ },
+ "117": {
+  "text": "रेडियो पर हॉल अब भी ठीक लगने की कोशिश में थे: बस दो लड़कों को, बड़े थर्मस में कुछ गरम लेकर भेज दो; फिर मैं ठीक हो जाऊँगा।",
+  "hi": "रेडियो पर हाल अब भी टीक लगने की कोशिष में दे बस दो लगको, बड़े तर्मस में कुछ गरम लेकर भेज दो फिर में टीक हो जाूंगा",
+  "en": "The hall was still trying to look good on the radio. Just send two boys some hot stuff in a big thermos. Then I'll be fine.",
+  "word_acc": 0.81,
+  "cer": 0.145,
+  "mtime": 1793607906.260102
+ },
+ "121": {
+  "text": "ज़्यादा फ़िक्र मत करना।",
+  "hi": "जियादा फिक्र मत करना",
+  "en": "Don't worry too much.",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1793607906.4281576
+ },
+ "125": {
+  "text": "दो दिन में, एवरेस्ट पर आठ लोगों की जान गई: रॉब हॉल, एंडी हैरिस, डग हैन्सन, यासुको नाम्बा, स्कॉट फ़िशर, और तीनों भारतीय।",
+  "hi": "दो दिन में, एवरेस पर आर्ट लोगो की जान गगाई. रोब हाल, अंदी हरीस, दग हेंसन, यासुको नम्बा, स्कोट फिषर और तीनो भार्तिया.",
+  "en": "In two days, eight people went to Everest. Rob Hall, Andy Harris, Doug Henson, Yasuko Namba, Scott Fisher, and three Indians.",
+  "word_acc": 0.644,
+  "cer": 0.164,
+  "mtime": 1793607906.496437
+ },
+ "129": {
+  "text": "उतरने को जगह न थी, वो बोले, पर किसी तरह कर दिखाया, पर्वतारोही उठा लिए। वो गाउ और वेदर्स को निकाल लाए।",
+  "hi": "उतरने को जगहना थी, वो बोले, पर किसी तरह कर दिखाया, परवतरो ही उठालीए, वो गाउ और वेदर्स को निकाल लाए.",
+  "en": "Uttarane ko jagah na thi, wo bole, par kisi tarah kar dikhaya. Parvatarohi utha liye, wo gao aur Vedars ko nikal lae.",
+  "word_acc": 0.861,
+  "cer": 0.0,
+  "mtime": 1793607906.5718443
+ },
+ "133": {
+  "text": "एक महीने बाद, इक्कीस सितंबर को, ल्होत्से फ़ेस पर, साउथ कोल के उसी रास्ते पर, एवलांच ने उनकी और दो और पर्वतारोहियों की जान ले ली।",
+  "hi": "एक महने बाद, एक की सितमबर को, लहोट्से फेस पर, सुव्द्कोल के उसी रास्ते पर, एब लाँच ने उनकी और दो और परवता रोयों की जान लेली.",
+  "en": "After a month, on the 21st of September, at Lahotseh face, on the same road of South Coles, Avalanche took the life of their two more mountainous spirits.",
+  "word_acc": 0.652,
+  "cer": 0.129,
+  "mtime": 1793607906.6280706
+ },
+ "137": {
+  "text": "पर तीनों घर पहुँचे।",
+  "hi": "तीनो गर पूँचे",
+  "en": "but all three of them reached home.",
+  "word_acc": 0.5,
+  "cer": 0.444,
+  "mtime": 1793607906.67311
+ },
+ "141": {
+  "text": "उन्होंने इंतज़ार किया।",
+  "hi": "उनोने इंतजार किया",
+  "en": "Unone entazar kia.",
+  "word_acc": 0.875,
+  "cer": 0.1,
+  "mtime": 1793607906.7417777
+ },
+ "145": {
+  "text": "और डग हैन्सन अब भी वहीं हैं, बस आपसे थोड़ा नीचे।",
+  "hi": "और डग हेंसन अभी वही है, बस आप से तोड़ा नीचे.",
+  "en": "and Doug Henson is still the same, just a little lower than you.",
+  "word_acc": 0.6,
+  "cer": 0.13,
+  "mtime": 1793607906.794521
+ },
+ "149": {
+  "text": "एक आख़िरी बात, जो याद रखने लायक़ है। उनकी पत्नी जैन आर्नल्ड बताती हैं, रॉब हॉल का ज़ोर था, कि टीम में हर कोई, हर शेरपा का नाम जाने।",
+  "hi": "एक अखरी बात जो याद रखने लायक है, उनकी पतनी जेन अन्नेड बताती है. रोब हाल का जोर ता की तीम में हर कोई, हर शेरपा का नाम जाने.",
+  "en": "One last thing that is worth remembering is that her wife Jane Anand tells us that Rob Hall was strong enough that everyone in the team knows the name of Sherpa.",
+  "word_acc": 0.826,
+  "cer": 0.1,
+  "mtime": 1793607906.8850746
+ },
+ "153": {
+  "text": "एवरेस्ट छोड़ने से पहले, ये हैं दोनों टीमों के क्लाइंबिंग शेरपा: हॉल की, और स्कॉट फ़िशर की।",
+  "hi": "अवरेस चोडने से पहले, यह है दोनो तीमो के ख्लामबिंग शेर्पा हूल की, और स्कोट फिशर की",
+  "en": "Before leaving Everest, this is climbing Sherpa of both teams. For Hulki and Scott Fisher.",
+  "word_acc": 0.677,
+  "cer": 0.179,
+  "mtime": 1793607906.9657593
+ },
+ "157": {
+  "text": "नवांग नोर्बू।",
+  "hi": "नवांग नुर्बू",
+  "en": "Navang Norbu.",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1793607907.0045068
+ },
+ "161": {
+  "text": "लोपसांग जांगबू।",
+  "hi": "लोप्सान जंबू",
+  "en": "Lobsang Jangbu",
+  "word_acc": 0.2,
+  "cer": 0.286,
+  "mtime": 1793607907.0441604
+ },
+ "165": {
+  "text": "नवांग स्या क्या।",
+  "hi": "नवांग स्याक्या",
+  "en": "Nawang Siakia.",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1793607907.0850244
+ },
+ "169": {
+  "text": "वो, जो वहाँ थे। वो, जो मायने रखते थे।",
+  "hi": "वो जो वहा ते, वो जो माइने रकते ते",
+  "en": "They were the ones who were there, the ones who used to keep the mines.",
+  "word_acc": 0.6,
+  "cer": 0.286,
+  "mtime": 1793607907.1323206
+ },
+ "2": {
+  "text": "रॉब हॉल, दुनिया की चोटी पर खड़े हैं।",
+  "hi": "रोब होल दूनिया की चोटी पर खडे है",
+  "en": "Rob Hall is standing on the edge of the world.",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1793607903.673146
+ },
+ "6": {
+  "text": "नीचे एक क्लाइंट है, जिसे हॉल मनाकर फिर लाए, जो यहाँ एक बार नाकाम हो चुके हैं। हॉल के सामने दो रास्ते: लौटाएँ, या इंतज़ार करें।",
+  "hi": "निचे एक प्लाइंट है, जिसे हाल मनाकर फिर लाए, जो यहा एक बर नाकाम हो चुके है. हाल के सामने दो रास्ते. लोटाए या अंतदार करे.",
+  "en": "There is a client down there who will turn it into a hall that has been abandoned for a while. There are two ways in front of the hall. Return or wait.",
+  "word_acc": 0.894,
+  "cer": 0.055,
+  "mtime": 1793607903.7543359
+ },
+ "10": {
+  "text": "ये कहानी है उस एक फ़ैसले की, जिस पर सब टिका था: एक सावधान इंसान ने वो क्यों किया, उनकी जगह आप होते, तो क्या करते?",
+  "hi": "ये कहानी है उसे एक फैस्ले की जिस पर सब दिका था एक सावदान अनसान नहीं वो क्यो किया उनकी जगा आप होते तो क्या करते?",
+  "en": "This is a story of a decision that had all been made. Why did a sane person do that? If you were in their place, what would you do?",
+  "word_acc": 0.789,
+  "cer": 0.113,
+  "mtime": 1793607903.825006
+ },
+ "14": {
+  "text": "वापसी का वक़्त तय करो, उस पर टिको।",
+  "hi": "वाप्सी कावत तैए करो उस्पर टीको",
+  "en": "Try to return it, and it will be fine.",
+  "word_acc": 0.636,
+  "cer": 0.118,
+  "mtime": 1793607903.9100385
+ },
+ "18": {
+  "text": "एक साल पहले, हॉल के सन पंचानवे के एक्सपीडिशन में, गहरी बर्फ़ और देर की वजह से, उन्हें चोटी से बस तीन सौ तीस फ़ुट नीचे से, लौटना पड़ा था।",
+  "hi": "एक साल पहले, हूल के सन पन्चानवे के एकस्पीटिषन में गहरी बर्फ और देर की वज़ा से, उनहे चोटी से बस तींसो तीस फुट नीचे से लोटना पडा था.",
+  "en": "One year ago, in the expedition of Holke San Panchanwe, due to the heavy snow and rain, he had to return only 330 feet from Choti.",
+  "word_acc": 0.804,
+  "cer": 0.078,
+  "mtime": 1793607903.9947202
+ },
+ "22": {
+  "text": "उसके लीड शेरपा, यानी सरदार, थे लोपसांग जांगबू। वो बिना ऑक्सीजन सिलेंडर के चढ़ते थे।",
+  "hi": "उसके लीद शेर्पा, यानी सर्दार, ते लोप्संग जंबू, वो भीना अक्सीजन सिलेंटर के चर्ते थे।",
+  "en": "His leader Sherpa, i.e. Sardar and Lopsang Jangbu, used to climb an oxygen cylinder without him.",
+  "word_acc": 0.481,
+  "cer": 0.179,
+  "mtime": 1793607904.080178
+ },
+ "26": {
+  "text": "और चोटी के क़रीब, एक आदमी को चुनना था: अपना नियम, या अपना क्लाइंट।",
+  "hi": "अर चोटी के करीब एक आद्मी को चुन्ना था, अपना नियम या अपना ख्लाएंट.",
+  "en": "And a man had to choose between his own rules or his own client.",
+  "word_acc": 0.667,
+  "cer": 0.094,
+  "mtime": 1793607904.263111
+ },
+ "30": {
+  "text": "इनमें से सब, लौटकर नहीं आने वाले थे।",
+  "hi": "इन में से सब लोटकर नहीं आने वाले ते",
+  "en": "All of them were not going to return.",
+  "word_acc": 0.7,
+  "cer": 0.059,
+  "mtime": 1793607904.3685203
+ },
+ "34": {
+  "text": "लोपसांग की बात अलग है। उनके मुताबिक़ हॉल की टीम आगे थी, तो रस्सियाँ उसी को लगानी थीं।",
+  "hi": "लोप्सांग की बात गलग है, उनके मुताबिक हाल की टीम आगे थी, तो रस्सिया उसी को लगानी थी.",
+  "en": "Lobsang's story is different. According to them, the team of the hall was ahead. So, they had to put the rope on him.",
+  "word_acc": 0.897,
+  "cer": 0.026,
+  "mtime": 1793607904.441448
+ },
+ "38": {
+  "text": "साढ़े ग्यारह तक, हॉल के तीन क्लाइंट, स्टुअर्ट हचिसन, जॉन टास्के और लू कासिश्के, रफ़्तार से फ़िक्रमंद थे।",
+  "hi": "सार्हे ग्यारा तक होर के तीन प्लैंट, स्टौर्ट हचिसन, जों तासके और लू कासिश के राफ्तार से फिक्रमन थे.",
+  "en": "Up to 11.30 pm, three of Hor's clients, Stuart Hutchison, John Toske and Lou Kasich, were concerned with the rafthar.",
+  "word_acc": 0.634,
+  "cer": 0.204,
+  "mtime": 1793607904.5587366
+ },
+ "42": {
+  "text": "एक बजकर सत्रह पर, पत्रकार जॉन क्राकाउर, हॉल के एक क्लाइंट, अपनी घड़ी के हिसाब से, चोटी से उतरने लगे।",
+  "hi": "एक बजकर सत्रापर, पत्रकार जोंक्राकाओर, हूल के एक ख्लाईन्त, अपनी गडी के हिसाप से चोटी से उतरने लगे.",
+  "en": "At 1 o'clock in the morning, a client of John Krakow, a journalist, started getting down from his house at 1 o'clock in the morning.",
+  "word_acc": 0.765,
+  "cer": 0.173,
+  "mtime": 1793607904.6522698
+ },
+ "46": {
+  "text": "ढाई बजे हॉल ने बेस कैंप को रेडियो किया। बोले, डग हैन्सन बस नज़र आ रहे हैं।",
+  "hi": "दाईबजे हूल ने बेस काम को रेडियो किया, बोले, डग हैंसन बस नजर आर रहे है।",
+  "en": "The 2.30am hall radioed the base camp, saying that Doug Henson is just watching.",
+  "word_acc": 0.778,
+  "cer": 0.118,
+  "mtime": 1793607904.7142208
+ },
+ "50": {
+  "text": "तो उन्होंने इंतज़ार किया।",
+  "hi": "तो उन्होंने इंतजार किया",
+  "en": "so they waited for it.",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1793607904.7812161
+ },
+ "54": {
+  "text": "एवरेस्ट पर हवा का दबाव, दिनों से गिर रहा था।",
+  "hi": "अवरेष्ट पर हवा का दबाव दिनो से गिर रहा था",
+  "en": "Everest's air pressure was dropping day by day.",
+  "word_acc": 0.867,
+  "cer": 0.095,
+  "mtime": 1793607904.86519
+ },
+ "58": {
+  "text": "एमआईटी के रिसर्चर्स ने, तूफ़ान में एक बिज़ी एयरपोर्ट पर उतरती असली फ़्लाइट्स देखीं। रास्ते में तूफ़ान हो, तो पंद्रह मिनट से ज़्यादा लेट विमान, क़रीब आधी बार, सीधे उसी में घुस गए।",
+  "hi": "M.I.T. के researchers ने, तूफान में एक भीजी अईर्पोट पर उतरती आस्ली Flights देखी रास्ते में तूफान हो, तो पंद्रा मिनेट से ज्यादा लेट्विमान करीब आदिबार सीदे उसी में गुजगगे.",
+  "en": "MIT researchers saw real flights landing on a busy airport in the storm. If there was a storm on the way, more than 15 minutes later, about half an hour later, they entered the airport.",
+  "word_acc": 0.672,
+  "cer": 0.321,
+  "mtime": 1793607905.0166485
+ },
+ "62": {
+  "text": "एवरेस्ट का अपना डेटा यही कहता है। उन्नीस सौ इक्कीस से दो हज़ार छह तक की हर मौत पर एक स्टडी में मिला, कि चोटी के बाद जान गँवाने वाले, आम तौर पर दोपहर एक से दो के बीच चोटी पहुँचे थे।",
+  "hi": "अवरेस्ट का अपना देटा यही कहता है, उननीसु इक्चिस से, तो हाजार चार तक की हर मोथ पर एक स्टेडी में मिला, की चोटी के बार जान गवाने वाले, आम तोर पर दोपहर एक से दोगे भी चोटी पूँचे थे.",
+  "en": "Average ka apna data yahi kahta hai, 1921 se 2006 ta ki har moth par ek study me mila ki choti ke baar jaan gawane wale aamthor par dopahar 1 se 2 ke bhi choti ponche the.",
+  "word_acc": 0.672,
+  "cer": 0.151,
+  "mtime": 1793607905.1358492
+ },
+ "66": {
+  "text": "हर एपिसोड में, ऐसे एक फ़ैसले पर रुकते हैं। सब्सक्राइब कीजिए, अगली बार साथ रहिए।",
+  "hi": "हर आपिसोड में आसे एक फैसले पर रुकते है सबस्क्राइब की जीए अगली बार साथ रही है",
+  "en": "In every episode, such a decision has to be made. Subscribe to the channel and stay with us next time.",
+  "word_acc": 0.815,
+  "cer": 0.075,
+  "mtime": 1793607905.2203107
+ },
+ "70": {
+  "text": "क़रीब सवा चार, हिलेरी स्टेप के ऊपर से हॉल का रेडियो आया।",
+  "hi": "करीब सवा चार हिलेरी स्टेप के उपर से हाल का रेटियो आया",
+  "en": "Near Savachar, on the hillary step, the hall's radio came.",
+  "word_acc": 0.905,
+  "cer": 0.077,
+  "mtime": 1793607905.2718155
+ },
+ "74": {
+  "text": "पास की एक चोटी पर अपने कैंप से, हॉल के साथी गाइड गाय कॉटर बार-बार रेडियो करते रहे: हैन्सन को छोड़ो, अपनी जान बचाओ। हॉल वहीं रहे।",
+  "hi": "पास की एक चोटी पर अपने क्यम्प से हाल के साथी गाइद-गाई कोटर बार-बार रेडियो करते रहे हैंसन को चोलो आपनी जान बचाओ हाल वही रहे",
+  "en": "On one side of the pass, he kept radioing guide guy Quotter all the time from his camp. Let go of Hanson. Save your life. Stay in the hall.",
+  "word_acc": 0.848,
+  "cer": 0.131,
+  "mtime": 1793607905.3799925
+ },
+ "78": {
+  "text": "फिर तूफ़ान पूरे ज़ोर से आया। क़रीब सत्तर मील प्रति घंटे की हवाएँ।",
+  "hi": "फिर तुफान पूरे जोर से आया, करिव सतर मिल प्रती गन्टे की हवाए,",
+  "en": "Then the storm came from the entire force, about 70 miles per hour of wind.",
+  "word_acc": 0.833,
+  "cer": 0.133,
+  "mtime": 1793607905.4573448
+ },
+ "82": {
+  "text": "हॉल के दो क्लाइंट बाहर बर्फ़ पर ही रह गए: बेक वेदर्स और यासुको नाम्बा।",
+  "hi": "रोग के दो क्लैंट बाहर बर्फ पर ही रहे गय, भेख वेदर्स और यासुको नामभा.",
+  "en": "There were only two clients of the hall outside the barf. Bake, Vedas and Yasuko Namba.",
+  "word_acc": 0.714,
+  "cer": 0.2,
+  "mtime": 1793607905.5353985
+ },
+ "86": {
+  "text": "ताइवानी लीडर मकालू गाउ ने, जो पास फँसे थे, बताया, एक शेरपा फ़िशर को घसीट रहे थे: स्कॉट, चलो, चलो!",
+  "hi": "ताईवानी लीडर मकालु गाउनी, जो पास फसे थे, बताया एक शेरपा फिषर को खसीत रहे थे सकोट चलो चलो",
+  "en": "Taiwanese leader Makalu Gauni, who was close to him, told him that a Sherpa Fischer was in trouble. Scott, let's go.",
+  "word_acc": 0.697,
+  "cer": 0.091,
+  "mtime": 1793607905.6613474
+ },
+ "90": {
+  "text": "चोटी की धार का जो हिस्सा, लोग आम तौर पर आधे घंटे में उतरते हैं, उसमें उन्हें बारह घंटे से ज़्यादा लगे।",
+  "hi": "चोटी की दार का जो हिस्सा, लोग आम तोर पर आदे गंटे में उतरते हैं, उस में उने बारा गंटे से जाडा लगे.",
+  "en": "The part of the small stream that people usually get down in half an hour takes more than 12 hours.",
+  "word_acc": 0.706,
+  "cer": 0.178,
+  "mtime": 1793607905.7387578
+ },
+ "94": {
+  "text": "दोनों मिल गए। बीस फ़ुट के फ़ासले पर।",
+  "hi": "तोनो मिल गए, बीस फुट के फासले पर",
+  "en": "Both of them were found on a 20-foot distance.",
+  "word_acc": 0.923,
+  "cer": 0.062,
+  "mtime": 1793607905.804068
+ },
+ "98": {
+  "text": "हचिसन ने शेरपाओं से सलाह ली। एवरेस्ट के अनुभवी ल्हाक्पा छिरी का ज़ोर था: दोनों को वहीं रहने दें।",
+  "hi": "अचिसन ने शेर्पाो से सलाली अवरेस्ट के अनुबहवील हक्पा छिरी का जोर ता दोनो को वही रहने दे",
+  "en": "Hachishan advised Sherpao that Averest's experience was the strength of Hakpa Chhiri. Let both of them stay there.",
+  "word_acc": 0.719,
+  "cer": 0.163,
+  "mtime": 1793607905.9061904
+ },
+ "102": {
+  "text": "साउथ कोल पर ज़्यादातर लोगों के लिए, ख़ुद उतरना ही जंग थी। किसी के पास फ़ालतू ताक़त नहीं थी।",
+  "hi": "साउद्खोल पर जआदादर लोगों के लिए खुद उतरना ही जंग ती किसी के पास फाल्तु ताकत नहीं ती",
+  "en": "It was a battle to get down on South Coles for most of the people. No one had the strength to do anything wrong.",
+  "word_acc": 0.688,
+  "cer": 0.146,
+  "mtime": 1793607906.0030518
+ },
+ "106": {
+  "text": "फ़ैसले पर किसी को शक नहीं था। पर इससे उसका दर्द, ज़रा भी कम नहीं हुआ।",
+  "hi": "फैसलेपर किसी को शक नहीं ता, पर इस से उसका दर्ध ज़राभी कम नहीं हूँँ.",
+  "en": "No one had any doubts about the decision, but due to this, his pain did not lessen.",
+  "word_acc": 0.75,
+  "cer": 0.091,
+  "mtime": 1793607906.074946
+ },
+ "110": {
+  "text": "इसीलिए रेस्क्यू मेडिसिन का नियम है: कोई तब तक मरा नहीं, जब तक गर्म होकर भी बेजान न हो।",
+  "hi": "इसलिये, रेस्क्यो मेटिसिन का नियम है, कोई तब तक मरा नहीं, जब तक गर्म होकर भी भेजान नहों.",
+  "en": "That is why it is the rule of rescue medicine. No one is dead until they are warm and unconscious.",
+  "word_acc": 0.788,
+  "cer": 0.07,
+  "mtime": 1793607906.1561284
+ },
+ "114": {
+  "text": "और उनसे बहुत ऊपर, रॉब हॉल अब भी ज़िंदा थे।",
+  "hi": "और उनसे बहत उपर रब हाल अब भी जिन्दा थे",
+  "en": "and Rob Hall was still alive on top of him.",
+  "word_acc": 0.571,
+  "cer": 0.095,
+  "mtime": 1793607906.2102125
+ },
+ "118": {
+  "text": "शाम छह बीस पर, बेस कैंप ने न्यूज़ीलैंड में उनकी पत्नी जैन आर्नल्ड से बात करवाई। पहला बच्चा होने वाला था; सातवाँ महीना।",
+  "hi": "शाम 26 पर, बेस कांप ने नूजी लेंग में उनकी पतनी जैन आनरद से बात करवाई. पहला बच्चा हुने वाला था, सात्वा महीना.",
+  "en": "On the 26th evening, Base Camp spoke to her wife, Jen Arnold, in New Zealand. The first child was going to be born, on the 7th month.",
+  "word_acc": 0.714,
+  "cer": 0.161,
+  "mtime": 1793607906.316124
+ },
+ "122": {
+  "text": "रॉब हॉल की आवाज़, फिर नहीं आई।",
+  "hi": "रोब होल के आवाज फिर नहीं आई",
+  "en": "Rob Hall's voice never came again.",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1793607906.4398813
+ },
+ "126": {
+  "text": "दोरजे मोरुप आज भी पहाड़ पर हैं। भारत का प्लान है, उन्हें घर लाना।",
+  "hi": "दोर्जे मोरुप आज भी पहाद पर है, भारद का प्लान है उने गर लाना.",
+  "en": "Durje morup aaj bhi pahad par hai, bharat ka plaan hai unhe ghar lana.",
+  "word_acc": 0.739,
+  "cer": 0.133,
+  "mtime": 1793607906.512209
+ },
+ "130": {
+  "text": "वेदर्स ने अपना दायाँ हाथ खो दिया।",
+  "hi": "वेदर्स ने अपना दाया हाद को दिया",
+  "en": "Vedas lost his right hand.",
+  "word_acc": 0.833,
+  "cer": 0.133,
+  "mtime": 1793607906.582699
+ },
+ "134": {
+  "text": "उनका शव नहीं मिला।",
+  "hi": "उनका शाव नहीं मिला",
+  "en": "They didn't get a chance.",
+  "word_acc": 0.6,
+  "cer": 0.0,
+  "mtime": 1793607906.6380303
+ },
+ "138": {
+  "text": "एक महीने तक, हॉल ने टीम को एक नियम रटवाया: टर्नअराउंड टाइम तय करो, उस पर टिको। चढ़ने को इरादा चाहिए; असली हुनर है, ज़िंदा लौटना।",
+  "hi": "एक महीने तक, हूल ने तीम को एक नियम रत्वाया तरनराून ताई करो, उस पर टिको चडने को अरादा चहीए, आस्ली हूनर है जिंडा लोटना",
+  "en": "For a month, the team has been given a rule. Set the turnaround time. Tick on it. If you want to climb, the real skill is to return alive.",
+  "word_acc": 0.595,
+  "cer": 0.219,
+  "mtime": 1793607906.6960402
+ },
+ "142": {
+  "text": "और दोनों ही घर नहीं लौटे।",
+  "hi": "अर दोनो ही कर नहीं लोटे",
+  "en": "and neither returned home.",
+  "word_acc": 0.75,
+  "cer": 0.182,
+  "mtime": 1793607906.7523777
+ },
+ "146": {
+  "text": "आप उतर सकते हैं। या रुक सकते हैं।",
+  "hi": "अप उतर सकते है यारुक सकते है",
+  "en": "You can get down or stop.",
+  "word_acc": 0.889,
+  "cer": 0.062,
+  "mtime": 1793607906.8069282
+ },
+ "150": {
+  "text": "उनके लिए, ये इज़्ज़त की बात थी।",
+  "hi": "उनके लिए ये इज्जध की बात थी",
+  "en": "For them, it was a matter of respect.",
+  "word_acc": 0.9,
+  "cer": 0.071,
+  "mtime": 1793607906.8962512
+ },
+ "154": {
+  "text": "आंग दोरजे।",
+  "hi": "आंग दोरजे",
+  "en": "on the door J.",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1793607906.9757745
+ },
+ "158": {
+  "text": "तेनज़िंग।",
+  "hi": "तेंजिं",
+  "en": "DENGING",
+  "word_acc": 0.333,
+  "cer": 0.5,
+  "mtime": 1793607907.0145504
+ },
+ "162": {
+  "text": "नवांग तोपचे।",
+  "hi": "नवांग तोक्चे",
+  "en": "Now I'm going to talk to you.",
+  "word_acc": 0.5,
+  "cer": 0.167,
+  "mtime": 1793607907.054927
+ },
+ "166": {
+  "text": "नवांग तेंदी।",
+  "hi": "नवांग तेंटी",
+  "en": "Nawangu Tendi.",
+  "word_acc": 0.75,
+  "cer": 0.2,
+  "mtime": 1793607907.09473
+ },
+ "170": {
+  "text": "और वो लोग, जिन्हें याद रखना चाहिए।",
+  "hi": "और वो लोग जिने याद रखना चाहिए",
+  "en": "and those who should remember",
+  "word_acc": 0.923,
+  "cer": 0.062,
+  "mtime": 1793607907.1426356
+ },
+ "3": {
+  "text": "महीने भर से, क्लाइंट्स को एक ही बात: टर्नअराउंड टाइम, एक बजे। चोटी कितनी भी पास हो, लौटना है।",
+  "hi": "महीने बर से ख्लाँईज को एक ही बाद तरनाराून ताईम एक बजे च्योटी कितनी भी पास हो लोटना है",
+  "en": "One thing clients have to do in a month is turn around time at 1 o'clock. No matter how close you are, you have to return.",
+  "word_acc": 0.606,
+  "cer": 0.295,
+  "mtime": 1793607903.6947396
+ },
+ "7": {
+  "text": "बरसों में उन्होंने, एवरेस्ट के सबसे सावधान गाइड्स में साख बनाई है।",
+  "hi": "बर्सो में उनो ने अवरेस्ट के सबसे सावतान गाइज्स में साक बनाई है",
+  "en": "He has made the best guide of Everest in the years to come.",
+  "word_acc": 0.682,
+  "cer": 0.156,
+  "mtime": 1793607903.7698257
+ },
+ "11": {
+  "text": "सन छियानवे के वसंत में, एवरेस्ट पर भरोसे का नाम था, रॉब हॉल। पैंतीस साल के न्यूज़ीलैंडर, जो नब्बे से पंचानवे तक, उनतालीस लोगों को चोटी पहुँचा चुके थे।",
+  "hi": "सन் छियानवे के वसन्त में अवरेष्ट पर भरोसे का नाम ता रोब हाल पैंटिस सल के नूजिलिंटर जो नबभे से पन्चानवे तक उन्तालिस लोगो को चोटी पहुचा चुके ते",
+  "en": "In the late 16th century, the name of the trust was Everest, Rob Hall, a 35-year-old New Zealander who had reached 49 people from 90 to 55.",
+  "word_acc": 0.722,
+  "cer": 0.147,
+  "mtime": 1793607903.862769
+ },
+ "15": {
+  "text": "हॉल ने टीम से कहा, ये शायद दोपहर एक बजे होगा, और चोटी कितनी भी पास हो, सब लौटेंगे।",
+  "hi": "अल ने तीम से कहा, ये शायत दुपहर एद बजे होगा, और चोटी कितनी भी पास हो, सब लोटेंगे.",
+  "en": "Hall said to the team that it will be 8pm in the afternoon and everyone will return as soon as they pass Choti.",
+  "word_acc": 0.828,
+  "cer": 0.105,
+  "mtime": 1793607903.9260375
+ },
+ "19": {
+  "text": "हॉल को उनके लिए बुरा लगा। हैन्सन को दोबारा मनाया, और फ़ीस भी घटाई।",
+  "hi": "रोग को उनके लिए बूरा लगा हैंसन को दोबारा मनाया और फीज भी गताई",
+  "en": "Haui felt bad for them. Henson again celebrated. And fees also went down.",
+  "word_acc": 0.792,
+  "cer": 0.194,
+  "mtime": 1793607904.0101707
+ },
+ "23": {
+  "text": "ख़ुद उनके मुताबिक़, उम्र तेईस साल। और इस एक्सपीडिशन से, बक़ौल उनके, क़रीब दो हज़ार डॉलर।",
+  "hi": "खुत उनके मुताबिक उम्रतेइस साल और इस एकस्पिटिशन से बकोल उनके करीब 2,000 डूलर",
+  "en": "He himself, according to him, is 23 years old and with this expedition, Bakal is close to $2,000.",
+  "word_acc": 0.667,
+  "cer": 0.156,
+  "mtime": 1793607904.193954
+ },
+ "27": {
+  "text": "नौ मई, शाम सात बजे। साउथ कोल पर हवा अचानक थम गई।",
+  "hi": "नो मैं शाम सात बजे साउत कोल पर हवा अचानक ख़म गई",
+  "en": "On 9th May, at 7 pm, the air suddenly stopped at South Col.",
+  "word_acc": 0.824,
+  "cer": 0.115,
+  "mtime": 1793607904.2785375
+ },
+ "31": {
+  "text": "पूरा प्लान रस्सियों पर टिका था। दो लीड शेरपाओं, हॉल के आंग दोरजे और फ़िशर के लोपसांग को, आगे जाकर खड़ी चढ़ाई पर रस्सियाँ लगानी थीं, ताकि पीछे वाले रुकें नहीं।",
+  "hi": "पूरा प्लान रस्सियो पर तिका था, ता दो लिज शेर पाओ, होल के आन्दोरजे और फिशर के लोप सांको, आगे जाक खडी चडाई पर रस्सिया लगानी ती ताकी पीचे वाले रुके नहीं।",
+  "en": "The entire plan was set up on the rocks. Two lead Sherpao, Hoy's Andorje and Fischer's Lobh Sangh had to go ahead and plant the rocks so that the people behind wouldn't stop.",
+  "word_acc": 0.764,
+  "cer": 0.129,
+  "mtime": 1793607904.3960195
+ },
+ "35": {
+  "text": "और वो व्यस्त थे। फ़िशर की एक क्लाइंट, सैंडी हिल पिटमैन को, छोटी रस्सी से बाँधकर ऊपर ले जा रहे थे।",
+  "hi": "और वो व्यस्त थे, फ्रिशर की एक ट्लाईंट, सैंटी, हिल पिट मैंगो चोती रस्सी से बानकर उपर लेजा रहे थे.",
+  "en": "and he was busy, a client of Fisher, Sandy Hill Pittman, was being tied up with a small rope and taking him upstairs.",
+  "word_acc": 0.676,
+  "cer": 0.222,
+  "mtime": 1793607904.4815829
+ },
+ "39": {
+  "text": "हचिसन ने बाद में कहा: रॉब के तय किए, एक बजे के टर्नअराउंड टाइम से पहले, चोटी तक पहुँचने का चांस, लगातार घटता जा रहा था।",
+  "hi": "अचिसन ने बाद में कहा, रोब के तैक ये एक बजे के तरन राउन ताईम से पहले, चोटी तक पहुचने का चान्स लगातार गद्ता जा रहा था.",
+  "en": "Hachishan later said that before the 1 o'clock turnaround time, the chance to reach Choti was decreasing.",
+  "word_acc": 0.692,
+  "cer": 0.19,
+  "mtime": 1793607904.580735
+ },
+ "43": {
+  "text": "नियम कहता था, एक बजे। पहाड़ पर कुछ ने सुना था, दो।",
+  "hi": "नियम कहता था एक बजे पहाड़ पर कुछने सुना था दो",
+  "en": "Niyam Ghaita tha, ek baje, pahaar par kuchne suna tha do.",
+  "word_acc": 0.875,
+  "cer": 0.0,
+  "mtime": 1793607904.669075
+ },
+ "47": {
+  "text": "हॉल का नियम था। एक बजे। वापस मुड़ो।",
+  "hi": "हाल का नियम ठा, एक बजे वापस मुडो",
+  "en": "Hall Karniyam Tha, Ek Baje, Wapas Mudo.",
+  "word_acc": 0.917,
+  "cer": 0.062,
+  "mtime": 1793607904.7299805
+ },
+ "51": {
+  "text": "तीन बजे के बाद, हैन्सन आख़िर चोटी पर पहुँचे। डेडलाइन जा चुकी थी।",
+  "hi": "तीन बजे के बाद, हैंसन आखर चोटी पर पहचे, देडलाईन जा चोखी ती.",
+  "en": "After three o'clock, Hanson finally reached Choti. The deadline had already passed.",
+  "word_acc": 0.609,
+  "cer": 0.167,
+  "mtime": 1793607904.8164058
+ },
+ "55": {
+  "text": "तो पहाड़ का सबसे सावधान गाइड, अपना नियम क्यों तोड़ेगा?",
+  "hi": "तो पहाड का सबसे सावदान गाएद अपना नियम क्यो तोडेगा?",
+  "en": "then why will the most careful guide of the mountain break its rules?",
+  "word_acc": 0.889,
+  "cer": 0.115,
+  "mtime": 1793607904.878242
+ },
+ "59": {
+  "text": "टाइम पर चल रहे विमान? सात में क़रीब एक बार।",
+  "hi": "ताईम पर चल रहे विमान, साथ में करीब एड बार",
+  "en": "time per chal rahe viman, saath me karib 8 bar.",
+  "word_acc": 0.75,
+  "cer": 0.182,
+  "mtime": 1793607905.0353684
+ },
+ "63": {
+  "text": "और जो बच गए: सुबह नौ से दस।",
+  "hi": "और जो बच्चके सुबहा नाउ से दस",
+  "en": "and the remaining nine to ten in the morning.",
+  "word_acc": 0.778,
+  "cer": 0.214,
+  "mtime": 1793607905.149134
+ },
+ "67": {
+  "text": "अब, वापस पहाड़ पर।",
+  "hi": "अब वापस पहाडपर",
+  "en": "Now back to the mountain.",
+  "word_acc": 0.667,
+  "cer": 0.0,
+  "mtime": 1793607905.2330146
+ },
+ "71": {
+  "text": "दोनों को ऑक्सीजन चाहिए थी।",
+  "hi": "तोनो को अक्सीजन चाहीए ती",
+  "en": "Both needed oxygen.",
+  "word_acc": 0.7,
+  "cer": 0.25,
+  "mtime": 1793607905.2821548
+ },
+ "75": {
+  "text": "साढ़े पाँच बजे, उतरते लोपसांग ने एंडी हैरिस को साउथ समिट पर देखा, हॉल की ओर फिर चढ़ते।",
+  "hi": "साडे पाच बजे, उतरते लोप सांगने, अन्दी हेरिस को साथ समिट पर देखा, हाल की और फिर चडदते.",
+  "en": "At 5.30 pm, Uttarthe Lopesang saw Andy Harris on the South Summit and then climb the hall.",
+  "word_acc": 0.7,
+  "cer": 0.195,
+  "mtime": 1793607905.413891
+ },
+ "79": {
+  "text": "नीचे, फ़िशर के गाइड नील बीडलमैन के साथ एक ग्रुप, साउथ कोल पर सफ़ेद धुंध में भटक गया। टेंट मिल ही नहीं रहे थे।",
+  "hi": "निचे फिशर के गाएद नील भीडल मैं के साथ एक ग्रूप सुव्ट्कोल पर सफे दूंद में बतदग गया तेंट मिल ही नहीं रहे थे",
+  "en": "A group with Fischer's guide Neil Biedelman went to the South Colour in a white dhund. They were not getting a tent.",
+  "word_acc": 0.744,
+  "cer": 0.25,
+  "mtime": 1793607905.4777894
+ },
+ "83": {
+  "text": "ऊपर, स्कॉट फ़िशर निढाल हो चुके थे। लोपसांग उनके साथ रुके।",
+  "hi": "उपल, स्कोट फिशर निदाल हो चुके ते, लोप सांग उनके साथ रुके.",
+  "en": "At the top, Scott Fisher had been arrested. Lopesung was with him.",
+  "word_acc": 0.762,
+  "cer": 0.148,
+  "mtime": 1793607905.5714965
+ },
+ "87": {
+  "text": "इतना तय है: लोपसांग नीचे उतरे। फ़िशर और गाउ, उस रात पहाड़ पर ही रहे।",
+  "hi": "इतना ताये है, लोब सां नीचे उतरे, फिशर और गाउ उसरात पहार पर ही रहे।",
+  "en": "This is how many people have come down, fish and cows remain on the mountain that night.",
+  "word_acc": 0.682,
+  "cer": 0.088,
+  "mtime": 1793607905.6799781
+ },
+ "91": {
+  "text": "बेस कैंप ने डग के बारे में पूछा, तो हॉल ने कहा: डग अब हमारे साथ नहीं है; डग यहाँ नहीं है।",
+  "hi": "बेस कैंप ने डग के बारे में पुचा, तो हाल ने कहा, डग अब हमारे सात नहीं है, डग यहां नहीं है.",
+  "en": "When the base camp asked about the dug, the hall said that the dug is not with us, the dug is not here.",
+  "word_acc": 0.931,
+  "cer": 0.053,
+  "mtime": 1793607905.7577493
+ },
+ "95": {
+  "text": "नाम्बा की त्वचा चीनी मिट्टी-सी सफ़ेद। वेदर्स का चेहरा पाले से ढका।",
+  "hi": "नाम्बा की तवचा चीनी मिट्टीसी सफेद वेदर्स का चेहरा पाले से दखा",
+  "en": "Namba ki tacha, Chini Mitti si Safed, Vedars ka chehra pale se dhaka.",
+  "word_acc": 0.875,
+  "cer": 0.069,
+  "mtime": 1793607905.8180845
+ },
+ "99": {
+  "text": "क्राकाउर के मुताबिक़ उनका तर्क था: टेंट तक घसीट भी लाएँ, तो नीचे ले जाने से पहले ही वो नहीं बचेंगे; और कोशिश से, साउथ कोल पर बाक़ी सबकी जान ख़तरे में पड़ेगी।",
+  "hi": "क्राकावर के मुताबिक उनका तरक ता टेंटाग गसीट भी लाई तु नीचे लेजाने से पहले ही वो नहीं बचिंगे और कोशीष से साथकोल पर बाखी सब की जान खत्रे में पडेगी",
+  "en": "According to Krakauer, they had a plan. Even if they bring the Tentag-Ghasid, they won't survive until they take it down. And with the effort, the rest of the soldiers will be in danger on South Kohl.",
+  "word_acc": 0.717,
+  "cer": 0.127,
+  "mtime": 1793607905.931407
+ },
+ "103": {
+  "text": "वेदर्स और नाम्बा को, वहीं रहने दिया।",
+  "hi": "वेदर्स और नाम्बा को वही रहने दिया",
+  "en": "Vedas and Namba were left there.",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1793607906.0254426
+ },
+ "107": {
+  "text": "पहाड़ों के रेस्क्यू डॉक्टरों के पास, भीषण ठंड के असर का एक पैमाना है। एक स्टेज पर इंसान बेहोश होता है, पर ज़िंदा।",
+  "hi": "पहाडो के रेस्क्यु डोक्तरो के पास, भिशन ठफन्द के असर का एक पैमाना है. एक स्टेज पर इन्सान भेहोष होता है, पर जिन्दा.",
+  "en": "To the rescue doctors of Paharo, there is a condition of severe cold effects. A person is unconscious at one stage, but alive.",
+  "word_acc": 0.81,
+  "cer": 0.196,
+  "mtime": 1793607906.0952733
+ },
+ "111": {
+  "text": "साउथ कोल पर डॉक्टर थे, पर न अस्पताल, न गर्म करने का ज़रिया, न वक़्त। उन्होंने वही किया, जो लगभग कोई भी करता।",
+  "hi": "साूटकोल पर दोक्तर थे, पर ना अस्पताल, ना गर्म करने का जर्या, ना वक्त, उनो ने वही किया, जो लगभग कोई भी करता.",
+  "en": "There was a doctor at South Coler, but neither the hospital, nor the time to heat up, he did the same thing that almost anyone else would do.",
+  "word_acc": 0.861,
+  "cer": 0.093,
+  "mtime": 1793607906.176158
+ },
+ "115": {
+  "text": "ग्यारह तारीख़ की सुबह, आंग दोरजे और ल्हाक्पा छिरी, ऑक्सीजन और थर्मस लेकर, फिर हॉल की ओर चढ़े।",
+  "hi": "गेरा तारी की सुबा आंद दोर्जे और लहक्पा छिरी, अकसीजन और तर्मस लेकर, फिर होल्की और चने.",
+  "en": "On the morning of the 11th, Aang Dorje and Lhagpa Chhiri take oxygen and thermos and then go to the hall.",
+  "word_acc": 0.571,
+  "cer": 0.191,
+  "mtime": 1793607906.2286308
+ },
+ "119": {
+  "text": "हाय, मेरी जान, वो बोले। उम्मीद है, गर्म बिस्तर में दुबकी हो।",
+  "hi": "है, मेरी जान, वो बोले, उमीद है, गर्म बिस्टर में दुपकी हो",
+  "en": "Hai, mere jaan, wo bole. Umeed hai, garam bistar me dubki ho.",
+  "word_acc": 0.818,
+  "cer": 0.154,
+  "mtime": 1793607906.3610995
+ },
+ "123": {
+  "text": "पहाड़ की उत्तरी तरफ़, उसी तूफ़ान ने आईटीबीपी के तीन पर्वतारोही घेरे: त्सेवांग स्मानला, दोरजे मोरुप और त्सेवांग पालजोर।",
+  "hi": "पाहार की उत्री तरव, उसी तूफान ने अईटी भीपी के तीन परवता रोही गेरे सेवांक स्माल्ला, दोर्जे मुरुप और सेवांक पालजोर",
+  "en": "On the opposite side of the mountain, the same storm has surrounded the three mountains of the ITBP. Sevang Smalla, Dorje Morup and Sevang Paljore.",
+  "word_acc": 0.581,
+  "cer": 0.193,
+  "mtime": 1793607906.4611843
+ },
+ "127": {
+  "text": "तेरह मई, शाही नेपाली सेना के लेफ़्टिनेंट कर्नल मदन के सी, हल्का किया हेलिकॉप्टर, खुंबू आइसफ़ॉल के ऊपर उड़ा ले गए।",
+  "hi": "तेरा मैं शाही नेपाली सेना के लेव्टिनेंट करनल मदन के सी हलका किया हेलिकोप्तर कुम्बु अईस्फाल के उपर उडा लेगाई",
+  "en": "On 13th May, on the sea of the left-in-hand Colonel Madan of the Shahi Nepali Army, a light helicopter flew over Khumbu Icefall.",
+  "word_acc": 0.615,
+  "cer": 0.185,
+  "mtime": 1793607906.5330658
+ },
+ "131": {
+  "text": "और लोपसांग जांगबू?",
+  "hi": "और लोप्संजंबू",
+  "en": "or Lopsang Jangbuk",
+  "word_acc": 0.5,
+  "cer": 0.222,
+  "mtime": 1793607906.5932016
+ },
+ "135": {
+  "text": "दो महीने का बच्चा छोड़ गए।",
+  "hi": "दो महीने का बच्चा चोड़ग़",
+  "en": "2-month-old child was left behind.",
+  "word_acc": 0.667,
+  "cer": 0.167,
+  "mtime": 1793607906.647912
+ },
+ "139": {
+  "text": "पर दो बजकर दस पर, हैन्सन अभी चढ़ रहे थे; और हॉल का फ़ैसला, कोई नियम नहीं ले सकता था।",
+  "hi": "पर दो बजकर दस्पर हैंसन अभी च़ रहे थे और होल का फैसला कोई नियम नहीं ले सकता था",
+  "en": "But at 2 o'clock, Hanson was still climbing at 10 o'clock and no rules were allowed to take the decision of the hall.",
+  "word_acc": 0.923,
+  "cer": 0.048,
+  "mtime": 1793607906.715904
+ },
+ "143": {
+  "text": "तो भूल जाइए कहानी का अंत। ख़ुद को उस चोटी पर रखिए।",
+  "hi": "तो भूल जाएए कहानी का अन्द, कुद को उस चोटी पर रखिए.",
+  "en": "So forget the end of the story, keep yourself on it.",
+  "word_acc": 0.789,
+  "cer": 0.167,
+  "mtime": 1793607906.7661688
+ },
+ "147": {
+  "text": "आप क्या करते?",
+  "hi": "आप क्या करते?",
+  "en": "What were you doing?",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1793607906.815797
+ },
+ "151": {
+  "text": "सिर्फ़ वो गाइड नहीं, जो सुर्ख़ियों में आए। सिर्फ़ वो क्लाइंबर नहीं, जो मशहूर हुए।",
+  "hi": "सर्फ वो गाएड नहीं जो सुर्खियो मे आए, सर्फ वो क्लामबर नहीं जो मशूर हुए.",
+  "en": "Not only that guide that came to the Surks, not only that climber that became famous.",
+  "word_acc": 0.714,
+  "cer": 0.086,
+  "mtime": 1793607906.9118667
+ },
+ "155": {
+  "text": "ल्हाक्पा छिरी।",
+  "hi": "लक्पाचिडी",
+  "en": "Lakpachiri",
+  "word_acc": 0.167,
+  "cer": 0.5,
+  "mtime": 1793607906.9856217
+ },
+ "159": {
+  "text": "अरिता।",
+  "hi": "अरीटा",
+  "en": "Arita",
+  "word_acc": 0.5,
+  "cer": 0.333,
+  "mtime": 1793607907.0237978
+ },
+ "163": {
+  "text": "ताशी छिरिंग।",
+  "hi": "ताशी चिरिं",
+  "en": "Tashi Chirin",
+  "word_acc": 0.6,
+  "cer": 0.4,
+  "mtime": 1793607907.06508
+ },
+ "167": {
+  "text": "बिग पेम्बा।",
+  "hi": "बिक पिम्वा",
+  "en": "Big Pimba.",
+  "word_acc": 0.6,
+  "cer": 0.4,
+  "mtime": 1793607907.1041484
+ },
+ "4": {
+  "text": "और अब, दो बजकर दस।",
+  "hi": "और दो बचकर दस",
+  "en": "and now doh bhajkar Das",
+  "word_acc": 0.6,
+  "cer": 0.273,
+  "mtime": 1793607903.7088428
+ },
+ "8": {
+  "text": "छत्तीस घंटों में, उनकी टीम के चार लोग मर चुके होंगे। ख़ुद रॉब हॉल भी।",
+  "hi": "वार्च्र, ती रव, भिर, ती फ़ाद फ़ादे तदान धाट callई, वुगा मुँ जार तरी है! ती रव, बाद ब tingए यार ज़ाद होँगे क्यों फ़ना,",
+  "en": "In 36 hours, four of their team members will be dead. Even Rob Hall himself.",
+  "word_acc": -0.308,
+  "cer": 1.233,
+  "mtime": 1793607903.786505
+ },
+ "12": {
+  "text": "उनकी कंपनी, एडवेंचर कंसल्टेंट्स, हर क्लाइंट से लेती थी, पैंसठ हज़ार डॉलर।",
+  "hi": "उनकी कमपनी अद्वेंश्यर कंसल्टेन्स हर ख्लाएंट से लेती ती पैंसेट हजार डोलर",
+  "en": "His company, Adventure Consultants, used to take $5,000 from every client.",
+  "word_acc": 0.56,
+  "cer": 0.278,
+  "mtime": 1793607903.8776126
+ },
+ "16": {
+  "text": "इरादा पक्का हो, उन्होंने कहा, तो कोई भी बेवक़ूफ़ ये पहाड़ चढ़ जाए। असली हुनर है, ज़िंदा लौटना।",
+  "hi": "इरादा पक कहो, उनो ने कहा, तो कोई भी बेवकूफ ये पहार च़जाए. आसली हुनर है, जिंडा लोटना.",
+  "en": "iradapak ka ho, ono ne kaha, to koi bhi bevakuf ye pahaar chad jaye. asli hunar hai, zinda lotna.",
+  "word_acc": 0.733,
+  "cer": 0.122,
+  "mtime": 1793607903.9478755
+ },
+ "20": {
+  "text": "ये काम निपटाकर, इससे छुटकारा चाहता हूँ, वो बोले। दोबारा यहाँ न आना पड़े।",
+  "hi": "ये काम निप्ताकर, इस से चुटकारा चाहता हूँ, वो बोले, दोबारा यहान ना आना पडे.",
+  "en": "I want to get rid of this work by saying that I don't have to come here again.",
+  "word_acc": 0.739,
+  "cer": 0.094,
+  "mtime": 1793607904.0276842
+ },
+ "24": {
+  "text": "ये नाम याद रखिए। कहानी का एक हिस्सा वो अपने शब्दों में सुनाएँगे, जो मौत से महीना भर पहले लिखे थे।",
+  "hi": "ये नाम याद रखिये, कहानी का एक हिस्सा वो अपने शब्दो में सूनाएंगे, जो मोथ से महीना बहर पहले लिखे ते.",
+  "en": "Remember that a part of the story will be told in its own words, which were written months ago.",
+  "word_acc": 0.882,
+  "cer": 0.114,
+  "mtime": 1793607904.213301
+ },
+ "28": {
+  "text": "रात ग्यारह बजकर पैंतीस पर, हॉल की टीम ऑक्सीजन लगाकर टेंट से निकली। कुल पंद्रह लोग: तीन गाइड, चार शेरपा, आठ क्लाइंट।",
+  "hi": "राद गेरा बच्कर पैंतिस पर होगी तीम अक्सीजन लगा कर तेंज से निके कुल पन्द्रह लोग, तीन गाइट, चार शेरपा, आप ख्लाएं",
+  "en": "At 11 pm on the 35th, the Hawkey team took oxygen and left from the taint. 15 people, 3 guides, 4 Sherpa, 8 clients.",
+  "word_acc": 0.622,
+  "cer": 0.288,
+  "mtime": 1793607904.3394072
+ },
+ "32": {
+  "text": "पर ऐसा हुआ नहीं।",
+  "hi": "पर एसा हुवा नहीं",
+  "en": "But it didn't happen.",
+  "word_acc": 0.6,
+  "cer": 0.25,
+  "mtime": 1793607904.406286
+ },
+ "36": {
+  "text": "बहरहाल, रस्सियाँ तैयार न थीं। खड़ी चढ़ाई पर क़रीब घंटे भर जाम रहा, जब तक एक गाइड ने रस्सी लगाई।",
+  "hi": "बहुर हाल, रस्सिया तैयार ना फीं, कडी चड़ाई पर करीब खन्ते बहर जाम रहा, जबताके गाएडने रस्सि लगाई.",
+  "en": "However, the ropes were not ready. The rope was standing on the ladder for about an hour until a guide put on the rope.",
+  "word_acc": 0.562,
+  "cer": 0.229,
+  "mtime": 1793607904.5013478
+ },
+ "40": {
+  "text": "टास्के ने हिसाब लगाया: आगे बढ़े, तो चोटी तीन बजे या बाद में। और वापसी, अँधेरे में।",
+  "hi": "तास्केन ही सब लखाया आगे बड़े, तो चोटी तीन बजे या बाद में और वापसी अंदेरे में",
+  "en": "TASKEN HISAB LAKAYA, AGE BADHE, TO CHOTI TINBHAJAYA BAADME, OR WAPSI ANDHERE ME.",
+  "word_acc": 0.786,
+  "cer": 0.118,
+  "mtime": 1793607904.5986392
+ },
+ "44": {
+  "text": "बयान मेल नहीं खाते।",
+  "hi": "बयान मेल नहीं खाते",
+  "en": "Bayan male nahi khaate.",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1793607904.679781
+ },
+ "48": {
+  "text": "लेकिन हैन्सन यहाँ पहले आ चुके थे। एक साल पहले, हॉल के ही एक्सपीडिशन में, इसी चोटी से तीन सौ तीस फ़ुट नीचे से लौटना पड़ा था।",
+  "hi": "लेकिन हैंसन इहा पहले आचुके ते एक साल पहले रहाल कही एकस्पिटिशन में इसी जोटी से तीनसो तीस फुत नीचे से लोटना पडा था",
+  "en": "But Hanson had already come here. One year ago, in the hall's expedition, he had to return from this small 330 feet below.",
+  "word_acc": 0.651,
+  "cer": 0.125,
+  "mtime": 1793607904.753731
+ },
+ "52": {
+  "text": "चोटी मिल गई थी। और हॉल, एक घंटे से ज़्यादा इंतज़ार कर चुके थे।",
+  "hi": "चोटी मिलगाई ती और हाल एक गन्ते से जीआदा इंतजार कर चुके ते",
+  "en": "and the hall had been waiting for more than an hour.",
+  "word_acc": 0.652,
+  "cer": 0.214,
+  "mtime": 1793607904.8346872
+ },
+ "56": {
+  "text": "इसका जवाब, सिर्फ़ पहाड़ों में नहीं है।",
+  "hi": "इसका जवाब सिर्फ पहलो में नहीं है",
+  "en": "Its answer is not only in the mountains.",
+  "word_acc": 0.818,
+  "cer": 0.062,
+  "mtime": 1793607904.8917258
+ },
+ "60": {
+  "text": "मंज़िल क़रीब। घड़ी से पीछे।",
+  "hi": "मंजिल करीब गडी से पीछे",
+  "en": "Manzil Karib, gharise pichhe.",
+  "word_acc": 0.889,
+  "cer": 0.091,
+  "mtime": 1793607905.0481246
+ },
+ "64": {
+  "text": "इससे हॉल लापरवाह नहीं ठहरते। बनते वक़्त, प्लान सही था।",
+  "hi": "इसे होल लापर्वान नहीं दहर ते बनते वक्त प्लान सही था",
+  "en": "The hall didn't care about it. At the time, the plan was right.",
+  "word_acc": 0.625,
+  "cer": 0.107,
+  "mtime": 1793607905.1845415
+ },
+ "68": {
+  "text": "चार बजे तक, बर्फ़ गिरने लगी थी।",
+  "hi": "चार बजे तक बर्फ गिरने लगी ती",
+  "en": "The snow started falling by 4 o'clock.",
+  "word_acc": 0.9,
+  "cer": 0.067,
+  "mtime": 1793607905.2430325
+ },
+ "72": {
+  "text": "नीचे साउथ समिट पर भरे सिलेंडर थे। पर क्राकाउर के मुताबिक़, हॉल के गाइड एंडी हैरिस, ख़ुद ऑक्सीजन की कमी में, बीच में बोले: वहाँ सिलेंडर ख़ाली हैं।",
+  "hi": "निचे साव्ट समिट पर भरे सिलेंडर थे पर क्राकावर के मुताविक होल के गाइट आन्टी हारिस खुड अक्सीजन की कमी में बीज में बोले वहा सिलेंडर खाली हैं",
+  "en": "There was a cylinder on the south summit below, but according to Krakow, the guide of the hall, Andy Harris, himself spoke in the middle of the lack of oxygen, the cylinder was empty there.",
+  "word_acc": 0.808,
+  "cer": 0.169,
+  "mtime": 1793607905.3058553
+ },
+ "76": {
+  "text": "बचने वालों में, उन्हें आख़िरी बार लोपसांग ने देखा। अगली सुबह हॉल ने रेडियो पर कहा, रात हैरिस साथ थे।",
+  "hi": "बच्छनेवालो में उने आखली बार लोप्संग ने देखा अगली सुब़ हूल ले रेडियो पर कहा राथ हेरिस साथ ते",
+  "en": "He saw Lopsang the next time he saw him in the middle of the night. The next morning, he said on the radio, that he was with Harris.",
+  "word_acc": 0.686,
+  "cer": 0.156,
+  "mtime": 1793607905.4331722
+ },
+ "80": {
+  "text": "ग्यारह लोग, कांगशुंग फ़ेस के किनारे, एक-दूसरे से सटे, तूफ़ान थमने की राह देखते रहे। आधी रात के आसपास आसमान खुला, तो कुछ लड़खड़ाते लौटे।",
+  "hi": "ग़ारा लोग, कंशूंग फेस के किनारे, एक दुसरे से सते तूफान ठमने की रहा देकते रहे. आदी राद के आस्पास आस्मन खुला तो कुछ लगख़्ाते लोटे.",
+  "en": "11 people were looking at each other from the other side of the Kangshung face. When the sky was open for the first half of the night, some guys came back.",
+  "word_acc": 0.674,
+  "cer": 0.159,
+  "mtime": 1793607905.4993076
+ },
+ "84": {
+  "text": "लोपसांग ने लिखा: साउथ समिट से मैं उन्हें घसीटकर नीचे लाया, जब तक वो और न चल सके। वहाँ मैं स्कॉट के साथ रुका, ठानकर, कि उन्हें बचाऊँगा, या मरूँगा।",
+  "hi": "लोप्संग ने लिखा, सूव्द समिट से मैं उने गसीट कर नीचे लाया, जब तक वो और ना चल सके. वहा में स्कोट के साथ रुका, ठानकर की उने बचाूंगा या मरुंगा.",
+  "en": "Lop Sangh wrote that he came down from South Summit until he was unable to walk anymore. He said that he would stay with Scott and try to save him or kill him.",
+  "word_acc": 0.812,
+  "cer": 0.091,
+  "mtime": 1793607905.594734
+ },
+ "88": {
+  "text": "रात दो बजकर छियालीस पर, पुमोरी पर गाय कॉटर ने एक टूटा-फूटा मैसेज सुना। शायद हॉल थे, कुछ ऐसा कहते: चलते रहो! बढ़ते रहो!",
+  "hi": "रात दो बचका छियालिस पर पूमोरी पर गाये कोटर ने एक तूटा फुटा मैसेच सूना शायद होल थे कुछ एसा कहते, चलते रहो, बरते रहो",
+  "en": "On the 26th of the night, on Pumori, Gaya Kotter heard a broken message. Maybe it was a hall, saying something like this. Keep walking, keep growing.",
+  "word_acc": 0.878,
+  "cer": 0.103,
+  "mtime": 1793607905.7048185
+ },
+ "92": {
+  "text": "और भोर होते ही, साउथ कोल पर किसी को तय करना था, अब भी किसे बचाया जा सकता है।",
+  "hi": "और भोर होते ही, साउत कोल पर किसी को तैए करना ता, अब भी किसे बचाया जासकता है.",
+  "en": "And as soon as he got bored, he had to decide on someone on South Coles, who can still be saved?",
+  "word_acc": 0.846,
+  "cer": 0.083,
+  "mtime": 1793607905.7747006
+ },
+ "96": {
+  "text": "वो मौत के बहुत पास थीं, हचिसन बोले। समझ न आया, क्या करूँ।",
+  "hi": "वो मुर्त के बहुत पास थी हचिसन बोले समज ना आया क्या करु।",
+  "en": "He was very close to death. Hachisan said, I don't understand what to do.",
+  "word_acc": 0.895,
+  "cer": 0.077,
+  "mtime": 1793607905.8674755
+ },
+ "100": {
+  "text": "हचिसन ने माना, वो सही हैं।",
+  "hi": "अची सन ने माना वो सही है",
+  "en": "Hachishan ne mana vo sahi hai.",
+  "word_acc": 0.875,
+  "cer": 0.091,
+  "mtime": 1793607905.9455848
+ },
+ "104": {
+  "text": "जॉन क्राकाउर ने बाद में इसे कहा, ट्राइएज की क्लासिक मिसाल।",
+  "hi": "जोंक रखाओर ने बाद में इसे कहा, त्राईएज की क्लासिक मिसाल.",
+  "en": "John Krakow later told him the classic example of triage.",
+  "word_acc": 0.739,
+  "cer": 0.179,
+  "mtime": 1793607906.0416775
+ },
+ "108": {
+  "text": "अगले स्टेज का मेडिकल नाम है, अपैरेंट डेथ: ज़िंदगी का कोई निशान पकड़ में नहीं आता।",
+  "hi": "अगले स्टेज का मेटिकल नाम है अपरेरेंट दित जिंदगी का कोई निशान पकर में नहीं आता",
+  "en": "The next stage is called Medical Name. Apparent death. No sign of life is found in the grave.",
+  "word_acc": 0.821,
+  "cer": 0.135,
+  "mtime": 1793607906.1128716
+ },
+ "112": {
+  "text": "ढलती दोपहर, बेक वेदर्स उठ खड़े हुए।",
+  "hi": "दल्दी तो पहर बेख वेदर्स उत्खडे हुए",
+  "en": "Dhaldi Dhopahar, Bhek Vedas, Utt Khaade Hway.",
+  "word_acc": 0.667,
+  "cer": 0.263,
+  "mtime": 1793607906.1879127
+ },
+ "116": {
+  "text": "हवा ने उन्हें हॉल से कहीं सौ से दो सौ मीटर नीचे रोक दिया।",
+  "hi": "वाने उने हाल से कही सो से, दोसो मीटर निचे रूग दिया",
+  "en": "The wind stopped them from a distance of 200 meters from the hall.",
+  "word_acc": 0.85,
+  "cer": 0.125,
+  "mtime": 1793607906.2401848
+ },
+ "120": {
+  "text": "आख़िरी शब्द: तुमसे प्यार करता हूँ। चैन से सोना, मेरी जान।",
+  "hi": "अख्री शब्द, तुम से प्यार करता हूँ, जैन से सोना मिरी जान",
+  "en": "Aakhari Shabd, tumse pear karta hoon. Chain se sona miri jaan.",
+  "word_acc": 0.8,
+  "cer": 0.08,
+  "mtime": 1793607906.4072886
+ },
+ "124": {
+  "text": "रेडियो पर कहा था, समिट हो गया। लौटा कोई नहीं।",
+  "hi": "रेडियो पर कहा था समवित हो गया लोटा कोई नहीं",
+  "en": "It was said on the radio that it was a summit. No one came back.",
+  "word_acc": 0.867,
+  "cer": 0.1,
+  "mtime": 1793607906.4747422
+ },
+ "128": {
+  "text": "सिविलियन ऑपरेटर इनकार कर चुके थे। बाद में बोले, हेलिकॉप्टर उसकी तय सीमाओं से आगे ले गए।",
+  "hi": "सीविलेन अप्रेटर इंकार कर चुके ते बाद में बोले हेलिकोप्टर उसकी तैसीमाो से आगे लेगाए",
+  "en": "Civilian operators had already refused. Later, they said that the helicopter had gone beyond its limits.",
+  "word_acc": 0.677,
+  "cer": 0.136,
+  "mtime": 1793607906.550622
+ },
+ "132": {
+  "text": "उसी अगस्त, उन्होंने उस रात का अपना ब्योरा छपवाया।",
+  "hi": "उसी आगस्त, उन्होंने उस राद का अपना भिव्रा चब लाया",
+  "en": "On that same August, he published his journal that night.",
+  "word_acc": 0.625,
+  "cer": 0.28,
+  "mtime": 1793607906.6051633
+ },
+ "136": {
+  "text": "हॉल के तीन क्लाइंट, एक बजे के नियम से लौट आए। वो कभी चोटी तक नहीं पहुँचे।",
+  "hi": "रूल के तीन क्लैंट, एक बजे के नियम से लोड आए, वो कभी चोटी तक नहीं पूँचे.",
+  "en": "The three clients of the hall came back from the rule of 1 o'clock. They never reached Choti.",
+  "word_acc": 0.846,
+  "cer": 0.118,
+  "mtime": 1793607906.6632967
+ },
+ "140": {
+  "text": "लौट जाएँ। या उस क्लाइंट का इंतज़ार करें, जिसे वो मनाकर लाए थे।",
+  "hi": "लोड जाए, या उस ख्लाएन का इंतदार करे, जिसे वो मनाकर लाए ते.",
+  "en": "go back or wait for that client whom he had refused to meet with.",
+  "word_acc": 0.739,
+  "cer": 0.214,
+  "mtime": 1793607906.7318025
+ },
+ "144": {
+  "text": "दो बजकर दस। टर्नअराउंड कब का निकल चुका। नीचे घाटियों में बादल घिर रहे हैं।",
+  "hi": "दो बचकर दस, तरनराूं कब का निकल चुका, निचे खाटियो में बादल गिर रहे है।",
+  "en": "2 o'clock, 10 o'clock, the turn around cup has come out. The clouds are swirling in the lower clouds.",
+  "word_acc": 0.72,
+  "cer": 0.194,
+  "mtime": 1793607906.7828965
+ },
+ "148": {
+  "text": "Decision Altitude पर अगली बार: लुक्ला, रनवे जहाँ दूसरा मौक़ा नहीं। सब्सक्राइब कीजिए, ताकि अगले फ़ैसले पर आप साथ हों।",
+  "hi": "दिशिजन आल्टिटूट पर अगली बार, लुक्ला रन्वे जहा दुस्रा मोका नहीं, स्बस्क्रिब कीजिए, ताकि अगले फैस्ले पर आप साथ हो.",
+  "en": "Decision Altitude Par Agli Baat Lukla Ranve Jaha Dhusra Mokha Nahi, Subscribe Ki Jiye Ta Ki Agle Faisal Par Aap Saath Ho.",
+  "word_acc": 0.452,
+  "cer": 0.213,
+  "mtime": 1793607906.8370376
+ },
+ "152": {
+  "text": "वो लोग, जिनके दम पर चढ़ाई हुई।",
+  "hi": "वो लोग, जिनके दंपर च़ाई हुई",
+  "en": "The people who were hit by the dumpers.",
+  "word_acc": 0.818,
+  "cer": 0.133,
+  "mtime": 1793607906.9234428
+ },
+ "156": {
+  "text": "कामी।",
+  "hi": "कामी.",
+  "en": "kami.",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1793607906.9949512
+ },
+ "160": {
+  "text": "छुल्दुम।",
+  "hi": "चुल्दूं",
+  "en": "Choldom.",
+  "word_acc": 0.5,
+  "cer": 0.5,
+  "mtime": 1793607907.0335653
+ },
+ "164": {
+  "text": "नवांग दोरजे।",
+  "hi": "नवांग दोरजे",
+  "en": "Navang Dorje.",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1793607907.0752866
+ },
+ "168": {
+  "text": "चौदह नाम। बैकग्राउंड के किरदार नहीं। फ़ुटनोट नहीं।",
+  "hi": "चोडा नाम, बैग्राउंट के किरदार नहीं, फुटनोट नहीं",
+  "en": "Chaudha naam, background ke kirdaar nahi, footnote nahi.",
+  "word_acc": 0.833,
+  "cer": 0.167,
+  "mtime": 1793607907.119316
+ }
+}

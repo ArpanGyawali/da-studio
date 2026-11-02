@@ -1,0 +1,74 @@
+{
+ "kokoro_hm_omega_da_t1.wav": {
+  "gen_s": 5.89,
+  "audio_s": 8.07,
+  "speed": 0.9,
+  "phonemes": "dˈoːpəhˌəɾ keː dˈoː bˈʌɟəkˌəɾ dˈʌs dˈʌs mˈʌi, ʊnnˈiːs sˈɔː cʰɪjˈaːnʋˌeː ɾˈɔb hˈɔl, dˈʊnɪjˌaː ki cˈoːʈi pˈʌɾ kʰˈʌr.eː hɛ̃"
+ },
+ "kokoro_hm_omega_da_t2.wav": {
+  "gen_s": 5.35,
+  "audio_s": 7.58,
+  "speed": 1.0,
+  "phonemes": "dˈoːpəhˌəɾ keː dˈoː bˈʌɟəkˌəɾ dˈʌs dˈʌs mˈʌi, ʊnnˈiːs sˈɔː cʰɪjˈaːnʋˌeː ɾˈɔb hˈɔl, dˈʊnɪjˌaː ki cˈoːʈi pˈʌɾ kʰˈʌr.eː hɛ̃"
+ },
+ "kokoro_hm_omega_db_t1.wav": {
+  "gen_s": 8.6,
+  "audio_s": 11.28,
+  "speed": 0.9,
+  "phonemes": "məhˈiːneː bʰˈʌɾ seː ʋoː klaːˈĩʈs seː ˈeːk hˈi bˈaːt kˈʌhətˌeː ˈaːeː hɛ̃: həmˌaːɾaː ʈˌərnəˌəɾaːˈʊɳɖ ʈˈaːɪm, ˈeːk bˈʌɟeː cˈoːʈi kˈɪtnˌi bʰˈi pˈaːs hoː, nˈiːceː lˈɔːʈnˌaː hɛː"
+ },
+ "kokoro_hm_omega_db_t2.wav": {
+  "gen_s": 7.04,
+  "audio_s": 10.3,
+  "speed": 1.0,
+  "phonemes": "məhˈiːneː bʰˈʌɾ seː ʋoː klaːˈĩʈs seː ˈeːk hˈi bˈaːt kˈʌhətˌeː ˈaːeː hɛ̃: həmˌaːɾaː ʈˌərnəˌəɾaːˈʊɳɖ ʈˈaːɪm, ˈeːk bˈʌɟeː cˈoːʈi kˈɪtnˌi bʰˈi pˈaːs hoː, nˈiːceː lˈɔːʈnˌaː hɛː"
+ },
+ "kokoro_hm_omega_dc_t1.wav": {
+  "gen_s": 14.64,
+  "audio_s": 17.15,
+  "speed": 0.9,
+  "phonemes": "tuːfˈaːn ˈaː ɾˌəhaː hɛː ˌʊskˌeː tʰˈʌmnˌeː tˌək, ˈɪs pəhˈaːr. pˈʌɾ ˈaːʈʰ lˈoːɡ mˈʌɾ cˈʊkeː hˈõɡeː jeː kəhˈaːni hɛː ˈʊs ˈeːk fˈɛːslˌeː ki, ɟˈɪs pˈʌɾ sˈʌb kˈʊcʰ ʈˈɪkaː tʰaː: ˈeːk sˌaːʋdʰˈaːn ĩsˈaːn nˈeː ʋoː fˈɛːslˌaː kːjˈõ lˈɪjaː, ɔːɾ ˌʊnkˌi ɟˈʌɡəh ˌaːp hˈoːteː, tˈoː kːjaː kˈʌɾtˌeː"
+ },
+ "kokoro_hm_omega_dc_t2.wav": {
+  "gen_s": 13.56,
+  "audio_s": 16.12,
+  "speed": 1.0,
+  "phonemes": "tuːfˈaːn ˈaː ɾˌəhaː hɛː ˌʊskˌeː tʰˈʌmnˌeː tˌək, ˈɪs pəhˈaːr. pˈʌɾ ˈaːʈʰ lˈoːɡ mˈʌɾ cˈʊkeː hˈõɡeː jeː kəhˈaːni hɛː ˈʊs ˈeːk fˈɛːslˌeː ki, ɟˈɪs pˈʌɾ sˈʌb kˈʊcʰ ʈˈɪkaː tʰaː: ˈeːk sˌaːʋdʰˈaːn ĩsˈaːn nˈeː ʋoː fˈɛːslˌaː kːjˈõ lˈɪjaː, ɔːɾ ˌʊnkˌi ɟˈʌɡəh ˌaːp hˈoːteː, tˈoː kːjaː kˈʌɾtˌeː"
+ },
+ "kokoro_hm_psi_da_t1.wav": {
+  "gen_s": 5.45,
+  "audio_s": 8.05,
+  "speed": 0.9,
+  "phonemes": "dˈoːpəhˌəɾ keː dˈoː bˈʌɟəkˌəɾ dˈʌs dˈʌs mˈʌi, ʊnnˈiːs sˈɔː cʰɪjˈaːnʋˌeː ɾˈɔb hˈɔl, dˈʊnɪjˌaː ki cˈoːʈi pˈʌɾ kʰˈʌr.eː hɛ̃"
+ },
+ "kokoro_hm_psi_da_t2.wav": {
+  "gen_s": 5.07,
+  "audio_s": 7.45,
+  "speed": 1.0,
+  "phonemes": "dˈoːpəhˌəɾ keː dˈoː bˈʌɟəkˌəɾ dˈʌs dˈʌs mˈʌi, ʊnnˈiːs sˈɔː cʰɪjˈaːnʋˌeː ɾˈɔb hˈɔl, dˈʊnɪjˌaː ki cˈoːʈi pˈʌɾ kʰˈʌr.eː hɛ̃"
+ },
+ "kokoro_hm_psi_db_t1.wav": {
+  "gen_s": 7.55,
+  "audio_s": 11.18,
+  "speed": 0.9,
+  "phonemes": "məhˈiːneː bʰˈʌɾ seː ʋoː klaːˈĩʈs seː ˈeːk hˈi bˈaːt kˈʌhətˌeː ˈaːeː hɛ̃: həmˌaːɾaː ʈˌərnəˌəɾaːˈʊɳɖ ʈˈaːɪm, ˈeːk bˈʌɟeː cˈoːʈi kˈɪtnˌi bʰˈi pˈaːs hoː, nˈiːceː lˈɔːʈnˌaː hɛː"
+ },
+ "kokoro_hm_psi_db_t2.wav": {
+  "gen_s": 7.06,
+  "audio_s": 10.43,
+  "speed": 1.0,
+  "phonemes": "məhˈiːneː bʰˈʌɾ seː ʋoː klaːˈĩʈs seː ˈeːk hˈi bˈaːt kˈʌhətˌeː ˈaːeː hɛ̃: həmˌaːɾaː ʈˌərnəˌəɾaːˈʊɳɖ ʈˈaːɪm, ˈeːk bˈʌɟeː cˈoːʈi kˈɪtnˌi bʰˈi pˈaːs hoː, nˈiːceː lˈɔːʈnˌaː hɛː"
+ },
+ "kokoro_hm_psi_dc_t1.wav": {
+  "gen_s": 14.63,
+  "audio_s": 17.3,
+  "speed": 0.9,
+  "phonemes": "tuːfˈaːn ˈaː ɾˌəhaː hɛː ˌʊskˌeː tʰˈʌmnˌeː tˌək, ˈɪs pəhˈaːr. pˈʌɾ ˈaːʈʰ lˈoːɡ mˈʌɾ cˈʊkeː hˈõɡeː jeː kəhˈaːni hɛː ˈʊs ˈeːk fˈɛːslˌeː ki, ɟˈɪs pˈʌɾ sˈʌb kˈʊcʰ ʈˈɪkaː tʰaː: ˈeːk sˌaːʋdʰˈaːn ĩsˈaːn nˈeː ʋoː fˈɛːslˌaː kːjˈõ lˈɪjaː, ɔːɾ ˌʊnkˌi ɟˈʌɡəh ˌaːp hˈoːteː, tˈoː kːjaː kˈʌɾtˌeː"
+ },
+ "kokoro_hm_psi_dc_t2.wav": {
+  "gen_s": 13.34,
+  "audio_s": 16.12,
+  "speed": 1.0,
+  "phonemes": "tuːfˈaːn ˈaː ɾˌəhaː hɛː ˌʊskˌeː tʰˈʌmnˌeː tˌək, ˈɪs pəhˈaːr. pˈʌɾ ˈaːʈʰ lˈoːɡ mˈʌɾ cˈʊkeː hˈõɡeː jeː kəhˈaːni hɛː ˈʊs ˈeːk fˈɛːslˌeː ki, ɟˈɪs pˈʌɾ sˈʌb kˈʊcʰ ʈˈɪkaː tʰaː: ˈeːk sˌaːʋdʰˈaːn ĩsˈaːn nˈeː ʋoː fˈɛːslˌaː kːjˈõ lˈɪjaː, ɔːɾ ˌʊnkˌi ɟˈʌɡəh ˌaːp hˈoːteː, tˈoː kːjaː kˈʌɾtˌeː"
+ }
+}

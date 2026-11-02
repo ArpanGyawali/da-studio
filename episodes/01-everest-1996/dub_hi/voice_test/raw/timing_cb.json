@@ -1,0 +1,218 @@
+{
+ "cb_onyx_a_t1.wav": {
+  "gen_s": 6.25,
+  "audio_s": 8.68,
+  "seed": 7,
+  "ref": "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav",
+  "exaggeration": 0.66,
+  "cfg_weight": 0.25,
+  "temperature": 0.75
+ },
+ "cb_onyx_a_t2.wav": {
+  "gen_s": 5.16,
+  "audio_s": 9.72,
+  "seed": 1007,
+  "ref": "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav",
+  "exaggeration": 0.66,
+  "cfg_weight": 0.25,
+  "temperature": 0.75
+ },
+ "cb_onyx_b_t1.wav": {
+  "gen_s": 5.12,
+  "audio_s": 9.64,
+  "seed": 7,
+  "ref": "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav",
+  "exaggeration": 0.66,
+  "cfg_weight": 0.25,
+  "temperature": 0.75
+ },
+ "cb_onyx_b_t2.wav": {
+  "gen_s": 4.87,
+  "audio_s": 9.04,
+  "seed": 1007,
+  "ref": "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav",
+  "exaggeration": 0.66,
+  "cfg_weight": 0.25,
+  "temperature": 0.75
+ },
+ "cb_onyx_c_t1.wav": {
+  "gen_s": 6.13,
+  "audio_s": 11.64,
+  "seed": 7,
+  "ref": "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav",
+  "exaggeration": 0.66,
+  "cfg_weight": 0.25,
+  "temperature": 0.75
+ },
+ "cb_onyx_c_t2.wav": {
+  "gen_s": 5.34,
+  "audio_s": 10.0,
+  "seed": 1007,
+  "ref": "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav",
+  "exaggeration": 0.66,
+  "cfg_weight": 0.25,
+  "temperature": 0.75
+ },
+ "cb_default_a_t1.wav": {
+  "gen_s": 3.91,
+  "audio_s": 7.36,
+  "seed": 7,
+  "ref": null,
+  "exaggeration": 0.66,
+  "cfg_weight": 0.25,
+  "temperature": 0.75
+ },
+ "cb_default_a_t2.wav": {
+  "gen_s": 4.45,
+  "audio_s": 8.44,
+  "seed": 1007,
+  "ref": null,
+  "exaggeration": 0.66,
+  "cfg_weight": 0.25,
+  "temperature": 0.75
+ },
+ "cb_default_b_t1.wav": {
+  "gen_s": 4.08,
+  "audio_s": 7.64,
+  "seed": 7,
+  "ref": null,
+  "exaggeration": 0.66,
+  "cfg_weight": 0.25,
+  "temperature": 0.75
+ },
+ "cb_default_b_t2.wav": {
+  "gen_s": 3.99,
+  "audio_s": 7.4,
+  "seed": 1007,
+  "ref": null,
+  "exaggeration": 0.66,
+  "cfg_weight": 0.25,
+  "temperature": 0.75
+ },
+ "cb_default_c_t1.wav": {
+  "gen_s": 3.94,
+  "audio_s": 7.4,
+  "seed": 7,
+  "ref": null,
+  "exaggeration": 0.66,
+  "cfg_weight": 0.25,
+  "temperature": 0.75
+ },
+ "cb_default_c_t2.wav": {
+  "gen_s": 4.22,
+  "audio_s": 7.88,
+  "seed": 1007,
+  "ref": null,
+  "exaggeration": 0.66,
+  "cfg_weight": 0.25,
+  "temperature": 0.75
+ },
+ "cb_onyx_cfg0_a_t1.wav": {
+  "gen_s": 5.46,
+  "audio_s": 10.08,
+  "seed": 7,
+  "ref": "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav",
+  "exaggeration": 0.5,
+  "cfg_weight": 0.0,
+  "temperature": 0.75
+ },
+ "cb_onyx_cfg0_a_t2.wav": {
+  "gen_s": 5.25,
+  "audio_s": 9.52,
+  "seed": 1007,
+  "ref": "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav",
+  "exaggeration": 0.5,
+  "cfg_weight": 0.0,
+  "temperature": 0.75
+ },
+ "cb_onyx_cfg0_b_t1.wav": {
+  "gen_s": 5.49,
+  "audio_s": 10.08,
+  "seed": 7,
+  "ref": "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav",
+  "exaggeration": 0.5,
+  "cfg_weight": 0.0,
+  "temperature": 0.75
+ },
+ "cb_onyx_cfg0_b_t2.wav": {
+  "gen_s": 6.77,
+  "audio_s": 12.52,
+  "seed": 1007,
+  "ref": "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav",
+  "exaggeration": 0.5,
+  "cfg_weight": 0.0,
+  "temperature": 0.75
+ },
+ "cb_onyx_cfg0_c_t1.wav": {
+  "gen_s": 6.71,
+  "audio_s": 12.32,
+  "seed": 7,
+  "ref": "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav",
+  "exaggeration": 0.5,
+  "cfg_weight": 0.0,
+  "temperature": 0.75
+ },
+ "cb_onyx_cfg0_c_t2.wav": {
+  "gen_s": 6.32,
+  "audio_s": 11.6,
+  "seed": 1007,
+  "ref": "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav",
+  "exaggeration": 0.5,
+  "cfg_weight": 0.0,
+  "temperature": 0.75
+ },
+ "cb_onyx_x05c05_a_t1.wav": {
+  "gen_s": 5.01,
+  "audio_s": 8.96,
+  "seed": 7,
+  "ref": "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav",
+  "exaggeration": 0.5,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "cb_onyx_x05c05_a_t2.wav": {
+  "gen_s": 5.35,
+  "audio_s": 9.6,
+  "seed": 1007,
+  "ref": "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav",
+  "exaggeration": 0.5,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "cb_onyx_x05c05_b_t1.wav": {
+  "gen_s": 5.2,
+  "audio_s": 9.16,
+  "seed": 7,
+  "ref": "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav",
+  "exaggeration": 0.5,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "cb_onyx_x05c05_b_t2.wav": {
+  "gen_s": 5.56,
+  "audio_s": 10.0,
+  "seed": 1007,
+  "ref": "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav",
+  "exaggeration": 0.5,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "cb_onyx_x05c05_c_t1.wav": {
+  "gen_s": 5.6,
+  "audio_s": 10.08,
+  "seed": 7,
+  "ref": "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav",
+  "exaggeration": 0.5,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ },
+ "cb_onyx_x05c05_c_t2.wav": {
+  "gen_s": 5.07,
+  "audio_s": 8.92,
+  "seed": 1007,
+  "ref": "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav",
+  "exaggeration": 0.5,
+  "cfg_weight": 0.5,
+  "temperature": 0.75
+ }
+}

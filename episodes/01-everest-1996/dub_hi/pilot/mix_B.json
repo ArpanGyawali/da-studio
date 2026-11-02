@@ -1,0 +1,15 @@
+{
+ "span_s": 145.8,
+ "english_dialog_stem_lufs": -14.01,
+ "hindi_dialog_lufs": -14.01,
+ "english_v7_mix_lufs_span": -14.28,
+ "pilot_mix_lufs": -14.25,
+ "pilot_true_peak_dbtp": -1.32,
+ "limiter_max_gr_db": -3.5,
+ "dialog_chain": {
+  "dialog_limiter_max_gr_db": -3.5,
+  "speech_ref_dbfs": -25.8,
+  "leveller_max_gr_db": -2.1,
+  "compressor_max_gr_db": -4.1
+ }
+}

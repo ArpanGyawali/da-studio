@@ -1,0 +1,19 @@
+{
+ "calib/pron/turn_espeak.wav": "Our turnaround time is 1 o'clock.",
+ "calib/pron/turn_hyphen.wav": "Our turnaround time is 1 o'clock.",
+ "calib/pron/turn_ipaA.wav": "Our turnaround time is 1 o'clock.",
+ "calib/pron/turn_ipaB.wav": "Our turnaround time is 1 o'clock.",
+ "calib/pron/turn_space.wav": "Our turn around time 1 o'clock.",
+ "calib/pron/clients_fix.wav": "They have come to say one thing to the client.",
+ "calib/pron/clients_orig.wav": "They have come to say one thing to the client.",
+ "calib/pron/adv_fix.wav": "His company, Adventure Consultants, used to take $65,000 from his clients.",
+ "calib/pron/adv_orig.wav": "Their company, AirVenture Consultants, used to take $65,000 from their clients.",
+ "calib/pron/hansen_fix.wav": "Doug Henson, Seattle's 46-year-old Dark Karmachari",
+ "calib/pron/hansen_orig.wav": "Doug Henson, Seattle's 46-year-old Dark Karmachari.",
+ "calib/pron/nz_fix.wav": "35-year-old New Zealander",
+ "calib/pron/nz_orig.wav": "35-year-old New Zealander",
+ "calib/pron/exp_fix.wav": "Hall K-1900, Panchanweke Expedition Me",
+ "calib/pron/exp_orig.wav": "Hall K-1900, Panchanwe K-Experition",
+ "calib/pron/krak_ipa.wav": "Patrakar John Krakauer, Hall's one client.",
+ "calib/pron/krak_orig.wav": "Patrakar John Krakauer, Hall's one client."
+}
