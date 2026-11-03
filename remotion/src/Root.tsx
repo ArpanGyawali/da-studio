@@ -91,6 +91,12 @@ import {
   ShortCover,
   shortCoverSchema,
 } from "./Thumbs/Thumbs";
+import {
+  LongThumbV3,
+  longThumbV3Schema,
+  ShortCoverV3,
+  shortCoverV3Schema,
+} from "./Thumbs/ThumbsV3";
 
 // Length grows with the number of arrivals.
 const timelineMetadata: CalculateMetadataFunction<TurnaroundTimelineProps> = ({
@@ -2357,6 +2363,30 @@ export const RemotionRoot: React.FC = () => {
             id={`ShortCover-${i + 1}-${v}`}
             component={ShortCover}
             schema={shortCoverSchema}
+            width={1080}
+            height={1920}
+            defaultProps={{ id: v }}
+          />
+        ))}
+      </Folder>
+      <Folder name="Thumbnails-v3">
+        {(["seventy", "wait", "toolate"] as const).map((v, i) => (
+          <Still
+            key={v}
+            id={`Thumb3-${"ABC"[i]}-${v}`}
+            component={LongThumbV3}
+            schema={longThumbV3Schema}
+            width={1280}
+            height={720}
+            defaultProps={{ variant: v }}
+          />
+        ))}
+        {(["rule_wedge", "rule_fusion", "tanks", "leftfordead", "lopsang"] as const).map((v) => (
+          <Still
+            key={v}
+            id={`ShortCover3-${v.replace("_", "-")}`}
+            component={ShortCoverV3}
+            schema={shortCoverV3Schema}
             width={1080}
             height={1920}
             defaultProps={{ id: v }}

@@ -19,9 +19,9 @@ Decided 3 Nov 2026 by the creator (replaces the earlier 14 Nov plan in `posting_
 | 1 | Long video | `renders/01-everest-1996/Ep01-Episode_master.mp4` | **Use it only once Claude confirms the clean re-render is in place** (17:46, 1080p30). Never upload a file named "…OLD-do-not-upload". |
 | 2 | Hindi dub audio | `episodes/01-everest-1996/dub_hi/ep01_mix_hi.m4a` | same length as the master |
 | 3 | Subtitles | `episodes/01-everest-1996/edit/captions_en.srt`, `captions_hi.srt`, `captions_ne.srt` | Claude confirms they match the final master |
-| 4 | Thumbnails | `renders/01-everest-1996/thumbs_v2/Thumb2-04-climberTime.png` (A, re-rendered with a bigger struck "1 PM"), `Thumb2-05-climberWait.png` (B), `Thumb2-03-night.png` (C) | 1280×720, < 2 MB; look at A to confirm it is the new version |
+| 4 | Thumbnails | `renders/01-everest-1996/thumbs_v3/Thumb3-A-seventy.png` (A), `Thumb3-B-wait.png` (B), `Thumb3-C-toolate.png` (C) (see `publish/thumbnails_v3.md`) | 1280×720, < 2 MB |
 | 5 | Shorts | `/data/gpfs/projects/punim0406/da_shorts/final/Ep01-Short-1-Rule.mp4`, `-2-Bottles`, `-3-LeftForDead`, `-4-Lopsang` | 1080×1920, English only |
-| 6 | Shorts covers | `renders/01-everest-1996/thumbs_v2/ShortCover-1-rule.png` … `ShortCover-4-lopsang.png` | |
+| 6 | Shorts covers | `renders/01-everest-1996/thumbs_v3/ShortCover3-rule-fusion.png` (①; upload the full vertical image), `ShortCover3-tanks.png` (②), `ShortCover3-leftfordead.png` (③), `ShortCover3-lopsang.png` (④) | 1080×1920, < 2 MB |
 | 7 | Text | `episodes/01-everest-1996/publish/description.txt`, `tags.txt`, `pinned_comment.txt`, `hindi_title_description.txt`; Shorts texts in `shorts/shorts_scripts.md` | Hindi title/description checked by a Hindi speaker |
 
 Copy everything to your laptop (Studio uploads from your computer). Copy the text files too, so you can paste them.
@@ -53,8 +53,8 @@ Copy everything to your laptop (Studio uploads from your computer). Copy the tex
 2. **Title:** `He Made the Rule. Then He Broke It. | Everest 1996` (50 characters). **Keep this title fixed.** Do not run a title test.
    (Alternatives kept for later, not now: "Everest 1996: The Rule That Should Have Saved Them", "1 PM: The Deadline That Decided Everest 1996".)
 3. **Description:** paste all of `description.txt` (3,972 characters; it starts with the Hindi line and contains the chapters).
-4. **Thumbnail:** click **Upload file** → `Thumb2-04-climberTime.png` (A).
-   Then, if you see **"Test & compare"** / **"A/B testing"** next to the thumbnail: open it → choose **Thumbnail only** → add A, B (`Thumb2-05-climberWait.png`), C (`Thumb2-03-night.png`) in that order → **Done**.
+4. **Thumbnail:** click **Upload file** → `Thumb3-A-seventy.png` (A).
+   Then, if you see **"Test & compare"** / **"A/B testing"** next to the thumbnail: open it → choose **Thumbnail only** → add A, B (`Thumb3-B-wait.png`), C (`Thumb3-C-toolate.png`) in that order → **Done**.
    *What it does:* YouTube shows the three thumbnails evenly to viewers for up to 14 days and keeps the one that earns the most **watch time** (not just clicks). If no clear winner, it keeps the first one (A). It needs Advanced features and doesn't work on Premieres. If the button only appears after publishing, set it up right after the video goes public.
 5. **Playlists:** **Select → Create playlist** → "Decision Altitude" (Public) → tick it.
 6. **Audience:** "No, it's not made for kids". Age restriction: no.
@@ -101,7 +101,7 @@ In Studio, left menu **Languages** (older layout: **Subtitles**) → click the v
 5. Share the link with your network, then stay ~2 h (to ~23:45 NPT): reply to every comment, like good ones. Don't change anything else.
 
 ### 2.4 Community post plan (Studio → Create → **Create post**, if your channel has it; new channels may not yet)
-- **Day 2, Fri 6 Nov, 21:45 NPT / 11:00 ET:** poll, image = Thumb2-05 or a frame at 5:04.
+- **Day 2, Fri 6 Nov, 21:45 NPT / 11:00 ET:** poll, image = Thumb3-B-wait or a frame at 5:04.
   Text: "2:10 PM on 10 May 1996. Your client is just below the summit, an hour past your own turnaround time. What do you do?" Options: "Turn around" / "Wait for him". Link the video.
 - **Day 6–7:** one image post: Lopsang Jangbu Sherpa's name and one sourced line, "Remember his name." + link.
 - Before Ep 02: a teaser post ("Next: Lukla, the runway with no second try.") — no date unless it's certain.
@@ -130,7 +130,7 @@ add the Related video on Thu night after the long video is live**).
    #Everest #Everest1996 #Mountaineering
    ```
    (For ③ add "In memory of Yasuko Namba." For ④ use #Sherpa instead of #Mountaineering.)
-3. **Thumbnail:** Studio desktop does not set Shorts covers for most channels. **If you see** an upload option for the Short's thumbnail, use `ShortCover-N-*.png`; otherwise set the cover in the mobile app (3.2 step 3).
+3. **Thumbnail:** Studio desktop does not set Shorts covers for most channels. **If you see** an upload option for the Short's thumbnail, use the Short's `thumbs_v3/ShortCover3-*.png` (table, item 6); otherwise set the cover in the mobile app (3.2 step 3).
 4. **Playlist:** "Decision Altitude". **Audience:** not made for kids.
 5. **Show more:** **Altered content: Yes** · Language English · Category Education · Comments on (hold inappropriate) · tags: everest 1996, into thin air, rob hall, sherpa, decision altitude.
 6. **Related video** (right side of the Details page, or under Show more): choose the long episode.
@@ -139,7 +139,7 @@ add the Related video on Thu night after the long video is live**).
 ### 3.2 Mobile (YouTube app) — after it goes live, or if you prefer uploading from the phone
 1. Uploading on mobile: **+ → Video** → pick the file → **Next** → title, description; **Add details**: Visibility (Schedule), **Related video** → the long episode, Audience → not for kids, **Altered content → Yes**.
 2. Already uploaded from desktop: YouTube app → **You → Your videos** → the Short → **✏ Edit**.
-3. **Cover:** on the edit/upload screen tap the thumbnail (✏ on the image) → slide to **~1.0 s** (the hook title fully in) → Done. If you see "Add from gallery"/custom image, use `ShortCover-N`.
+3. **Cover:** on the edit/upload screen tap the thumbnail (✏ on the image) → slide to **~1.0 s** (the hook title fully in) → Done. If you see "Add from gallery"/custom image, use the Short's `ShortCover3-*` file.
 
 ### 3.3 At each Short's go-live time (20:45 NPT), or the next morning during Tihar
 1. Post the pinned comment from `shorts_scripts.md` (the "Pinned comment" block of that Short). Replace `[link]` with the long video's URL (it won't be clickable in Shorts, but the text tells viewers it exists). **⋮ → Pin**.
@@ -168,7 +168,7 @@ views and comments together; a duplicate splits them.
 ### 4.1 Facebook Page (desktop: business.facebook.com → Meta Business Suite)
 Reels (each Short):
 1. Business Suite → **Create reel** → upload `Ep01-Short-N-*.mp4`.
-2. Paste the caption (as above). Cover: choose the ~1 s frame or upload `ShortCover-N`.
+2. Paste the caption (as above). Cover: choose the ~1 s frame or upload the Short's `ShortCover3-*` file.
 3. **If you see** an **AI label** toggle ("Add AI label" / "AI info"), turn it **on**.
 4. **If you see** "Meta AI translations" / "Translate your voice", **turn it off** (unreviewed automatic dubbing).
 5. **Share now** (or **Schedule** for the 20:45 NPT slot). After it is up, post the YouTube link as the first comment.
@@ -183,7 +183,7 @@ Long video (Thu 12 Nov, 21:45 NPT / 11:00 ET):
 
 ### 4.2 Instagram Reels (phone app, or Business Suite on desktop)
 1. **+ → Reel** → pick the Short → Next → (skip IG music; the Short has its own sound) → Next.
-2. Caption (link-in-bio version). **Edit cover** → pick ~1 s frame or "Add from camera roll" → ShortCover-N.
+2. Caption (link-in-bio version). **Edit cover** → pick ~1 s frame or "Add from camera roll" → the Short's ShortCover3-* file.
 3. **Advanced settings → "Add AI label"** **on**. If you see "Translate with Meta AI", **off**.
 4. **Share** (or schedule via Business Suite). Pin your own comment with the question.
 
