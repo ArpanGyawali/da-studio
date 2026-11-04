@@ -1,6 +1,6 @@
 ---
 name: script-writer
-description: Draft a 15–22 minute episode script in the channel's 7-beat structure from the dossier and lens breaks, with title and thumbnail options, mid-roll markers and a matching shot list. Use after story-dossier and lens-finder.
+description: Draft a gripping episode script (length set by the story, ~15–17 min guide) in the channel's 7-beat structure from the dossier and lens breaks, with title and thumbnail options, mid-roll markers and a matching shot list. Use after story-dossier and lens-finder.
 ---
 
 # Script writer
