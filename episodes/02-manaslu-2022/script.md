@@ -1,7 +1,7 @@
 # Script: Manaslu 2022: she said no, then went back
 
 Target length: ≈16 min (~2,200 spoken words at 145 wpm, plus WEF clips, holds and the memorial). Creator guide: never pad.
-Status: draft v5.1 (fact-check ❌1–3 fixed, WEF cut points set)
+Status: draft v5.2 (fact-check ❌1–3 fixed, WEF cut points set, optional items 2–4, 6–13 applied)
 — prior: draft v5 (creator rewrite of cold open, promise, DP1, DP2, close and subscribe lines merged 5 Nov 2026; mid-roll 2 dropped; next-episode line = flood) — was draft v4 (script-writer, 5 Nov 2026). Creator decisions on v3 applied: Lens 2 moved after "The same hour" (DP2 now runs straight into the fall); trim list applied; true-summit stretch tightened; background sentences merged (~12–14 words), short sentences kept for 26 Sep and the climax; new promise line; ends on her own voice. Not creator-rewritten, not fact-checked.
 Hook type used: **reversal in her own voice** (her WEF line, then "she had already said no"). Episode 01 used a decision cold open; log this one so episode 03 avoids it.
 Protagonist: Hilaree Nelson. Second perspective: the Nepali workers on the same mountain that morning: rope-fixing leader Pur Bahadur "Yukta" Gurung and the four fixers who re-rigged the ropes (a scene); Anup Rai and his widow Lalita Rai (a scene); her own Sherpa team (Palden Namgye, Yulha Nurbu, Pemba Sharwa).
@@ -65,14 +65,14 @@ No faces of real people (no WEF frame of Nelson: it reads as using her face to s
 
 ### Option C: aftermath first (the mix-up)
 > On the twenty-sixth of September, 2022, two people died on Manaslu. (S1)
-> Most people think one avalanche killed them both. (lead: research/youtube_landscape.md §3, comment theme 4)
+> Many people online think one avalanche killed them both. (lead: research/youtube_landscape.md §3, comment theme 4)
 > It did not.
 > They were more than a thousand metres apart. (S1)
 > One was a famous American skier. The other was a Nepali worker who earned about three hundred and forty-five dollars a month. (S1, S38)
 
 ### Promise line (before the title)
 <!-- CREATOR APPROVES WORDING (creator v5) -->
-> And why, within that same hour, did a second slope break a thousand metres below her, taking a life the global headlines barely mentioned? (S1, S23, S12)
+> And why, at about the same time, did a second slope break a thousand metres below her, taking a life the global headlines barely mentioned? (S1, S23, S12)
 > [LOW] Before this morning is over, you will stand where she stood at Camp 3, and decide if you would have gone back up.
 [STING] [Title card: DECISION ALTITUDE — MANASLU 2022]
 
@@ -160,7 +160,7 @@ No faces of real people (no WEF frame of Nelson: it reads as using her face to s
 > He looked at what was around the victims just before the snow moved, and two things kept coming up. (L1)
 > A slope they knew. And other people nearby. (L1)
 > The best-trained victims, on a slope they knew and with other people near, walked past more warning signs. (L1)
-> On average, they ignored three to four more clear signs than when those things were missing. (L1)
+> On average, they walked into three to four more clear danger signs than when those things were missing. (L1)
 > Most days, this shortcut works, and busy slopes can be a little safer. (L1)
 > But it tells you about people. It does not tell you about the snow.
 > And on Manaslu, the signs of people were everywhere: a rope to the top, a team that had stood there, a crowd moving up. (S3, S10, S31)
@@ -184,12 +184,12 @@ No faces of real people (no WEF frame of Nelson: it reads as using her face to s
 > On a summit day, the people who know these ropes best are rebuilding them. (S3)
 [BEAT 2 s]
 
-> Lower down, at Camp 3, one guide looks at the snow and keeps his whole team in their tents. (S31) [On screen: "Dave Watson, Furtenbach Adventures"]
+> Lower down, at Camp 3, one guide looks at the snow and keeps his team at Camp 3. (S31) [On screen: "Dave Watson, Furtenbach Adventures"]
 
 [MUSIC IN: pulse]
 > But higher up, Nelson and Morrison keep climbing, with their Sherpa team. (S2, S66)
 > At 10:42, by Morrison's account, they reach the true summit of Manaslu. (S2)
-> Their operator later gave the time as 11:30. (S24)
+> Their operator gave the time as 11:30. (S24)
 [On-screen tag: "10:42 (Morrison) · 11:30 (operator)"]
 > Morrison called it "tough conditions." Cold. Wind. (S2)
 > One experienced guide described this top as "a knife-edge corniced ridge with 8,000 feet of air below." (S32)
@@ -208,8 +208,8 @@ No faces of real people (no WEF frame of Nelson: it reads as using her face to s
 > They can clip into the brand-new ropes with their Sherpa team, walk down the ridge, and put their skis on lower down. (S3, S2)
 > Or they can click into their skis right here, on the true summit.
 > Skiing from the very top is the whole point of this expedition. (S31, S14)
-> And they have done it before. Four years earlier, on Lhotse, she said: "We put our skis on right on the summit. I was really nervous." (S70)
-> That same year, she spoke about what fixed ropes take away from a climber. (WEF)
+> And they have done it before. Four years earlier, after skiing Lhotse, she said: "We put our skis on right on the summit. I was really nervous." (S70)
+> That same year, she spoke about what the fixed ropes on Everest take away from a climber. (WEF)
 [WEF CLIP 09:22.85–09:29.9] **Hilaree Nelson:** "…there are ropes the entire way. And those ropes eliminate that need and that reliance on a partner. You can do it all by yourself." (WEF) [VERIFY by ear]
 [On-screen punchline: "You can do it all by yourself."]
 > Today, those ropes are right at her boots. Freshly laid. Anchored in the snow. (S3)
@@ -269,7 +269,7 @@ No faces of real people (no WEF frame of Nelson: it reads as using her face to s
 > That is a newspaper's report, not an official finding. (S25)
 > For this work, he earned about three hundred and forty-five dollars a month. (S38)
 
-> So two people died on Manaslu that day, in two separate slides, probably within about an hour. (S1, S2, S23)
+> So two people died on Manaslu that day, in two separate accidents, probably within about an hour. (S1, S2, S23)
 > And one of them was nearly forgotten. The mountaineering writer Alan Arnette wrote: "Lost in the press is the death of 34-year-old Anup Rai." (S12)
 [On-screen punchline: "Lost in the press"]
 
@@ -286,7 +286,7 @@ No faces of real people (no WEF frame of Nelson: it reads as using her face to s
 > But does skill keep you safe? Researchers in the United States studied the Himalayan Database, almost twenty-four thousand climbers over forty years. (L2)
 > Experience helped climbers reach the top. (L2)
 > But a veteran of many climbs was no more and no less likely to die than someone on a first expedition. (L2)
-> The researchers' best guess is that, as climbers learn, they choose harder goals. (L2)
+> The researchers suggest one reason: as climbers learn, they may choose harder goals. (L2)
 > In 2019, Nelson said something close to this: learning to control fear "allowed me to push myself deeper into adventures and deeper into harder objectives." (S69)
 > And one group is missing from that study: it left out the hired high-altitude workers, many of them Sherpas. (L2)
 > Their risk is not in those numbers.
@@ -295,7 +295,7 @@ No faces of real people (no WEF frame of Nelson: it reads as using her face to s
 ### The search
 > High on the mountain, Jim Morrison could not go down the face where she had fallen. (S2)
 > He wrote: "I did everything I could to locate her, but was unable to go down the face as I hoped to find her alive." (S2)
-> He skied down to base camp, while their Sherpa team radioed the news from Camp 4, stuck above the broken slope. (S24, S34)
+> He skied down to base camp, while their Sherpa team radioed the news, then waited at Camp 4, stuck above the broken slope. (S24, S34)
 > And the first reports did not agree. A crevasse, said one. (S14, S18) A ski that "skidded off," said her operator. (S24) A small avalanche, said Morrison. (S2)
 > On the twenty-eighth, a pilot flew Morrison and a Sherpa search team high onto the mountain. (S2, S36) [On screen: "Capt. Surendra Paudel, Simrik Air · search leader Mingma Tenzi Sherpa"]
 > They found her. (S2, S36)
@@ -310,7 +310,7 @@ No faces of real people (no WEF frame of Nelson: it reads as using her face to s
 > Months later, Anup Rai's widow, Lalita Rai, told the Thomson Reuters Foundation: "I don't have any income. My life is broken." (S38) [VERIFY exact wording and the "…" between the two sentences against S38]
 [PAUSE]
 > Later, a Nepali guide named Pur Bahadur "Yukta" Gurung, from Laprak, joined Jim Morrison's Everest project, the North Face line Morrison finally skied in 2025. (S47, S71, S42) [State as its own fact. Do not call him "the leader of the rope fixers" here: no single source links the two (dossier); S3 and S47 match on name, nickname, village and company.]
-> In 2024, an avalanche broke his leg. He said: "I thought I was dead. I survived luckily." (S47)
+> In 2024, an avalanche broke his leg. He said: "I thought I was dead. I survived luckily." (S42, S47)
 > In July 2026, he died in an avalanche on Broad Peak in Pakistan, with Nirmal Purja and eight others. He was thirty-seven. (S47, S48, S49)
 
 > And Manaslu? In September 2026, it was crowded again, and two climbers, Dhruba Jyoti Guha and Fursemba Sherpa, died in an avalanche at Camp 3. (S50, S51)
