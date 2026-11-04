@@ -39,7 +39,7 @@ Slugs / ids: `short1_rule` `Ep01-Short-1-Rule`, `short2_bottles` `Ep01-Short-2-B
   fades, `offset`, `loop`), plus `"@ticks"` (the ① clock, see §3). `silence`: `[[from, to]]` digital-zero windows.
 - Anchors (never typed seconds): `"b"` start of segment b, `"b.e"` end, `"b.w:wait"` first word starting "wait",
   `"end"`, with `+0.4`/`-0.2` offsets; bare numbers are seconds. Unknown ids fail loudly.
-- Also: `title` (contains "Everest 1996"), `pinned` (starts "▼ Full documentary ↗ [link]", ends with the Lukla subscribe
+- Also: `title` (contains "Everest 1996"), `pinned` (starts "▼ Full documentary ↗ [link]", ends with the next-episode (Manaslu 2022) subscribe
   line, no schedule promise), `fb`, `flags` (fact notes), `post_day`, `pill`, `pillIn`, `tail` (end-card length).
 
 ## 2. Visual system (v4, creator-approved after a phone review)

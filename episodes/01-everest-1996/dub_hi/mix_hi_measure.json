@@ -17,5 +17,7 @@
  "ffmpeg_ebur128_I": "-14.1",
  "ffmpeg_true_peak": "-1.3",
  "m4a_seconds": 1065.95,
- "v9_mix_seconds": 1065.9582291666666
+ "v9_mix_seconds": 1065.9582291666666,
+ "mix_version": "v10",
+ "pinned": true
 }

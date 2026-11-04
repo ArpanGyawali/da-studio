@@ -330,6 +330,45 @@ $PY v2_build.py v6 && $PY finish.py join full_v6 FULL_everest_1996_story_v6.wav 
 cd ../edit && sbatch word_timings.slurm v6 --fill-from v5
 ```
 
+## Narration v7 (5 Nov): the closing line names the new next episode (`full_v7/`)
+
+The next episode changed from Lukla to Manaslu, 2022. v7 is v6 with the v5 closing line replaced, in the same slot, by
+the creator-approved line (4 Nov):
+
+> Next on Decision Altitude: Manaslu, 2022, the ski down from the top. Subscribe, so you're there for the next decision.
+
+**Takes.** `v7_lines/recording_copy.md` ("2022" is read "twenty twenty-two"). 24 takes: 12 seeds × `h_k` (calm, as v5) and
+`h_kw` (warm); jobs 34352202–04. `logs/v7_slicecheck_takes.txt`: 21 match exactly; s5007 (both) and s10007 calm say
+"Manus Lue", s9007 warm says "you are".
+
+**The take used: s2007 calm (`h_k`)**, the same seed and delivery as the approved v5 take.
+- **Fits at natural pace:** 8.03 s of speech, no time-stretch. The slot from the end of the question's 3 s silence
+  (962.68 s) to 0.8 s before "There's one last thing" (971.78 s) is 8.30 s.
+- **Pauses** (Whisper words): 0.56 s at the colon after "Altitude", 0.38 s after "2022", 0.84 s after "top.".
+- **Level and pitch:** −23.8 dBFS (v5 line −21.4; the dialogue chain levels it); pitch spread 7.0 st, the calmest of the
+  clean takes.
+- **Runners-up:** s7 warm (8.03 s), s2007 warm (7.14 s, livelier).
+
+**The edit** is `EDITS_V7`: the v5 `replace`, with `h_k`, `before_gap` 3.0 and `after_gap` 1.07
+(12.10 − 3.0 − 8.03), so the block is exactly as long as v5's. Its room tone uses its own seeds (9000…).
+
+**Results:**
+- **Length:** 1044.96 s, sample-identical in length to v6 (25,078,998 samples). Nothing after the line moves.
+- **Line:** 962.680–970.710 s; quiet before it 3.000 s (the question's silence, whole), after it 1.070 s.
+- **Untouched:** 169 of 170 v6 lines sample-identical (`untouched_vs_v6.csv`); sections 01–08 byte-identical; the full
+  file differs from v6 only at 961.181–971.245 s (inside the room-tone gap around the line).
+- **Word check:** `logs/v7_slicecheck_close.txt` (the new line matches; the only flag is the unchanged v1 "Chuldum").
+- `edit/words_v7.json` = `words_v6.json` with this one line re-transcribed (`edit/words_v7_derive.py`); every other
+  line's word times carry over, because every other line is sample-identical at the same time.
+
+**Rebuild:**
+```bash
+sbatch -p gpu-a100 make_story.sh hooks configs/story/cb_am_onyx_s3.json "7 1007 2007 3007" v7_lines   # (+ 4007…11007)
+$PY v2_build.py v7 && $PY finish.py join full_v7 FULL_everest_1996_story_v7.wav && $PY fx.py full_v7/FULL_everest_1996_story_v7.wav
+rm full_v7/FULL_everest_1996_story_v7_fx.wav
+cd ../edit && HF_HUB_OFFLINE=1 $W/.venv/bin/python words_v7_derive.py
+```
+
 ## Names check (`names_check/`)
 
 `names_check_dry.mp3` (81 s) reads all 42 names and places once each, with 0.8 s between them. They use the spellings in `recording_copy.md`, so the South Col is "South Coll".

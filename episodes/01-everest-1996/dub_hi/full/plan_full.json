@@ -6582,20 +6582,22 @@
  "148": {
   "n": 148,
   "section": "09_close",
-  "text": "Decision Altitude पर अगली बार: लुक्ला, रनवे जहाँ दूसरा मौक़ा नहीं। सब्सक्राइब कीजिए, ताकि अगले फ़ैसले पर आप साथ हों।",
-  "english": "Next on Decision Altitude: Lukla, the runway with no second try. Subscribe, so you're there for the next decision.",
+  "text": "Decision Altitude पर अगली बार: मनास्लू, चोटी से स्की करके नीचे। सब्सक्राइब कीजिए, ताकि अगले फ़ैसले पर आप साथ हों।",
+  "english": "Next on Decision Altitude: Manaslu, 2022, the ski down from the top. Subscribe, so you're there for the next decision.",
   "eng_start": 962.68,
-  "eng_end": 970.28,
+  "eng_end": 970.71,
   "win_end": 970.98,
   "why": "hook/visual pause: >= 0.8 s kept",
   "start": 962.68,
-  "end": 970.895,
+  "end": 970.961,
   "start_offset": 0.0,
-  "stretch": 1.0,
-  "gap_scale": 1.0,
-  "slack": 0.085,
+  "stretch": 1.045,
+  "gap_scale": 0.0,
+  "slack": 0.019,
   "status": "ok",
-  "notes": [],
+  "notes": [
+   "v7 (5 Nov 2026): phrase 2 replaced (Manaslu); phrases 1 and 3 are the v6 audio; splice_l148_v7.py"
+  ],
   "phrases": [
    {
     "i": 0,
@@ -6608,20 +6610,20 @@
     "stretch": 1.0,
     "start": 962.68,
     "dur": 1.995,
-    "gap_after": 0.44
+    "gap_after": 0.3
    },
    {
     "i": 1,
-    "text": "लुक्ला, रनवे जहाँ दूसरा मौक़ा नहीं।",
+    "text": "मनास्लू, चोटी से स्की करके नीचे।",
     "tag": "NARR",
-    "take": "29ae4942727c_s3007.wav",
-    "seed": 3007,
+    "take": "58ce3241d0cb_s9007.wav",
+    "seed": 9007,
     "cer": 0.0,
-    "hyp": "लुक्ला रन्वे जहा दुस्रा मोका नहीं",
-    "stretch": 1.0,
-    "start": 965.115,
-    "dur": 2.105,
-    "gap_after": 0.38
+    "hyp": "मनास्लु चोटी से स्की करके नीचे",
+    "stretch": 1.045,
+    "start": 964.975,
+    "dur": 2.331,
+    "gap_after": 0.36
    },
    {
     "i": 2,
@@ -6632,7 +6634,7 @@
     "cer": 0.0,
     "hyp": "सबस्क्राइब कीजीए, ताकी अगले फैसले पर आप साथ हो",
     "stretch": 1.0,
-    "start": 967.6,
+    "start": 967.666,
     "dur": 3.295,
     "gap_after": 0.0
    }

@@ -5,15 +5,16 @@ Voice B (Chatterbox Multilingual `hi`, voice reference = a synthetic Kokoro hm_p
 ## Measured
 
 - Lines: 170; inside their window: 170; OVER: [].
-- Phrases: 311. Stretch (ffmpeg atempo, pitch kept; 1.00 = the take's natural pace): 1.00 (natural): 262, 1.00-1.03: 27, 1.03-1.05: 20, 1.05-1.08: 2, > 1.08: 0. Nothing is slowed down.
+- Phrases: 311. Stretch (ffmpeg atempo, pitch kept; 1.00 = the take's natural pace): 1.00 (natural): 261, 1.00-1.03: 27, 1.03-1.05: 21, 1.05-1.08: 2, > 1.08: 0. Nothing is slowed down.
 - Start vs the English line: 166 lines start exactly on the English start; 4 start early (max -0.25 s), never late. (The take's own onset adds ~0.02 s.)
-- Pauses squeezed toward their minimum in 35 lines; room left after the line: median 0.34 s.
-- Whisper small (hi) on each assembled line vs its text: mean word accuracy 0.74 (median 0.75), mean char error 0.15 (median 0.14). This recogniser is weak on Hindi; low scores flag lines to listen to, they are not proof of an error.
-- Mix: -14.06 LUFS integrated, true peak -1.29 dBTP (ffmpeg: -14.1 LUFS, -1.3 dBFS peak); 51165995 samples = 1065.958 s, same as the English v9 mix: True.
+- Pauses squeezed toward their minimum in 36 lines; room left after the line: median 0.34 s.
+- Whisper small (hi) on each assembled line vs its text: mean word accuracy 0.74 (median 0.75), mean char error 0.16 (median 0.14). This recogniser is weak on Hindi; low scores flag lines to listen to, they are not proof of an error.
+- Mix: -14.06 LUFS integrated, true peak -1.29 dBTP (ffmpeg: -14.1 LUFS, -1.3 dBFS peak); 51165995 samples = 1065.958 s, same as the English v10 mix: True; mix pinned to the v9 Hindi mix's global levels (only line 148 differs): True.
 
 ## 1. Please decide
 
 - **Line 1**: the pilot wording drops 'दोपहर के' ('afternoon') to fit the cold open: "दो बजकर दस। दस मई, सन छियानवे।". The creator has not confirmed this yet.
+- **Line 148 changed on 5 Nov 2026 (v7, next episode = Manaslu, 2022; please listen first):** now 'Decision Altitude पर अगली बार: मनास्लू, चोटी से स्की करके नीचे। सब्सक्राइब कीजिए, ताकि अगले फ़ैसले पर आप साथ हों।' The creator's draft first sentence 'मनास्लू, 2022, चोटी से स्की करते हुए नीचे।' needed about 18 % time-stretch (every take 3.7-4.8 s for a ~2.3 s gap), and 'मनास्लू, दो हज़ार बाईस, चोटी से स्की।' still needed 8.7-10 %, over the 8 % limit. So the dub drops the spoken year (it stays on screen: 'Next episode: Manaslu 2022' and the end screen) and says 'करके' for 'करते हुए'. Fallback that keeps the year but loses the hook: 'मनास्लू, दो हज़ार बाईस।' (fits with no stretch). Phrases 1 and 3 are the v6 audio; only phrase 2 is new (seed 9007, stretched x1.045). Please check that 'मनास्लू' and 'चोटी से स्की करके नीचे' sound natural.
 - **New lines** (English v5/v6 additions): lines 66-67 (mid-episode subscribe beat, then 'अब, वापस पहाड़ पर') and line 148 (outro; 'Decision Altitude' said in English as डिसिज़न ऑल्टिट्यूड). Check they sound warm, not salesy, and that the two subscribe asks do not feel repetitive.
 
 ### Judgement calls in the wording
@@ -37,6 +38,7 @@ Lines: 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 53, 66, 67, 1
 
 ## 4. Takes with a QC flag (no clean take among the renders)
 
+- 148: v7 (5 Nov 2026): phrase 2 replaced (Manaslu); phrases 1 and 3 are the v6 audio; splice_l148_v7.py
 - 158: 'तेनज़िंग।': no clean take (cer 0.50)
 
 ## 5. Lowest Whisper scores (listen first)
@@ -44,6 +46,7 @@ Lines: 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 53, 66, 67, 1
 | # | char err | heard (hi) | heard (en back-translation) |
 |---|---|---|---|
 | 8 | 1.23 | वार्च्र, ती रव, भिर, ती फ़ाद फ़ादे तदान धाट callई, वुगा मुँ जार तरी है! ती रव, बाद ब tingए यार ज़ाद होँगे क्यों फ़ना, | In 36 hours, four of their team members will be dead. Even Rob Hall himself. |
+| 148 | 0.70 | तब दिसीजन आल्टी तुछटवट पर आगली बाड, मनास लूग चोती से स्की करके नीचे वीछी ताकी आगले बआषले पर आप साथ हो! | Decision Altitude Par Agli Bar Manaslu Choti Se Ski Karke Niche Subscribe Ki Jiye Ta Ki Agle Faisal Par Aap Saath Ho. |
 | 158 | 0.50 | तेंजिं | DENGING |
 | 155 | 0.50 | लक्पाचिडी | Lakpachiri |
 | 160 | 0.50 | चुल्दूं | Choldom. |
@@ -67,7 +70,6 @@ Lines: 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 53, 66, 67, 1
 | 32 | 0.25 | पर एसा हुवा नहीं | But it didn't happen. |
 | 17 | 0.24 | एक ख्लाँईट ये चुबहन खुब जानता था दॉग हैंसन, सीआटल के च्यालिष साल के दाक कर्मचारी | A client used to know this very well. Doug Hansen, a 46-year-old doctor at Seattle. |
 | 1 | 0.23 | दो बचकर दस, दस मैं, संच्यानवे | Doh Bachkar Das, Das Mai, Sanjhyaanwe. |
-| 25 | 0.23 | अगले चात्टिज गड़ो में, हाल अपना ही नियम तोडेंगे एक तूफान, बीज से जाडा लोगो को उपर फसा रेगा | In the next 36 hours, the hall will break its own rules. A storm will trap more than 20 people. |
 
 ## 6. Names and loanwords (Whisper cannot judge these; listen to each)
 
@@ -143,7 +145,7 @@ Lines: 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 53, 66, 67, 1
 - 140: क्लाइंट
 - 144: टर्नअराउंड
 - 145: हैन्सन
-- 148: लुक्ला, Decision Altitude
+- 148: Decision Altitude
 - 149: रॉब हॉल, जैन आर्नल्ड
 - 153: फ़िशर
 - 154: आंग दोरजे
@@ -312,7 +314,7 @@ Lines: 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 53, 66, 67, 1
 | 145 | 950.82 | +0.00 | 3.38 | 0.41 | 1.00 | 0.13 | और डग हैन्सन अब भी वहीं हैं, बस आपसे थोड़ा नीचे। |
 | 146 | 954.85 | +0.00 | 2.60 | 0.04 | 1.00 / 1.00 | 0.06 | आप उतर सकते हैं। या रुक सकते हैं। |
 | 147 | 958.49 | +0.00 | 0.89 | 0.29 | 1.00 | 0.00 | आप क्या करते? |
-| 148 | 962.68 | +0.00 | 8.22 | 0.09 | 1.00 / 1.00 / 1.00 | 0.21 | Decision Altitude पर अगली बार: लुक्ला, रनवे जहाँ दूसरा मौक़ा नहीं। सब्सक्राइब कीजिए, ताकि अगले फ़ैसले पर आप साथ हों। |
+| 148 | 962.68 | +0.00 | 8.28 | 0.02 | 1.00 / 1.04 / 1.00 | 0.70 | Decision Altitude पर अगली बार: मनास्लू, चोटी से स्की करके नीचे। सब्सक्राइब कीजिए, ताकि अगले फ़ैसले पर आप साथ हों। |
 | 149 | 971.78 | +0.00 | 9.34 | 0.04 | 1.02 / 1.02 | 0.10 | एक आख़िरी बात, जो याद रखने लायक़ है। उनकी पत्नी जैन आर्नल्ड बताती हैं, रॉब हॉल का ज़ोर था, कि टीम में हर कोई, हर शेरपा का नाम जाने। |
 | 150 | 981.41 | +0.00 | 2.67 | 0.58 | 1.00 | 0.07 | उनके लिए, ये इज़्ज़त की बात थी। |
 | 151 | 984.91 | +0.00 | 5.37 | 0.21 | 1.00 / 1.00 | 0.09 | सिर्फ़ वो गाइड नहीं, जो सुर्ख़ियों में आए। सिर्फ़ वो क्लाइंबर नहीं, जो मशहूर हुए। |

@@ -74,7 +74,7 @@ Copy everything to your laptop (Studio uploads from your computer). Copy the tex
    - **Add subtitles** → **Upload file** → **With timing** → `captions_en.srt` (English). Hindi and Nepali go in step 2.2.
    - **End screen → Add**: set the elements to start at **17:26** and run to the end (17:46):
      a. **Video → "Best for viewer"** (until Ep 02 exists), placed in the left "WATCH NEXT" box of the design.
-     b. **Subscribe**, bottom-right, **below** the "NEXT EPISODE · Lukla" frame; don't cover the teaser.
+     b. **Subscribe**, bottom-right, **below** the "NEXT EPISODE · Manaslu, 2022" frame; don't cover the teaser.
      Preview, then **Save**.
    - **Cards** (optional): skip for now (no other video yet). Add a card to Ep 02 later.
 9. **Next** → **Checks**: wait for "No issues found". If a copyright claim appears on an Audio Library track, open it, it is usually "no impact"; tell Claude.
@@ -104,7 +104,7 @@ In Studio, left menu **Languages** (older layout: **Subtitles**) → click the v
 - **Day 2, Fri 6 Nov, 21:45 NPT / 11:00 ET:** poll, image = Thumb3-B-wait or a frame at 5:04.
   Text: "2:10 PM on 10 May 1996. Your client is just below the summit, an hour past your own turnaround time. What do you do?" Options: "Turn around" / "Wait for him". Link the video.
 - **Day 6–7:** one image post: Lopsang Jangbu Sherpa's name and one sourced line, "Remember his name." + link.
-- Before Ep 02: a teaser post ("Next: Lukla, the runway with no second try.") — no date unless it's certain.
+- Before Ep 02: a teaser post ("Next: Manaslu, 2022, the ski down from the top.") — no date unless it's certain.
 
 ---
 
@@ -243,4 +243,4 @@ NPT = Kathmandu, ET = US Eastern. Everything else is in sections 2–4.
 | Tue 10 Nov | evening | — | Glance at CTR/retention (don't act). |
 | Thu 12 Nov | 21:45 | 11:00 | Long video on the Facebook Page (4.1), Hindi track if offered; first comment = credits + YouTube link. Write down: views, CTR, avg view duration, top geographies, Hindi share, Shorts viewed-vs-swiped. Send to Claude. |
 | ~Thu 19 Nov | — | — | Test & compare result. Then decide any title change. |
-| Thu 3 Dec (target) | 21:45 | 11:00 | Episode 02, Lukla (or Thu 10 Dec if not fact-checked). Skips Thanksgiving week (26–29 Nov). |
+| Thu 3 Dec (target, tentative — research not started) | 21:45 | 11:00 | Episode 02, Manaslu 2022 (changed from Lukla on 4 Nov; Lukla is now planned as Episode 03). Never promise this date to viewers. Skips Thanksgiving week (26–29 Nov). |

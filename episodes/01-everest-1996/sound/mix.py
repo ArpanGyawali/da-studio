@@ -206,11 +206,17 @@ def load_narration(wav):
     nb = len(x) // blk
     r = 10 * np.log10((x[: nb * blk].reshape(nb, blk).astype(np.float64) ** 2).mean(1) + 1e-12)
     ref = np.median(r[r > -45])  # typical speech level (1 ms RMS, speech blocks)
+    if PIN_DIALOG:                # --pin-master: the pinned mix's speech reference and loudness (both global measures)
+        ref = PIN_DIALOG["dialog_ref"]
+    DIALOG_EXACT["dialog_ref"] = float(ref)
     g1, gl = compressor_gain(x, ref + 4.0, 2.0, 150, 800, 400)
     x = x * g1
     g2, gc = compressor_gain(x, ref + 9.0, 4.0, 2, 60, 5)
     x = x * g2
     L = pyln.Meter(SR).integrated_loudness(np.stack([x, x], 1).astype(np.float64))
+    if PIN_DIALOG:
+        L = PIN_DIALOG["dialog_lufs"]
+    DIALOG_EXACT["dialog_lufs"] = float(L)
     x = x * np.float32(10 ** ((DIALOG_LUFS - L) / 20))
     x, gl3 = limiter(x[:, None], -3.5, release=0.08)  # dialogue peak limiter (master adds ~+2 dB)
     x = x[:, 0]
@@ -221,6 +227,8 @@ def load_narration(wav):
 
 
 DIALOG_STATS = {}
+DIALOG_EXACT = {}   # exact dialog-chain globals of the last load_narration() (written to master_exact_<tag>.json)
+PIN_DIALOG = None   # set by --pin-master (only when the pinned json has them)
 
 
 # ----------------------------------------------------------------------------- ducking
@@ -638,6 +646,10 @@ def main(argv):
         tag = argv[argv.index("--tag") + 1]
     preview = argv[argv.index("--preview") + 1] if "--preview" in argv else "story"
     OUT.mkdir(exist_ok=True)
+    if "--pin-master" in argv:
+        global PIN_DIALOG
+        _pj = json.loads((OUT / f"master_exact_{argv[argv.index('--pin-master') + 1]}.json").read_text())
+        PIN_DIALOG = _pj if "dialog_ref" in _pj else None
     voice = load_narration(wav)
     n_total = int((tl.total + cuemod.TAIL) * SR)
     voice = np.concatenate([voice, np.zeros(max(0, n_total - len(voice)), np.float32)])[:n_total]
@@ -670,13 +682,18 @@ def main(argv):
         mix += stems[k]
     L0 = integrated(block_ms(mix))
     gain = 10 ** ((TARGET_LUFS - L0) / 20)
+    # --pin-master <tag>: reuse another mix's exact master gain, limiter ceiling and make-up (mix/master_exact_<tag>.json),
+    # so a narration change confined to one line leaves every other sample of the mix identical (v10 vs v9)
+    pin = json.loads((OUT / f"master_exact_{argv[argv.index('--pin-master') + 1]}.json").read_text()) if "--pin-master" in argv else None
+    if pin:
+        gain = pin["gain"]
     mix *= np.float32(gain)
     for k in stems:
         stems[k] *= np.float32(gain)
     voice *= np.float32(gain)
     print(f"pre-master {L0:.2f} LUFS -> gain {20 * np.log10(gain):+.2f} dB")
     ceiling, red, makeup = TARGET_TP - 0.5, 0.0, 1.0
-    for _ in range(8):
+    for _ in range(0 if pin else 8):
         lim, red = limiter(mix * np.float32(makeup), ceiling)
         tp = true_peak(lim)
         if tp > TARGET_TP:
@@ -686,6 +703,12 @@ def main(argv):
         if L1 >= TARGET_TP - 99 and abs(L1 - TARGET_LUFS) <= 0.1:
             break
         makeup *= 10 ** ((TARGET_LUFS - L1) / 20)  # limiting cost a little loudness: make it up
+    if pin:
+        ceiling, makeup = pin["ceiling"], pin["makeup"]
+        lim, red = limiter(mix * np.float32(makeup), ceiling)
+        tp, L1 = true_peak(lim), integrated(block_ms(lim))
+    (OUT / f"master_exact_{tag}.json").write_text(json.dumps(dict(gain=float(gain), makeup=float(makeup), ceiling=float(ceiling), **DIALOG_EXACT,
+                                                                  pinned_from=argv[argv.index("--pin-master") + 1] if pin else None)))
     mix = lim
     del lim
     if makeup != 1.0:

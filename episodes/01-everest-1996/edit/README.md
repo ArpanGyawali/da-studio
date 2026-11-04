@@ -46,7 +46,7 @@ run. `Html5Video` dropped frames (blank frames) under parallel rendering. See `C
 ## Swap the audio
 
 The mix is the only audio, and it is a single prop: `audioSrc` (default
-`episodes/01/audio/ep01_mix_v7.wav`, the v4 narration with a 21 s tail; `ep01_mix_final.wav` is the pre-refactor v2 mix). `public/episodes/01/audio` is a symlink to `sound/mix/`.
+`episodes/01/audio/ep01_mix_v10.wav` since 5 Nov 2026 (narration v7, with a 21 s tail; earlier: `ep01_mix_v7.wav`, the v4 narration); `ep01_mix_final.wav` is the pre-refactor v2 mix). `public/episodes/01/audio` is a symlink to `sound/mix/`.
 - To make the swap permanent, change `defaultProps.audioSrc` of `Ep01-Episode` in `src/Root.tsx`.
 - To swap for one render, set `AUDIO=episodes/01/audio/ep01_mix_v5.wav node scripts/render-cut.mjs …`,
   and use `AUDIO=public/episodes/01/audio/… bash scripts/concat-cut.sh` for the mux.
@@ -154,7 +154,8 @@ crop, move and grade) and the AI rows.
     only about mountains"; a different section of the source, 5 min later).
 - `blizzard_overlay` is a looping compositing layer (snow screened over dark cards), not a shot. It is
   at 0:43, 8:08, 8:13, 8:22, 8:32, 8:41, 9:11, 9:40.
-- The end screen plays `lukla_16x9_teaser` once, in the "Next episode" frame.
+- The end screen plays `manaslu_16x9_teaser` once, in the "Next episode" frame (since 5 Nov 2026: a slow push on the
+  Manaslu base-camp photo, made with ffmpeg zoompan; it replaced `lukla_16x9_teaser` when episode 2 became Manaslu, 2022).
 - Real footage replaced AI row 18 at the departure (3:01, `headlamp_night`). Row 18 now appears once, at
   "Higher up" (8:47).
 
@@ -236,3 +237,15 @@ pace (4:07–4:13), the pressure drop (5:39), Harris (7:55), the ice (8:41), fro
 
 The AI placeholders (rows 1, 4, 43 and 52 recur) carry about 1:50 of the cut. When the Veo clips arrive,
 the pacing in the storm (8:13–9:16) and at the col (10:07–12:27) will improve the most.
+
+## Narration v7 / mix v10 (5 Nov 2026): the next episode is Manaslu, 2022
+
+- The closing line is now "Next on Decision Altitude: Manaslu, 2022, the ski down from the top. Subscribe, so you're
+  there for the next decision." (962.68–970.71 s), in the v5 slot: nothing after it moved (end screen 17:25.81,
+  chapters, mid-rolls, captions other than cues 258–259 all unchanged).
+- Picture: `manaslu` (`photos/manaslu-pratapgrg.jpg`, Pratapgrg, CC BY-SA 4.0) under the line, cold grade, slow push;
+  SubscribeTag "Next episode: Manaslu 2022" on "Subscribe", now ending at 971.56 (before the cut to the prayer flags);
+  the end screen's title "Manaslu, 2022 — the ski down from the top" and the `manaslu_16x9_teaser` clip (a different
+  photo, `photos/manaslu-base-camp-udhabkc.jpg`, Udhabkc, CC BY-SA 4.0, so no still is used twice within 90 s).
+- The Lukla photo and `lukla_16x9_teaser` are no longer in the long video (kept on disk for episode 3).
+

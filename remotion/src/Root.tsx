@@ -161,7 +161,7 @@ export const RemotionRoot: React.FC = () => {
           width={1920}
           height={1080}
           defaultProps={{
-            audioSrc: "episodes/01/audio/ep01_mix_v9.wav",
+            audioSrc: "episodes/01/audio/ep01_mix_v10.wav",
           }}
         />
       </Folder>
@@ -2298,7 +2298,7 @@ export const RemotionRoot: React.FC = () => {
             brand: "DECISION ALTITUDE",
             leftLabel: "Watch next",
             rightLabel: "Next episode",
-            rightTitle: "Lukla — the runway with no second try",
+            rightTitle: "Manaslu, 2022 — the ski down from the top",
             showGuides: false,
           }}
         />

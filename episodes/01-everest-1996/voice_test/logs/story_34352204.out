@@ -1,0 +1,51 @@
+job 34352204 on spartan-gpgpu002.hpc.unimelb.edu.au at 2026-11-05T04:00:39+11:00: hooks configs/story/cb_am_onyx_s3.json 8007 9007 10007 11007 v7_lines
+NVIDIA L40S
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA L40S in 9 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+h_k: Closing line (09_close, after the 3 s silence after "What would you have done?")
+  [00] <calm> Next on Decision Altitude: Manaslu, twenty twenty-two, the ski down from the top. Subscribe, so you're there for the next decision.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  -> h_k.wav: 9.8 s of audio in 3 s (218 s audio per minute)
+h_kw: Closing line, warm delivery (alternative)
+  [00] <warm> Next on Decision Altitude: Manaslu, twenty twenty-two, the ski down from the top. Subscribe, so you're there for the next decision.
+  -> h_kw.wav: 8.0 s of audio in 2 s (232 s audio per minute)
+Done: 18 s of audio in 5 s on NVIDIA L40S (224 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA L40S in 7 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+h_k: Closing line (09_close, after the 3 s silence after "What would you have done?")
+  [00] <calm> Next on Decision Altitude: Manaslu, twenty twenty-two, the ski down from the top. Subscribe, so you're there for the next decision.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  -> h_k.wav: 10.3 s of audio in 3 s (234 s audio per minute)
+h_kw: Closing line, warm delivery (alternative)
+  [00] <warm> Next on Decision Altitude: Manaslu, twenty twenty-two, the ski down from the top. Subscribe, so you're there for the next decision.
+  -> h_kw.wav: 8.4 s of audio in 2 s (237 s audio per minute)
+Done: 19 s of audio in 5 s on NVIDIA L40S (236 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA L40S in 7 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+h_k: Closing line (09_close, after the 3 s silence after "What would you have done?")
+  [00] <calm> Next on Decision Altitude: Manaslu, twenty twenty-two, the ski down from the top. Subscribe, so you're there for the next decision.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  -> h_k.wav: 8.9 s of audio in 2 s (230 s audio per minute)
+h_kw: Closing line, warm delivery (alternative)
+  [00] <warm> Next on Decision Altitude: Manaslu, twenty twenty-two, the ski down from the top. Subscribe, so you're there for the next decision.
+  -> h_kw.wav: 8.8 s of audio in 2 s (240 s audio per minute)
+Done: 18 s of audio in 5 s on NVIDIA L40S (235 s of audio per minute of compute)
+host: chatterbox ref=../../da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav exaggeration=0.68 cfg_weight=0.25 temperature=0.75
+loaded PerthNet (Implicit) at step 250,000
+Chatterbox loaded on NVIDIA L40S in 7 s
+  voice: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+h_k: Closing line (09_close, after the 3 s silence after "What would you have done?")
+  [00] <calm> Next on Decision Altitude: Manaslu, twenty twenty-two, the ski down from the top. Subscribe, so you're there for the next decision.
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of these features.
+  -> h_k.wav: 9.1 s of audio in 2 s (231 s audio per minute)
+h_kw: Closing line, warm delivery (alternative)
+  [00] <warm> Next on Decision Altitude: Manaslu, twenty twenty-two, the ski down from the top. Subscribe, so you're there for the next decision.
+  -> h_kw.wav: 8.2 s of audio in 2 s (233 s audio per minute)
+Done: 17 s of audio in 4 s on NVIDIA L40S (232 s of audio per minute of compute)
+wall time: 75 s

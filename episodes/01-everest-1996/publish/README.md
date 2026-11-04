@@ -1,6 +1,6 @@
 # Publish kit: Everest 1996 (episode 01)
 
-Upload file: `renders/01-everest-1996/Ep01-Episode_master.mp4` (final cut of 2 Nov 2026: narration v6, mix v9, all 15 Veo clips; 17:46, 1080p30).
+Upload file: `renders/01-everest-1996/Ep01-Episode_master.mp4` (final cut of 5 Nov 2026: narration v7, mix v10 — the closing line now names episode 2 as Manaslu, 2022; all 15 Veo clips; 17:46, 1080p30). The 2 Nov master (Lukla teaser) is kept as `Ep01-Episode_master_v9-OLD-do-not-upload.mp4`; never upload it. If you already uploaded the old master to YouTube, replace it (delete the draft and upload this one) before it goes public; the Hindi `ep01_mix_hi.m4a` was also rebuilt on 5 Nov and must be the 5 Nov file.
 
 ## Title
 Main: **He Made the Rule. Then He Broke It. | Everest 1996** (50 characters; "Everest 1996" added 3 Nov 2026 for search and global recognition — keep it fixed during the thumbnail test)
@@ -37,7 +37,7 @@ Shorts covers: `thumbs_v2/ShortCover-1..4-*.png`. Uploading a custom Shorts thum
 ## End screen (the last 20 s, from 17:26)
 The design leaves room for:
 - **Left, "WATCH NEXT" box:** Element = Video → "Best for viewer" (until episode 2 exists), or your latest upload.
-- **Right, "NEXT EPISODE · Lukla" frame:** don't cover the Lukla teaser. Put the **Subscribe** element bottom-right, below the frame.
+- **Right, "NEXT EPISODE · Manaslu, 2022" frame:** don't cover the Manaslu teaser. Put the **Subscribe** element bottom-right, below the frame.
 - Optional: a Playlist element "Decision Altitude" once 2+ episodes exist.
 
 ## When to publish (decided 3 Nov 2026)

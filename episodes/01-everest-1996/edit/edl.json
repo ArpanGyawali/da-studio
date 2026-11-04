@@ -3129,26 +3129,26 @@
   {
    "id": "s128",
    "row": "—",
-   "note": "'Next on Decision Altitude: Lukla, the runway with no second try': Lukla's sloping runway, slow push",
+   "note": "'Next on Decision Altitude: Manaslu, 2022, the ski down from the top': Manaslu's summit, slow push",
    "start": 962.38,
    "end": 971.58,
    "kind": "photo",
-   "src": "episodes/01/photos/lukla-airport-twin-otter-sapkota.jpg",
-   "credit": "Lukla Airport, 2026 · Photo: Nabin K. Sapkota, CC BY-SA 4.0",
+   "src": "episodes/01/photos/manaslu-pratapgrg.jpg",
+   "credit": "Manaslu, 2017 · Photo: Pratapgrg, CC BY-SA 4.0",
    "kb": {
     "from": [
      1.05,
      0,
-     2
+     1
     ],
     "to": [
-     1.18,
-     -3,
-     0
+     1.17,
+     0,
+     3
     ]
    },
    "grade": "cold",
-   "photo": "lukla",
+   "photo": "manaslu",
    "seconds": 9.2
   },
   {
@@ -3348,7 +3348,7 @@
   {
    "id": "s134",
    "row": "—",
-   "note": "End screen with the Lukla teaser in the 'Next episode' frame",
+   "note": "End screen with the Manaslu teaser in the 'Next episode' frame",
    "start": 1045.81,
    "end": 1065.81,
    "kind": "endscreen",
@@ -3356,10 +3356,10 @@
     "brand": "DECISION ALTITUDE",
     "leftLabel": "Watch next",
     "rightLabel": "Next episode",
-    "rightTitle": "Lukla — the runway with no second try",
+    "rightTitle": "Manaslu, 2022 — the ski down from the top",
     "showGuides": false
    },
-   "teaser": "episodes/01/footage/lukla_16x9_teaser.mp4",
+   "teaser": "episodes/01/footage/manaslu_16x9_teaser.mp4",
    "teaserFrom": 1.2,
    "teaserSeconds": 13.53,
    "seconds": 20.0
@@ -4034,16 +4034,16 @@
   {
    "kind": "comp",
    "id": "o067",
-   "start": 967.32,
-   "end": 971.48,
+   "start": 968.28,
+   "end": 971.56,
    "composition": "(overlay) SubscribeTag",
    "component": "SubscribeTag",
    "props": {
-    "line": "Next episode: Lukla",
+    "line": "Next episode: Manaslu 2022",
     "cta": "Subscribe"
    },
    "offset": 0.0,
-   "note": "closing subscribe tag (over the Lukla still)"
+   "note": "closing subscribe tag (over the Manaslu still)"
   },
   {
    "kind": "name",

@@ -1,0 +1,6 @@
+09_close [24] chuldum -> chhaldum
+      want: Chuldum.
+      got:  Chhaldum.
+
+round file lines (section reroll-list):
+09_close 24

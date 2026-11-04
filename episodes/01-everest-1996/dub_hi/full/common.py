@@ -24,11 +24,11 @@ from syl import syllables  # noqa: E402
 
 # Final placement is against narration v6 / mix v9 (READY flag written by the English pipeline). Until then
 # planning runs on v5 with a provisional 8 s window for the new line 66 ("Every episode, we stop ...").
-READY = EP / "voice_test/full_v6/READY"
+READY = EP / "voice_test/full_v7/READY"   # v7 (5 Nov 2026): only line 148 changed (Manaslu); see REVIEW.md
 FINAL = READY.exists()
-TIMINGS = EP / ("voice_test/full_v6/timings_v6.csv" if FINAL else "voice_test/full_v5/timings_v5.csv")
-WORDS = EP / ("edit/words_v6.json" if FINAL else "edit/words_v5.json")
-MIXV = "v9"
+TIMINGS = EP / ("voice_test/full_v7/timings_v7.csv" if FINAL else "voice_test/full_v5/timings_v5.csv")
+WORDS = EP / ("edit/words_v7.json" if FINAL else "edit/words_v5.json")
+MIXV = "v10"
 NEW_V6_LINE = 66
 REF = DUB / "pilot/psi_ref.wav"          # 10 s synthetic Kokoro hm_psi clip (the approved pilot-B reference)
 CKPT = "/data/gpfs/projects/punim0406/hf_cache_da/hub/models--ResembleAI--chatterbox/snapshots/5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18"

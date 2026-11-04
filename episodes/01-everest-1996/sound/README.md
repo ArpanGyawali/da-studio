@@ -604,3 +604,25 @@ sbatch mix.slurm --narr v6 --keep-cues --cues mix/cue_sheet_v9.csv --tag v9 --mu
 - **Air floor:** `FLOOR_SYNC` gained "By four o'clock, snow was falling", so the floor keeps v2's loop phase. The phase tolerance is now 5 ms, and v7/v8 regenerate identically.
 - **Mix:** 1065.96 s (21 s after the end of the narration, as in v7/v8). −14.04 LUFS, −1.20 dBTP, 0 clipped samples. Music vs voice median −21.0 dB.
 - **Silence windows:** the same as v8, except the maximum before "What would you have done?" (−26.8 against −28.3; median −44.2 against −44.8).
+
+## v10 (5 Nov): narration v7 (the closing line now names Manaslu, 2022)
+
+`mix/ep01_mix_v10.*`, `markers_v10.csv` (identical to v9), `measure_v10.json`, `stems/*_v10.flac`. Re-run:
+```bash
+cp mix/cue_sheet_v9.csv mix/cue_sheet_v10.csv     # the timeline did not move, so v9's cues apply unchanged
+sbatch mix.slurm --narr v7 --keep-cues --cues mix/cue_sheet_v10.csv --tag v10 --music --preview final --pin-master v9
+```
+
+- **Why the v9 cue sheet:** `cues.py --narr v6` no longer reproduces `cue_sheet_v9.csv` byte for byte (the air-floor
+  `F01*` loop offsets come out differently today, cause not traced); every other cue is identical. v10 therefore reuses
+  v9's sheet, which is exact because nothing after the line moved.
+- **`--pin-master v9`** (new in `mix.py`): the mix's global measures (pre-master loudness gain, limiter make-up and
+  ceiling, and the dialogue chain's speech reference and integrated loudness) are taken from
+  `mix/master_exact_v9.json` instead of being re-measured. Without it, the slightly longer line shifts those global
+  values by a hair and every sample of the mix changes (tested: differences from 0 s). The v9 values were captured by a
+  re-run of v9 that reproduced `ep01_mix_v9.wav` bit for bit. Every run now writes `master_exact_<tag>.json`.
+- **Difference test vs v9:** same length (51,165,995 samples); markers identical; drones and sfx stems identical; the
+  mix differs only at 960.02–984.81 s: inside the line (962.68–970.98) and the room-tone gap around it, plus ducking and
+  leveller release tails after it (971.78–977.8 s: difference −72 dBFS RMS; 977.8–984.8 s: −88 dBFS RMS, inaudible).
+- **Measured:** −14.04 LUFS, −1.20 dBTP, limiter ceiling −1.5 dBFS, 0 clipped samples (as v9).
+

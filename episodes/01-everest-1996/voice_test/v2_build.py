@@ -7,6 +7,7 @@ regenerating any approved take (run with the wap-std chatterbox env's python).
     $PY v2_build.py v4         # v3 + hook h after the cold open (EDITS_V4, clip from v4_lines/) -> full_v4/
     $PY v2_build.py v5         # v4 + the closing "Next on Decision Altitude" line (EDITS_V5, v5_lines/) -> full_v5/
     $PY v2_build.py v6         # v5 + the mid-video subscribe line at the end of 04_lens1 (EDITS_V6, v6_lines/) -> full_v6/
+    $PY v2_build.py v7         # v6 with the closing line re-cut for the new next episode, Manaslu 2022 (EDITS_V7, v7_lines/) -> full_v7/
     NARR_OUT=/some/dir $PY v2_build.py v2    # rebuild a version elsewhere (reproducibility check)
 
 Inputs: full_story/0*_*.wav and the newest line rows of full_story/tts_lines.csv (the approved v1);
@@ -60,6 +61,7 @@ CLIPS = {   # hook -> take folder (all word-checked clean by slicecheck.py; see 
     "h_h": "v4_lines/takes/s7",        # v4 (a path: the take lives in v4_lines/; chosen of 10, README v4)
     "h_i": "v5_lines/takes/s2007",     # v5 (calm delivery; chosen of 16 takes, README v5)
     "h_jw": "v6_lines/takes/s4007",    # v6 (warm, then the turn back to tension; chosen of 24 takes, README v6)
+    "h_k": "v7_lines/takes/s2007",     # v7 (calm, as h_i; the Manaslu 2022 closing line; chosen of 24 takes, README v7)
 }
 
 SECTIONS = ["01_cold_open", "02_setup", "03_climb", "04_lens1", "05_turn", "06_triage", "07_lens2",
@@ -156,11 +158,21 @@ EDITS_V6 = [
     ("04_lens1", "hook", dict(after="judged by a brain short of oxygen.", clip="h_jw", before_gap=1.0, after_gap=1.501,
                               _ver="v6", note="mid-video line (v6): subscribe, then back to the mountain")),
 ]
+# v7 (5 Nov 2026): the next episode is now Manaslu, 2022. The v5 replace is redone with the new clip h_k in the
+# same slot, sized so nothing after it moves: 3.0 s quiet before (the scripted silence after the question, whole),
+# the 8.03 s line, then after_gap = 12.10 - 3.0 - 8.03 = 1.07 s to "There's one last thing worth remembering."
+# (v5/v6: 3.0 + 7.60 + 1.50 = 12.10 s from the end of the question to that line).
+EDITS_V7 = [
+    ("09_close", "replace", dict(after="What would you have done?", until="There's one last thing worth remembering.",
+                                 clip="h_k", before_gap=3.0, after_gap=1.07, pm_after=True, _ver="v7",
+                                 note='closing line (v7): "Next on Decision Altitude: Manaslu, 2022, ..." in the v5 slot, timeline unchanged')),
+]
 for _s, _k, _p in EDITS_V3:
     _p["_ver"] = "v3"
 VERSIONS = {"v2": EDITS, "v3": EDITS + EDITS_V3, "v4": EDITS + EDITS_V3 + EDITS_V4,
-            "v5": EDITS + EDITS_V3 + EDITS_V4 + EDITS_V5, "v6": EDITS + EDITS_V3 + EDITS_V4 + EDITS_V5 + EDITS_V6}
-PREV = {"v3": "v2", "v4": "v3", "v5": "v4", "v6": "v5"}     # untouched_vs_<prev>.csv: every line kept from the previous version
+            "v5": EDITS + EDITS_V3 + EDITS_V4 + EDITS_V5, "v6": EDITS + EDITS_V3 + EDITS_V4 + EDITS_V5 + EDITS_V6,
+            "v7": EDITS + EDITS_V3 + EDITS_V4 + EDITS_V7 + EDITS_V6}
+PREV = {"v3": "v2", "v4": "v3", "v5": "v4", "v6": "v5", "v7": "v6"}     # untouched_vs_<prev>.csv: every line kept from the previous version
 EDITS = VERSIONS[VERSION]
 
 MIDROLL_AFTER = {"03_climb": "h_b", "05_turn": "h_e"}
@@ -242,7 +254,7 @@ def ramps(n):
 
 _seed = [1000]
 # each later version's edits draw their room tone from their own seeds, so every earlier tone stays identical
-_seedv = {"v3": [5000], "v4": [6000], "v5": [7000], "v6": [8000]}
+_seedv = {"v3": [5000], "v4": [6000], "v5": [7000], "v6": [8000], "v7": [9000]}
 
 
 def tone(n, ver=None):

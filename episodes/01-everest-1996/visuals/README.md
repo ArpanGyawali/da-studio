@@ -68,8 +68,8 @@ Every data card carries a source line inside the TV-safe area.
 | 69 | Close question | `Ep01-Statement-WhatWouldYouDo` | 7.1 s | |
 | 70 | Sherpa roll + credits | `Ep01-SherpaRoll-Credits` | 65.5 s | 14 names one at a time, "Fourteen names.", then a slow credits roll |
 | — | Chapter cards | `Ep01-Chapter-1-TheRule` … `Ep01-Chapter-6-Aftermath` | 4.5 s each | Drop at the beat starts listed below |
-| — | End screen | `Brand-EndScreen` | 20 s | Clear slots for two videos and the subscribe button; "Next episode: Lukla — the runway with no second try" |
-| — | End-screen teaser | `footage/lukla_16x9_teaser.mp4` | 13.5 s | Real Pexels footage of a Twin Otter landing at Lukla and taxiing in (vertical clip centred on a blurred, darkened fill). Place it in the end screen's "Next episode" slot area or just before `Brand-EndScreen` as the teaser for the Lukla episode; it shows Lukla today, not a crash |
+| — | End screen | `Brand-EndScreen` | 20 s | Clear slots for two videos and the subscribe button; "Next episode: Manaslu, 2022 — the ski down from the top" (was Lukla until 5 Nov 2026) |
+| — | End-screen teaser | `footage/manaslu_16x9_teaser.mp4` since 5 Nov 2026: slow push on the Manaslu base-camp photo (Udhabkc, CC BY-SA 4.0). Until then: `footage/lukla_16x9_teaser.mp4` | 13.5 s | (Lukla version, retired: real Pexels footage of a Twin Otter landing at Lukla and taxiing in (vertical clip centred on a blurred, darkened fill). Place it in the end screen's "Next episode" slot area or just before `Brand-EndScreen` as the teaser for the Lukla episode; it shows Lukla today, not a crash |
 | — | Thumbnails | `Thumb-01-1PMRule`, `Thumb-02-TooLate`, `Thumb-03-2Hours` | still | 1280×720 bases for the three concepts in `script.md` |
 
 ### Rows not built (and why)

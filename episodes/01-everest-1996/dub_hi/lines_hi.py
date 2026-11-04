@@ -160,7 +160,7 @@ HI = [
 ('और डग हैन्सन अब भी वहीं हैं, बस आपसे थोड़ा नीचे।', ''),  # 145
 ('आप उतर सकते हैं। या रुक सकते हैं।', "'wait' = रुक सकते (fits 2.6 s; इंतज़ार would overrun)."),  # 146
 ('आप क्या करते?', 'Statement card: the question, in silence. Scripted 3 s pause after.'),  # 147
-('Decision Altitude पर अगली बार: लुक्ला, रनवे जहाँ दूसरा मौक़ा नहीं। सब्सक्राइब कीजिए, ताकि अगले फ़ैसले पर आप साथ हों।', "NEW in v5 (channel outro). 'Decision Altitude' kept in English (channel name; spoken as डिसिज़न ऑल्टिट्यूड). Warm, not salesy. Full dub: tightened (wording_changes_full.md)."),  # 148
+('Decision Altitude पर अगली बार: मनास्लू, चोटी से स्की करके नीचे। सब्सक्राइब कीजिए, ताकि अगले फ़ैसले पर आप साथ हों।', "CHANGED in v7 (5 Nov 2026): the next episode is Manaslu, 2022 (was Lukla). Draft 'मनास्लू, 2022, चोटी से स्की करते हुए नीचे।' needed ~18 % time-stretch in the slot, so the spoken year is dropped (it is on screen: 'Next episode: Manaslu 2022') and 'करते हुए' -> 'करके' (WORDING TO CHECK by a Hindi speaker). Second sentence unchanged (v5). 'Decision Altitude' kept in English (channel name; spoken as डिसिज़न ऑल्टिट्यूड)."),  # 148
 ('एक आख़िरी बात, जो याद रखने लायक़ है। उनकी पत्नी जैन आर्नल्ड बताती हैं, रॉब हॉल का ज़ोर था, कि टीम में हर कोई, हर शेरपा का नाम जाने।', "S61. 'widow' = पत्नी, 'insisted' = का ज़ोर था, 'everyone on his expedition' = टीम में हर कोई."),  # 149
 ('उनके लिए, ये इज़्ज़त की बात थी।', ''),  # 150
 ('सिर्फ़ वो गाइड नहीं, जो सुर्ख़ियों में आए। सिर्फ़ वो क्लाइंबर नहीं, जो मशहूर हुए।', ''),  # 151

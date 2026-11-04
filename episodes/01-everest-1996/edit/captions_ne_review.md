@@ -412,5 +412,11 @@ New translations written for this line (not yet reviewed by a native speaker). P
 ## Added 2 Nov 2026 (narration v5): cues 255–256, the closing "Next on Decision Altitude: Lukla… Subscribe" line
 New translations, not yet reviewed by a native speaker.
 
+## Changed 5 Nov 2026 (narration v7): cue 258, the next episode is now Manaslu, 2022 (was Lukla)
+English: "Next on Decision Altitude: Manaslu, / 2022, the ski down from the top." New Nepali (NOT reviewed by a native speaker):
+"अर्को पटक Decision Altitude मा: मनास्लु, सन् २०२२, / चुचुरोबाटै स्की गर्दै तल।" Please check that "चुचुरोबाटै स्की गर्दै तल"
+reads naturally (meaning: skiing down from the very summit) and the spelling मनास्लु. Cue 258/259 times moved to
+16:02.68–16:08.44 / 16:08.48–16:10.96 to follow the new English line; the cue 259 text is unchanged.
+
 ## Added 2 Nov 2026 (narration v6): cues 116–118, the mid-video subscribe line before Chapter 4
 New translations, not yet reviewed by a native speaker.

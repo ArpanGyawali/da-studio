@@ -27,8 +27,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 EP = HERE.parent
 REPO = EP.parent.parent
-TIMINGS = EP / "voice_test/full_v6/timings_v6.csv"
-WORDS = HERE / "words_v6.json"
+TIMINGS = EP / "voice_test/full_v7/timings_v7.csv"
+WORDS = HERE / "words_v7.json"
 REGISTRY = json.loads((HERE / "registry.json").read_text())
 # Ep01-Profile-SummitDay presets (remotion/src/MountainProfile/presets.ts), exported by
 # `node scripts/export-profile-presets.mjs` in remotion/.
@@ -128,6 +128,7 @@ FOOT = {  # graded Pexels clips (renders/01-everest-1996/footage), seconds
     "summit_ridge": 7.7, "plane_approach": 9.53, "blizzard_whiteout": 8.0,
     "heli_airborne": 4.43, "flags_slowmo": 10.07, "porters_close": 4.73,
     "lukla_16x9_teaser": 13.53,
+    "manaslu_16x9_teaser": 13.53,  # 5 Nov: slow push on the Manaslu base-camp photo (ffmpeg zoompan), end screen
     # second batch (graded 25 Oct, footage_edit.py)
     "headlamp_night": 8.93, "clouds_peak_storm": 12.37, "storm_clouds_dark": 8.93,
     "backpack_approach": 10.0, "tent_frost_wind": 4.83, "boudhanath_stupa": 8.0,
@@ -178,6 +179,7 @@ PHOTO = {
     "cwm_everest_lhotse": ("photos/western-cwm-everest-lhotse-6300m-angelisherpa.jpg", "Everest and Lhotse from 6,300 m in the Western Cwm, 2026 · Photo: AngeliSherpa, CC BY-SA 4.0"),
     "everest_aerial": ("photos/everest-aerial-scenic-flight-shankar.jpg", "Everest from a scenic flight, 2019 · Photo: shankar s., CC BY 2.0"),
     "lukla": ("photos/lukla-airport-twin-otter-sapkota.jpg", "Lukla Airport, 2026 · Photo: Nabin K. Sapkota, CC BY-SA 4.0"),
+    "manaslu": ("photos/manaslu-pratapgrg.jpg", "Manaslu, 2017 · Photo: Pratapgrg, CC BY-SA 4.0"),
     "southcol_above": ("photos/south-col-from-above-8500m-angelisherpa.jpg", "The South Col and Lhotse from above 8,500 m, 2026 · Photo: AngeliSherpa, CC BY-SA 4.0"),
     "everest_pyramid": ("photos/everest-summit-pyramid-kala-patthar-goutam1962.jpg", "Everest summit pyramid from Kala Patthar · Photo: Goutam1962, CC BY-SA 4.0"),
     "climber_dusk": ("photos/climber-dusk-7800m-angelisherpa.jpg", "A climber near 7,800 m at dusk, 2026 · Photo: AngeliSherpa, CC BY-SA 4.0"),
@@ -839,7 +841,7 @@ photo(A("And Doug Hansen is still out there", off=-0.2), "summit_ridge", "39", "
       kb(1.02, 1.1, 0, 0, 1, 2))
 # K09 reprise: the clock stops dead before the question. Read from the CURRENT mix's marker sheet
 # (it was a typed-in 948.43 that only matched narration v2-v5; v6 moved it).
-MARKERS = EP / "sound/mix/markers_v9.csv"
+MARKERS = EP / "sound/mix/markers_v10.csv"
 t_q = next(float(r.split(",")[2]) for r in MARKERS.read_text().splitlines() if ",K09 " in r)
 t_wwyd = min(t_q, A("What would you have done?", off=-0.4))
 comp(t_wwyd, "Ep01-Statement-WhatWouldYouDo", "69", "The question, in silence; the comment prompt fades up ~1.5 s after it",
@@ -848,11 +850,13 @@ comp(t_wwyd, "Ep01-Statement-WhatWouldYouDo", "69", "The question, in silence; t
             "secondaryAt": round(A("What would you have done?", edge="e") - t_wwyd, 2)})
 CHAPTERS.append((min(t_q, A("What would you have done?", off=-0.4)), "What would you have done?"))
 # ---- Closing CTA (narration v5, creator-approved): next episode + subscribe, BEFORE the memorial so it reaches
-# the viewers who leave once the story ends. Lukla over the line; the subscribe tag lands on "Subscribe".
-photo(A("Next on Decision Altitude", off=-0.3), "lukla", "—", "'Next on Decision Altitude: Lukla, the runway with no second try': Lukla's sloping runway, slow push",
-      kb(1.05, 1.18, 0, 2, -3, 0), grade="cold")
-ovl(A("Next on Decision Altitude", "Subscribe", off=-0.2), A("Next on Decision Altitude", edge="e", off=1.2), "SubscribeTag",
-    {"line": "Next episode: Lukla", "cta": "Subscribe"}, note="closing subscribe tag (over the Lukla still)")
+# the viewers who leave once the story ends. Narration v7 (5 Nov): the next episode is Manaslu, 2022 (was Lukla).
+# Manaslu over the line; the subscribe tag lands on "Subscribe".
+photo(A("Next on Decision Altitude", off=-0.3), "manaslu", "—", "'Next on Decision Altitude: Manaslu, 2022, the ski down from the top': Manaslu's summit, slow push",
+      kb(1.05, 1.17, 0, 1, 0, 3), grade="cold")
+# v7: the line ends 0.68 s later than v5's, so the tag now ends 0.85 s after it (971.56), still before the cut to the flags
+ovl(A("Next on Decision Altitude", "Subscribe", off=-0.2), A("Next on Decision Altitude", edge="e", off=0.85), "SubscribeTag",
+    {"line": "Next episode: Manaslu 2022", "cta": "Subscribe"}, note="closing subscribe tag (over the Manaslu still)")
 foot(A("There's one last thing worth remembering", off=-0.2), "flags_slowmo", "67", "Prayer flags (2x slow motion in the grade)", trim=0.0, rate=1.0)
 photo(A("For him, it was a matter of respect", off=-0.25), "basecamp_pan", "—", "'guides who made the headlines... climbers whose stories became famous': the camp, slow drift",
       kb(1.12, 1.16, 5, 0, 6, 0))  # framed left of the yak driver at the right edge
@@ -868,9 +872,9 @@ sh["props"]["closingAt"] = round(A("Fourteen names. Not background") - t_roll, 2
 CHAPTERS.append((t_roll, "The climbing Sherpas"))
 END_PAD = 1.0  # names hold this long after the last word, then the end screen
 t_end = NARRATION_END + END_PAD
-_add(t_end, "—", "End screen with the Lukla teaser in the 'Next episode' frame", kind="endscreen",
+_add(t_end, "—", "End screen with the Manaslu teaser in the 'Next episode' frame", kind="endscreen",
      props=copy.deepcopy(REGISTRY["Brand-EndScreen"]["props"]),
-     teaser="episodes/01/footage/lukla_16x9_teaser.mp4", teaserFrom=1.2, teaserSeconds=FOOT["lukla_16x9_teaser"])
+     teaser="episodes/01/footage/manaslu_16x9_teaser.mp4", teaserFrom=1.2, teaserSeconds=FOOT["manaslu_16x9_teaser"])
 dip(t_end, out=0.6, hold=0.15, inn=0.0, reason="into the end screen (it fades up itself)")
 
 # ===========================================================================

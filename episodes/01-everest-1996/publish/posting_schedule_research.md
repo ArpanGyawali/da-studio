@@ -93,7 +93,7 @@ link in a comment, not the post.
 
 - Consistency trains the audience; a single new upload followed by silence wastes the test traffic [5][7]. The playbook
   says never to promise "every week" unless real.
-- Recommendation: Shorts days 2–5 (as planned), one Community post/poll, then **Ep 02 (Lukla) on Sat 5 Dec 2026, 10:00 am
+- Recommendation: Shorts days 2–5 (as planned), one Community post/poll, then **Ep 02 (Lukla; superseded 4 Nov 2026: Ep 02 is now Manaslu 2022, see PUBLISHING_GUIDE) on Sat 5 Dec 2026, 10:00 am
   ET** (3 weeks after Ep 01, clear of Thanksgiving weekend), or Sat 12 Dec if not fact-checked by then. From then on a
   steady every-2–3-weeks rhythm on Saturdays is realistic for a one-person documentary channel.
 - Monetisation reality: ad revenue YPP needs 1,000 subscribers + 4,000 public watch hours in 12 months (or 10M Shorts

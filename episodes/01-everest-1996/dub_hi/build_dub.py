@@ -17,7 +17,7 @@ from lines_hi import HI
 
 END_OF_NARRATION = 1045.81  # end screen starts (edl s134, v6)
 
-rows = list(csv.DictReader(open(os.path.join(EP, 'voice_test/full_v6/timings_v6.csv'), encoding='utf-8')))
+rows = list(csv.DictReader(open(os.path.join(EP, 'voice_test/full_v7/timings_v7.csv'), encoding='utf-8')))
 
 # source IDs from script.md: match each English line to script quote lines
 script_lines = [l[2:] for l in open(os.path.join(EP, 'script.md'), encoding='utf-8') if l.startswith('> ')]

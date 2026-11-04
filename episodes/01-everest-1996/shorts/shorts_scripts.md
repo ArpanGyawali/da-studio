@@ -66,7 +66,7 @@ the narrator's (median f0 98.6 Hz), calm pitch spread, a natural rate; then leve
 
 > ▼ Full documentary ↗ [link]
 > Rob Hall's rule said turn back at one. At 2:10 he was still on the summit, and Doug Hansen was still climbing. Turn back at 1 PM, or wait for him? What would you have done?
-> Next on Decision Altitude: Episode 2, Lukla — the runway with no second try. Subscribe so you don't miss it.
+> Next on Decision Altitude: Episode 2, Manaslu 2022 — the ski down from the top. Subscribe so you don't miss it.
 
 **Facebook / Instagram caption**
 
@@ -107,7 +107,7 @@ the narrator's (median f0 98.6 Hz), calm pitch spread, a natural rate; then leve
 
 > ▼ Full documentary ↗ [link]
 > According to Jon Krakauer, two full oxygen bottles were waiting at the South Summit, but a radio call said they were empty. Would you have trusted the radio?
-> Next on Decision Altitude: Episode 2, Lukla — the runway with no second try. Subscribe so you don't miss it.
+> Next on Decision Altitude: Episode 2, Manaslu 2022 — the ski down from the top. Subscribe so you don't miss it.
 
 **Facebook / Instagram caption**
 
@@ -151,7 +151,7 @@ and Namba be.** | REUSE (11:33.0–11:35.0): "They let Weathers and Namba be." |
 
 > ▼ Full documentary ↗ [link]
 > At dawn on the South Col, the search party left Beck Weathers and Yasuko Namba where they lay. Weathers stood up that afternoon; Yasuko Namba died there. Triage to save the rest, or never leave them? Was it the right call?
-> Next on Decision Altitude: Episode 2, Lukla — the runway with no second try. Subscribe so you don't miss it.
+> Next on Decision Altitude: Episode 2, Manaslu 2022 — the ski down from the top. Subscribe so you don't miss it.
 
 **Facebook / Instagram caption**
 
@@ -196,7 +196,7 @@ OR DIE** | REUSE (9:14.5–9:24.9): "In his own words: "From the South Summit I 
 
 > ▼ Full documentary ↗ [link]
 > Lopsang Jangbu Sherpa was Scott Fischer's sirdar. He climbed without bottled oxygen, stayed with Fischer on the night of 10 May 1996, and wrote down what happened, a month before he died on the Lhotse Face. Had you heard his name?
-> Next on Decision Altitude: Episode 2, Lukla — the runway with no second try. Subscribe so you don't miss it.
+> Next on Decision Altitude: Episode 2, Manaslu 2022 — the ski down from the top. Subscribe so you don't miss it.
 
 **Facebook / Instagram caption**
 

@@ -129,10 +129,10 @@
 | s125 | 15:47 (947.47) | 950.62 | 3.1 | 51 | everest_cloud_aerial | 'Clouds are building in the valleys below': Everest's summit in cloud from a flight, cropped to the top band (no wing) |
 | s126 | 15:51 (950.62) | 957.84 | 7.2 | 39 | summit_ridge | 'just below you... You can go down. Or you can wait.': the summit ridge, tiny climbers (today) |
 | s127 | 15:58 (957.84) | 962.38 | 4.5 | 69 | Ep01-Statement-WhatWouldYouDo | The question, in silence; the comment prompt fades up ~1.5 s after it |
-| s128 | 16:02 (962.38) | 971.58 | 9.2 | — | lukla | 'Next on Decision Altitude: Lukla, the runway with no second try': Lukla's sloping runway, slow push |
+| s128 | 16:02 (962.38) | 971.58 | 9.2 | — | manaslu | 'Next on Decision Altitude: Manaslu, 2022, the ski down from the top': Manaslu's summit, slow push |
 | s129 | 16:12 (971.58) | 981.16 | 9.6 | 67 | flags_slowmo | Prayer flags (2x slow motion in the grade) |
 | s130 | 16:21 (981.16) | 990.44 | 9.3 | — | basecamp_pan | 'guides who made the headlines... climbers whose stories became famous': the camp, slow drift |
 | s131 | 16:30 (990.44) | 994.30 | 3.9 | 67a | porters_close | 'The people who made the climb possible' |
 | s132 | 16:34 (994.30) | 998.80 | 4.5 | — | icefall_climbers | 'the climbing Sherpas of both teams': climbers on the Icefall route (today) |
 | s133 | 16:39 (998.80) | 1045.81 | 47.0 | 70 | Ep01-SherpaRoll-Credits | The fourteen names, each as it is spoken; held through the last lines |
-| s134 | 17:26 (1045.81) | 1065.81 | 20.0 | — | endscreen | End screen with the Lukla teaser in the 'Next episode' frame |
+| s134 | 17:26 (1045.81) | 1065.81 | 20.0 | — | endscreen | End screen with the Manaslu teaser in the 'Next episode' frame |

@@ -40,9 +40,10 @@ if asr:
                "This recogniser is weak on Hindi; low scores flag lines to listen to, they are not proof of an error.")
 if mixm:
     out.append(f"- Mix: {mixm.get('mix_lufs')} LUFS integrated, true peak {mixm.get('true_peak_dbtp')} dBTP (ffmpeg: {mixm.get('ffmpeg_ebur128_I')} LUFS, "
-               f"{mixm.get('ffmpeg_true_peak')} dBFS peak); {mixm.get('samples')} samples = {mixm.get('seconds'):.3f} s, same as the English v9 mix: {mixm.get('equal_length')}.")
+               f"{mixm.get('ffmpeg_true_peak')} dBFS peak); {mixm.get('samples')} samples = {mixm.get('seconds'):.3f} s, same as the English {mixm.get('mix_version', 'v9')} mix: {mixm.get('equal_length')}; mix pinned to the v9 Hindi mix's global levels (only line 148 differs): {mixm.get('pinned', False)}.")
 out += ["\n## 1. Please decide\n",
         "- **Line 1**: the pilot wording drops 'दोपहर के' ('afternoon') to fit the cold open: \"" + plan["1"]["text"] + "\". The creator has not confirmed this yet.",
+        "- **Line 148 changed on 5 Nov 2026 (v7, next episode = Manaslu, 2022; please listen first):** now 'Decision Altitude पर अगली बार: मनास्लू, चोटी से स्की करके नीचे। सब्सक्राइब कीजिए, ताकि अगले फ़ैसले पर आप साथ हों।' The creator's draft first sentence 'मनास्लू, 2022, चोटी से स्की करते हुए नीचे।' needed about 18 % time-stretch (every take 3.7-4.8 s for a ~2.3 s gap), and 'मनास्लू, दो हज़ार बाईस, चोटी से स्की।' still needed 8.7-10 %, over the 8 % limit. So the dub drops the spoken year (it stays on screen: 'Next episode: Manaslu 2022' and the end screen) and says 'करके' for 'करते हुए'. Fallback that keeps the year but loses the hook: 'मनास्लू, दो हज़ार बाईस।' (fits with no stretch). Phrases 1 and 3 are the v6 audio; only phrase 2 is new (seed 9007, stretched x1.045). Please check that 'मनास्लू' and 'चोटी से स्की करके नीचे' sound natural.",
         "- **New lines** (English v5/v6 additions): lines 66-67 (mid-episode subscribe beat, then 'अब, वापस पहाड़ पर') and line 148 (outro; 'Decision Altitude' said in English as डिसिज़न ऑल्टिट्यूड). Check they sound warm, not salesy, and that the two subscribe asks do not feel repetitive.",
         "\n### Judgement calls in the wording\n",
         "- 1: 'afternoon' not said in the cold open (it is said in line 15).",

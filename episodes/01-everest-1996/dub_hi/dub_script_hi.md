@@ -695,9 +695,9 @@ Spellings follow `edit/captions_hi.srt` so the dub and the Hindi subtitles match
 आप क्या करते?  
 <small>What would you have done?</small>
 
-**148** `16:02.7` (Hindi 8.22 s, ends 0.09 s before the limit)  
-Decision Altitude पर अगली बार: लुक्ला, रनवे जहाँ दूसरा मौक़ा नहीं। सब्सक्राइब कीजिए, ताकि अगले फ़ैसले पर आप साथ हों।  
-<small>Next on Decision Altitude: Lukla, the runway with no second try. Subscribe, so you're there for the next decision.</small>
+**148** `16:02.7` (Hindi 8.28 s, ends 0.02 s before the limit, stretch 1.00 / 1.04 / 1.00)  
+Decision Altitude पर अगली बार: मनास्लू, चोटी से स्की करके नीचे। सब्सक्राइब कीजिए, ताकि अगले फ़ैसले पर आप साथ हों।  
+<small>Next on Decision Altitude: Manaslu, 2022, the ski down from the top. Subscribe, so you're there for the next decision.</small>
 
 **149** `16:11.8` (Hindi 9.34 s, ends 0.04 s before the limit, stretch 1.02 / 1.02)  
 एक आख़िरी बात, जो याद रखने लायक़ है। उनकी पत्नी जैन आर्नल्ड बताती हैं, रॉब हॉल का ज़ोर था, कि टीम में हर कोई, हर शेरपा का नाम जाने।  

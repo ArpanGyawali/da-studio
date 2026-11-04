@@ -1,0 +1,43 @@
+== v7_lines/takes/s10007
+h_k [00] manaslu -> manus lue
+      want: Next on Decision Altitude: Manaslu, 2022, the ski down from the top. Subscribe, so you're there for the next decision.
+      got:  Next on Decision Altitude, Manus Lue, 2022, the ski down from the top. Subscribe so you're there for the next decision.
+
+round file lines (section reroll-list):
+h_k 0
+== v7_lines/takes/s1007
+all chunks match
+== v7_lines/takes/s11007
+all chunks match
+== v7_lines/takes/s2007
+all chunks match
+== v7_lines/takes/s3007
+all chunks match
+== v7_lines/takes/s4007
+all chunks match
+== v7_lines/takes/s5007
+h_k [00] manaslu -> manus lu
+      want: Next on Decision Altitude: Manaslu, 2022, the ski down from the top. Subscribe, so you're there for the next decision.
+      got:  Next, on Decision Altitude, Manus Lu, 2022, the ski down from the top. Subscribe, so you're there for the next decision.
+h_kw [00] manaslu -> manus lu
+      want: Next on Decision Altitude: Manaslu, 2022, the ski down from the top. Subscribe, so you're there for the next decision.
+      got:  Next, on Decision Altitude, Manus Lu, 2022, the ski down from the top. Subscribe, so you're there for the next decision.
+
+round file lines (section reroll-list):
+h_k 0
+h_kw 0
+== v7_lines/takes/s6007
+all chunks match
+== v7_lines/takes/s7
+all chunks match
+== v7_lines/takes/s7007
+all chunks match
+== v7_lines/takes/s8007
+all chunks match
+== v7_lines/takes/s9007
+h_kw [00] you're -> you are
+      want: Next on Decision Altitude: Manaslu, 2022, the ski down from the top. Subscribe, so you're there for the next decision.
+      got:  Next on Decision Altitude, Manaslu 2022, the ski down from the top. Subscribe so you are there for the next decision.
+
+round file lines (section reroll-list):
+h_kw 0

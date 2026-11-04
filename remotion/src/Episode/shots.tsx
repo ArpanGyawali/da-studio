@@ -305,7 +305,7 @@ const FlowPlaceholder: React.FC<{ row: string; desc: string }> = ({
 };
 
 // ---------------------------------------------------------------------------
-// End screen with the Lukla teaser playing in the "Next episode" frame.
+// End screen with the next-episode teaser (Manaslu, 2022 since 5 Nov) playing in the "Next episode" frame.
 // ---------------------------------------------------------------------------
 export const EndScreenView: React.FC<{ shot: EndScreenShot }> = ({ shot }) => {
   const { fps } = useVideoConfig();
@@ -318,7 +318,7 @@ export const EndScreenView: React.FC<{ shot: EndScreenShot }> = ({ shot }) => {
         from={Math.round(shot.teaserFrom * fps)}
         durationInFrames={Math.round(shot.teaserSeconds * fps)}
         layout="none"
-        name="Lukla teaser"
+        name="Next-episode teaser"
       >
         <TeaserInSlot src={shot.teaser} slot={r} />
       </Sequence>

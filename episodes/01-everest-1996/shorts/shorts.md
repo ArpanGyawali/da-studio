@@ -18,7 +18,7 @@ Pipeline (all re-runnable): `build_shorts.py` → `timelines/` · `voice/make_sh
 Titles (all include "Everest 1996"): ① Everest 1996: His Own Rule Said Turn Back at 1 PM · ② Everest 1996: Two Full Oxygen
 Tanks, Reported Empty · ③ Everest 1996: Left for Dead on the South Col · ④ Everest 1996: The Sherpa Who Wouldn't Leave Him.
 Pinned comments start "▼ Full documentary ↗ [link]", then the binary question, and end with the subscribe line
-"Next on Decision Altitude: Episode 2, Lukla — the runway with no second try. Subscribe so you don't miss it."
+"Next on Decision Altitude: Episode 2, Manaslu 2022 — the ski down from the top. Subscribe so you don't miss it."
 (no schedule promise). Full texts in `shorts_scripts.md`. Previous renders: `da_shorts/v1/`, `v2/`, `v3/` (before the visual system v4 and the script revision of 2 Nov), `v4/`, `v5/` (before the 3 Nov final tweaks).
 Final tweaks (3 Nov): every Short opens on the date; coloured text has no plate (heavy dark stroke + shadow; small white text keeps its chip);
 each Short has a suspense motif from the episode SFX library that builds and cuts hard into exactly 1.0 s of digital silence before
