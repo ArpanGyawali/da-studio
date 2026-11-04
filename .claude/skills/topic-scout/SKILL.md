@@ -24,3 +24,8 @@ Goal: a ranked backlog so every episode is a story people already search for and
 ## Rules
 - Never copy titles from other channels verbatim; learn the pattern.
 - Keep the first 10–15 episodes in the Himalaya unless the user says otherwise.
+
+## Timing and current events (creator, 5 Nov 2026)
+- Before ranking, research what is in the news now and over the next 60 days (fresh disasters, rescues, investigation reports, film/series releases, round anniversaries), and pull the last 3–6 months of Wikipedia pageviews for each candidate: a rising curve beats a high flat one.
+- Verify every news peg against the original article before it changes the ranking.
+- Score "story strength" too: one real protagonist, a clear decision, a twist; a topic with demand but no decision is not an episode.

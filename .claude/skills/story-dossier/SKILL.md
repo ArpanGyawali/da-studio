@@ -21,3 +21,9 @@ Reply with: the one-line story, the protagonist and second perspective, the 3 st
 ## Rules
 - Never build the story from a single book or another creator's video.
 - Use names respectfully and consistently.
+
+## Story first (creator, 5 Nov 2026)
+- From the first search, hunt for what makes a gripping video, not only facts: decisions under uncertainty, reversals, ironies, ticking clocks, stakes, "don't!" moments, things most viewers don't know. Every one still needs a source. Add a "Twists and hooks" list (8+ items, sourced, with why each grips) and "Story shape notes" mapping the material to the 7 beats.
+- Use the YouTube comments of competing videos (topic-scout landscape) as a list of viewer questions the dossier must answer.
+- Always run a second, fresh "gap sweep" after the first pass (a separate agent with a checklist). The first Manaslu pass missed a CC BY talk by the protagonist. Check: usable media with verified licences (Wikimedia Commons *including the protagonist's Wikipedia page image*, YouTube `videoLicense=creativeCommon` on official channels only, Flickr — reject NC licences for the monetised channel); the protagonist's own voice (talks, interviews, podcasts, posts); later fuller accounts by witnesses; local-language press (Nepali: Kantipur, Setopati, Onlinekhabar Nepali; translate key lines); other eyewitnesses; history of the place; anything that closes open [VERIFY] items. Write `research/gap_search.md`.
+- Notebook/AI-search summaries from the creator are leads: open the linked pages and check each claim before adding it.

@@ -17,7 +17,7 @@ description: Draft a 15–22 minute episode script in the channel's 7-beat struc
    - single-number constraint ("One runway. One attempt. No go-around.")
    Avoid the hook type used in the previous episode.
 2. Tell the story through the protagonist named in the dossier, and give the dossier's second perspective real airtime (not a single line).
-3. Draft the full script in `script.md` following the 7 beats in CLAUDE.md. Target 2,300–3,300 words. Spoken English: short sentences, one idea each, no filler like "in this video".
+3. Draft the full script in `script.md` following the 7 beats in CLAUDE.md. Length is whatever the story needs: about 15–17 min (~2,000–2,600 words) is a guide, under 15 is fine; never pad (creator, 5 Nov 2026). Spoken English: short sentences, one idea each, no filler like "in this video".
 4. End every factual sentence with its source ID, e.g. (S3) or (R1).
 5. Insert `[MID-ROLL]` after a reveal roughly every 3–4 minutes and a re-hook between minutes 1 and 3.
 6. Propose 3 titles (under 60 characters, specific, curiosity gap, no clickbait lies) and 3 thumbnail concepts (one big object or place, ≤4 words of text, no real victims' faces).
@@ -34,3 +34,17 @@ description: Draft a 15–22 minute episode script in the channel's 7-beat struc
 - Memoir-only quotes are attributed on screen as recollection ("as X recalled in *Book*") and stay `[VERIFY]` until the creator checks them against the book.
 - Vary structure details between episodes so no two videos feel templated.
 - Say a disputed fact once in narration where it matters; elsewhere rely on a small on-screen tag. Never choose an outlier source to sound cleaner.
+
+## Make it gripping (creator, 5 Nov 2026)
+The script decides engagement: intense, expressive, hooking, never a report. Read `docs/script_craft.md` first and use its cue vocabulary and retention map.
+- Open loops: the cold open plants a question answered late; open a new small loop before closing an old one (~every 60–90 s).
+- "But / so" between beats, never "and then". End chapters on an image or a quote, not a summary.
+- Present tense for the decisive day; past tense for background and aftermath.
+- Specific sourced detail over adjectives ("tragic", "incredible" are banned); one vivid detail per scene.
+- Rhythm: background sentences ~12–14 words; the shortest sentences only at the turn and the climax. Write silence in ([BEAT], [HOLD], [DROP MUSIC]).
+- The second perspective gets scenes, not lines.
+- Use the protagonist's own recorded voice (CC-licensed clips) at the strongest beats.
+- Never place a lens break inside the climax; put it where it answers the question viewers have just been left with.
+- Never place a mid-roll right after a death; drop an ad slot rather than break the climax.
+- Tension from the decision and the clock, never from injury.
+- After the draft, do a second "script doctor" pass against `docs/script_craft.md` before it goes to the creator.

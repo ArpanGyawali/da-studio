@@ -16,3 +16,8 @@ description: For each decision point in an episode dossier, find credible resear
 - No unsourced pop psychology. If evidence is weak, say so or drop the point.
 - Explain, don't judge: "smart, experienced people do this because…" not "they were reckless".
 - Medical facts are educational only — no advice or dosages.
+
+## Make it interesting (creator, 5 Nov 2026)
+- Prefer research built on real accident or expedition data, with one vivid number the viewer will remember.
+- Do not reuse the previous episodes' behaviours or papers; read their lens breaks first.
+- Offer one alternative behaviour per break so the creator can choose; keep each break ≤75 s and conversational.

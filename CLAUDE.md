@@ -23,7 +23,7 @@ Every episode stops 2–3 times to explain the human behaviour behind a decision
 6. Aftermath: who lived, who didn't, what changed
 7. Close: "what would you have done?" + one short reflection, never a lecture
 
-Long episodes: 15–22 min. Place a natural pause every 3–4 min (after a reveal) where a mid-roll ad fits. Re-hook the viewer between minutes 1 and 3.
+Long episodes: whatever the story needs; about 15–17 min is a guide and under 15 is fine; never pad (decided 5 Nov 2026). Place a natural pause every 3–4 min (after a reveal) where a mid-roll ad fits. Re-hook the viewer between minutes 1 and 3.
 
 Explainer and data episodes (`death-zone`, `deadliest-peak`) do not fit the 7 beats. Their structure is not decided yet: do not script them until the creator decides.
 
@@ -34,6 +34,7 @@ Explainer and data episodes (`death-zone`, `deadliest-peak`) do not fit the 7 be
 - Books and memoirs are leads, not the backbone. Never narrate a book's story or follow its structure.
 - A script may quote a line that appears only in a memoir, attributed on screen as recollection ("as Beck Weathers recalled in *Left for Dead*"). List the book in `sources.md` with page number. The quote must be checked word-for-word against a copy of the book; until then it stays `[VERIFY]`.
 - Mark anything unverified as `[VERIFY]`. A script with `[VERIFY]` left in it is not ready to record.
+- Story first (decided 5 Nov 2026): facts serve a gripping story, they must not make it boring. Dramatic framing, scene-setting and inferences consistent with the sources are fine without word-for-word evidence; fact-check stays hard only on quotes, numbers, dates, names, invented events and blame. Research hunts for twists and decisions from the start, and every dossier gets a second gap sweep (see the story-dossier skill).
 
 ## Tone and safety
 - Calm, serious narrator. Respect the dead: full names, no mockery, no blame without evidence.

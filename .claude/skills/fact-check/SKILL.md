@@ -14,3 +14,10 @@ description: Check every factual claim in an episode script or Shorts script aga
 
 ## Output
 Reply with counts (✅/⚠️/❌), the list of fixes, and a clear verdict: "ready to record" only when there are no ❌ and no `[VERIFY]` left.
+
+## Calibration (creator, 5 Nov 2026): don't be too hard
+The goal is a gripping episode that is never provably wrong, not a citation audit.
+- Keep, and mark ✅ "narrative, consistent": scene-setting, present-tense staging, rhetorical questions, dramatic bridges and reasonable inferences that fit the sources, even without a word-for-word citation. Paraphrase outside quotation marks is fine unless it changes the meaning.
+- ❌ only for: words in quotation marks that differ in meaning from the source; wrong numbers, dates, times or names; a claim that contradicts a source; invented specific events; blame stated as fact; anything a viewer could later prove false.
+- ⚠️ only for real source disagreements that still lack an on-screen hedge.
+- Report the few items that truly matter first; put polish in a separate "optional" list. Suggest a fix that keeps the line's energy, not a flatter version.
