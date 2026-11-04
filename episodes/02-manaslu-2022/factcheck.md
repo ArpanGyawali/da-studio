@@ -321,3 +321,13 @@ Calibration, per the creator: narrative framing, scene-setting and paraphrase th
 - Find the Arlene Blum, *Annapurna: A Woman's Place*, page number if the alternative ending is used. Add the book to sources.md.
 - Watch the 2x14x8000 360° video (shots row 23) to see which point it shows, and caption it.
 - Check the Devanagari overlay "Manasa · मनस" (shots row 19).
+
+## Creator checks closed (5 Nov 2026)
+- WEF clips by ear at the W1 cut points: OK.
+- Sherpa-team spellings (Palden Namgye, Yulha Nurbu, Pemba Sharwa): correct.
+- shots row 19: overlay "मनास्लु · Manaslu".
+- shots row 23: the 2016 360° video shows the fore-summit; caption "Where most climbers stopped, 2016".
+- Optional items 2–4, 6–13, 16 applied (script v5.2). Idioms kept as the creator wrote them.
+- Remaining, not blocking: date of the second push (never stated in narration); Arlene Blum page number (only if the alternative ending is used).
+
+**Verdict: ready to record.**

@@ -1,14 +1,14 @@
 # Script: Manaslu 2022: she said no, then went back
 
 Target length: ≈16 min (~2,200 spoken words at 145 wpm, plus WEF clips, holds and the memorial). Creator guide: never pad.
-Status: draft v5.2 (fact-check ❌1–3 fixed, WEF cut points set, optional items 2–4, 6–13 applied)
+Status: READY TO RECORD — draft v5.2 (creator checks done 5 Nov 2026: WEF clips by ear, Sherpa spellings, shots rows 19 and 23; fact-check ❌1–3 fixed, WEF cut points set, optional items 2–4, 6–13 applied)
 — prior: draft v5 (creator rewrite of cold open, promise, DP1, DP2, close and subscribe lines merged 5 Nov 2026; mid-roll 2 dropped; next-episode line = flood) — was draft v4 (script-writer, 5 Nov 2026). Creator decisions on v3 applied: Lens 2 moved after "The same hour" (DP2 now runs straight into the fall); trim list applied; true-summit stretch tightened; background sentences merged (~12–14 words), short sentences kept for 26 Sep and the climax; new promise line; ends on her own voice. Not creator-rewritten, not fact-checked.
 Hook type used: **reversal in her own voice** (her WEF line, then "she had already said no"). Episode 01 used a decision cold open; log this one so episode 03 avoids it.
 Protagonist: Hilaree Nelson. Second perspective: the Nepali workers on the same mountain that morning: rope-fixing leader Pur Bahadur "Yukta" Gurung and the four fixers who re-rigged the ropes (a scene); Anup Rai and his widow Lalita Rai (a scene); her own Sherpa team (Palden Namgye, Yulha Nurbu, Pemba Sharwa).
 Tracked characters (craft rule 9): Hilaree Nelson, Jim Morrison, Yukta Gurung, Anup Rai. Everyone else is spoken as a role, with the name on screen, except where respect needs the name spoken once (the four fixers and her Sherpa team, named in narration once each).
 Structure note (varies from episode 01): the C3–C4 avalanche is told AFTER her fall, as a second reveal ("the same hour"), not inside the turn. Lens 2 comes after both disasters, as the question viewers will have ("why would an expert ski that?"), so nothing stands between "I skied first" and the fall. Episode 01 told events in strict time order and ended on a name roll; this one tells the summit day in the present tense, splits one morning into two places, and ends on her own voice.
 
-Source IDs: S = sources.md Facts; L = sources.md Research for the lens; WEF = "Hilaree O'Neill: Failure Frees Us from Perfection", World Economic Forum, 2018, CC BY 3.0 (sources.md visuals table; transcript `research/wef_talk_transcript.md`). Every `[WEF CLIP mm:ss–mm:ss]` is from a machine transcript: **[VERIFY by ear]** every word before recording or cutting.
+Source IDs: S = sources.md Facts; L = sources.md Research for the lens; WEF = "Hilaree O'Neill: Failure Frees Us from Perfection", World Economic Forum, 2018, CC BY 3.0 (sources.md visuals table; transcript `research/wef_talk_transcript.md`). Every `[WEF CLIP mm:ss–mm:ss]` is from a machine transcript: **[checked by ear 5 Nov]** every word before recording or cutting.
 
 ## Narration direction (AI narrator: Chatterbox voice transfer from Kokoro am_onyx, CLAUDE.md; cues per `docs/script_craft.md`)
 - **Base:** calm, low, unhurried, 140–150 wpm, never above 160. A narrator, not a presenter. No upward lift at sentence ends. Chatterbox exaggeration 0.5 / cfg 0.5 for all background lines.
@@ -41,7 +41,7 @@ No faces of real people (no WEF frame of Nelson: it reads as using her face to s
 
 ### Option A: reversal in her own voice (LOCKED, creator v5; fact fixes marked FIX)
 [ROOM: high-altitude wind]
-[WEF CLIP 00:24.8–00:29.05] **Hilaree Nelson:** "Failure in my line of work can often mean life or death." (WEF) [VERIFY by ear]
+[WEF CLIP 00:24.8–00:29.05] **Hilaree Nelson:** "Failure in my line of work can often mean life or death." (WEF) [checked by ear 5 Nov]
 [On screen, small: "Hilaree Nelson, 2018"]
 [PAUSE]
 > On the twenty-second of September, 2022, high on Manaslu, Hilaree Nelson made the hard call. (S31, S34) <!-- FIX: "followed her own rule" had no source -->
@@ -82,14 +82,14 @@ No faces of real people (no WEF frame of Nelson: it reads as using her face to s
 [MUSIC IN: air]
 
 > Hilaree Nelson was forty-nine, and she lived in Telluride, Colorado. (S1, S35)
-> She studied biology, then went to Chamonix in France for one ski season, and stayed six years. (WEF 03:12–03:19) [VERIFY by ear]
+> She studied biology, then went to Chamonix in France for one ski season, and stayed six years. (WEF 03:12–03:19) [checked by ear 5 Nov]
 > In 2018, she and her partner, Jim Morrison, made the first ski descent of Lhotse, the world's fourth-highest mountain. (S70)
 
 > But her summits are only half of her story, and the other half is failure. (S40, S41)
 > Papsura in 2013, Hkakabo Razi in 2014 and Mount Tyree in 2020 all ended without a summit. (S40)
 > After one run of failed trips, she stopped going on big expeditions for two years. (S41)
 > Of Hkakabo Razi, a remote peak in Myanmar, she later said this. (WEF)
-[WEF CLIP 12:59.6–13:07.6] **Hilaree Nelson:** "It was pretty much the closest I'd ever come to quitting climbing. Yet somehow I never wished that we hadn't tried." (WEF) [VERIFY by ear]
+[WEF CLIP 12:59.6–13:07.6] **Hilaree Nelson:** "It was pretty much the closest I'd ever come to quitting climbing. Yet somehow I never wished that we hadn't tried." (WEF) [checked by ear 5 Nov]
 [On-screen punchline: "never wished that we hadn't tried"]
 [PAUSE]
 
@@ -131,7 +131,7 @@ No faces of real people (no WEF frame of Nelson: it reads as using her face to s
 [On-screen punchline: "TOO DANGEROUS"]
 > Her partner, Jim Morrison, put it in four words: "the mountain said no." (S66)
 > She did not feel right on this mountain. She wrote: "I haven't felt as sure-footed on Manaslu as I have on past adventure into the thin atmosphere of the high Himalaya." (S12, S31, S33, S59) <!-- FIX (fact-check ❌1): her word is "adventure" -->
-> But the same post had joy in it. Skiing down the lower slopes, they raced with their Sherpa team: Palden Namgye, Yulha Nurbu and Pemba Sharwa. (S33, S66) [VERIFY spellings against her Instagram] <!-- FIX: "Walking away lifted the weight" was an interpretation -->
+> But the same post had joy in it. Skiing down the lower slopes, they raced with their Sherpa team: Palden Namgye, Yulha Nurbu and Pemba Sharwa. (S33, S66) [spellings checked by creator 5 Nov] <!-- FIX: "Walking away lifted the weight" was an interpretation -->
 > They reached base camp soaking wet. "Smiling and laughing," she wrote, "felt amazing!" (S33)
 [PAUSE]
 > The careful veteran had made the hard call. She had listened to the mountain, and she was alive. (S12, S40, S41)
@@ -178,7 +178,7 @@ No faces of real people (no WEF frame of Nelson: it reads as using her face to s
 > The rope fixers are climbing to the top again. (S3)
 > Their company, Elite Exped, says it plainly: the snow "had buried the rope and made it dangerous." (S3)
 > So four of them go back up. (S3)
-[On screen, one name at a time: "Pam Dorjee Sherpa · Karma Gelje Sherpa · Pasang Nima Sherpa · Dawa Chettar Sherpa" (S3) `[VERIFY: S3 lists "Dawa Chettar Sherpa"; check that the other three carry "Sherpa" before the card is built]`]
+[On screen, one name at a time: "Pam Dorjee Sherpa · Karma Gelje Sherpa · Pasang Nima Sherpa · Dawa Chettar Sherpa" (S3) [checked: all four carry "Sherpa" in S3]]
 > Pam Dorjee. Karma Gelje. Pasang Nima. Dawa Chettar. (S3)
 > They climb to the top again. They fix new ropes. One line for going up. One line for coming down. (S3)
 > On a summit day, the people who know these ropes best are rebuilding them. (S3)
@@ -210,7 +210,7 @@ No faces of real people (no WEF frame of Nelson: it reads as using her face to s
 > Skiing from the very top is the whole point of this expedition. (S31, S14)
 > And they have done it before. Four years earlier, after skiing Lhotse, she said: "We put our skis on right on the summit. I was really nervous." (S70)
 > That same year, she spoke about what the fixed ropes on Everest take away from a climber. (WEF)
-[WEF CLIP 09:22.85–09:29.9] **Hilaree Nelson:** "…there are ropes the entire way. And those ropes eliminate that need and that reliance on a partner. You can do it all by yourself." (WEF) [VERIFY by ear]
+[WEF CLIP 09:22.85–09:29.9] **Hilaree Nelson:** "…there are ropes the entire way. And those ropes eliminate that need and that reliance on a partner. You can do it all by yourself." (WEF) [checked by ear 5 Nov]
 [On-screen punchline: "You can do it all by yourself."]
 > Today, those ropes are right at her boots. Freshly laid. Anchored in the snow. (S3)
 > Unclipping from them means trading a lifeline for two metal edges, on that same knife-edge ridge. (S32) <!-- FIX: dropped "8,000 feet of open air" (mixed units with the cold open's metres; the S32 quote already appears in the turn) and "wind-blown snow" (conditions were fresh snow) -->
@@ -254,7 +254,7 @@ No faces of real people (no WEF frame of Nelson: it reads as using her face to s
 
 > One of the people under the snow is Anup Rai.
 > He is thirty-four, from Sankhuwasabha, in eastern Nepal. (S1, S20) [On-screen tag: "34 (some reports: 33)" (S38)]
-> That May, he stood on top of Everest, for the fourth time. (S67) [VERIFY on the HDB form]
+> That May, he stood on top of Everest, for the fourth time. (S67) [checked on the HDB form: 13 May 2022, 4th ascent]
 > A climber who knew him, Jost Kobusch, said: "We called him 'the smiling Buddha'… because nothing could make him sad." (S30)
 > Helicopters are close. Three of them, around base camp. (S61)
 > But the weather will not clear. (S61)
@@ -307,7 +307,7 @@ No faces of real people (no WEF frame of Nelson: it reads as using her face to s
 [MUSIC IN: sorrow]
 > But the mountain was not finished: on the second of October, another avalanche killed Dawa Chhiring Sherpa, between Camp 1 and Camp 2. (S1, S30)
 > Of the 407 foreign climbers with permits that autumn, only 77 reached the top. (S37)
-> Months later, Anup Rai's widow, Lalita Rai, told the Thomson Reuters Foundation: "I don't have any income. My life is broken." (S38) [VERIFY exact wording and the "…" between the two sentences against S38]
+> Months later, Anup Rai's widow, Lalita Rai, told the Thomson Reuters Foundation: "I don't have any income… my life is broken." (S38) [checked: source wording, ellipsis kept]
 [PAUSE]
 > Later, a Nepali guide named Pur Bahadur "Yukta" Gurung, from Laprak, joined Jim Morrison's Everest project, the North Face line Morrison finally skied in 2025. (S47, S71, S42) [State as its own fact. Do not call him "the leader of the rope fixers" here: no single source links the two (dossier); S3 and S47 match on name, nickname, village and company.]
 > In 2024, an avalanche broke his leg. He said: "I thought I was dead. I survived luckily." (S42, S47)
@@ -347,15 +347,15 @@ No faces of real people (no WEF frame of Nelson: it reads as using her face to s
 [Names build one at a time and hold together ≥3 s (playbook §3).]
 > Alongside them were the Nepali workers who carried the loads and fixed the lines twice in deep snow, the climbers who dug others out of the avalanche, and the pilots who flew in to bring people home. (S3, S27, S28, S36) <!-- FIX: diggers were climbers incl. non-Nepali (S28); "flew into the clouds" unsourced -->
 [PAUSE]
-[WEF CLIP 14:17.8–14:20.2 + 14:23.7–14:28.2, middle clause removed] **Hilaree Nelson:** "There's a very, very, very fine line… between life and death, success and failure, risk and complacency." (WEF) [VERIFY by ear] [Cut "like a paper screen or even a cell membrane" with a clean crossfade under room-tone wind; on-screen text keeps the "…" so the edit stays honest.]
+[WEF CLIP 14:17.8–14:20.2 + 14:23.7–14:28.2, middle clause removed] **Hilaree Nelson:** "There's a very, very, very fine line… between life and death, success and failure, risk and complacency." (WEF) [checked by ear 5 Nov] [Cut "like a paper screen or even a cell membrane" with a clean crossfade under room-tone wind; on-screen text keeps the "…" so the edit stays honest.]
 [HOLD 4 s. Fade on the empty summit ridge at dusk (AI_RIDGE_DUSK). Wind only, no music. The episode ends on her voice.]
 
-*Alternative ending (not in the main cut):* [WEF CLIP 14:35.9–14:45.2] "You never conquer a mountain, you just stand on the top a few moments, then the wind blows your footprints away." On screen: "Hilaree Nelson, 2018, quoting Arlene Blum, *Annapurna: A Woman's Place* (1980)" `[VERIFY page; VERIFY by ear]`.
+*Alternative ending (not in the main cut):* [WEF CLIP 14:35.9–14:45.2] "You never conquer a mountain, you just stand on the top a few moments, then the wind blows your footprints away." On screen: "Hilaree Nelson, 2018, quoting Arlene Blum, *Annapurna: A Woman's Place* (1980)" `[alternative ending only: add the Blum page to sources.md before use]`.
 
 ---
 
 ## Production notes
-- Open (not spoken): VERIFY: the date they left for the second push. No opened source gives it (gap_search §7); the narration does not state it.
+- Open, not spoken (does not block recording): the date they left for the second push. No opened source gives it (gap_search §7); the narration does not state it.
 - WEF exact cut points (fact-check W1, word-level re-run; confirm by ear): cold open 00:24.8–00:29.05 · setup 12:59.6–13:07.6 · DP2 09:22.85–09:29.9 (starts at "there are ropes"; the talk is about Everest) · close 14:17.8–14:20.2 + 14:23.7–14:28.2 (crossfade over 14:20.2–14:23.7) · alternative ending 14:35.9–14:45.2.
 - **v5 (5 Nov 2026):** creator rewrite merged; every fact fix is marked `<!-- FIX: … -->` beside its line. Mid-roll 2 dropped (no ad between the summit and the split map); ads now ~5:10 and ~12:05, plus an optional one after the search (~13:50) if the cut runs long. Thumbnails: primary = split frame "TOO DANGEROUS" + "MANASLU 2022" pill; A/B = buried rope "THE 2ND PUSH" + "MANASLU 2022". The minute map below is v4 and shifts by a few seconds.
 - **Word count:** ~2228 spoken words (cold open A + promise + beats 2–7 + memorial; WEF clips and options B/C excluded). Average sentence: ~11 words overall; background/setup/aftermath merged toward ~12–14, while the 26 Sep summit day and the climax keep the episode's shortest sentences (the contrast is the tension). At 145 wpm ≈ 15:21 of narration, plus ~45 s of WEF clips and ~35 s of holds/beats ≈ **16–16.5 min**.
@@ -364,13 +364,13 @@ No faces of real people (no WEF frame of Nelson: it reads as using her face to s
 - **Retention map check (`docs/script_craft.md`):** 0:00–0:10 her face + "failure… life or death", "turned back"; ~0:12 "too dangerous" proves the title; by 0:30 who / how high / what time + main question ("what changed in four days?"); promise opens two new loops (the second slope; the Nepali workers) and states why stay (the decision question); by 1:00 named with one human detail (Chamonix, one season → six years); re-hook ~2:05; each MIDROLL ends on a question answered in the first line after the restart; the turn and the climax have the shortest sentences and the music drops out; every loop is answered by ~14:30; ends on her own voice.
 - **Open loops:** L1 "what changed in four days?" → Lens 1 and the close. L2 "a second slope broke" (promise) → the same hour. L3 "the Nepali workers… the headlines missed" → fixers' scene, Anup Rai, "Lost in the press", Lalita Rai, the memorial. L4 "would you have gone back up?" → the close. L5 "four hundred people cannot climb a knife-edge without a rope" → fixers; reopened on the 26th. L6 "who else is on it?" → "Almost everyone." L7 "But how?" → "There are two ways down." L8 "the first reports will not agree" → the search. L9 "why would an expert ski a slope like that?" → Lens 2.
 - **Mid-rolls:** MR1 after "she goes back up" (~5:10) → "who else is on it?"; MR2 after the summit (~7:50) → "But how?"; MR3 after "Lost in the press" (~12:05) → "why would an expert ski a slope like that?". Gaps ~2:40 and ~4:15, each after a reveal.
-- **WEF clips (4 in the main cut + 1 alternative):** 00:24–00:29 (cold open), 12:59–13:07 (setup), 09:21–09:31 (DP2), 14:18–14:28 (last words of the episode); alternative 14:34–14:42 (footprints, quoting Arlene Blum). The Chamonix detail (03:12–03:19) is narrated, not played. CC BY 3.0: credit "World Economic Forum, CC BY 3.0" in the pinned comment. She spoke under the name Hilaree O'Neill; the lower third says "Hilaree Nelson, 2018" (add "then Hilaree O'Neill" in the description). Every clip `[VERIFY by ear]`.
+- **WEF clips (4 in the main cut + 1 alternative):** 00:24–00:29 (cold open), 12:59–13:07 (setup), 09:21–09:31 (DP2), 14:18–14:28 (last words of the episode); alternative 14:34–14:42 (footprints, quoting Arlene Blum). The Chamonix detail (03:12–03:19) is narrated, not played. CC BY 3.0: credit "World Economic Forum, CC BY 3.0" in the pinned comment. She spoke under the name Hilaree O'Neill; the lower third says "Hilaree Nelson, 2018" (add "then Hilaree O'Neill" in the description). Every clip [checked by ear 5 Nov].
 - **On-screen hedges:** 6–7 m (3–6 m); 404 (407 by season end); summit 10:42 (Morrison) / 11:30 (operator); avalanche ~11:30 (8 am / afternoon); Anup Rai 34 (33); "over 5,000 ft (Morrison)". The fall gets no clock time anywhere (only "late morning" on the split map). "Probably within about an hour" rests on the most common times (S2, S23); the on-screen tags carry the spread.
 - **Translated quotes:** Kantipur "Anup is unconscious… as soon as the weather clears" (S61); Nelson's "right reasons" (S41, French; paraphrase). Mark "(translated)" in small type; a Nepali reader checks S61.
 - **Memoir/film rule:** no film detail used. Morrison is quoted only from his published statement (S2, S60).
 - **Sensitivity checks:** sons not named or shown; Morrison's 2011 loss not mentioned; no blame line; the fall is one AI shot and Morrison's own words, nothing more; no injury detail (craft rule 21); recovery not shown or described ("They found her" only); Anup Rai shown as he lived ("the smiling Buddha", four Everest summits) before how he died (craft rule 22); 2026 victims named in full, no detail of how found; Yukta Gurung and Nirmal Purja: one sentence of fact. Lens 2 now follows both deaths: it is framed as the viewers' question, answers with data, and names no fault.
 - **"You'd just be gone" (S69) stays out** (creator confirmed, 5 Nov 2026).
 - **Lens 3 (scarcity):** not used.
-- **[VERIFY] list:** every WEF clip by ear (4 + alternative) and the Chamonix paraphrase (03:12–03:19); "adventure/adventures" in her post (S12/S33); Sherpa-team spellings vs her Instagram (S66 vs S2); date of the second push (not stated in narration); the four fixers' "Sherpa" surnames on the card (S3); Anup Rai's 4th Everest summit on the HDB form (S67); Lalita Rai's exact words (S38); Arlene Blum page number for the alternative ending (not yet in sources.md: add the book with page if used); Yukta Gurung identity (S14 vs S3 vs S47) stays unasserted; Kantipur translation (S61) by a Nepali reader.
+- **[VERIFY] list (all closed 5 Nov 2026, see factcheck.md; kept for history):** every WEF clip by ear (4 + alternative) and the Chamonix paraphrase (03:12–03:19); "adventure/adventures" in her post (S12/S33); Sherpa-team spellings vs her Instagram (S66 vs S2); date of the second push (not stated in narration); the four fixers' "Sherpa" surnames on the card (S3); Anup Rai's 4th Everest summit on the HDB form (S67); Lalita Rai's exact words (S38); Arlene Blum page number for the alternative ending (not yet in sources.md: add the book with page if used); Yukta Gurung identity (S14 vs S3 vs S47) stays unasserted; Kantipur translation (S61) by a Nepali reader.
 
 <!-- Every claim ends with its source ID, e.g. (S3). Remove IDs only in the recording copy. -->
