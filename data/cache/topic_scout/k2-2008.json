@@ -1,0 +1,138 @@
+{
+  "slug": "k2-2008",
+  "title": "K2 2008: the day the ropes were gone",
+  "region": "Karakoram",
+  "type": "mountain",
+  "status": "backlog",
+  "source": "backlog",
+  "wikipedia_article": "2008_K2_disaster",
+  "scanned_at": "2026-11-05",
+  "errors": [],
+  "wikipedia_resolved": "2008_K2_disaster",
+  "pageviews": {
+    "range": "20251101-20261031",
+    "months": 12,
+    "monthly_avg": 20524,
+    "last_month": 23574,
+    "peak_month": "2026-08",
+    "peak_views": 47938,
+    "series": {
+      "202511": 19697,
+      "202512": 21918,
+      "202601": 22227,
+      "202602": 18871,
+      "202603": 11406,
+      "202604": 12701,
+      "202605": 21964,
+      "202606": 18655,
+      "202607": 14347,
+      "202608": 47938,
+      "202609": 12996,
+      "202610": 23574
+    }
+  },
+  "yt_query": "2008 K2 disaster documentary",
+  "yt_query2": null,
+  "videos": [
+    {
+      "id": "TGA8LrIJEcI",
+      "title": "FATAL K2 DOCUMENTARY : A CRY FROM THE TOP OF THE WORLD",
+      "channel": "Fredrik Sträng",
+      "views": 1799701,
+      "published": "2024-11-29",
+      "age_years": 1.9,
+      "channel_subs": 51100,
+      "outlier": true
+    },
+    {
+      "id": "A0IB2pvjsHg",
+      "title": "The 2008 K2 Disaster - What REALLY Happened? (MARATHON)",
+      "channel": "Adventures Gone Wrong",
+      "views": 520303,
+      "published": "2024-12-30",
+      "age_years": 1.8,
+      "channel_subs": 139000,
+      "outlier": true
+    },
+    {
+      "id": "oSG3igkPb98",
+      "title": "The Night 11 Climbers Disappeared From the Face of the Earth",
+      "channel": "eXtreme",
+      "views": 512565,
+      "published": "2025-05-20",
+      "age_years": 1.5,
+      "channel_subs": 164000,
+      "outlier": true
+    },
+    {
+      "id": "LZt4hPS8OdU",
+      "title": "The TRAGIC Story Behind The K2 Disaster 2008",
+      "channel": "Disaster Stories",
+      "views": 496605,
+      "published": "2023-03-29",
+      "age_years": 3.6,
+      "channel_subs": 132000,
+      "outlier": true
+    },
+    {
+      "id": "yL2IqckY0n4",
+      "title": "K2 The killer summit 720p (BBC FOUR HD)",
+      "channel": "जटिल",
+      "views": 490832,
+      "published": "2018-04-21",
+      "age_years": 8.5,
+      "channel_subs": 877,
+      "outlier": true
+    },
+    {
+      "id": "VyQ5OkNph9M",
+      "title": "Cecilie Skog And The 2008 K2 Disaster: Trapped At 26,000 Feet With No Ropes",
+      "channel": "eXtreme",
+      "views": 429128,
+      "published": "2025-12-23",
+      "age_years": 0.9,
+      "channel_subs": 164000,
+      "outlier": false
+    },
+    {
+      "id": "4Rgg803WB1Q",
+      "title": "The Tragic 2008 K2 Disaster: What Really Happened? (Part 1)",
+      "channel": "Adventures Gone Wrong",
+      "views": 226280,
+      "published": "2024-08-30",
+      "age_years": 2.2,
+      "channel_subs": 139000,
+      "outlier": false
+    },
+    {
+      "id": "YQVpVT8c2Ok",
+      "title": "K2 The Killer Summit Full Documentary part 1 of 2",
+      "channel": "skylinenumber9",
+      "views": 140922,
+      "published": "2019-07-19",
+      "age_years": 7.3,
+      "channel_subs": 787,
+      "outlier": true
+    },
+    {
+      "id": "DO-Cl60KAhY",
+      "title": "The Horrifying Story of the 2008 K2 Mountaineering DISASTER On SAVAGE MOUNTAIN",
+      "channel": "Stuff That Happened",
+      "views": 81442,
+      "published": "2023-06-23",
+      "age_years": 3.4,
+      "channel_subs": 9470,
+      "outlier": true
+    },
+    {
+      "id": "5dliF-DK8vU",
+      "title": "The 2008 K2 Disaster: One of Mountaineering’s Deadliest Tragedies",
+      "channel": "Echoes of Enigma",
+      "views": 4604,
+      "published": "2025-03-01",
+      "age_years": 1.7,
+      "channel_subs": 38000,
+      "outlier": false
+    }
+  ]
+}

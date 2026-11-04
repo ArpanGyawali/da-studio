@@ -1,0 +1,138 @@
+{
+  "slug": "chamoli-2021",
+  "title": "Chamoli flood 2021",
+  "region": "Himalaya",
+  "type": "flood",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "2021_Uttarakhand_flood",
+  "scanned_at": "2026-11-05",
+  "errors": [],
+  "yt_query": "Chamoli 2021 flood documentary",
+  "yt_query2": null,
+  "videos": [
+    {
+      "id": "a2HRK1rXDbY",
+      "title": "Uttarakhand Flash Floods | Several Dead, Many Feared Trapped in Chamoli Tragedy | The Quint",
+      "channel": "The Quint",
+      "views": 172271,
+      "published": "2021-02-07",
+      "age_years": 5.7,
+      "channel_subs": 4160000,
+      "outlier": false
+    },
+    {
+      "id": "qFalSXuXLVE",
+      "title": "What caused the flash floods in Chamoli, Uttarakhand?",
+      "channel": "The Indian Express",
+      "views": 135203,
+      "published": "2021-02-13",
+      "age_years": 5.7,
+      "channel_subs": 4600000,
+      "outlier": false
+    },
+    {
+      "id": "W6Lw8_a4db0",
+      "title": "Uttarakhand Chamoli Flood 2021| Glacier Burst | Flash Flood | Himalaya Disaster | India",
+      "channel": "db LAB",
+      "views": 98222,
+      "published": "2021-02-07",
+      "age_years": 5.7,
+      "channel_subs": 508,
+      "outlier": true
+    },
+    {
+      "id": "w1GH7QEVgwM",
+      "title": "TERRIFYING VISUALS! Massive Flash Floods WIPE OUT Bridge In Chamoli, Uttarakhand",
+      "channel": "Republic World",
+      "views": 51547,
+      "published": "2026-08-10",
+      "age_years": 0.2,
+      "channel_subs": 7990000,
+      "outlier": false
+    },
+    {
+      "id": "f9LFngoTq2o",
+      "title": "Explainer | Landslide or Glacier Burst? What Exactly Triggered Chamoli Flash Floods? | The Quint",
+      "channel": "The Quint",
+      "views": 25782,
+      "published": "2021-02-09",
+      "age_years": 5.7,
+      "channel_subs": 4160000,
+      "outlier": false
+    },
+    {
+      "id": "AhvcRC3VaDo",
+      "title": "This Exact Disaster Hit India 5 Years Ago. Nobody Learned (Chamoli 2021)",
+      "channel": "Built by the Job",
+      "views": 20745,
+      "published": "2026-09-01",
+      "age_years": 0.2,
+      "channel_subs": 86,
+      "outlier": true
+    },
+    {
+      "id": "aFq6VQ9a1s4",
+      "title": "Uttarakhand: Flash Flood In Chamoli After Glacier Burst, Alert Declared Till Haridwar",
+      "channel": "The Logical Indian",
+      "views": 17193,
+      "published": "2021-02-07",
+      "age_years": 5.7,
+      "channel_subs": 120000,
+      "outlier": false
+    },
+    {
+      "id": "7ruVZtBJ4zM",
+      "title": "Chamoli Disaster(Floods) I Uttarakhand Glacial burst February 2021| CSTV",
+      "channel": "CIVIL SERVICES TV",
+      "views": 2036,
+      "published": "2021-02-08",
+      "age_years": 5.7,
+      "channel_subs": 1360,
+      "outlier": false
+    },
+    {
+      "id": "YNOG8F9uM0s",
+      "title": "Chamoli Cloudburst: Valley Bridge Swept Away in Flash Floods",
+      "channel": "The Earth News",
+      "views": 406,
+      "published": "2026-08-11",
+      "age_years": 0.2,
+      "channel_subs": 595000,
+      "outlier": false
+    },
+    {
+      "id": "96OfNwxpswc",
+      "title": "Cloudburst Triggers Massive Flash Floods in Uttarakhand's Chamoli #cloudburst #chamoli #uttarakhand ",
+      "channel": "Vantage_X",
+      "views": 82,
+      "published": "2026-08-11",
+      "age_years": 0.2,
+      "channel_subs": 1270,
+      "outlier": false
+    }
+  ],
+  "wikipedia_resolved": "2021_Uttarakhand_flood",
+  "pageviews": {
+    "range": "20251101-20261031",
+    "months": 12,
+    "monthly_avg": 1655,
+    "last_month": 861,
+    "peak_month": "2026-08",
+    "peak_views": 6074,
+    "series": {
+      "202511": 835,
+      "202512": 1039,
+      "202601": 715,
+      "202602": 892,
+      "202603": 582,
+      "202604": 567,
+      "202605": 837,
+      "202606": 815,
+      "202607": 783,
+      "202608": 6074,
+      "202609": 5857,
+      "202610": 861
+    }
+  }
+}

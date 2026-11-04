@@ -1,0 +1,168 @@
+{
+  "slug": "pia-268",
+  "title": "PIA Flight 268 (Kathmandu 1992)",
+  "region": "Himalaya",
+  "type": "aviation",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Pakistan_International_Airlines_Flight_268",
+  "scanned_at": "2026-11-05",
+  "errors": [],
+  "yt_query": "PIA Flight 268 documentary",
+  "yt_query2": "PIA 268 Kathmandu crash",
+  "videos": [
+    {
+      "id": "TOOKYR5ZJbQ",
+      "title": "DEADLY Attitude! The Truly Shocking story of Pakistan Airlines 8303",
+      "channel": "Mentour Pilot",
+      "views": 5176707,
+      "published": "2024-04-13",
+      "age_years": 2.6,
+      "channel_subs": 2530000,
+      "outlier": false
+    },
+    {
+      "id": "nrpNAgUaEkU",
+      "title": "IGNORED EVERY WARNING - Pakistan 8303's Shocking Story",
+      "channel": "Wyngx",
+      "views": 3588744,
+      "published": "2024-07-05",
+      "age_years": 2.3,
+      "channel_subs": 375000,
+      "outlier": true
+    },
+    {
+      "id": "1Ywc0s0wwj4",
+      "title": "A Pakistani Passenger Plane Is Lost Over the Himalayas 🏔️ Air Disasters | Smithsonian Channel",
+      "channel": "Smithsonian Channel Aviation Nation",
+      "views": 3241413,
+      "published": "2020-11-25",
+      "age_years": 5.9,
+      "channel_subs": 666000,
+      "outlier": true
+    },
+    {
+      "id": "2yLxacLajl0",
+      "title": "What happened to PIA Flight PK-268",
+      "channel": "HUH Industry",
+      "views": 508298,
+      "published": "2025-11-03",
+      "age_years": 1.0,
+      "channel_subs": 347000,
+      "outlier": false
+    },
+    {
+      "id": "ypRFJdlnwzk",
+      "title": "Did This Plane Crash Because the Pilots Read a Chart Wrong? | Air Disasters | Smithsonian Channel",
+      "channel": "Smithsonian Channel Aviation Nation",
+      "views": 499681,
+      "published": "2021-02-25",
+      "age_years": 5.7,
+      "channel_subs": 666000,
+      "outlier": false
+    },
+    {
+      "id": "NGQXvk1M5PE",
+      "title": "पाकिस्तान का वो हादसा जिसे कोई भूल नहीं सकता | PIA Flight 268",
+      "channel": "Across Air ",
+      "views": 371321,
+      "published": "2026-05-10",
+      "age_years": 0.5,
+      "channel_subs": 144000,
+      "outlier": false
+    },
+    {
+      "id": "ErIkXb__jk4",
+      "title": "Crashing an Airbus A300 in the Himalayas | Nepal’s Worst Disaster",
+      "channel": "TheFlightChannel",
+      "views": 259549,
+      "published": "2022-02-24",
+      "age_years": 4.7,
+      "channel_subs": 1510000,
+      "outlier": false
+    },
+    {
+      "id": "4cNQg2hmZO4",
+      "title": "PIA Flight 268 - what was supposed to happen - #aviation #avgeek #flight #planecrash #edit #sad",
+      "channel": "BoeingAviation",
+      "views": 131938,
+      "published": "2024-08-17",
+      "age_years": 2.2,
+      "channel_subs": 12700,
+      "outlier": true
+    },
+    {
+      "id": "evaFMQgAHJ0",
+      "title": "Inside the PIA 268 Crash: Air Traffic Control Analysis",
+      "channel": "Your Flight Radar",
+      "views": 17389,
+      "published": "2023-10-18",
+      "age_years": 3.0,
+      "channel_subs": 51900,
+      "outlier": false
+    },
+    {
+      "id": "lRpg5n8jj0Y",
+      "title": "Descending Into Disaster: PIA Flight 268's Last Moments",
+      "channel": "Airplane Crash Reconstruction by Víctor Vic",
+      "views": 14338,
+      "published": "2024-12-27",
+      "age_years": 1.9,
+      "channel_subs": 14600,
+      "outlier": false
+    },
+    {
+      "id": "c8DcgMp9BNA",
+      "title": "Air Crash Investigation :  Kathmandu Descent S20E01",
+      "channel": "Nat Geo Sinh",
+      "views": 11408,
+      "published": "2021-12-03",
+      "age_years": 4.9,
+      "channel_subs": 469,
+      "outlier": true
+    },
+    {
+      "id": "mjR2MMlD8os",
+      "title": "What REALLY Happened on the Slopes of the Himalayas?  |  Pakistan International Airlines Flight 268",
+      "channel": "WingWarnings - Reconstruction of Airplane Crashes",
+      "views": 1377,
+      "published": "2024-07-05",
+      "age_years": 2.3,
+      "channel_subs": 3550,
+      "outlier": false
+    },
+    {
+      "id": "d46MRgt8n6Y",
+      "title": "Fatal Descent: The Untold Story of PIA Flight 268 | Zaviya",
+      "channel": "Zaviya",
+      "views": 1320,
+      "published": "2025-09-29",
+      "age_years": 1.1,
+      "channel_subs": 71200,
+      "outlier": false
+    }
+  ],
+  "wikipedia_resolved": "Pakistan_International_Airlines_Flight_268",
+  "pageviews": {
+    "range": "20251101-20261031",
+    "months": 12,
+    "monthly_avg": 6190,
+    "last_month": 4202,
+    "peak_month": "2025-11",
+    "peak_views": 11233,
+    "series": {
+      "202511": 11233,
+      "202512": 7388,
+      "202601": 5581,
+      "202602": 8557,
+      "202603": 4933,
+      "202604": 4617,
+      "202605": 4877,
+      "202606": 5980,
+      "202607": 5487,
+      "202608": 5719,
+      "202609": 5708,
+      "202610": 4202
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "gokyo-1995",
+  "title": "The Gokyo avalanche of 1995",
+  "region": "Himalaya",
+  "type": "trekking",
+  "status": "backlog",
+  "source": "backlog",
+  "wikipedia_article": "Gokyo",
+  "scanned_at": "2026-11-05",
+  "errors": [],
+  "yt_query": "Gokyo avalanche 1995 documentary",
+  "yt_query2": null,
+  "videos": [
+    {
+      "id": "1fUpLl0QHMc",
+      "title": "Storm warning ⚠️ #k2 #mountain #mountainclimbing #climbingk2",
+      "channel": "glaciers adventure ",
+      "views": 235052,
+      "published": "2025-11-02",
+      "age_years": 1.0,
+      "channel_subs": 4880,
+      "outlier": true
+    },
+    {
+      "id": "qnW3bJOjD9Q",
+      "title": "Mount Everest Helicopter Landing",
+      "channel": "Supercharged Petrolhead",
+      "views": 129867,
+      "published": "2026-01-18",
+      "age_years": 0.8,
+      "channel_subs": 319000,
+      "outlier": false
+    },
+    {
+      "id": "ox3k-srjr5Q",
+      "title": "Manaslu Circuit Trek| Great Vision Treks & Expedition",
+      "channel": "Madan Khanal",
+      "views": 103,
+      "published": "2020-04-08",
+      "age_years": 6.6,
+      "channel_subs": 293,
+      "outlier": false
+    }
+  ],
+  "wikipedia_resolved": "Gokyo",
+  "pageviews": {
+    "range": "20251101-20261031",
+    "months": 12,
+    "monthly_avg": 318,
+    "last_month": 311,
+    "peak_month": "2025-11",
+    "peak_views": 930,
+    "series": {
+      "202511": 930,
+      "202512": 410,
+      "202601": 340,
+      "202602": 273,
+      "202603": 211,
+      "202604": 229,
+      "202605": 242,
+      "202606": 201,
+      "202607": 186,
+      "202608": 284,
+      "202609": 197,
+      "202610": 311
+    }
+  }
+}

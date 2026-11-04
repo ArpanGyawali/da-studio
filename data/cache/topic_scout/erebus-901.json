@@ -1,0 +1,178 @@
+{
+  "slug": "erebus-901",
+  "title": "Erebus 1979: the whiteout that hid a volcano",
+  "region": "Antarctica",
+  "type": "aviation",
+  "status": "backlog",
+  "source": "backlog",
+  "wikipedia_article": "Air_New_Zealand_Flight_901",
+  "scanned_at": "2026-11-05",
+  "errors": [],
+  "wikipedia_resolved": "Mount_Erebus_disaster",
+  "pageviews": {
+    "range": "20251101-20261031",
+    "months": 12,
+    "monthly_avg": 25146,
+    "last_month": 23343,
+    "peak_month": "2026-01",
+    "peak_views": 45887,
+    "series": {
+      "202511": 44076,
+      "202512": 43854,
+      "202601": 45887,
+      "202602": 17646,
+      "202603": 16629,
+      "202604": 14175,
+      "202605": 15497,
+      "202606": 30637,
+      "202607": 16594,
+      "202608": 18113,
+      "202609": 15297,
+      "202610": 23343
+    }
+  },
+  "yt_query": "Air New Zealand Flight 901 Erebus documentary",
+  "yt_query2": "Air New Zealand 901 crash",
+  "videos": [
+    {
+      "id": "Uthi8QAKboo",
+      "title": "Air NZ flight TE901 before it crashed into Mt Erebus. Warning: content may be upsetting.",
+      "channel": "RNZ",
+      "views": 1726890,
+      "published": "2019-11-12",
+      "age_years": 7.0,
+      "channel_subs": 253000,
+      "outlier": true
+    },
+    {
+      "id": "b0B4YvwM-UQ",
+      "title": "A Litany of LIES! | The Horrifying Mount Erebus Disaster",
+      "channel": "Mentour Pilot",
+      "views": 1343867,
+      "published": "2025-12-06",
+      "age_years": 0.9,
+      "channel_subs": 2530000,
+      "outlier": false
+    },
+    {
+      "id": "oXfgQpokeu4",
+      "title": "Final Seconds - Recovered Footage Of Doomed Passengers - Flight TE901 (Mt Erebus Disaster 1979)",
+      "channel": "The Raven's Eye",
+      "views": 1052293,
+      "published": "2024-07-03",
+      "age_years": 2.3,
+      "channel_subs": 194000,
+      "outlier": true
+    },
+    {
+      "id": "ttfXNDS4mmI",
+      "title": "Mount Erebus Disaster - The Shocking True Story of Air New Zealand Flight 901 | FD History",
+      "channel": "Free Documentary - History",
+      "views": 792619,
+      "published": "2022-12-08",
+      "age_years": 3.9,
+      "channel_subs": 1140000,
+      "outlier": false
+    },
+    {
+      "id": "rJOdkRfIrc0",
+      "title": "The Mount Erebus Disaster | A Short Documentary | Fascinating Horror",
+      "channel": "Fascinating Horror",
+      "views": 750281,
+      "published": "2022-09-27",
+      "age_years": 4.1,
+      "channel_subs": 1460000,
+      "outlier": false
+    },
+    {
+      "id": "caiYUv7dGew",
+      "title": "Mount Erebus Disaster (Air New Zealand Flight 901) - DISASTER BREAKDOWN",
+      "channel": "Disaster Breakdown",
+      "views": 415957,
+      "published": "2021-05-08",
+      "age_years": 5.5,
+      "channel_subs": 263000,
+      "outlier": false
+    },
+    {
+      "id": "LB_jP-iLw0A",
+      "title": "What Happens When A Plane’s Windscreen White’s Out… | Air New Zealand 901",
+      "channel": "3 Greens",
+      "views": 224599,
+      "published": "2020-10-04",
+      "age_years": 6.1,
+      "channel_subs": 31000,
+      "outlier": true
+    },
+    {
+      "id": "VImFx0GrjHE",
+      "title": "\"EREBUS - The Aftermath\"   Part One",
+      "channel": "John Parker",
+      "views": 219904,
+      "published": "2016-04-24",
+      "age_years": 10.5,
+      "channel_subs": 2290,
+      "outlier": true
+    },
+    {
+      "id": "yVW6pyTpeZY",
+      "title": "Erebus: Operation Overdue | The Most Extraordinary Police Operation in History",
+      "channel": "Best Documentary",
+      "views": 182709,
+      "published": "2023-10-18",
+      "age_years": 3.0,
+      "channel_subs": 8440000,
+      "outlier": false
+    },
+    {
+      "id": "Bcr2kq7qpWM",
+      "title": "The Darkest Day in New Zealand's History – Air New Zealand Flight 901 | The Mount Erebus Disaster",
+      "channel": "Black Box Archives",
+      "views": 154718,
+      "published": "2024-11-28",
+      "age_years": 1.9,
+      "channel_subs": 4980,
+      "outlier": true
+    },
+    {
+      "id": "EOZ_FLwFabI",
+      "title": "Air New Zealand Flight 901 Crash Footage | 28 November 1979 Mount Erebus, Antarctica",
+      "channel": "Air Crash Daily",
+      "views": 65060,
+      "published": "2022-11-28",
+      "age_years": 3.9,
+      "channel_subs": 135000,
+      "outlier": false
+    },
+    {
+      "id": "Mih7UJdeE9o",
+      "title": "Air New Zealand Flight 901 - Crash Animation",
+      "channel": "AirCrashAnimations",
+      "views": 10057,
+      "published": "2025-08-07",
+      "age_years": 1.2,
+      "channel_subs": 5920,
+      "outlier": false
+    },
+    {
+      "id": "fKbiu5mCdJo",
+      "title": "Air New Zealand Flight 901; Television Movie",
+      "channel": "Tuckey Travel",
+      "views": 5203,
+      "published": "2020-01-09",
+      "age_years": 6.8,
+      "channel_subs": 5150,
+      "outlier": false
+    },
+    {
+      "id": "o9PWmI2eq4M",
+      "title": "51 Air Crash Investigation   Air New Zealand Flight 901   The Mt Erebus Disaster",
+      "channel": "sareth sim",
+      "views": 579,
+      "published": "2019-06-06",
+      "age_years": 7.4,
+      "channel_subs": 56,
+      "outlier": true
+    }
+  ]
+}

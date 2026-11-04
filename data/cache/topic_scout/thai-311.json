@@ -1,0 +1,168 @@
+{
+  "slug": "thai-311",
+  "title": "Thai Airways Flight 311 (Kathmandu 1992)",
+  "region": "Himalaya",
+  "type": "aviation",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Thai_Airways_International_Flight_311",
+  "scanned_at": "2026-11-05",
+  "errors": [],
+  "yt_query": "Thai Airways Flight 311 documentary",
+  "yt_query2": "Thai Airways 311 Kathmandu crash",
+  "videos": [
+    {
+      "id": "dHIAi5FYH6w",
+      "title": "One Of The WORST Reports I’ve EVER Read! | Thai International Airways 261",
+      "channel": "Mentour Pilot",
+      "views": 1722044,
+      "published": "2026-04-18",
+      "age_years": 0.6,
+      "channel_subs": 2530000,
+      "outlier": false
+    },
+    {
+      "id": "JNp2Jsko5PU",
+      "title": "How Could the Pilots Ignore THIS?! Thai Airways flight 311",
+      "channel": "Mentour Pilot",
+      "views": 1455257,
+      "published": "2025-11-15",
+      "age_years": 1.0,
+      "channel_subs": 2530000,
+      "outlier": false
+    },
+    {
+      "id": "jP8sPJJZAT4",
+      "title": "हिमालय से टकराई बैंकाक फ्लाइट | Thai Airways Flight 311 | #4k",
+      "channel": "Techo Air Hindi",
+      "views": 815462,
+      "published": "2024-03-01",
+      "age_years": 2.7,
+      "channel_subs": 217000,
+      "outlier": true
+    },
+    {
+      "id": "uNLAL9tr1Ak",
+      "title": "HOW did this plane end up crashing into the Himalayas?? | The Mystery of Thai 311",
+      "channel": "Green Dot Aviation",
+      "views": 727418,
+      "published": "2022-05-04",
+      "age_years": 4.5,
+      "channel_subs": 630000,
+      "outlier": false
+    },
+    {
+      "id": "9cmNXm7Kzr4",
+      "title": "Did Tension Between This Flight Crew Lead to Disaster?",
+      "channel": "Smithsonian Channel Aviation Nation",
+      "views": 312464,
+      "published": "2018-12-25",
+      "age_years": 7.9,
+      "channel_subs": 666000,
+      "outlier": false
+    },
+    {
+      "id": "FJBupSWV-Is",
+      "title": "Thai Air carrying 113 CRASHED in the HIMALAYAS",
+      "channel": "Misguided Nepal",
+      "views": 307395,
+      "published": "2024-03-30",
+      "age_years": 2.6,
+      "channel_subs": 166000,
+      "outlier": false
+    },
+    {
+      "id": "Umv-OniQuBk",
+      "title": "Thai International Airways Flight 311 crash animation Ascent And Collapse",
+      "channel": "Ascent And Collapse",
+      "views": 285836,
+      "published": "2025-06-30",
+      "age_years": 1.3,
+      "channel_subs": 106000,
+      "outlier": false
+    },
+    {
+      "id": "oYIrmfmx_cs",
+      "title": "Its just a photo \"Thai Airways International Flight 311\"",
+      "channel": "Ran Is Real Aviation",
+      "views": 268219,
+      "published": "2025-11-01",
+      "age_years": 1.0,
+      "channel_subs": 53000,
+      "outlier": true
+    },
+    {
+      "id": "PwsG9eSKk0A",
+      "title": "Tg311 Thai Airways flight 311' #plane",
+      "channel": "Henry T Wilde Official ",
+      "views": 137750,
+      "published": "2024-12-24",
+      "age_years": 1.9,
+      "channel_subs": 1020,
+      "outlier": true
+    },
+    {
+      "id": "ONdd3VuVpDg",
+      "title": "Thai Airways Flight 311 #aviation #planecrashes #sad #thaiairways",
+      "channel": "SkyWings_Aviation",
+      "views": 99148,
+      "published": "2023-10-23",
+      "age_years": 3.0,
+      "channel_subs": 842,
+      "outlier": true
+    },
+    {
+      "id": "ojjwPnwyJ9Y",
+      "title": "Limited View | Mayday",
+      "channel": "USA Network",
+      "views": 85446,
+      "published": "2017-11-13",
+      "age_years": 9.0,
+      "channel_subs": 355000,
+      "outlier": false
+    },
+    {
+      "id": "-KfhdlQ4vqk",
+      "title": "「Mayday: AirDisaster」✈️The Lost Plane (Thai Airways Flight 311)✈️New 2022 || Air Crash Investigation",
+      "channel": "Hamid Tazi",
+      "views": 58085,
+      "published": "2023-01-09",
+      "age_years": 3.8,
+      "channel_subs": 693,
+      "outlier": true
+    },
+    {
+      "id": "v5gshInB5do",
+      "title": "Mayday Air Crash Investigation Investigating the Unlikely Crash Site of Thai Airways Flight 311",
+      "channel": "Rouge Engineer",
+      "views": 11699,
+      "published": "2024-09-05",
+      "age_years": 2.2,
+      "channel_subs": 37,
+      "outlier": true
+    }
+  ],
+  "wikipedia_resolved": "Thai_Airways_International_Flight_311",
+  "pageviews": {
+    "range": "20251101-20261031",
+    "months": 12,
+    "monthly_avg": 7953,
+    "last_month": 4972,
+    "peak_month": "2025-11",
+    "peak_views": 25490,
+    "series": {
+      "202511": 25490,
+      "202512": 8721,
+      "202601": 8071,
+      "202602": 7007,
+      "202603": 6064,
+      "202604": 5769,
+      "202605": 5372,
+      "202606": 5596,
+      "202607": 6430,
+      "202608": 6381,
+      "202609": 5565,
+      "202610": 4972
+    }
+  }
+}

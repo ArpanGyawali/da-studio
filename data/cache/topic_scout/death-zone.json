@@ -1,0 +1,138 @@
+{
+  "slug": "death-zone",
+  "title": "What the death zone does to your body",
+  "region": "Himalaya",
+  "type": "explainer",
+  "status": "planned-ep3",
+  "source": "backlog",
+  "wikipedia_article": "Death_zone",
+  "scanned_at": "2026-11-05",
+  "errors": [],
+  "wikipedia_resolved": "Death_zone",
+  "pageviews": {
+    "range": "20251101-20261031",
+    "months": 12,
+    "monthly_avg": 13753,
+    "last_month": 13607,
+    "peak_month": "2026-08",
+    "peak_views": 21451,
+    "series": {
+      "202511": 18034,
+      "202512": 13518,
+      "202601": 13536,
+      "202602": 12090,
+      "202603": 8209,
+      "202604": 9602,
+      "202605": 18638,
+      "202606": 16804,
+      "202607": 10682,
+      "202608": 21451,
+      "202609": 8868,
+      "202610": 13607
+    }
+  },
+  "yt_query": "death zone Everest documentary",
+  "yt_query2": null,
+  "videos": [
+    {
+      "id": "GPpIfmOiAtE",
+      "title": "Mount Everest-ലെ മൃദദേഹങ്ങൾ എന്ത്കൊണ്ട് താഴെ കൊണ്ടുവരാൻ കഴിയുന്നില്ല | Dead bodies in Mount Everest",
+      "channel": "Knowledge Factory PSC",
+      "views": 3761713,
+      "published": "2025-06-23",
+      "age_years": 1.4,
+      "channel_subs": 467000,
+      "outlier": true
+    },
+    {
+      "id": "QEcHBFs-qME",
+      "title": "Mount Everest : Into the Death Zone - the fifth estate",
+      "channel": "the fifth estate",
+      "views": 2882273,
+      "published": "2016-08-20",
+      "age_years": 10.2,
+      "channel_subs": 1000000,
+      "outlier": false
+    },
+    {
+      "id": "R0peEyJtBIk",
+      "title": "The Horror of Everest: Inside the Dead Body Found on the Summit",
+      "channel": "world Explore",
+      "views": 1006328,
+      "published": "2025-02-14",
+      "age_years": 1.7,
+      "channel_subs": 479,
+      "outlier": true
+    },
+    {
+      "id": "OZVMGjObGSM",
+      "title": "Everest 2026: Beyond the Summit, Traffic Jams & Tragedy | Full Mount Everest Documentary Video",
+      "channel": "Everestexpedi",
+      "views": 911098,
+      "published": "2026-05-30",
+      "age_years": 0.4,
+      "channel_subs": 49800,
+      "outlier": true
+    },
+    {
+      "id": "W0lK7pQPXVI",
+      "title": "7 Times Everest & Life at 8000m | Survival, Oxygen Failure & High Altitude | DC Loveraj Singha",
+      "channel": "Monks & Warriors by Kaushal & Kaushalendra",
+      "views": 330793,
+      "published": "2026-04-07",
+      "age_years": 0.6,
+      "channel_subs": 1380000,
+      "outlier": false
+    },
+    {
+      "id": "pH4BG00At90",
+      "title": "Everest. The Death Zone. Documentary NOVA [12+]",
+      "channel": "Survivor's Stories",
+      "views": 306368,
+      "published": "2020-06-11",
+      "age_years": 6.4,
+      "channel_subs": 7060,
+      "outlier": true
+    },
+    {
+      "id": "Vt6fo2g5N1U",
+      "title": "The Incredible Dangers Of Climbing Mount Everest",
+      "channel": "Wonder",
+      "views": 281519,
+      "published": "2025-05-07",
+      "age_years": 1.5,
+      "channel_subs": 2320000,
+      "outlier": false
+    },
+    {
+      "id": "iPsVIsjTBso",
+      "title": "DUMB Influencers That Died On Mount Everest",
+      "channel": "The Last Climb",
+      "views": 124477,
+      "published": "2026-04-27",
+      "age_years": 0.5,
+      "channel_subs": 26500,
+      "outlier": true
+    },
+    {
+      "id": "Ph93HXIIR1g",
+      "title": "2026's First Mount Everest Deaths Are Nearly Unbelievable",
+      "channel": "Tourist Tragedies",
+      "views": 34893,
+      "published": "2026-05-19",
+      "age_years": 0.5,
+      "channel_subs": 19000,
+      "outlier": false
+    },
+    {
+      "id": "LMMZEVWGRmk",
+      "title": "5 Terrible EVEREST Tragedies — What Happened on the Descent?",
+      "channel": "CATASTROPHIYA",
+      "views": 31840,
+      "published": "2026-07-24",
+      "age_years": 0.3,
+      "channel_subs": 9970,
+      "outlier": true
+    }
+  ]
+}

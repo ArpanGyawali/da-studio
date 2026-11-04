@@ -1,0 +1,138 @@
+{
+  "slug": "annapurna-2014",
+  "title": "Annapurna 2014: the blizzard nobody packed for",
+  "region": "Himalaya",
+  "type": "trekking",
+  "status": "backlog",
+  "source": "backlog",
+  "wikipedia_article": "2014_Nepal_snowstorm_disaster",
+  "scanned_at": "2026-11-05",
+  "errors": [],
+  "yt_query": "2014 Annapurna blizzard Thorong La documentary",
+  "yt_query2": null,
+  "videos": [
+    {
+      "id": "0BBDfv0pQlY",
+      "title": "Death on the Annapurna Circuit | How 43 people died on the Throng La Pass",
+      "channel": "Hayden Rue",
+      "views": 172114,
+      "published": "2022-11-27",
+      "age_years": 3.9,
+      "channel_subs": 9540,
+      "outlier": true
+    },
+    {
+      "id": "HSSI__Ye858",
+      "title": "Disaster on the Annapurna Circuit | How 43 people lost their live in sudden change in weather",
+      "channel": "Mountain Stories",
+      "views": 142865,
+      "published": "2022-10-27",
+      "age_years": 4.0,
+      "channel_subs": 3160,
+      "outlier": true
+    },
+    {
+      "id": "0cG0EeoYBtE",
+      "title": "The DEADLIEST Storm in Nepal History | How 43 Died on the Annapurna Circuit",
+      "channel": "Terror Twin ",
+      "views": 42474,
+      "published": "2025-05-17",
+      "age_years": 1.5,
+      "channel_subs": 82300,
+      "outlier": false
+    },
+    {
+      "id": "qFMjZsQCxKM",
+      "title": "Nepal 2014, Annapurna Circuit, the unfinished hike.",
+      "channel": "u2bematz",
+      "views": 13775,
+      "published": "2014-11-10",
+      "age_years": 12.0,
+      "channel_subs": 23,
+      "outlier": true
+    },
+    {
+      "id": "3VrgpVs2ZXI",
+      "title": "11-year old boy climbs Thorong La 5,416m/17,769ft -  Fun on the Annapurna Circuit trek, Nepal",
+      "channel": "Corinne Vigniel",
+      "views": 10199,
+      "published": "2017-02-14",
+      "age_years": 9.7,
+      "channel_subs": 27000,
+      "outlier": false
+    },
+    {
+      "id": "25OFSwBILeY",
+      "title": "60 rescued on Saturday after Nepal mountain disaster",
+      "channel": "euronews",
+      "views": 8460,
+      "published": "2014-10-19",
+      "age_years": 12.0,
+      "channel_subs": 2590000,
+      "outlier": false
+    },
+    {
+      "id": "rXg_KjzC7O8",
+      "title": "43 Dead - Annapurna's October 2014 Nepal Snowstorm Disaster Documentary",
+      "channel": "Criminal Mind TV",
+      "views": 859,
+      "published": "2025-05-21",
+      "age_years": 1.5,
+      "channel_subs": 159,
+      "outlier": true
+    },
+    {
+      "id": "K8JjvUbe0-g",
+      "title": "Annapurna 2014: The Deadliest Trekking Disaster in History",
+      "channel": "Left on the Mountain",
+      "views": 632,
+      "published": "2026-10-08",
+      "age_years": 0.1,
+      "channel_subs": 980,
+      "outlier": false
+    },
+    {
+      "id": "eDJ_SccOFXs",
+      "title": "Why Hollywood is Obsessed with the World's Deadliest Mountain: Annapurna",
+      "channel": "Mountain Discovery",
+      "views": 30,
+      "published": "2026-09-05",
+      "age_years": 0.2,
+      "channel_subs": 141,
+      "outlier": false
+    },
+    {
+      "id": "QTcnhLHm7S8",
+      "title": "Annapurna 2014: The Storm Ended. Why Were They Still Trapped?",
+      "channel": "Expedition Casefiles",
+      "views": 25,
+      "published": "2026-10-03",
+      "age_years": 0.1,
+      "channel_subs": 11,
+      "outlier": false
+    }
+  ],
+  "wikipedia_resolved": "2014_Nepal_snowstorm_disaster",
+  "pageviews": {
+    "range": "20251101-20261031",
+    "months": 12,
+    "monthly_avg": 2609,
+    "last_month": 2962,
+    "peak_month": "2026-08",
+    "peak_views": 5921,
+    "series": {
+      "202511": 2813,
+      "202512": 2389,
+      "202601": 2592,
+      "202602": 2151,
+      "202603": 1700,
+      "202604": 1792,
+      "202605": 2565,
+      "202606": 2137,
+      "202607": 2188,
+      "202608": 5921,
+      "202609": 2099,
+      "202610": 2962
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "slug": "everest-2015-quake",
+  "title": "The 2015 earthquake at Everest base camp",
+  "region": "Himalaya",
+  "type": "mountain",
+  "status": "backlog",
+  "source": "backlog",
+  "wikipedia_article": "2015_Mount_Everest_avalanches",
+  "scanned_at": "2026-11-05",
+  "errors": [],
+  "yt_query": "2015 Everest base camp avalanche earthquake documentary",
+  "yt_query2": null,
+  "videos": [
+    {
+      "id": "oJY3gHVnN8E",
+      "title": "Everest Avalanche",
+      "channel": "Pega Sherpa",
+      "views": 31415779,
+      "published": "2022-06-04",
+      "age_years": 4.4,
+      "channel_subs": 41900,
+      "outlier": true
+    },
+    {
+      "id": "jFvThMDwIZc",
+      "title": "Footage of the Alarming Moments Before the Everest Avalanche",
+      "channel": "Smithsonian Channel",
+      "views": 2346008,
+      "published": "2017-04-21",
+      "age_years": 9.5,
+      "channel_subs": 4300000,
+      "outlier": false
+    },
+    {
+      "id": "w9HzwxdiCzU",
+      "title": "Everest's 'worst disaster' in 60 seconds - BBC News",
+      "channel": "BBC News",
+      "views": 825376,
+      "published": "2015-04-27",
+      "age_years": 11.5,
+      "channel_subs": 20200000,
+      "outlier": false
+    },
+    {
+      "id": "UF1IWopyds4",
+      "title": "Nepal Earthquake - Everest Avalanche - April 25th, 2015",
+      "channel": "Elia Saikaly",
+      "views": 433325,
+      "published": "2016-10-19",
+      "age_years": 10.0,
+      "channel_subs": 77400,
+      "outlier": true
+    },
+    {
+      "id": "o03-IEhbaqE",
+      "title": "Earthquake/Avalanche hits Everest Base Camp - 2015 (Full raw footage)",
+      "channel": "Paul Devaney",
+      "views": 274318,
+      "published": "2015-05-21",
+      "age_years": 11.5,
+      "channel_subs": 362,
+      "outlier": true
+    },
+    {
+      "id": "VxZsnuVAphE",
+      "title": "Nepal Earthquake 2015: Witness Videos on Everest | The New York Times",
+      "channel": "The New York Times",
+      "views": 271053,
+      "published": "2015-04-28",
+      "age_years": 11.5,
+      "channel_subs": 5320000,
+      "outlier": false
+    },
+    {
+      "id": "lk23WNfpHzY",
+      "title": "Nepal Deadly 2015 Earthquake, 6 Years On: Why Are Survivors Still Displaced? | Insight",
+      "channel": "CNA Insider",
+      "views": 136082,
+      "published": "2021-05-27",
+      "age_years": 5.4,
+      "channel_subs": 2710000,
+      "outlier": false
+    },
+    {
+      "id": "7aDMdRI43ow",
+      "title": "Hit by avalanche in Everest basecamp 25.04.2015 FULL QUALITY - EXTENDED VERSION",
+      "channel": "Jost kobusch",
+      "views": 128200,
+      "published": "2015-05-04",
+      "age_years": 11.5,
+      "channel_subs": 28400,
+      "outlier": true
+    },
+    {
+      "id": "-XPfCUqpADE",
+      "title": "Earthquake/Avalanche at Everest Base Camp 2015 (Full Video)",
+      "channel": "Paul Devaney",
+      "views": 9137,
+      "published": "2015-06-30",
+      "age_years": 11.4,
+      "channel_subs": 362,
+      "outlier": true
+    },
+    {
+      "id": "xJR6cBlK4co",
+      "title": "Deadliest Earthquake on Mount Everest HD - Full Documentary",
+      "channel": "hadj yaff",
+      "views": 8290,
+      "published": "2017-09-11",
+      "age_years": 9.1,
+      "channel_subs": 46,
+      "outlier": true
+    }
+  ],
+  "wikipedia_resolved": "2015_Mount_Everest_avalanches",
+  "pageviews": {
+    "range": "20251101-20261031",
+    "months": 12,
+    "monthly_avg": 8631,
+    "last_month": 7642,
+    "peak_month": "2026-08",
+    "peak_views": 16283,
+    "series": {
+      "202511": 8429,
+      "202512": 6967,
+      "202601": 9096,
+      "202602": 8071,
+      "202603": 5438,
+      "202604": 6596,
+      "202605": 11070,
+      "202606": 9585,
+      "202607": 8701,
+      "202608": 16283,
+      "202609": 5695,
+      "202610": 7642
+    }
+  }
+}

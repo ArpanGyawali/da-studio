@@ -1,0 +1,138 @@
+{
+  "slug": "deadliest-peak",
+  "title": "Which Himalayan peak is deadliest?",
+  "region": "Himalaya",
+  "type": "data",
+  "status": "planned-ep4",
+  "source": "backlog",
+  "wikipedia_article": "Annapurna",
+  "scanned_at": "2026-11-05",
+  "errors": [],
+  "wikipedia_resolved": "Annapurna",
+  "pageviews": {
+    "range": "20251101-20261031",
+    "months": 12,
+    "monthly_avg": 25563,
+    "last_month": 25304,
+    "peak_month": "2026-08",
+    "peak_views": 47956,
+    "series": {
+      "202511": 31134,
+      "202512": 24429,
+      "202601": 25089,
+      "202602": 18787,
+      "202603": 15414,
+      "202604": 17003,
+      "202605": 28432,
+      "202606": 26995,
+      "202607": 23462,
+      "202608": 47956,
+      "202609": 22750,
+      "202610": 25304
+    }
+  },
+  "yt_query": "Annapurna deadliest mountain documentary",
+  "yt_query2": null,
+  "videos": [
+    {
+      "id": "zp72WjMVhTQ",
+      "title": "Annapurna III – Unclimbed",
+      "channel": "David Lama",
+      "views": 4789372,
+      "published": "2017-12-21",
+      "age_years": 8.9,
+      "channel_subs": 36800,
+      "outlier": true
+    },
+    {
+      "id": "KgqaZRCcJl4",
+      "title": "Rolex presents: South Face Annapurna (Extended)",
+      "channel": "ROLEX",
+      "views": 3718628,
+      "published": "2012-03-05",
+      "age_years": 14.7,
+      "channel_subs": 2810000,
+      "outlier": false
+    },
+    {
+      "id": "hK18xy7UP1A",
+      "title": "Annapurna 1 | Where Dreams Meet Danger | 8091m | @Saila_mingma",
+      "channel": "THE 8000 FILMS",
+      "views": 1188072,
+      "published": "2025-07-29",
+      "age_years": 1.3,
+      "channel_subs": 104000,
+      "outlier": true
+    },
+    {
+      "id": "DOb_N1R8LmQ",
+      "title": "Annapurna: The Silent KILLER Mountain",
+      "channel": "Everything Explained",
+      "views": 1044044,
+      "published": "2023-11-29",
+      "age_years": 2.9,
+      "channel_subs": 111000,
+      "outlier": true
+    },
+    {
+      "id": "siPIsDWMqYs",
+      "title": "Why 1 In 3 Climbers Die On Annapurna 1",
+      "channel": "eXtreme",
+      "views": 372128,
+      "published": "2025-06-17",
+      "age_years": 1.4,
+      "channel_subs": 164000,
+      "outlier": false
+    },
+    {
+      "id": "eej0rxGpkdM",
+      "title": "Annapurna: From Base Camp To Summit (8,091m)",
+      "channel": "Outdoor Pirate",
+      "views": 363475,
+      "published": "2026-06-05",
+      "age_years": 0.4,
+      "channel_subs": 15500,
+      "outlier": true
+    },
+    {
+      "id": "fzIK3UIqlU0",
+      "title": "6 Horrifying Incidents On World's Deadliest Mountain: 1 In 4 Never Return",
+      "channel": "eXtreme",
+      "views": 240971,
+      "published": "2024-09-14",
+      "age_years": 2.1,
+      "channel_subs": 164000,
+      "outlier": false
+    },
+    {
+      "id": "0YqC_Didqts",
+      "title": "Annapurna: The World's DEADLIEST Mountain",
+      "channel": "Everything Explained",
+      "views": 62286,
+      "published": "2023-12-01",
+      "age_years": 2.9,
+      "channel_subs": 111000,
+      "outlier": false
+    },
+    {
+      "id": "3UOxRNcngFc",
+      "title": "10 terrifying tragedies on Annapurna",
+      "channel": "CATASTROPHIYA",
+      "views": 35634,
+      "published": "2026-05-01",
+      "age_years": 0.5,
+      "channel_subs": 9970,
+      "outlier": true
+    },
+    {
+      "id": "jPK_pf0bTWk",
+      "title": "Conquering Annapurna: The Expedition Up The Deadliest Mountain",
+      "channel": "Intelligence Report",
+      "views": 3305,
+      "published": "2025-05-01",
+      "age_years": 1.5,
+      "channel_subs": 54,
+      "outlier": true
+    }
+  ]
+}

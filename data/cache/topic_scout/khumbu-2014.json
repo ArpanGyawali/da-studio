@@ -1,0 +1,138 @@
+{
+  "slug": "khumbu-2014",
+  "title": "The 2014 Khumbu icefall avalanche",
+  "region": "Himalaya",
+  "type": "mountain",
+  "status": "backlog",
+  "source": "backlog",
+  "wikipedia_article": "2014_Mount_Everest_ice_avalanche",
+  "scanned_at": "2026-11-05",
+  "errors": [],
+  "yt_query": "2014 Everest avalanche Sherpa documentary",
+  "yt_query2": null,
+  "videos": [
+    {
+      "id": "awxtKYQ0Hi8",
+      "title": "The Everest Avalanche, 18 April 2014, an eyewitness film",
+      "channel": "Mark Horrell",
+      "views": 1385610,
+      "published": "2014-06-26",
+      "age_years": 12.4,
+      "channel_subs": 5910,
+      "outlier": true
+    },
+    {
+      "id": "pAaVK8eJsfo",
+      "title": "Inside the Brawl on Mt. Everest  - Ueli Steck & Simone Moro attacked by angry Sherpas |",
+      "channel": "Outside TV",
+      "views": 655176,
+      "published": "2014-09-15",
+      "age_years": 12.1,
+      "channel_subs": 283000,
+      "outlier": false
+    },
+    {
+      "id": "Fx8ZPoIdCXA",
+      "title": "The Biggest Climber Disaster | Mount Everest | Documentary | Mountaineering",
+      "channel": "Beautiful World - Documentaries",
+      "views": 478146,
+      "published": "2023-04-26",
+      "age_years": 3.5,
+      "channel_subs": 348000,
+      "outlier": false
+    },
+    {
+      "id": "hLSWVsV3-9g",
+      "title": "Sherpa Official Trailer 1 (2015) - Documentary HD",
+      "channel": "Rotten Tomatoes Indie",
+      "views": 290244,
+      "published": "2016-01-19",
+      "age_years": 10.8,
+      "channel_subs": 2420000,
+      "outlier": false
+    },
+    {
+      "id": "rR4z6F10brY",
+      "title": "The Everest Disaster That Shamed A Nation: 16 Sherpas Killed At 19,000 Ft",
+      "channel": "eXtreme",
+      "views": 264301,
+      "published": "2025-10-03",
+      "age_years": 1.1,
+      "channel_subs": 164000,
+      "outlier": false
+    },
+    {
+      "id": "OXudPna48ow",
+      "title": "Climbing Mount Everest at 68: A Dream Turns to Tragedy | Full Documentary",
+      "channel": "FD Adventure",
+      "views": 170294,
+      "published": "2026-09-04",
+      "age_years": 0.2,
+      "channel_subs": 171000,
+      "outlier": false
+    },
+    {
+      "id": "gEZvBegoYDM",
+      "title": "The 2014 Mount Everest Disaster",
+      "channel": "Tutorials by Joe & Lisa",
+      "views": 9397,
+      "published": "2022-10-29",
+      "age_years": 4.0,
+      "channel_subs": 15400,
+      "outlier": false
+    },
+    {
+      "id": "SJraH6EBAy4",
+      "title": "First Hand Account of the 2014 Everest Avalanche",
+      "channel": "Storm",
+      "views": 8299,
+      "published": "2014-07-29",
+      "age_years": 12.3,
+      "channel_subs": 91900,
+      "outlier": false
+    },
+    {
+      "id": "gFV7_yVG0zI",
+      "title": "Everest Avalanche Tragedy – 16 Sherpas Lost Beneath the Ice",
+      "channel": "Ben Stories",
+      "views": 3276,
+      "published": "2025-10-28",
+      "age_years": 1.0,
+      "channel_subs": 7030,
+      "outlier": false
+    },
+    {
+      "id": "yyhEo_GiBDQ",
+      "title": "The 2014 Khumbu Icefall Avalanche: The deadliest day in Everest history for Sherpas",
+      "channel": "Expedition Gone Wrong",
+      "views": 163,
+      "published": "2026-06-19",
+      "age_years": 0.4,
+      "channel_subs": 182,
+      "outlier": false
+    }
+  ],
+  "wikipedia_resolved": "2014_Mount_Everest_ice_avalanche",
+  "pageviews": {
+    "range": "20251101-20261031",
+    "months": 12,
+    "monthly_avg": 4751,
+    "last_month": 5658,
+    "peak_month": "2026-08",
+    "peak_views": 9134,
+    "series": {
+      "202511": 3944,
+      "202512": 3264,
+      "202601": 3754,
+      "202602": 3072,
+      "202603": 2965,
+      "202604": 4314,
+      "202605": 7013,
+      "202606": 6016,
+      "202607": 4134,
+      "202608": 9134,
+      "202609": 3746,
+      "202610": 5658
+    }
+  }
+}

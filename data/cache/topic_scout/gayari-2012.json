@@ -1,0 +1,138 @@
+{
+  "slug": "gayari-2012",
+  "title": "Gayari Sector avalanche 2012 (Siachen)",
+  "region": "Karakoram",
+  "type": "avalanche",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "2012_Gayari_Sector_avalanche",
+  "scanned_at": "2026-11-05",
+  "errors": [],
+  "yt_query": "Gayari avalanche 2012 Siachen documentary",
+  "yt_query2": null,
+  "videos": [
+    {
+      "id": "993xtQ1LfAk",
+      "title": "Avalanche aftermath in Pakistan",
+      "channel": "Financial Times",
+      "views": 49533,
+      "published": "2012-05-21",
+      "age_years": 14.5,
+      "channel_subs": 1470000,
+      "outlier": false
+    },
+    {
+      "id": "OtL3ZVa-I9c",
+      "title": "Gyari Tragedy 2012 The Untold Story from Siachen Glacier",
+      "channel": "Pakistan Curiosity Hub",
+      "views": 20309,
+      "published": "2026-01-20",
+      "age_years": 0.8,
+      "channel_subs": 8260,
+      "outlier": false
+    },
+    {
+      "id": "WHvCIN4G5Ow",
+      "title": "Siachen Glacier Gyari Secter Avalanche News.mpg",
+      "channel": "sheraz248",
+      "views": 5711,
+      "published": "2012-04-14",
+      "age_years": 14.6,
+      "channel_subs": 48,
+      "outlier": true
+    },
+    {
+      "id": "f874x067zOc",
+      "title": "Dunya News-Melting of Siachen glacier grave threat to global climate",
+      "channel": "Dunya News",
+      "views": 4751,
+      "published": "2014-04-05",
+      "age_years": 12.6,
+      "channel_subs": 9700000,
+      "outlier": false
+    },
+    {
+      "id": "-oggwPNzPk0",
+      "title": "Siachen - Gayari",
+      "channel": "Iftikhar Hussain",
+      "views": 2454,
+      "published": "2012-05-29",
+      "age_years": 14.4,
+      "channel_subs": 12,
+      "outlier": true
+    },
+    {
+      "id": "PJ4H8rAVhCc",
+      "title": "Dunya News-17-04-2012-Siachen Situation Update",
+      "channel": "Dunya News",
+      "views": 1664,
+      "published": "2012-04-17",
+      "age_years": 14.6,
+      "channel_subs": 9700000,
+      "outlier": false
+    },
+    {
+      "id": "l8WcEJz9gbs",
+      "title": "Siachen Tragedy 2012 | We Salute You | Alahad Group",
+      "channel": "Alahad Group Recruitment Agencies in Pakistan",
+      "views": 946,
+      "published": "2012-04-11",
+      "age_years": 14.6,
+      "channel_subs": 124,
+      "outlier": true
+    },
+    {
+      "id": "RtKZRfbW098",
+      "title": "Siachen......  Dua for Brave Solders Stuk under ice. from MAT Isa khelv",
+      "channel": "DAFAMAT",
+      "views": 927,
+      "published": "2012-04-12",
+      "age_years": 14.6,
+      "channel_subs": 3,
+      "outlier": true
+    },
+    {
+      "id": "U1RTtztIqf4",
+      "title": "Gyari Documentary  HD  گیاری سیکٹر .PAKISTAN ARMY .avalanche",
+      "channel": "jameel tarvels ",
+      "views": 673,
+      "published": "2018-08-15",
+      "age_years": 8.2,
+      "channel_subs": 318,
+      "outlier": false
+    },
+    {
+      "id": "X7uPcNAKG6o",
+      "title": "Gyari Sector Siachen Tragedy 2012 | 129 Pakistani Soldiers Shaheed | Full Urdu Documentary",
+      "channel": "True Qissa",
+      "views": 123,
+      "published": "2026-10-15",
+      "age_years": 0.1,
+      "channel_subs": 308,
+      "outlier": false
+    }
+  ],
+  "wikipedia_resolved": "2012_Gayari_Sector_avalanche",
+  "pageviews": {
+    "range": "20251101-20261031",
+    "months": 12,
+    "monthly_avg": 609,
+    "last_month": 365,
+    "peak_month": "2026-08",
+    "peak_views": 1101,
+    "series": {
+      "202511": 471,
+      "202512": 485,
+      "202601": 829,
+      "202602": 643,
+      "202603": 501,
+      "202604": 887,
+      "202605": 559,
+      "202606": 546,
+      "202607": 409,
+      "202608": 1101,
+      "202609": 509,
+      "202610": 365
+    }
+  }
+}

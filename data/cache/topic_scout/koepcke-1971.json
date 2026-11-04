@@ -1,0 +1,138 @@
+{
+  "slug": "koepcke-1971",
+  "title": "Juliane Koepcke: 11 days alone in the jungle",
+  "region": "Amazon",
+  "type": "survival",
+  "status": "backlog",
+  "source": "backlog",
+  "wikipedia_article": "LANSA_Flight_508",
+  "scanned_at": "2026-11-05",
+  "errors": [],
+  "wikipedia_resolved": "LANSA_Flight_508",
+  "pageviews": {
+    "range": "20251101-20261031",
+    "months": 12,
+    "monthly_avg": 10841,
+    "last_month": 8560,
+    "peak_month": "2025-11",
+    "peak_views": 15949,
+    "series": {
+      "202511": 15949,
+      "202512": 12908,
+      "202601": 12169,
+      "202602": 8795,
+      "202603": 9520,
+      "202604": 12699,
+      "202605": 11487,
+      "202606": 8438,
+      "202607": 9517,
+      "202608": 11501,
+      "202609": 8549,
+      "202610": 8560
+    }
+  },
+  "yt_query": "Juliane Koepcke documentary",
+  "yt_query2": null,
+  "videos": [
+    {
+      "id": "uwnd1xHfz_A",
+      "title": "The Girl Who Fell From The Sky! | Flight 508 Miracle | Dhruv Rathee",
+      "channel": "Dhruv Rathee",
+      "views": 18858266,
+      "published": "2025-11-10",
+      "age_years": 1.0,
+      "channel_subs": 33300000,
+      "outlier": false
+    },
+    {
+      "id": "eDyTyszVyCM",
+      "title": "How Juliane Koepcke Survived A Plane Crash And 11 Days Alone In The Amazon",
+      "channel": "Weird History",
+      "views": 2551656,
+      "published": "2020-01-05",
+      "age_years": 6.8,
+      "channel_subs": 4730000,
+      "outlier": false
+    },
+    {
+      "id": "k221Ddnx0Cg",
+      "title": "She Fell 10,000 ft And Survived The Jungle: The Juliane Koepcke Story",
+      "channel": "How to Survive Show",
+      "views": 2183027,
+      "published": "2026-06-06",
+      "age_years": 0.4,
+      "channel_subs": 2130000,
+      "outlier": false
+    },
+    {
+      "id": "BXCVtl2NN3k",
+      "title": "She Fell 10,000 Feet And Survived 11 Days in the Amazon Rainforest",
+      "channel": "The Infographics Show",
+      "views": 1609543,
+      "published": "2019-08-09",
+      "age_years": 7.2,
+      "channel_subs": 15500000,
+      "outlier": false
+    },
+    {
+      "id": "msipyM4vyLg",
+      "title": "Wings of Hope (1998)",
+      "channel": "The Viceregal Archive",
+      "views": 634030,
+      "published": "2022-02-01",
+      "age_years": 4.8,
+      "channel_subs": 6330,
+      "outlier": true
+    },
+    {
+      "id": "A4clXu8VzGo",
+      "title": "Juliane Koepcke's Unbelievable Survival Story",
+      "channel": "Factinate",
+      "views": 373415,
+      "published": "2025-06-08",
+      "age_years": 1.4,
+      "channel_subs": 564000,
+      "outlier": false
+    },
+    {
+      "id": "hHFMN0nLIgI",
+      "title": "The girl who fell from the sky! | How Juliane Koepke defied all odds and survived. |  Flight 508",
+      "channel": "BOOM STORY",
+      "views": 311404,
+      "published": "2023-03-29",
+      "age_years": 3.6,
+      "channel_subs": 3650,
+      "outlier": true
+    },
+    {
+      "id": "J8l-mQvvIp8",
+      "title": "How Juliane Koepcke Survived A Plane Crash And 11 Days Alone In The Amazon",
+      "channel": "Mann ki Aawaz by Gaurav Katare",
+      "views": 288439,
+      "published": "2026-08-01",
+      "age_years": 0.3,
+      "channel_subs": 3220000,
+      "outlier": false
+    },
+    {
+      "id": "iAguaNeddD8",
+      "title": "She Survived a Plane Crash But Her Nightmare Was Just Beginning - The Story of Juliane Koepcke",
+      "channel": "Well, I Never",
+      "views": 143171,
+      "published": "2025-05-15",
+      "age_years": 1.5,
+      "channel_subs": 615000,
+      "outlier": false
+    },
+    {
+      "id": "I0mJLh6pMVI",
+      "title": "Juliane Koepcke - The Girl Who Fell From the Sky",
+      "channel": "Adventures Gone Wrong",
+      "views": 95302,
+      "published": "2025-06-20",
+      "age_years": 1.4,
+      "channel_subs": 139000,
+      "outlier": false
+    }
+  ]
+}

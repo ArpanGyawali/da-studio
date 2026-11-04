@@ -1,0 +1,138 @@
+{
+  "slug": "kedarnath-2013",
+  "title": "Kedarnath 2013 floods",
+  "region": "Himalaya",
+  "type": "flood",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "2013_North_India_floods",
+  "scanned_at": "2026-11-05",
+  "errors": [],
+  "yt_query": "Kedarnath 2013 flood documentary",
+  "yt_query2": null,
+  "videos": [
+    {
+      "id": "va4GOYAAu2A",
+      "title": "India's Worst Himalayan Disaster | Kedarnath 2013 True Story | Dhruv Rathee",
+      "channel": "Dhruv Rathee",
+      "views": 18281797,
+      "published": "2026-09-25",
+      "age_years": 0.1,
+      "channel_subs": 33300000,
+      "outlier": false
+    },
+    {
+      "id": "uVMH-ekf1jA",
+      "title": "Kedarnath Temple 2013 disaster #Bhimshila #shorts",
+      "channel": "Motivation Everyday",
+      "views": 14894520,
+      "published": "2022-07-16",
+      "age_years": 4.3,
+      "channel_subs": 15800,
+      "outlier": true
+    },
+    {
+      "id": "i5d_xlngEhc",
+      "title": "Kedarnath Dham Aapda 2013 | Kedarnath Dham Disaster | A True Story 2013 | MS Vlogger ",
+      "channel": "MS Vlogger",
+      "views": 7878725,
+      "published": "2023-06-08",
+      "age_years": 3.4,
+      "channel_subs": 1760000,
+      "outlier": true
+    },
+    {
+      "id": "shoKKg2b190",
+      "title": "Kedarnath Disaster 2013: उस दिन की पूरी कहानी। ",
+      "channel": "Shadow Frames",
+      "views": 7122666,
+      "published": "2026-07-01",
+      "age_years": 0.3,
+      "channel_subs": 27100,
+      "outlier": true
+    },
+    {
+      "id": "uUiEFttUYBg",
+      "title": "फिर बन रहा है केदारनाथ | Kedarnath Restoring The Faith",
+      "channel": "World Documentary HD",
+      "views": 5762558,
+      "published": "2018-02-28",
+      "age_years": 8.7,
+      "channel_subs": 2930000,
+      "outlier": false
+    },
+    {
+      "id": "HofOmet_8h0",
+      "title": "एक ऐसा प्रलय जिसे भगवान शंकरभी ना रोक सके..|  [Kedarnath Tragedy]",
+      "channel": "World Documentary HD",
+      "views": 2265773,
+      "published": "2017-03-22",
+      "age_years": 9.6,
+      "channel_subs": 2930000,
+      "outlier": false
+    },
+    {
+      "id": "BFFUup5Mau0",
+      "title": "Kedarnath | 2013 | Flood | Documentry |",
+      "channel": "Ronik Pariyar",
+      "views": 928206,
+      "published": "2020-09-14",
+      "age_years": 6.1,
+      "channel_subs": 2880,
+      "outlier": true
+    },
+    {
+      "id": "-XeYcbqPkCM",
+      "title": "Kedarnath pralay live video",
+      "channel": "Prince Saini",
+      "views": 608915,
+      "published": "2023-05-11",
+      "age_years": 3.5,
+      "channel_subs": 110,
+      "outlier": true
+    },
+    {
+      "id": "Xxz1hrG6F-I",
+      "title": "'Seven of us went to Kedarnath, only I returned' | I remember the Kedarnath floods | BBC News India",
+      "channel": "BBC News India",
+      "views": 301849,
+      "published": "2023-06-15",
+      "age_years": 3.4,
+      "channel_subs": 430000,
+      "outlier": false
+    },
+    {
+      "id": "lf2cINSwc6g",
+      "title": "Kedarnath Floods 2013: The Flood That Ravaged Uttarakhand",
+      "channel": "India Today",
+      "views": 260265,
+      "published": "2021-11-05",
+      "age_years": 5.0,
+      "channel_subs": 11400000,
+      "outlier": false
+    }
+  ],
+  "wikipedia_resolved": "2013_North_India_floods",
+  "pageviews": {
+    "range": "20251101-20261031",
+    "months": 12,
+    "monthly_avg": 9050,
+    "last_month": 4802,
+    "peak_month": "2026-08",
+    "peak_views": 26972,
+    "series": {
+      "202511": 4896,
+      "202512": 4405,
+      "202601": 4539,
+      "202602": 4585,
+      "202603": 4273,
+      "202604": 7502,
+      "202605": 10746,
+      "202606": 11953,
+      "202607": 8306,
+      "202608": 26972,
+      "202609": 15621,
+      "202610": 4802
+    }
+  }
+}

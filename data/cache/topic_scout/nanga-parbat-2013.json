@@ -1,0 +1,138 @@
+{
+  "slug": "nanga-parbat-2013",
+  "title": "Nanga Parbat base camp massacre 2013",
+  "region": "Karakoram",
+  "type": "mountain",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "2013_Nanga_Parbat_massacre",
+  "scanned_at": "2026-11-05",
+  "errors": [],
+  "yt_query": "Nanga Parbat 2013 massacre documentary",
+  "yt_query2": null,
+  "videos": [
+    {
+      "id": "32j6EqYy9Wc",
+      "title": "Nanga Parbat 1934 Expedition Disaster",
+      "channel": "Scary Interesting",
+      "views": 1945201,
+      "published": "2022-11-05",
+      "age_years": 4.0,
+      "channel_subs": 2050000,
+      "outlier": false
+    },
+    {
+      "id": "9txakl1RnVQ",
+      "title": "The story of Tom Ballard who disappeared on Nanga Parbat in 2019 | The Last Mountain - BBC",
+      "channel": "BBC",
+      "views": 341851,
+      "published": "2021-09-26",
+      "age_years": 5.1,
+      "channel_subs": 15700000,
+      "outlier": false
+    },
+    {
+      "id": "WL8OOqBap7E",
+      "title": "Nanga Parbat: Is This the Most Dangerous Climb on Earth?",
+      "channel": "Echoes of Enigma",
+      "views": 157840,
+      "published": "2026-06-13",
+      "age_years": 0.4,
+      "channel_subs": 38000,
+      "outlier": true
+    },
+    {
+      "id": "zTkuf-jmfeM",
+      "title": "They Tried Climbing Nanga Parbat, The Killer Mountain. It Ended Badly.",
+      "channel": "eXtreme",
+      "views": 149929,
+      "published": "2024-08-14",
+      "age_years": 2.2,
+      "channel_subs": 164000,
+      "outlier": false
+    },
+    {
+      "id": "iyNJXEysFdI",
+      "title": "The 2013 Nanga Parbat Massacre No One Knows About",
+      "channel": "Fatally Curious",
+      "views": 140822,
+      "published": "2024-11-14",
+      "age_years": 2.0,
+      "channel_subs": 62400,
+      "outlier": false
+    },
+    {
+      "id": "TuEitejeubg",
+      "title": "Nanga Parbat Is Called \"Killer Mountain\" For A Reason",
+      "channel": "Fatally Curious",
+      "views": 51339,
+      "published": "2024-07-17",
+      "age_years": 2.3,
+      "channel_subs": 62400,
+      "outlier": false
+    },
+    {
+      "id": "cKHQayicUa4",
+      "title": "The Killer Mountain: What Makes Nanga Parbat So Deadly?",
+      "channel": "knowledge hub",
+      "views": 22369,
+      "published": "2024-10-27",
+      "age_years": 2.0,
+      "channel_subs": 867,
+      "outlier": true
+    },
+    {
+      "id": "95ZJUC-4f6s",
+      "title": "A Mountaineering Nightmare: The 2013 Nanga Parbat Base Camp Disaster",
+      "channel": "ColdChills",
+      "views": 18491,
+      "published": "2023-04-20",
+      "age_years": 3.5,
+      "channel_subs": 664,
+      "outlier": true
+    },
+    {
+      "id": "W7Wra_ZSMMg",
+      "title": "Terror At Nanga Parbat - The Nanga Parbat Massacre",
+      "channel": "History Remembered",
+      "views": 1246,
+      "published": "2021-12-18",
+      "age_years": 4.9,
+      "channel_subs": 2130,
+      "outlier": false
+    },
+    {
+      "id": "bl7Mkfe7H6Q",
+      "title": "The Forgotten Atrocity of the Nanga Parbat",
+      "channel": "BattleBetrayals",
+      "views": 14,
+      "published": "2025-07-09",
+      "age_years": 1.3,
+      "channel_subs": 27,
+      "outlier": false
+    }
+  ],
+  "wikipedia_resolved": "2013_Nanga_Parbat_massacre",
+  "pageviews": {
+    "range": "20251101-20261031",
+    "months": 12,
+    "monthly_avg": 2050,
+    "last_month": 1701,
+    "peak_month": "2026-08",
+    "peak_views": 4918,
+    "series": {
+      "202511": 2077,
+      "202512": 2060,
+      "202601": 2184,
+      "202602": 1659,
+      "202603": 1234,
+      "202604": 1295,
+      "202605": 1952,
+      "202606": 2161,
+      "202607": 1743,
+      "202608": 4918,
+      "202609": 1622,
+      "202610": 1701
+    }
+  }
+}

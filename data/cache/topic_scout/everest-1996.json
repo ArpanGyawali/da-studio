@@ -1,0 +1,138 @@
+{
+  "slug": "everest-1996",
+  "title": "Everest 1996: the turnaround time",
+  "region": "Himalaya",
+  "type": "mountain",
+  "status": "planned-ep1",
+  "source": "backlog",
+  "wikipedia_article": "1996_Mount_Everest_disaster",
+  "scanned_at": "2026-11-05",
+  "errors": [],
+  "wikipedia_resolved": "1996_Mount_Everest_disaster",
+  "pageviews": {
+    "range": "20251101-20261031",
+    "months": 12,
+    "monthly_avg": 56888,
+    "last_month": 47421,
+    "peak_month": "2026-05",
+    "peak_views": 91257,
+    "series": {
+      "202511": 67533,
+      "202512": 56779,
+      "202601": 69982,
+      "202602": 45301,
+      "202603": 32605,
+      "202604": 43914,
+      "202605": 91257,
+      "202606": 75644,
+      "202607": 53985,
+      "202608": 65744,
+      "202609": 32496,
+      "202610": 47421
+    }
+  },
+  "yt_query": "1996 Everest disaster documentary",
+  "yt_query2": null,
+  "videos": [
+    {
+      "id": "NbScCel-upc",
+      "title": "The survivors of Mt Everest's worst 36 hour tragedy (1996) | 60 Minutes Australia",
+      "channel": "60 Minutes Australia",
+      "views": 7085476,
+      "published": "2018-10-05",
+      "age_years": 8.1,
+      "channel_subs": 6760000,
+      "outlier": false
+    },
+    {
+      "id": "So3vH9FY2H4",
+      "title": "The 1996 Disaster · STORM OVER EVEREST · PBS Documentary",
+      "channel": "David Snow",
+      "views": 6915469,
+      "published": "2021-04-02",
+      "age_years": 5.6,
+      "channel_subs": 139000,
+      "outlier": true
+    },
+    {
+      "id": "KefeYxv1xFI",
+      "title": "Everest 1996 Disaster · Mountain Without Mercy · Dateline",
+      "channel": "David Snow",
+      "views": 1290820,
+      "published": "2021-05-24",
+      "age_years": 5.5,
+      "channel_subs": 139000,
+      "outlier": true
+    },
+    {
+      "id": "WDTX68E66pk",
+      "title": "What Caused the 1996 Everest Disaster? (MARATHON)",
+      "channel": "Adventures Gone Wrong",
+      "views": 823112,
+      "published": "2024-12-24",
+      "age_years": 1.9,
+      "channel_subs": 139000,
+      "outlier": true
+    },
+    {
+      "id": "aRj74eXSTk0",
+      "title": "Storm Over Everest (The 1996 Disaster) | PBS Documentary ⁷²⁰ᵖ",
+      "channel": "OnlyGoodSHHH",
+      "views": 699511,
+      "published": "2020-05-28",
+      "age_years": 6.4,
+      "channel_subs": 10900,
+      "outlier": true
+    },
+    {
+      "id": "HUDODhCqgbY",
+      "title": "The REAL Story of Sandy Pittman's 1996 Everest Tragedy & Fallout",
+      "channel": "Everest Mystery ",
+      "views": 432347,
+      "published": "2024-03-23",
+      "age_years": 2.6,
+      "channel_subs": 169000,
+      "outlier": false
+    },
+    {
+      "id": "uzpO7Ei0imQ",
+      "title": "Trapped On The World's Highest Peak: The Mount Everest Disaster | Fascinating Horror",
+      "channel": "Fascinating Horror",
+      "views": 390566,
+      "published": "2025-12-23",
+      "age_years": 0.9,
+      "channel_subs": 1460000,
+      "outlier": false
+    },
+    {
+      "id": "akbm2wBkRTw",
+      "title": "The 1996 Everest Disaster (Movie)",
+      "channel": "IN-Depth Story",
+      "views": 264804,
+      "published": "2026-08-16",
+      "age_years": 0.2,
+      "channel_subs": 763000,
+      "outlier": false
+    },
+    {
+      "id": "NZBx7qy6m30",
+      "title": "1996 Everest Catastrophe Full Documentary (Seconds from Disaster: Into the Death Zone - 2012)",
+      "channel": "0108eri",
+      "views": 214225,
+      "published": "2017-11-19",
+      "age_years": 9.0,
+      "channel_subs": 1250,
+      "outlier": true
+    },
+    {
+      "id": "JL9y-mkMrXU",
+      "title": "1996 Everest Catastrophe Full Documentary (Seconds from Disaster: Into the Death Zone - 2012)",
+      "channel": "0108eri",
+      "views": 111732,
+      "published": "2017-11-19",
+      "age_years": 9.0,
+      "channel_subs": 1250,
+      "outlier": true
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "slug": "endurance",
+  "title": "Shackleton's Endurance: the ship sank and nobody died",
+  "region": "Antarctica",
+  "type": "survival",
+  "status": "backlog",
+  "source": "backlog",
+  "wikipedia_article": "Endurance_(1912_ship)",
+  "scanned_at": "2026-11-05",
+  "errors": [],
+  "wikipedia_resolved": "Endurance_(1912_ship)",
+  "pageviews": {
+    "range": "20251101-20261031",
+    "months": 12,
+    "monthly_avg": 21686,
+    "last_month": 19676,
+    "peak_month": "2026-01",
+    "peak_views": 28673,
+    "series": {
+      "202511": 25940,
+      "202512": 25474,
+      "202601": 28673,
+      "202602": 24619,
+      "202603": 18568,
+      "202604": 18785,
+      "202605": 17647,
+      "202606": 18454,
+      "202607": 24538,
+      "202608": 18412,
+      "202609": 19443,
+      "202610": 19676
+    }
+  },
+  "yt_query": "Shackleton Endurance documentary",
+  "yt_query2": null,
+  "videos": [
+    {
+      "id": "sgh_77TtX5I",
+      "title": "Survival! The Shackleton Story",
+      "channel": "National Geographic Creative",
+      "views": 1630095,
+      "published": "2014-05-10",
+      "age_years": 12.5,
+      "channel_subs": 132000,
+      "outlier": true
+    },
+    {
+      "id": "563_lBO3wiY",
+      "title": "ENDURANCE | Official Trailer | National Geographic Documentary Films",
+      "channel": "National Geographic",
+      "views": 1274861,
+      "published": "2024-10-15",
+      "age_years": 2.1,
+      "channel_subs": 26600000,
+      "outlier": false
+    },
+    {
+      "id": "MqjwACOVgdE",
+      "title": "Shackleton's Incredible Voyage: Animated Documentary",
+      "channel": "Maximus",
+      "views": 1159698,
+      "published": "2024-12-25",
+      "age_years": 1.9,
+      "channel_subs": 93000,
+      "outlier": true
+    },
+    {
+      "id": "qvo28NUtwM0",
+      "title": "The Endurance: Shackleton’s Legendary Antarctic Expedition",
+      "channel": "Timeline - World History Documentaries",
+      "views": 613998,
+      "published": "2025-12-13",
+      "age_years": 0.9,
+      "channel_subs": 5910000,
+      "outlier": false
+    },
+    {
+      "id": "Yv_lqfN1e-w",
+      "title": "How 28 Men Survived 500 Days Trapped in Antarctica",
+      "channel": "The Great Explorers",
+      "views": 591648,
+      "published": "2026-02-06",
+      "age_years": 0.7,
+      "channel_subs": 40400,
+      "outlier": true
+    },
+    {
+      "id": "xXZOckp6rEY",
+      "title": "Shackleton's ship Endurance discovered after more than 100 years at the bottom of the sea",
+      "channel": "PBS NewsHour",
+      "views": 342516,
+      "published": "2022-03-10",
+      "age_years": 4.7,
+      "channel_subs": 5400000,
+      "outlier": false
+    },
+    {
+      "id": "1jFP7t8JZT8",
+      "title": "Retracing Ernest Shackleton's Doomed Expedition To Cross The Antarctic | The Endurance | Timeline",
+      "channel": "Timeline - World History Documentaries",
+      "views": 259350,
+      "published": "2020-11-19",
+      "age_years": 6.0,
+      "channel_subs": 5910000,
+      "outlier": false
+    },
+    {
+      "id": "Cdcr4-j1IRo",
+      "title": "How Did Shackleton Survive The Endurance Expedition?",
+      "channel": "History Hit",
+      "views": 180075,
+      "published": "2022-02-28",
+      "age_years": 4.7,
+      "channel_subs": 2020000,
+      "outlier": false
+    },
+    {
+      "id": "HuKUX-7x2Ws",
+      "title": "Shackleton Documentary   Shackleton Story  Shackleton's Voyage of Endurance english subtitles",
+      "channel": "Ralph W. Campbell",
+      "views": 99605,
+      "published": "2016-04-24",
+      "age_years": 10.5,
+      "channel_subs": 855,
+      "outlier": true
+    },
+    {
+      "id": "o2HRGdDmt7E",
+      "title": "The ENTIRE story of Shackleton's Endurance | History To Fall Asleep To | Documentary",
+      "channel": "Slumber Science Society",
+      "views": 1527,
+      "published": "2026-01-10",
+      "age_years": 0.8,
+      "channel_subs": 117,
+      "outlier": true
+    }
+  ]
+}

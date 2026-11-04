@@ -1,0 +1,138 @@
+{
+  "slug": "silkyara-2023",
+  "title": "Silkyara tunnel rescue 2023",
+  "region": "Himalaya",
+  "type": "rescue",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Uttarakhand_tunnel_rescue",
+  "scanned_at": "2026-11-05",
+  "errors": [],
+  "yt_query": "Silkyara tunnel rescue documentary",
+  "yt_query2": null,
+  "videos": [
+    {
+      "id": "-e72F_bBcqA",
+      "title": "Sad Reality of Uttarkashi Tunnel Rescue | 3D Animation | Dhruv Rathee",
+      "channel": "Dhruv Rathee",
+      "views": 10570142,
+      "published": "2023-12-06",
+      "age_years": 2.9,
+      "channel_subs": 33300000,
+      "outlier": false
+    },
+    {
+      "id": "g4r8kIaMwuw",
+      "title": "Uttarakhand Tunnel Collapse: What Exactly Happened?",
+      "channel": "Zem TV",
+      "views": 1706384,
+      "published": "2023-12-10",
+      "age_years": 2.9,
+      "channel_subs": 6120000,
+      "outlier": false
+    },
+    {
+      "id": "xmMf1nYXeHU",
+      "title": "Uttarakhand Tunnel Rescue Story | How India saved 41 workers trapped in tunnel | Abhi and Niyu",
+      "channel": "Abhi and Niyu",
+      "views": 876545,
+      "published": "2023-11-30",
+      "age_years": 2.9,
+      "channel_subs": 6670000,
+      "outlier": false
+    },
+    {
+      "id": "N71y5expfBo",
+      "title": "India’s Biggest Tunnel Rescue: Uttarkashi Tunnel Disaster",
+      "channel": "Mighty Monk",
+      "views": 118330,
+      "published": "2026-10-07",
+      "age_years": 0.1,
+      "channel_subs": 1580000,
+      "outlier": false
+    },
+    {
+      "id": "Y9zfmWqyuoA",
+      "title": "'International man of mystery’ who saved men from Indian tunnel collapse | Australian Story",
+      "channel": "ABC News In-depth",
+      "views": 25979,
+      "published": "2024-04-15",
+      "age_years": 2.6,
+      "channel_subs": 2470000,
+      "outlier": false
+    },
+    {
+      "id": "bWdE7uP1kt4",
+      "title": "Watch first video of trapped tunnel workers in #Uttarakhand. #Tunnel #India",
+      "channel": "BBC News India",
+      "views": 19252,
+      "published": "2023-11-21",
+      "age_years": 3.0,
+      "channel_subs": 430000,
+      "outlier": false
+    },
+    {
+      "id": "f0iEI-Jkzlo",
+      "title": "Incredible moment workers are rescued from tunnel",
+      "channel": "news.com.au",
+      "views": 2730,
+      "published": "2023-11-29",
+      "age_years": 2.9,
+      "channel_subs": 1400000,
+      "outlier": false
+    },
+    {
+      "id": "-n7FlRI5aL8",
+      "title": "41 ALIVE: THE SILKYARA TUNNEL RESCUE STORY | DocuBay Original | Streaming Worldwide | Watch Now",
+      "channel": "DocuBay - Streaming Documentaries",
+      "views": 210,
+      "published": "2026-10-06",
+      "age_years": 0.1,
+      "channel_subs": 61400,
+      "outlier": false
+    },
+    {
+      "id": "iv54SL3S2Rs",
+      "title": "17 Days in the Dark of Death! 😨 The True Story of the 41 Workers Trapped in the Silkyara Tunnel |...",
+      "channel": "The world Real Files",
+      "views": 9,
+      "published": "2026-10-30",
+      "age_years": 0.0,
+      "channel_subs": 4,
+      "outlier": false
+    },
+    {
+      "id": "xdUIm9P5oG0",
+      "title": "Silkyara Tunnel Rescue Operation 🇮🇳 | 41 Workers Rescued After 17 Days | Disaster Management (10) ",
+      "channel": "Trio Education ",
+      "views": 4,
+      "published": "2026-11-04",
+      "age_years": 0.0,
+      "channel_subs": 27,
+      "outlier": false
+    }
+  ],
+  "wikipedia_resolved": "Uttarakhand_tunnel_rescue",
+  "pageviews": {
+    "range": "20251101-20261031",
+    "months": 12,
+    "monthly_avg": 1182,
+    "last_month": 839,
+    "peak_month": "2026-09",
+    "peak_views": 2377,
+    "series": {
+      "202511": 901,
+      "202512": 1530,
+      "202601": 1128,
+      "202602": 740,
+      "202603": 692,
+      "202604": 745,
+      "202605": 970,
+      "202606": 910,
+      "202607": 1678,
+      "202608": 1675,
+      "202609": 2377,
+      "202610": 839
+    }
+  }
+}

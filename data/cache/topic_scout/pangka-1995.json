@@ -1,0 +1,36 @@
+{
+  "slug": "pangka-1995",
+  "title": "Pangka avalanche 1995 (via 1995 India cyclone)",
+  "region": "Himalaya",
+  "type": "avalanche",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "1995_India_cyclone",
+  "scanned_at": "2026-11-05",
+  "errors": [],
+  "yt_query": null,
+  "yt_query2": null,
+  "wikipedia_resolved": "1995_India_cyclone",
+  "pageviews": {
+    "range": "20251101-20261031",
+    "months": 12,
+    "monthly_avg": 113,
+    "last_month": 160,
+    "peak_month": "2025-11",
+    "peak_views": 255,
+    "series": {
+      "202511": 255,
+      "202512": 117,
+      "202601": 109,
+      "202602": 61,
+      "202603": 69,
+      "202604": 95,
+      "202605": 74,
+      "202606": 54,
+      "202607": 111,
+      "202608": 88,
+      "202609": 158,
+      "202610": 160
+    }
+  }
+}

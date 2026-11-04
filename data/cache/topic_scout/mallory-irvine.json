@@ -1,0 +1,138 @@
+{
+  "slug": "mallory-irvine",
+  "title": "Mallory and Irvine: did they get there first?",
+  "region": "Himalaya",
+  "type": "mystery",
+  "status": "backlog",
+  "source": "backlog",
+  "wikipedia_article": "George_Mallory",
+  "scanned_at": "2026-11-05",
+  "errors": [],
+  "yt_query": "Mallory and Irvine Everest documentary",
+  "yt_query2": null,
+  "videos": [
+    {
+      "id": "gCr4Pg9mEA4",
+      "title": "Behind The First Summit of The World's Tallest Mountain (Full Episode) | Lost on Everest",
+      "channel": "National Geographic",
+      "views": 4110849,
+      "published": "2024-10-18",
+      "age_years": 2.0,
+      "channel_subs": 26600000,
+      "outlier": false
+    },
+    {
+      "id": "nDbE00gV20k",
+      "title": "Sir Edmund Hillary - The Race for Everest",
+      "channel": "dim edin",
+      "views": 2521147,
+      "published": "2015-11-02",
+      "age_years": 11.0,
+      "channel_subs": 10100,
+      "outlier": true
+    },
+    {
+      "id": "S4AIrOXTzdw",
+      "title": "Boot found on Everest may solve 100-year-old climbing mystery | BBC News",
+      "channel": "BBC News",
+      "views": 778367,
+      "published": "2024-10-11",
+      "age_years": 2.1,
+      "channel_subs": 20200000,
+      "outlier": false
+    },
+    {
+      "id": "xHE6knynMi8",
+      "title": "The Wildest Dream - Mallory and Everest (4K) | National Geographic",
+      "channel": "The Unfinished Self",
+      "views": 706359,
+      "published": "2025-05-09",
+      "age_years": 1.5,
+      "channel_subs": 8590,
+      "outlier": true
+    },
+    {
+      "id": "VFsOJiY4Ws4",
+      "title": "Mount Everest's BIGGEST Mystery SOLVED? Sandy Irvine Finally FOUND!",
+      "channel": "Fatally Curious",
+      "views": 486682,
+      "published": "2024-10-16",
+      "age_years": 2.1,
+      "channel_subs": 62400,
+      "outlier": true
+    },
+    {
+      "id": "YpMCG6Tgrlo",
+      "title": "Mount Everest -Mallory and Irvine tv documentary",
+      "channel": "Larry Bees",
+      "views": 337106,
+      "published": "2019-05-22",
+      "age_years": 7.5,
+      "channel_subs": 28000,
+      "outlier": true
+    },
+    {
+      "id": "PAVTEC5P3LU",
+      "title": "Discovering MALLORY & IRVINE · Presentation by Conrad Anker & Wade Davis",
+      "channel": "David Snow",
+      "views": 182091,
+      "published": "2021-09-10",
+      "age_years": 5.2,
+      "channel_subs": 139000,
+      "outlier": false
+    },
+    {
+      "id": "yPgaRuqThog",
+      "title": "Mallory & Irvine:  The Plan",
+      "channel": "Michael Tracy",
+      "views": 154680,
+      "published": "2022-04-30",
+      "age_years": 4.5,
+      "channel_subs": 142000,
+      "outlier": false
+    },
+    {
+      "id": "h5p6Tv8_hRs",
+      "title": "Josh Gates Investigates The Mystery Of George Mallory's Fatal Everest Climb | Expedition Files",
+      "channel": "Discovery UK",
+      "views": 21566,
+      "published": "2026-03-04",
+      "age_years": 0.7,
+      "channel_subs": 4920000,
+      "outlier": false
+    },
+    {
+      "id": "XyOBlhIFBJk",
+      "title": "NOVA: The Mystery of Mallory and Irvine (DVD Quality)",
+      "channel": "BIG Z's Media Archive",
+      "views": 16133,
+      "published": "2025-11-24",
+      "age_years": 0.9,
+      "channel_subs": 1550,
+      "outlier": true
+    }
+  ],
+  "wikipedia_resolved": "George_Mallory",
+  "pageviews": {
+    "range": "20251101-20261031",
+    "months": 12,
+    "monthly_avg": 42607,
+    "last_month": 118275,
+    "peak_month": "2026-10",
+    "peak_views": 118275,
+    "series": {
+      "202511": 33378,
+      "202512": 32560,
+      "202601": 37307,
+      "202602": 28216,
+      "202603": 22043,
+      "202604": 27586,
+      "202605": 52841,
+      "202606": 51021,
+      "202607": 31395,
+      "202608": 48548,
+      "202609": 28113,
+      "202610": 118275
+    }
+  }
+}

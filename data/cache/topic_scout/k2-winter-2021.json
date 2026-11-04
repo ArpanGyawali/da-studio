@@ -1,0 +1,138 @@
+{
+  "slug": "k2-winter-2021",
+  "title": "K2 winter first ascent 2021 (Nirmal Purja)",
+  "region": "Karakoram",
+  "type": "mountain",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Nirmal_Purja",
+  "scanned_at": "2026-11-05",
+  "errors": [],
+  "yt_query": "K2 winter ascent 2021 documentary",
+  "yt_query2": null,
+  "videos": [
+    {
+      "id": "cvFt2Xcuois",
+      "title": "Breathtaking: K2 - The World's Most Dangerous Mountain | Eddie Bauer",
+      "channel": "Eddie Bauer",
+      "views": 19376351,
+      "published": "2020-06-01",
+      "age_years": 6.4,
+      "channel_subs": 94800,
+      "outlier": true
+    },
+    {
+      "id": "0PnKsAcTWUo",
+      "title": "Nepalese climbers make first K2 winter summit – BBC News",
+      "channel": "BBC News",
+      "views": 558978,
+      "published": "2021-01-19",
+      "age_years": 5.8,
+      "channel_subs": 20200000,
+      "outlier": false
+    },
+    {
+      "id": "tn7yAwe4F0E",
+      "title": "These K2 Climbers Are Already Dead — And Everyone Knew It",
+      "channel": "eXtreme",
+      "views": 479972,
+      "published": "2026-04-19",
+      "age_years": 0.5,
+      "channel_subs": 164000,
+      "outlier": false
+    },
+    {
+      "id": "zgGpyr5MFK8",
+      "title": "The Last First: Winter K2 — Official Trailer | Apple TV",
+      "channel": "Apple TV",
+      "views": 386457,
+      "published": "2026-09-10",
+      "age_years": 0.2,
+      "channel_subs": 2500000,
+      "outlier": false
+    },
+    {
+      "id": "nWkzbKyLbL0",
+      "title": "The Deadly Race To Conquer K2",
+      "channel": "eXtreme",
+      "views": 275686,
+      "published": "2026-09-05",
+      "age_years": 0.2,
+      "channel_subs": 164000,
+      "outlier": false
+    },
+    {
+      "id": "AqYuR2Qqppw",
+      "title": "Surviving K2: 2021 Winter Season's Nightmare Summit #shorts",
+      "channel": "Terror Twin ",
+      "views": 188144,
+      "published": "2023-02-06",
+      "age_years": 3.7,
+      "channel_subs": 82300,
+      "outlier": false
+    },
+    {
+      "id": "s5jfNtctgvw",
+      "title": "The HORRIBLE K2 Winter Expedition Disaster 2021",
+      "channel": "Disaster Stories",
+      "views": 61653,
+      "published": "2023-04-23",
+      "age_years": 3.5,
+      "channel_subs": 132000,
+      "outlier": false
+    },
+    {
+      "id": "yK0dbbpMkr4",
+      "title": "Surviving K2: 2021 Winter Season's Nightmare Summit",
+      "channel": "Terror Twin ",
+      "views": 42556,
+      "published": "2023-02-05",
+      "age_years": 3.7,
+      "channel_subs": 82300,
+      "outlier": false
+    },
+    {
+      "id": "rYGmjBNx1nM",
+      "title": "The Last First: Winter K2 — Official Trailer | Apple TV",
+      "channel": "Apple Canada",
+      "views": 14019,
+      "published": "2026-09-11",
+      "age_years": 0.2,
+      "channel_subs": 205000,
+      "outlier": false
+    },
+    {
+      "id": "z8sBh5TIuLw",
+      "title": "The K2 Winter Summit That Ended in Tragedy (2021",
+      "channel": "Above 8000m",
+      "views": 2519,
+      "published": "2026-07-29",
+      "age_years": 0.3,
+      "channel_subs": 55,
+      "outlier": true
+    }
+  ],
+  "wikipedia_resolved": "Nirmal_Purja",
+  "pageviews": {
+    "range": "20251101-20261031",
+    "months": 12,
+    "monthly_avg": 185055,
+    "last_month": 202375,
+    "peak_month": "2026-08",
+    "peak_views": 1481643,
+    "series": {
+      "202511": 24292,
+      "202512": 24479,
+      "202601": 37298,
+      "202602": 20560,
+      "202603": 14630,
+      "202604": 14897,
+      "202605": 26659,
+      "202606": 21914,
+      "202607": 241064,
+      "202608": 1481643,
+      "202609": 110852,
+      "202610": 202375
+    }
+  }
+}

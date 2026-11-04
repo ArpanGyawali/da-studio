@@ -1,0 +1,138 @@
+{
+  "slug": "andes-1972",
+  "title": "Andes 1972: two men walking out",
+  "region": "Andes",
+  "type": "survival",
+  "status": "backlog",
+  "source": "backlog",
+  "wikipedia_article": "Uruguayan_Air_Force_Flight_571",
+  "scanned_at": "2026-11-05",
+  "errors": [],
+  "wikipedia_resolved": "Uruguayan_Air_Force_Flight_571",
+  "pageviews": {
+    "range": "20251101-20261031",
+    "months": 12,
+    "monthly_avg": 75682,
+    "last_month": 59150,
+    "peak_month": "2026-01",
+    "peak_views": 106105,
+    "series": {
+      "202511": 78232,
+      "202512": 87927,
+      "202601": 106105,
+      "202602": 86045,
+      "202603": 76599,
+      "202604": 67679,
+      "202605": 71587,
+      "202606": 76334,
+      "202607": 72361,
+      "202608": 68425,
+      "202609": 57735,
+      "202610": 59150
+    }
+  },
+  "yt_query": "Andes plane crash 1972 survivors documentary",
+  "yt_query2": null,
+  "videos": [
+    {
+      "id": "xpoAlrMo04k",
+      "title": "The Andes Flight Disaster 😨",
+      "channel": "Zack D. Films",
+      "views": 18526123,
+      "published": "2024-10-16",
+      "age_years": 2.1,
+      "channel_subs": 29600000,
+      "outlier": false
+    },
+    {
+      "id": "1Pg__L5Ijr0",
+      "title": "Courage and cannibalism: inside the Andes plane disaster | 7NEWS Spotlight",
+      "channel": "7 News Spotlight",
+      "views": 12767370,
+      "published": "2021-04-09",
+      "age_years": 5.6,
+      "channel_subs": 1210000,
+      "outlier": true
+    },
+    {
+      "id": "DzkFyeTB-wE",
+      "title": "Survivor of 1972 Andes plane crash details harrowing events",
+      "channel": "TODAY",
+      "views": 1107236,
+      "published": "2023-11-30",
+      "age_years": 2.9,
+      "channel_subs": 5120000,
+      "outlier": false
+    },
+    {
+      "id": "z7gJG-RL0ZQ",
+      "title": "They Never Thought Anyone Would See This Photo...",
+      "channel": "Thoughty2",
+      "views": 867164,
+      "published": "2026-01-20",
+      "age_years": 0.8,
+      "channel_subs": 5700000,
+      "outlier": false
+    },
+    {
+      "id": "biOdRB2II5Q",
+      "title": "Survivors of famed 1972 Uruguay plane crash recount harrowing fight to survive | Nightline",
+      "channel": "ABC News",
+      "views": 412608,
+      "published": "2023-05-20",
+      "age_years": 3.5,
+      "channel_subs": 19900000,
+      "outlier": false
+    },
+    {
+      "id": "7mWzLihR8m0",
+      "title": "Inside The Andes Survival Pact | Alive: The Andes Plane Disaster",
+      "channel": "Banijay Documentaries",
+      "views": 49043,
+      "published": "2025-04-29",
+      "age_years": 1.5,
+      "channel_subs": 1400000,
+      "outlier": false
+    },
+    {
+      "id": "px1SfYE4zy0",
+      "title": "I am alive",
+      "channel": "Abhijeet Alaspure",
+      "views": 16105,
+      "published": "2018-07-28",
+      "age_years": 8.3,
+      "channel_subs": 34,
+      "outlier": true
+    },
+    {
+      "id": "m9LKuu1yn8c",
+      "title": "The Andes Plane Crash Survivor Who Returned to the Mountains | FULL DOCUMENTARY",
+      "channel": "SLICE Full Doc",
+      "views": 11126,
+      "published": "2026-05-25",
+      "age_years": 0.4,
+      "channel_subs": 534000,
+      "outlier": false
+    },
+    {
+      "id": "xU2ASNE_4sQ",
+      "title": "Air Crash Investigation Disasters Alive The 1972 Andes Survivors",
+      "channel": "Jennifer HDTV",
+      "views": 2353,
+      "published": "2015-08-14",
+      "age_years": 11.2,
+      "channel_subs": 365,
+      "outlier": true
+    },
+    {
+      "id": "OHr7txGWuek",
+      "title": "Surviving the Andes Plane Crash - The True Story of Unimaginable Endurance",
+      "channel": "On The Move",
+      "views": 1420,
+      "published": "2026-05-06",
+      "age_years": 0.5,
+      "channel_subs": 167000,
+      "outlier": false
+    }
+  ]
+}

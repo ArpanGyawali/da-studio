@@ -1,0 +1,138 @@
+{
+  "slug": "edmund-fitzgerald",
+  "title": "The Edmund Fitzgerald",
+  "region": "Great Lakes",
+  "type": "maritime",
+  "status": "backlog",
+  "source": "backlog",
+  "wikipedia_article": "SS_Edmund_Fitzgerald",
+  "scanned_at": "2026-11-05",
+  "errors": [],
+  "wikipedia_resolved": "SS_Edmund_Fitzgerald",
+  "pageviews": {
+    "range": "20251101-20261031",
+    "months": 12,
+    "monthly_avg": 160370,
+    "last_month": 114658,
+    "peak_month": "2025-11",
+    "peak_views": 1128926,
+    "series": {
+      "202511": 1128926,
+      "202512": 106987,
+      "202601": 76057,
+      "202602": 54378,
+      "202603": 51884,
+      "202604": 48044,
+      "202605": 59428,
+      "202606": 61794,
+      "202607": 70426,
+      "202608": 78842,
+      "202609": 73017,
+      "202610": 114658
+    }
+  },
+  "yt_query": "Edmund Fitzgerald documentary",
+  "yt_query2": null,
+  "videos": [
+    {
+      "id": "wIg90sVSwSE",
+      "title": "The Edmund Fitzgerald Mystery",
+      "channel": "Maritime Horrors",
+      "views": 5722077,
+      "published": "2021-07-31",
+      "age_years": 5.3,
+      "channel_subs": 287000,
+      "outlier": true
+    },
+    {
+      "id": "1drRCD4PT4E",
+      "title": "Archaeologists Investigate The Sunken Wreckage of the SS Edmund Fitzgerald",
+      "channel": "Unearthed History - Archaeology Documentaries",
+      "views": 2935563,
+      "published": "2024-11-19",
+      "age_years": 2.0,
+      "channel_subs": 310000,
+      "outlier": true
+    },
+    {
+      "id": "_2f0tZBSByI",
+      "title": "EDMUND FITZGERALD: The Full Story (50th Anniversary)",
+      "channel": "Part-Time Explorer",
+      "views": 2809894,
+      "published": "2025-11-02",
+      "age_years": 1.0,
+      "channel_subs": 494000,
+      "outlier": true
+    },
+    {
+      "id": "U9jDNEtg8JY",
+      "title": "The Story of the Edmund Fitzgerald | A Short Documentary | Fascinating Horror",
+      "channel": "Fascinating Horror",
+      "views": 2592848,
+      "published": "2021-06-29",
+      "age_years": 5.4,
+      "channel_subs": 1460000,
+      "outlier": false
+    },
+    {
+      "id": "yftOmLZMhFM",
+      "title": "Edmund Fitzgerald Documentary 1995 Excellent!",
+      "channel": "ceejay960",
+      "views": 1752027,
+      "published": "2018-11-10",
+      "age_years": 8.0,
+      "channel_subs": 3910,
+      "outlier": true
+    },
+    {
+      "id": "QQO5-TSKEdA",
+      "title": "What Sank the Edmund Fitzgerald?",
+      "channel": "June First",
+      "views": 1463878,
+      "published": "2025-01-08",
+      "age_years": 1.8,
+      "channel_subs": 102000,
+      "outlier": true
+    },
+    {
+      "id": "8KpkceTklu0",
+      "title": "Full documentary: The Edmund Fitzgerald (2025)",
+      "channel": "Click On Detroit | Local 4 | WDIV",
+      "views": 968024,
+      "published": "2025-11-07",
+      "age_years": 1.0,
+      "channel_subs": 760000,
+      "outlier": false
+    },
+    {
+      "id": "B7NhKr-0nm4",
+      "title": "Rogue Wave or Human Error: What Sunk The Infamous SS Edmund Fitzgerald? | Dive Detectives Episode 1",
+      "channel": "Timeline - World History Documentaries",
+      "views": 901003,
+      "published": "2024-05-02",
+      "age_years": 2.5,
+      "channel_subs": 5910000,
+      "outlier": false
+    },
+    {
+      "id": "AXR2h_ZjOgU",
+      "title": "Edmund Fitzgerald: What Really Sank the Mighty Fitz? Full Analysis.",
+      "channel": "Oceanliner Designs",
+      "views": 879583,
+      "published": "2025-11-23",
+      "age_years": 1.0,
+      "channel_subs": 977000,
+      "outlier": false
+    },
+    {
+      "id": "26584lr-vSU",
+      "title": "The Wreck of the Edmund Fitzgerald and Swiss Cheese Model | Fall Asleep To | Wreck Atlas",
+      "channel": "Before the Flood",
+      "views": 54801,
+      "published": "2026-02-09",
+      "age_years": 0.7,
+      "channel_subs": 595,
+      "outlier": true
+    }
+  ]
+}
