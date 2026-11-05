@@ -1,7 +1,7 @@
 # Script: Manaslu 2022: she said no, then went back
 
 Target length: ≈16 min (~2,200 spoken words at 145 wpm, plus WEF clips, holds and the memorial). Creator guide: never pad.
-Status: READY TO RECORD — draft v5.2 (creator checks done 5 Nov 2026: WEF clips by ear, Sherpa spellings, shots rows 19 and 23; fact-check ❌1–3 fixed, WEF cut points set, optional items 2–4, 6–13 applied)
+Status: READY TO RECORD — draft v5.3 (4 narration tweaks approved 5 Nov: rope-fixing team, climbing writer, Camp 4 split, promise split) (creator checks done 5 Nov 2026: WEF clips by ear, Sherpa spellings, shots rows 19 and 23; fact-check ❌1–3 fixed, WEF cut points set, optional items 2–4, 6–13 applied)
 — prior: draft v5 (creator rewrite of cold open, promise, DP1, DP2, close and subscribe lines merged 5 Nov 2026; mid-roll 2 dropped; next-episode line = flood) — was draft v4 (script-writer, 5 Nov 2026). Creator decisions on v3 applied: Lens 2 moved after "The same hour" (DP2 now runs straight into the fall); trim list applied; true-summit stretch tightened; background sentences merged (~12–14 words), short sentences kept for 26 Sep and the climax; new promise line; ends on her own voice. Not creator-rewritten, not fact-checked.
 Hook type used: **reversal in her own voice** (her WEF line, then "she had already said no"). Episode 01 used a decision cold open; log this one so episode 03 avoids it.
 Protagonist: Hilaree Nelson. Second perspective: the Nepali workers on the same mountain that morning: rope-fixing leader Pur Bahadur "Yukta" Gurung and the four fixers who re-rigged the ropes (a scene); Anup Rai and his widow Lalita Rai (a scene); her own Sherpa team (Palden Namgye, Yulha Nurbu, Pemba Sharwa).
@@ -72,7 +72,8 @@ No faces of real people (no WEF frame of Nelson: it reads as using her face to s
 
 ### Promise line (before the title)
 <!-- CREATOR APPROVES WORDING (creator v5) -->
-> And why, at about the same time, did a second slope break a thousand metres below her, taking a life the global headlines barely mentioned? (S1, S23, S12)
+> And why, at about the same time, did a second slope break, a thousand metres below her? (S1, S23)
+> And why did it take a life the global headlines barely mentioned? (S12)
 > [LOW] Before this morning is over, you will stand where she stood at Camp 3, and decide if you would have gone back up.
 [STING] [Title card: DECISION ALTITUDE — MANASLU 2022]
 
@@ -175,7 +176,7 @@ No faces of real people (no WEF frame of Nelson: it reads as using her face to s
 [DROP MUSIC] [ROOM: wind] [Present tense from here to the fall. Shortest sentences of the episode.]
 
 > The twenty-sixth of September.
-> The rope fixers are climbing to the top again. (S3)
+> The rope-fixing team is climbing to the top again. (S3)
 > Their company, Elite Exped, says it plainly: the snow "had buried the rope and made it dangerous." (S3)
 > So four of them go back up. (S3)
 [On screen, one name at a time: "Pam Dorjee Sherpa · Karma Gelje Sherpa · Pasang Nima Sherpa · Dawa Chettar Sherpa" (S3) [checked: all four carry "Sherpa" in S3]]
@@ -210,7 +211,7 @@ No faces of real people (no WEF frame of Nelson: it reads as using her face to s
 > Skiing from the very top is the whole point of this expedition. (S31, S14)
 > And they have done it before. Four years earlier, after skiing Lhotse, she said: "We put our skis on right on the summit. I was really nervous." (S70)
 > That same year, she spoke about what the fixed ropes on Everest take away from a climber. (WEF)
-[WEF CLIP 09:22.85–09:29.9] **Hilaree Nelson:** "…there are ropes the entire way. And those ropes eliminate that need and that reliance on a partner. You can do it all by yourself." (WEF) [checked by ear 5 Nov]
+[WEF CLIP 09:22.96–09:29.9] **Hilaree Nelson:** "…there are ropes the entire way. And those ropes eliminate that need and that reliance on a partner. You can do it all by yourself." (WEF) [checked by ear 5 Nov]
 [On-screen punchline: "You can do it all by yourself."]
 > Today, those ropes are right at her boots. Freshly laid. Anchored in the snow. (S3)
 > Unclipping from them means trading a lifeline for two metal edges, on that same knife-edge ridge. (S32) <!-- FIX: dropped "8,000 feet of open air" (mixed units with the cold open's metres; the S32 quote already appears in the turn) and "wind-blown snow" (conditions were fresh snow) -->
@@ -270,7 +271,7 @@ No faces of real people (no WEF frame of Nelson: it reads as using her face to s
 > For this work, he earned about three hundred and forty-five dollars a month. (S38)
 
 > So two people died on Manaslu that day, in two separate accidents, probably within about an hour. (S1, S2, S23)
-> And one of them was nearly forgotten. The mountaineering writer Alan Arnette wrote: "Lost in the press is the death of 34-year-old Anup Rai." (S12)
+> And one of them was nearly forgotten. The climbing writer Alan Arnette wrote: "Lost in the press is the death of 34-year-old Anup Rai." (S12)
 [On-screen punchline: "Lost in the press"]
 
 <!-- HOOK before mid-roll 3: the question viewers will have -->
@@ -295,7 +296,8 @@ No faces of real people (no WEF frame of Nelson: it reads as using her face to s
 ### The search
 > High on the mountain, Jim Morrison could not go down the face where she had fallen. (S2)
 > He wrote: "I did everything I could to locate her, but was unable to go down the face as I hoped to find her alive." (S2)
-> He skied down to base camp, while their Sherpa team radioed the news, then waited at Camp 4, stuck above the broken slope. (S24, S34)
+> He skied down to base camp. (S24)
+> Their Sherpa team radioed the news, then waited at Camp 4, stuck above the broken slope. (S24, S34)
 > And the first reports did not agree. A crevasse, said one. (S14, S18) A ski that "skidded off," said her operator. (S24) A small avalanche, said Morrison. (S2)
 > On the twenty-eighth, a pilot flew Morrison and a Sherpa search team high onto the mountain. (S2, S36) [On screen: "Capt. Surendra Paudel, Simrik Air · search leader Mingma Tenzi Sherpa"]
 > They found her. (S2, S36)
@@ -356,7 +358,7 @@ No faces of real people (no WEF frame of Nelson: it reads as using her face to s
 
 ## Production notes
 - Open, not spoken (does not block recording): the date they left for the second push. No opened source gives it (gap_search §7); the narration does not state it.
-- WEF exact cut points (fact-check W1, word-level re-run; confirm by ear): cold open 00:24.8–00:29.05 · setup 12:59.6–13:07.6 · DP2 09:22.85–09:29.9 (starts at "there are ropes"; the talk is about Everest) · close 14:17.8–14:20.2 + 14:23.7–14:28.2 (crossfade over 14:20.2–14:23.7) · alternative ending 14:35.9–14:45.2.
+- WEF exact cut points (fact-check W1, word-level re-run; confirm by ear): cold open 00:24.8–00:29.05 · setup 12:59.6–13:07.6 · DP2 09:22.96–09:29.9 (starts at "there are ropes"; the talk is about Everest) · close 14:17.8–14:20.2 + 14:23.7–14:28.2 (crossfade over 14:20.2–14:23.7) · alternative ending 14:35.9–14:45.2.
 - **v5 (5 Nov 2026):** creator rewrite merged; every fact fix is marked `<!-- FIX: … -->` beside its line. Mid-roll 2 dropped (no ad between the summit and the split map); ads now ~5:10 and ~12:05, plus an optional one after the search (~13:50) if the cut runs long. Thumbnails: primary = split frame "TOO DANGEROUS" + "MANASLU 2022" pill; A/B = buried rope "THE 2ND PUSH" + "MANASLU 2022". The minute map below is v4 and shifts by a few seconds.
 - **Word count:** ~2228 spoken words (cold open A + promise + beats 2–7 + memorial; WEF clips and options B/C excluded). Average sentence: ~11 words overall; background/setup/aftermath merged toward ~12–14, while the 26 Sep summit day and the climax keep the episode's shortest sentences (the contrast is the tension). At 145 wpm ≈ 15:21 of narration, plus ~45 s of WEF clips and ~35 s of holds/beats ≈ **16–16.5 min**.
 - **Cut in v4 (can come back):** "Suddenly, many famous records had a gap…" (S21); Maciel/Tarso turning back (S28; Tarso stays as an on-screen name in the digging line); "Some guides thought a falling block of ice…" (S31); "Online… mixed up" (lead only); Morrison's 2025 descent and ashes (now one clause in the Yukta line, S42); the optional mid-roll 3 hook "one man still trying to find her"; the footprints clip (now the alternative ending). Also cut in v4 for length: "started as a porter" (S48); the 1972 "too much snow" warning (S72; the avalanche share survives in the re-hook); TNF team captain (S40; can go on the name card); "hopelessly homesick… shrouded in mist" (S59; can go on screen as a quote card under the sure-footed line). Cut earlier: 1954 Samagaon villagers (S73); summit-bonus line (S52); ~70° traverse (S27); 2016 "15 of 175" (S53); CDO "came all the way down to the third camp" (S63); 2012 avalanche with two skiers (S72); Jurgalski's "3 of 53" (S21); Furtenbach's "you are supposed to quit" (S31); Morrison's "this is who I am" (S45); Nat Geo Adventurer of the Year (S40); Westhoff "twice as often" (L2).
