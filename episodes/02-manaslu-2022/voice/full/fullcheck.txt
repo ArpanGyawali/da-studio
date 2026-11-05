@@ -1,0 +1,13 @@
+212 lines checked; 1 with word differences
+s05 name/accepted hkakabo -> kakabo | heard: Papsura in 2013, Kakabo Razi in 2014, and Mount Tyree in 2020 all ended without a summit.
+s07 HARD of hkakabo -> khakabo | heard: Khakabo Razi, a remote peak in Myanmar. She later said this.
+r10 name/accepted pur -> poor; yukta -> yokta | heard: That job went to eight rope fixers led by poor Bahadur Gurung, known as Yokta, from the village of Laprak in Gorkha.
+t08 name/accepted chettar -> chhitter | heard: Dawa Chhitter.
+t16 name/accepted reach -> reached | heard: At 10.42 by Morrison's account, they reached the true summit of Manaslu.
+k14 name/accepted transitioned -> transition | heard: We quickly transition from climbing to skiing in cold and wind with a plan to ski around the corner and regroup with our Sherpa team.
+h08 name/accepted yukta -> yokta | heard: At base camp, the Kathmandu Post finds an icefall doctor named Yokta Gurung.
+a13 name/accepted anup -> noop | heard: Noop Rai dies on the mountain.
+a19 name/accepted writer -> rider | heard: The climbing rider Alan Arnette wrote, Lost in the press is the death of 34-year-old Anup Rai.
+n05 name/accepted climbs -> climes | heard: But a veteran of many climes was no more and no less likely to die than someone on a first expedition.
+
+After this run s07 was replaced (its take dropped "Of"); the re-check of s07 and 17 other key or once-failed lines on the rejoined master (fullcheck_subset.txt) found 0 word differences.

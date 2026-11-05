@@ -1,0 +1,22 @@
+{
+ "size": [
+  2999,
+  2993
+ ],
+ "metres_per_px": 5.0,
+ "summit": [
+  1499.351733453022,
+  1496.6355555555554
+ ],
+ "summit_dem_m": 8036.33056640625,
+ "band_centroid": [
+  1653.558188670626,
+  1334.951728338663
+ ],
+ "avalanche_7000": [
+  1681.0,
+  1308.0
+ ],
+ "north": "up",
+ "dem": "Copernicus DEM GLO-30 (ESA/Airbus, AWS open data); 15.0 km square around the summit"
+}

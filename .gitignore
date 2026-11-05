@@ -40,3 +40,7 @@ episodes/*/shorts/voice/**/*.wav
 episodes/*/edit/new_photos/
 data/*.png
 data/*.jpg
+
+# Episode narration audio (rendered; never committed)
+episodes/*/voice/**/*.wav
+episodes/*/voice/**/*.mp3

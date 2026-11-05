@@ -1,0 +1,217 @@
+id,section,start,end,gap_after,after_cue,seed,tempo,widened_s,trimmed,wef,words,text
+c00,Cold open (Option A),0.6,4.58,1.6,PAUSE,WEF,,0.0,,True,0,Failure in my line of work can often mean life or death.
+c01,Cold open (Option A),6.18,12.544,0.842,-,3007,0.92,0.0,,False,16,"On the twenty-second of September, twenty twenty-two, high on Manaslu, Hilaree Nelson made the hard call."
+c02,Cold open (Option A),13.386,14.047,0.748,-,3007,0.92,0.0,,False,2,She stopped.
+c03,Cold open (Option A),14.796,16.023,0.701,-,1007,0.84,0.0,,False,4,And she turned back.
+c04,Cold open (Option A),16.725,20.002,1.0,BEAT 1,3007,0.92,0.0,,False,9,"The slope above her, she wrote, was ""too dangerous."""
+c05,Cold open (Option A),21.002,24.092,0.646,-,2007,0.92,0.0,,False,9,"Four days later, she climbed that same slope again."
+c06,Cold open (Option A),24.738,31.681,0.625,-,1007,0.864,0.0,,False,22,"At ten forty-two in the morning, by her partner's account, she stood on the true summit, more than eight thousand metres up."
+c07,Cold open (Option A),32.305,34.651,1.6,PAUSE,2007,0.92,0.0,,False,7,"And then, she clicked into her skis."
+c08,Cold open (Option A),36.251,38.232,1.1,¶,7,0.92,0.0,,False,6,So what changed in four days?
+p01a,Promise line,39.332,45.054,0.808,-,2007,0.92,0.0,,False,17,"And why, at about the same time, did a second slope break, a thousand metres below her?"
+p01b,Promise line,45.862,49.934,0.668,-,1007,0.92,0.0,,False,12,And why did it take a life the global headlines barely mentioned?
+p02,Promise line,50.601,60.33,1.5,END,3007,0.75,0.28,,False,23,"Before this morning is over, you will stand where she stood at Camp Three, and decide if you would have gone back up."
+s01,Setup,61.83,65.397,0.804,-,7,0.92,0.0,,False,10,"Hilaree Nelson was forty-nine, and she lived in Telluride, Colorado."
+s02,Setup,66.2,71.942,0.616,-,3007,0.92,0.0,,False,17,"She studied biology, then went to Chamonix in France for one ski season, and stayed six years."
+s03,Setup,72.558,80.384,1.1,¶,3007,0.92,0.0,,False,20,"In twenty eighteen, she and her partner, Jim Morrison, made the first ski descent of Lhotse, the world's fourth-highest mountain."
+s04,Setup,81.484,86.473,0.705,-,1007,0.92,0.0,,False,15,"But her summits are only half of her story, and the other half is failure."
+s05,Setup,87.178,95.127,0.753,-,2007,0.92,0.0,,False,20,"Papsura in twenty thirteen, Hkakabo Razi in twenty fourteen and Mount Tyree in twenty twenty all ended without a summit."
+s06,Setup,95.88,101.066,0.684,-,7,0.92,0.0,,False,15,"After one run of failed trips, she stopped going on big expeditions for two years."
+s07,Setup,101.75,106.294,0.661,-,2007,0.92,0.0,,False,12,"Of Hkakabo Razi, a remote peak in Myanmar, she later said this."
+s08,Setup,106.955,114.811,1.6,PAUSE,WEF,,0.0,,True,0,It was pretty much the closest I'd ever come to quitting climbing. Yet somehow I never wished that we hadn't tried.
+s09,Setup,116.411,122.31,0.815,-,2007,0.92,0.0,,False,17,"So in twenty twenty-two she was trying again, and she and Morrison had their biggest plan yet."
+s10,Setup,123.125,129.208,1.1,¶,3007,0.92,0.0,,False,15,"They wanted to ski down Everest's North Face in twenty twenty-three, and Manaslu came first."
+r01,Re-hook and the true summit,130.308,136.314,0.817,-,1007,0.92,0.0,,False,17,But she was not the only one who came to Manaslu that autumn with something to prove.
+r02,Re-hook and the true summit,137.13,143.409,0.785,-,1007,0.92,0.0,,False,17,"Its name means ""Mountain of the Spirit,"" and avalanches cause nearly half of all deaths on it."
+r03,Re-hook and the true summit,144.194,150.273,0.742,-,1007,0.84,0.0,,False,20,"Its summit is a thin ridge of snow, and for decades almost everyone stopped at a lower point on it."
+r04,Re-hook and the true summit,151.015,157.009,0.704,-,3007,0.904,0.0,,False,19,"The real top, the true summit, is about six or seven metres higher, with room for about two people."
+r05,Re-hook and the true summit,157.713,163.471,0.719,-,1007,0.92,0.0,,False,14,"In autumn, for forty-five years, after nineteen seventy-six, nobody stood on it at all."
+r06,Re-hook and the true summit,164.19,165.801,0.837,-,1007,0.92,0.0,,False,4,Until September twenty twenty-one.
+r07,Re-hook and the true summit,166.638,176.627,0.738,-,1007,0.92,0.0,,False,26,"In October twenty twenty-one, the Himalayan Database, the main record of climbs in Nepal, changed its rule: from twenty twenty-two, only the true summit would count."
+r08,Re-hook and the true summit,177.365,184.401,1.1,¶,3007,0.92,0.0,,False,22,"That autumn, Nepal gave out a record four hundred and four permits for Manaslu, against one hundred and seventy-one the year before."
+r09,Re-hook and the true summit,185.501,189.14,0.621,-,2007,0.92,0.0,,False,11,But four hundred people cannot climb a knife-edge without a rope.
+r10,Re-hook and the true summit,189.761,199.439,0.714,-,1007,0.92,0.0,,False,22,"That job went to eight rope fixers, led by Pur Bahadur Gurung, known as Yukta, from the village of Laprak in Gorkha."
+r11,Re-hook and the true summit,200.153,208.057,0.697,-,7,0.92,0.0,,False,22,"On the fifteenth of September, at eight twenty-eight at night, his team reached the true summit in ""terrible weather and waist-deep snow."""
+r12,Re-hook and the true summit,208.754,211.44,2.0,BEAT 2,3007,0.84,0.0,,False,10,Now a rope ran all the way to the top.
+r13,Re-hook and the true summit,213.44,215.335,1.5,END,1007,0.906,0.0,,False,6,But the snow did not stop.
+d01,Decision point 1,216.835,222.358,0.797,-,3007,0.92,0.0,,False,17,"By the twentieth of September, up to three feet of new snow lay on the upper mountain."
+d02,Decision point 1,223.155,228.797,0.731,-,7,0.92,0.0,,False,16,"The next day, about a hundred and twenty people turned back because of the avalanche danger."
+d03,Decision point 1,229.528,234.831,0.834,-,1007,0.92,0.0,,False,15,"On the twenty-second, Kristin Harila's team pushed through to the true summit after nineteen hours."
+d04,Decision point 1,235.665,241.787,0.638,-,2007,0.92,0.0,,False,18,"That same day, Hilaree Nelson and Jim Morrison were on the slope between Camp Three and Camp Four."
+d05,Decision point 1,242.425,243.355,1.6,PAUSE,3007,0.84,0.0,,False,3,And they stopped.
+d06,Decision point 1,244.955,249.105,0.348,~,1007,0.92,0.0,,False,12,"The next day, safe at base camp, she explained why they quit:"
+d07,Decision point 1,249.453,256.059,0.83,-,5007,0.917,0.0,,False,21,"""Yesterday we ended our summit bid when we decided it was too dangerous to move from C three to C four."""
+d08,Decision point 1,256.889,261.181,0.625,-,3007,0.92,0.0,,False,13,"Her partner, Jim Morrison, put it in four words: ""the mountain said no."""
+d09,Decision point 1,261.805,264.571,0.762,-,7,0.92,0.0,,False,8,She did not feel right on this mountain.
+d10,Decision point 1,265.332,273.395,0.644,-,3007,0.92,0.0,,False,23,"She wrote: ""I haven't felt as sure-footed on Manaslu as I have on past adventure into the thin atmosphere of the high Himalaya."""
+d11,Decision point 1,274.039,276.249,0.643,-,2007,0.84,0.0,,False,8,But the same post had joy in it.
+d12,Decision point 1,276.892,284.146,0.625,-,3007,0.92,0.0,,False,18,"Skiing down the lower slopes, they raced with their Sherpa team: Palden Namgye, Yulha Nurbu and Pemba Sharwa."
+d13,Decision point 1,284.771,286.877,0.788,-,101007,0.92,0.0,,False,6,They reached base camp soaking wet.
+d14,Decision point 1,287.665,290.713,1.6,PAUSE,7,0.92,0.0,,False,7,"""Smiling and laughing,"" she wrote, ""felt amazing!"""
+d15,Decision point 1,292.313,295.049,0.747,-,7,0.92,0.0,,False,8,The careful veteran had made the hard call.
+d16,Decision point 1,295.796,298.818,0.619,-,3007,0.84,0.0,,False,10,"She had listened to the mountain, and she was alive."
+d17,Decision point 1,299.437,302.037,0.665,-,2007,0.84,0.0,,False,9,"But at base camp, you don't stop looking up."
+d18,Decision point 1,302.702,307.254,0.636,-,3007,0.92,0.0,,False,13,"A weather forecaster had already said the upper mountain was ""finally drying out."""
+d19,Decision point 1,307.89,311.668,0.803,-,3007,0.84,0.0,,False,12,Now the teams around her were getting ready for a summit window.
+d20,Decision point 1,312.471,316.261,0.624,-,7,0.916,0.0,,False,12,A fixed rope already runs all the way to the true summit.
+d21,Decision point 1,316.884,319.292,2.0,BEAT 2,3007,0.92,0.0,,False,7,Another team has already stood on top.
+d22,Decision point 1,321.292,322.921,0.748,-,203007,0.8,0.0,,False,5,And she goes back up.
+d23,Decision point 1,323.669,326.082,1.1,¶,1007,0.92,0.0,,False,7,She left no public words about why.
+d24,Decision point 1,327.182,332.158,0.712,-,1007,0.92,0.0,,False,14,"Four days after she called that slope too dangerous, she is climbing it again."
+d25,Decision point 1,332.87,336.373,2.0,MIDROLL,7,0.84,0.0,,False,12,"And when she looks around, who else is on it with her?"
+m01,Decision point 1,338.373,339.456,0.755,-,2007,0.92,0.0,,False,2,Almost everyone.
+m02,Decision point 1,340.212,346.514,1.1,¶,302007,0.92,0.0,,False,19,"By the twenty-sixth, one guide said, most other teams had gone up to Camp Four, or were already there."
+l01,Lens break 1,347.614,353.327,0.663,-,7,0.92,0.0,,False,16,So why would a careful expert go back to a slope she had called too dangerous?
+l02,Lens break 1,353.989,360.513,0.658,-,2007,0.92,0.0,,False,17,The American avalanche researcher Ian McCammon studied seven hundred and fifteen avalanche accidents in the United States.
+l03,Lens break 1,361.171,367.166,0.62,-,1007,0.854,0.0,,False,19,"He looked at what was around the victims just before the snow moved, and two things kept coming up."
+l04,Lens break 1,367.786,369.092,0.69,-,3007,0.92,0.0,,False,4,A slope they knew.
+l05,Lens break 1,369.782,371.078,0.825,-,1007,0.92,0.0,,False,4,And other people nearby.
+l06,Lens break 1,371.903,377.741,0.752,-,3007,0.92,0.0,,False,18,"The best-trained victims, on a slope they knew and with other people near, walked past more warning signs."
+l07,Lens break 1,378.493,384.75,0.64,-,7,0.92,0.0,,False,18,"On average, they walked into three to four more clear danger signs than when those things were missing."
+l08,Lens break 1,385.39,389.931,0.669,-,3007,0.92,0.0,,False,13,"Most days, this shortcut works, and busy slopes can be a little safer."
+l09,Lens break 1,390.601,392.509,0.709,-,2007,0.92,0.0,,False,6,But it tells you about people.
+l10,Lens break 1,393.218,395.742,0.812,-,1007,0.85,0.0,,False,8,It does not tell you about the snow.
+l11,Lens break 1,396.554,404.247,0.842,-,2007,0.92,0.0,,False,24,"And on Manaslu, the signs of people were everywhere: a rope to the top, a team that had stood there, a crowd moving up."
+l12,Lens break 1,405.089,407.531,0.616,-,2007,0.84,0.0,,False,10,None of this tells us what was in her mind.
+l13,Lens break 1,408.147,410.82,1.1,¶,3007,0.84,0.0,,False,9,It tells us what pulls on all of us.
+u01,Lens break 1,411.92,416.061,0.791,-,7,0.92,0.0,,False,10,Every episode on this channel breaks down one life-or-death decision.
+u02,Lens break 1,416.852,419.155,1.0,BEAT 1,1007,0.84,0.0,,False,8,Subscribe so you don't miss the next one.
+u03,Lens break 1,420.155,421.82,1.5,END,7,0.92,0.0,,False,5,"Now, back to Camp Three."
+t01,The turn: the morning of the 26th,423.32,424.841,1.1,¶,7,0.92,0.0,,False,4,The twenty-sixth of September.
+t02,The turn: the morning of the 26th,425.941,428.787,0.82,-,2007,0.867,0.0,,False,9,The rope-fixing team is climbing to the top again.
+t03,The turn: the morning of the 26th,429.607,435.39,0.621,-,7,0.92,0.0,,False,17,"Their company, Elite Exped, says it plainly: the snow ""had buried the rope and made it dangerous."""
+t04,The turn: the morning of the 26th,436.011,437.57,0.63,-,3007,0.84,0.0,,False,7,So four of them go back up.
+t05,The turn: the morning of the 26th,438.2,439.112,1.0,NAME,7,0.92,0.0,,False,2,Pam Dorjee.
+t06,The turn: the morning of the 26th,440.112,441.292,1.0,NAME,4007,0.92,0.0,,False,2,Karma Gelje.
+t07,The turn: the morning of the 26th,442.292,443.515,1.0,NAME,605007,0.92,0.0,,False,2,Pasang Nima.
+t08,The turn: the morning of the 26th,444.515,445.775,1.1,¶,7,0.92,0.0,,False,2,Dawa Chettar.
+t09,The turn: the morning of the 26th,446.875,448.737,0.725,-,3007,0.84,0.0,,False,6,They climb to the top again.
+t10,The turn: the morning of the 26th,449.462,450.736,0.768,-,3007,0.92,0.0,,False,4,They fix new ropes.
+t11,The turn: the morning of the 26th,451.504,453.082,0.816,-,1007,0.884,0.0,,False,5,One line for going up.
+t12,The turn: the morning of the 26th,453.898,455.524,0.614,-,1007,0.92,0.0,,False,5,One line for coming down.
+t13,The turn: the morning of the 26th,456.138,460.766,2.0,BEAT 2,103007,0.92,0.0,,False,14,"On a summit day, the people who know these ropes best are rebuilding them."
+t14,The turn: the morning of the 26th,462.766,468.467,1.1,¶,2007,0.852,0.0,,False,18,"Lower down, at Camp Three, one guide looks at the snow and keeps his team at Camp Three."
+t15,The turn: the morning of the 26th,469.567,473.386,0.682,-,3007,0.92,0.0,,False,12,"But higher up, Nelson and Morrison keep climbing, with their Sherpa team."
+t16,The turn: the morning of the 26th,474.068,479.156,0.65,-,7,0.92,0.0,,False,13,"At ten forty-two, by Morrison's account, they reach the true summit of Manaslu."
+t17,The turn: the morning of the 26th,479.806,482.326,0.811,-,3007,0.909,0.0,,False,8,Their operator gave the time as eleven thirty.
+t18,The turn: the morning of the 26th,483.137,485.032,0.835,-,2007,0.92,0.0,,False,5,"Morrison called it ""tough conditions."""
+t19,The turn: the morning of the 26th,485.867,487.19,0.803,-,3007,0.92,0.0,,False,2,Cold. Wind.
+t20,The turn: the morning of the 26th,487.993,493.778,1.1,¶,7,0.92,0.0,,False,18,"One experienced guide described this top as ""a knife-edge corniced ridge with eight thousand feet of air below."""
+t21,The turn: the morning of the 26th,494.878,497.963,0.634,-,3007,0.84,0.0,,False,10,She has the prize of the season under her boots.
+t22,The turn: the morning of the 26th,498.597,500.237,0.647,-,7,0.84,0.0,,False,6,Now she has to get down.
+t23,The turn: the morning of the 26th,500.884,501.541,1.1,¶,7,0.92,0.0,,False,2,But how?
+k01,Decision point 2,502.641,504.965,0.611,-,7,0.84,0.0,,False,8,There are only two ways off this peak.
+k02,Decision point 2,505.577,512.526,0.835,-,1007,0.873,0.0,,False,22,"They can clip into the brand-new ropes with their Sherpa team, walk down the ridge, and put their skis on lower down."
+k03,Decision point 2,513.362,517.925,0.627,-,1007,0.92,0.0,,False,13,"Or they can click into their skis right here, on the true summit."
+k04,Decision point 2,518.552,522.347,0.779,-,1007,0.889,0.0,,False,12,Skiing from the very top is the whole point of this expedition.
+k05,Decision point 2,523.126,525.217,0.635,-,7,0.92,0.0,,False,6,And they have done it before.
+k06,Decision point 2,525.853,532.768,0.815,-,7,0.92,0.0,,False,21,"Four years earlier, after skiing Lhotse, she said: ""We put our skis on right on the summit. I was really nervous."""
+k07,Decision point 2,533.583,538.956,0.641,-,2007,0.898,0.0,,False,17,"That same year, she spoke about what the fixed ropes on Everest take away from a climber."
+k08,Decision point 2,539.598,546.617,1.6,PAUSE,WEF,,0.0,,True,0,…there are ropes the entire way. And those ropes eliminate that need and that reliance on a partner. You can do it all by yourself.
+k09,Decision point 2,548.217,550.965,0.737,-,3007,0.92,0.0,,False,8,"Today, those ropes are right at her boots."
+k10,Decision point 2,551.702,552.459,0.688,-,5007,0.92,0.0,,False,2,Freshly laid.
+k11,Decision point 2,553.147,554.408,0.653,-,2007,0.9,0.0,,False,4,Anchored in the snow.
+k12,Decision point 2,555.061,561.214,1.1,¶,2007,0.92,0.0,,False,16,"Unclipping from them means trading a lifeline for two metal edges, on that same knife-edge ridge."
+k13,Decision point 2,562.314,564.842,0.28,~,7,0.92,0.0,,False,7,Morrison later wrote down what happened next:
+k14,Decision point 2,565.122,573.26,0.689,-,5007,0.92,0.0,,False,25,"""We quickly transitioned from climbing to skiing in cold and wind, with a plan to ski around the corner and regroup with our Sherpa team."""
+k15,Decision point 2,573.949,579.275,4.0,HOLD 3,4007,0.8,0.56,,False,12,"He wrote: ""I skied first, and after a few turns Hilaree followed…"""
+f01,The fall,583.275,588.681,0.684,-,5007,0.8,0.0,,False,12,Morrison said she triggered a small avalanche as she followed him down.
+f02,The fall,589.365,599.316,1.6,PAUSE,5007,0.92,0.28,,False,23,"In his words: ""She was swept off her feet and carried down a narrow snow slope down the south side… of the mountain."""
+f03,The fall,600.916,604.865,2.0,BEAT 2,202007,0.8,0.0,,False,9,He wrote that she fell over five thousand feet.
+f04,The fall,606.865,610.198,3.0,HOLD 2,4007,0.839,0.0,,False,7,Hilaree Nelson does not survive the fall.
+f05,The fall,613.198,616.757,0.641,-,3007,0.878,0.0,,False,8,Only Morrison has given a full first-hand account.
+f06,The fall,617.399,620.935,1.5,END,203007,0.8,0.0,,False,9,And the first reports will not agree with him.
+h01,Aftermath: the same hour,622.435,625.647,0.749,-,1007,0.84,0.0,,False,12,But hers is not the only slope moving on Manaslu this morning.
+h02,Aftermath: the same hour,626.396,631.334,0.845,-,1007,0.92,0.0,,False,15,"At about the same time, more than a thousand metres below her, another slope breaks."
+h03,Aftermath: the same hour,632.179,637.232,0.655,-,3007,0.917,0.0,,False,16,"Here, between Camp Three and Camp Four, Sherpas and climbers are carrying loads up the mountain."
+h04,Aftermath: the same hour,637.887,645.315,0.735,-,3007,0.92,0.0,,False,22,"Most reports put the avalanche at about eleven thirty, but the police said eight in the morning, and one operator said afternoon."
+h05,Aftermath: the same hour,646.049,648.5,0.752,-,7,0.92,0.0,,False,7,More than thirteen people are swept away.
+h06,Aftermath: the same hour,649.252,651.062,0.802,-,7,0.92,0.0,,False,5,The climbers nearby start digging.
+h07,Aftermath: the same hour,651.865,654.933,1.1,¶,7,0.84,0.0,,False,11,One of them digs out the Sherpa who climbs with him.
+h08,Aftermath: the same hour,656.033,660.907,0.739,-,3007,0.92,0.0,,False,13,"At base camp, the Kathmandu Post finds an icefall doctor named Yukta Gurung."
+h09,Aftermath: the same hour,661.646,663.867,0.716,-,3007,0.92,0.0,,False,7,He does not talk about bad luck.
+h10,Aftermath: the same hour,664.584,666.005,0.732,-,3007,0.92,0.0,,False,4,He talks about weight.
+h11,Aftermath: the same hour,666.737,670.341,0.281,~,4007,0.92,0.0,,False,9,"He says: ""It had snowed unceasingly for fifteen days."""
+h12,Aftermath: the same hour,670.623,676.954,1.1,¶,4007,0.92,0.0,,False,19,"""The area was covered in at least five to six feet of snow; the piled-up snow ultimately gave way."""
+a01,Anup Rai,678.054,681.188,0.64,-,3007,0.84,0.0,,False,10,One of the people under the snow is Anup Rai.
+a02,Anup Rai,681.828,685.554,0.742,-,7,0.92,0.0,,False,8,"He is thirty-four, from Sankhuwasabha, in eastern Nepal."
+a03,Anup Rai,686.296,690.417,0.616,-,2007,0.92,0.0,,False,12,"That May, he stood on top of Everest, for the fourth time."
+a04,Anup Rai,691.033,698.05,1.1,¶,5007,0.92,0.0,,False,20,"A climber who knew him, Jost Kobusch, said: ""We called him 'the smiling Buddha'… because nothing could make him sad."""
+a05,Anup Rai,699.15,700.48,0.696,-,2007,0.92,0.0,,False,3,Helicopters are close.
+a06,Anup Rai,701.176,703.07,0.731,-,2007,0.892,0.0,,False,6,"Three of them, around base camp."
+a07,Anup Rai,703.802,705.704,0.735,-,1007,0.847,0.0,,False,6,But the weather will not clear.
+a08,Anup Rai,706.439,709.305,0.635,-,1007,0.92,0.0,,False,8,One helicopter tries to land at base camp.
+a09,Anup Rai,709.94,710.716,1.1,¶,3007,0.92,0.0,,False,2,It cannot.
+a10,Anup Rai,711.816,718.769,0.677,-,7,0.92,0.0,,False,18,"At four thirty-two that afternoon, the newspaper Kantipur publishes the words of the man who runs his company."
+a11,Anup Rai,719.445,720.937,2.0,BEAT 2,2007,0.92,0.0,,False,3,"""Anup is unconscious."""
+a12,Anup Rai,722.937,727.041,1.6,PAUSE,1007,0.865,0.0,,False,13,"""We are preparing to rescue the injured as soon as the weather clears."""
+a13,Anup Rai,728.641,730.792,0.75,-,1007,0.92,0.0,,False,6,Anup Rai dies on the mountain.
+a14,Anup Rai,731.542,739.272,0.73,-,7,0.92,0.0,,False,23,"The Everest Chronicle later reported that a flight permit had delayed the helicopters, and that he ""died due to lack of timely rescue."""
+a15,Anup Rai,740.002,742.929,0.749,-,7,0.92,0.0,,False,9,"That is a newspaper's report, not an official finding."
+a16,Anup Rai,743.678,747.907,1.1,¶,1007,0.92,0.0,,False,13,"For this work, he earned about three hundred and forty-five dollars a month."
+a17,Anup Rai,749.007,754.597,0.681,-,7,0.92,0.0,,False,17,"So two people died on Manaslu that day, in two separate accidents, probably within about an hour."
+a18,Anup Rai,755.278,757.492,0.832,-,2007,0.844,0.0,,False,7,And one of them was nearly forgotten.
+a19,Anup Rai,758.324,764.455,1.1,¶,501007,0.92,0.0,,False,17,"The climbing journalist Alan Arnette wrote: ""Lost in the press is the death of thirty-four-year-old Anup Rai."""
+z01,Anup Rai,765.555,768.836,0.758,-,7,0.92,0.0,,False,10,Many people who hear this story ask one question first.
+z02,Anup Rai,769.593,773.358,2.0,MIDROLL,1007,0.92,0.0,,False,11,Why would an expert ski a slope like that at all?
+n01,Lens break 2,775.358,779.861,0.697,-,3007,0.84,0.0,,False,17,Part of the answer is simple: she was one of the best in the world at it.
+n02,Lens break 2,780.558,782.571,0.652,-,7,0.92,0.0,,False,6,But does skill keep you safe?
+n03,Lens break 2,783.223,790.352,0.733,-,7,0.92,0.0,,False,16,"Researchers in the United States studied the Himalayan Database, almost twenty-four thousand climbers over forty years."
+n04,Lens break 2,791.086,793.48,0.712,-,7,0.92,0.0,,False,6,Experience helped climbers reach the top.
+n05,Lens break 2,794.192,801.626,0.788,-,102007,0.92,0.0,,False,21,But a veteran of many climbs was no more and no less likely to die than someone on a first expedition.
+n06,Lens break 2,802.414,807.136,0.825,-,2007,0.92,0.0,,False,13,"The researchers suggest one reason: as climbers learn, they may choose harder goals."
+n07,Lens break 2,807.962,817.845,0.804,-,4007,0.92,0.0,,False,26,"In twenty nineteen, Nelson said something close to this: learning to control fear ""allowed me to push myself deeper into adventures and deeper into harder objectives."""
+n08,Lens break 2,818.649,825.242,0.637,-,2007,0.92,0.0,,False,19,"And one group is missing from that study: it left out the hired high-altitude workers, many of them Sherpas."
+n09,Lens break 2,825.879,827.958,0.682,-,1007,0.84,0.0,,False,7,Their risk is not in those numbers.
+n10,Lens break 2,828.639,831.484,0.783,-,7,0.907,0.0,,False,9,"Skill is real, and it makes hard things possible."
+n11,Lens break 2,832.267,835.017,1.5,END,1007,0.92,0.0,,False,8,"So the line of ""too much"" keeps moving."
+q01,The search,836.517,841.58,0.702,-,2007,0.851,0.0,,False,16,"High on the mountain, Jim Morrison could not go down the face where she had fallen."
+q02,The search,842.282,850.038,0.775,-,1007,0.84,0.0,,False,25,"He wrote: ""I did everything I could to locate her, but was unable to go down the face as I hoped to find her alive."""
+q03a,The search,850.812,852.718,0.606,-,301007,0.854,0.0,,False,6,He skied down to base camp.
+q03b,The search,853.324,858.896,0.835,-,3007,0.92,0.0,,False,16,"Their Sherpa team radioed the news, then waited at Camp Four, stuck above the broken slope."
+q04,The search,859.731,862.131,0.787,-,3007,0.92,0.0,,False,7,And the first reports did not agree.
+q05,The search,862.918,864.456,0.692,-,5007,0.92,0.0,,False,4,"A crevasse, said one."
+q06,The search,865.148,867.682,0.85,-,2007,0.906,0.0,,False,8,"A ski that ""skidded off,"" said her operator."
+q07,The search,868.532,870.564,0.833,-,1007,0.92,0.0,,False,5,"A small avalanche, said Morrison."
+q08,The search,871.397,877.108,0.616,-,1007,0.92,0.0,,False,16,"On the twenty-eighth, a pilot flew Morrison and a Sherpa search team high onto the mountain."
+q09,The search,877.725,878.739,1.6,PAUSE,7,0.92,0.0,,False,3,They found her.
+q10,The search,880.339,883.774,1.5,END,3007,0.92,0.0,,False,8,"She was cremated at Swayambhunath, here in Kathmandu."
+w01,"What changed, and what didn't",885.274,893.805,0.747,-,7,0.92,0.0,,False,23,"But the mountain was not finished: on the second of October, another avalanche killed Dawa Chhiring Sherpa, between Camp One and Camp Two."
+w02,"What changed, and what didn't",894.552,900.47,0.828,-,1007,0.92,0.0,,False,17,"Of the four hundred and seven foreign climbers with permits that autumn, only seventy-seven reached the top."
+w03,"What changed, and what didn't",901.299,906.409,0.348,~,703007,0.92,0.0,,False,12,"Months later, Anup Rai's widow, Lalita Rai, told the Thomson Reuters Foundation:"
+w04,"What changed, and what didn't",906.756,909.613,1.6,PAUSE,2007,0.841,0.0,,False,9,"""I don't have any income… my life is broken."""
+w05,"What changed, and what didn't",911.213,918.929,0.327,~,1007,0.92,0.0,,False,16,"Later, a Nepali guide named Pur Bahadur ""Yukta"" Gurung, from Laprak, joined Jim Morrison's Everest project,"
+w06,"What changed, and what didn't",919.256,922.973,0.663,-,7,0.92,0.0,,False,10,the North Face line Morrison finally skied in twenty twenty-five.
+w07,"What changed, and what didn't",923.636,926.513,0.697,-,7,0.92,0.0,,False,8,"In twenty twenty-four, an avalanche broke his leg."
+w08,"What changed, and what didn't",927.209,930.372,0.655,-,3007,0.86,0.0,,False,10,"He said: ""I thought I was dead. I survived luckily."""
+w09,"What changed, and what didn't",931.027,937.558,0.723,-,3007,0.92,0.0,,False,20,"In July twenty twenty-six, he died in an avalanche on Broad Peak in Pakistan, with Nirmal Purja and eight others."
+w10,"What changed, and what didn't",938.281,939.354,1.1,¶,5007,0.92,0.0,,False,3,He was thirty-seven.
+w11,"What changed, and what didn't",940.454,941.225,0.752,-,3007,0.92,0.0,,False,2,And Manaslu?
+w12,"What changed, and what didn't",941.977,951.132,0.604,-,1007,0.92,0.0,,False,24,"In September twenty twenty-six, it was crowded again, and two climbers, Dhruba Jyoti Guha and Fursemba Sherpa, died in an avalanche at Camp Three."
+w13,"What changed, and what didn't",951.736,957.377,0.706,-,7,0.92,0.0,,False,16,"This time, the outfitters closed the season, and four hundred and ninety-three permit holders went home."
+w14,"What changed, and what didn't",958.083,960.753,1.5,END,1007,0.92,0.0,,False,8,"Four years earlier, the season had gone on."
+x01,Close: what would you have done?,962.253,965.727,0.644,-,1007,0.92,0.0,,False,10,Hilaree Nelson knew how to walk away from a mountain.
+x02,Close: what would you have done?,966.371,968.003,0.764,-,3007,0.84,0.0,,False,6,She had done it for years.
+x03,Close: what would you have done?,968.767,971.93,0.841,-,1007,0.851,0.0,,False,10,She did it on Manaslu on the twenty-second of September.
+x04,Close: what would you have done?,972.771,977.738,1.6,PAUSE,3007,0.84,0.0,,False,16,"She once said that if you don't go up for the right reasons, the dangers multiply."
+x05,Close: what would you have done?,979.338,982.019,0.834,-,2007,0.92,0.0,,False,8,So forget how you know this morning ends.
+x06,Close: what would you have done?,982.854,985.891,0.836,-,7,0.84,0.0,,False,10,Put yourself at Camp Three on the twenty-sixth of September.
+x07,Close: what would you have done?,986.728,990.752,0.802,-,1007,0.92,0.0,,False,12,"Four days ago, your instincts told you this slope was too dangerous."
+x08,Close: what would you have done?,991.554,993.447,0.704,-,2007,0.92,0.0,,False,5,"Today, the forecast looks better."
+x09,Close: what would you have done?,994.15,996.024,0.674,-,100007,0.84,0.0,,False,7,Fresh ropes are fixed to the top.
+x10,Close: what would you have done?,996.698,998.605,0.809,-,2007,0.92,0.0,,False,6,Almost every other team is climbing.
+x11,Close: what would you have done?,999.413,1001.561,0.673,-,2007,0.84,0.0,,False,7,Your skis are strapped to your pack.
+x12,Close: what would you have done?,1002.234,1003.504,0.601,-,4007,0.918,0.0,,False,4,You can walk away.
+x13,Close: what would you have done?,1004.105,1005.968,2.0,BEAT 2,1007,0.84,0.0,,False,6,Or you can go back up.
+x14,Close: what would you have done?,1007.968,1010.308,4.0,HOLD 3,4007,0.93,0.0,,False,5,What would you have done?
+e01,Close: what would you have done?,1014.308,1018.741,0.66,-,1007,0.92,0.0,,False,11,"Next on Decision Altitude: a flood, a school, and one decision."
+e02,Close: what would you have done?,1019.401,1022.333,1.1,¶,2007,0.92,0.0,,False,8,"Subscribe, so you're there for the next decision."
+o01,Memorial,1023.433,1027.034,0.675,-,3007,0.92,0.0,,False,11,"Before we leave Manaslu, there is one last thing worth remembering."
+o02,Memorial,1027.709,1032.136,1.1,¶,7,0.855,0.0,,False,14,Three people lost their lives on this mountain in the autumn of twenty twenty-two.
+o03,Memorial,1033.236,1034.18,1.0,NAME,5007,0.92,0.0,,False,2,Hilaree Nelson.
+o04,Memorial,1035.18,1036.041,1.0,NAME,1007,0.92,0.0,,False,2,Anup Rai.
+o05,Memorial,1037.041,1038.862,1.1,¶,2007,0.92,0.0,,False,3,Dawa Chhiring Sherpa.
+o06,Memorial,1039.962,1046.088,0.284,~,1007,0.92,0.0,,False,18,"Alongside them were the Nepali workers who carried the loads and fixed the lines twice in deep snow,"
+o07,Memorial,1046.372,1049.22,0.309,~,7,0.868,0.0,,False,9,"the climbers who dug others out of the avalanche,"
+o08,Memorial,1049.529,1052.694,1.6,PAUSE,1007,0.869,0.0,,False,10,and the pilots who flew in to bring people home.
+o09,Memorial,1054.294,1061.127,1.5,HOLD 4,WEF,,0.0,,True,0,"There's a very, very, very fine line… between life and death, success and failure, risk and complacency."

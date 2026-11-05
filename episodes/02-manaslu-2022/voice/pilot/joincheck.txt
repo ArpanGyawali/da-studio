@@ -1,0 +1,18 @@
+p1_cold_open_A: 10 lines, 10 match (names aside), 0 with word differences
+p1_cold_open_B: 10 lines, 10 match (names aside), 0 with word differences
+p1_cold_open_C: 10 lines, 10 match (names aside), 0 with word differences
+p2_turn_to_fall_A: 42 lines, 42 match (names aside), 0 with word differences
+    t02 name/accepted fixers -> fixes | heard: The rope fixes are climbing to the top again.
+    t16 name/accepted reach -> reached | heard: At 10.42, by Morrison's account, they reached the true summit of Manaslu.
+p2_turn_to_fall_B: 42 lines, 42 match (names aside), 0 with word differences
+    t16 name/accepted reach -> reached | heard: At 10.42, by Morrison's account, they reached the true summit of Manaslu.
+p2_turn_to_fall_C: 42 lines, 41 match (names aside), 1 with word differences
+    k09 HARD boots -> booth | heard: Today, those ropes are right at her booth.
+    t02 name/accepted fixers -> fixes | heard: The rope fixes are climbing to the top again.
+    t16 name/accepted ten -> one thousand and; reach -> reached | heard: At 1042, by Morrison's account, they reached the true summit of Manaslu.
+p3_anup_rai_A: 19 lines, 19 match (names aside), 0 with word differences
+    a11 name/accepted anup -> a nope | heard: A nope is unconscious.
+    a13 name/accepted anup -> noop | heard: Noop Rai dies on the mountain.
+p3_anup_rai_B: 19 lines, 19 match (names aside), 0 with word differences
+p3_anup_rai_C: 19 lines, 19 match (names aside), 0 with word differences
+    a19 name/accepted writer -> rider | heard: The mountaineering rider Alan Arnette wrote, Lost in the press is the death of 34-year-old Anup Rai.

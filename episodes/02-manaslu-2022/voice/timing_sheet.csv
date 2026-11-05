@@ -1,0 +1,215 @@
+id,section,mood,cues,after_cue,quiet_A_s,quiet_B_s,quiet_C_s,music_or_edit,text
+c00,Cold open (Option A),cold,WEF,PAUSE,1.60,1.70,1.80,[ROOM: high-altitude wind] under the WEF clip,Failure in my line of work can often mean life or death.
+c01,Cold open (Option A),cold,,-,0.60-0.85,0.55-0.75,0.75-0.95,,"On the twenty-second of September, twenty twenty-two, high on Manaslu, Hilaree Nelson made the hard call."
+c02,Cold open (Option A),cold,,-,0.60-0.85,0.55-0.75,0.75-0.95,,She stopped.
+c03,Cold open (Option A),cold,,-,0.60-0.85,0.55-0.75,0.75-0.95,,And she turned back.
+c04,Cold open (Option A),cold,,BEAT 1,1.00,1.00,1.00,,"The slope above her, she wrote, was ""too dangerous."""
+c05,Cold open (Option A),cold,,-,0.60-0.85,0.55-0.75,0.75-0.95,,"Four days later, she climbed that same slope again."
+c06,Cold open (Option A),cold,,-,0.60-0.85,0.55-0.75,0.75-0.95,,"At ten forty-two in the morning, by her partner's account, she stood on the true summit, more than eight thousand metres up."
+c07,Cold open (Option A),cold,,PAUSE,1.60,1.70,1.80,,"And then, she clicked into her skis."
+c08,Cold open (Option A),cold,,¶,1.10,1.20,1.30,,So what changed in four days?
+p01,Promise line,promise,,-,0.60-0.85,0.50-0.70,0.75-0.95,,"And why, at about the same time, did a second slope break a thousand metres below her, taking a life the global headlines barely mentioned?"
+p02,Promise line,promise,LOW,END,1.50,1.50,1.50,[STING] title card,"Before this morning is over, you will stand where she stood at Camp Three, and decide if you would have gone back up."
+s01,Setup,setup,,-,0.60-0.85,0.45-0.60,0.70-0.90,,"Hilaree Nelson was forty-nine, and she lived in Telluride, Colorado."
+s02,Setup,setup,,-,0.60-0.85,0.45-0.60,0.70-0.90,,"She studied biology, then went to Chamonix in France for one ski season, and stayed six years."
+s03,Setup,setup,,¶,1.10,0.95,1.25,,"In twenty eighteen, she and her partner, Jim Morrison, made the first ski descent of Lhotse, the world's fourth-highest mountain."
+s04,Setup,setup,,-,0.60-0.85,0.45-0.60,0.70-0.90,,"But her summits are only half of her story, and the other half is failure."
+s05,Setup,setup,,-,0.60-0.85,0.45-0.60,0.70-0.90,,"Papsura in twenty thirteen, Hkakabo Razi in twenty fourteen and Mount Tyree in twenty twenty all ended without a summit."
+s06,Setup,setup,,-,0.60-0.85,0.45-0.60,0.70-0.90,,"After one run of failed trips, she stopped going on big expeditions for two years."
+s07,Setup,setup,,-,0.60-0.85,0.45-0.60,0.70-0.90,,"Of Hkakabo Razi, a remote peak in Myanmar, she later said this."
+s08,Setup,setup,WEF,PAUSE,1.60,1.45,1.75,,It was pretty much the closest I'd ever come to quitting climbing. Yet somehow I never wished that we hadn't tried.
+s09,Setup,setup,,-,0.60-0.85,0.45-0.60,0.70-0.90,,"So in twenty twenty-two she was trying again, and she and Morrison had their biggest plan yet."
+s10,Setup,setup,,¶,1.10,0.95,1.25,,"They wanted to ski down Everest's North Face in twenty twenty-three, and Manaslu came first."
+r01,Re-hook and the true summit,intrigue,,-,0.60-0.85,0.50-0.65,0.70-0.90,,But she was not the only one who came to Manaslu that autumn with something to prove.
+r02,Re-hook and the true summit,intrigue,,-,0.60-0.85,0.50-0.65,0.70-0.90,,"Its name means ""Mountain of the Spirit,"" and avalanches cause nearly half of all deaths on it."
+r03,Re-hook and the true summit,intrigue,,-,0.60-0.85,0.50-0.65,0.70-0.90,,"Its summit is a thin ridge of snow, and for decades almost everyone stopped at a lower point on it."
+r04,Re-hook and the true summit,intrigue,,-,0.60-0.85,0.50-0.65,0.70-0.90,,"The real top, the true summit, is about six or seven metres higher, with room for about two people."
+r05,Re-hook and the true summit,intrigue,,-,0.60-0.85,0.50-0.65,0.70-0.90,,"In autumn, for forty-five years, after nineteen seventy-six, nobody stood on it at all."
+r06,Re-hook and the true summit,intrigue,,-,0.60-0.85,0.50-0.65,0.70-0.90,,Until September twenty twenty-one.
+r07,Re-hook and the true summit,intrigue,,-,0.60-0.85,0.50-0.65,0.70-0.90,,"In October twenty twenty-one, the Himalayan Database, the main record of climbs in Nepal, changed its rule: from twenty twenty-two, only the true summit would count."
+r08,Re-hook and the true summit,intrigue,,¶,1.10,1.00,1.25,,"That autumn, Nepal gave out a record four hundred and four permits for Manaslu, against one hundred and seventy-one the year before."
+r09,Re-hook and the true summit,intrigue,,-,0.60-0.85,0.50-0.65,0.70-0.90,,But four hundred people cannot climb a knife-edge without a rope.
+r10,Re-hook and the true summit,intrigue,,-,0.60-0.85,0.50-0.65,0.70-0.90,,"That job went to eight rope fixers, led by Pur Bahadur Gurung, known as Yukta, from the village of Laprak in Gorkha."
+r11,Re-hook and the true summit,intrigue,,-,0.60-0.85,0.50-0.65,0.70-0.90,,"On the fifteenth of September, at eight twenty-eight at night, his team reached the true summit in ""terrible weather and waist-deep snow."""
+r12,Re-hook and the true summit,intrigue,,BEAT 2,2.00,2.00,2.00,,Now a rope ran all the way to the top.
+r13,Re-hook and the true summit,intrigue,,END,1.50,1.50,1.50,section end,But the snow did not stop.
+d01,Decision point 1,dp1,,-,0.60-0.85,0.65-0.85,0.75-0.95,,"By the twentieth of September, up to three feet of new snow lay on the upper mountain."
+d02,Decision point 1,dp1,,-,0.60-0.85,0.65-0.85,0.75-0.95,,"The next day, about a hundred and twenty people turned back because of the avalanche danger."
+d03,Decision point 1,dp1,,-,0.60-0.85,0.65-0.85,0.75-0.95,,"On the twenty-second, Kristin Harila's team pushed through to the true summit after nineteen hours."
+d04,Decision point 1,dp1,,-,0.60-0.85,0.65-0.85,0.75-0.95,,"That same day, Hilaree Nelson and Jim Morrison were on the slope between Camp Three and Camp Four."
+d05,Decision point 1,dp1,,PAUSE,1.60,1.60,1.80,,And they stopped.
+d06,Decision point 1,dp1,,~,0.25-0.35,0.25-0.35,0.25-0.35,,"The next day, safe at base camp, she explained why they quit:"
+d07,Decision point 1,dp1,QUOTE,-,0.60-0.85,0.65-0.85,0.75-0.95,,"""Yesterday we ended our summit bid when we decided it was too dangerous to move from C three to C four."""
+d08,Decision point 1,dp1,,-,0.60-0.85,0.65-0.85,0.75-0.95,,"Her partner, Jim Morrison, put it in four words: ""the mountain said no."""
+d09,Decision point 1,dp1,,-,0.60-0.85,0.65-0.85,0.75-0.95,,She did not feel right on this mountain.
+d10,Decision point 1,dp1,QUOTE,-,0.60-0.85,0.65-0.85,0.75-0.95,,"She wrote: ""I haven't felt as sure-footed on Manaslu as I have on past adventure into the thin atmosphere of the high Himalaya."""
+d11,Decision point 1,dp1,,-,0.60-0.85,0.65-0.85,0.75-0.95,,But the same post had joy in it.
+d12,Decision point 1,dp1,,-,0.60-0.85,0.65-0.85,0.75-0.95,,"Skiing down the lower slopes, they raced with their Sherpa team: Palden Namgye, Yulha Nurbu and Pemba Sharwa."
+d13,Decision point 1,dp1,,-,0.60-0.85,0.65-0.85,0.75-0.95,,They reached base camp soaking wet.
+d14,Decision point 1,dp1,QUOTE,PAUSE,1.60,1.60,1.80,,"""Smiling and laughing,"" she wrote, ""felt amazing!"""
+d15,Decision point 1,dp1,,-,0.60-0.85,0.65-0.85,0.75-0.95,,The careful veteran had made the hard call.
+d16,Decision point 1,dp1,,-,0.60-0.85,0.65-0.85,0.75-0.95,,"She had listened to the mountain, and she was alive."
+d17,Decision point 1,tension,TENSE,-,0.60-0.85,0.40-0.55,0.70-0.90,,"But at base camp, you don't stop looking up."
+d18,Decision point 1,tension,TENSE,-,0.60-0.85,0.40-0.55,0.70-0.90,,"A weather forecaster had already said the upper mountain was ""finally drying out."""
+d19,Decision point 1,tension,TENSE,-,0.60-0.85,0.40-0.55,0.70-0.90,,Now the teams around her were getting ready for a summit window.
+d20,Decision point 1,tension,TENSE,-,0.60-0.85,0.40-0.55,0.70-0.90,,A fixed rope already runs all the way to the true summit.
+d21,Decision point 1,tension,TENSE,BEAT 2,2.00,2.00,2.00,,Another team has already stood on top.
+d22,Decision point 1,dp1,LIFT,-,0.60-0.85,0.65-0.85,0.75-0.95,,And she goes back up.
+d23,Decision point 1,dp1,,¶,1.10,1.10,1.30,,She left no public words about why.
+d24,Decision point 1,tension,TENSE,-,0.60-0.85,0.40-0.55,0.70-0.90,,"Four days after she called that slope too dangerous, she is climbing it again."
+d25,Decision point 1,tension,TENSE,MIDROLL,2.00,2.00,2.00,[MIDROLL] 1,"And when she looks around, who else is on it with her?"
+m01,Decision point 1,dp1,,-,0.60-0.85,0.65-0.85,0.75-0.95,,Almost everyone.
+m02,Decision point 1,dp1,,¶,1.10,1.10,1.30,,"By the twenty-sixth, one guide said, most other teams had gone up to Camp Four, or were already there."
+l01,Lens break 1,lens,,-,0.60-0.85,0.45-0.60,0.70-0.90,,So why would a careful expert go back to a slope she had called too dangerous?
+l02,Lens break 1,lens,,-,0.60-0.85,0.45-0.60,0.70-0.90,,The American avalanche researcher Ian McCammon studied seven hundred and fifteen avalanche accidents in the United States.
+l03,Lens break 1,lens,,-,0.60-0.85,0.45-0.60,0.70-0.90,,"He looked at what was around the victims just before the snow moved, and two things kept coming up."
+l04,Lens break 1,lens,,-,0.60-0.85,0.45-0.60,0.70-0.90,,A slope they knew.
+l05,Lens break 1,lens,,-,0.60-0.85,0.45-0.60,0.70-0.90,,And other people nearby.
+l06,Lens break 1,lens,,-,0.60-0.85,0.45-0.60,0.70-0.90,,"The best-trained victims, on a slope they knew and with other people near, walked past more warning signs."
+l07,Lens break 1,lens,,-,0.60-0.85,0.45-0.60,0.70-0.90,,"On average, they walked into three to four more clear danger signs than when those things were missing."
+l08,Lens break 1,lens,,-,0.60-0.85,0.45-0.60,0.70-0.90,,"Most days, this shortcut works, and busy slopes can be a little safer."
+l09,Lens break 1,lens,,-,0.60-0.85,0.45-0.60,0.70-0.90,,But it tells you about people.
+l10,Lens break 1,lens,,-,0.60-0.85,0.45-0.60,0.70-0.90,,It does not tell you about the snow.
+l11,Lens break 1,lens,,-,0.60-0.85,0.45-0.60,0.70-0.90,,"And on Manaslu, the signs of people were everywhere: a rope to the top, a team that had stood there, a crowd moving up."
+l12,Lens break 1,lens,,-,0.60-0.85,0.45-0.60,0.70-0.90,,None of this tells us what was in her mind.
+l13,Lens break 1,lens,,¶,1.10,0.95,1.25,,It tells us what pulls on all of us.
+u01,Lens break 1,lens,,-,0.60-0.85,0.45-0.60,0.70-0.90,,Every episode on this channel breaks down one life-or-death decision.
+u02,Lens break 1,lens,,BEAT 1,1.00,1.00,1.00,,Subscribe so you don't miss the next one.
+u03,Lens break 1,tension,TENSE,END,1.50,1.50,1.50,[DROP MUSIC] [ROOM: wind] before the turn,"Now, back to Camp Three."
+t01,The turn: the morning of the 26th,turn,,¶,1.10,1.35,1.50,,The twenty-sixth of September.
+t02,The turn: the morning of the 26th,turn,,-,0.60-0.85,0.85-1.05,1.00-1.20,,The rope fixers are climbing to the top again.
+t03,The turn: the morning of the 26th,turn,,-,0.60-0.85,0.85-1.05,1.00-1.20,,"Their company, Elite Exped, says it plainly: the snow ""had buried the rope and made it dangerous."""
+t04,The turn: the morning of the 26th,turn,,-,0.60-0.85,0.85-1.05,1.00-1.20,,So four of them go back up.
+t05,The turn: the morning of the 26th,turn,NAME,NAME,1.00,0.80,1.00,,Pam Dorjee.
+t06,The turn: the morning of the 26th,turn,NAME,NAME,1.00,0.80,1.00,,Karma Gelje.
+t07,The turn: the morning of the 26th,turn,NAME,NAME,1.00,0.80,1.00,,Pasang Nima.
+t08,The turn: the morning of the 26th,turn,NAME,¶,1.10,1.35,1.50,,Dawa Chettar.
+t09,The turn: the morning of the 26th,turn,,-,0.60-0.85,0.85-1.05,1.00-1.20,,They climb to the top again.
+t10,The turn: the morning of the 26th,turn,,-,0.60-0.85,0.85-1.05,1.00-1.20,,They fix new ropes.
+t11,The turn: the morning of the 26th,turn,,-,0.60-0.85,0.85-1.05,1.00-1.20,,One line for going up.
+t12,The turn: the morning of the 26th,turn,,-,0.60-0.85,0.85-1.05,1.00-1.20,,One line for coming down.
+t13,The turn: the morning of the 26th,turn,,BEAT 2,2.00,2.00,2.00,,"On a summit day, the people who know these ropes best are rebuilding them."
+t14,The turn: the morning of the 26th,turn,,¶,1.10,1.35,1.50,[MUSIC IN: pulse],"Lower down, at Camp Three, one guide looks at the snow and keeps his team at Camp Three."
+t15,The turn: the morning of the 26th,turn,,-,0.60-0.85,0.85-1.05,1.00-1.20,,"But higher up, Nelson and Morrison keep climbing, with their Sherpa team."
+t16,The turn: the morning of the 26th,turn,,-,0.60-0.85,0.85-1.05,1.00-1.20,,"At ten forty-two, by Morrison's account, they reach the true summit of Manaslu."
+t17,The turn: the morning of the 26th,turn,,-,0.60-0.85,0.85-1.05,1.00-1.20,,Their operator gave the time as eleven thirty.
+t18,The turn: the morning of the 26th,turn,,-,0.60-0.85,0.85-1.05,1.00-1.20,,"Morrison called it ""tough conditions."""
+t19,The turn: the morning of the 26th,turn,,-,0.60-0.85,0.85-1.05,1.00-1.20,,Cold. Wind.
+t20,The turn: the morning of the 26th,turn,,¶,1.10,1.35,1.50,,"One experienced guide described this top as ""a knife-edge corniced ridge with eight thousand feet of air below."""
+t21,The turn: the morning of the 26th,turn,,-,0.60-0.85,0.85-1.05,1.00-1.20,,She has the prize of the season under her boots.
+t22,The turn: the morning of the 26th,turn,,-,0.60-0.85,0.85-1.05,1.00-1.20,,Now she has to get down.
+t23,The turn: the morning of the 26th,turn,,¶,1.10,1.35,1.50,,But how?
+k01,Decision point 2,dp2,,-,0.60-0.85,0.45-0.60,0.75-0.95,,There are only two ways off this peak.
+k02,Decision point 2,dp2,,-,0.60-0.85,0.45-0.60,0.75-0.95,,"They can clip into the brand-new ropes with their Sherpa team, walk down the ridge, and put their skis on lower down."
+k03,Decision point 2,dp2,,-,0.60-0.85,0.45-0.60,0.75-0.95,,"Or they can click into their skis right here, on the true summit."
+k04,Decision point 2,dp2,,-,0.60-0.85,0.45-0.60,0.75-0.95,,Skiing from the very top is the whole point of this expedition.
+k05,Decision point 2,dp2,,-,0.60-0.85,0.45-0.60,0.75-0.95,,And they have done it before.
+k06,Decision point 2,dp2,QUOTE,-,0.60-0.85,0.45-0.60,0.75-0.95,,"Four years earlier, after skiing Lhotse, she said: ""We put our skis on right on the summit. I was really nervous."""
+k07,Decision point 2,dp2,,-,0.60-0.85,0.45-0.60,0.75-0.95,,"That same year, she spoke about what the fixed ropes on Everest take away from a climber."
+k08,Decision point 2,dp2,WEF,PAUSE,1.60,1.60,1.80,,…there are ropes the entire way. And those ropes eliminate that need and that reliance on a partner. You can do it all by yourself.
+k09,Decision point 2,dp2,,-,0.60-0.85,0.45-0.60,0.75-0.95,,"Today, those ropes are right at her boots."
+k10,Decision point 2,dp2,,-,0.60-0.85,0.45-0.60,0.75-0.95,,Freshly laid.
+k11,Decision point 2,dp2,,-,0.60-0.85,0.45-0.60,0.75-0.95,,Anchored in the snow.
+k12,Decision point 2,dp2,,¶,1.10,1.10,1.30,,"Unclipping from them means trading a lifeline for two metal edges, on that same knife-edge ridge."
+k13,Decision point 2,dp2,,~,0.25-0.35,0.25-0.35,0.25-0.35,,Morrison later wrote down what happened next:
+k14,Decision point 2,dp2,QUOTE,-,0.60-0.85,0.45-0.60,0.75-0.95,music: low sub-bass pad only,"""We quickly transitioned from climbing to skiing in cold and wind, with a plan to ski around the corner and regroup with our Sherpa team."""
+k15,Decision point 2,dp2,SLOW,HOLD 3,4.00,4.00,4.00,[DROP MUSIC] at the speck; [HOLD 3 s] total silence,"He wrote: ""I skied first, and after a few turns Hilaree followed…"""
+f01,The fall,fall,SLOW,-,0.60-0.85,1.30-1.60,1.40-1.70,,Morrison said she triggered a small avalanche as she followed him down.
+f02,The fall,fall,SLOW,PAUSE,1.60,2.30,2.40,,"In his words: ""She was swept off her feet and carried down a narrow snow slope down the south side… of the mountain."""
+f03,The fall,fall,,BEAT 2,2.00,2.00,2.00,,He wrote that she fell over five thousand feet.
+f04,The fall,fall,LOW,HOLD 2,3.00,3.00,3.00,"[HOLD 2 s] empty face, room tone only",Hilaree Nelson does not survive the fall.
+f05,The fall,fall,,-,0.60-0.85,1.30-1.60,1.40-1.70,,Only Morrison has given a full first-hand account.
+f06,The fall,fall,,END,1.50,1.50,1.50,[STING] split map; [MUSIC IN: tension],And the first reports will not agree with him.
+h01,Aftermath: the same hour,samehour,,-,0.60-0.85,0.55-0.70,0.75-0.95,,But hers is not the only slope moving on Manaslu this morning.
+h02,Aftermath: the same hour,samehour,,-,0.60-0.85,0.55-0.70,0.75-0.95,,"At about the same time, more than a thousand metres below her, another slope breaks."
+h03,Aftermath: the same hour,samehour,,-,0.60-0.85,0.55-0.70,0.75-0.95,,"Here, between Camp Three and Camp Four, Sherpas and climbers are carrying loads up the mountain."
+h04,Aftermath: the same hour,samehour,,-,0.60-0.85,0.55-0.70,0.75-0.95,,"Most reports put the avalanche at about eleven thirty, but the police said eight in the morning, and one operator said afternoon."
+h05,Aftermath: the same hour,samehour,,-,0.60-0.85,0.55-0.70,0.75-0.95,,More than thirteen people are swept away.
+h06,Aftermath: the same hour,samehour,,-,0.60-0.85,0.55-0.70,0.75-0.95,,The climbers nearby start digging.
+h07,Aftermath: the same hour,samehour,,¶,1.10,1.10,1.30,,One of them digs out the Sherpa who climbs with him.
+h08,Aftermath: the same hour,samehour,,-,0.60-0.85,0.55-0.70,0.75-0.95,,"At base camp, the Kathmandu Post finds an icefall doctor named Yukta Gurung."
+h09,Aftermath: the same hour,samehour,,-,0.60-0.85,0.55-0.70,0.75-0.95,,He does not talk about bad luck.
+h10,Aftermath: the same hour,samehour,,-,0.60-0.85,0.55-0.70,0.75-0.95,,He talks about weight.
+h11,Aftermath: the same hour,samehour,QUOTE,~,0.25-0.35,0.25-0.35,0.25-0.35,,"He says: ""It had snowed unceasingly for fifteen days."""
+h12,Aftermath: the same hour,samehour,QUOTE,¶,1.10,1.10,1.30,,"""The area was covered in at least five to six feet of snow; the piled-up snow ultimately gave way."""
+a01,Anup Rai,anup,,-,0.60-0.85,0.80-1.00,0.90-1.10,,One of the people under the snow is Anup Rai.
+a02,Anup Rai,anup,,-,0.60-0.85,0.80-1.00,0.90-1.10,,"He is thirty-four, from Sankhuwasabha, in eastern Nepal."
+a03,Anup Rai,anup,,-,0.60-0.85,0.80-1.00,0.90-1.10,,"That May, he stood on top of Everest, for the fourth time."
+a04,Anup Rai,anup,QUOTE,¶,1.10,1.30,1.40,,"A climber who knew him, Jost Kobusch, said: ""We called him 'the smiling Buddha'… because nothing could make him sad."""
+a05,Anup Rai,anup,,-,0.60-0.85,0.80-1.00,0.90-1.10,,Helicopters are close.
+a06,Anup Rai,anup,,-,0.60-0.85,0.80-1.00,0.90-1.10,,"Three of them, around base camp."
+a07,Anup Rai,anup,,-,0.60-0.85,0.80-1.00,0.90-1.10,,But the weather will not clear.
+a08,Anup Rai,anup,,-,0.60-0.85,0.80-1.00,0.90-1.10,,One helicopter tries to land at base camp.
+a09,Anup Rai,anup,,¶,1.10,1.30,1.40,,It cannot.
+a10,Anup Rai,anup,,-,0.60-0.85,0.80-1.00,0.90-1.10,,"At four thirty-two that afternoon, the newspaper Kantipur publishes the words of the man who runs his company."
+a11,Anup Rai,anup,FLAT,BEAT 2,2.00,2.00,2.00,,"""Anup is unconscious."""
+a12,Anup Rai,anup,QUOTE,PAUSE,1.60,1.80,1.90,,"""We are preparing to rescue the injured as soon as the weather clears."""
+a13,Anup Rai,anup,,-,0.60-0.85,0.80-1.00,0.90-1.10,,Anup Rai dies on the mountain.
+a14,Anup Rai,anup,,-,0.60-0.85,0.80-1.00,0.90-1.10,,"The Everest Chronicle later reported that a flight permit had delayed the helicopters, and that he ""died due to lack of timely rescue."""
+a15,Anup Rai,anup,,-,0.60-0.85,0.80-1.00,0.90-1.10,,"That is a newspaper's report, not an official finding."
+a16,Anup Rai,anup,,¶,1.10,1.30,1.40,,"For this work, he earned about three hundred and forty-five dollars a month."
+a17,Anup Rai,anup,,-,0.60-0.85,0.80-1.00,0.90-1.10,,"So two people died on Manaslu that day, in two separate accidents, probably within about an hour."
+a18,Anup Rai,anup,,-,0.60-0.85,0.80-1.00,0.90-1.10,,And one of them was nearly forgotten.
+a19,Anup Rai,anup,QUOTE,¶,1.10,1.30,1.40,,"The mountaineering writer Alan Arnette wrote: ""Lost in the press is the death of thirty-four-year-old Anup Rai."""
+z01,Anup Rai,anup,,-,0.60-0.85,0.80-1.00,0.90-1.10,,Many people who hear this story ask one question first.
+z02,Anup Rai,anup,,MIDROLL,2.00,2.00,2.00,[MIDROLL] 3,Why would an expert ski a slope like that at all?
+n01,Lens break 2,lens,,-,0.60-0.85,0.45-0.60,0.70-0.90,,Part of the answer is simple: she was one of the best in the world at it.
+n02,Lens break 2,lens,,-,0.60-0.85,0.45-0.60,0.70-0.90,,But does skill keep you safe?
+n03,Lens break 2,lens,,-,0.60-0.85,0.45-0.60,0.70-0.90,,"Researchers in the United States studied the Himalayan Database, almost twenty-four thousand climbers over forty years."
+n04,Lens break 2,lens,,-,0.60-0.85,0.45-0.60,0.70-0.90,,Experience helped climbers reach the top.
+n05,Lens break 2,lens,,-,0.60-0.85,0.45-0.60,0.70-0.90,,But a veteran of many climbs was no more and no less likely to die than someone on a first expedition.
+n06,Lens break 2,lens,,-,0.60-0.85,0.45-0.60,0.70-0.90,,"The researchers suggest one reason: as climbers learn, they may choose harder goals."
+n07,Lens break 2,lens,QUOTE,-,0.60-0.85,0.45-0.60,0.70-0.90,,"In twenty nineteen, Nelson said something close to this: learning to control fear ""allowed me to push myself deeper into adventures and deeper into harder objectives."""
+n08,Lens break 2,lens,,-,0.60-0.85,0.45-0.60,0.70-0.90,,"And one group is missing from that study: it left out the hired high-altitude workers, many of them Sherpas."
+n09,Lens break 2,lens,,-,0.60-0.85,0.45-0.60,0.70-0.90,,Their risk is not in those numbers.
+n10,Lens break 2,lens,,-,0.60-0.85,0.45-0.60,0.70-0.90,,"Skill is real, and it makes hard things possible."
+n11,Lens break 2,lens,,END,1.50,1.50,1.50,,"So the line of ""too much"" keeps moving."
+q01,The search,sober,,-,0.60-0.85,0.60-0.80,0.75-0.95,,"High on the mountain, Jim Morrison could not go down the face where she had fallen."
+q02,The search,sober,QUOTE,-,0.60-0.85,0.60-0.80,0.75-0.95,,"He wrote: ""I did everything I could to locate her, but was unable to go down the face as I hoped to find her alive."""
+q03,The search,sober,,-,0.60-0.85,0.60-0.80,0.75-0.95,,"He skied down to base camp, while their Sherpa team radioed the news, then waited at Camp Four, stuck above the broken slope."
+q04,The search,sober,,-,0.60-0.85,0.60-0.80,0.75-0.95,,And the first reports did not agree.
+q05,The search,sober,,-,0.60-0.85,0.60-0.80,0.75-0.95,,"A crevasse, said one."
+q06,The search,sober,,-,0.60-0.85,0.60-0.80,0.75-0.95,,"A ski that ""skidded off,"" said her operator."
+q07,The search,sober,,-,0.60-0.85,0.60-0.80,0.75-0.95,,"A small avalanche, said Morrison."
+q08,The search,sober,,-,0.60-0.85,0.60-0.80,0.75-0.95,,"On the twenty-eighth, a pilot flew Morrison and a Sherpa search team high onto the mountain."
+q09,The search,sober,,PAUSE,1.60,1.60,1.80,,They found her.
+q10,The search,sober,,END,1.50,1.50,1.50,[MUSIC IN: sorrow],"She was cremated at Swayambhunath, here in Kathmandu."
+w01,"What changed, and what didn't",sober,,-,0.60-0.85,0.60-0.80,0.75-0.95,,"But the mountain was not finished: on the second of October, another avalanche killed Dawa Chhiring Sherpa, between Camp One and Camp Two."
+w02,"What changed, and what didn't",sober,,-,0.60-0.85,0.60-0.80,0.75-0.95,,"Of the four hundred and seven foreign climbers with permits that autumn, only seventy-seven reached the top."
+w03,"What changed, and what didn't",sober,,~,0.25-0.35,0.25-0.35,0.25-0.35,,"Months later, Anup Rai's widow, Lalita Rai, told the Thomson Reuters Foundation:"
+w04,"What changed, and what didn't",sober,QUOTE,PAUSE,1.60,1.60,1.80,,"""I don't have any income… my life is broken."""
+w05,"What changed, and what didn't",sober,,~,0.25-0.35,0.25-0.35,0.25-0.35,,"Later, a Nepali guide named Pur Bahadur ""Yukta"" Gurung, from Laprak, joined Jim Morrison's Everest project,"
+w06,"What changed, and what didn't",sober,,-,0.60-0.85,0.60-0.80,0.75-0.95,,the North Face line Morrison finally skied in twenty twenty-five.
+w07,"What changed, and what didn't",sober,,-,0.60-0.85,0.60-0.80,0.75-0.95,,"In twenty twenty-four, an avalanche broke his leg."
+w08,"What changed, and what didn't",sober,QUOTE,-,0.60-0.85,0.60-0.80,0.75-0.95,,"He said: ""I thought I was dead. I survived luckily."""
+w09,"What changed, and what didn't",sober,,-,0.60-0.85,0.60-0.80,0.75-0.95,,"In July twenty twenty-six, he died in an avalanche on Broad Peak in Pakistan, with Nirmal Purja and eight others."
+w10,"What changed, and what didn't",sober,,¶,1.10,1.10,1.30,,He was thirty-seven.
+w11,"What changed, and what didn't",sober,,-,0.60-0.85,0.60-0.80,0.75-0.95,,And Manaslu?
+w12,"What changed, and what didn't",sober,,-,0.60-0.85,0.60-0.80,0.75-0.95,,"In September twenty twenty-six, it was crowded again, and two climbers, Dhruba Jyoti Guha and Fursemba Sherpa, died in an avalanche at Camp Three."
+w13,"What changed, and what didn't",sober,,-,0.60-0.85,0.60-0.80,0.75-0.95,,"This time, the outfitters closed the season, and four hundred and ninety-three permit holders went home."
+w14,"What changed, and what didn't",sober,,END,1.50,1.50,1.50,[DROP MUSIC] [ROOM: wind],"Four years earlier, the season had gone on."
+x01,Close: what would you have done?,close,,-,0.60-0.85,0.90-1.20,1.00-1.30,,Hilaree Nelson knew how to walk away from a mountain.
+x02,Close: what would you have done?,close,,-,0.60-0.85,0.90-1.20,1.00-1.30,,She had done it for years.
+x03,Close: what would you have done?,close,,-,0.60-0.85,0.90-1.20,1.00-1.30,,She did it on Manaslu on the twenty-second of September.
+x04,Close: what would you have done?,close,,PAUSE,1.60,2.00,2.10,,"She once said that if you don't go up for the right reasons, the dangers multiply."
+x05,Close: what would you have done?,close,,-,0.60-0.85,0.90-1.20,1.00-1.30,,So forget how you know this morning ends.
+x06,Close: what would you have done?,close,,-,0.60-0.85,0.90-1.20,1.00-1.30,,Put yourself at Camp Three on the twenty-sixth of September.
+x07,Close: what would you have done?,close,,-,0.60-0.85,0.90-1.20,1.00-1.30,,"Four days ago, your instincts told you this slope was too dangerous."
+x08,Close: what would you have done?,close,,-,0.60-0.85,0.90-1.20,1.00-1.30,,"Today, the forecast looks better."
+x09,Close: what would you have done?,close,,-,0.60-0.85,0.90-1.20,1.00-1.30,,Fresh ropes are fixed to the top.
+x10,Close: what would you have done?,close,,-,0.60-0.85,0.90-1.20,1.00-1.30,,Almost every other team is climbing.
+x11,Close: what would you have done?,close,,-,0.60-0.85,0.90-1.20,1.00-1.30,,Your skis are strapped to your pack.
+x12,Close: what would you have done?,close,,-,0.60-0.85,0.90-1.20,1.00-1.30,,You can walk away.
+x13,Close: what would you have done?,close,,BEAT 2,2.00,2.00,2.00,,Or you can go back up.
+x14,Close: what would you have done?,close,QUESTION,HOLD 3,4.00,4.00,4.00,[HOLD 3 s] wind only; comment card,What would you have done?
+e01,Close: what would you have done?,close,,-,0.60-0.85,0.90-1.20,1.00-1.30,,"Next on Decision Altitude: a flood, a school, and one decision."
+e02,Close: what would you have done?,close,,¶,1.10,1.50,1.60,,"Subscribe, so you're there for the next decision."
+o01,Memorial,memorial,,-,0.60-0.85,0.90-1.10,1.00-1.30,,"Before we leave Manaslu, there is one last thing worth remembering."
+o02,Memorial,memorial,,¶,1.10,1.50,1.60,,Three people lost their lives on this mountain in the autumn of twenty twenty-two.
+o03,Memorial,memorial,NAME,NAME,1.00,0.80,1.00,,Hilaree Nelson.
+o04,Memorial,memorial,NAME,NAME,1.00,0.80,1.00,,Anup Rai.
+o05,Memorial,memorial,NAME,¶,1.10,1.50,1.60,names hold together >=3 s on screen,Dawa Chhiring Sherpa.
+o06,Memorial,memorial,,~,0.25-0.35,0.25-0.35,0.25-0.35,,"Alongside them were the Nepali workers who carried the loads and fixed the lines twice in deep snow,"
+o07,Memorial,memorial,,~,0.25-0.35,0.25-0.35,0.25-0.35,,"the climbers who dug others out of the avalanche,"
+o08,Memorial,memorial,,PAUSE,1.60,2.00,2.10,,and the pilots who flew in to bring people home.
+o09,Memorial,memorial,WEF,HOLD 4,5.00,5.00,5.00,"[HOLD 4 s] fade on the ridge; wind only, no music","There's a very, very, very fine line… between life and death, success and failure, risk and complacency."

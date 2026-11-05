@@ -1,0 +1,214 @@
+variant,id,seed,n_takes,n_clean,hard,soft,heard,cost,tempo,raw_wpm,final_wpm,f0_spread,end_lift,flags,delivery,exag,cfg,temp,target_wpm
+A,c01,3007,4,4,,,"On the 22nd of September, 2022, high on Manaslu, Hilaree Nelson made the hard call.",1.11,0.92,163.9,150.8,2.5,-3.2,,suspense,0.76,0.22,0.75,175
+A,c02,3007,6,4,,,She stopped.,1.1,0.92,197.2,181.4,,,,suspense,0.76,0.22,0.75,175
+A,c03,1007,6,2,,,And she turned back.,1.48,0.92,233.2,214.5,1.97,1.35,,suspense,0.76,0.22,0.75,175
+A,c04,3007,4,4,,,"The slope above her, she wrote, was too dangerous.",0.61,0.92,179.0,164.7,3.43,-2.45,,suspense,0.76,0.22,0.75,175
+A,c05,2007,4,3,,,"Four days later, she climbed that same slope again.",0.3,0.92,190.2,175.0,2.21,-1.35,,suspense,0.76,0.22,0.75,175
+A,c06,7,4,2,,,"At 10.42 in the morning, by her partner's account, she stood on the true summit, more than 8,000 meters up.",0.6,0.92,200.8,184.7,1.93,-0.6,,suspense,0.76,0.22,0.75,175
+A,c07,2007,4,1,,,And then she clicked into her skis.,0.84,0.92,194.5,178.9,2.37,-2.2,level -5.1 dB vs takes,suspense,0.76,0.22,0.75,175
+A,c08,7,4,4,,,So what changed in four days?,0.32,0.92,197.3,181.5,3.78,-6.9,,suspense,0.76,0.22,0.75,175
+A,p01,1007,4,3,,,"And why, at about the same time, did a second slope break a thousand meters below her, taking a life the global headlines barely mentioned.",0.46,0.92,186.3,171.4,1.96,0.8,,calm,0.66,0.25,0.75,175
+A,p02,3007,6,6,,,"Before this morning is over, you will stand where she stood at Camp Three and decide if you would have gone back up.",0.94,0.92,217.7,200.3,2.88,-3.55,,suspense,0.76,0.22,0.75,175
+A,t01,7,6,6,,,The 26th of September.,0.77,0.92,170.9,157.2,3.05,-5.85,,suspense,0.76,0.22,0.75,175
+A,t02,103007,8,2,,fixers -> fixes,The rope fixes are climbing to the top again.,2.02,0.92,267.6,246.2,2.68,-5.8,,suspense,0.76,0.22,0.75,175
+A,t03,7,4,3,,,"Their company, Elite Exped, says it plainly, the snow had buried the rope and made it dangerous.",0.38,0.92,191.7,176.4,2.44,1.75,end rises +1.8 st,suspense,0.76,0.22,0.75,175
+A,t04,3007,3,2,,,So four of them go back up.,2.25,0.92,321.8,296.1,2.7,-1.0,,suspense,0.76,0.22,0.75,175
+A,t05,7,6,6,,,Pam Dorjee.,1.87,0.92,143.2,131.7,2.76,-3.6,,suspense,0.76,0.22,0.75,175
+A,t06,4007,6,4,,,Karma Gelje.,2.79,0.92,109.6,100.8,5.15,-7.6,,suspense,0.76,0.22,0.75,175
+A,t07,5007,6,6,,,Pasang Nima.,1.31,0.92,156.9,144.3,3.32,-1.0,level -4.1 dB vs takes,suspense,0.76,0.22,0.75,175
+A,t08,7,6,6,,,Dawa Chettar.,3.08,0.92,102.9,94.7,3.26,-8.75,,suspense,0.76,0.22,0.75,175
+A,t09,3007,4,1,,,They climb to the top again.,1.28,0.92,231.2,212.7,1.53,-1.25,,suspense,0.76,0.22,0.75,175
+A,t10,3007,5,3,,,They fix new ropes.,0.74,0.92,203.3,187.0,1.62,-0.65,,suspense,0.76,0.22,0.75,175
+A,t11,1007,4,4,,,One line for going up.,0.59,0.92,214.9,197.7,3.55,-1.65,,suspense,0.76,0.22,0.75,175
+A,t12,1007,4,4,,,One line for coming down.,0.38,0.92,200.3,184.3,2.61,-2.1,,suspense,0.76,0.22,0.75,175
+A,t13,103007,8,1,,,"On a summit day, the people who know these ropes best are rebuilding them.",0.31,0.92,197.0,181.2,2.64,-4.85,,suspense,0.76,0.22,0.75,175
+A,t14,2007,4,1,,,"Lower down at Camp Three, one guide looks at the snow and keeps his team at Camp Three.",1.44,0.92,222.9,205.1,2.5,-3.5,,suspense,0.76,0.22,0.75,175
+A,t15,3007,4,3,,,But higher up Nelson and Morrison keep climbing with their Sherpa team.,0.41,0.92,205.2,188.8,2.86,-3.9,,suspense,0.76,0.22,0.75,175
+A,t16,7,4,4,,reach -> reached,"At 10.42, by Morrison's account, they reached the true summit of Manaslu.",1.04,0.92,166.7,153.4,3.15,-2.85,,suspense,0.76,0.22,0.75,175
+A,t17,3007,4,2,,,Their operator gave the time as 11.30.,0.47,0.92,209.1,192.4,3.5,0.7,,suspense,0.76,0.22,0.75,175
+A,t18,2007,4,3,,,Morrison called it tough conditions.,1.07,0.92,171.4,157.7,2.7,-3.1,level -4.3 dB vs takes,suspense,0.76,0.22,0.75,175
+A,t19,3007,6,6,,,Cold wind.,3.46,0.92,98.1,90.3,4.91,0.9,,suspense,0.76,0.22,0.75,175
+A,t20,7,4,2,,,"One experienced guide described this top as a knife-edge, corniced ridge with 8,000 feet of air below.",0.5,0.92,198.1,182.3,2.08,-0.2,,suspense,0.76,0.22,0.75,175
+A,t21,1007,4,4,,,She has the prize of the season under her boots.,0.56,0.92,198.8,182.9,1.92,-0.35,,suspense,0.76,0.22,0.75,175
+A,t22,3007,4,4,,,Now she has to get down.,0.43,0.92,176.8,162.7,2.75,-3.15,,suspense,0.76,0.22,0.75,175
+A,t23,7,6,6,,,But how?,0.75,0.92,199.2,183.3,1.3,0.0,,suspense,0.76,0.22,0.75,175
+A,k01,7,4,3,,,There are only two ways off this peak.,1.06,0.92,245.6,226.0,3.34,-3.75,,suspense,0.76,0.22,0.75,175
+A,k02,1007,4,4,,,"They can clip into the brand new ropes with their Sherpa team, walk down the ridge and put their skis on lower down.",0.55,0.92,217.6,200.2,3.17,-4.95,,suspense,0.76,0.22,0.75,175
+A,k03,1007,4,4,,,Or they can click into their skis right here on the true summit.,0.38,0.92,185.4,170.6,4.11,-8.55,,suspense,0.76,0.22,0.75,175
+A,k04,1007,4,3,,,Skiing from the very top is the whole point of this expedition.,0.62,0.92,213.7,196.6,3.73,-10.85,,suspense,0.76,0.22,0.75,175
+A,k05,7,4,4,,,And they have done it before.,0.56,0.92,186.7,171.8,1.59,0.0,,suspense,0.76,0.22,0.75,175
+A,k06,7,6,6,,,"Four years earlier, after skiing Lhotse, she said, We put our skis on right on the summit. I was really nervous.",0.77,0.92,197.9,182.1,3.24,-2.7,,suspense,0.76,0.22,0.75,175
+A,k07,2007,4,4,,,"That same year, she spoke about what the fixed ropes on Everest take away from a climber.",0.56,0.92,211.5,194.6,2.74,-2.2,,suspense,0.76,0.22,0.75,175
+A,k09,3007,4,2,,,"Today, those ropes are right at her boots.",0.16,0.92,189.6,174.4,3.69,-2.35,,suspense,0.76,0.22,0.75,175
+A,k10,5007,6,3,,,Freshly laid.,0.8,0.92,171.5,157.8,1.93,-0.0,,suspense,0.76,0.22,0.75,175
+A,k11,2007,6,2,,,Anchored in the snow.,0.62,0.92,211.1,194.2,3.87,-1.6,,suspense,0.76,0.22,0.75,175
+A,k12,2007,4,2,,,Unclipping from them means trading a lifeline for two metal edges on that same knife-edge ridge.,0.6,0.92,169.4,155.8,2.75,-1.0,,suspense,0.76,0.22,0.75,175
+A,k13,7,4,2,,,Morrison later wrote down what happened next.,0.78,0.92,179.9,165.5,1.36,-1.05,,suspense,0.76,0.22,0.75,175
+A,k14,7,6,2,,,We quickly transitioned from climbing to skiing in cold and wind with a plan to ski around the corner and regroup with our Sherpa team.,0.41,0.92,203.4,187.1,2.74,-5.8,,suspense,0.76,0.22,0.75,175
+A,k15,4007,6,4,,,"He wrote, I skied first, and after a few turns, Hilaree followed.",0.78,0.92,194.1,178.6,2.87,-2.65,,suspense,0.76,0.22,0.75,175
+A,f01,4007,6,5,,,Morrison said she triggered a small avalanche as she followed him down.,0.25,0.92,198.1,182.3,3.5,-0.65,,suspense,0.76,0.22,0.75,175
+A,f02,2007,6,6,,,"In his words, she was swept off her feet and carried down a narrow snow slope down the south side of the mountain.",0.28,0.92,185.8,170.9,3.83,-1.15,,suspense,0.76,0.22,0.75,175
+A,f03,1007,4,4,,,"He wrote that she fell over 5,000 feet.",0.37,0.92,179.0,164.7,2.79,-2.1,,suspense,0.76,0.22,0.75,175
+A,f04,1007,6,6,,,Hilaree Nelson does not survive the fall.,0.74,0.92,170.2,156.6,2.22,-2.0,,suspense,0.76,0.22,0.75,175
+A,f05,3007,4,3,,,Only Morrison has given a full first-hand account.,0.89,0.92,152.8,140.6,3.17,-3.05,,suspense,0.76,0.22,0.75,175
+A,a01,1007,4,4,,,One of the people under the snow is Anup Rai.,1.25,0.92,212.1,195.1,1.48,1.4,,calm,0.66,0.25,0.75,175
+A,a02,3007,4,4,,,He is 34 from Sankhuwasabha in eastern Nepal.,1.75,0.92,128.8,118.5,2.56,-2.3,,calm,0.66,0.25,0.75,175
+A,a03,2007,4,4,,,"That May, he stood on top of Everest for the fourth time.",0.04,0.92,189.9,174.7,3.31,-5.7,,calm,0.66,0.25,0.75,175
+A,a04,1007,6,5,,,"A climber who knew him, Jost Kobusch said, we called him the Smiling Buddha because nothing could make him sad.",0.36,0.92,189.7,174.5,3.02,0.4,,calm,0.66,0.25,0.75,175
+A,a05,2007,6,5,,,Helicopters are close.,1.33,0.92,147.9,136.1,2.13,-2.55,,calm,0.66,0.25,0.75,175
+A,a06,3007,4,4,,,Three of them around base camp.,0.62,0.92,196.5,180.8,2.57,-3.1,,calm,0.66,0.25,0.75,175
+A,a07,3007,4,4,,,But the weather will not clear.,0.63,0.92,207.8,191.2,2.29,0.8,,calm,0.66,0.25,0.75,175
+A,a08,1007,4,3,,,One helicopter tries to land at base camp.,0.39,0.92,182.0,167.4,2.49,-0.7,,calm,0.66,0.25,0.75,175
+A,a09,3007,6,2,,,It cannot.,0.66,0.92,166.6,153.3,2.77,0.35,,calm,0.66,0.25,0.75,175
+A,a10,7,4,3,,,"At 4.32 that afternoon, the newspaper Kantipur publishes the words of the man who runs his company.",0.69,0.92,168.8,155.3,2.48,0.0,,calm,0.66,0.25,0.75,175
+A,a11,7,6,5,,,Anup is unconscious.,1.85,0.92,136.9,125.9,2.42,-0.45,,calm,0.66,0.25,0.75,175
+A,a12,4007,6,6,,,We are preparing to rescue the injured as soon as the weather clears.,0.58,0.92,207.0,190.4,2.4,-2.0,,calm,0.66,0.25,0.75,175
+A,a13,1007,4,3,,anup -> noop,Noop Rai dies on the mountain.,1.2,0.92,182.6,168.0,2.41,-3.3,,calm,0.66,0.25,0.75,175
+A,a14,7,4,4,,,The Everest Chronicle later reported that a flight permit had delayed the helicopters and that he died due to lack of timely rescue.,0.16,0.92,194.2,178.7,2.93,-3.15,,calm,0.66,0.25,0.75,175
+A,a15,7,4,3,,,"That is a newspaper's report, not an official finding.",0.25,0.92,200.8,184.7,3.31,1.3,,calm,0.66,0.25,0.75,175
+A,a16,1007,4,4,,,"For this work, he earned about $345 a month.",0.22,0.92,200.5,184.5,3.16,-3.7,,calm,0.66,0.25,0.75,175
+A,a17,7,4,4,,,"So two people died on Manaslu that day in two separate accidents, probably within about an hour.",0.21,0.92,198.3,182.4,3.33,0.35,,calm,0.66,0.25,0.75,175
+A,a18,2007,4,2,,,And one of them was nearly forgotten.,0.71,0.92,225.2,207.2,3.32,-4.6,,calm,0.66,0.25,0.75,175
+A,a19,5007,5,5,,,"The mountaineering writer Alan Arnette wrote, Lost in the press is the death of 34-year-old Anup Rai.",1.08,0.92,174.9,160.9,2.71,0.85,,calm,0.66,0.25,0.75,175
+B,c01,7,4,4,,,"On the 22nd of September, 2022, high on Manaslu, Hilaree Nelson made the hard call.",0.7,1.031,162.9,168.0,3.16,-2.8,,cold,0.8,0.22,0.78,168
+B,c02,3007,6,2,,,She stopped.,1.35,0.852,197.2,168.0,,,,cold,0.8,0.22,0.78,168
+B,c03,7,6,4,,,And she turned back.,1.23,0.8,229.7,183.8,1.59,0.35,,cold,0.8,0.22,0.78,168
+B,c04,1007,4,3,,,"The slope above her, she wrote, was too dangerous.",5.14,1.04,155.9,162.1,7.33,-10.75,28 clipped samples,cold,0.8,0.22,0.78,168
+B,c05,1007,4,4,,,"Four days later, she climbed that same slope again.",0.55,0.877,191.5,168.0,2.68,-4.6,,cold,0.8,0.22,0.78,168
+B,c06,2007,4,4,,,"At 10.42 in the morning, by her partner's account, she stood on the true summit, more than 8,000 meters up.",0.38,0.8,214.6,171.7,3.51,-10.9,,cold,0.8,0.22,0.78,168
+B,c07,7,4,3,,,"And then, she clicked into her skis.",0.0,0.94,178.7,168.0,6.58,-8.2,,cold,0.8,0.22,0.78,168
+B,c08,2007,4,4,,,So what changed in four days?,0.42,0.8,227.2,181.8,4.14,-4.0,,cold,0.8,0.22,0.78,168
+B,p01,3007,4,4,,,"And why, at about the same time, did a second slope break a thousand meters below her, taking a life the global headlines barely mentioned?",0.57,1.017,167.1,170.0,2.6,-4.35,,promise,0.78,0.24,0.78,170
+B,p02,4007,6,6,,,"Before this morning is over, you will stand where she stood at Camp Three and decide if you would have gone back up.",1.85,0.76,199.8,151.8,2.24,-4.25,,promise+LOW,0.42,0.18,0.65,122
+B,t01,5007,6,5,,,The 26th of September.,0.7,1.04,151.5,157.6,4.79,-4.8,,turn,0.82,0.22,0.8,174
+B,t02,103007,7,2,,fixers -> fixes,The rope fixes are climbing to the top again.,1.91,0.8,266.2,213.0,2.49,-2.9,,turn,0.82,0.22,0.8,174
+B,t03,3007,3,3,,,"Their company, Elite Exped, says it plainly, the snow had buried the rope and made it dangerous.",0.48,1.01,172.2,174.0,2.89,-5.7,,turn,0.82,0.22,0.8,174
+B,t04,7,4,3,,,So four of them go back up.,0.94,0.8,242.4,193.9,3.32,-0.25,noise after words 0.35 s,turn,0.82,0.22,0.8,174
+B,t05,2007,6,6,,,Pam Dorjee.,1.11,0.964,132.8,128.0,2.79,-2.3,,turn+NAME,0.5,0.3,0.8,128
+B,t06,3007,6,6,,,Karma Gelje.,1.34,0.945,135.5,128.0,2.02,-2.35,,turn+NAME,0.5,0.3,0.8,128
+B,t07,7,6,6,,,Pasang Nima.,0.71,0.994,128.8,128.0,2.14,-0.6,,turn+NAME,0.5,0.3,0.8,128
+B,t08,4007,6,6,,,Dawa Chettar.,0.68,1.0,127.2,127.2,2.32,-2.4,,turn+NAME,0.5,0.3,0.8,128
+B,t09,7,4,2,,,They climb to the top again.,0.43,0.8,233.7,187.0,4.04,-0.4,,turn,0.82,0.22,0.8,174
+B,t10,5007,5,2,,,They fix new ropes.,0.76,0.8,238.3,190.6,3.19,-2.5,,turn,0.82,0.22,0.8,174
+B,t11,3007,4,4,,,One line for going up.,0.8,0.828,210.1,174.0,1.84,-0.1,,turn,0.82,0.22,0.8,174
+B,t12,1007,4,4,,,One line for coming down.,0.23,0.979,177.7,174.0,3.74,-4.75,,turn,0.82,0.22,0.8,174
+B,t13,101007,8,2,,,"On a summit day, the people who know these ropes best are rebuilding them.",0.53,0.8,226.4,181.1,3.26,-6.3,,turn,0.82,0.22,0.8,174
+B,t14,1007,3,1,,,"Lower down, at Camp Three, one guide looks at the snow and keeps his team at Camp Three.",1.65,0.8,255.4,204.3,3.13,-1.2,,turn,0.82,0.22,0.8,174
+B,t15,7,3,3,,,"But higher up, Nelson and Morrison keep climbing with their Sherpa team.",0.33,0.98,177.6,174.0,3.4,-5.8,,turn,0.82,0.22,0.8,174
+B,t16,7,4,4,,reach -> reached,"At 10.42, by Morrison's account, they reached the true summit of Manaslu.",0.96,1.04,158.2,164.5,3.7,-0.2,,turn,0.82,0.22,0.8,174
+B,t17,1007,4,3,,,Their operator gave the time as 11.30.,0.49,0.855,203.6,174.0,2.87,-4.4,,turn,0.82,0.22,0.8,174
+B,t18,3007,4,2,,,Morrison called it tough conditions.,0.56,1.04,164.6,171.2,2.84,-1.15,,turn,0.82,0.22,0.8,174
+B,t19,1007,6,6,,,Cold. Wind.,1.85,1.0,123.1,123.1,2.95,0.0,,turn,0.82,0.22,0.8,174
+B,t20,7,4,4,,,"One experienced guide described this top as a knife-edge corniced ridge with 8,000 feet of air below.",0.53,0.963,180.7,174.0,2.72,-0.25,,turn,0.82,0.22,0.8,174
+B,t21,1007,4,4,,,She has the prize of the season under her boots.,0.6,0.81,214.9,174.0,2.5,-1.55,,turn,0.82,0.22,0.8,174
+B,t22,2007,4,3,,,"Now, she has to get down.",0.69,0.876,198.6,174.0,2.21,-1.85,,turn,0.82,0.22,0.8,174
+B,t23,7,6,5,,,But how?,0.0,0.876,198.7,174.0,5.04,-2.55,,turn,0.82,0.22,0.8,174
+B,k01,7,4,4,,,There are only two ways off this peak.,0.03,1.038,175.3,182.0,4.67,1.55,end rises +1.6 st,dp2,0.86,0.22,0.8,182
+B,k02,1007,4,1,,,"They can clip into the brand new ropes with their Sherpa team, walk down the ridge and put their skis on lower down.",0.38,0.837,217.4,182.0,3.23,-3.7,,dp2,0.86,0.22,0.8,182
+B,k03,3007,4,4,,,Or they can click into their skis right here on the true summit.,0.78,0.819,222.3,182.0,2.9,-1.35,,dp2,0.86,0.22,0.8,182
+B,k04,1007,4,3,,,Skiing from the very top is the whole point of this expedition.,0.12,0.928,196.1,182.0,4.09,-10.95,,dp2,0.86,0.22,0.8,182
+B,k05,2007,4,3,,,And they have done it before.,0.61,0.952,191.1,182.0,2.48,0.55,,dp2,0.86,0.22,0.8,182
+B,k06,5007,6,4,,,"Four years earlier, after skiing Lhotse, she said, we put our skis on right on the summit. I was really nervous.",0.6,0.934,186.3,174.0,5.02,-1.1,,dp2+QUOTE,0.78,0.22,0.8,174
+B,k07,2007,4,3,,,That same year she spoke about what the fixed ropes on Everest take away from a climber.,0.37,0.813,223.9,182.0,3.28,-3.3,,dp2,0.86,0.22,0.8,182
+B,k09,3007,4,2,,,"Today, those ropes are right at her boots.",0.37,1.04,166.2,172.8,3.97,-0.5,,dp2,0.86,0.22,0.8,182
+B,k10,1007,6,4,,,Freshly laid.,0.72,0.902,201.7,182.0,2.11,-0.0,,dp2,0.86,0.22,0.8,182
+B,k11,2007,6,5,,,Anchored in the snow.,0.53,0.865,210.4,182.0,2.74,1.1,,dp2,0.86,0.22,0.8,182
+B,k12,2007,4,4,,,Unclipping from them means trading a lifeline for two metal edges on that same knife-edge ridge.,0.61,1.04,161.5,168.0,3.53,-6.8,,dp2,0.86,0.22,0.8,182
+B,k13,1007,4,1,,,Morrison later wrote down what happened next.,1.74,1.04,159.5,165.9,1.95,2.7,end rises +2.7 st,dp2,0.86,0.22,0.8,182
+B,k14,7,6,2,,,We quickly transitioned from climbing to skiing in cold and wind with a plan to ski around the corner and regroup with our Sherpa team.,0.52,0.855,203.4,174.0,2.76,-2.7,,dp2+QUOTE,0.78,0.22,0.8,174
+B,k15,5007,6,4,,,"He wrote, I skied first, and after a few turns, Hilaree followed.",1.1,0.811,160.3,130.0,4.54,-2.4,,dp2+SLOW,0.86,0.18,0.8,130
+B,f01,1007,6,6,,,Morrison said she triggered a small avalanche as she followed him down.,0.61,0.8,162.8,130.2,2.5,-1.5,,fall+SLOW,0.5,0.18,0.68,130
+B,f02,2007,6,6,,,"In his words, she was swept off her feet and carried down a narrow snow slope down the south side of the mountain.",1.13,0.8,176.9,141.5,1.85,-2.0,,fall+SLOW,0.5,0.18,0.68,130
+B,f03,1007,4,3,,,"He wrote that she fell over 5,000 feet.",1.19,0.8,201.1,160.9,3.58,-2.45,,fall,0.5,0.18,0.68,128
+B,f04,4007,6,6,,,Hilaree Nelson does not survive the fall.,0.9,0.788,154.8,122.0,2.51,-4.0,,fall+LOW,0.42,0.18,0.65,122
+B,f05,1007,4,2,,,Only Morrison has given a full first-hand account.,0.52,0.8,162.1,129.7,2.93,-4.45,,fall,0.5,0.18,0.68,128
+B,a01,3007,4,4,,,One of the people under the snow is Anup Rai.,0.97,0.8,217.2,173.8,2.87,-0.6,,anup,0.55,0.3,0.72,160
+B,a02,7,4,4,,,He is 34 from Sankhuwasabha in eastern Nepal.,0.65,1.04,154.1,160.3,2.81,-4.7,,anup,0.55,0.3,0.72,160
+B,a03,7,4,4,,,"That May, he stood on top of Everest for the fourth time.",0.46,0.837,198.3,166.0,2.98,-4.2,,anup,0.55,0.3,0.72,160
+B,a04,3007,6,6,,,"A climber who knew him, Jost Kobusch said, we called him the Smiling Buddha because nothing could make him sad.",0.84,0.8,205.2,164.2,3.22,-2.5,,anup+QUOTE,0.47,0.3,0.72,152
+B,a05,3007,6,5,,,Helicopters are close.,1.06,1.0,155.3,155.3,1.86,-0.9,,anup,0.55,0.3,0.72,160
+B,a06,2007,4,4,,,"Three of them, around base camp.",0.73,0.8,224.9,179.9,3.13,-4.3,,anup,0.55,0.3,0.72,160
+B,a07,3007,4,4,,,But the weather will not clear.,0.63,0.914,181.6,166.0,2.79,-0.7,noise after words 0.34 s,anup,0.55,0.3,0.72,160
+B,a08,7,4,2,,,One helicopter tries to land at base camp.,0.55,0.8,217.1,173.7,3.26,-5.1,,anup,0.55,0.3,0.72,160
+B,a09,1007,6,4,,,It cannot.,0.63,0.85,225.8,191.9,4.34,-3.3,,anup,0.55,0.3,0.72,160
+B,a10,2007,4,4,,,"At 4.32 that afternoon, the newspaper Kantipur publishes the words of the man who runs his company.",0.4,0.852,194.9,166.0,3.17,-4.4,,anup,0.55,0.3,0.72,160
+B,a11,1007,6,6,,,Anup is unconscious.,0.75,1.0,125.9,125.9,3.41,-3.3,,anup+FLAT,0.35,0.3,0.6,140
+B,a12,1007,6,6,,,We are preparing to rescue the injured as soon as the weather clears.,0.81,0.8,213.9,171.1,2.87,-3.05,,anup+QUOTE,0.47,0.3,0.72,152
+B,a13,7,4,4,,anup rai -> a new bride,A new bride dies on the mountain.,0.83,0.8,209.6,167.7,3.52,-6.15,,anup,0.55,0.3,0.72,160
+B,a14,3007,4,4,,,The Everest Chronicle later reported that a flight permit had delayed the helicopters and that he died due to lack of timely rescue.,0.71,0.882,188.2,166.0,2.12,-0.9,,anup,0.55,0.3,0.72,160
+B,a15,2007,4,3,,,"That is a newspapers report, not an official finding.",0.44,0.952,174.4,166.0,3.05,-5.0,,anup,0.55,0.3,0.72,160
+B,a16,2007,4,4,,,"For this work, he earned about $345 a month.",0.56,0.8,209.4,167.5,2.75,-3.9,,anup,0.55,0.3,0.72,160
+B,a17,7,4,4,,,"So two people died on Manaslu that day in two separate accidents, probably within about an hour.",0.41,0.841,197.4,166.0,3.15,-1.8,,anup,0.55,0.3,0.72,160
+B,a18,7,4,4,,,And one of them was nearly forgotten.,0.96,0.807,205.6,166.0,2.31,-1.0,,anup,0.55,0.3,0.72,160
+B,a19,7,5,4,,,"The mountaineering writer Alan Arnette wrote, Lost in the press is the death of 34-year-old Anup Rai.",1.54,0.914,172.9,158.0,2.38,-1.55,,anup+QUOTE,0.47,0.3,0.72,152
+C,c01,3007,4,4,,,"On the 22nd of September, 2022, high on Manaslu, Hilaree Nelson made the hard call.",0.31,1.038,154.1,160.0,2.75,-1.3,,cold,0.64,0.26,0.74,160
+C,c02,3007,6,3,,,She stopped.,0.89,0.85,190.4,161.8,,,,cold,0.64,0.26,0.74,160
+C,c03,2007,6,1,,,And she turned back.,3.91,0.8,261.7,209.4,1.02,0.65,level -9.5 dB vs takes,cold,0.64,0.26,0.74,160
+C,c04,2007,4,4,,,"The slope above her, she wrote, was too dangerous.",0.62,0.8,223.9,179.1,2.25,-0.2,,cold,0.64,0.26,0.74,160
+C,c05,1007,4,4,,,"Four days later, she climbed that same slope again.",0.18,0.8,200.2,160.2,2.22,-3.6,,cold,0.64,0.26,0.74,160
+C,c06,1007,4,2,,,"At 10.42 in the morning, by her partner's account, she stood on the true summit more than 8,000 meters up.",0.45,0.8,220.9,176.7,2.61,-1.75,,cold,0.64,0.26,0.74,160
+C,c07,3007,4,4,,,And then she clicked into her skis.,0.02,1.003,159.5,160.0,2.88,-3.05,,cold,0.64,0.26,0.74,160
+C,c08,3007,4,4,,,So what changed in four days?,0.16,0.998,160.3,160.0,3.34,0.1,,cold,0.64,0.26,0.74,160
+C,p01,1007,4,4,,,"And why, at about the same time, did a second slope break a thousand meters below her, taking a life the global headlines barely mentioned?",0.1,0.969,165.2,160.0,3.14,-2.15,,promise,0.62,0.26,0.74,160
+C,p02,4007,6,6,,,"Before this morning is over, you will stand where she stood at Camp Three and decide if you would have gone back up.",1.69,0.76,208.5,158.5,2.1,-2.0,,promise+LOW,0.38,0.2,0.62,118
+C,t01,5007,6,6,,,The 26th of September.,0.09,0.979,165.5,162.0,2.49,-3.6,,turn,0.64,0.26,0.74,162
+C,t02,2007,8,2,,fixers -> fixes,The rope fixes are climbing to the top again.,1.77,0.8,277.7,222.2,2.78,-4.0,,turn,0.64,0.26,0.74,162
+C,t03,7,4,4,,,"Their company, Elite Exped, says it plainly, the snow had buried the rope and made it dangerous.",0.04,0.959,169.0,162.0,2.94,-1.4,,turn,0.64,0.26,0.74,162
+C,t04,7,4,4,,,So four of them go back up.,1.04,0.8,252.6,202.1,3.31,0.2,,turn,0.64,0.26,0.74,162
+C,t05,2007,6,6,,,Pam Dorjee,0.67,0.927,134.8,125.0,3.03,-9.0,,turn+NAME,0.45,0.3,0.74,125
+C,t06,3007,6,6,,,Karma Gelje.,0.76,1.0,122.9,122.9,2.48,-2.6,,turn+NAME,0.45,0.3,0.74,125
+C,t07,2007,6,6,,,Pasang Nima.,0.02,0.953,131.1,125.0,2.73,-3.3,,turn+NAME,0.45,0.3,0.74,125
+C,t08,4007,6,6,,,Dawa Chettar.,0.46,0.955,130.9,125.0,2.25,-2.95,,turn+NAME,0.45,0.3,0.74,125
+C,t09,2007,4,2,,,They climb to the top again.,1.79,0.8,301.1,240.9,2.12,-1.65,,turn,0.64,0.26,0.74,162
+C,t10,3007,6,6,,,They fix new ropes.,0.11,0.9,180.1,162.0,3.17,-2.15,,turn,0.64,0.26,0.74,162
+C,t11,1007,4,4,,,One line for going up.,0.28,0.8,217.0,173.6,2.82,-0.75,,turn,0.64,0.26,0.74,162
+C,t12,2007,4,4,,,One line for coming down.,0.18,0.8,208.3,166.6,2.57,-2.2,,turn,0.64,0.26,0.74,162
+C,t13,7,4,2,,,"On a summit day, the people who know these ropes best are rebuilding them.",0.09,0.839,193.1,162.0,2.5,-4.05,,turn,0.64,0.26,0.74,162
+C,t14,1007,4,3,,,"Lower down, at Camp Three, one guide looks at the snow and keeps his team at Camp Three.",0.7,0.8,205.5,164.4,2.66,-4.7,,turn,0.64,0.26,0.74,162
+C,t15,7,4,3,,,"But higher up, Nelson and Morrison keep climbing with their Sherpa team.",0.11,0.899,180.2,162.0,3.16,-4.8,,turn,0.64,0.26,0.74,162
+C,t16,2007,4,4,,reach -> reached,"At 10.42 by Morrison's account, they reached the true summit of Manaslu.",0.52,1.036,156.4,162.0,2.74,-1.9,,turn,0.64,0.26,0.74,162
+C,t17,2007,4,4,,,Their operator gave the time as 11.30.,0.22,0.804,201.4,162.0,2.06,1.4,,turn,0.64,0.26,0.74,162
+C,t18,2007,4,3,,,Morrison called it tough conditions.,0.47,1.04,138.8,144.4,2.76,-3.9,,turn,0.64,0.26,0.74,162
+C,t19,5007,6,5,,,Cold. Wind.,1.79,1.0,105.5,105.5,3.06,1.2,,turn,0.64,0.26,0.74,162
+C,t20,7,3,2,,,"One experienced guide described this top as a knife-edge corniced ridge with 8,000 feet of air below.",0.62,0.905,179.1,162.0,1.74,-0.9,,turn,0.64,0.26,0.74,162
+C,t21,2007,4,4,,,She has the prize of the season under her boots.,0.43,0.8,223.2,178.6,2.66,-3.3,,turn,0.64,0.26,0.74,162
+C,t22,1007,4,3,,,Now she has to get down.,0.39,0.8,220.0,176.0,3.0,-1.5,,turn,0.64,0.26,0.74,162
+C,t23,1007,5,3,,,But how?,1.07,0.85,201.8,171.5,,,,turn,0.64,0.26,0.74,162
+C,k01,2007,4,3,,,There are only two ways off this peak.,0.87,0.8,242.1,193.7,2.46,-2.15,noise after words 0.35 s,dp2,0.66,0.26,0.74,166
+C,k02,3007,4,3,,,"They can clip into the brand new ropes with their Sherpa team, walk down the ridge and put their skis on lower down.",0.14,0.8,212.7,170.2,2.65,0.5,,dp2,0.66,0.26,0.74,166
+C,k03,1007,4,4,,,Or they can click into their skis right here on the true summit.,0.16,0.8,210.4,168.3,3.15,1.2,,dp2,0.66,0.26,0.74,166
+C,k04,3007,4,2,,,Skiing from the very top is the whole point of this expedition.,0.16,0.866,191.7,166.0,3.33,-9.9,,dp2,0.66,0.26,0.74,166
+C,k05,1007,4,3,,,And they have done it before.,1.18,0.8,226.8,181.4,2.23,2.2,end rises +2.2 st,dp2,0.66,0.26,0.74,166
+C,k06,2007,6,5,,,"Four years earlier, after skiing Lhotse, she said, we put our skis on right on the summit. I was really nervous.",0.41,0.821,194.9,160.0,3.17,0.65,,dp2+QUOTE,0.61,0.26,0.74,160
+C,k07,7,4,3,,,"That same year, she spoke about what the fixed ropes on Everest take away from a climber.",0.1,0.8,210.3,168.2,2.64,-4.3,,dp2,0.66,0.26,0.74,166
+C,k09,2007,4,3,,,Today those ropes are right at her boots.,0.1,0.8,209.9,167.9,2.63,-2.25,,dp2,0.66,0.26,0.74,166
+C,k10,2007,6,3,,,Freshly laid.,0.21,0.999,166.1,166.0,2.1,-2.0,,dp2,0.66,0.26,0.74,166
+C,k11,7,6,1,,,Anchored in the snow.,1.02,0.8,264.1,211.3,2.63,-1.2,,dp2,0.66,0.26,0.74,166
+C,k12,7,4,3,,,Unclipping from them means trading a lifeline for two metal edges on that same knife-edge ridge.,0.01,0.981,169.3,166.0,2.82,0.4,,dp2,0.66,0.26,0.74,166
+C,k13,1007,4,2,,,Morrison later wrote down what happened next.,0.39,0.91,182.4,166.0,1.49,-1.0,,dp2,0.66,0.26,0.74,166
+C,k14,3007,5,1,,,We quickly transitioned from climbing to skiing in cold and wind with a plan to ski around the corner and regroup with our Sherpa team.,0.57,0.8,210.9,168.7,2.6,-4.7,,dp2+QUOTE,0.61,0.26,0.74,160
+C,k15,4007,3,1,,,"He wrote, I skied first and after a few turns Hilaree followed,",1.95,0.8,215.5,172.4,3.0,-4.6,,dp2+SLOW,0.66,0.2,0.74,125
+C,f01,3007,6,6,,,Morrison said she triggered a small avalanche as she followed him down.,0.71,0.8,184.9,147.9,2.68,-2.2,,fall+SLOW,0.42,0.2,0.62,125
+C,f02,3007,6,6,,,"In his words, she was swept off her feet and carried down a narrow snow slope down the south side of the mountain.",0.96,0.8,194.7,155.8,3.06,-5.6,,fall+SLOW,0.42,0.2,0.62,125
+C,f03,3007,4,4,,,"He wrote that she fell over 5,000 feet.",1.17,0.8,192.8,154.2,2.04,-2.15,,fall,0.42,0.2,0.62,122
+C,f04,1007,6,6,,,Hilaree Nelson does not survive the fall.,0.63,0.76,180.2,137.0,2.69,-0.45,,fall+LOW,0.38,0.2,0.62,118
+C,f05,3007,4,2,,,Only Morrison has given a full first-hand account.,0.44,0.8,163.5,130.8,2.27,-1.8,,fall,0.42,0.2,0.62,122
+C,a01,3007,4,4,,,One of the people under the snow is Anup Rai.,0.93,0.8,208.3,166.6,2.09,0.15,,anup,0.48,0.3,0.68,150
+C,a02,2007,4,4,,,He is 34 from Sankhuwasabha in eastern Nepal.,0.12,1.04,144.1,149.9,2.4,-3.35,,anup,0.48,0.3,0.68,150
+C,a03,7,4,4,,,"That May, he stood on top of Everest for the fourth time.",0.44,0.8,200.4,160.3,2.62,-2.7,noise before words 0.31 s,anup,0.48,0.3,0.68,150
+C,a04,3007,6,6,,,"A climber who knew him, Jost Kobusch said, we called him the Smiling Buddha because nothing could make him sad.",0.46,0.8,190.8,152.6,3.57,-2.4,,anup+QUOTE,0.43,0.3,0.68,144
+C,a05,5007,6,5,,,Helicopters are close.,0.42,1.0,144.6,144.6,2.08,-1.75,noise after words 0.32 s,anup,0.48,0.3,0.68,150
+C,a06,2007,4,4,,,"Three of them, around base camp.",0.43,0.8,200.4,160.3,2.25,0.95,,anup,0.48,0.3,0.68,150
+C,a07,3007,4,4,,,But the weather will not clear.,0.7,0.8,211.3,169.0,2.05,-0.2,,anup,0.48,0.3,0.68,150
+C,a08,2007,4,3,,,One helicopter tries to land at base camp.,0.22,0.8,191.7,153.4,2.35,-3.5,,anup,0.48,0.3,0.68,150
+C,a09,3007,6,5,,,It cannot.,0.08,0.85,177.7,151.0,2.61,-1.05,,anup,0.48,0.3,0.68,150
+C,a10,7,4,4,,,"At 4.32 that afternoon, the newspaper Kantipur publishes the words of the man who runs his company.",0.11,0.817,183.5,150.0,2.43,-2.5,,anup,0.48,0.3,0.68,150
+C,a11,1007,6,6,,,Anup is unconscious.,0.46,1.0,125.9,125.9,3.41,-3.3,,anup+FLAT,0.32,0.3,0.6,135
+C,a12,5007,6,6,,,We are preparing to rescue the injured as soon as the weather clears.,0.91,0.8,217.6,174.1,2.29,-4.7,,anup+QUOTE,0.43,0.3,0.68,144
+C,a13,2007,4,3,,,Anup Rai dies on the mountain.,0.64,0.836,179.5,150.0,1.66,-2.3,,anup,0.48,0.3,0.68,150
+C,a14,3007,4,4,,,The Everest Chronicle later reported that a flight permit had delayed the helicopters and that he died due to lack of timely rescue.,0.23,0.85,176.4,150.0,2.04,-2.8,,anup,0.48,0.3,0.68,150
+C,a15,1007,4,4,,,"That is a newspaper's report, not an official finding.",0.02,0.802,187.0,150.0,2.86,-1.15,,anup,0.48,0.3,0.68,150
+C,a16,1007,4,4,,,"For this work, he earned about $345 a month.",0.54,0.8,210.7,168.6,3.03,-3.85,,anup,0.48,0.3,0.68,150
+C,a17,3007,4,4,,,"So, two people died on Manaslu that day, in two separate accidents, probably within about an hour.",0.12,0.821,182.7,150.0,3.2,-3.6,,anup,0.48,0.3,0.68,150
+C,a18,3007,4,4,,,And one of them was nearly forgotten.,0.84,0.8,210.7,168.6,3.05,-4.85,,anup,0.48,0.3,0.68,150
+C,a19,2007,4,3,,writer -> rider,"The mountaineering rider Alan Arnette wrote, Lost in the press is the death of 34-year-old Anup Rai.",1.29,0.836,172.2,144.0,2.17,-1.9,,anup+QUOTE,0.43,0.3,0.68,144

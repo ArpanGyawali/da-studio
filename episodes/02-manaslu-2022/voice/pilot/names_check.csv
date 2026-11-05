@@ -1,0 +1,25 @@
+name,tts_input,seed,whisper_heard,letters_match,flags
+Manaslu.,Manaslu.,3007,Manaslu.,1.0,
+"Laprak, in Gorkha.","Laprak, in Gorkha.",1007,Laprak in Gorka.,0.94,
+Sankhuwasabha.,Sankhuwa-sabha.,2007,Sankhuwasabha.,1.0,noise after words 0.33 s
+Yukta.,Yookta.,3007,Jukta.,0.83,
+Pur Bahadur Gurung.,Poor Bahadur Gurung.,3007,Pull Bahadur Gurung.,0.92,
+Palden Namgye.,Palden Namgyay.,3007,Paldun Namgyeh.,0.9,
+Yulha Nurbu.,Yoolha Noorboo.,1007,Yolha Norbu.,0.83,
+Pemba Sharwa.,Pemba Sharwa.,3007,PEMBA SHAWA,0.92,
+Dawa Chhiring Sherpa.,Dahwa Chiring Sherpa.,2007,Dawa Chiring Sherpa.,0.98,
+Kantipur.,Kantipoor.,3007,Kantipur.,1.0,
+Swayambhunath.,Swayambhoo-nath.,2007,Swayambunath.,0.96,
+Pam Dorjee.,Pahm Dorjee.,3007,Pam Dorjee.,1.0,
+Karma Gelje.,Karma Geljay.,3007,Karma Gelje.,1.0,
+Pasang Nima.,Pasang Neema.,2007,Pasang Nima.,1.0,
+Dawa Chettar.,Dahwa Chettar.,2007,Dawa Chettar.,1.0,
+Elite Exped.,Elite Ex-ped.,7,Elite Exped.,1.0,end rises +2.0 st
+Hkakabo Razi.,Kakahbo Rahzee.,7,Kakabo Razi.,0.96,
+Papsura.,Pahpsoora.,2007,PopSora.,0.75,noise before words 0.39 s
+Lhotse.,Lohtsay.,2007,Lhotse.,1.0,noise after words 0.36 s
+Hilaree Nelson.,Hillary Nelson.,2007,Hilaree Nelson.,1.0,
+Anup Rai.,Anoop Rye.,1007,Anup Rai.,1.0,
+Lalita Rai.,Lalita Rye.,2007,Lolita Rai.,0.91,
+Jost Kobusch.,Yost Kobush.,3007,Jost Kobusch.,1.0,
+Chamonix.,Shamonee.,1007,Sloane.,0.38,
