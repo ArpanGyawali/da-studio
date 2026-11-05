@@ -271,7 +271,7 @@ No faces of real people (no WEF frame of Nelson: it reads as using her face to s
 > For this work, he earned about three hundred and forty-five dollars a month. (S38)
 
 > So two people died on Manaslu that day, in two separate accidents, probably within about an hour. (S1, S2, S23)
-> And one of them was nearly forgotten. The climbing writer Alan Arnette wrote: "Lost in the press is the death of 34-year-old Anup Rai." (S12)
+> And one of them was nearly forgotten. The climbing journalist Alan Arnette wrote: "Lost in the press is the death of 34-year-old Anup Rai." (S12)
 [On-screen punchline: "Lost in the press"]
 
 <!-- HOOK before mid-roll 3: the question viewers will have -->
