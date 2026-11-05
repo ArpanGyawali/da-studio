@@ -1,0 +1,25 @@
+file,family,seconds,lufs_i,peak_dbfs,loop,seed,description
+gen/avalanche_rumble_distant_01.flac,rumble,14.00,-16.9,-1.0,no,2700,"distant avalanche rumble, rises over 2.5 s, no crack (far away), 14 s [sync=0.0]"
+gen/carabiner_click_01.flac,foley,0.30,nan,-1.0,no,2421,carabiner gate snap + close [sync=0.0]
+gen/carabiner_click_02.flac,foley,0.30,nan,-1.0,no,2422,carabiner gate snap + close [sync=0.0]
+gen/carabiner_click_03.flac,foley,0.30,nan,-1.0,no,2423,carabiner gate snap + close [sync=0.0]
+gen/crampons_walk_group_01.flac,foley,40.00,-32.6,-1.0,yes,2401,"synthesised crampons, four climbers staggered and panned (rope team), 40 s loop"
+gen/crampons_walk_slow_01.flac,foley,40.00,-27.0,-1.0,yes,2400,"synthesised crampons on hard snow/ice, one climber at altitude pace (~40 steps/min), 40 s loop"
+gen/pulse_build_01.flac,pulse,117.00,-16.4,-1.0,no,2500,heartbeat-like low pulse building 50 -> 66 bpm and -14 -> 0 dB over 115 s (summit morning)
+gen/radio_crackle_hard_01.flac,radio,0.85,-19.6,-1.0,no,2310,"hard radio crackle burst, sharp attack, abrupt squelch close [sync=0.0]"
+gen/radio_signal_drop_01.flac,radio,1.70,-12.0,-1.0,no,2301,"signal drop: static burst with stutter and decimation, HARD CUT at 0.42 s to digital zero until 0.95 s, faint re-acquire after [sync=0.0 cut=0.42 back=0.95]"
+gen/radio_signal_drop_02.flac,radio,1.70,-10.6,-1.0,no,2302,"signal drop: static burst with stutter and decimation, HARD CUT at 0.46 s to digital zero until 0.95 s, faint re-acquire after [sync=0.0 cut=0.46 back=0.95]"
+gen/radio_transmission_distant_01.flac,radio,45.00,-23.0,-10.2,yes,2320,"distant keyed transmissions across camp: static + unintelligible synthetic formant babble (no words), reverb, 45 s loop; keys at [1.7, 10.5, 17.8, 26.6, 34.9]"
+gen/rope_carabiner_01.flac,foley,1.50,-15.0,-1.0,no,2411,"rope running through a carabiner, 0.9 s pull, clink at start and settle [sync=0.0]"
+gen/rope_carabiner_02.flac,foley,1.90,-14.1,-1.0,no,2412,"rope running through a carabiner, 1.3 s pull, clink at start and settle [sync=0.0]"
+gen/rope_carabiner_03.flac,foley,2.30,-17.3,-1.0,no,2413,"rope running through a carabiner, 1.7 s pull, clink at start and settle [sync=0.0]"
+gen/shovel_snow_01.flac,foley,7.00,-20.0,-1.0,no,2440,"avalanche shovel digging snow, ~4 scoops, 7 s"
+gen/ski_binding_01.flac,foley,0.90,-17.2,-1.0,no,2431,"ski boot clicks into a touring binding: toe pins, heel latch snap at 0.23 s [sync=0.23]"
+gen/ski_binding_02.flac,foley,0.90,-17.5,-1.0,no,2432,"ski boot clicks into a touring binding: toe pins, heel latch snap at 0.23 s [sync=0.23]"
+gen/sting_split_01.flac,sting,6.00,-20.6,-1.0,no,2610,"split-map sting: two slab cracks L then R (+0.14 s), sub hit, low D tail [sync=0.6]"
+gen/sting_title_01.flac,sting,6.50,-18.3,-1.0,no,2600,"title sting: reverse bowed-metal swell, sub hit on D, cold D/A harmonics ring 4 s [sync=1.2]"
+gen/wind_bc_01.flac,wind,75.00,-23.0,-4.0,yes,2201,"ep02 altitude wind 'bc', seamless 75 s loop"
+gen/wind_close_01.flac,wind,75.00,-23.0,-4.4,yes,2205,"ep02 altitude wind 'close', seamless 75 s loop"
+gen/wind_high_01.flac,wind,75.00,-23.0,-6.0,yes,2203,"ep02 altitude wind 'high', seamless 75 s loop"
+gen/wind_slope_01.flac,wind,75.00,-23.0,-3.1,yes,2202,"ep02 altitude wind 'slope', seamless 75 s loop"
+gen/wind_summit_01.flac,wind,75.00,-23.0,-7.4,yes,2204,"ep02 altitude wind 'summit', seamless 75 s loop"

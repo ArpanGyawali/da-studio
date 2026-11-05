@@ -1,0 +1,86 @@
+master 1062.63 s, mix 1083.63 s, speech 81 %
+foley guard -13.5 dB, music guard -12.0 dB
+pre-master -16.28 LUFS, gain +3.28 dB, ceiling -3.21, GR -4.4 dB -> -14.04 LUFS, -1.10 dBTP
+{
+ "mix": {
+  "lufs_i": -14.04,
+  "true_peak_dbtp": -1.1,
+  "limiter_ceiling_dbfs": -3.21,
+  "limiter_max_gr_db": -4.42,
+  "master_gain_db": 3.28,
+  "clipped_samples": 0
+ },
+ "stems": {
+  "narration": {
+   "lufs_i": -12.87,
+   "true_peak_dbtp": -0.17,
+   "max_short_term": -10.78
+  },
+  "wef": {
+   "lufs_i": -14.33,
+   "true_peak_dbtp": 0.95,
+   "max_short_term": -12.27
+  },
+  "music": {
+   "lufs_i": -34.04,
+   "true_peak_dbtp": -15.28,
+   "max_short_term": -29.26
+  },
+  "sfx": {
+   "lufs_i": -26.23,
+   "true_peak_dbtp": 1.4,
+   "max_short_term": -16.28
+  },
+  "ambience": {
+   "lufs_i": -31.07,
+   "true_peak_dbtp": -5.74,
+   "max_short_term": -18.39
+  },
+  "ME": {
+   "lufs_i": -28.75,
+   "true_peak_dbtp": 1.43,
+   "max_short_term": -16.26
+  }
+ },
+ "windows": {
+  "THE FALL: speck -> end of HOLD (G02)": {
+   "start_s": 579.779,
+   "end_s": 582.771,
+   "mix_peak": "digital silence",
+   "mix_momentary_max_lufs": -200.7
+  },
+  "signal-drop dropout (G01)": {
+   "start_s": 5.044,
+   "end_s": 5.566,
+   "mix_peak": "digital silence",
+   "mix_momentary_max_lufs": -200.7
+  },
+  "room tone under Morrison's words (f01-f06)": {
+   "start_s": 583.275,
+   "end_s": 620.935,
+   "mix_peak": -3.2,
+   "mix_momentary_max_lufs": -9.3
+  },
+  "BEAT after 'Anup is unconscious.'": {
+   "start_s": 721.087,
+   "end_s": 722.837,
+   "mix_peak": -34.9,
+   "mix_momentary_max_lufs": -44.7
+  },
+  "her last WEF line (no music)": {
+   "start_s": 1054.294,
+   "end_s": 1061.127,
+   "mix_peak": -3.2,
+   "mix_momentary_max_lufs": -10.2,
+   "music_stem_peak": "digital silence"
+  }
+ },
+ "speech_to_music_while_a_word_sounds_db": {
+  "median": 19.3,
+  "p5": 14.3,
+  "min": 9.6,
+  "windows": 5131,
+  "definition": "400 ms windows fully inside speech with the voice within 6 dB of its median (-16.2 LUFS-M)"
+ },
+ "beds_under_speech_max_short_term_lufs": -17.65
+}

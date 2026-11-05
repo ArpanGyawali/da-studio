@@ -1,0 +1,7 @@
+[wind]
+  wind_bc_01.flac                            75.0s  -23.0 LUFS peak  -4.0
+  wind_slope_01.flac                         75.0s  -23.0 LUFS peak  -3.1
+  wind_high_01.flac                          75.0s  -23.0 LUFS peak  -6.0
+  wind_summit_01.flac                        75.0s  -23.0 LUFS peak  -7.4
+  wind_close_01.flac                         75.0s  -23.0 LUFS peak  -4.4
+library: 24 files, 52.3 MB

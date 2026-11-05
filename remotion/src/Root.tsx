@@ -82,6 +82,7 @@ import { durationInSeconds, HEIGHT, WIDTH } from "./TurnaroundTimeline/layout";
 import { TurnaroundTimeline } from "./TurnaroundTimeline/TurnaroundTimeline";
 import { ShortsCompositions } from "./Shorts";
 import { Ep02Compositions } from "./Ep02/compositions";
+import { Episode02, episode02Metadata, episode02Schema } from "./Ep02Edit/Episode02";
 import {
   turnaroundTimelineSchema,
   type TurnaroundTimelineProps,
@@ -163,6 +164,21 @@ export const RemotionRoot: React.FC = () => {
           height={1080}
           defaultProps={{
             audioSrc: "episodes/01/audio/ep01_mix_v10.wav",
+          }}
+        />
+        {/* Episode 02 (Manaslu 2022): episodes/02-manaslu-2022/edit/edl.json (build_edl.py).
+            audioSrc = the narration until the sound team's mix exists. */}
+        <Composition
+          id="Ep02-Episode"
+          component={Episode02}
+          schema={episode02Schema}
+          calculateMetadata={episode02Metadata}
+          durationInFrames={32000}
+          fps={30}
+          width={1920}
+          height={1080}
+          defaultProps={{
+            audioSrc: "episodes/02/voice/ep02_narration_AP.mp3",
           }}
         />
       </Folder>

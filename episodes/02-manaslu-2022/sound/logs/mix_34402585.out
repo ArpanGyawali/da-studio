@@ -1,0 +1,94 @@
+master 1062.63 s, mix 1085.63 s, speech 81 %
+foley guard -13.5 dB, music guard -10.0 dB
+pre-master -16.24 LUFS, gain +2.30 dB, ceiling -1.50, GR -3.5 dB -> -14.01 LUFS, -1.44 dBTP
+{
+ "mix": {
+  "lufs_i": -14.01,
+  "true_peak_dbtp": -1.44,
+  "limiter_ceiling_dbfs": -1.5,
+  "limiter_max_gr_db": -3.52,
+  "master_gain_db": 2.3,
+  "clipped_samples": 0
+ },
+ "stems": {
+  "narration": {
+   "lufs_i": -13.85,
+   "true_peak_dbtp": -1.15,
+   "max_short_term": -11.77
+  },
+  "wef": {
+   "lufs_i": -15.47,
+   "true_peak_dbtp": -1.68,
+   "max_short_term": -13.4
+  },
+  "music": {
+   "lufs_i": -36.44,
+   "true_peak_dbtp": -16.74,
+   "max_short_term": -31.39
+  },
+  "sfx": {
+   "lufs_i": -31.97,
+   "true_peak_dbtp": -2.58,
+   "max_short_term": -20.26
+  },
+  "ambience": {
+   "lufs_i": -34.65,
+   "true_peak_dbtp": -9.67,
+   "max_short_term": -22.37
+  },
+  "ME": {
+   "lufs_i": -32.35,
+   "true_peak_dbtp": -2.54,
+   "max_short_term": -20.22
+  }
+ },
+ "windows": {
+  "THE FALL: speck -> end of HOLD (G02)": {
+   "start_s": 579.779,
+   "end_s": 582.771,
+   "mix_peak": "digital silence",
+   "mix_momentary_max_lufs": -200.7
+  },
+  "signal-drop dropout (G01)": {
+   "start_s": 5.044,
+   "end_s": 5.566,
+   "mix_peak": "digital silence",
+   "mix_momentary_max_lufs": -200.7
+  },
+  "room tone under Morrison's words (f01-f06)": {
+   "start_s": 583.275,
+   "end_s": 620.935,
+   "mix_peak": -1.5,
+   "mix_momentary_max_lufs": -9.5
+  },
+  "BEAT after 'Anup is unconscious.'": {
+   "start_s": 721.087,
+   "end_s": 722.837,
+   "mix_peak": -35.9,
+   "mix_momentary_max_lufs": -45.7
+  },
+  "her last WEF line (no music)": {
+   "start_s": 1054.294,
+   "end_s": 1061.127,
+   "mix_peak": -1.7,
+   "mix_momentary_max_lufs": -10.1,
+   "music_stem_peak": "digital silence"
+  }
+ },
+ "speech_to_music_while_a_word_sounds_db": {
+  "median": 21.9,
+  "p5": 16.8,
+  "min": 11.3,
+  "windows": 5128,
+  "definition": "400 ms windows fully inside speech with the voice within 6 dB of its median (-16.2 LUFS-M)"
+ },
+ "beds_under_speech_max_short_term_lufs": {
+  "max": -21.62,
+  "window_s": [
+   58.2,
+   61.2
+  ],
+  "p95": -31.09,
+  "rule": "<= -20 LUFS-S (episode 01)"
+ }
+}
