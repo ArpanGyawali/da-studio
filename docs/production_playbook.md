@@ -84,6 +84,7 @@ Four Shorts per episode, one decision each, each a different emotion; the long v
 (strongest two on days 2–3). 32–40 s, Shorts rhythm, hook in 2 s, loop ending, question ending, no spoken subscribe.
 
 ## 7. Publishing
+- **Category: Entertainment** (creator, 5 Nov 2026; episode 01 went out as Education and can be switched in Studio at any time). Language English; altered content: Yes.
 
 - Photo credits live in the **pinned comment** (post and pin immediately after publishing; re-post if it disappears);
   the description points to it. Description < 5,000 characters.

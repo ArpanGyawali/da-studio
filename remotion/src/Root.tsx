@@ -81,6 +81,7 @@ import { TwoAccounts, twoAccountsSchema } from "./TwoAccounts/TwoAccounts";
 import { durationInSeconds, HEIGHT, WIDTH } from "./TurnaroundTimeline/layout";
 import { TurnaroundTimeline } from "./TurnaroundTimeline/TurnaroundTimeline";
 import { ShortsCompositions } from "./Shorts";
+import { Ep02Compositions } from "./Ep02/compositions";
 import {
   turnaroundTimelineSchema,
   type TurnaroundTimelineProps,
@@ -2394,6 +2395,7 @@ export const RemotionRoot: React.FC = () => {
         ))}
       </Folder>
       <ShortsCompositions />
+      <Ep02Compositions />
     </>
   );
 };
