@@ -7,9 +7,9 @@ import { END_SLOTS } from "../Extras/Extras";
 import { ClipVideo, TimeRemap } from "../Episode/shots";
 import { DISPLAY_FONT } from "../brand/theme";
 import { E2, ramp, TYPE } from "../Ep02/style";
-import { AiLook, ArchiveLook, MonoDrift, Placeholder, RopeLine } from "./fx";
+import { AiLook, ArchiveLook, MonoDrift, Placeholder, PlaceholderTag, RopeLine } from "./fx";
 import { COMPONENTS02 } from "./registry";
-import type { CompShot, EndScreenShot, FlowShot, KenBurns, MediaShot, PhotoShot, WefShot } from "./types";
+import type { CompShot, EndScreenShot, FlowShot, KenBurns, MediaShot, PhotoShot, Underlay, WefShot } from "./types";
 
 // ---------------------------------------------------------------------------
 // Compositions (Ep02 cards, maps, diagrams), time-remapped like episode 01.
@@ -22,7 +22,37 @@ export const CompShotView02: React.FC<{ shot: CompShot }> = ({ shot }) => {
       <C {...shot.props} />
     </TimeRemap>
   );
-  return shot.push ? <Push to={shot.push}>{inner}</Push> : inner;
+  const card = shot.push ? <Push to={shot.push}>{inner}</Push> : inner;
+  if (!shot.under) return card;
+  return (
+    <AbsoluteFill>
+      <UnderlayView u={shot.under} grade={shot.under.grade ?? "night"} />
+      {card}
+    </AbsoluteFill>
+  );
+};
+
+// A real still or clip under a card / placeholder: same grades and slow moves as the photos.
+export const UnderlayView: React.FC<{ u: Underlay; grade: PhotoShot["grade"] }> = ({ u, grade }) => {
+  if (!u.isVideo) {
+    if (u.portrait) return <PortraitView src={u.file} kb={u.kb ?? { from: [1, 0, 0], to: [1.04, 0, 0] }} grade={grade} side={u.portrait} />;
+    return <StillView src={u.file} kb={u.kb ?? { from: [1.04, 0, 0], to: [1.1, 0, -1] }} grade={grade} haze={u.haze} />;
+  }
+  return <GradedVideo src={u.file} rate={u.rate ?? 1} trim={0} grade={grade} />;
+};
+
+const GradedVideo: React.FC<{ src: string; rate: number; trim: number; grade?: PhotoShot["grade"] }> = ({ src, rate, trim, grade }) => {
+  const { fps } = useVideoConfig();
+  const g = grade ? GRADES[grade] : null;
+  return (
+    <AbsoluteFill style={{ backgroundColor: "#060A12", overflow: "hidden" }}>
+      <AbsoluteFill style={{ filter: g ? g.filter : undefined }}>
+        <ClipVideo src={staticFile(src)} muted trimBefore={Math.round(trim * fps)} playbackRate={rate} />
+      </AbsoluteFill>
+      {g ? <AbsoluteFill style={{ background: g.wash }} /> : null}
+      {g && g.tintO ? <AbsoluteFill style={{ backgroundColor: g.tint, mixBlendMode: "color", opacity: g.tintO }} /> : null}
+    </AbsoluteFill>
+  );
 };
 
 const Push: React.FC<{ to: number; children: React.ReactNode }> = ({ to, children }) => {
@@ -73,6 +103,20 @@ const GRADES: Record<PhotoShot["grade"], { filter: string; wash: string; tint: s
   mono: {
     filter: "grayscale(0.85) contrast(1.15) brightness(0.62)",
     wash: "linear-gradient(180deg, rgba(6,8,11,0.45) 0%, rgba(6,8,11,0.2) 50%, rgba(6,8,11,0.7) 100%)",
+    tint: "#06080B",
+    tintO: 0,
+  },
+  // The fall (7 Nov): real photographs drained to near-monochrome and dark, a little cold.
+  fall: {
+    filter: "grayscale(0.7) saturate(0.7) contrast(1.12) brightness(0.6)",
+    wash: "linear-gradient(180deg, rgba(6,8,11,0.4) 0%, rgba(6,8,11,0.12) 45%, rgba(6,8,11,0.68) 100%)",
+    tint: "#3E6A8E",
+    tintO: 0.1,
+  },
+  // People photos (7 Nov): black and white, gentle.
+  bw: {
+    filter: "grayscale(1) contrast(1.08) brightness(0.92)",
+    wash: "linear-gradient(180deg, rgba(6,8,11,0.18) 0%, rgba(6,8,11,0) 45%, rgba(6,8,11,0.45) 100%)",
     tint: "#06080B",
     tintO: 0,
   },
@@ -138,6 +182,29 @@ export const StillView: React.FC<{
   );
 };
 
+// A people photo shown whole (low resolution or portrait-shaped): the sharp photo, contained, over its own
+// blurred and darkened copy. "right" leaves the left of the frame for a fact card's text.
+export const PortraitView: React.FC<{ src: string; kb: KenBurns; grade: PhotoShot["grade"]; side: "center" | "right" }> = ({ src, kb, grade, side }) => {
+  const { scale, x, y } = useKB(kb);
+  const g = GRADES[grade];
+  const box: React.CSSProperties =
+    side === "right"
+      ? { position: "absolute", right: 170, top: 120, width: 660, height: 840 }
+      : { position: "absolute", left: 360, right: 360, top: 90, bottom: 150 };
+  return (
+    <AbsoluteFill style={{ backgroundColor: "#05070A", overflow: "hidden" }}>
+      <Img src={staticFile(src)} style={{ position: "absolute", inset: -60, width: "calc(100% + 120px)", height: "calc(100% + 120px)", objectFit: "cover", filter: "grayscale(1) blur(30px) brightness(0.32)" }} />
+      <div style={{ ...box, display: "flex", alignItems: "center", justifyContent: "center" }}>
+        <Img
+          src={staticFile(src)}
+          style={{ maxWidth: "100%", maxHeight: "100%", objectFit: "contain", filter: g.filter, scale: String(scale), translate: `${x * 0.3}% ${y * 0.3}%`, boxShadow: "0 18px 60px rgba(0,0,0,0.7)" }}
+        />
+      </div>
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse 80% 75% at 50% 50%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.5) 100%)" }} />
+    </AbsoluteFill>
+  );
+};
+
 export const PhotoShotView02: React.FC<{ shot: PhotoShot }> = ({ shot }) => (
   <AbsoluteFill>
     <StillView
@@ -159,6 +226,16 @@ export const FlowShotView02: React.FC<{ shot: FlowShot; file: string | null }> =
   const { fps, durationInFrames } = useVideoConfig();
   if (!file) {
     const ramp = shot.ramp ? ` · speed ramp ${shot.ramp.map((r) => `${r.rate}×`).join(" → ")}` : "";
+    if (shot.bg) {
+      return (
+        <AbsoluteFill>
+          <AiLook float={shot.float ?? 0}>
+            <UnderlayView u={shot.bg} grade={shot.clip === "SPECK" ? "fall" : "ice"} />
+          </AiLook>
+          {shot.bgTag === false ? null : <PlaceholderTag kind="ai" tag={shot.clip} desc={`${shot.desc}${ramp}`} />}
+        </AbsoluteFill>
+      );
+    }
     return <Placeholder kind="ai" tag={shot.clip} desc={`${shot.desc}${ramp}`} />;
   }
   const segs = shot.ramp && shot.ramp.length ? shot.ramp : [{ at: 0, rate: shot.rate }];
@@ -230,10 +307,24 @@ export const WefShotView: React.FC<{ shot: WefShot }> = ({ shot }) => {
 // ---------------------------------------------------------------------------
 export const MediaShotView: React.FC<{ shot: MediaShot; file: string | null }> = ({ shot, file }) => {
   const { fps } = useVideoConfig();
-  if (!file) return <Placeholder kind={shot.source} tag={shot.key} desc={shot.desc} />;
-  if (!shot.isVideo) {
-    return <StillView src={file} kb={shot.kb ?? { from: [1.04, 0, 0], to: [1.1, 0, -1] }} grade={shot.grade ?? "ice"} />;
+  if (!file) {
+    if (shot.bg) {
+      return (
+        <AbsoluteFill>
+          <UnderlayView u={shot.bg} grade="ice" />
+          <PlaceholderTag kind={shot.source} tag={shot.key} desc={shot.desc} />
+        </AbsoluteFill>
+      );
+    }
+    return <Placeholder kind={shot.source} tag={shot.key} desc={shot.desc} />;
   }
+  if (!shot.isVideo) {
+    if (shot.portrait) return <PortraitView src={file} kb={shot.kb ?? { from: [1, 0, 0], to: [1.04, 0, 0] }} grade={shot.grade ?? "bw"} side={shot.portrait} />;
+    return (
+      <StillView src={file} kb={shot.kb ?? { from: [1.04, 0, 0], to: [1.1, 0, -1] }} grade={shot.grade ?? "ice"} parallax={shot.parallax} haze={shot.haze} />
+    );
+  }
+  if (shot.grade) return <GradedVideo src={file} rate={shot.rate ?? 1} trim={shot.trim ?? 0} grade={shot.grade} />;
   return (
     <AbsoluteFill style={{ backgroundColor: "#060A12", overflow: "hidden" }}>
       <ClipVideo src={staticFile(file)} muted trimBefore={Math.round((shot.trim ?? 0) * fps)} playbackRate={shot.rate ?? 1} />
@@ -259,6 +350,13 @@ export const EndScreenView02: React.FC<{ shot: EndScreenShot; teaser: string | n
         <div style={{ position: "absolute", left: r.x, top: r.y, width: r.w, height: r.h, borderRadius: 8, overflow: "hidden" }}>
           {teaser ? (
             <ClipVideo src={staticFile(teaser)} muted />
+          ) : shot.teaserBg ? (
+            <AbsoluteFill>
+              <ClipVideo src={staticFile(shot.teaserBg)} muted />
+              <div style={{ position: "absolute", right: 14, top: 12, fontFamily: "Inter, sans-serif", color: "#FFB27A", fontSize: 18, letterSpacing: 4, textTransform: "uppercase", background: "rgba(8,12,18,0.7)", padding: "5px 10px", borderRadius: 3 }}>
+                Creator footage to come · F9
+              </div>
+            </AbsoluteFill>
           ) : (
             <AbsoluteFill style={{ background: "#120E0A", border: "1px dashed #FFB27A66", alignItems: "center", justifyContent: "center", textAlign: "center", padding: 30 }}>
               <div style={{ fontFamily: "Inter, sans-serif", color: "#FFB27A", fontSize: 24, letterSpacing: 6, textTransform: "uppercase" }}>Creator footage · F9</div>

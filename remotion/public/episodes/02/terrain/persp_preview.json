@@ -1,0 +1,39 @@
+{
+ "view": "preview",
+ "camera": {
+  "az": 250.0,
+  "dist_km": 18.0,
+  "cam_alt": 6300.0,
+  "summit_y": 0.3,
+  "fov": 46.0
+ },
+ "size": [
+  2304,
+  1296
+ ],
+ "metres_per_dem_px": 10.0,
+ "sun": {
+  "az": 128,
+  "el": 46
+ },
+ "points": {
+  "summit": [
+   1152.0,
+   388.8
+  ],
+  "avalanche_7000": [
+   1256.4,
+   538.1
+  ],
+  "under_summit_7000": [
+   1152.0,
+   545.3
+  ],
+  "south_hint": [
+   985.8,
+   502.3
+  ]
+ },
+ "avalanche_visible": true,
+ "dem": "Copernicus DEM GLO-30 (ESA/Airbus, AWS open data), 40 km square around the summit"
+}

@@ -383,3 +383,169 @@ def relief(half_km: float = 7.5, up: int = 3) -> None:
 
 if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "relief":
     relief()
+
+
+# ---------------------------------------------------------------------------
+# Perspective "postcard" views of the massif from Copernicus GLO-30 (7 Nov 2026 revision,
+# after the creator's first review: the tilted relief was too dark and too oblique to read
+# as a mountain). A daylight view from the Samagaon side (east-north-east, the side of the
+# normal route and of the C3-C4 avalanche): high late-morning sun, bright snow, the summit
+# pyramid against a pale sky, distance haze. Each view is a different framing, so no
+# identical frame repeats in the cut.
+#   python scripts/terrain_manaslu.py persp [view ...]
+# -> remotion/public/episodes/02/terrain/persp_<view>.jpg (2304x1296, 1.2x the frame for a
+#    slow push) + persp_<view>.json (screen points in plate px: summit, the ~7,000 m point
+#    in the C3-C4 band, the point under the summit at 7,000 m, a south hint).
+# ---------------------------------------------------------------------------
+PVIEWS = {
+    # look azimuth (deg from north), camera distance from the summit (km), camera altitude (m),
+    # summit_y = where the summit sits (fraction of the height from the top), horizontal field of view (deg)
+    "preview": dict(az=250.0, dist_km=18.0, cam_alt=6300.0, summit_y=0.3, fov=46.0),
+    "hero": dict(az=228.0, dist_km=13.0, cam_alt=6200.0, summit_y=0.28, fov=40.0),
+    "built": dict(az=243.0, dist_km=11.0, cam_alt=5600.0, summit_y=0.22, fov=34.0),
+    "return": dict(az=221.0, dist_km=16.0, cam_alt=6800.0, summit_y=0.31, fov=44.0),
+}
+PW, PH = 2304, 1296
+
+
+def persp(view: str, ss: int = 2) -> None:
+    from scipy.ndimage import gaussian_filter
+
+    v = PVIEWS[view]
+    d, pm, scx, scy = cop_crop(20.0, pm=10.0)
+    rows, cols = d.shape
+    gy, gx = np.gradient(d, pm)
+    slope = np.hypot(gx, gy)
+    # Late-morning sun from the south-east, high (the faces toward the camera are lit).
+    sun_az, sun_el = math.radians(128), math.radians(46)
+    lx, ly, lz = math.sin(sun_az) * math.cos(sun_el), -math.cos(sun_az) * math.cos(sun_el), math.sin(sun_el)
+    # Surface texture for the light only (bump, not geometry): GLO-30 is smooth on snow and has
+    # an infilled strip on the south face; a faint multi-octave relief keeps it from reading as
+    # plastic. Stronger where the DEM is locally smooth. Heights and positions are untouched.
+    rng = np.random.default_rng(7)
+    bump = sum(gaussian_filter(rng.standard_normal(d.shape), s) * a for s, a in ((3, 1.0), (9, 2.0)))
+    smooth = np.clip(1 - np.abs(d - gaussian_filter(d, 4)) / 25, 0, 1)
+    bgy, bgx = np.gradient(bump * (2.5 + 7 * smooth) * np.clip((d - 4500) / 500, 0, 1), pm)
+    gx2, gy2 = gx + bgx, gy + bgy
+    nz = 1 / np.sqrt(gx2 ** 2 + gy2 ** 2 + 1)
+    lam = np.clip((-gx2 * lx - gy2 * ly + lz) * nz, 0, 1)
+    sky = np.clip(nz, 0, 1)  # sky light ~ how much the surface faces up
+    cav = np.clip((d - gaussian_filter(d, 6)) / 60, -1, 1)  # ridges +, gullies -
+    snow = np.clip((d - 4600) / 600, 0, 1) * np.clip((1.45 - slope) / 0.55, 0, 1) ** 0.8
+    rock = np.array([92, 88, 86], np.float32)
+    low = np.array([70, 78, 66], np.float32)  # valley floor (grass/forest, muted)
+    snowc = np.array([246, 249, 252], np.float32)
+    t_low = np.clip((d - 3200) / 900, 0, 1)[..., None]
+    base = low * (1 - t_low) + rock * t_low
+    base = base * (1 - snow[..., None]) + snowc * snow[..., None]
+    sun_col = np.array([1.0, 0.98, 0.94], np.float32)
+    sky_col = np.array([0.46, 0.6, 0.86], np.float32)
+    light = lam[..., None] ** 1.3 * 1.05 * sun_col + (0.2 + 0.12 * sky[..., None]) * sky_col
+    col = base * light * (1 + 0.18 * cav[..., None])
+    col = np.clip(col, 0, 255).astype(np.float32).reshape(-1, 3)
+
+    # Camera.
+    az = math.radians(v["az"])
+    dirx, diry = math.sin(az), -math.cos(az)  # east, south (+row)
+    right = (math.cos(az), math.sin(az))
+    dist = v["dist_km"] * 1000 / pm
+    cx, cy = scx - dirx * dist, scy - diry * dist
+    if not (0 <= cx < cols and 0 <= cy < rows):
+        raise SystemExit(f"camera outside the DEM window ({cx:.0f},{cy:.0f})")
+    near_ground = float(d[max(0, int(cy) - 30): int(cy) + 30, max(0, int(cx) - 30): int(cx) + 30].max())
+    if near_ground > v["cam_alt"] - 300:
+        raise SystemExit(f"{view}: camera ({v['cam_alt']} m) is not clear of the ground ({near_ground:.0f} m)")
+    ch = v["cam_alt"]
+    w, h = PW * ss, PH * ss
+    focal = (w / 2) / math.tan(math.radians(v["fov"]) / 2)
+    # Frame by where the summit should sit (fraction of the height from the top).
+    horizon = v["summit_y"] * h + (float(d[int(scy), int(scx)]) - ch) / (dist * pm) * focal
+    xs = (np.arange(w) - w / 2) / focal
+    rdx, rdy = dirx + xs * right[0], diry + xs * right[1]
+    nn = np.sqrt(rdx ** 2 + rdy ** 2)
+    rdx, rdy = rdx / nn, rdy / nn
+    zmax = float(np.hypot(cols, rows))
+    steps = np.concatenate([np.linspace(3, 120, 200), np.geomspace(120, zmax, 5200)])
+    ns = len(steps)
+    YS = np.full((ns, w), np.inf, np.float32)
+    PX = np.zeros((ns, w), np.float32)
+    PY = np.zeros((ns, w), np.float32)
+    for i, s in enumerate(steps):
+        px, py = cx + rdx * s, cy + rdy * s
+        ok = (px >= 0) & (px < cols - 1) & (py >= 0) & (py < rows - 1)
+        ix = np.clip(px.astype(int), 0, cols - 2)
+        iy = np.clip(py.astype(int), 0, rows - 2)
+        fx, fy = px - ix, py - iy
+        hh = (d[iy, ix] * (1 - fx) * (1 - fy) + d[iy, ix + 1] * fx * (1 - fy)
+              + d[iy + 1, ix] * (1 - fx) * fy + d[iy + 1, ix + 1] * fx * fy)
+        depth_m = s * pm / np.sqrt(1 + xs ** 2)  # forward depth of a unit ray step
+        ys = horizon - (hh - ch) / depth_m * focal
+        YS[i] = np.where(ok, ys, np.inf)
+        PX[i], PY[i] = px, py
+    # Sky: deep blue overhead to a pale hazy horizon (daylight, cold).
+    img = np.zeros((h, w, 3), np.float32)
+    tt = np.clip(np.arange(h) / max(horizon, 1), 0, 1)[:, None] ** 1.6
+    top, hor = np.array([62, 104, 160], np.float32), np.array([196, 212, 228], np.float32)
+    img[:] = (top * (1 - tt) + hor * tt)[:, None, :]
+    haze = np.array([200, 214, 230], np.float32)
+    rowsidx = np.arange(h, dtype=np.float32) + 0.5
+    dist_m = steps * pm
+    for x in range(w):
+        ym = np.minimum.accumulate(YS[:, x])
+        k = np.searchsorted(-ym, -rowsidx, side="left")
+        hit = k < ns
+        if not hit.any():
+            continue
+        kk = np.minimum(k, ns - 1)[hit]
+        px, py = PX[kk, x], PY[kk, x]
+        ix = np.clip(px.astype(int), 0, cols - 2)
+        iy = np.clip(py.astype(int), 0, rows - 2)
+        fx, fy = (px - ix)[:, None], (py - iy)[:, None]
+        c = (col[iy * cols + ix] * (1 - fx) * (1 - fy) + col[iy * cols + ix + 1] * fx * (1 - fy)
+             + col[(iy + 1) * cols + ix] * (1 - fx) * fy + col[(iy + 1) * cols + ix + 1] * fx * fy)
+        alt = (d[iy, ix])
+        a = np.clip((1 - np.exp(-dist_m[kk] / 30000.0)) * 0.8 + 0.3 * np.clip((5200 - alt) / 1800, 0, 1), 0, 0.9)[:, None]
+        img[hit, x] = c * (1 - a) + haze * a
+    out = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).resize((PW, PH), Image.LANCZOS)
+    out = out.filter(ImageFilter.UnsharpMask(radius=1.4, percent=55, threshold=2))
+    PLATES.mkdir(parents=True, exist_ok=True)
+    out.save(PLATES / f"persp_{view}.jpg", quality=90)
+
+    def proj(px, py, alt):
+        vx, vy = px - cx, py - cy
+        fwd = vx * dirx + vy * diry
+        side = vx * right[0] + vy * right[1]
+        return [round((w / 2 + side / fwd * focal) / ss, 1), round((horizon - (alt - ch) / (fwd * pm) * focal) / ss, 1)]
+
+    # The ~7,000 m point in the C3-C4 band on the normal-route (NE) side, as in relief().
+    yy, xx = np.mgrid[0:rows, 0:cols]
+    bearing = (np.degrees(np.arctan2(xx - scx, -(yy - scy))) + 360) % 360
+    rr = np.hypot(xx - scx, yy - scy) * pm
+    m7 = (np.abs(d - 7000) < 25) & (bearing > 15) & (bearing < 95) & (rr < 2600)
+    cand = np.argwhere(m7)
+    med = np.median(cand, axis=0)
+    j = int(np.argmin(((cand - med) ** 2).sum(1)))
+    ay, ax_ = cand[j]
+    summit = proj(scx, scy, float(d[int(scy), int(scx)]))
+    aval = proj(float(ax_), float(ay), 7000.0)
+    under = proj(scx, scy, 7000.0)
+    south = proj(scx, scy + 1200 / pm, float(d[int(scy + 1200 / pm), int(scx)]))
+    # Is the avalanche point visible (not hidden behind nearer terrain)?
+    col_x = int(round(aval[0] * ss))
+    vis = None
+    if 0 <= col_x < w:
+        fwd = (ax_ - cx) * dirx + (ay - cy) * diry
+        k = int(np.searchsorted(steps, fwd)) - 3
+        nearer = float(np.min(YS[: max(1, k), col_x]))
+        vis = bool(aval[1] * ss <= nearer + 2)
+    meta = dict(view=view, camera=v, size=[PW, PH], metres_per_dem_px=pm, sun={"az": 128, "el": 46},
+                points={"summit": summit, "avalanche_7000": aval, "under_summit_7000": under, "south_hint": south},
+                avalanche_visible=vis,
+                dem="Copernicus DEM GLO-30 (ESA/Airbus, AWS open data), 40 km square around the summit")
+    (PLATES / f"persp_{view}.json").write_text(json.dumps(meta, indent=1))
+    print(view, "summit", summit, "aval", aval, "visible", vis)
+
+
+if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "persp":
+    for vw in (sys.argv[2:] or list(PVIEWS)):
+        persp(vw)

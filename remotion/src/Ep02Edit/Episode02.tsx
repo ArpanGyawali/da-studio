@@ -142,7 +142,9 @@ export const Episode02: React.FC<Episode02Props> = ({ audioSrc }) => {
             const from = f(s.start);
             const dur = Math.min(f(s.end) - from, durationInFrames - from);
             if (dur <= 0) return null;
-            if (s.kind === "flow")
+            // Reconstruction on every AI clip; a placeholder with a real underlay carries its own "AI clip to come" tag
+            // instead (the underlay is not a reconstruction) unless bgTag is false (the temporary speck plate).
+            if (s.kind === "flow" && (s.file || !s.bg || s.bgTag === false))
               return (
                 <Sequence key={`l-${s.id}`} from={from} durationInFrames={dur} name={`label ${s.id}`}>
                   <ReconstructionTag />

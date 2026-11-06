@@ -214,6 +214,21 @@ export const Placeholder: React.FC<{ kind: "ai" | "real" | "creator"; tag: strin
   );
 };
 
+// Small tag over a real underlay (7 Nov 2026): the placeholder reads as an intentional shot, so
+// the creator can judge pacing; it still says what will replace it. Bottom-right: the caption, lower thirds and time tags sit left, the altimeter top-right.
+const TAG_LABEL: Record<string, string> = { ai: "AI clip to come", real: "Real media being sourced", creator: "Creator footage to come" };
+export const PlaceholderTag: React.FC<{ kind: "ai" | "real" | "creator"; tag: string; desc: string }> = ({ kind, tag, desc }) => {
+  const k = PH_KICK[kind];
+  return (
+    <div style={{ position: "absolute", right: SAFE.x + 20, bottom: SAFE.y - 10, maxWidth: 620, textAlign: "right", background: "rgba(6,10,18,0.66)", padding: "10px 16px 12px", borderRadius: 4, borderRight: `3px solid ${k.color}` }}>
+      <div style={{ fontFamily: DATA_FONT, fontWeight: 600, fontSize: 22, letterSpacing: 3, textTransform: "uppercase", color: k.color }}>
+        {TAG_LABEL[kind]} · {tag}
+      </div>
+      <div style={{ marginTop: 4, fontFamily: DISPLAY_ITALIC, fontStyle: "italic", fontSize: 22, lineHeight: 1.25, color: "rgba(214,224,234,0.85)" }}>{desc}</div>
+    </div>
+  );
+};
+
 // ---------------------------------------------------------------------------
 // Near-black "mono" ground with slow falling snow: the fall gets almost nothing on screen.
 // ---------------------------------------------------------------------------

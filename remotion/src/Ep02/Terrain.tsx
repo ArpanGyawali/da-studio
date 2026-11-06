@@ -8,6 +8,7 @@ import {
   useVideoConfig,
 } from "remotion";
 import { z } from "zod";
+import { Spindrift } from "../brand/Atmosphere";
 import { clamp, DATA_FONT, DISPLAY_FONT } from "../brand/theme";
 import { Ep02Shell } from "./Shell";
 import { E2, KICKER_STYLE, ramp, TEXT_SHADOW, TYPE } from "./style";
@@ -57,6 +58,22 @@ export const terrainSplitSchema = z.object({
     scale: z.tuple([z.number(), z.number()]),
   }),
   durationSeconds: z.number().min(2).max(40),
+  // Perspective plate (7 Nov 2026 revision): a daylight view of the massif rendered by
+  // scripts/terrain_manaslu.py persp. When set, it replaces the tilted relief. Points are in
+  // plate pixels; kb = slow push [scale, x %, y %] from -> to over the shot.
+  persp: z
+    .object({
+      src: z.string(),
+      size: z.tuple([z.number(), z.number()]),
+      summit: z.tuple([z.number(), z.number()]),
+      avalanche: z.tuple([z.number(), z.number()]),
+      under: z.tuple([z.number(), z.number()]),
+      south: z.tuple([z.number(), z.number()]),
+      kb: z.object({ from: z.tuple([z.number(), z.number(), z.number()]), to: z.tuple([z.number(), z.number(), z.number()]) }),
+      peakLabel: z.string().optional(),
+      peakLabelAt: z.number().optional(),
+    })
+    .optional(),
 });
 
 export type TerrainSplitProps = z.infer<typeof terrainSplitSchema>;
@@ -68,6 +85,11 @@ const DATUM = 6000;
 const K = 0.16; // px per metre above the datum, before perspective
 
 export const TerrainSplit: React.FC<TerrainSplitProps> = (p) => {
+  if (p.persp) return <TerrainPersp {...p} />;
+  return <TerrainRelief {...p} />;
+};
+
+const TerrainRelief: React.FC<TerrainSplitProps> = (p) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
   const t = frame / Math.max(1, durationInFrames - 1);
@@ -394,3 +416,121 @@ const SiteLabel: React.FC<{
     </div>
   </div>
 );
+
+// ---------------------------------------------------------------------------
+// Perspective mode: the massif as a mountain (summit pyramid against the sky), with the
+// two sites marked on it. Orange = her, near the summit; ice = the ~7,000 m point in the
+// C3-C4 band. The dotted level line runs from the avalanche point to the point under the
+// summit at 7,000 m; the white dotted line from there to the summit is the 1,100+ m gap.
+// ---------------------------------------------------------------------------
+const TerrainPersp: React.FC<TerrainSplitProps> = (p) => {
+  const frame = useCurrentFrame();
+  const { fps, durationInFrames } = useVideoConfig();
+  const q = p.persp!;
+  const t = interpolate(frame, [0, Math.max(1, durationInFrames - 1)], [0, 1], clamp);
+  const e = t * t * (3 - 2 * t) * 0.4 + t * 0.6;
+  const kb = q.kb;
+  const sc = kb.from[0] + (kb.to[0] - kb.from[0]) * e;
+  const tx = kb.from[1] + (kb.to[1] - kb.from[1]) * e;
+  const ty = kb.from[2] + (kb.to[2] - kb.from[2]) * e;
+  const base = Math.max(1920 / q.size[0], 1080 / q.size[1]);
+  const k = base * sc;
+  const ox = 960 - (q.size[0] * k) / 2 - (tx / 100) * 1920;
+  const oy = 540 - (q.size[1] * k) / 2 - (ty / 100) * 1080;
+  const P2 = (pt: [number, number]) => ({ x: ox + pt[0] * k, y: oy + pt[1] * k });
+  const instant = p.variant === "return";
+  const preview = p.variant === "preview";
+  const at = (x: number) => (instant ? 0 : x);
+  const up = ramp(frame, fps, at(p.upper.at), instant ? 0.5 : 0.9);
+  const lo = ramp(frame, fps, at(p.lower.at), instant ? 0.5 : 0.9);
+  const gap = ramp(frame, fps, at(p.gapAt), 1.0);
+  const tag = preview ? 0 : ramp(frame, fps, at(p.tagAt), 0.6);
+  const closing = p.closing ? ramp(frame, fps, p.closingAt, 0.8) : 0;
+  const labels = preview ? 0 : 1;
+  const dim = preview ? 0.75 : 1;
+  const plateIn = ramp(frame, fps, 0, 0.8);
+  const S = P2(q.summit);
+  const A = P2(q.avalanche);
+  const U = P2(q.under);
+  const So = P2(q.south);
+  const peak = q.peakLabel ? ramp(frame, fps, q.peakLabelAt ?? 0.4, 0.8) : 0;
+  const box: React.CSSProperties = { background: "rgba(8,17,28,0.62)", padding: "10px 18px 12px", borderRadius: 4 };
+  return (
+    <AbsoluteFill style={{ backgroundColor: E2.ink, overflow: "hidden" }}>
+      <AbsoluteFill style={{ opacity: plateIn }}>
+        <Img
+          src={staticFile(q.src)}
+          style={{ position: "absolute", left: ox, top: oy, width: q.size[0] * k, height: q.size[1] * k, filter: "saturate(0.9) contrast(1.06) brightness(0.92)" }}
+        />
+        {/* Cold grade + gentle haze drifting across the lower slopes; darker top edge for the kicker. */}
+        <AbsoluteFill style={{ backgroundColor: "rgba(20,44,74,0.10)", mixBlendMode: "multiply" }} />
+        <AbsoluteFill
+          style={{
+            background: `radial-gradient(ellipse 70% 22% at ${40 + 12 * Math.sin(frame / 140)}% 78%, rgba(225,235,245,0.32) 0%, rgba(0,0,0,0) 70%), radial-gradient(ellipse 55% 18% at ${70 - 10 * Math.sin(frame / 170)}% 64%, rgba(225,235,245,0.22) 0%, rgba(0,0,0,0) 70%)`,
+          }}
+        />
+        <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(8,17,28,0.55) 0%, rgba(8,17,28,0) 22%, rgba(8,17,28,0) 72%, rgba(8,17,28,0.5) 100%)" }} />
+        <Spindrift count={18} opacity={0.22} wind={0.6} />
+      </AbsoluteFill>
+
+      <svg width={1920} height={1080} style={{ position: "absolute", inset: 0 }}>
+        <defs>
+          <filter id="glowP" x="-50%" y="-50%" width="200%" height="200%">
+            <feGaussianBlur stdDeviation="6" />
+          </filter>
+        </defs>
+        {preview ? null : (
+          <g opacity={up * 0.9}>
+            <line x1={S.x} y1={S.y} x2={S.x + (So.x - S.x) * up} y2={S.y + (So.y - S.y) * up} stroke={E2.white} strokeWidth={2.5} strokeDasharray="2 9" strokeLinecap="round" />
+            <Arrowhead from={S} to={So} color={E2.white} o={up} />
+          </g>
+        )}
+        {/* The level line at ~7,000 m and the gap to the summit. */}
+        <g opacity={gap * dim}>
+          <line x1={A.x} y1={A.y} x2={A.x + (U.x - A.x) * gap} y2={A.y + (U.y - A.y) * gap} stroke={E2.ice} strokeWidth={3} strokeDasharray="3 10" strokeLinecap="round" />
+          <line x1={U.x} y1={U.y} x2={U.x} y2={U.y + (S.y - U.y) * gap} stroke={E2.white} strokeWidth={3.5} strokeDasharray="3 10" strokeLinecap="round" />
+        </g>
+        <Marker at={A} color={E2.ice} o={lo * dim} />
+        <Marker at={S} color={E2.orange} o={up * dim} />
+      </svg>
+
+      {q.peakLabel ? (
+        <div style={{ position: "absolute", left: S.x + 30, top: S.y - 92, opacity: peak, translate: `${interpolate(peak, [0, 1], [-8, 0])}px 0px`, whiteSpace: "nowrap", ...box }}>
+          <span style={{ fontFamily: DISPLAY_FONT, fontWeight: 700, fontSize: TYPE.label, color: E2.white }}>{q.peakLabel}</span>
+        </div>
+      ) : null}
+
+      <div style={{ position: "absolute", left: U.x - 34, top: (U.y + S.y) / 2 - 50, transform: "translateX(-100%)", fontFamily: DISPLAY_FONT, fontVariantNumeric: "lining-nums", fontWeight: 700, fontSize: TYPE.display, color: E2.white, opacity: gap * labels, textShadow: TEXT_SHADOW, whiteSpace: "nowrap", ...box, padding: "2px 20px 6px" }}>
+        {p.gapText}
+      </div>
+      <PLabel x={S.x + 34} y={S.y - 20} title={p.upper.label} sub={`${p.upper.sub} · ${p.upper.altText}`} color={E2.orange} o={up * labels} box={box} />
+      <PLabel x={A.x + 30} y={A.y + 26} title={p.lower.label} sub={p.lower.altText} color={E2.ice} o={lo * labels} box={box} />
+      {preview ? null : (
+        <div style={{ position: "absolute", left: So.x + 16, top: So.y - 4, fontFamily: DATA_FONT, fontSize: TYPE.small, color: E2.white, opacity: up * 0.95, textShadow: TEXT_SHADOW, whiteSpace: "nowrap" }}>{p.southText}</div>
+      )}
+      <div style={{ position: "absolute", left: 160, top: 110, fontFamily: DATA_FONT, ...KICKER_STYLE, color: E2.white, opacity: labels * ramp(frame, fps, 0.2, 0.8), textShadow: TEXT_SHADOW }}>{p.kicker}</div>
+      <div style={{ position: "absolute", left: 160, bottom: 120, fontFamily: DATA_FONT, fontSize: TYPE.small + 4, color: E2.white, opacity: tag, display: "flex", alignItems: "center", gap: 16, ...box }}>
+        <div style={{ width: 14, height: 14, borderRadius: 7, backgroundColor: E2.ice }} />
+        {p.tag}
+      </div>
+      {p.closing ? (
+        <div style={{ position: "absolute", right: 160, bottom: 120, fontFamily: DISPLAY_FONT, fontStyle: "italic", fontSize: TYPE.label + 8, color: E2.white, opacity: closing, ...box }}>{p.closing}</div>
+      ) : null}
+    </AbsoluteFill>
+  );
+};
+
+const Marker: React.FC<{ at: { x: number; y: number }; color: string; o: number }> = ({ at, color, o }) => (
+  <g opacity={o}>
+    <circle cx={at.x} cy={at.y} r={26 * (0.6 + 0.4 * o)} fill={color} opacity={0.4} filter="url(#glowP)" />
+    <circle cx={at.x} cy={at.y} r={11} fill={color} stroke="#08111C" strokeWidth={2.5} />
+  </g>
+);
+
+const PLabel: React.FC<{ x: number; y: number; title: string; sub: string; color: string; o: number; box: React.CSSProperties }> = ({ x, y, title, sub, color, o, box }) =>
+  title ? (
+    <div style={{ position: "absolute", left: x, top: y - 40, opacity: o, translate: `${interpolate(o, [0, 1], [-10, 0])}px 0px`, whiteSpace: "nowrap", ...box }}>
+      <div style={{ fontFamily: DISPLAY_FONT, fontWeight: 700, fontSize: TYPE.label + 2, color: E2.white, lineHeight: 1.05 }}>{title}</div>
+      <div style={{ marginTop: 6, fontFamily: DATA_FONT, fontSize: TYPE.small + 2, color, fontWeight: 600, letterSpacing: 0.5 }}>{sub}</div>
+    </div>
+  ) : null;

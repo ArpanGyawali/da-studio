@@ -204,9 +204,17 @@ def _shot(kind: str, start: float, row: str, note: str, **kw) -> dict:
     return s
 
 
-def comp(start, cid, row, note, over=None, offset=0.0, rate=1.0, push=None, label=None, xfade=None, nohold=None):
-    return _shot("comp", start, row, note, composition=cid, component=component_of(cid), _over=over or {},
-                 offset=offset, rate=rate, push=push, label=label, xfade=xfade, nohold=nohold)
+def comp(start, cid, row, note, over=None, offset=0.0, rate=1.0, push=None, label=None, xfade=None, nohold=None, under=None):
+    """under = a real still (REAL key) drawn beneath a card whose ground is "none" (darkened footage, playbook §3)."""
+    s = _shot("comp", start, row, note, composition=cid, component=component_of(cid), _over=over or {},
+              offset=offset, rate=rate, push=push, label=label, xfade=xfade, nohold=nohold)
+    if under:
+        key, kb, grade, haze, *side = under
+        s["under"] = {"file": f"episodes/02/media/{key}.jpg", "srcId": REAL[key][0], "kb": {"from": list(kb[0]), "to": list(kb[1])},
+                      "grade": grade, "haze": haze}
+        if side:
+            s["under"]["portrait"] = side[0]
+    return s
 
 
 def photo(start, key, row, note, kb, grade="ice", parallax=None, haze=None, label=None, rope=None, xfade=None):
@@ -216,15 +224,34 @@ def photo(start, key, row, note, kb, grade="ice", parallax=None, haze=None, labe
                  label=label, rope=rope, xfade=xfade)
 
 
-def flow(start, clip, row, note, trim=0.0, ramp=None, flt=2.5, xfade=None, rate=None):
+def flow(start, clip, row, note, trim=0.0, ramp=None, flt=2.5, xfade=None, rate=None, bg=None, bgkb=None, bgtag=True):
     if rate is not None and ramp is None:
         ramp = [{"at": 0, "rate": rate}]
     f = None
     for cand in FLOW_DIR.glob("*.mp4"):
         if cand.name.lower() == f"ai_clip_{clip.lower()}.mp4":
             f = f"episodes/02/flow/{cand.name}"
-    return _shot("flow", start, row, note, clip=clip, desc=FLOW[clip], file=f, trim=trim, rate=1.0,
-                 ramp=ramp, float=flt, xfade=xfade)
+    s = _shot("flow", start, row, note, clip=clip, desc=FLOW[clip], file=f, trim=trim, rate=1.0,
+              ramp=ramp, float=flt, xfade=xfade)
+    if not f and bg:
+        s["bg"] = bg_of(bg, bgkb)
+        s["bgTag"] = bgtag
+    return s
+
+
+PERSP_DIR = PUBLIC / "episodes/02/terrain"
+
+
+def persp(view, kb, peak=None, peak_at=0.6):
+    """Perspective terrain plate (scripts/terrain_manaslu.py persp) for the TerrainSplit compositions."""
+    m = json.loads((PERSP_DIR / f"persp_{view}.json").read_text())
+    pt = m["points"]
+    p = {"src": f"episodes/02/terrain/persp_{view}.jpg", "size": m["size"], "summit": pt["summit"],
+         "avalanche": pt["avalanche_7000"], "under": pt["under_summit_7000"], "south": pt["south_hint"],
+         "kb": {"from": list(kb[0]), "to": list(kb[1])}}
+    if peak:
+        p.update(peakLabel=peak, peakLabelAt=peak_at)
+    return p
 
 
 def wef(start, clip, row, note, lower=None, punch=None, punch_word=None, push=None):
@@ -267,26 +294,101 @@ REAL = {
     "RM_SAMDO_2022": ("P07", None, "Samdo, below Manaslu, 27 September 2022", 0.0),
     "RM_MORRISON": ("P01", None, "", 0.0),
     "F8": ("P14", None, "Laprak, Gorkha, 2021", 0.0),
+    # 7 Nov 2026 revision (creator's first review): real images for hard-to-read stills, the
+    # cold-open mountain and the fall. Crops come from extract_crops.py (a crop is the same photo).
+    "RM_P10_A": ("P10", None, "", 0.0),
+    "RM_P10_B": ("P10", None, "", 0.0),
+    "RM_P25": ("P25", None, "", 0.0),
+    "RM_P06": ("P06", None, "", 0.0),
+    "RM_P05_FALL": ("P05", None, "", 0.0),
+    "RM_P11_SPECK": ("P11", None, "", 0.0),
+    "RM_P02_HIGH": ("P02", None, "", 0.0),
+    "RM_P13": ("P13", None, "The gateway to Samagaon, Gorkha", 0.0),
+    "RM_P03": ("P03", None, "On the fixed rope near Manaslu's top, 2011", 0.0),
+    "RM_P08": ("P08", None, "Manaslu valley, 28 September 2022", 0.0),
+    "RM_FOG_PEAKS": ("X07", 8.5, "Illustrative footage", 0.0),
+    "RM_PUJA": ("V03", 8.5, "Puja ceremony, Manaslu base camp, 2016", 0.0),
+    "RM_P09": ("P09", None, "Manaslu circuit, September 2022", 0.0),
+    # People (visuals/people_media.md, 7 Nov 2026): Tier B controlled set, B&W, brief, narration over, credited in
+    # the pinned comment; one use each. A name card only where the photo is that person.
+    "PP_B01": ("B01", None, "Hilaree Nelson, Nepal, 2022", 0.0),
+    "PP_B02": ("B02", None, "Jim Morrison and Hilaree Nelson", 0.0),
+    "PP_B03": ("B03", None, "Anup Rai with Luca Montanari and Andrea Lanfri, spring 2022", 0.0),
+    "PP_B04": ("B04", None, "", 0.0),
+    "PP_B05": ("B05", None, "Pur Bahadur \u201cYukta\u201d Gurung", 0.0),
+    "RM_CAMP_2016": ("V01", 5.0, "Manaslu, 2016", 0.0),
+    "RM_BC_DUSK": ("V02", 3.5, "Manaslu base camp, 2016", 0.0),
 }
 MEDIA_DIR = PUBLIC / "episodes/02/media"
 
+# Real images under the placeholder cards (AI clips to come, creator footage to film, real media still
+# being sourced): temporary, so the creator can judge pacing (7 Nov 2026). key -> (source id, seconds of
+# video or None for a still). Files: media_edit/<key>.(mp4|jpg) via extract_real_media.sh / extract_crops.py.
+BG = {
+    "BG_V01_ROPE": ("V01", 9.0), "BG_V14_RIDGE": ("V14", 5.0), "BG_V01_CAMPWIND": ("V01", 6.0),
+    "BG_V15_LINE": ("V15", 6.0), "BG_V01_ICE": ("V01", 8.0), "BG_V17_CLIMB": ("V17", 5.0),
+    "BG_V09_SIL": ("V09", 2.3), "BG_V01_CAMPWIND2": ("V01", 5.0), "BG_V01_JUMAR": ("V01", 8.0),
+    "BG_X06_DRONE": ("X06", 8.0), "BG_V14_CLOUD": ("V14", 6.0), "BG_V05_TENTS": ("V05", 10.0),
+    "BG_V17_CLIMB2": ("V17", 6.0), "BG_V01_TENTS": ("V01", 8.0), "BG_V15_FACE": ("V15", 6.0),
+    "BG_X10_KTM": ("X10", 14.0), "BG_V08_ROAD": ("V08", 9.0), "BG_V01_FLAGS": ("V01", 7.0),
+    "BG_V08_ROAD2": ("V08", 14.0), "BG_V13_CAMP": ("V13", 6.0), "BG_V18_SNOW": ("V18", 6.5),
+    "BG_V19_BC": ("V19", 5.0), "BG_V18_BC": ("V18", 6.0), "BG_X02_END": ("X02", 2.7),
+    "BG_P17": ("P17", None), "BG_P04": ("P04", None), "BG_P19": ("P19", None), "BG_P21": ("P21", None),
+    "BG_P24": ("P24", None), "BG_P22": ("P22", None), "RM_P25": ("P25", None),
+    "hellmuth": ("hellmuth", None), "BG_V07_C3": ("V07", 3.5), "BG_V13_FACE": ("V13", 6.0),
+    "BG_V09_FLAGS": ("V09", 4.3), "BG_V09_CLOUD": ("V09", 5.0), "BG_V01_SERAC1": ("V01", 5.0),
+    "BG_V01_SERAC3": ("V01", 5.0), "BG_V01_CLOUDSEA": ("V01", 3.5), "BG_V01_SIL": ("V01", 5.0),
+    "BG_V01_FLAGS2": ("V01", 5.0), "BG_X04_PEAK": ("X04", 3.5), "RM_P11_SPECK": ("P11", None),
+}
+# Source identity of every still (EDL photo keys + real-media ids) for the use audit: a crop is the same photo.
+PHOTO_SRC = {k: k for k in PHOTO}
 
-def real(start, key, row, note, desc, label=None, source="real"):
+
+def bg_of(key, kb=None):
+    """A placeholder's real underlay: {file, isVideo, kb, srcId, _srcSecs}."""
+    if key in PHOTO:
+        return {"file": PHOTO[key][0], "isVideo": False, "srcId": key,
+                "kb": {"from": list((kb or ((1.06, 0, 0), (1.12, 0, -1)))[0]), "to": list((kb or ((1.06, 0, 0), (1.12, 0, -1)))[1])}}
+    rid, secs = BG[key]
+    ext = "mp4" if secs else "jpg"
+    if not (MEDIA_DIR / f"{key}.{ext}").exists():
+        raise SystemExit(f"placeholder underlay {key}.{ext} missing (run extract_real_media.sh / extract_crops.py)")
+    k = kb or ((1.04, 0, 0), (1.1, 0, -1))
+    return {"file": f"episodes/02/media/{key}.{ext}", "isVideo": bool(secs), "srcId": rid, "_srcSecs": secs,
+            "kb": {"from": list(k[0]), "to": list(k[1])}}
+
+
+def real(start, key, row, note, desc, label=None, source="real", kb=None, grade=None, parallax=None, haze=None, bg=None,
+         nolabel=False, portrait=None):
     s = media(start, source, key, row, note, desc, label=label)
+    if portrait:
+        s["portrait"] = portrait  # "center" | "right": contained photo over its own blurred, darkened copy
     if key in REAL:
         rid, secs, cap, trim = REAL[key]
         ext = "mp4" if secs else "jpg"
         if (MEDIA_DIR / f"{key}.{ext}").exists():
-            s.update(file=f"episodes/02/media/{key}.{ext}", isVideo=bool(secs), realId=rid, label=cap or None,
-                     trim=trim, _srcSecs=secs)
+            s.update(file=f"episodes/02/media/{key}.{ext}", isVideo=bool(secs), realId=rid,
+                     label=None if nolabel else (label or cap or None), trim=trim, _srcSecs=secs)
             if not secs:
-                s["kb"] = {"from": [1.05, 0, 1], "to": [1.12, 0, -1]}
-                s["grade"] = "ice"
+                k = kb or ((1.05, 0, 1), (1.12, 0, -1))
+                s["kb"] = {"from": list(k[0]), "to": list(k[1])}
+                s["grade"] = grade or "ice"
+                if parallax:
+                    s["parallax"] = parallax
+                if haze:
+                    s["haze"] = haze
+            elif grade:
+                s["grade"] = grade
+    if not s.get("file") and bg:
+        s["bg"] = bg_of(bg)
     return s
 
 
-def creator(start, key, row, note, desc):
-    return media(start, "creator", key, row, note, desc)
+def creator(start, key, row, note, desc, bg=None):
+    s = media(start, "creator", key, row, note, desc)
+    if bg:
+        s["bg"] = bg_of(bg)
+    return s
 
 
 def black(start, note, variant="black", row="—"):
@@ -346,24 +448,25 @@ wef(0.0, "c00", "1", "Cold open: her own voice, black and white; lower third onc
 # Synced to sound/cue_sheet.csv: RD01 burst from c00 end + 0.04 s, G01 digital-zero gate 5.04-5.57 (= picture black).
 signal(T("c00", "e", 0.04), 0.95, 1.0, "HERO: after her first WEF clip, the radio signal drops (sound RD01 + G01)", black_s=0.53)
 black(T("c00", "e", 0.46), "Drop-out: black with static while the sound gate is at zero, then the picture re-acquires")
-CO_TERRAIN = T("c01", "s", -0.33)
-comp(CO_TERRAIN, "Ep02-Map-SameHour-Preview", "1a", "'high on Manaslu': real terrain, a slow descending sweep (no markers)",
-     over={"kicker": "", "upper": {"label": "", "sub": "", "altText": "", "alt": 8150, "at": 99},
-           "lower": {"label": "", "sub": "", "altText": "", "alt": 7000, "at": 99}, "gapAt": 99,
-           "tagAt": 99, "camera": {"tilt": [46, 57], "rotate": [18, 44], "scale": [0.92, 1.18]}}, xfade=0.5, nohold=True)
-flow(T("c02", "s", -0.2), "TURNBACK_FOG", "2", "'She stopped. And she turned back.' (use 1/2); her words land over it")
+# 7 Nov revision: the cold open shows the real mountain (the Samagaon close-up, the famous summit pyramid),
+# not the terrain render (creator: "couldn't figure out what it is"). Small place label on first sight.
+photo(T("c01", "s", -0.33), "samagaon", "1a", "'high on Manaslu': the real peak from Samagaon, slow push up to the summit pyramid (use 1/2)",
+      ((1.04, 0, 3), (1.13, 0, -1)), grade="dusk", parallax=2.0, haze=0.35, label="Manaslu · 8,163 m", xfade=0.5)
+flow(T("c02", "s", -0.2), "TURNBACK_FOG", "2", "'She stopped. And she turned back.' (use 1/2); her words land over it",
+     bg="BG_V15_LINE")
 punch(W("c04", "too dangerous", off=-0.35), T("c05", "s"), "too dangerous", "Hilaree Nelson, 23 Sep 2022",
       "Row 3: 'too dangerous' on the spoken words, over the darkened clip", base="Ep02-Punch-TooDangerous-ColdOpen")
 photo(T("c05", "s"), "camp3", "2b", "'Four days later, she climbed that same slope again': tilt up the slope above Camp 3 (use 1/2)",
       ((1.06, 0, 3), (1.16, 0, -3)), parallax=2.0, haze=0.4, label="Camp 3, Manaslu (2025)")
-flow(T("c06", "s", -0.15), "SUMMIT_CREST", "4", "'she stood on the true summit' (use 1/2)")
+flow(T("c06", "s", -0.15), "SUMMIT_CREST", "4", "'she stood on the true summit' (use 1/2)", bg="BG_V14_RIDGE")
 tags(W("c06", "ten forty-two|10 .42", off=-0.3), T("c07", "s", -0.4),
      [{"text": "10:42", "small": "by Morrison's account", "at": 0.3, "color": "orange"},
       {"text": "8,163 m", "small": "", "at": round(W("c06", "eight thousand|8 ,000") - W("c06", "ten forty-two|10 .42", off=-0.3), 2), "color": "ice"}],
      "Row 5: time and height land on the words")
 BIND1 = T("c07", "s", -0.4)
 flow(BIND1, "SKI_BINDING", "6", "'And then, she clicked into her skis' (use 1/2): speed ramp to 0.5x on the click",
-     ramp=[{"at": 0, "rate": 1.0}, {"at": r(W("c07", "clicked"), BIND1), "rate": 0.5}], flt=1.5)
+     ramp=[{"at": 0, "rate": 1.0}, {"at": r(W("c07", "clicked"), BIND1), "rate": 0.5}], flt=1.5,
+     bg="BG_V01_SERAC1")
 comp(T("c08", "s", -0.25), "Ep02-Text-WhatChanged", "7", "'So what changed in four days?' on mono, wind only",
      over={"lines": [{"text": "So what changed in four days?", "at": 0.3}]})
 
@@ -371,12 +474,13 @@ comp(T("c08", "s", -0.25), "Ep02-Text-WhatChanged", "7", "'So what changed in fo
 photo(T("p01a", "s", -0.1), "basecamp", "8", "'a second slope break': Manaslu from base camp, slow push with depth (use 1/2)",
       ((1.05, 0, 1), (1.13, 0, -1)), parallax=2.5, haze=0.5)
 PV = W("p01a", "did a second", off=-1.2)
-comp(PV, "Ep02-Map-SameHour-Preview", "9", "Preview of the split map: two faint markers and the gap (full build at 'the same hour')",
+comp(PV, "Ep02-Map-SameHour-Preview", "9", "Preview of the split map on the mountain itself (daylight view, wide): two faint markers and the gap; 'Manaslu · 8,163 m' on first sight",
      over={"upper": {"label": "", "sub": "", "altText": "", "alt": 8150, "at": 0.6},
            "lower": {"label": "", "sub": "", "altText": "", "alt": 7000, "at": r(W("p01a", "slope break"), PV)},
-           "gapAt": r(W("p01a", "a thousand metres|1 ,000 meters"), PV), "tagAt": 99})
+           "gapAt": r(W("p01a", "a thousand metres|1 ,000 meters"), PV), "tagAt": 99,
+           "persp": persp("preview", ((1.0, 0, 1), (1.07, 0, -1)), peak="Manaslu · 8,163 m", peak_at=0.4)})
 creator(T("p01b", "s", 1.4), "F1", "10", "'a life the global headlines barely mentioned': porters/guides from behind (own footage F1)",
-        "Porters with loads from behind, Thamel or a Gorkha trail")
+        "Porters with loads from behind, Thamel or a Gorkha trail", bg="BG_P19")
 real(W("p02", "you will stand", off=-0.2), "RM_CAMP3", "10b", "'you will stand where she stood at Camp 3'",
      "Camp 3 on Manaslu: tents on the snow shelf (real photo/video)", label=None)
 TITLE = T("p02", "e", -0.9)
@@ -390,7 +494,9 @@ wef(NEL, "intro", "12", "'Hilaree Nelson was forty-nine': her, silent, on the 20
 ovl(NEL + 0.3, T("s02", "s", -0.1), "Ep02-LowerThird-Nelson", "Name card over her own image (it is her)")
 real(T("s02", "s", -0.1), "RM_SKITOUR", "13", "'Chamonix... one ski season... six years'", "Ski touring in the Alps, distant skiers (illustrative)",
      label="Illustrative footage")
-photo(T("s03", "s", -0.15), "lhotse_sunset", "14", "'first ski descent of Lhotse': the face at last light, slow push up",
+real(T("s03", "s", -0.15), "PP_B02", "14a", "'she and her partner, Jim Morrison': their own selfie, Nepal (B02, Morrison's Instagram; B&W, contained: low resolution)", "",
+     kb=((1.0, 0, 0), (1.05, 0, -1)), grade="bw", portrait="center")
+photo(W("s03", "first ski descent", off=-0.7), "lhotse_sunset", "14", "'first ski descent of Lhotse': the face at last light, slow push up",
       ((1.05, 0, 2), (1.14, 0, -2)), grade="dusk", haze=0.3, label="Lhotse")
 tags(W("s03", "first ski descent", off=-0.2), T("s03", "e", 0.4), [{"text": "Lhotse · 2018", "small": "first ski descent", "at": 0.3, "color": "ice"}],
      "Lhotse tag on the words")
@@ -402,7 +508,9 @@ comp(FAIL, "Ep02-Strip-Failures", "15", "The other half: three peaks, no summit,
            "footerAt": r(W("s06", "two years"), FAIL)}, push=1.04)
 wef(W("s06", "two years", off=3.5), "s08", "16", "'she later said this' then her words (WEF); punchline on the words",
     punch="never wished that we hadn't tried", punch_word=W("s08", "never wished"))
-photo(T("s09", "s", -0.05), "northface", "17", "'their biggest plan yet': Everest North Face, slow push up the face",
+real(T("s09", "s", -0.05), "PP_B01", "17a", "'So in 2022 she was trying again': Hilaree on the walk in, by a mani wall (B01, her own Facebook post; B&W)", "",
+     kb=((1.03, 0, 0), (1.09, -1, -1)), grade="bw")
+photo(T("s10", "s", -0.1), "northface", "17", "'their biggest plan yet': Everest North Face, slow push up the face",
       ((1.06, 0, 2), (1.15, 1, -2)), grade="ice", haze=0.3)
 tags(W("s10", "North Face", off=-0.2), W("s10", "Manaslu", off=-0.6), [{"text": "Everest North Face", "small": "the plan: 2023", "at": 0.3, "color": "orange"}],
      "The plan on the words")
@@ -453,7 +561,8 @@ YK = T("r10", "s", 0.2)
 comp(YK, "Ep02-Card-Yukta", "27", "Yukta Gurung card: name on 'Pur Bahadur', Laprak on its word",
      over={"nameAt": r(W("r10", "Pur Bahadur"), YK), "lines": [{"text": "Laprak, Gorkha", "at": r(W("r10", "Laprak"), YK)}]})
 FN = T("r10", "e", 0.45)
-flow(FN, "FIXERS_NIGHT", "28", "15 Sep, 8:28 pm: headlamps in the storm (use 1/1), slowed to fit", rate=0.94)
+flow(FN, "FIXERS_NIGHT", "28", "15 Sep, 8:28 pm: headlamps in the storm (use 1/1), slowed to fit", rate=0.94, bg="BG_P17",
+     bgkb=((1.04, 0, 0), (1.1, 0, -1)))
 tags(W("r11", "fifteenth|15th", off=-0.2), T("r11", "e", 0.2),
      [{"text": "15 Sep · 8:28 pm", "small": "", "at": 0.3, "color": "ice"},
       {"text": "waist-deep snow", "small": "", "at": r(W("r11", "waist-deep"), W("r11", "fifteenth|15th", off=-0.2)), "color": "mist"}],
@@ -462,7 +571,7 @@ ROPE = T("r12", "s", -0.6)
 photo(ROPE, "summit2025", "30", "'Now a rope ran all the way to the top': the route line draws to the summit crown (use 1/2)",
       ((1.04, 0, 1), (1.08, 0, 0)), rope={"points": [[1, 87], [26, 77.8], [47, 68.5], [58.3, 56.5], [71.9, 41.7], [72.9, 38], [68.8, 29.6]],
                                          "at": 0.5, "secs": 2.6}, label="Manaslu summit from Camp 4 (2025)")
-flow(T("r13", "s", -0.15), "SNOW_TENTS", "31", "'But the snow did not stop.' (use 1/2)")
+flow(T("r13", "s", -0.15), "SNOW_TENTS", "31", "'But the snow did not stop.' (use 1/2)", bg="BG_V01_CAMPWIND")
 
 # ---- 3. Decision point 1 -----------------------------------------------------
 chapter(T("d01", "s"), "Too dangerous")
@@ -483,8 +592,9 @@ punch(W("d07", "ended our summit bid", off=-0.35), W("d07", "too dangerous", off
       "Hilaree Nelson, Instagram, 23 Sep 2022", "Row 34 punchline 1", base="Ep02-Quote-HerPost")
 punch(W("d07", "too dangerous", off=-0.35), T("d08", "s"), "too dangerous", "Hilaree Nelson, 23 Sep 2022",
       "Row 34 punchline 2 (orange: her decision)", color="orange", base="Ep02-Punch-TooDangerous")
-photo(T("d08", "s"), "samagaon", "35", "'the mountain said no' over the peak, darker crop (use 2/2)",
-      ((1.2, -6, 2), (1.26, -6, 0)), grade="night")
+# 7 Nov: the Samagaon close-up now opens the film, so this beat takes the Birendra Lake panorama (peaks crop, P10).
+real(T("d08", "s"), "RM_P10_A", "35", "'the mountain said no': Manaslu's peaks above Birendra Lake, dark, slow push (P10 use 1/2)",
+     "", kb=((1.05, 0, 2), (1.12, 0, 0)), grade="night", haze=0.3)
 punch(W("d08", "the mountain said no", off=-0.3), T("d09", "s"), "the mountain said no", "Jim Morrison, Sep 2022", "Row 35 punchline")
 photo(T("d09", "s"), "camp3", "36", "'She did not feel right on this mountain': Camp 3 (use 2/2, wider, cold)",
       ((1.12, -3, 0), (1.18, -1, -1)), grade="night", haze=0.6, label="Camp 3, Manaslu (2025)")
@@ -502,8 +612,9 @@ comp(NS, "Ep02-Names-SherpaTeam", "39", "Her Sherpa team, each name on its word 
 SL = T("d14", "s", -0.2)
 comp(SL, "Ep02-Punch-SmilingLaughing", "39b", "'Smiling and laughing... felt amazing!' on ink",
      over={"ground": "ink", "lines": [{"text": "Smiling and laughing felt amazing!", "at": 0.3}]})
-photo(T("d15", "s"), "samdo", "39c", "'The careful veteran had made the hard call': a calm high valley, slow drift (use 1/2)",
-      ((1.05, 2, 0), (1.12, -2, -1)), grade="dusk", parallax=2.0, haze=0.4)
+# 7 Nov: was the Samdo star-trail still (read as a night sky, not a place); now the Samagaon gateway chorten under Manaslu.
+real(T("d15", "s"), "RM_P13", "39c", "'The careful veteran had made the hard call': the gateway chorten into Samagaon, Manaslu behind",
+     "", kb=((1.05, 1, 1), (1.12, -1, -1)), grade="dusk", parallax=2.0, haze=0.25)
 real(T("d17", "s"), "RM_LOOKUP", "40a", "'you don't stop looking up': tilt up from tents to the summit",
      "Looking up at Manaslu from base camp: tents, then the peak (real video or photo)")
 SG = T("d17", "e", 0.6)
@@ -520,7 +631,7 @@ comp(T("d25", "s"), "Ep02-Text-WhoElse", "42b", "'who else is on it with her?' -
 MR1 = T("d25", "e", 0.5)
 black(MR1, "MID-ROLL 1: black", row="MR1")
 MIDROLLS.append((MR1, "after 'who else is on it with her?' (restart answers: 'Almost everyone.')"))
-flow(T("m01", "s", -0.35), "LINE_C3C4", "43", "'Almost everyone.' The line of load-carriers (use 1/2)")
+flow(T("m01", "s", -0.35), "LINE_C3C4", "43", "'Almost everyone.' The line of load-carriers (use 1/2)", bg="BG_V17_CLIMB2")
 real(W("m02", "most other teams", off=-0.2), "RM_C4_TENTS", "43b", "'most other teams had gone up to Camp 4': a crowded high camp (real; trims AI time)",
      "Camp 4 on Manaslu with many tents, autumn (real photo)")
 
@@ -533,14 +644,14 @@ LS = T("l02", "e", 0.4)
 comp(LS, "Ep02-Lens1-Signs", "46", "Seven signs; the three conditions on 'A slope they knew'; 3 to 4 more on its words",
      over={"conditionsAt": r(T("l04", "s"), LS), "extraAt": r(W("l07", "three to four"), LS)})
 real(T("l08", "s"), "RM_BUSY_SLOPE", "46b", "'busy slopes can be a little safer'", "A busy ski slope, many tracks and people far off (illustrative)",
-     label="Illustrative footage")
+     label="Illustrative footage", bg="BG_V13_CAMP")
 real(T("l09", "s", -0.1), "RM_SNOW_LAYERS", "46c", "'It does not tell you about the snow'", "Snow-pit layers, close: a weak layer under new snow (illustrative)",
-     label="Illustrative footage")
+     label="Illustrative footage", bg="BG_V09_FLAGS")
 photo(T("l11", "s", -0.2), "camp2", "47", "'the signs of people were everywhere': Camp 2 again, tight on the climbers among the tents, no faces or logos (use 2/2)",
       ((1.75, -13.7, -10.9), (1.83, -15, -11.5)), label="Camp 2, Manaslu, 19 Sep 2022")
 wef(T("l12", "s"), "close", "47b", "'None of this tells us what was in her mind': her, silent, close (black and white)", push=1.06)
 creator(T("l13", "s"), "F6", "48", "'what pulls on all of us' + the subscribe line: Kathmandu at dawn (own footage F6)",
-        "Kathmandu valley at dawn from a rooftop, first light, the Himalaya on the skyline")
+        "Kathmandu valley at dawn from a rooftop, first light, the Himalaya on the skyline", bg="BG_X10_KTM")
 ovl(W("u02", "Subscribe", off=-1.6), T("u03", "s", 0.2), "Ep02-SubscribeTag", "Row 48: subscribe tag rides the spoken line")
 
 # ---- 4. The turn: 26 September (mono) ---------------------------------------
@@ -552,7 +663,8 @@ signal(T("t15", "s", -0.75), 0.35, 0.35, "radio motif returns: the summit-day al
 ovl(ALT, T("t20", "s"), "Ep02-Altimeter-SummitDay", "Summit-day instrument: Camp 4, then 10:42 · 8,163 m on the words",
     {"steps": [{"at": 0, "time": "Camp 4", "alt": 7450, "altText": "", "note": ""},
                {"at": r(W("t16", "ten forty-two|10 .42"), ALT), "time": "10:42", "alt": 8163, "altText": "8,163 m", "note": "Morrison's account"}]})
-flow(T("t02", "s"), "ROPE_BURIED", "50", "'The rope-fixing team is climbing to the top again': the buried rope (use 1/1)", flt=1.5)
+flow(T("t02", "s"), "ROPE_BURIED", "50", "'The rope-fixing team is climbing to the top again': the buried rope (use 1/1)", flt=1.5,
+     bg="BG_V01_CLOUDSEA")
 BR = W("t03", "had buried", off=-0.45)
 comp(BR, "Ep02-Punch-BuriedRope", "51", "Elite Exped's words on mono", over={"ground": "mono", "lines": [{"text": "had buried the rope", "at": 0.35}]})
 NF = T("t04", "s")
@@ -561,7 +673,8 @@ comp(NF, "Ep02-Names-Fixers", "52", "The four fixers, each name on its word (mon
                      {"text": "Karma Gelje Sherpa", "at": r(T("t06", "s"), NF), "size": 72},
                      {"text": "Pasang Nima Sherpa", "at": r(T("t07", "s"), NF), "size": 72},
                      {"text": "Dawa Chettar Sherpa", "at": r(T("t08", "s"), NF), "size": 72}]})
-flow(T("t09", "s", 0.5), "ANCHOR_BOOTS", "53", "'They fix new ropes': hands drive a fresh anchor (use 1/2; replaces AI_FIXERS_CLIMB)")
+flow(T("t09", "s", 0.5), "ANCHOR_BOOTS", "53", "'They fix new ropes': hands drive a fresh anchor (use 1/2; replaces AI_FIXERS_CLIMB)",
+     bg="BG_V17_CLIMB")
 TR = T("t11", "s", -0.4)
 comp(TR, "Ep02-Ridge-TwoRopes", "54", "UP on 'going up', DOWN on 'coming down'",
      over={"at": {"ridge": 0, "pins": 0, "gap": 0, "hedge": 0, "room": 0, "extra": r(W("t11", "going up"), TR), "extra2": r(W("t12", "coming down"), TR)}})
@@ -571,10 +684,11 @@ WAT = T("t14", "s")
 comp(WAT, "Ep02-Route-Watson", "55", "One guide keeps his team at Camp 3 (note on 'keeps his team')",
      over={"notes": [{"camp": "c3", "text": "One guide keeps his team at Camp 3", "small": "Dave Watson, Furtenbach Adventures",
                       "at": r(W("t14", "one guide"), WAT)}]})
-photo(T("t15", "s", -0.6), "iss064", "56", "'But higher up...' music in: the massif from orbit, other crop (use 2/2)",
-      ((1.35, -8, 6), (1.45, -10, 8)), grade="ice")
+# 7 Nov: was a second orbit crop (unreadable at 7:49); now a real climber on the fixed rope near Manaslu's top.
+real(T("t15", "s", -0.6), "RM_P03", "56", "'But higher up...' music in: a climber on the fixed rope near Manaslu's top, 2011 (anonymous; captioned with the year)",
+     "", kb=((1.04, 0, 0), (1.1, 1, -2)), grade="ice", haze=0.35)
 CR2 = T("t16", "s")
-flow(CR2, "SUMMIT_CREST", "57", "'they reach the true summit' (use 2/2): altimeter steps to 10:42 here")
+flow(CR2, "SUMMIT_CREST", "57", "'they reach the true summit' (use 2/2): altimeter steps to 10:42 here", bg="BG_X04_PEAK")
 leak(W("t16", "true summit"), 1.8, "warm", "right", 0.3, "the true summit (the one warm mark)")
 tags(T("t17", "s", -0.3), T("t20", "s", -0.6),
      [{"text": "10:42", "small": "Morrison", "at": 0.3, "color": "orange"},
@@ -586,7 +700,7 @@ photo(T("t20", "s"), "summit2025", "59", "'8,000 feet of air below' over the sum
       ((1.22, -6, 4), (1.3, -7, 2)), grade="night")
 punch(W("t20", "eight thousand|8 ,000", off=-0.3), T("t20", "e", 0.9), "8,000 feet of air below", "an experienced guide, Outside, 27 Sep 2022",
       "Row 59 punchline", base="Ep02-Punch-AirBelow")
-flow(T("t21", "s"), "RIDGE_PAIR", "59b", "'the prize of the season under her boots': the two on the ridge (use 1/2)")
+flow(T("t21", "s"), "RIDGE_PAIR", "59b", "'the prize of the season under her boots': the two on the ridge (use 1/2)", bg="BG_V09_SIL")
 BH = T("t22", "s", -0.6)
 comp(BH, "Ep02-Ridge-ButHow", "60", "'Now she has to get down. But how?' (no ad here)",
      over={"card": "But how?", "at": {"ridge": 0, "pins": 0, "gap": 0, "hedge": 0, "room": 0, "extra": r(T("t23", "s"), BH), "extra2": 0}})
@@ -596,36 +710,54 @@ TW = T("k01", "s")
 chapter(TW, "Two ways down")
 comp(TW, "Ep02-Ridge-TwoWaysDown", "61", "Two ways down: branch A on k02, branch B on k03",
      over={"at": {"ridge": 0, "pins": 0, "gap": 0, "hedge": 0, "room": 0, "extra": r(T("k02", "s"), TW), "extra2": r(T("k03", "s"), TW)}})
-flow(T("k04", "s"), "GOGGLE_RIDGE", "61b", "'Skiing from the very top is the whole point': goggles reflect the ridge (new, DP2 sequence)")
+flow(T("k04", "s"), "GOGGLE_RIDGE", "61b", "'Skiing from the very top is the whole point': goggles reflect the ridge (new, DP2 sequence)",
+     bg="BG_V01_SIL")
 photo(T("k05", "s", -0.2), "lhotse", "62", "'they have done it before... Lhotse': the face, slow push", ((1.05, 0, 1), (1.13, 0, -2)), grade="ice", haze=0.4,
       label="Lhotse")
 punch(W("k06", "really nervous", off=-1.0), T("k06", "e", 0.6), "I was really nervous.", "Hilaree Nelson, after skiing Lhotse, 2018", "Row 62",
       base="Ep02-Punch-Nervous")
 wef(T("k07", "s"), "k08", "63", "'That same year...' her, then the ropes clip (WEF); punchline on the words",
     punch="all by yourself", punch_word=W("k08", "all by yourself"))
-flow(T("k09", "s"), "ANCHOR_BOOTS", "64", "'those ropes are right at her boots. Freshly laid. Anchored in the snow.' (use 2/2)", trim=1.0, rate=0.98)
-flow(T("k12", "s"), "SKI_TIP_DROP", "64b", "'trading a lifeline for two metal edges': a ski tip over the drop (new, DP2 sequence)")
-flow(T("k13", "s", -0.6), "RIDGE_PAIR", "64c", "'Morrison later wrote down what happened next': skis come off the packs (use 2/2)", trim=3.5)
+flow(T("k09", "s"), "ANCHOR_BOOTS", "64", "'those ropes are right at her boots. Freshly laid. Anchored in the snow.' (use 2/2)", trim=1.0, rate=0.98,
+     bg="BG_V01_JUMAR")
+flow(T("k12", "s"), "SKI_TIP_DROP", "64b", "'trading a lifeline for two metal edges': a ski tip over the drop (new, DP2 sequence)",
+     bg="BG_X06_DRONE")
+flow(T("k13", "s", -0.6), "RIDGE_PAIR", "64c", "'Morrison later wrote down what happened next': skis come off the packs (use 2/2)", trim=3.5,
+     bg="BG_V14_CLOUD")
 SB = T("k14", "s")
 flow(SB, "SKI_BINDING", "65", "'We quickly transitioned...' (use 2/2): ramps to 0.5x on 'from climbing to skiing'", trim=0.5,
-     ramp=[{"at": 0, "rate": 1.0}, {"at": r(W("k14", "from climbing to skiing", off=-0.3), SB), "rate": 0.5}], flt=1.5)
+     ramp=[{"at": 0, "rate": 1.0}, {"at": r(W("k14", "from climbing to skiing", off=-0.3), SB), "rate": 0.5}], flt=1.5,
+     bg="BG_V05_TENTS")
 punch(W("k14", "from climbing to skiing", off=-0.35), T("k14", "e", 0.4), "from climbing to skiing", "Jim Morrison", "Row 65 punchline",
       base="Ep02-Quote-Transitioned")
-comp(T("k15", "s", -0.15), "Ep02-Quote-SkiedFirst", "66", "'I skied first... Hilaree followed…' typed on mono; the music goes to a pad",
-     over={"lines": [{"text": "Hilaree followed…", "at": r(W("k15", "Hilaree followed"), T("k15", "s", -0.15))}]})
-SPK = T("k15", "e", 0.5)  # = sound G02: total silence from the speck's first frame
-flow(SPK, "SPECK", "67", "CLIMAX: the speck, <= 2 s, total silence (used once; never in thumbnail/Shorts/end screen)", flt=0)
+# ---- The fall (7 Nov revision after the creator's review) -----------------------------------------
+# Restraint kept, but the eye gets something real: slow, dark-graded real photographs of Manaslu with falling
+# snow and spindrift; total silence only in the 3 s HOLD (sound G02); no black stretch longer than 2 s.
+comp(T("k15", "s", -0.15), "Ep02-Quote-SkiedFirst", "66", "'I skied first... Hilaree followed…' typed over Manaslu's shadow from ~8,000 m (P02 use 2/2), dark; the music goes to a pad",
+     over={"ground": "none", "scrim": 0.42, "lines": [{"text": "Hilaree followed…", "at": r(W("k15", "Hilaree followed"), T("k15", "s", -0.15))}]},
+     under=("RM_P02_HIGH", ((1.06, 0, -2), (1.12, 0, -3)), "fall", 0.45))
+SPK = T("k15", "e", 0.5)  # = sound G02: total silence from the speck's first frame (3 s HOLD)
+flow(SPK, "SPECK", "67", "CLIMAX: the speck, <= 2 s, total silence (used once; never in thumbnail/Shorts/end screen). Until the AI plate exists: a real wide snow face (P11, use 2/2), 'Reconstruction'",
+     flt=0, bg="RM_P11_SPECK", bgkb=((1.03, 0, 0), (1.05, 0, 0)), bgtag=False)
 speck_file = any(p.name.lower() == "ai_clip_speck.mp4" for p in FLOW_DIR.glob("*.mp4"))
-ovl(SPK, T("f01", "s", -0.05), "Ep02-Speck-Overlay", "One 4 px dot moving with the snow for 1.8 s; preview plate until the AI plate exists",
-    {"appearAt": 0.6, "visibleSeconds": 1.8, "reconstruction": False, "previewPlate": not speck_file})
-black(T("f01", "s", -0.05), "'Morrison said she triggered a small avalanche': near-black, slow snow", variant="snow")
-SW = T("f02", "s", -0.1)
-comp(SW, "Ep02-Text-SweptOff", "68", "'swept off her feet' typed on the words; nothing else on screen",
-     over={"lines": [{"text": "swept off her feet", "at": r(W("f02", "swept off her feet", off=-0.2), SW)}]})
-black(T("f03", "s", -0.1), "'He wrote that she fell over five thousand feet.' near-black", variant="snow")
-flow(T("f03", "e", 0.05), "FACE_EMPTY", "69", "[LOW] 'Hilaree Nelson does not survive the fall.' + HOLD 2 on the empty face (use 1/1)", flt=0, rate=0.96)
-photo(T("f05", "s", -0.1), "iss008", "70", "'Only Morrison has given a full first-hand account': the range from orbit, night", ((1.15, 0, 0), (1.22, 2, 1)),
-      grade="night")
+# Dot path on the P11 plate (crop 0.18-1.0 x 0.3-0.92 of the photo): down the snow face below the summit.
+ovl(SPK, T("f01", "s", -0.05), "Ep02-Speck-Overlay", "One small dark dot sliding with the snow for 1.8 s, then gone",
+    {"appearAt": 0.6, "visibleSeconds": 1.8, "reconstruction": False, "previewPlate": False, "sizePx": 7, "color": "#10161D",
+     **({} if speck_file else {"from": [918, 360], "to": [990, 600]})})
+real(T("f01", "s", -0.05), "RM_P25", "67b", "'Morrison said she triggered a small avalanche': Manaslu at first light (P25), drained to near-mono, slow push, falling snow",
+     "", kb=((1.06, 0, 2), (1.14, 0, 0)), grade="fall", haze=0.6, nolabel=True)
+real(T("f02", "s", -0.3), "RM_P10_B", "68", "'swept off her feet... down the south side': the high snow faces (P10 use 2/2), dark, slow push, spindrift; the punchline types over it",
+     "", kb=((1.05, 1, 0), (1.13, -1, 1)), grade="fall", haze=0.7, nolabel=True)
+ovl(W("f02", "swept off her feet", off=-0.7), T("f02", "e", 0.15), "Ep02-Text-SweptOff", "'swept off her feet' typed on the words, over the real image",
+    {"ground": "none", "scrim": 0.38, "lines": [{"text": "swept off her feet", "at": 0.5}]})
+black(T("f02", "e", 0.25), "PAUSE after 'south side… of the mountain': near-black, slow snow (< 2 s)", variant="snow")
+real(T("f03", "s", -0.1), "RM_P05_FALL", "68b", "'He wrote that she fell over five thousand feet.': the massif above cloud from the air (P05 use 1/2), slow tilt down into the cloud",
+     "", kb=((1.1, 0, -4), (1.16, 0, 4)), grade="fall", haze=0.5, nolabel=True)
+real(T("f03", "e", 0.05), "RM_P06", "69", "[LOW] 'Hilaree Nelson does not survive the fall.' The empty face (P06, real plate in place of AI FACE_EMPTY), cloud drifting",
+     "", kb=((1.05, 0, 0), (1.09, 0, -1)), grade="fall", haze=0.55, nolabel=True)
+black(T("f04", "e", 1.0), "HOLD 2: black, 1.9 s (the only full black in the fall)", variant="black")
+real(T("f05", "s", -0.1), "RM_FOG_PEAKS", "70", "'Only Morrison has given a full first-hand account': peaks in drifting fog (was an orbit still at night, unreadable)",
+     "", grade="fall")
 tags(T("f05", "s", 0.2), T("f06", "e"), [{"text": "Morrison's account", "small": "", "at": 0.3, "color": "mist"}], "Row 70")
 
 # ---- 6. The same hour (hero) -------------------------------------------------
@@ -637,10 +769,11 @@ comp(SH, "Ep02-Map-SameHour", "71", "HERO + STING: the split map, sweeping camer
            "lower": {"label": "Avalanche", "sub": "", "altText": "~7,000 m · Camp 3 to Camp 4", "alt": 7000,
                      "at": r(T("h02", "s"), SH)},
            "gapAt": r(W("h02", "more than a thousand"), SH), "tagAt": 99,
-           "camera": {"tilt": [64, 55], "rotate": [64, 44], "scale": [1.0, 1.24]}})
+           "persp": persp("hero", ((1.0, 0, 2), (1.1, 1, -1)))})
 leak(SH + 0.4, 2.6, "ice", "right", 0.55, "the split-map sting")
 LN2 = T("h03", "s")
-flow(LN2, "LINE_C3C4", "72", "'Sherpas and climbers are carrying loads' (use 2/2, later section; the map sits between it and the slide)", trim=2.0)
+flow(LN2, "LINE_C3C4", "72", "'Sherpas and climbers are carrying loads' (use 2/2, later section; the map sits between it and the slide)", trim=2.0,
+     bg="BG_V13_FACE")
 tags(W("h03", "between Camp", off=-0.2), T("h03", "e", 0.5), [{"text": "C3 6,800 m → C4 7,450 m", "small": "", "at": 0.3, "color": "ice"}], "The slope's heights")
 MP2 = T("h04", "s", -0.1)
 MP2_OFF = 2.5
@@ -648,16 +781,17 @@ comp(MP2, "Ep02-Map-SameHour", "71b", "The map again, built: the avalanche time 
      over={"upper": {"label": "Hilaree Nelson", "sub": "late morning", "altText": "~8,150 m", "alt": 8150, "at": 0.2},
            "lower": {"label": "Avalanche", "sub": "", "altText": "~7,000 m · Camp 3 to Camp 4", "alt": 7000, "at": 0.4},
            "gapAt": 0.6, "tagAt": round(r(W("h04", "eleven thirty|1130"), MP2) + MP2_OFF, 2),
-           "camera": {"tilt": [56, 53], "rotate": [46, 38], "scale": [1.22, 1.32]}}, offset=MP2_OFF)
+           "persp": persp("built", ((1.04, -1, 0), (1.1, 0, -1)))}, offset=MP2_OFF)
 SR = T("h05", "s")
 real(SR, "RM_AVALANCHE", "73", "'More than thirteen people are swept away': a real avalanche cloud, Everest 2022 (real in place of AI_SLOPE_RELEASE)",
      "An avalanche cloud on a Himalayan wall")
 ovl(SR + 0.2, T("h07", "s", -0.6), "Ep02-Tags-Swept", "Row 74 tags")
 real(T("h07", "s", -0.6), "RM_DIGGING", "74b", "'The climbers nearby start digging': shovel and probe in debris (no people in frame)",
-     "Shovel and probe in avalanche debris, no people (illustrative)", label="Illustrative footage")
+     "Shovel and probe in avalanche debris, no people (illustrative)", label="Illustrative footage", bg="BG_V19_BC")
 ovl(W("h07", "digs out", off=-0.3), T("h08", "s", -0.1), "Ep02-LowerThird-Tarso", "Small names line (never over a visible person)")
 real(T("h08", "s", -0.1), "RM_BC2022", "74c", "'At base camp, the Kathmandu Post finds...'", "Manaslu base camp, autumn 2022 (real photo)")
-real(T("h09", "s"), "RM_DEEP_SNOW", "74d", "'He talks about weight.'", "Deep fresh snow loading a slope, close (real)", label="Illustrative footage")
+real(T("h09", "s"), "RM_DEEP_SNOW", "74d", "'He talks about weight.'", "Deep fresh snow loading a slope, close (real)", label="Illustrative footage",
+     bg="BG_V01_SERAC3")
 D15 = T("h11", "s")
 photo(D15, "iss010", "75", "'15 days' over the range from orbit, darker (use 2/2)", ((1.25, 4, -2), (1.32, 5, -2)), grade="night")
 punch(W("h11", "fifteen days|15 days", off=-0.35), T("h12", "e", 0.45), "15 days", "Yukta Gurung, quoted in the Kathmandu Post, 27 Sep 2022",
@@ -671,9 +805,13 @@ comp(AN, "Ep02-Card-AnupRai", "76", "Anup Rai: name on his name, 34 (33), Sankhu
            "lines": [{"text": "34", "small": "(some reports: 33)", "at": r(W("a02", "thirty-four|34"), AN)},
                      {"text": "Sankhuwasabha, eastern Nepal", "at": r(W("a02", "Sankhuwasabha"), AN)}]})
 EV = T("a03", "s", -0.1)
-photo(EV, "everest", "76b", "'he stood on top of Everest, for the fourth time': Everest, slow push", ((1.05, 0, 1), (1.12, 0, -1)), grade="ice")
+real(EV, "PP_B03", "76b", "'he stood on top of Everest, for the fourth time': Anup Rai with Montanari and Lanfri, spring 2022 (B03; which man is Anup is [VERIFY], so no name card, the source's caption instead)", "",
+     kb=((1.03, 0, 0), (1.08, 0, -1)), grade="bw")
 tags(W("a03", "Everest", off=-0.2), T("a03", "e", 0.5), [{"text": "Everest · 13 May 2022", "small": "his 4th summit", "at": 0.3, "color": "ice"}], "HDB-checked")
-photo(T("a04", "s"), "samdo", "77", "'the smiling Buddha' over a quiet high valley (use 2/2, warmer)", ((1.15, -4, 0), (1.2, -2, -1)), grade="warm")
+# 7 Nov: was the Samdo star-trail still again (a near-identical dark still). Not a face: any unnamed Nepali man here would
+# read as Anup Rai. A hand with prayer beads on the Manaslu circuit, 24 Sep 2022 (P09).
+real(T("a04", "s"), "RM_P09", "77", "'the smiling Buddha': a hand with prayer beads, Manaslu circuit, Sep 2022 (P09; no face)", "",
+     kb=((1.05, 0, 0), (1.11, 0, -1)), grade="warm")
 punch(W("a04", "smiling Buddha", off=-0.4), T("a04", "e", 1.0), "the smiling Buddha", "Jost Kobusch, climber, on Anup Rai", "Row 77",
       base="Ep02-Punch-SmilingBuddha")
 real(T("a05", "s"), "RM_HELI", "78", "'Helicopters are close... the weather will not clear' (real; replaces AI_HELI_CLOUD)",
@@ -683,14 +821,14 @@ KP = T("a10", "s")
 comp(KP, "Ep02-News-Kantipur", "79", "Kantipur, rebuilt: the Nepali line, then 'Anup is unconscious.' on its spoken words",
      over={"enAt": r(T("a11", "s"), KP), "secondAt": 99})
 signal(T("a11", "s", -0.6), 0.55, 0.3, "radio motif: the hard crackle into 'Anup is unconscious.' (sound RC01)")
-black(T("a13", "s", -0.1), "'Anup Rai dies on the mountain.' near-black, slow snow", variant="snow")
-photo(T("a14", "s", -0.2), "range", "79b", "The Everest Chronicle's report over the range at dusk, dark (use 1/2)", ((1.08, 0, 0), (1.14, -1, -1)), grade="night")
+black(T("a13", "s", -0.1), "'Anup Rai dies on the mountain.' near-black, slow snow (<= 2 s)", variant="snow")
+photo(T("a13", "s", 1.9), "range", "79b", "The Everest Chronicle's report over the range at dusk, dark (use 1/2)", ((1.08, 0, 0), (1.14, -1, -1)), grade="night")
 punch(W("a14", "died due to", off=-0.35), T("a15", "e", 0.4), "died due to lack of timely rescue", "Everest Chronicle (a newspaper report)",
       "Verbatim from S25; the narration says it is not an official finding", base="Ep02-Punch-LostInPress")
 comp(T("a16", "s", -0.1), "Ep02-Stat-345", "80", "$345 a month on ink", over={"ground": "ink"})
 RET = T("a17", "s", -0.1)
-comp(RET, "Ep02-Map-SameHour-Return", "81", "The split map returns: 'probably within about an hour'; 'Lost in the press' lands over it",
-     over={"closingAt": r(W("a17", "probably within"), RET)})
+comp(RET, "Ep02-Map-SameHour-Return", "81", "The split map returns (a third framing, from higher and further north-east): 'probably within about an hour'; 'Lost in the press' lands over it",
+     over={"closingAt": r(W("a17", "probably within"), RET), "persp": persp("return", ((1.08, -2, 0), (1.13, -1, -1)))})
 punch(W("a19", "Lost in the press", off=-0.35), T("a19", "e", 0.9), "Lost in the press", "Alan Arnette, 28 Sep 2022", "Row 81 punchline (darker scrim: one focal point over the map)",
       base="Ep02-Punch-LostInPress", scrim=0.78)
 real(T("a19", "e", 0.9), "RM_TRACKS", "81b", "'Many people who hear this story ask one question first.'", "Ski tracks down a steep high face (illustrative)",
@@ -712,7 +850,7 @@ real(T("n06", "s"), "RM_HARDER", "84b", "'they may choose harder goals'", "A ste
 HO = W("n07", "deeper into", off=-1.6)
 comp(HO, "Ep02-Punch-HarderObjectives", "85", "Her 2019 words, on ink", over={"ground": "ink", "lines": [{"text": "deeper into harder objectives", "at": 1.25}]})
 creator(T("n08", "s"), "F2", "86", "'it left out the hired high-altitude workers': loads packed, hands only (own footage F2)",
-        "Loads strapped and weighed in a Kathmandu agency street, hands only")
+        "Loads strapped and weighed in a Kathmandu agency street, hands only", bg="BG_P21")
 real(T("n10", "s"), "RM_RIDGE_CLOUD", "86b", "'So the line of too much keeps moving.'", "A high ridge in moving cloud (illustrative)")
 
 # ---- The search --------------------------------------------------------------
@@ -733,22 +871,23 @@ real(T("q08", "s", 0.5), "RM_HELI_FLIGHT", "90", "'a pilot flew Morrison and a S
      "A helicopter flying high above cloud, no people visible (real footage)", label="Illustrative footage")
 ovl(W("q08", "a pilot", off=-0.2), T("q09", "s", -0.2), "Ep02-LowerThird-SearchFlight", "Names in small type (not over a person)")
 SF = T("q09", "s", -0.2)
-comp(SF, "Ep02-Map-SameHour-Preview", "90b", "'They found her.' The mountain from above, no markers (nothing of the recovery)",
-     over={"kicker": "", "upper": {"label": "", "sub": "", "altText": "", "alt": 8150, "at": 99},
-           "lower": {"label": "", "sub": "", "altText": "", "alt": 7000, "at": 99}, "gapAt": 99,
-           "tagAt": 99, "camera": {"tilt": [30, 38], "rotate": [80, 70], "scale": [1.1, 1.2]}}, nohold=True)
+# 7 Nov: was the terrain render again; now the upper Manaslu valley photographed on 28 September 2022, the day
+# she was found (P08). Nothing of the recovery.
+real(SF, "RM_P08", "90b", "'They found her.' The upper Manaslu valley, 28 Sep 2022 (P08; a trekker far off, no name card)", "",
+     kb=((1.04, 0, 0), (1.08, 0, -1)), grade="dusk")
 creator(T("q10", "s"), "F3", "91", "'cremated at Swayambhunath, here in Kathmandu' (own footage F3/F4; nothing of a cremation)",
-        "Swayambhunath: the stupa wide at first light, prayer wheels, butter lamps")
+        "Swayambhunath: the stupa wide at first light, prayer wheels, butter lamps", bg="BG_P24")
 
 # ---- What changed ----------------------------------------------------------
 WC = T("w01", "s")
 chapter(WC, "What changed")
-comp(WC, "Ep02-Card-DawaChhiring", "92", "2 Oct: Dawa Chhiring Sherpa, on his name",
-     over={"nameAt": r(W("w01", "Dawa Chhiring"), WC), "lines": [{"text": "Avalanche between Camp 1 and Camp 2", "at": r(W("w01", "between Camp One|between Camp 1"), WC)}]})
+comp(WC, "Ep02-Card-DawaChhiring", "92", "2 Oct: Dawa Chhiring Sherpa, on his name; his own photo (B04, B&W) on the right, so the name sits beside him",
+     under=("PP_B04", ((1.0, 0, 0), (1.04, 0, -1)), "bw", 0, "right"),
+     over={"ground": "none", "scrim": 0.25, "nameAt": r(W("w01", "Dawa Chhiring"), WC), "lines": [{"text": "Avalanche between Camp 1 and Camp 2", "at": r(W("w01", "between Camp One|between Camp 1"), WC)}]})
 DT = T("w02", "s")
 comp(DT, "Ep02-Dots-77of407", "93", "407 dots; 77 light on 'only seventy-seven'", over={"litAt": r(W("w02", "only seventy|only 77"), DT)})
 creator(T("w03", "s", 1.0), "F7", "94", "'Lalita Rai told...' eastern hills or a quiet lane at dusk, no faces (own footage F7)",
-        "Eastern-hills terraces at dusk, or a quiet Kathmandu lane; no faces, no houses")
+        "Eastern-hills terraces at dusk, or a quiet Kathmandu lane; no faces, no houses", bg="BG_V08_ROAD")
 punch(W("w04", "my life is broken", off=-0.4), T("w05", "s"), "…my life is broken.", "Lalita Rai, Anup Rai's widow · Thomson Reuters Foundation, Feb 2023",
       "Row 94 punchline", base="Ep02-Punch-LifeBroken")
 real(T("w05", "s"), "F8", "95", "'a Nepali guide named Pur Bahadur Yukta Gurung, from Laprak': Gorkha hills (own footage F8)",
@@ -759,14 +898,17 @@ ovl(T("w06", "s", 0.3), T("w06", "e", 0.5), "Ep02-LowerThird-Watson", "Name card
 YL = T("w07", "s")
 comp(YL, "Ep02-Card-YuktaLater", "95b", "Yukta Gurung, 1989-2026, his words on the spoken quote",
      over={"lines": [{"text": "1989–2026", "at": 1.0, "color": "mist"}, {"text": "“I thought I was dead.”", "at": r(W("w08", "I thought"), YL)}]})
-real(T("w09", "s"), "RM_BROADPEAK", "95c", "'he died in an avalanche on Broad Peak in Pakistan'", "Broad Peak, Karakoram (real CC photo; no people)",
-     label="Broad Peak, Pakistan")
+# 7 Nov: the Broad Peak placeholder gives way to the man himself (B05: Elite Exped's photo of him on a summit
+# ridge, cropped to face and rope; their flag's logo kept out as far as the crop allows).
+real(T("w09", "s"), "PP_B05", "95c", "'he died in an avalanche on Broad Peak in Pakistan': Yukta Gurung on a summit ridge (B05, B&W, contained)", "",
+     kb=((1.0, 0, 0), (1.05, 0, -1)), grade="bw", portrait="center")
 C26 = T("w11", "s")
 comp(C26, "Ep02-Card-2026", "97", "September 2026: two names on their words, then the season closed",
      over={"lines": [{"text": "Dhruba Jyoti Guha", "at": r(W("w12", "Dhruba"), C26), "size": 80},
                      {"text": "Fursemba Sherpa", "at": r(W("w12", "Fursemba"), C26), "size": 80},
                      {"text": "Season closed · 493 permit holders sent home", "at": r(W("w13", "closed"), C26), "size": 46, "color": "ice"}]})
-real(T("w14", "s"), "RM_CROWD", "97b", "'Four years earlier, the season had gone on.'", "A crowded high camp on Manaslu, many tents (real photo)")
+# 7 Nov: RM_CROWD (V06) looked the same as the 4:25 base-camp shot; now base camp at dusk (V02, 2016).
+real(T("w14", "s"), "RM_BC_DUSK", "97b", "'Four years earlier, the season had gone on.' Manaslu base camp at dusk, 2016 (V02)", "")
 
 # ---- 7. Close ----------------------------------------------------------------
 CL = T("x01", "s")
@@ -774,8 +916,9 @@ chapter(CL, "What would you have done?")
 wef(CL, "wide", "98a", "'Hilaree Nelson knew how to walk away from a mountain': her, silent and distant on stage (later in the wide clip)", push=1.06)
 SHOTS[-1]["_trim_override"] = 4.0
 comp(T("x03", "s", -0.2), "Ep02-Route-Pause", "98b", "'She did it on Manaslu on the 22nd': the pause marker, built", offset=3.4)
-creator(T("x04", "s"), "F5", "98c", "'if you don't go up for the right reasons...': prayer flags in wind (own footage F5)", "Prayer flags in wind against the hills")
-flow(T("x05", "s"), "SNOW_TENTS", "98", "'Put yourself at Camp 3 on the 26th' (use 2/2)", trim=0.5, rate=0.98)
+creator(T("x04", "s"), "F5", "98c", "'if you don't go up for the right reasons...': prayer flags in wind (own footage F5)", "Prayer flags in wind against the hills",
+        bg="BG_V01_FLAGS2")
+flow(T("x05", "s"), "SNOW_TENTS", "98", "'Put yourself at Camp 3 on the 26th' (use 2/2)", trim=0.5, rate=0.98, bg="BG_P17", bgkb=((1.18, -6, 2), (1.24, -7, 1)))
 FD = T("x07", "s", -0.2)
 comp(FD, "Ep02-Timeline-FourDays", "98d", "'Four days ago... too dangerous': the four days drawn",
      over={"events": [{"pos": 2 / 6, "lane": 1, "text": "“too dangerous”: she turns back", "at": r(W("x07", "too dangerous", off=-0.6), FD), "accent": True},
@@ -783,13 +926,13 @@ comp(FD, "Ep02-Timeline-FourDays", "98d", "'Four days ago... too dangerous': the
            "span": {"from": 2 / 6, "to": 1, "label": "four days", "at": 0.4}})
 real(T("x09", "s"), "RM_FIXED_ROPES", "98e", "'Fresh ropes are fixed to the top. Almost every other team is climbing.'",
      "Climbers on fixed ropes on Manaslu's upper slopes (real photo; no name card)")
-real(T("x11", "s"), "RM_SKIS_PACK", "98f", "'Your skis are strapped to your pack.'", "Skis strapped to a pack, close, at a high camp (real)")
-flow(T("x12", "s", -0.2), "TURNBACK_FOG", "99", "'You can walk away. Or you can go back up.' (use 2/2, later section)", trim=2.0)
+real(T("x11", "s"), "RM_SKIS_PACK", "98f", "'Your skis are strapped to your pack.'", "Skis strapped to a pack, close, at a high camp (real)", bg="BG_X02_END")
+flow(T("x12", "s", -0.2), "TURNBACK_FOG", "99", "'You can walk away. Or you can go back up.' (use 2/2, later section)", trim=2.0, bg="BG_V15_LINE")
 QQ = T("x14", "s", -0.15)
 comp(QQ, "Ep02-Text-Question", "100", "'What would you have done?' then the comment prompt in the 3 s of wind",
      over={"lines": [{"text": "What would you have done?", "at": 0.3}], "noteAt": r(T("x14", "e", 0.9), QQ)})
 creator(T("e01", "s"), "F9", "101", "Next episode: the Trishuli valley today (own footage F9; no flood images)",
-        "The Trishuli river and valley today, calm water, wide")
+        "The Trishuli river and valley today, calm water, wide", bg="BG_V08_ROAD2")
 ovl(W("e02", "Subscribe", off=-0.5), T("e02", "e", 0.8), "Ep02-SubscribeTag", "Closing subscribe tag", {"line": "Next: a flood, a school, one decision."})
 ME = T("o01", "s")
 chapter(ME, "Remembering")
@@ -798,7 +941,7 @@ comp(ME, "Ep02-Memorial", "102", "Memorial: the three names on their words, hold
 wef(T("o09", "s", -0.3), "o09a", "104", "Her last words, first piece: her face (black and white)")
 JOIN = T("o09", "s") + 2.267
 flow(JOIN, "RIDGE_DUSK", "105", "Second piece of her words over the empty ridge at dusk; crossfade on the hidden WEF join; HOLD 4",
-     ramp=[{"at": 0, "rate": 0.8}], flt=1.0, xfade=0.6)
+     ramp=[{"at": 0, "rate": 0.8}], flt=1.0, xfade=0.6, bg="RM_P25", bgkb=((1.3, 0, 8), (1.36, 0, 7)))
 punch(W("o09", "fine line", off=-0.5), T("o09", "e", 1.5), "a very fine line…", "Hilaree Nelson, 2018", "Row 104 punchline (the '…' marks the cut)",
       base="Ep02-Punch-FineLine")
 leak(JOIN + 1.0, 6.0, "warm", "left", 0.4, "the last light")
@@ -807,7 +950,7 @@ END_FROM = LAST
 _shot("endscreen", END_FROM, "—", "End screen; next episode = Trishuli (own footage F9 in the right slot)",
       props={"brand": "DECISION ALTITUDE", "leftLabel": "Watch next", "rightLabel": "Next episode",
              "rightTitle": "A flood, a school, and one decision", "showGuides": False},
-      teaserDesc="Trishuli valley today", teaserFrom=1.2, teaserSeconds=13.5)
+      teaserDesc="Trishuli valley today", teaserFrom=1.2, teaserSeconds=13.5, teaserBg="episodes/02/media/BG_V08_ROAD2.mp4")
 dip(END_FROM, "fade to the end screen", out=1.2, hold=0.1, inn=0.6)
 
 # ===========================================================================
@@ -852,6 +995,10 @@ for s in SHOTS:
             problems_pre.append(f"{s['id']} {s['key']} slowed to {s['rate']} (clip {avail:.1f} s for {s['seconds']:.1f} s)")
     s.pop("_srcSecs", None)
     s.pop("_trim_override", None)
+    if s.get("bg"):
+        secs = s["bg"].pop("_srcSecs", None)
+        if secs:
+            s["bg"]["rate"] = round(max(0.5, min(1.0, secs / s["seconds"])), 3)
 
 OVERLAYS.sort(key=lambda o: o["start"])
 for i, o in enumerate(OVERLAYS):
@@ -914,11 +1061,36 @@ rows += [f"- dip {mmss(g['at'])} ({g['at']:.2f}): {g['reason']}" for g in DIPS]
 # ---- audit ----
 problems: list[str] = list(problems_pre)
 uses: dict[str, list[float]] = {}
+vids: dict[str, list[tuple[float, str]]] = {}
 for s in SHOTS:
     if s["kind"] == "photo":
-        uses.setdefault(f"still {s['photo']}", []).append(s["start"])
+        uses.setdefault(f"still {PHOTO_SRC[s['photo']]}", []).append(s["start"])
     if s["kind"] == "flow":
         uses.setdefault(f"AI {s['clip']}", []).append(s["start"])
+    if s["kind"] == "media" and s.get("file"):
+        if s.get("isVideo"):
+            vids.setdefault(s["realId"], []).append((s["start"], s["key"]))
+        else:
+            uses.setdefault(f"still {s['realId']}", []).append(s["start"])
+    for b in (s.get("bg"), s.get("under")):
+        if b:
+            if b.get("isVideo"):
+                vids.setdefault(b["srcId"], []).append((s["start"], Path(b["file"]).stem + " (placeholder underlay)"))
+            else:
+                uses.setdefault(f"still {b['srcId']}", []).append(s["start"])
+# A real video's different sections are different pictures; the same section (same key) is a repeat:
+# at most twice and never within 90 s (playbook stills rule applied to clips).
+secs_used: dict[str, list[float]] = {}
+for k, ts in vids.items():
+    for t, key in ts:
+        secs_used.setdefault(key, []).append(t)
+for key, ts in secs_used.items():
+    ts.sort()
+    if len(ts) > 2:
+        problems.append(f"clip {key} used {len(ts)} times")
+    for a, b in zip(ts, ts[1:]):
+        if b - a < 90:
+            problems.append(f"clip {key} repeats after {b - a:.0f} s (< 90)")
 for k, ts in uses.items():
     if len(ts) > 2:
         problems.append(f"{k} used {len(ts)} times")
@@ -932,6 +1104,8 @@ clips = sorted({s["clip"] for s in SHOTS if s["kind"] == "flow"})
 for s in SHOTS:
     if s["kind"] == "flow" and s["sourceSeconds"] > 8.05:
         problems.append(f"{s['id']} AI {s['clip']} needs {s['sourceSeconds']} s of an 8 s clip")
+    if s["kind"] == "black" and s["seconds"] > 2.05 and s["row"] not in ("MR1", "MR2"):
+        problems.append(f"{s['id']} black for {s['seconds']:.1f} s (> 2)")
     if s["seconds"] < 0.25 and s["kind"] != "black":
         problems.append(f"{s['id']} is only {s['seconds']} s")
 # Holds: info graphics (maps, charts, timelines, columns, ridge) >= last build + 2.5 s on screen.
@@ -970,7 +1144,9 @@ rows += ["", "## Audit", "", f"- AI: {len(clips)} clips, {sum(1 for s in SHOTS i
          f"({mmss(ai_time)}); guide ~2:00 / ~15 clips", f"- Placeholders: real media {sum(1 for s in SHOTS if s['kind'] == 'media' and s['source'] == 'real' and not s.get('file'))} (real media placed: {sum(1 for s in SHOTS if s['kind'] == 'media' and s.get('file'))}), "
          f"creator footage {sum(1 for s in SHOTS if s['kind'] == 'media' and s['source'] == 'creator' and not s.get('file'))}, AI clips without a file "
          f"{sum(1 for s in SHOTS if s['kind'] == 'flow' and not s.get('file'))}",
-         "- Use counts: " + ", ".join(f"{k} x{len(v)}" for k, v in sorted(uses.items())),
+         "- Use counts (stills by source photo, crops included; AI clips): " + ", ".join(f"{k} x{len(v)}" for k, v in sorted(uses.items())),
+         "- Real video sources (sections; each a different part of the source): " + ", ".join(f"{k} x{len(v)}" for k, v in sorted(vids.items())),
+         f"- Black / near-black shots: " + ", ".join(f"{s['id']} {s['seconds']:.1f} s" for s in SHOTS if s["kind"] == "black"),
          f"- Word anchors that fell back to a proportional estimate: {', '.join(FALLBACKS) or 'none'}"]
 rows += [f"- PROBLEM: {p}" for p in problems] or ["- no problems"]
 (HERE / "edl_table.md").write_text("\n".join(rows) + "\n")

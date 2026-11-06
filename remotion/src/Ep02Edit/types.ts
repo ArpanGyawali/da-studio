@@ -20,6 +20,18 @@ type ShotBase = {
   label?: string;
 };
 
+// A real image/clip drawn under a placeholder card or a ground-"none" card (7 Nov 2026).
+export type Underlay = {
+  file: string;
+  isVideo?: boolean;
+  srcId?: string;
+  kb?: KenBurns;
+  rate?: number;
+  grade?: PhotoShot["grade"];
+  haze?: number;
+  portrait?: "center" | "right";
+};
+
 export type CompShot = ShotBase & {
   kind: "comp";
   composition: string;
@@ -29,6 +41,7 @@ export type CompShot = ShotBase & {
   rate: number;
   compSeconds: number;
   push?: number;
+  under?: Underlay;
 };
 
 export type PhotoShot = ShotBase & {
@@ -36,7 +49,7 @@ export type PhotoShot = ShotBase & {
   src: string;
   credit: string;
   kb: KenBurns;
-  grade: "ice" | "night" | "dusk" | "mono" | "warm";
+  grade: "ice" | "night" | "dusk" | "mono" | "warm" | "fall" | "bw";
   // 2.5D parallax: the lower (near) part of the frame moves this much more (in %).
   parallax?: number;
   // Drifting cloud / spindrift layer in front of the image.
@@ -59,6 +72,9 @@ export type FlowShot = ShotBase & {
   ramp?: RampSeg[];
   // Gentle hand-held float (px) on the AI plate, for a filmed feel.
   float?: number;
+  // Until the clip exists: a real image under a small "AI clip to come" tag (bgTag false: no tag).
+  bg?: Underlay;
+  bgTag?: boolean;
 };
 
 export type WefShot = ShotBase & {
@@ -85,6 +101,11 @@ export type MediaShot = ShotBase & {
   rate?: number;
   kb?: KenBurns;
   grade?: PhotoShot["grade"];
+  parallax?: number;
+  haze?: number;
+  bg?: Underlay;
+  // People photos (7 Nov 2026): contained over a blurred, darkened copy of themselves.
+  portrait?: "center" | "right";
 };
 
 export type BlackShot = ShotBase & { kind: "black"; variant?: "black" | "mono" | "snow" };
@@ -96,6 +117,7 @@ export type EndScreenShot = ShotBase & {
   teaserDesc: string;
   teaserFrom: number;
   teaserSeconds: number;
+  teaserBg?: string;
 };
 
 export type Shot = CompShot | PhotoShot | FlowShot | WefShot | MediaShot | BlackShot | EndScreenShot;

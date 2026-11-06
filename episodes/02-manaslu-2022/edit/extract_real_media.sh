@@ -34,3 +34,51 @@ pic RM_SOUTH_FACE  "$P/Manaslu_Himal_air_view.jpg"
 pic F8             "$P/Laprak.jpg"
 pic RM_SAMDO_2022  "$P/Breathtaking_samdo_village,_Manaslu_circuit_trek_Nepal.jpg"
 pic RM_MORRISON    "$P/Jim_Morrison_(mountaineer),_Colossus_Award,_Gdynia,_Poland.jpg"
+
+# ---- 7 Nov 2026 revision (creator's first review) -------------------------------------
+# Real shots that replace hard-to-read stills / near-repeats, and BG_* real images under the
+# placeholder cards (temporary: they let the creator judge pacing). Stills/crops: extract_crops.py.
+FME="crop=iw*0.86:ih*0.86:0:ih*0.14"   # V17: crop away the "fme" bug (top-right)
+V01="$V/yt_A1SAKQe_E-U_"*.mkv
+vid RM_FOG_PEAKS   "$V/pexels/pexels_31677824.mp4" 12.0 8.5
+vid RM_PUJA        "$V/yt_o5ffk_e39T4_"*.mkv 30.0 8.5
+vid RM_CAMP_2016   $V01 135.0 5.0 "$Z"
+vid BG_V01_ROPE    $V01 121.0 9.0 "$Z"
+vid BG_V14_RIDGE   "$V/yt_f_BDtpTlpA8_"*.mkv 0.0 5.0
+vid BG_V01_CAMPWIND $V01 189.0 6.0 "$Z"
+vid BG_V15_LINE    "$V/yt_bGjoiidfxcU_"*.mkv 14.0 6.0
+vid BG_V01_ICE     $V01 256.0 8.0 "$Z"
+vid BG_V17_CLIMB   "$V/yt_38ZUCf7EOVw_"*.mkv 408.0 5.0 "$FME"
+vid BG_V09_SIL     "$V/yt_iUofEP4De1A_"*.mkv 19.0 2.3
+vid BG_V01_CAMPWIND2 $V01 324.0 5.0 "$Z"
+vid BG_V01_JUMAR   $V01 351.0 8.0 "$Z"
+vid BG_X06_DRONE   "$V/pexels/pexels_19279025.mp4" 20.0 8.0
+vid BG_V14_CLOUD   "$V/yt_f_BDtpTlpA8_"*.mkv 6.0 6.0
+vid BG_V05_TENTS   "$V/yt_dCqP88vdcYQ_"*.mkv 35.0 10.0
+vid BG_V17_CLIMB2  "$V/yt_38ZUCf7EOVw_"*.mkv 550.0 6.0 "$FME"
+vid BG_V01_TENTS   $V01 243.0 8.0 "$Z"
+vid BG_V15_FACE    "$V/yt_bGjoiidfxcU_"*.mkv 2.0 6.0
+vid BG_X10_KTM     "$V/pexels/pexels_17437720.mp4" 1.0 14.0
+vid BG_V08_ROAD    "$V/yt_etkRJMQ5Oj0_"*.mkv 10.0 9.0
+vid BG_V01_FLAGS   $V01 148.0 7.0 "$Z"
+vid BG_V08_ROAD2   "$V/yt_etkRJMQ5Oj0_"*.mkv 40.0 14.0
+vid BG_V13_CAMP    "$V/yt_rz2NqKaVmC8_"*.mkv 0.0 6.0
+vid BG_V18_SNOW    "$V/yt_md1S-dM1Oq8_"*.mkv 137.0 6.5
+vid BG_V19_BC      "$V/yt_E0xgbYdroEY_"*.mkv 20.0 5.0
+vid BG_V18_BC      "$V/yt_md1S-dM1Oq8_"*.mkv 10.0 6.0
+vid BG_X02_END     "$V/pexels/pexels_35431339.mp4" 8.4 2.7
+# (second pass, same day: spread V01/V18 so no source video returns within 90 s)
+vid RM_BC_DUSK     "$V/yt_jguY5NfODRU_"*.mkv 8.0 3.5
+vid BG_V07_C3      "$V/yt_A-fc0BObmLw_"*.mkv 57.0 3.5
+vid BG_V13_FACE    "$V/yt_rz2NqKaVmC8_"*.mkv 16.0 6.0
+vid BG_V09_FLAGS   "$V/yt_iUofEP4De1A_"*.mkv 0.0 4.3
+vid BG_V09_CLOUD   "$V/yt_iUofEP4De1A_"*.mkv 38.0 5.0
+# (third pass, after a frame check of every underlay: no faces, title cards, burnt-in captions or logos.
+#  V01 times re-read from a 6 s contact sheet; real_media.md's V01 section list is approximate.)
+vid BG_V01_SERAC1  $V01 66.5 5.0 "$Z"
+vid BG_V01_SERAC2  $V01 205.0 5.0 "$Z"
+vid BG_V01_CLOUDSEA $V01 199.5 3.5 "$Z"
+vid BG_V01_SIL     $V01 132.0 5.0 "$Z"
+vid BG_V01_SERAC3  $V01 340.0 5.0 "$Z"
+vid BG_V01_FLAGS2  $V01 151.0 5.0 "$Z"
+vid BG_X04_PEAK    "$V/pexels/pexels_29633317.mp4" 4.5 3.5

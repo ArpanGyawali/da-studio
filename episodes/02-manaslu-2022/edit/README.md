@@ -30,6 +30,9 @@ leaks / archive look / AI look / placeholders / rope line, `registry.ts`, `types
 ```
 cd remotion
 export PATH=/data/gpfs/projects/punim0406/anaconda3/envs/node22/bin:$PATH
+python3 ../scripts/terrain_manaslu.py persp                 # only if a terrain framing changes (4 plates, ~45 s)
+bash ../episodes/02-manaslu-2022/edit/extract_real_media.sh  # new real clip sections / underlays (skips existing)
+python3 ../episodes/02-manaslu-2022/edit/extract_crops.py    # new still crops / people photos (skips existing)
 python3 ../episodes/02-manaslu-2022/edit/build_edl.py      # after any narration or edit change
 npx eslint src/Ep02Edit && npx tsc --noEmit
 check_project_usage                                         # stop if punim0406 files > 985k
@@ -62,6 +65,78 @@ slots). When the sound team's mix exists, pass `AUDIO=episodes/02/<path to the m
 footage are picked up automatically from `public/episodes/02/media/<key>.(mp4|jpg)` or `footage/<key>.(mp4|jpg)` — the
 key is the placeholder's tag (e.g. `RM_HELI`, `F3`); stills get a default slow push, video plays from 0.
 
+
+## Change log
+
+### v2, 7 Nov 2026: after the creator's first review of `Ep02-Episode_preview_540p_mix_v1.mp4`
+
+Same narration timeline (04:57) and the same sound mix v1; programme length unchanged (18:05.6), chapters and
+mid-rolls unchanged. 151 shots (was 147). Audit: 0 problems. AI on screen 1:57 (13 clips, 20 placements; FACE_EMPTY
+is now a real photo). Renders: `Ep02-Episode_preview_540p_mix_v2.mp4`, `v2_1080p_0000-0020.mp4`,
+`v2_1080p_0920-1040.mp4` (all in punim0406 `da_render/ep02_edit/`).
+
+**1. The terrain (creator: "too dark, too low, couldn't figure out what it is", 0:06, 10:22).**
+- New renderer `scripts/terrain_manaslu.py persp`: a daylight perspective view of the massif from the Samagaon
+  (ENE) side, Copernicus GLO-30, high late-morning sun (SE, 46°), bright snow, the summit pyramid against a pale sky,
+  distance and valley haze; a faint bump texture on the light only (GLO-30 is smooth on snow; heights untouched).
+  Four framings, none repeated: `persp_preview` (promise, 0:40, with the small label "Manaslu · 8,163 m"),
+  `persp_hero` (10:21), `persp_built` (10:37), `persp_return` (12:28). `TerrainSplit` has a `persp` mode: orange
+  dot on the summit, ice dot at the ~7,000 m point in the C3–C4 band, dotted level line to the point under the summit
+  at 7,000 m, the white 1,100+ m gap, a south arrow; labels on dark boxes; slow push.
+- Cold open 0:06 (s003): the Samagaon close-up (the famous pyramid), slow push with depth and haze, caption
+  "Manaslu · 8,163 m". To keep that photo at two uses, 4:16 "the mountain said no" moved to the Birendra Lake peaks
+  crop (P10).
+- "They found her" 14:37: the terrain is replaced by P08, the upper Manaslu valley photographed on 28 Sep 2022.
+  Terrain now appears only at the four map moments.
+
+**2. The fall, 9:33–10:21 (creator: grey placeholder, ~8 s black, the punchline alone on black ~11 s).**
+| Time | Was | Now |
+| --- | --- | --- |
+| 9:33 "I skied first…" | typed on flat mono | typed over P02 (Manaslu's shadow from ~8,000 m), dark |
+| 9:39.8 speck, HOLD 3 (silence) | grey plate, dotted stripe | P11 (a real snow face below Manaslu's summit, from Samdo), dark, "Reconstruction"; a 7 px dark dot slides 1.8 s from 0.6 s and is gone. The AI SPECK file still replaces it automatically |
+| 9:43 "triggered a small avalanche" | 6 s near-black | P25 (Manaslu at first light) drained to near-mono, push-in, falling snow |
+| 9:49 "swept off her feet…" | punchline alone on black 11.6 s | P10 (the high snow faces) dark, push, spindrift; the punchline types over it |
+| 9:59.6 pause | 4 s near-black | 1.2 s near-black |
+| 10:00.8 "fell over five thousand feet" | (black) | P05, the massif above cloud, tilting down into the cloud |
+| 10:04.9 "does not survive the fall" | AI FACE_EMPTY placeholder | P06, the empty face (real plate), cloud drifting |
+| 10:11.2 HOLD 2 | (on the placeholder) | 1.9 s black, the only full black |
+| 10:13 "Only Morrison has given…" | ISS night still (unreadable) | Pexels X07, peaks in drifting fog |
+
+**3. Audit: unreadable in 2 s, or repeated.**
+- 7:49 "But higher up": second orbit crop → P03 (a climber on the fixed rope near Manaslu's top, 2011, captioned;
+  anonymous, masked). **Creator check:** a real climber right after "Nelson and Morrison keep climbing".
+- 4:52 and 11:31: the Samdo star-trail still twice (read as night sky) → 4:52 the Samagaon gateway chorten under
+  Manaslu (P13); 11:31 "the smiling Buddha" → a hand with prayer beads, Manaslu circuit, Sep 2022 (P09). No face:
+  any unnamed Nepali man there would read as Anup Rai.
+- 15:58 "the season had gone on": V06 tents looked the same as 4:25 → V02, Manaslu base camp at dusk, 2016.
+- 12:08 "Anup Rai dies on the mountain.": near-black shortened 2.8 → 2.0 s.
+- Audit extended: stills counted per source photo (crops included, underlays included); every real clip section
+  ≤ 2 uses and never within 90 s; any black > 2 s outside the mid-rolls is a problem.
+- Kept on purpose: the orbit views at 2:07 (with the मनास्लु label) and 2:20/11:06 (under a card / punchline); the
+  ridge and route diagrams return as builds, not repeats.
+
+**4. Placeholders look intentional.** All 20 AI placements, 7 creator-footage slots, 4 real-media gaps and the
+end-screen teaser now play a real underlay with a small tag (see "Placeholders"). Every underlay was frame-checked:
+no faces, title cards, burnt-in captions or legible logos (the first picks from V01/V07/V18/V09/V15 failed and
+were swapped; `real_media.md`'s V01 section times are approximate, the 6 s sheet was used instead).
+
+**5. People (from `../visuals/people_media.md`, Tier B, creator decision 7 Nov):** five photos, one use each,
+B&W, slow push, captions honest; the low-resolution and portrait-shaped ones contained over a blurred copy.
+| Time | Line | Photo | On screen |
+| --- | --- | --- | --- |
+| 1:12 | "she and her partner, Jim Morrison" | B02, their selfie (Morrison's Instagram) | caption "Jim Morrison and Hilaree Nelson" (both in frame); then Lhotse from "first ski descent" |
+| 1:56 | "So in 2022 she was trying again" | B01, Hilaree by a mani wall (her Facebook) | caption "Hilaree Nelson, Nepal, 2022"; Everest North Face moves to "They wanted to ski…" |
+| 11:26 | "he stood on top of Everest, for the fourth time" | B03, Anup Rai with Montanari and Lanfri | caption "Anup Rai with Luca Montanari and Andrea Lanfri, spring 2022" (which man is Anup is **[VERIFY]**: no name card); replaces the ep01 Everest still |
+| 14:45 | "another avalanche killed Dawa Chhiring Sherpa" | B04, his own photo | on the right of his fact card (ground "none"), his name beside him |
+| 15:31 | "he died in an avalanche on Broad Peak" | B05, Yukta Gurung on a summit ridge (Elite Exped) | cropped to face (flag logo out), caption with his name; replaces the Broad Peak placeholder |
+Not used: A02 Harila (her line sits inside the 20–22 Sep timeline build), B06/B07, ALT-1 (never near the fall).
+
+**Still waiting on the creator:** approve the new on-screen wording ("Manaslu · 8,163 m", the five people captions,
+the placeholder tags); the B02/B03/B04/B05 permissions (people_media.md "Ask in person"); B03 identity; the 13 AI
+clips (SPECK, the DP2 sequence, RIDGE_DUSK…: underlays are temporary) and whether FACE_EMPTY stays a real photo;
+creator footage F1–F9; the P03 choice at 7:49; credits for the new items in sources.md / the pinned comment (P02,
+P03, P05, P06, P08, P09, P10, P11, P13, P25, X04, X07, V02 and every underlay that survives into the final).
+
 ## How the cut works (editorial)
 
 - **Her WEF talk, black and white.** All four WEF clips are full-frame B&W with subtle film grain, a faint gate weave
@@ -77,15 +152,17 @@ key is the placeholder's tag (e.g. `RM_HELI`, `F3`); stills get a default slow p
   ("But higher up…"), the crackle RC01 into "Anup is unconscious.", and the search transmissions RT02.
 - **Summit-day instrument.** `Ep02-Altimeter-SummitDay` top-right from "But higher up" to "One experienced guide…":
   Camp 4, then 10:42 · 8,163 m (Morrison's account) on the spoken "ten forty-two". Steps between sourced values only.
-- **The climax.** "I skied first…" typed on mono → the SPECK plate on the first frame of the sound team's total
-  silence (G02, 579.78 s); the dot shows 1.8 s from 0.6 s in → near-black with slow snow under Morrison's words →
-  "swept off her feet" typed → near-black → the empty face for "does not survive the fall" + the hold. Nothing else.
+- **The climax (revised 7 Nov, see the change log).** Real, dark-graded photographs of Manaslu with falling snow, slow
+  pushes, total silence only in the 3 s HOLD (G02), no black longer than 2 s: "I skied first…" typed over the 8,000 m
+  shadow photo → the speck on a real snow face (temporary plate, "Reconstruction") → Manaslu at first light → "swept
+  off her feet" typed over the high faces → 1.2 s near-black → the massif above cloud, tilting down → the empty face →
+  1.9 s black (HOLD 2) → peaks in drifting fog.
 - **The hero: the same hour.** A 0.6 s dip, then `Ep02-Map-SameHour` starts on the sound team's STING2 (621.26 s) with a
   sweeping camera (tilt 64→55°, rotate 64→44°, scale 1.0→1.24), an ice light leak, her stick on "hers", the avalanche
-  stick on "At about the same time", the 1,100+ m gap on "more than a thousand metres". The map returns built (camera
-  continuing) for the time-hedge tag on "eleven thirty", and once more for "probably within about an hour" / "Lost in
-  the press". The cold open and the search use the same real terrain with no markers (a slow sweep; "They found her"
-  shows only the mountain from above).
+  stick on "At about the same time", the 1,100+ m gap on "more than a thousand metres". The map returns built for
+  the time-hedge tag on "eleven thirty", and once more for "probably within about an hour" / "Lost in the press".
+  Since 7 Nov the map is a daylight perspective view of the massif (four different framings: promise preview, hero,
+  built, return), not the tilted relief; the cold open and "They found her" use real photographs instead.
 - **Motion with intent.** Stills move slowly (eased Ken Burns, < 8 % per shot) and, on mountain photos, get a fake
   2.5D parallax (a feathered near layer that slides further than the far layer) and drifting haze/spindrift. The summit
   photo draws the fixed rope to the crown on "Now a rope ran all the way to the top". AI clips get a gentle hand-held
@@ -113,8 +190,10 @@ key is the placeholder's tag (e.g. `RM_HELI`, `F3`); stills get a default slow p
 
 ## Placeholders still in the cut
 
-Every placeholder is a labelled dark card ("AI clip · ID", "Real media · being sourced · key", "Creator footage · to
-film · F#") with one line saying what goes there. Counts and times are in `edl_table.md`.
+Since 7 Nov every placeholder plays a real, faceless image underneath (a still or a section of a real clip, the
+`BG_*` keys in `build_edl.py`) with a small bottom-right tag ("AI clip to come · ID", "Real media being sourced · key",
+"Creator footage to come · F#") and one line saying what goes there, so the pacing can be judged. Underlays are
+temporary and never carry a "Reconstruction" tag (except the speck plate). Counts and times are in `edl_table.md`.
 
 - **AI clips:** all 14 placed clips (21 placements, ~2:05 on screen; SLOPE_RELEASE is a spare). Prompts:
   `../flow/prompts.md` (rewritten 6 Nov, incl. the creator's DP2 ski-mountaineer sequence).
