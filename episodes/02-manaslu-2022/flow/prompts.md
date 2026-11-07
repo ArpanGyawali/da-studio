@@ -118,3 +118,23 @@ LINE_C3C4's second half and the summit's last seconds to real media to get there
    ```
 4. Look at frames of every clip against the reject list (faces, figures on snow, logos, borders), then re-run
    `python3 episodes/02-manaslu-2022/edit/build_edl.py` (it records the file) and render stills around each placement.
+
+---
+
+## Creator test notes and revised prompts (7 Nov 2026)
+
+Lessons from Flow tests: anchor every shot to a real Manaslu camera position and real features; describe what is still in positive words ("old, settled, undisturbed snow") instead of "no avalanche"; give every movement a physical cause; far + phone-camera for real events; one action per clip, split complex actions into A/B clips; for direction of travel, place the camera so the action reads (above = going away = retreat).
+
+### EMPTY FACE (after the fall) — revised
+Real documentary footage filmed on a tripod from Samagaon village, Nepal, at 3,500 m, looking up at Manaslu (8,163 m). Very long telephoto lens, about 600 mm, locked off, no camera movement. The frame shows only the upper northeast face of Manaslu: wide fields of old, settled snow, blue-grey ice cliffs and serac bands, dark rock ribs, and the sharp summit ridge against a deep blue sky. Late-morning sun from the right, crisp natural colours, light atmospheric haze from the long distance. A few small white clouds drift slowly from left to right across the lower face and cast soft moving shadows. The snow surface is completely still and undisturbed; nothing on the mountain moves except the cloud shadows. No people, no tents, no animals. Shot in 4K on a cinema camera, realistic, fine detail, slight natural lens softness. Audio: distant steady wind only, no music.
+
+### RIDGE AT DUSK (memorial ending) — revised
+Real documentary footage filmed on a tripod from Manaslu Base Camp (4,800 m), long telephoto lens, locked off. Manaslu's twin summit crest and long corniced ridge at dusk, the last pink-orange light fading on the highest snow while the lower face is already in blue shadow. The sky goes from pale orange to deep blue, with the first stars faint. The snow is still and quiet; only the light changes slowly. No people, no tents, no text. Realistic, natural colours, cinema camera, 4K. Audio: soft wind only.
+
+### SLOPE RELEASE (avalanche) — revised
+Amateur documentary footage filmed on a phone from Camp 2 on Manaslu, Nepal, zoomed in across a wide glacier basin toward a broad snow slope about two kilometres away, below a band of blue-grey ice cliffs. Slight handheld shake, small zoom adjustments, phone exposure that briefly brightens as the white cloud grows. For the first two seconds nothing moves. Then a large block of ice breaks off the ice cliff and falls onto the slope. Where it lands, the whole snow surface below begins to slide downhill together as one sheet, slowly at first, while a white powder cloud lifts off the front and grows larger and larger, rolling down the slope and spreading sideways like a slow wave. Because it is so far away, everything appears slow and heavy. Thin clouds of loose snow drift in the wind on the edges. Cold, flat morning light, light haze over the long distance, realistic scale, no people, no tents, no text. Audio: wind, then a deep, distant rumble arriving late, a muffled exclamation from someone near the camera.
+
+### TURNBACK (22 Sep) — revised (or split A/B)
+Real documentary footage on a steep snow slope at very high altitude on Manaslu, thick fog and heavy falling snow. The camera is on the slope ABOVE two climbers, looking down the fixed rope; far below, through the fog, two small yellow tents of a high camp are faintly visible. First: the two climbers in plain charcoal down suits, hoods up, faces fully covered by goggles and buffs, are climbing up the rope toward the camera, slowly, heads down, snow piling on their shoulders. They stop. The front climber lifts his head and looks up the slope past the camera at the snow above, for a long moment. He shakes his head slightly. Then both turn around to face downhill and start walking back DOWN the fixed rope, away from the camera, one hand sliding on the rope, steady and deliberate, getting smaller as they descend toward the tents in the fog. Handheld, gentle breathing movement, flat grey light, highly realistic, plain gear with no logos, no faces visible. Audio: wind, falling snow hiss, crampons crunching.
+- Split option A: same scene, they climb toward camera, stop, look up (end on the look).
+- Split option B: same scene, they turn and walk away down the rope toward the tents, getting smaller.
