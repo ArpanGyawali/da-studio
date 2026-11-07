@@ -38,7 +38,7 @@ Explainer and data episodes (`death-zone`, `deadliest-peak`) do not fit the 7 be
 
 ## Tone and safety
 - Calm, serious narrator. Respect the dead: full names, no mockery, no blame without evidence.
-- Never show bodies or graphic injury. No shock thumbnails of real victims.
+- Never show bodies or graphic injury. No shock thumbnails of real victims. Distant, unidentifiable rescue/aftermath footage is fine (creator, 7 Nov 2026): rescuers digging seen wide, a helicopter or stretcher far away, people helping someone walk; never a visible body or body bag, a person lying still in debris, visible injury, close-ups of victims, the recovery, or grieving family (YouTube limits ads and age-restricts that).
 - Medical content is educational only: naming a drug or treatment is fine (e.g. dexamethasone, supplemental oxygen), but no doses or flow rates, and no "what you should do" advice.
 - No AI persona presented as an expert. The narrator is a narrator.
 - Narration (decided 25 Oct 2026): AI narrator voice = Chatterbox voice transfer from the synthetic Kokoro voice am_onyx (no real person cloned; never the creator's own clone). Episodes using it, or any realistic Flow/Veo clips, must tick YouTube's "altered or synthetic content" box.

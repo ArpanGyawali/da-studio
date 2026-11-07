@@ -64,6 +64,11 @@ RESPELL = [  # (script spelling, TTS input): see the pronunciation list in recor
 ]
 
 
+# Per-line TTS input overrides. w08b (N3): with the nickname in quote marks every take paused after "Yukta"
+# ("Pur Bahadur Yukta, | Gurung from Laprak"), so the model gets it without the marks.
+TTS_OVERRIDE = {"w08b": "Poor Bahadur Yookta Gurung, from Laprak, kept climbing."}
+
+
 def tts_text(text, raw=False):
     t = text
     if raw:
@@ -360,11 +365,13 @@ AP_WIDEN = {",": 0.28, ":": 0.32, ";": 0.32, ".": 0.32, "…": 0.42}   # [SLOW]/
 # Chatterbox's own pace. d22 also gets a pace target (round 1 ran 282 wpm on a five-word reveal).
 AP_OVERRIDE = {"p02": (0.62, 0.12, 0.72), "f03": (0.72, 0.12, 0.75), "f06": (0.72, 0.12, 0.75),
                "d22": (0.80, 0.15, 0.75)}
-AP_TARGET_EXTRA = {"d22": 150}
+AP_TARGET_EXTRA = {"d22": 150, "k12a": 135}   # k12a = N1 (v5.4), "taut, quiet, ~135 wpm"
 AP_MAX_WPM = 190     # any other line: tempo eases a take faster than this (after 0.92) down to it, not below 0.84
 
 
 def ap_target(r):
+    if "ASIS" in r["cues"]:
+        return None
     if r["id"] in AP_TARGET_EXTRA:
         return AP_TARGET_EXTRA[r["id"]]
     for tag in ("LOW", "SLOW", "QUESTION"):

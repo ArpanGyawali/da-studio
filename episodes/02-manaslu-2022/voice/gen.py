@@ -35,7 +35,7 @@ def main():
         p = L.params(r, "A" if v in ("N", "N2") else v)
         d = L.BULK / "takes" / v / r["id"]
         d.mkdir(parents=True, exist_ok=True)
-        text = r.get("tts") or L.tts_text(r["text"], r.get("raw", False))
+        text = r.get("tts") or L.TTS_OVERRIDE.get(r["id"]) or L.tts_text(r["text"], r.get("raw", False))
         for seed in (L.seeds_for(r, rnd)[:4] if v in ("N", "N2") else L.seeds_for(r, rnd)):
             out = d / f"s{seed}.wav"
             if out.exists():

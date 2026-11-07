@@ -18,6 +18,8 @@ type ShotBase = {
   xfade?: number;
   // Honest caption bottom-left (place / "Illustrative footage"); never a credit.
   label?: string;
+  // PRIVATE REVIEW CUT only (edl_review.json): kit ID + owner, or licence + OK, drawn in a corner.
+  reviewTag?: string;
 };
 
 // A real image/clip drawn under a placeholder card or a ground-"none" card (7 Nov 2026).
@@ -155,4 +157,6 @@ export type Edl = {
   dips: Dip[];
   signals: Signal[];
   leaks: Leak[];
+  // PRIVATE REVIEW CUT (edl_review.json): burn "REVIEW ONLY · NOT FOR UPLOAD" into every frame.
+  review?: boolean;
 };

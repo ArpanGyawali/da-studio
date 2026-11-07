@@ -82,7 +82,7 @@ import { durationInSeconds, HEIGHT, WIDTH } from "./TurnaroundTimeline/layout";
 import { TurnaroundTimeline } from "./TurnaroundTimeline/TurnaroundTimeline";
 import { ShortsCompositions } from "./Shorts";
 import { Ep02Compositions } from "./Ep02/compositions";
-import { Episode02, episode02Metadata, episode02Schema } from "./Ep02Edit/Episode02";
+import { Episode02, episode02Metadata, Episode02Review, episode02ReviewMetadata, episode02Schema } from "./Ep02Edit/Episode02";
 import {
   turnaroundTimelineSchema,
   type TurnaroundTimelineProps,
@@ -173,6 +173,20 @@ export const RemotionRoot: React.FC = () => {
           component={Episode02}
           schema={episode02Schema}
           calculateMetadata={episode02Metadata}
+          durationInFrames={32000}
+          fps={30}
+          width={1920}
+          height={1080}
+          defaultProps={{
+            audioSrc: "episodes/02/voice/ep02_narration_AP.mp3",
+          }}
+        />
+        {/* PRIVATE REVIEW CUT, never published: edit/edl_review.json (build_edl.py --review), watermarked. */}
+        <Composition
+          id="Ep02-Episode-Review"
+          component={Episode02Review}
+          schema={episode02Schema}
+          calculateMetadata={episode02ReviewMetadata}
           durationInFrames={32000}
           fps={30}
           width={1920}

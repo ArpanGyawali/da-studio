@@ -26,10 +26,12 @@ const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
 
 log("bundling…");
 const serveUrl = await bundle({ entryPoint: path.join(root, "src/index.ts"), publicDir: path.join(root, "public") });
-const composition = await selectComposition({ serveUrl, id: "Ep02-Episode", inputProps });
+// COMP=Ep02-Episode-Review renders the PRIVATE review cut (edl_review.json); default: the publishable cut.
+const compId = process.env.COMP ?? "Ep02-Episode";
+const composition = await selectComposition({ serveUrl, id: compId, inputProps });
 const fps = composition.fps;
 const total = composition.durationInFrames;
-log(`Ep02-Episode: ${total} frames, ${(total / fps).toFixed(2)} s, audio ${composition.props.audioSrc}, scale ${scale}`);
+log(`${compId}: ${total} frames, ${(total / fps).toFixed(2)} s, audio ${composition.props.audioSrc}, scale ${scale}`);
 
 const video = {
   timeoutInMilliseconds: 120000,

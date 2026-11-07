@@ -13,11 +13,12 @@ import {
 } from "remotion";
 import { z } from "zod";
 import edlJson from "../../../episodes/02-manaslu-2022/edit/edl.json";
+import edlReviewJson from "../../../episodes/02-manaslu-2022/edit/edl_review.json";
 import { EpisodeFinishContext, Grain, Vignette } from "../brand/Atmosphere";
 import { ReconstructionTag } from "../Ep02/Cards";
 import { Dips } from "../Episode/overlays";
 import { TimeRemap } from "../Episode/shots";
-import { Caption, LeakLayer, SignalLayer } from "./fx";
+import { Caption, LeakLayer, ReviewTag, ReviewWatermark, SignalLayer } from "./fx";
 import { COMPONENTS02 } from "./registry";
 import {
   BlackView,
@@ -33,7 +34,9 @@ import type { Edl, Overlay, Shot } from "./types";
 // Episode 02 (Manaslu 2022): the whole cut as one composition, "Ep02-Episode".
 // Reads episodes/02-manaslu-2022/edit/edl.json (build_edl.py). Audio = the mix if the
 // sound team has made one, else the narration (with her WEF voice in its slots).
-const EDL = edlJson as unknown as Edl;
+const EDL_MAIN = edlJson as unknown as Edl;
+// PRIVATE REVIEW CUT (never published): permission-pending media in context, watermarked, every borrowed item tagged.
+const EDL_REVIEW = edlReviewJson as unknown as Edl;
 
 export const episode02Schema = z.object({
   audioSrc: z.string(),
@@ -41,11 +44,15 @@ export const episode02Schema = z.object({
 });
 export type Episode02Props = z.infer<typeof episode02Schema>;
 
-export const episode02Metadata: CalculateMetadataFunction<Episode02Props> = async ({ props }) => {
-  const audioSeconds = await getAudioDurationInSeconds(staticFile(props.audioSrc));
-  const end = Math.max(audioSeconds, EDL.programmeEnd);
-  return { durationInFrames: Math.ceil(end * EDL.fps), props: { ...props, audioSeconds } };
-};
+const metadataFor =
+  (EDL: Edl): CalculateMetadataFunction<Episode02Props> =>
+  async ({ props }) => {
+    const audioSeconds = await getAudioDurationInSeconds(staticFile(props.audioSrc));
+    const end = Math.max(audioSeconds, EDL.programmeEnd);
+    return { durationInFrames: Math.ceil(end * EDL.fps), props: { ...props, audioSeconds } };
+  };
+export const episode02Metadata = metadataFor(EDL_MAIN);
+export const episode02ReviewMetadata = metadataFor(EDL_REVIEW);
 
 // A file dropped in later replaces its placeholder without rebuilding the EDL:
 // AI clips as flow/AI_CLIP_<ID>.mp4; real media / creator footage as media/<key>.(mp4|jpg)
@@ -105,7 +112,7 @@ const OverlayView: React.FC<{ o: Overlay }> = ({ o }) => {
   );
 };
 
-export const Episode02: React.FC<Episode02Props> = ({ audioSrc }) => {
+const EpisodeCut: React.FC<Episode02Props & { EDL: Edl }> = ({ audioSrc, EDL }) => {
   const { fps, durationInFrames } = useVideoConfig();
   const f = (s: number) => Math.round(s * fps);
   const shots = EDL.shots;
@@ -163,11 +170,27 @@ export const Episode02: React.FC<Episode02Props> = ({ audioSrc }) => {
           <Vignette strength={0.45} force />
           <Grain opacity={0.045} force />
         </SignalLayer>
+        {EDL.review
+          ? shots.map((s) => {
+              const from = f(s.start);
+              const dur = Math.min(f(s.end) - from, durationInFrames - from);
+              if (dur <= 0 || !s.reviewTag) return null;
+              return (
+                <Sequence key={`r-${s.id}`} from={from} durationInFrames={dur} name={`review tag ${s.id}`}>
+                  <ReviewTag text={s.reviewTag} />
+                </Sequence>
+              );
+            })
+          : null}
+        {EDL.review ? <ReviewWatermark /> : null}
       </AbsoluteFill>
       <Audio src={staticFile(audioSrc)} />
     </EpisodeFinishContext.Provider>
   );
 };
+
+export const Episode02: React.FC<Episode02Props> = (p) => <EpisodeCut {...p} EDL={EDL_MAIN} />;
+export const Episode02Review: React.FC<Episode02Props> = (p) => <EpisodeCut {...p} EDL={EDL_REVIEW} />;
 
 const FadeIn: React.FC<{ seconds: number; children: React.ReactNode }> = ({ seconds, children }) => {
   const frame = useCurrentFrame();

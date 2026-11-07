@@ -1,10 +1,12 @@
 id,wpm,target,tempo,widened_s,f0_range_st,loud_spread_db,text
-p02,141.8,126,0.75,0.28,9.98,8.46,"Before this morning is over, you will stand where she stood at Camp Three, and decide if you would have gone back up."
-d22,184.2,150,0.8,0.0,8.13,9.17,And she goes back up.
+p02,141.9,126,0.75,0.28,9.98,8.46,"Before this morning is over, you will stand where she stood at Camp Three, and decide if you would have gone back up."
+d22,184.3,150,0.8,0.0,8.13,9.17,And she goes back up.
+k12a,135.3,135,0.923,0.28,8.7,9.38,"Below her skis, the ridge drops away on both sides."
 k15,135.2,132,0.8,0.56,10.6,6.08,"He wrote: ""I skied first, and after a few turns Hilaree followed…"""
 f01,133.2,132,0.8,0.0,7.0,6.72,Morrison said she triggered a small avalanche as she followed him down.
 f02,138.7,132,0.92,0.28,12.23,8.09,"In his words: ""She was swept off her feet and carried down a narrow snow slope down the south side… of the mountain."""
 f03,136.7,135,0.8,0.0,4.0,8.22,He wrote that she fell over five thousand feet.
+f03b,134.7,135,0.828,0.28,5.76,5.98,"About fifteen minutes later, her expedition company gets the call."
 f04,126.0,126,0.839,0.0,9.6,7.3,Hilaree Nelson does not survive the fall.
 f05,134.9,135,0.878,0.0,10.08,7.71,Only Morrison has given a full first-hand account.
 f06,152.7,135,0.8,0.0,8.55,8.96,And the first reports will not agree with him.

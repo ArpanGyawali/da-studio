@@ -181,11 +181,27 @@ def sequence(alts=()):
     return rows
 
 
+FROZEN = FULL / "timeline_AP_v53.csv"   # v5.4 restructure (7 Nov): every kept line keeps its v5.3 gap exactly
+
+
 def assemble(rows, pk, tag=""):
     rng = random.Random("full-AP")
+    rng_new = random.Random("full-AP-v54")
+    frozen = {}
+    if FROZEN.exists():
+        frozen = {e["id"]: (float(e["gap_after"]), e["after_cue"]) for e in csv.DictReader(open(FROZEN))}
     items = []
     for i, r in enumerate(rows):
-        g = L.gap_after(r, "A", None, rng) if i + 1 < len(rows) else 1.5
+        if frozen:
+            f = frozen.get(r["id"])
+            if f and f[1] == (r["after"] or "-"):
+                g = f[0]
+            else:
+                g = L.gap_after(r, "A", None, rng_new)
+        else:
+            g = L.gap_after(r, "A", None, rng)
+        if i + 1 == len(rows):
+            g = 1.5
         if "WEF" in r["cues"]:
             items.append({"r": r, "x": B.wef_clip(r), "wef": True, "g": g, "cut": [], "added": 0.0})
         else:

@@ -1,6 +1,6 @@
 # Recording copy: Manaslu 2022 (episode 02), English narration
 
-From `../script.md` **draft v5.3 (READY TO RECORD; v5.2 + the four approved tweaks: promise split, rope-fixing team, climbing writer, Camp 4 split)**: cold open Option A, promise, beats 2–7, both lenses, both
+From `../script.md` **draft v5.4 (7 Nov: fall sequence strengthened, aftermath tightened; new lines N1–N4)**; was v5.3 (v5.2 + the four approved tweaks): cold open Option A, promise, beats 2–7, both lenses, both
 subscribe lines and the memorial, in order. Source IDs, HTML comments, on-screen text, options B/C and production
 notes are left out. **Wording is the script's; nothing is reworded.** Only the spoken forms of numbers and times
 are written out (below), one comma is added inside two long quotes for breath (marked †), and the quote marks stay
@@ -16,7 +16,8 @@ the same reference as episode 01). Never the creator's clone, never the Chatterb
 - **cue** = delivery tag for that line: `SLOW` (~125–135 wpm), `LOW` (quieter, slower; once per chapter),
   `LIFT` (more energy), `QUESTION` (open question, falling-then-open end, then a 2 s beat), `QUOTE` (a written
   quote: attribution already spoken, read a touch softer), `FLAT` (no colour at all), `NAME` (a name in a roll),
-  `WEF` (her real voice from the WEF talk, not TTS), `TENSE` (switches the line to the section's tension mood).
+  `WEF` (her real voice from the WEF talk, not TTS), `TENSE` (switches the line to the section's tension mood), `N1`–`N4`
+  (new lines of v5.4), `ASIS` (an existing take moved to a new place: keep its own pace, no slow-line processing).
 - **after** = the quiet after the line (the timing sheet, `timing_sheet.csv`, gives seconds per variant):
   blank = phrase gap inside a paragraph · `¶` = paragraph gap · `PAUSE` = paragraph gap + 0.5 s ·
   `BEAT n` = exactly n s of quiet · `HOLD n` = n s of picture with no words, plus 0.5 s either side ·
@@ -225,6 +226,7 @@ capitals. Whisper cannot judge any of these: **every name needs a human listen.*
 | k10 |  | Freshly laid. |  |
 | k11 |  | Anchored in the snow. |  |
 | k12 |  | Unclipping from them means trading a lifeline for two metal edges, on that same knife-edge ridge. | ¶ |
+| k12a | N1 TENSE | Below her skis, the ridge drops away on both sides. |  |
 | k13 |  | Morrison later wrote down what happened next: | ~ |
 | k14 | QUOTE | "We quickly transitioned from climbing to skiing in cold and wind, † with a plan to ski around the corner and regroup with our Sherpa team." |  |
 | k15 | SLOW | He wrote: "I skied first, † and after a few turns Hilaree followed…" | HOLD 3 |
@@ -235,7 +237,9 @@ capitals. Whisper cannot judge any of these: **every name needs a human listen.*
 | --- | --- | --- | --- |
 | f01 | SLOW | Morrison said she triggered a small avalanche as she followed him down. |  |
 | f02 | SLOW | In his words: "She was swept off her feet and carried down a narrow snow slope down the south side… of the mountain." | PAUSE |
-| f03 |  | He wrote that she fell over five thousand feet. | BEAT 2 |
+| f03 |  | He wrote that she fell over five thousand feet. | PAUSE |
+| q02 | QUOTE ASIS | He wrote: "I did everything I could to locate her, but was unable to go down the face as I hoped to find her alive." |  |
+| f03b | N2 | About fifteen minutes later, her expedition company gets the call. | BEAT 2 |
 | f04 | LOW | Hilaree Nelson does not survive the fall. | HOLD 2 |
 | f05 |  | Only Morrison has given a full first-hand account. |  |
 | f06 |  | And the first reports will not agree with him. | END |
@@ -247,7 +251,6 @@ capitals. Whisper cannot judge any of these: **every name needs a human listen.*
 | h01 |  | But hers is not the only slope moving on Manaslu this morning. |  |
 | h02 |  | At about the same time, more than a thousand metres below her, another slope breaks. |  |
 | h03 |  | Here, between Camp Three and Camp Four, Sherpas and climbers are carrying loads up the mountain. |  |
-| h04 |  | Most reports put the avalanche at about eleven thirty, but the police said eight in the morning, and one operator said afternoon. |  |
 | h05 |  | More than thirteen people are swept away. |  |
 | h06 |  | The climbers nearby start digging. |  |
 | h07 |  | One of them digs out the Sherpa who climbs with him. | ¶ |
@@ -275,7 +278,6 @@ capitals. Whisper cannot judge any of these: **every name needs a human listen.*
 | a12 | QUOTE | "We are preparing to rescue the injured as soon as the weather clears." | PAUSE |
 | a13 |  | Anup Rai dies on the mountain. |  |
 | a14 |  | The Everest Chronicle later reported that a flight permit had delayed the helicopters, and that he "died due to lack of timely rescue." |  |
-| a15 |  | That is a newspaper's report, not an official finding. |  |
 | a16 |  | For this work, he earned about three hundred and forty-five dollars a month. | ¶ |
 | a17 |  | So two people died on Manaslu that day, in two separate accidents, probably within about an hour. |  |
 | a18 |  | And one of them was nearly forgotten. |  |
@@ -290,7 +292,6 @@ capitals. Whisper cannot judge any of these: **every name needs a human listen.*
 | n01 |  | Part of the answer is simple: she was one of the best in the world at it. |  |
 | n02 |  | But does skill keep you safe? |  |
 | n03 |  | Researchers in the United States studied the Himalayan Database, almost twenty-four thousand climbers over forty years. |  |
-| n04 |  | Experience helped climbers reach the top. |  |
 | n05 |  | But a veteran of many climbs was no more and no less likely to die than someone on a first expedition. |  |
 | n06 |  | The researchers suggest one reason: as climbers learn, they may choose harder goals. |  |
 | n07 | QUOTE | In twenty nineteen, Nelson said something close to this: learning to control fear "allowed me to push myself deeper into adventures and deeper into harder objectives." |  |
@@ -303,14 +304,9 @@ capitals. Whisper cannot judge any of these: **every name needs a human listen.*
 
 | id | cue | text | after |
 | --- | --- | --- | --- |
-| q01 |  | High on the mountain, Jim Morrison could not go down the face where she had fallen. |  |
-| q02 | QUOTE | He wrote: "I did everything I could to locate her, but was unable to go down the face as I hoped to find her alive." |  |
 | q03a |  | He skied down to base camp. |  |
 | q03b |  | Their Sherpa team radioed the news, then waited at Camp Four, stuck above the broken slope. |  |
 | q04 |  | And the first reports did not agree. |  |
-| q05 |  | A crevasse, said one. |  |
-| q06 |  | A ski that "skidded off," said her operator. |  |
-| q07 |  | A small avalanche, said Morrison. |  |
 | q08 |  | On the twenty-eighth, a pilot flew Morrison and a Sherpa search team high onto the mountain. |  |
 | q09 |  | They found her. | PAUSE |
 | q10 |  | She was cremated at Swayambhunath, here in Kathmandu. | END |
@@ -320,17 +316,12 @@ capitals. Whisper cannot judge any of these: **every name needs a human listen.*
 | id | cue | text | after |
 | --- | --- | --- | --- |
 | w01 |  | But the mountain was not finished: on the second of October, another avalanche killed Dawa Chhiring Sherpa, between Camp One and Camp Two. |  |
-| w02 |  | Of the four hundred and seven foreign climbers with permits that autumn, only seventy-seven reached the top. |  |
 | w03 |  | Months later, Anup Rai's widow, Lalita Rai, told the Thomson Reuters Foundation: | ~ |
 | w04 | QUOTE | "I don't have any income… my life is broken." | PAUSE |
-| w05 |  | Later, a Nepali guide named Pur Bahadur "Yukta" Gurung, from Laprak, joined Jim Morrison's Everest project, | ~ |
-| w06 |  | the North Face line Morrison finally skied in twenty twenty-five. |  |
-| w07 |  | In twenty twenty-four, an avalanche broke his leg. |  |
-| w08 | QUOTE | He said: "I thought I was dead. I survived luckily." |  |
+| w08b | N3 | Pur Bahadur "Yukta" Gurung, from Laprak, kept climbing. |  |
 | w09 |  | In July twenty twenty-six, he died in an avalanche on Broad Peak in Pakistan, with Nirmal Purja and eight others. |  |
 | w10 |  | He was thirty-seven. | ¶ |
-| w11 |  | And Manaslu? |  |
-| w12 |  | In September twenty twenty-six, it was crowded again, and two climbers, Dhruba Jyoti Guha and Fursemba Sherpa, died in an avalanche at Camp Three. |  |
+| w12 | N4 | And Manaslu? In September twenty twenty-six, two climbers died in an avalanche at Camp Three. |  |
 | w13 |  | This time, the outfitters closed the season, and four hundred and ninety-three permit holders went home. |  |
 | w14 |  | Four years earlier, the season had gone on. | END |
 

@@ -18,12 +18,17 @@ import csv
 import difflib
 import json
 import re
+import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 EP = HERE.parent
 REPO = EP.parent.parent
 TIMELINE = EP / "voice/full/timeline_AP.csv"
+# The PRIVATE review cut (--review) is pinned to the v2 narration timeline (04:57, = git HEAD) that sound mix v1 was
+# made from; the live timeline was re-rendered on 7 Nov 16:43 and no longer matches mix v1.
+if "--review" in sys.argv and (HERE / "review_timeline_AP_v2.csv").exists():
+    TIMELINE = HERE / "review_timeline_AP_v2.csv"
 WORDS = HERE / "words_AP.json"
 PROPS = json.loads((EP / "visuals/ep02_props.json").read_text())
 FLOW_DIR = EP / "flow"
@@ -954,6 +959,189 @@ _shot("endscreen", END_FROM, "—", "End screen; next episode = Trishuli (own fo
 dip(END_FROM, "fade to the end screen", out=1.2, hold=0.1, inn=0.6)
 
 # ===========================================================================
+# PRIVATE REVIEW CUT (python3 build_edl.py --review -> edl_review.json; never published)
+# Swaps in every fetchable item of visuals/permission_kit.md, including items still awaiting permission, so the
+# creator can judge them in context. edl.json (the publishable cut) is not touched by this flag.
+# Media: review_prep.py -> punim0406/da_media/ep02/review_only/edit (public/episodes/02/review). Each borrowed item
+# carries a corner tag (kit ID + owner, or licence + OK); Episode02.tsx burns "REVIEW ONLY · NOT FOR UPLOAD" in.
+# ===========================================================================
+REVIEW = "--review" in sys.argv
+REVIEW_DIR = PUBLIC / "episodes/02/review"
+# key -> (tag, honest caption, grade, contained?, kit ID for the audit)
+RV = {
+    "RV_J1": ("T1-1 · Ask: Jim Morrison", "Hilaree Nelson skis down from Camp 3, Manaslu, Sept 2022", "bw", False),
+    "RV_J2": ("T1-1 · Ask: Jim Morrison", "Hilaree Nelson on Manaslu, Sept 2022", "bw", False),
+    "RV_J3": ("T1-1 · Ask: Jim Morrison", "Jim Morrison and Hilaree Nelson, Manaslu, Sept 2022", "bw", True),
+    "RV_ALT1": ("T1-1 (ALT-1) · Ask: Jim Morrison", "Hilaree Nelson, high on a mountain (where and when: [VERIFY])", "bw", True),
+    "RV_ALT4": ("ALT-4 · Ask: Jim Morrison (her own post)", "Hilaree Nelson, Telluride", "bw", True),
+    "RV_MACIEL": ("T1-2 · Ask: Fernanda Maciel", "Jim Morrison, Fernanda Maciel and Hilaree Nelson, Manaslu base camp, 2022", "bw", True),
+    "RV_PAUDEL": ("T1-4 · Ask: Capt. Surendra Paudel", "", "bw", True),
+    "RV_B07": ("T1-4 (B07) · Ask: Simrik Air", "Capt. Surendra Paudel, Simrik Air", "bw", True),
+    "RV_SANDIP": ("T1-5 · Ask: Mountaineer Sandip", "Manaslu, 26 Sep 2022 (uploader's title) · 3 YouTube frames, not the clip", "ice", True),
+    "RV_ALT7": ("T2-2 (ALT-7) · Ask: Purnima Shrestha", "Manaslu base camp, morning of 26 Sep 2022", "dusk", False),
+    "RV_ZGKON": ("T2-3 · Ask: Saila Mingma / THE 8000 FILMS", "The true summit, Manaslu, 2022 · YouTube frame", "dusk", False),
+    "RV_MYS": ("T2-3 · Ask: Saila Mingma / THE 8000 FILMS", "Climbers on the true summit, Manaslu, Sept 2022 · YouTube frame", "dusk", True),
+    "RV_V37": ("T2-3 · Ask: Saila Mingma / THE 8000 FILMS", "The final crest, Manaslu, 2022 · YouTube frame", "dusk", True),
+    "RV_FAKAG": ("T2-3 · Ask: Saila Mingma / THE 8000 FILMS", "Camp 3, Manaslu, 2022, a helicopter far off (date [VERIFY]) · YouTube frame", "dusk", True),
+    "RV_7YJ": ("T2-3 · Ask: Saila Mingma / THE 8000 FILMS", "Climbers cross broken snow, Manaslu, 2022 (date, place [VERIFY]) · YouTube frame", "dusk", True),
+    "RV_HARILA": ("T2-4 · Ask: Kristin Harila", "Kristin Harila on Manaslu's true summit, 22 Sep 2022", "bw", True),
+    "RV_PRINZEE": ("T2-5 (other photo) · Ask: Pasang Rinzee Sherpa", "Manaslu, autumn 2022", "ice", False),
+    "RV_TENZI": ("T2-6 (ALT-5) · Ask: Mingma Tenzi Sherpa / Alpine Ascents", "Mingma Tenzi Sherpa, search leader", "bw", False),
+    "RV_MAARTEN": ("T2-7 · Ask: Adventure Basecamp (Maarten Storm)", "Manaslu base camp, 24 Sep 2022 · YouTube frame", "dusk", False),
+    "RV_ZDDOW": ("T2-7 · Ask: Adventure Basecamp (Maarten Storm)", "A helicopter at Manaslu base camp, 28 Sep 2022 · YouTube frame", "dusk", False),
+    "RV_ALT6": ("T2-8 (ALT-6) · Ask: Heli Everest / Tashi Sherpa", "A Heli Everest helicopter on Manaslu, Sept 2022 (date [VERIFY])", "ice", False),
+    "RV_TSHERING": ("T2-9 · Ask: Tshering Pande Bhote / NNMGA", "The avalanche slope, Manaslu, Sept 2022 (red circle is the source's)", "ice", False),
+    "RV_MINGMAG": ("T2-10 · Ask: Mingma G / Imagine Nepal", "Manaslu's true summit, Sept 2021 · video frame", "dusk", False),
+    "RV_PUJA": ("T2-10 · Ask: Mingma G / Imagine Nepal", "The Imagine Nepal team, Manaslu base camp, 2022 · YouTube frame", "dusk", False),
+    "RV_HORRELL": ("T3-2 · Ask: Mark Horrell (licence is NC)", "Looking up to Manaslu's summit crown, 2011", "ice", False),
+    "RV_GROVES": ("T3-3 · Ask: Jackson Groves", "Near Manaslu's summit, 2021", "ice", True),
+    "RV_ROJAS": ("T3-7 · Ask: Warner Rojas", "A queue between seracs below Camp 2, Manaslu, Sept 2022", "ice", True),
+    "RV_ADRIANA": ("T3-8 · Ask: Adriana Brownlee", "Manaslu base camp, autumn 2022", "dusk", False),
+    "RV_SERRAZ": ("T3-9 · Ask: Bruno Serraz", "A glacier collapse seen from Manaslu base camp, 23 Sep 2022 · 3 YouTube frames", "dusk", False),
+    "RV_NGIMA": ("T3-11 · Ask: Ngima Sherpa", "On the rope in deep snow, Manaslu, 2022 (Elite Exped) · YouTube frame", "ice", False),
+    "RV_DASWASTI": ("T3-12 · Ask: Da Swasti (Da Lakpa Sherpa)", "Manaslu base camp, 2022 · YouTube frame", "dusk", False),
+    "RV_ALT2": ("T3-13 (ALT-2) · Ask: Daniel Hug", "Anup Rai, as captioned by ExplorersWeb ([VERIFY])", "bw", True),
+    "RV_FURT_C3": ("T3-14 · Ask: Furtenbach Adventures", "Camp 3, Manaslu, 20 Sep 2022", "dusk", False),
+    "RV_FURT_SNOW": ("T3-14 · Ask: Furtenbach Adventures", "Camp 3 in deep snow, Manaslu, 26 Sep 2022", "ice", False),
+    "RV_ABIRAL": ("NEW (not in kit) · Ask: Abiral Rai", "", "bw", True),
+    "RV_B06": ("T1-8 (B06) · Ask: Elite Exped / Gurung family", "", "bw", True),
+    "RV_WSHERPAS": ("NEW (not in kit) · Ask: World Sherpas / Furtemba Sherpa", "Climbers on the fixed ropes, Manaslu, Sept 2022", "ice", False),
+    "RV_AAI_PUJA": ("NEW (not in kit) · Ask: Alpine Ascents", "Jim Morrison and Hilaree Nelson at the base camp puja, Sept 2022", "bw", False),
+    # On the kit's "Do not request" list; PRIVATE review cut only, at the creator's request (7 Nov), clean seconds only.
+    "RV_YLU_SLOPE": ("Ask: Mount Everest 8848.86M (filmer unconfirmed)", "Manaslu, 26 September 2022", "ice", True),
+    "RV_YLU_CLIMBERS": ("Ask: Mount Everest 8848.86M (filmer unconfirmed)", "Manaslu, 26 September 2022", "ice", True),
+    "RV_V20": ("CC BY · OK (WEF)", "Hilaree Nelson (then O'Neill), World Economic Forum, 2018", "bw", False),
+    "RV_X08": ("Pexels · OK", "Swayambhunath, Kathmandu", "dusk", False),
+}
+# Licences of the items already in the publishable cut (real_media.md, people_media.md): the review tag says so.
+LIC = {**{f"V{i:02d}": "CC BY" for i in range(1, 21)}, **{f"X{i:02d}": "Pexels" for i in range(1, 11)},
+       **{f"P{i:02d}": "CC BY-SA" for i in range(1, 26)}, "P06": "CC BY", "P16": "CC BY", "P21": "CC BY", "P22": "CC0",
+       "P24": "CC BY",
+       "B01": "T1-1 · Ask: Jim Morrison", "B02": "T1-1 · Ask: Jim Morrison",
+       "B03": "T1-6 / T2-11 · Ask: Satori Adventures; Montanari & Lanfri", "B04": "T1-7 · Ask: Seven Summit Treks (family)",
+       "B05": "T1-8 · Ask: Elite Exped"}
+
+
+def lic_tag(src_id: str | None) -> str | None:
+    if not src_id:
+        return None
+    if src_id in PHOTO:
+        cr = PHOTO[src_id][1]
+        lic = "public domain" if "public domain" in cr else next((x for x in ("CC BY-SA", "CC0", "CC BY") if x in cr), "free")
+        return f"{lic} · OK"
+    t = LIC.get(src_id)
+    if t is None:
+        return None
+    return t if t.startswith("T") else f"{t} · OK"
+
+
+def rv_shot(start, key, row, note, kb=None, xfade=None):
+    tag, cap, grade, contained = RV[key]
+    ext = "mp4" if (REVIEW_DIR / f"{key}.mp4").exists() else "jpg"
+    if not (REVIEW_DIR / f"{key}.{ext}").exists():
+        raise SystemExit(f"review media {key} missing (run review_prep.py)")
+    s = media(start, "real", key, row, note, cap, label=cap or None, xfade=xfade)
+    s.update(file=f"episodes/02/review/{key}.{ext}", isVideo=ext == "mp4", realId=key, trim=0.0, reviewTag=tag, grade=grade)
+    if ext == "mp4":
+        s["_srcSecs"] = {"RV_SANDIP": 7.2, "RV_SERRAZ": 7.2, "RV_YLU_SLOPE": 3.3, "RV_YLU_CLIMBERS": 3.3}.get(key, 6.0)
+    else:
+        k = kb or (((1.0, 0, 0), (1.03, 0, 0)) if contained else ((1.03, 0, 1), (1.09, 0, -1)))
+        s["kb"] = {"from": list(k[0]), "to": list(k[1])}
+    return s
+
+
+def by_row(row: str) -> dict:
+    hits = [s for s in SHOTS if s["row"] == row]
+    if len(hits) != 1:
+        raise SystemExit(f"review: row {row} matches {len(hits)} shots")
+    return hits[0]
+
+
+def swap(row, key, note, kb=None):
+    """Replace the shot at `row` (same start, same cross-fade) with a review item."""
+    old = by_row(row)
+    SHOTS.remove(old)
+    return rv_shot(old["start"], key, row, f"REVIEW: {note} (was: {old['note'][:70]})", kb=kb, xfade=old.get("xfade"))
+
+
+def under_card(row, key, side="right"):
+    s = by_row(row)
+    s["_over"] = {**s["_over"], "ground": "none", "scrim": 0.25}
+    s["under"] = {"file": f"episodes/02/review/{key}.jpg", "srcId": key, "kb": {"from": [1.0, 0, 0], "to": [1.04, 0, -1]},
+                  "grade": RV[key][2], "haze": 0, "portrait": side}
+    s["reviewTag"] = RV[key][0]
+    s["note"] = f"REVIEW: {key} beside the card ({RV[key][0]}); " + s["note"]
+
+
+if REVIEW:
+    # Cold open: the real woman on the real mountain that week, in place of the AI placeholders and the 2025 Camp 3 still.
+    swap("2", "RV_J1", "'She stopped. And she turned back.': Hilaree skiing down from Camp 3 the day after she turned back (J1 use 1/2)")
+    swap("2b", "RV_J2", "'Four days later, she climbed that same slope again': Hilaree in fresh snow, skis on her pack, that week")
+    swap("4", "RV_ALT1", "'she stood on the true summit': ALT-1 (place/date [VERIFY]); 9.5 min from the fall, never near it")
+    swap("10b", "RV_FURT_C3", "'you will stand where she stood at Camp 3': Camp 3 on 20 Sep 2022")
+    # Setup
+    swap("12", "RV_ALT4", "'Hilaree Nelson was forty-nine, and she lived in Telluride': her own selfie at a Telluride trailhead (ALT-4), under her name card")
+    # True summit
+    swap("23", "RV_MINGMAG", "'the Himalayan Database... changed its rule': the true summit in Sept 2021 (Mingma G's video frame)")
+    swap("26", "RV_GROVES", "'a knife-edge without a rope': near the summit, 2021 (Jackson Groves)")
+    swap("31", "RV_PRINZEE", "'But the snow did not stop.': Manaslu in snow and fog, autumn 2022 (Pasang Rinzee)")
+    # DP1: Harila's summit photo on her line, then the timeline returns built.
+    tl = by_row("32")
+    tl["nohold"] = True  # it is cut by the Harila photo; the return (32r) carries the hold
+    H0, H1 = W("d03", "Harila|Harrell's", off=-0.4), T("d04", "s", -0.5)
+    rv_shot(H0, "RV_HARILA", "32h", "REVIEW: 'Kristin Harila's team pushed through to the true summit': her summit photo (T2-4)")
+    comp(H1, tl["composition"], "32r", "REVIEW: the 20-22 Sep timeline returns built", over=copy.deepcopy(tl["_over"]),
+         offset=round(H1 - tl["start"], 3), push=1.03)
+    swap("34", "RV_MAARTEN", "'The next day, safe at base camp': Manaslu base camp, 24 Sep 2022 (her punchlines stay over it)")
+    swap("38", "RV_J1", "'they raced with their Sherpa team': Hilaree skiing down from Camp 3, 23 Sep (J1 use 2/2)")
+    SHOTS.remove(by_row("39b"))
+    rv_shot(T("d13", "s", 0.4), "RV_MACIEL", "39m", "REVIEW: 'They reached base camp... Smiling and laughing': Maciel's selfie with Jim and Hilaree at base camp")
+    ovl(T("d14", "s", -0.2), T("d15", "s"), "Ep02-Punch-SmilingLaughing", "REVIEW: the punchline now types over the selfie",
+        {"ground": "none", "scrim": 0.45, "lines": [{"text": "Smiling and laughing felt amazing!", "at": 0.3}]})
+    rv_shot(T("d16", "s", -0.1), "RV_AAI_PUJA", "39p", "REVIEW: 'She had listened to the mountain, and she was alive.': Jim and Hilaree at the base camp puja (Alpine Ascents)")
+    swap("40a", "RV_SERRAZ", "'you don't stop looking up': a glacier collapse seen from base camp, 23 Sep 2022 (three frames)")
+    swap("41b", "RV_V20", "'She left no public words about why': her on the WEF Davos panel, 2018, silent, B&W (V20, CC BY)")
+    swap("46b", "RV_ROJAS", "'busy slopes can be a little safer': the queue between the seracs, Sept 2022")
+    swap("46c", "RV_HORRELL", "'It does not tell you about the snow': the third plateau below the summit crown, 2011")
+    swap("47", "RV_ADRIANA", "'the signs of people were everywhere': the huge 2022 base camp")
+    # 26 September
+    swap("50", "RV_NGIMA", "'The rope-fixing team is climbing to the top again': an Elite Exped climber on the rope in deep snow, 2022")
+    swap("56", "RV_V37", "'But higher up, Nelson and Morrison keep climbing': climbers on the final crest rope, 2022 (not them: caption)")
+    swap("57", "RV_ZGKON", "'they reach the true summit': the flag on the true summit, 2022 (8K Expeditions climbers, from behind)")
+    swap("59b", "RV_MYS", "'the prize of the season under her boots': climbers on the true summit, Sept 2022 (not her: caption)")
+    # The same hour
+    swap("72", "RV_TSHERING", "'Here, between Camp Three and Camp Four': the avalanche slope (NNMGA photo, red circle from the source)")
+    # Creator request (7 Nov): two clean ~3 s windows of ylu2MmB7BWc, review cut only. The hero map is cut by the
+    # first one, so its hold is not audited here.
+    by_row("71")["nohold"] = True
+    rv_shot(W("h02", "another slope breaks|another slope", off=-0.2), "RV_YLU_SLOPE", "71y",
+            "REVIEW (creator request): 'another slope breaks': ylu2MmB7BWc 0:37-0:39, slope and cloud, no people (storyboard frames)")
+    by_row("72")["start"] = round(W("h02", "another slope breaks|another slope", off=-0.2) + 3.0, 3)
+    rv_shot(T("h06", "s", -0.8), "RV_YLU_CLIMBERS", "74y",
+            "REVIEW (creator request): 'The climbers nearby start digging': ylu2MmB7BWc 0:46-0:48, climbers from behind, alive (storyboard frames)")
+    swap("73", "RV_SANDIP", "'More than thirteen people are swept away': the 26 Sep release from far off, no people (3 frames of the 16 s clip)")
+    swap("74c", "RV_ALT7", "'At base camp, the Kathmandu Post finds...': base camp in cloud, morning of 26 Sep 2022")
+    swap("74d", "RV_7YJ", "'He talks about weight.': climbers crossing broken snow, 2022 (date/place [VERIFY] with the filmer)")
+    under_card("76", "RV_ABIRAL")
+    swap("77", "RV_ALT2", "'the smiling Buddha': Daniel Hug's portrait, captioned Anup Rai by ExplorersWeb ([VERIFY])")
+    swap("78", "RV_FAKAG", "'Helicopters are close': Camp 3 tents, a helicopter in the distance, 2022")
+    rv_shot(T("a06", "s", -0.1), "RV_ALT6", "78h", "REVIEW: 'Three of them, around base camp': a Heli Everest helicopter on Manaslu, Sept 2022")
+    swap("86", "RV_PUJA", "'it left out the hired high-altitude workers, many of them Sherpas': the Imagine Nepal team, 2022")
+    # The search
+    swap("87b", "RV_J3", "'He wrote: I did everything I could...': the two of them on Manaslu the week before, over his words")
+    swap("90", "RV_PAUDEL", "'a pilot flew Morrison and a Sherpa search team': Capt. Paudel in his cockpit, under his own name card")
+    swap("90b", "RV_TENZI", "'They found her.': Mingma Tenzi Sherpa, who led the search (his name in the caption)")
+    swap("91", "RV_X08", "'cremated at Swayambhunath': the stupa (Pexels; nothing of a cremation)")
+    # What changed
+    under_card("95b", "RV_B06")
+    swap("97b", "RV_DASWASTI", "'Four years earlier, the season had gone on.': base camp, 2022")
+    rv_shot(T("w14", "s", 1.9), "RV_ZDDOW", "97c", "REVIEW: '...the season had gone on.': a helicopter loading at base camp, 28 Sep 2022")
+    # Close
+    rv_shot(T("x06", "s", -0.2), "RV_FURT_SNOW", "98x", "REVIEW: 'Put yourself at Camp Three on the twenty-sixth': Camp 3 in deep snow that day")
+    swap("98e", "RV_WSHERPAS", "'Fresh ropes are fixed to the top': climbers on the fixed ropes, Manaslu, Sept 2022")
+    rv_shot(T("o08", "s", -0.1), "RV_B07", "102p", "REVIEW: 'and the pilots who flew in to bring people home': Capt. Paudel's crew portrait (B07)")
+
+# ===========================================================================
 # Resolve: contiguous shots, props with real durations, ids
 # ===========================================================================
 SHOTS.sort(key=lambda s: s["start"])
@@ -1000,6 +1188,28 @@ for s in SHOTS:
         if secs:
             s["bg"]["rate"] = round(max(0.5, min(1.0, secs / s["seconds"])), 3)
 
+if REVIEW:
+    # Every borrowed item on screen gets a corner tag: kit ID + owner, or its licence + OK.
+    for s in SHOTS:
+        if s.get("reviewTag"):
+            continue
+        t = None
+        if s["kind"] == "photo":
+            t = lic_tag(s["photo"])
+        elif s["kind"] == "wef":
+            t = "CC BY · OK (WEF)"
+        elif s["kind"] == "media" and s.get("file"):
+            t = lic_tag(s.get("realId"))
+        elif s["kind"] == "endscreen":
+            t = "CC BY · OK (teaser underlay)"
+        for b in (s.get("bg"), s.get("under")):
+            if b and not t:
+                t = lic_tag(b.get("srcId"))
+                if t and s["kind"] in ("flow", "media"):
+                    t += " (underlay)"
+        if t:
+            s["reviewTag"] = t
+
 OVERLAYS.sort(key=lambda o: o["start"])
 for i, o in enumerate(OVERLAYS):
     o["id"] = f"o{i + 1:03d}"
@@ -1009,7 +1219,9 @@ edl = {"episode": "02-manaslu-2022", "fps": FPS, "narrationEnd": NARRATION_END, 
        "programmeEnd": PROGRAMME_END, "shots": SHOTS, "overlays": OVERLAYS, "dips": DIPS, "signals": SIGNALS, "leaks": LEAKS,
        "chapters": [{"t": t, "title": n} for t, n in CHAPTERS],
        "midrolls": [{"t": t, "why": w} for t, w in MIDROLLS]}
-(HERE / "edl.json").write_text(json.dumps(edl, indent=1, ensure_ascii=False) + "\n")
+if REVIEW:
+    edl["review"] = True
+(HERE / ("edl_review.json" if REVIEW else "edl.json")).write_text(json.dumps(edl, indent=1, ensure_ascii=False) + "\n")
 
 
 # ===========================================================================
@@ -1024,7 +1236,8 @@ ch = sorted(CHAPTERS)
 for (a, _), (b, n) in zip(ch, ch[1:]):
     if b - a < 10:
         raise SystemExit(f"chapters closer than 10 s: {n}")
-(HERE / "chapters.txt").write_text("\n".join(f"{mmss(t)} {n}" for t, n in ch) + "\n")
+if not REVIEW:
+    (HERE / "chapters.txt").write_text("\n".join(f"{mmss(t)} {n}" for t, n in ch) + "\n")
 
 
 def src_of(s):
@@ -1149,7 +1362,7 @@ rows += ["", "## Audit", "", f"- AI: {len(clips)} clips, {sum(1 for s in SHOTS i
          f"- Black / near-black shots: " + ", ".join(f"{s['id']} {s['seconds']:.1f} s" for s in SHOTS if s["kind"] == "black"),
          f"- Word anchors that fell back to a proportional estimate: {', '.join(FALLBACKS) or 'none'}"]
 rows += [f"- PROBLEM: {p}" for p in problems] or ["- no problems"]
-(HERE / "edl_table.md").write_text("\n".join(rows) + "\n")
+(HERE / ("edl_table_review.md" if REVIEW else "edl_table.md")).write_text("\n".join(rows) + "\n")
 
 print(f"{len(SHOTS)} shots, {len(OVERLAYS)} overlays, {len(SIGNALS)} signal drops, programme {mmss(PROGRAMME_END)} ({PROGRAMME_END:.2f} s)")
 print(f"AI: {len(clips)} clips, {ai_time:.0f} s; mid-rolls {[mmss(t) for t, _ in MIDROLLS]}")

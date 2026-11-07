@@ -280,3 +280,57 @@ export const Caption: React.FC<{ text: string }> = ({ text }) => {
     </div>
   );
 };
+
+// ---------------------------------------------------------------------------
+// PRIVATE REVIEW CUT only (Ep02-Episode-Review): the watermark on every frame (drawn above the dips, so even black
+// frames carry it) and a corner tag on each borrowed item. Never in the publishable composition.
+// ---------------------------------------------------------------------------
+export const ReviewWatermark: React.FC = () => (
+  <AbsoluteFill style={{ pointerEvents: "none" }}>
+    <div
+      style={{
+        position: "absolute",
+        top: 26,
+        left: "50%",
+        transform: "translateX(-50%)",
+        fontFamily: "Inter, sans-serif",
+        fontWeight: 800,
+        fontSize: 36,
+        letterSpacing: 5,
+        color: "#FFFFFF",
+        background: "rgba(190,20,20,0.82)",
+        padding: "8px 20px",
+        borderRadius: 4,
+        whiteSpace: "nowrap",
+      }}
+    >
+      REVIEW ONLY · NOT FOR UPLOAD
+    </div>
+  </AbsoluteFill>
+);
+
+export const ReviewTag: React.FC<{ text: string }> = ({ text }) => {
+  const ok = / OK/.test(text) && !/Ask/.test(text);
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      <div
+        style={{
+          position: "absolute",
+          top: 26,
+          left: 30,
+          maxWidth: 760,
+          fontFamily: "Inter, sans-serif",
+          fontWeight: 700,
+          fontSize: 32,
+          lineHeight: 1.25,
+          color: ok ? "#BFE8C8" : "#111",
+          background: ok ? "rgba(10,40,20,0.78)" : "rgba(255,200,40,0.94)",
+          padding: "6px 14px",
+          borderRadius: 4,
+        }}
+      >
+        {text}
+      </div>
+    </AbsoluteFill>
+  );
+};

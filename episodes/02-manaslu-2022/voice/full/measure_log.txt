@@ -1,26 +1,28 @@
-total 1062.6 s (17.71 min), 2398 words, 135.4 wpm over the whole file
-{'section': 'Cold open (Option A)', 'lines': 8, 'words': 75, 'seconds': 37.6, 'effective_wpm': 140.4, 'flow_wpm': 152.8, 'line_wpm_median': 180.3}
+total 1017.0 s (16.95 min), 2284 words, 134.7 wpm over the whole file
+{'section': 'Cold open (Option A)', 'lines': 8, 'words': 75, 'seconds': 37.6, 'effective_wpm': 140.4, 'flow_wpm': 152.8, 'line_wpm_median': 180.2}
 {'section': 'Promise line', 'lines': 3, 'words': 52, 'seconds': 21.0, 'effective_wpm': 148.6, 'flow_wpm': 148.6, 'line_wpm_median': 176.8}
 {'section': 'Setup', 'lines': 9, 'words': 141, 'seconds': 67.4, 'effective_wpm': 146.1, 'flow_wpm': 146.1, 'line_wpm_median': 168.2}
-{'section': 'Re-hook and the true summit', 'lines': 13, 'words': 210, 'seconds': 85.0, 'effective_wpm': 148.2, 'flow_wpm': 151.8, 'line_wpm_median': 169.8}
+{'section': 'Re-hook and the true summit', 'lines': 13, 'words': 210, 'seconds': 85.0, 'effective_wpm': 148.2, 'flow_wpm': 151.8, 'line_wpm_median': 169.9}
 {'section': 'Decision point 1', 'lines': 27, 'words': 315, 'seconds': 129.7, 'effective_wpm': 145.7, 'flow_wpm': 154.3, 'line_wpm_median': 175.4}
 {'section': 'Lens break 1', 'lines': 16, 'words': 189, 'seconds': 74.2, 'effective_wpm': 152.8, 'flow_wpm': 154.9, 'line_wpm_median': 185.1}
 {'section': 'The turn: the morning of the 26th', 'lines': 23, 'words': 173, 'seconds': 78.2, 'effective_wpm': 132.7, 'flow_wpm': 136.2, 'line_wpm_median': 184.5}
-{'section': 'Decision point 2', 'lines': 14, 'words': 173, 'seconds': 76.6, 'effective_wpm': 152.6, 'flow_wpm': 152.6, 'line_wpm_median': 178.4}
-{'section': 'The fall', 'lines': 6, 'words': 68, 'seconds': 37.7, 'effective_wpm': 108.3, 'flow_wpm': 131.4, 'line_wpm_median': 135.8}
-{'section': 'Aftermath: the same hour', 'lines': 12, 'words': 140, 'seconds': 54.5, 'effective_wpm': 154.1, 'flow_wpm': 154.1, 'line_wpm_median': 178.9}
-{'section': 'Anup Rai', 'lines': 21, 'words': 222, 'seconds': 95.3, 'effective_wpm': 139.8, 'flow_wpm': 145.2, 'line_wpm_median': 175.3}
-{'section': 'Lens break 2', 'lines': 11, 'words': 148, 'seconds': 59.7, 'effective_wpm': 148.8, 'flow_wpm': 148.8, 'line_wpm_median': 172.9}
-{'section': 'The search', 'lines': 11, 'words': 114, 'seconds': 47.3, 'effective_wpm': 144.7, 'flow_wpm': 149.8, 'line_wpm_median': 175.0}
-{'section': "What changed, and what didn't", 'lines': 14, 'words': 178, 'seconds': 75.5, 'effective_wpm': 141.5, 'flow_wpm': 144.6, 'line_wpm_median': 167.3}
+{'section': 'Decision point 2', 'lines': 15, 'words': 183, 'seconds': 81.7, 'effective_wpm': 150.3, 'flow_wpm': 150.3, 'line_wpm_median': 174.7}
+{'section': 'The fall', 'lines': 8, 'words': 103, 'seconds': 52.2, 'effective_wpm': 118.3, 'flow_wpm': 140.3, 'line_wpm_median': 135.8}
+{'section': 'Aftermath: the same hour', 'lines': 11, 'words': 118, 'seconds': 46.4, 'effective_wpm': 152.7, 'flow_wpm': 152.7, 'line_wpm_median': 180.0}
+{'section': 'Anup Rai', 'lines': 20, 'words': 213, 'seconds': 91.6, 'effective_wpm': 139.5, 'flow_wpm': 145.2, 'line_wpm_median': 175.0}
+{'section': 'Lens break 2', 'lines': 10, 'words': 142, 'seconds': 56.6, 'effective_wpm': 150.7, 'flow_wpm': 150.7, 'line_wpm_median': 173.7}
+{'section': 'The search', 'lines': 6, 'words': 56, 'seconds': 24.5, 'effective_wpm': 137.2, 'flow_wpm': 146.8, 'line_wpm_median': 173.6}
+{'section': "What changed, and what didn't", 'lines': 9, 'words': 114, 'seconds': 48.0, 'effective_wpm': 142.6, 'flow_wpm': 147.5, 'line_wpm_median': 167.9}
 {'section': 'Close: what would you have done?', 'lines': 16, 'words': 131, 'seconds': 60.1, 'effective_wpm': 130.8, 'flow_wpm': 149.8, 'line_wpm_median': 188.9}
 {'section': 'Memorial', 'lines': 8, 'words': 69, 'seconds': 37.7, 'effective_wpm': 109.8, 'flow_wpm': 141.5, 'line_wpm_median': 179.8}
-{'id': 'p02', 'wpm': 141.8, 'target': 126, 'tempo': '0.75', 'widened_s': '0.28', 'f0_range_st': 9.98, 'loud_spread_db': 8.46, 'text': 'Before this morning is over, you will stand where she stood at Camp Three, and decide if you would have gone back up.'}
-{'id': 'd22', 'wpm': 184.2, 'target': 150, 'tempo': '0.8', 'widened_s': '0.0', 'f0_range_st': 8.13, 'loud_spread_db': 9.17, 'text': 'And she goes back up.'}
+{'id': 'p02', 'wpm': 141.9, 'target': 126, 'tempo': '0.75', 'widened_s': '0.28', 'f0_range_st': 9.98, 'loud_spread_db': 8.46, 'text': 'Before this morning is over, you will stand where she stood at Camp Three, and decide if you would have gone back up.'}
+{'id': 'd22', 'wpm': 184.3, 'target': 150, 'tempo': '0.8', 'widened_s': '0.0', 'f0_range_st': 8.13, 'loud_spread_db': 9.17, 'text': 'And she goes back up.'}
+{'id': 'k12a', 'wpm': 135.3, 'target': 135, 'tempo': '0.923', 'widened_s': '0.28', 'f0_range_st': 8.7, 'loud_spread_db': 9.38, 'text': 'Below her skis, the ridge drops away on both sides.'}
 {'id': 'k15', 'wpm': 135.2, 'target': 132, 'tempo': '0.8', 'widened_s': '0.56', 'f0_range_st': 10.6, 'loud_spread_db': 6.08, 'text': 'He wrote: "I skied first, and after a few turns Hilaree followed…"'}
 {'id': 'f01', 'wpm': 133.2, 'target': 132, 'tempo': '0.8', 'widened_s': '0.0', 'f0_range_st': 7.0, 'loud_spread_db': 6.72, 'text': 'Morrison said she triggered a small avalanche as she followed him down.'}
 {'id': 'f02', 'wpm': 138.7, 'target': 132, 'tempo': '0.92', 'widened_s': '0.28', 'f0_range_st': 12.23, 'loud_spread_db': 8.09, 'text': 'In his words: "She was swept off her feet and carried down a narrow snow slope down the south side… of the mountain."'}
 {'id': 'f03', 'wpm': 136.7, 'target': 135, 'tempo': '0.8', 'widened_s': '0.0', 'f0_range_st': 4.0, 'loud_spread_db': 8.22, 'text': 'He wrote that she fell over five thousand feet.'}
+{'id': 'f03b', 'wpm': 134.7, 'target': 135, 'tempo': '0.828', 'widened_s': '0.28', 'f0_range_st': 5.76, 'loud_spread_db': 5.98, 'text': 'About fifteen minutes later, her expedition company gets the call.'}
 {'id': 'f04', 'wpm': 126.0, 'target': 126, 'tempo': '0.839', 'widened_s': '0.0', 'f0_range_st': 9.6, 'loud_spread_db': 7.3, 'text': 'Hilaree Nelson does not survive the fall.'}
 {'id': 'f05', 'wpm': 134.9, 'target': 135, 'tempo': '0.878', 'widened_s': '0.0', 'f0_range_st': 10.08, 'loud_spread_db': 7.71, 'text': 'Only Morrison has given a full first-hand account.'}
 {'id': 'f06', 'wpm': 152.7, 'target': 135, 'tempo': '0.8', 'widened_s': '0.0', 'f0_range_st': 8.55, 'loud_spread_db': 8.96, 'text': 'And the first reports will not agree with him.'}

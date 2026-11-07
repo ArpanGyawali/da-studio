@@ -318,3 +318,35 @@ Notes:
   - Word check of t06–t08 and w02–w04 on the finished master: all match.
   - Rejected takes are deleted.
 - **Listen:** whether t07 sounds like "PAH-sung"; one no-prompt transcript ("Passong") is not proof.
+
+## 7 Nov: script v5.4 (stronger fall, tighter aftermath)
+
+- **New lines (N1–N4)**, same A+ settings, 8 takes each, chosen by word check, then cost and neighbour match:
+  - N1 k12a "Below her skis, the ridge drops away on both sides." (taut, cfg 0.18, target 135 wpm): s102007, 135 wpm.
+  - N2 f03b "About fifteen minutes later, her expedition company gets the call." (fall, target 135): s103007, 135 wpm.
+  - N3 w08b "Pur Bahadur "Yukta" Gurung, from Laprak, kept climbing.": s303007, 143 wpm.
+    - With the quote marks in the model input, all 8 takes paused after "Yukta" ("Pur Bahadur Yukta, | Gurung from
+      Laprak"), so the line was regenerated from `TTS_OVERRIDE` without the marks.
+  - N4 w12 "And Manaslu? In September 2026, two climbers died in an avalanche at Camp 3.": s2007.
+- **Moved without re-recording:** q02 (Morrison: "I did everything I could…") now sits after f03 "…five thousand
+  feet." with a [PAUSE] before it (f03's gap is 1.6 s, was the 2 s beat). It keeps its own take and pace (cue
+  `ASIS`). After it come N2, then [BEAT 2 s], then [LOW] f04.
+- **Removed:**
+  - h04 (avalanche times), a15 ("That is a newspaper's report…"), n04 ("Experience helped…").
+  - q01 ("High on the mountain…"); q05–q07, the spoken list after "And the first reports did not agree." (q04 was
+    already its own take, so nothing had to be trimmed).
+  - w02 ("Of the 407…"); w05–w06 (the Morrison-project line); w07–w08 ("In 2024…" and the quote); w11 + old w12
+    (replaced by N4).
+- **Gaps:**
+  - Every kept line keeps its v5.3 gap exactly, read from `full/timeline_AP_v53.csv`.
+  - Only the cue changes in v5.4 differ: f03 now has [PAUSE] instead of [BEAT 2 s].
+  - New lines get A's 0.60–0.85 s phrase gap; f03b has the scripted [BEAT 2 s].
+  - All other takes, tempos and line lengths are identical (checked against the v5.3 timeline).
+- **Results:**
+  - Length: 1017.0 s (**16:57**), 2,284 words.
+  - The fall: 52.2 s (was 37.7). Same hour: 46.4 s (was 54.5). Anup Rai: 91.6 s. The search: 24.5 s (was 47.3).
+    What changed: 48.0 s (was 75.7).
+  - Seam check: 205/205 gaps on plan (±0.05 s), nothing in any gap, no clicks.
+  - Word check on the finished master: the new lines and every neighbour of an insertion, move or removal (26
+    lines) match the script (`full/fullcheck_subset.txt`).
+  - Rejected takes and the takes of removed lines are deleted.
