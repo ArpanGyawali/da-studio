@@ -102,6 +102,7 @@ Open each "creator not opened" page once and copy the name into credits before u
 | P23 | Swayambhunath stupa, close | 2 Jun 2019 | Row 91 backup | CC BY-SA 4.0, "Rishika Rajak, CC BY-SA 4.0" | https://commons.wikimedia.org/wiki/File:Half_face_of_Swayambu.jpg | (in photos/) | "Swayambhunath, Kathmandu" |
 | P24 | Sunset rays near Swayambhunath | 7 Oct 2024 | Row 91 backup | CC BY 4.0, "Immanuelle, CC BY 4.0" | https://commons.wikimedia.org/wiki/File:Rays_of_Sunset_near_Swayambhunath-3.jpg | (in photos/) | "Near Swayambhunath, Kathmandu" |
 | P25 | Manaslu at sunrise | 12 Apr 2022 | Row 102 | CC BY-SA 4.0, "Nirojsedhai, CC BY-SA 4.0" | https://commons.wikimedia.org/wiki/File:Sunrise_Manaslu.jpg | (in photos/) | "Manaslu at sunrise, 2022" |
+| P26 | Manaslu, Thulagi Chuli and Ngadi Chuli at last light from Timang (derivative crop of "Manaslu from Timang", people cropped out; 947 px) | 13 Jul 2010 (upload) | Edit v3: row 70 ("Only Morrison has given a full first-hand account"), drained to grey | CC BY-SA 2.0, "Gregw66; derivative work Rupert Pupkin, CC BY-SA 2.0" | https://commons.wikimedia.org/wiki/File:Manaslu_-_Thulagi_Chuli_-_Ngadi_Chuli.jpg | (in stills/) | (no caption: inside the fall) |
 
 
 CC BY-SA note: a CC BY-SA still placed inside our video is a "collection" use, so the video does not become BY-SA. Credit author + licence + link in the pinned comment / description.
@@ -154,3 +155,11 @@ CC BY-SA note: a CC BY-SA still placed inside our video is a "collection" use, s
 **Flickr by hand:** flickr.com/search → type "Manaslu" → **Any license** menu → "All creative commons" → then open each photo and keep only "Attribution" or "Attribution-ShareAlike" (or "No known copyright restrictions" / "Public Domain"). Anything with "NonCommercial" goes on the permission list.
 
 **Commons:** https://commons.wikimedia.org/wiki/Category:Manaslu and Category:Mountaineering_at_Manaslu are checked. New uploads appear every season; filter by "Files with coordinates" or the 2022 category.
+
+## Permitted by the owner (creator, 7 Nov 2026; permission_kit.md §7) — in the publishable cut since edit v3
+
+| ID | Item | Where in the cut | Credit (pinned comment) | Source / files |
+| --- | --- | --- | --- | --- |
+| PM1 | Mountaineer Sandip: the 26 Sep 2022 avalanche on Manaslu, vertical phone clip, no people in frame (tiny dark specks low in the first seconds read as rocks or poles; creator to confirm by eye) | 10:51–10:57, after "another slope breaks" through "Here, between Camp 3 and Camp 4…" (replaces V18) | "Video: Mountaineer Sandip" | https://www.youtube.com/watch?v=NGwfFxpbKUY 0:00–0:16 · `da_media/ep02/permitted/sandip_NGwfFxpbKUY.webm` → `media_edit/PM_SANDIP.mp4` (file 2.0–15.0 s, 16:9 band y 170–512 of 608×1080: the burnt-in title "Avalanche in mt.Manaslu 2022" is outside the band) |
+| PM2 | Mount Everest 8848.86M: the slope after the release (an empty orange tent, spindrift) and an oxygen cylinder sliding down; every frame checked, no person | 10:57 "More than thirteen people are swept away"; 11:00 "…The climbers nearby start digging" | "Video: Mount Everest 8848.86M" | https://www.youtube.com/watch?v=ylu2MmB7BWc ~0:37–0:40 and ~0:49–0:51 · `permitted/ylu2MmB7BWc_035-053.webm` (downloaded from a keyframe, so file t ≈ source t − 30 s) → `PM_YLU_SLOPE.mp4` (file 7.0–10.2 s), `PM_YLU_CYL.mp4` (file 18.6–21.5 s; climbers are on screen just before 18.25 s: never extend earlier) |
+| PM3 | Pasang Rinzee Sherpa: helicopter clips, 26–27 Sep 2022 (IG stories) | 11:50 "Helicopters are close" — placeholder tagged "Pasang Rinzee Sherpa (file to come)" over V12 | "Video: Pasang Rinzee Sherpa" | no file yet |

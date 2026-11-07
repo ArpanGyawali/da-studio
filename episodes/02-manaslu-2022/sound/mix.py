@@ -285,6 +285,11 @@ def main(argv):
         rep["stems"][name] = dict(lufs_i=round(float(m1.integrated(b)), 2), true_peak_dbtp=round(float(m1.true_peak(x)), 2),
                                   max_short_term=round(float(np.max(m1.lufs_windows(b, 30))), 2))
     mv, mm, mo = momentary(voice), momentary(stems["music"]), momentary(me)
+    # v3: the intelligibility band. Voice vs music, both band-passed 1-4 kHz (consonants), same 400 ms windows.
+    bp = signal.butter(4, [1000, 4000], "bandpass", fs=SR, output="sos")
+    mvb = momentary(signal.sosfilt(bp, voice).astype(np.float32))
+    mmb = momentary(signal.sosfilt(bp, stems["music"].mean(1)).astype(np.float32))
+    mob = momentary(signal.sosfilt(bp, me.mean(1)).astype(np.float32))
     nb = len(mv)
     sp_blk = np.interp(np.arange(nb + 3) / 10 * FR, np.arange(len(speech)), speech.astype(float)) > 0.5
     cs = np.concatenate([[0], np.cumsum(sp_blk)])
@@ -296,6 +301,8 @@ def main(argv):
         w = sel & (frac4 >= 1.0) & np.isfinite(mv) & (mv >= vmed - 6.0)
         d_m = (mv - mm)[w & (mm > -70)]
         d_o = (mv - mo)[w & (mo > -70)]
+        d_b = (mvb - mmb)[w & (mmb > -80)]
+        d_bo = (mvb - mob)[w & (mob > -80)]
         music_frac = float(np.mean(mm[sel] > -60)) if sel.any() else 0.0
         rep["sections"][sec] = dict(
             span_s=[round(a, 1), round(b, 1)], music_present_pct=round(100 * music_frac),
@@ -303,9 +310,16 @@ def main(argv):
                                     min=round(float(d_m.min()), 1)) if len(d_m) > 3 else "no music under words",
             speech_to_all_other_db=dict(median=round(float(np.median(d_o)), 1), p10_closest=round(float(np.percentile(d_o, 10)), 1),
                                         min=round(float(d_o.min()), 1)) if len(d_o) > 3 else None,
+            speech_to_music_1_4kHz_db=dict(median=round(float(np.median(d_b)), 1), p10_closest=round(float(np.percentile(d_b, 10)), 1),
+                                           min=round(float(d_b.min()), 1)) if len(d_b) > 3 else "no music under words",
+            speech_to_all_other_1_4kHz_db=dict(median=round(float(np.median(d_bo)), 1), p10_closest=round(float(np.percentile(d_bo, 10)), 1))
+            if len(d_bo) > 3 else None,
             windows=int(w.sum()))
     allw = (frac4 >= 1.0) & np.isfinite(mv) & (mv >= vmed - 6.0)
     d_all = (mv - mm)[allw & (mm > -70)]
+    d_allb = (mvb - mmb)[allw & (mmb > -80)]
+    rep["speech_to_music_1_4kHz_while_a_word_sounds_db"] = dict(median=round(float(np.median(d_allb)), 1), p5=round(float(np.percentile(d_allb, 5)), 1),
+                                                                min=round(float(d_allb.min()), 1), windows=int(len(d_allb)))
     rep["speech_to_music_while_a_word_sounds_db"] = dict(median=round(float(np.median(d_all)), 1), p5=round(float(np.percentile(d_all, 5)), 1),
                                                          min=round(float(d_all.min()), 1), windows=int(len(d_all)),
                                                          definition=f"400 ms windows fully inside speech with the voice within 6 dB of its median ({vmed:.1f} LUFS-M)")
@@ -319,6 +333,8 @@ def main(argv):
     win("THE FALL: speck -> end of HOLD (G02)", keys["SPECK"] + 0.004, keys["HOLD_END"] - 0.004)
     win("signal-drop dropout (G01)", keys["SD"] + 0.424, keys["SD"] + 0.946)
     win("room tone under Morrison's words (f01-f06)", tl.by_id["f01"]["start"], tl.by_id["f06"]["end"])
+    rep["windows"]["room tone under Morrison's words (f01-f06)"]["music_stem_peak"] = (
+        "digital silence" if not np.any(stems["music"][int(tl.by_id["f01"]["start"] * SR):int(tl.by_id["f06"]["end"] * SR)]) else "MUSIC PRESENT")
     win("BEAT after 'Anup is unconscious.'", tl.by_id["a11"]["end"] + 0.15, tl.by_id["a12"]["start"] - 0.1)
     win("her last WEF line (no music)", tl.by_id["o09"]["start"], tl.by_id["o09"]["end"])
     o9 = (int(tl.by_id["o09"]["start"] * SR), int(tl.by_id["o09"]["end"] * SR))
@@ -373,7 +389,7 @@ def main(argv):
     rep["outputs"] = [str(wav), str(OUT_MIX / f"ep02_mix_{tag}.mp3")] + [str(OUT_STEMS / f"ep02_{k}_{tag}.flac") for k in st] + \
         [str(p) for p in sorted(PREV.glob(f"ep02_preview_{tag}*.mp3"))]
     (HERE / f"measure_{tag}.json").write_text(json.dumps(rep, indent=1))
-    print(json.dumps({k: rep[k] for k in ("mix", "stems", "windows", "speech_to_music_while_a_word_sounds_db", "beds_under_speech_max_short_term_lufs")}, indent=1))
+    print(json.dumps({k: rep[k] for k in ("mix", "stems", "windows", "speech_to_music_while_a_word_sounds_db", "speech_to_music_1_4kHz_while_a_word_sounds_db", "beds_under_speech_max_short_term_lufs")}, indent=1))
 
 
 if __name__ == "__main__":

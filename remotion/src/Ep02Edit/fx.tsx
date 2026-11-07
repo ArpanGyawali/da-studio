@@ -291,8 +291,7 @@ export const ReviewWatermark: React.FC = () => (
       style={{
         position: "absolute",
         top: 26,
-        left: "50%",
-        transform: "translateX(-50%)",
+        right: 30,
         fontFamily: "Inter, sans-serif",
         fontWeight: 800,
         fontSize: 36,
@@ -318,7 +317,7 @@ export const ReviewTag: React.FC<{ text: string }> = ({ text }) => {
           position: "absolute",
           top: 26,
           left: 30,
-          maxWidth: 760,
+          maxWidth: 900,
           fontFamily: "Inter, sans-serif",
           fontWeight: 700,
           fontSize: 32,

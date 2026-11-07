@@ -1,9 +1,9 @@
 {
  "episode": "02-manaslu-2022",
  "fps": 30,
- "narrationEnd": 1061.127,
+ "narrationEnd": 1015.506,
  "endScreenSeconds": 20.0,
- "programmeEnd": 1085.627,
+ "programmeEnd": 1040.006,
  "shots": [
   {
    "id": "s001",
@@ -25,6 +25,7 @@
    "end": 5.85,
    "kind": "black",
    "variant": "black",
+   "cut": "signal drop",
    "seconds": 0.81
   },
   {
@@ -59,36 +60,26 @@
   {
    "id": "s004",
    "row": "2",
-   "note": "'She stopped. And she turned back.' (use 1/2); her words land over it",
+   "note": "'She stopped. And she turned back.' (take 2, use 1/1): the pair stop and turn back down, 0.75x; the turn lands under 'too dangerous'",
    "start": 13.186,
    "end": 21.002,
    "kind": "flow",
    "clip": "TURNBACK_FOG",
-   "desc": "Two faceless climbers in fog on a fixed rope stop, turn, start down",
-   "trim": 0.0,
+   "take": "AI_CLIP_TURNBACK_FOG2.mp4",
+   "desc": "Two faceless climbers in fog on a fixed rope stop, turn, start down (take 2: the turn)",
+   "file": "episodes/02/flow/AI_CLIP_TURNBACK_FOG2.mp4",
+   "trim": 1.993,
    "rate": 1.0,
-   "float": 2.5,
-   "bg": {
-    "file": "episodes/02/media/BG_V15_LINE.mp4",
-    "isVideo": true,
-    "srcId": "V15",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    },
-    "rate": 0.768
-   },
-   "bgTag": true,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 0.714
+    }
+   ],
+   "float": 1.5,
    "seconds": 7.816,
-   "sourceSeconds": 7.82
+   "xfade": 0.6,
+   "sourceSeconds": 8.0
   },
   {
    "id": "s005",
@@ -116,52 +107,45 @@
    "parallax": 2.0,
    "haze": 0.4,
    "label": "Camp 3, Manaslu (2025)",
-   "seconds": 3.586
+   "seconds": 3.586,
+   "xfade": 0.6
   },
   {
    "id": "s006",
    "row": "4",
-   "note": "'she stood on the true summit' (use 1/2)",
+   "note": "'she stood on the true summit': frosted goggles reflect the summit, breath in the cold (use 1/2)",
    "start": 24.588,
    "end": 31.905,
    "kind": "flow",
-   "clip": "SUMMIT_CREST",
-   "desc": "Corniced summit crest, spindrift, two tiny distant silhouettes on top",
+   "clip": "GOGGLE_RIDGE",
+   "take": "AI_CLIP_GOGGLE_RIDGE.mp4",
+   "desc": "Close: mirrored goggles reflect the ridge, breath fogs the mask",
+   "file": "episodes/02/flow/AI_CLIP_GOGGLE_RIDGE.mp4",
    "trim": 0.0,
    "rate": 1.0,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 0.95
+    }
+   ],
    "float": 2.5,
-   "bg": {
-    "file": "episodes/02/media/BG_V14_RIDGE.mp4",
-    "isVideo": true,
-    "srcId": "V14",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    },
-    "rate": 0.683
-   },
-   "bgTag": true,
    "seconds": 7.317,
-   "sourceSeconds": 7.32
+   "xfade": 0.6,
+   "sourceSeconds": 7.52
   },
   {
    "id": "s007",
    "row": "6",
-   "note": "'And then, she clicked into her skis' (use 1/2): speed ramp to 0.5x on the click",
+   "note": "'And then, she clicked into her skis' (use 1/2): 0.5x from 'clicked'; the heel lever snaps down in the pause after the line (sound FL01 on it)",
    "start": 31.905,
-   "end": 36.001,
+   "end": 36.0,
    "kind": "flow",
    "clip": "SKI_BINDING",
+   "take": "AI_CLIP_SKI_BINDING.mp4",
    "desc": "Gloved hand, boot clicks into a touring binding on the ridge",
-   "trim": 0.0,
+   "file": "episodes/02/flow/AI_CLIP_SKI_BINDING.mp4",
+   "trim": 1.185,
    "rate": 1.0,
    "ramp": [
     {
@@ -174,41 +158,31 @@
     }
    ],
    "float": 1.5,
-   "bg": {
-    "file": "episodes/02/media/BG_V01_SERAC1.mp4",
-    "isVideo": true,
-    "srcId": "V01",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    },
-    "rate": 1.0
-   },
-   "bgTag": true,
-   "seconds": 4.096,
-   "sourceSeconds": 2.82
+   "seconds": 4.095,
+   "xfade": 0.6,
+   "sourceSeconds": 4.0,
+   "hits": [
+    {
+     "name": "binding1",
+     "clip": 3.4,
+     "t": 34.8
+    }
+   ]
   },
   {
    "id": "s008",
    "row": "7",
    "note": "'So what changed in four days?' on mono, wind only",
-   "start": 36.001,
-   "end": 39.232,
+   "start": 36.0,
+   "end": 40.059,
    "kind": "comp",
    "composition": "Ep02-Text-WhatChanged",
    "component": "TextCard",
    "offset": 0.0,
    "rate": 1.0,
-   "seconds": 3.231,
-   "compSeconds": 3.231,
+   "cut": "the question",
+   "seconds": 4.059,
+   "compSeconds": 4.059,
    "props": {
     "style": "statement",
     "ground": "mono",
@@ -226,48 +200,22 @@
     "note": "",
     "noteAt": 1.5,
     "typeSeconds": 2.5,
-    "durationSeconds": 3.231
+    "durationSeconds": 4.059
    }
   },
   {
    "id": "s009",
-   "row": "8",
-   "note": "'a second slope break': Manaslu from base camp, slow push with depth (use 1/2)",
-   "start": 39.232,
-   "end": 40.06,
-   "kind": "photo",
-   "src": "episodes/02/stills/basecamp.jpg",
-   "credit": "Mt Manaslu from Manaslu basecamp · Udhabkc, CC BY-SA 4.0",
-   "photo": "basecamp",
-   "kb": {
-    "from": [
-     1.05,
-     0,
-     1
-    ],
-    "to": [
-     1.13,
-     0,
-     -1
-    ]
-   },
-   "grade": "ice",
-   "parallax": 2.5,
-   "haze": 0.5,
-   "seconds": 0.828
-  },
-  {
-   "id": "s010",
    "row": "9",
    "note": "Preview of the split map on the mountain itself (daylight view, wide): two faint markers and the gap; 'Manaslu · 8,163 m' on first sight",
-   "start": 40.06,
-   "end": 47.262,
+   "start": 40.059,
+   "end": 47.261,
    "kind": "comp",
    "composition": "Ep02-Map-SameHour-Preview",
    "component": "TerrainSplit",
    "offset": 0.0,
    "rate": 1.0,
    "seconds": 7.202,
+   "xfade": 0.5,
    "compSeconds": 7.202,
    "props": {
     "variant": "preview",
@@ -363,63 +311,80 @@
    }
   },
   {
-   "id": "s011",
+   "id": "s010",
    "row": "10",
-   "note": "'a life the global headlines barely mentioned': porters/guides from behind (own footage F1)",
-   "start": 47.262,
+   "note": "STAND-IN for F1 (BG_P19): 'a life the global headlines barely mentioned': porters/guides from behind (own footage F1)",
+   "start": 47.261,
    "end": 53.16,
    "kind": "media",
    "source": "creator",
    "key": "F1",
    "desc": "Porters with loads from behind, Thamel or a Gorkha trail",
-   "bg": {
-    "file": "episodes/02/media/BG_P19.jpg",
-    "isVideo": false,
-    "srcId": "P19",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    }
+   "file": "episodes/02/media/BG_P19.jpg",
+   "isVideo": false,
+   "realId": "P19",
+   "trim": 0.0,
+   "label": "Porters near Lobuche, 2015",
+   "standin": "F1",
+   "grade": "ice",
+   "kb": {
+    "from": [
+     1.04,
+     0,
+     0
+    ],
+    "to": [
+     1.1,
+     0,
+     -1
+    ]
    },
-   "seconds": 5.898
+   "seconds": 5.899,
+   "xfade": 0.5
+  },
+  {
+   "id": "s011",
+   "row": "10b",
+   "note": "'you will stand where she stood at Camp 3': Camp 3 on 20 Sep 2022 (Furtenbach Adventures, permission requested)",
+   "start": 53.16,
+   "end": 59.429,
+   "kind": "media",
+   "source": "real",
+   "key": "PD_FURT_C3",
+   "desc": "",
+   "file": "episodes/02/media/PD_FURT_C3.jpg",
+   "isVideo": false,
+   "realId": "PD-FURT_C3",
+   "label": "Camp 3, Manaslu, 20 Sep 2022",
+   "trim": 0.0,
+   "kb": {
+    "from": [
+     1.03,
+     0,
+     1
+    ],
+    "to": [
+     1.09,
+     0,
+     -1
+    ]
+   },
+   "grade": "ice",
+   "seconds": 6.269,
+   "xfade": 0.6
   },
   {
    "id": "s012",
-   "row": "10b",
-   "note": "'you will stand where she stood at Camp 3'",
-   "start": 53.16,
-   "end": 59.43,
-   "kind": "media",
-   "source": "real",
-   "key": "RM_CAMP3",
-   "desc": "Camp 3 on Manaslu: tents on the snow shelf (real photo/video)",
-   "file": "episodes/02/media/RM_CAMP3.mp4",
-   "isVideo": true,
-   "realId": "V05",
-   "label": "Camp 2, Manaslu, 2023",
-   "trim": 0.0,
-   "seconds": 6.27,
-   "rate": 1.0
-  },
-  {
-   "id": "s013",
    "row": "11",
-   "note": "Title + STING; holds into the first setup line",
-   "start": 59.43,
-   "end": 63.53,
+   "note": "Title + STING ('Decision Altitude' / 'Presents' / Manaslu 2022); holds into the first setup line",
+   "start": 59.429,
+   "end": 63.529,
    "kind": "comp",
    "composition": "Ep02-Title",
    "component": "ChapterCard",
    "offset": 0.0,
    "rate": 1.0,
+   "cut": "title sting",
    "seconds": 4.1,
    "compSeconds": 4.1,
    "props": {
@@ -427,22 +392,24 @@
     "kicker": "Decision Altitude",
     "title": "Manaslu 2022",
     "subtitle": "She said no, then went back",
-    "durationSeconds": 4.1
+    "durationSeconds": 4.1,
+    "presents": "Presents"
    }
   },
   {
-   "id": "s014",
+   "id": "s013",
    "row": "12",
    "note": "'Hilaree Nelson was forty-nine': her, silent, on the 2018 stage (black and white)",
-   "start": 63.53,
+   "start": 63.529,
    "end": 66.1,
    "kind": "wef",
    "src": "episodes/02/wef_clips/wef_intro.mp4",
-   "seconds": 2.57,
+   "seconds": 2.571,
+   "xfade": 0.5,
    "trim": 1.5
   },
   {
-   "id": "s015",
+   "id": "s014",
    "row": "13",
    "note": "'Chamonix... one ski season... six years'",
    "start": 66.1,
@@ -457,10 +424,11 @@
    "realId": "X01",
    "trim": 0.0,
    "seconds": 6.308,
+   "xfade": 0.6,
    "rate": 1.0
   },
   {
-   "id": "s016",
+   "id": "s015",
    "row": "14a",
    "note": "'she and her partner, Jim Morrison': their own selfie, Nepal (B02, Morrison's Instagram; B&W, contained: low resolution)",
    "start": 72.408,
@@ -488,10 +456,11 @@
     ]
    },
    "grade": "bw",
-   "seconds": 3.072
+   "seconds": 3.072,
+   "xfade": 0.6
   },
   {
-   "id": "s017",
+   "id": "s016",
    "row": "14",
    "note": "'first ski descent of Lhotse': the face at last light, slow push up",
    "start": 75.48,
@@ -515,13 +484,34 @@
    "grade": "dusk",
    "haze": 0.3,
    "label": "Lhotse",
-   "seconds": 5.404
+   "seconds": 5.404,
+   "xfade": 0.6
+  },
+  {
+   "id": "s017",
+   "row": "14b",
+   "note": "'the other half is failure': her, silent, on the WEF Davos panel, 2018 (V20; B&W)",
+   "start": 80.884,
+   "end": 86.828,
+   "kind": "media",
+   "source": "real",
+   "key": "RM_V20",
+   "desc": "",
+   "file": "episodes/02/media/RM_V20.mp4",
+   "isVideo": true,
+   "realId": "V20",
+   "label": "Hilaree Nelson (then O'Neill), Davos, 2018",
+   "trim": 0.0,
+   "grade": "bw",
+   "seconds": 5.944,
+   "xfade": 0.6,
+   "rate": 1.0
   },
   {
    "id": "s018",
    "row": "15",
    "note": "The other half: three peaks, no summit, each on its name; the two-year break",
-   "start": 80.884,
+   "start": 86.828,
    "end": 103.62,
    "kind": "comp",
    "composition": "Ep02-Strip-Failures",
@@ -529,8 +519,9 @@
    "offset": 0.0,
    "rate": 1.0,
    "push": 1.04,
-   "seconds": 22.736,
-   "compSeconds": 22.736,
+   "seconds": 16.792,
+   "xfade": 0.5,
+   "compSeconds": 16.792,
    "props": {
     "variant": "failures",
     "ground": "ink",
@@ -539,25 +530,25 @@
      {
       "title": "Papsura",
       "sub": "2013 · no summit",
-      "at": 6.436,
+      "at": 0.492,
       "icon": "peak"
      },
      {
       "title": "Hkakabo Razi",
       "sub": "2014 · no summit",
-      "at": 8.476,
+      "at": 2.532,
       "icon": "peak"
      },
      {
       "title": "Mount Tyree",
       "sub": "2020 · no summit",
-      "at": 10.676,
+      "at": 4.732,
       "icon": "peak"
      }
     ],
     "footer": "Then a two-year break",
-    "footerAt": 19.236,
-    "durationSeconds": 22.736
+    "footerAt": 13.292,
+    "durationSeconds": 16.792
    }
   },
   {
@@ -565,19 +556,20 @@
    "row": "16",
    "note": "'she later said this' then her words (WEF); punchline on the words",
    "start": 103.62,
-   "end": 116.361,
+   "end": 116.36,
    "kind": "wef",
    "src": "episodes/02/wef_clips/wef_s08.mp4",
    "punch": "never wished that we hadn't tried",
-   "seconds": 12.741,
+   "seconds": 12.74,
+   "xfade": 0.5,
    "trim": 2.89,
-   "punchAt": 8.45
+   "punchAt": 8.449
   },
   {
    "id": "s020",
    "row": "17a",
    "note": "'So in 2022 she was trying again': Hilaree on the walk in, by a mani wall (B01, her own Facebook post; B&W)",
-   "start": 116.361,
+   "start": 116.36,
    "end": 123.025,
    "kind": "media",
    "source": "real",
@@ -601,7 +593,8 @@
     ]
    },
    "grade": "bw",
-   "seconds": 6.664
+   "seconds": 6.665,
+   "xfade": 0.6
   },
   {
    "id": "s021",
@@ -627,7 +620,8 @@
    },
    "grade": "ice",
    "haze": 0.3,
-   "seconds": 3.955
+   "seconds": 3.955,
+   "xfade": 0.6
   },
   {
    "id": "s022",
@@ -652,7 +646,8 @@
     ]
    },
    "grade": "ice",
-   "seconds": 3.328
+   "seconds": 3.328,
+   "xfade": 0.6
   },
   {
    "id": "s023",
@@ -678,7 +673,8 @@
    },
    "grade": "ice",
    "label": "Camp 2, Manaslu, 19 Sep 2022",
-   "seconds": 6.722
+   "seconds": 6.722,
+   "xfade": 0.6
   },
   {
    "id": "s024",
@@ -705,32 +701,33 @@
    "grade": "ice",
    "parallax": 3.0,
    "haze": 0.5,
-   "seconds": 2.94
+   "seconds": 2.94,
+   "xfade": 0.6
   },
   {
    "id": "s025",
    "row": "20",
-   "note": "Avalanche share over the ISS view (use 1/2)",
+   "note": "Avalanche share over a serac collapse and its powder cloud (use 1/1; the rumble SX02 on the break)",
    "start": 139.97,
    "end": 144.97,
-   "kind": "photo",
-   "src": "episodes/02/stills/iss010.jpg",
-   "credit": "ISS010-E-10635 · NASA JSC, public domain",
-   "photo": "iss010",
-   "kb": {
-    "from": [
-     1.1,
-     0,
-     0
-    ],
-    "to": [
-     1.18,
-     -2,
-     1
-    ]
-   },
-   "grade": "ice",
-   "seconds": 5.0
+   "kind": "flow",
+   "clip": "SLOPE_RELEASE",
+   "take": "AI_CLIP_SLOPE_RELEASE.mp4",
+   "desc": "A deserted broad slope fractures and slides, powder cloud",
+   "file": "episodes/02/flow/AI_CLIP_SLOPE_RELEASE.mp4",
+   "trim": 1.2,
+   "rate": 1.0,
+   "float": 1.0,
+   "seconds": 5.0,
+   "xfade": 0.6,
+   "sourceSeconds": 6.8,
+   "hits": [
+    {
+     "name": "serac_break",
+     "clip": 2.3,
+     "t": 141.07
+    }
+   ]
   },
   {
    "id": "s026",
@@ -756,7 +753,8 @@
    },
    "grade": "ice",
    "label": "Manaslu, fore-summit area, 2021",
-   "seconds": 3.41
+   "seconds": 3.41,
+   "xfade": 0.6
   },
   {
    "id": "s027",
@@ -770,6 +768,7 @@
    "offset": 0.0,
    "rate": 1.0,
    "seconds": 10.48,
+   "xfade": 0.5,
    "compSeconds": 10.48,
    "props": {
     "mode": "gap",
@@ -803,14 +802,15 @@
    "row": "24",
    "note": "45 empty autumns; 'Until September 2021' lands",
    "start": 158.86,
-   "end": 168.28,
+   "end": 168.279,
    "kind": "comp",
    "composition": "Ep02-Timeline-EmptyAutumns",
    "component": "Timeline",
    "offset": 0.0,
    "rate": 1.0,
-   "seconds": 9.42,
-   "compSeconds": 9.42,
+   "seconds": 9.419,
+   "xfade": 0.5,
+   "compSeconds": 9.419,
    "props": {
     "ground": "ink",
     "kicker": "The true summit in autumn",
@@ -836,7 +836,7 @@
       "pos": 0.86,
       "lane": -1,
       "text": "someone stands on it again",
-      "at": 5.28,
+      "at": 5.279,
       "accent": false
      }
     ],
@@ -850,14 +850,14 @@
      "text": "Oct 2021: only the true summit counts",
      "at": 99
     },
-    "durationSeconds": 9.42
+    "durationSeconds": 9.419
    }
   },
   {
    "id": "s029",
    "row": "23",
    "note": "'the Himalayan Database... changed its rule': the 2016 summit video (fore-summit)",
-   "start": 168.28,
+   "start": 168.279,
    "end": 172.68,
    "kind": "media",
    "source": "real",
@@ -881,7 +881,8 @@
     ]
    },
    "grade": "ice",
-   "seconds": 4.4
+   "seconds": 4.401,
+   "xfade": 0.5
   },
   {
    "id": "s030",
@@ -895,6 +896,7 @@
    "offset": 8.0,
    "rate": 1.0,
    "seconds": 4.485,
+   "xfade": 0.5,
    "compSeconds": 12.485,
    "props": {
     "ground": "ink",
@@ -950,6 +952,7 @@
    "offset": 0.0,
    "rate": 1.0,
    "seconds": 9.995,
+   "xfade": 0.5,
    "compSeconds": 9.995,
    "props": {
     "kicker": "Manaslu permits · autumn",
@@ -981,7 +984,7 @@
    "row": "26",
    "note": "'a knife-edge without a rope': the corniced ridge, layered drift (use 1/2)",
    "start": 187.16,
-   "end": 189.961,
+   "end": 189.96,
    "kind": "photo",
    "src": "episodes/02/stills/hellmuth.jpg",
    "credit": "Herbert Hellmuth Summit on mt. Manaslu · 8848hehe, CC BY-SA 4.0",
@@ -1001,21 +1004,23 @@
    "grade": "ice",
    "parallax": 2.0,
    "haze": 0.6,
-   "seconds": 2.801
+   "seconds": 2.8,
+   "xfade": 0.5
   },
   {
    "id": "s033",
    "row": "27",
    "note": "Yukta Gurung card: name on 'Pur Bahadur', Laprak on its word",
-   "start": 189.961,
+   "start": 189.96,
    "end": 199.889,
    "kind": "comp",
    "composition": "Ep02-Card-Yukta",
    "component": "FactCard",
    "offset": 0.0,
    "rate": 1.0,
-   "seconds": 9.928,
-   "compSeconds": 9.928,
+   "seconds": 9.929,
+   "xfade": 0.5,
+   "compSeconds": 9.929,
    "props": {
     "ground": "ink",
     "scrim": 0.5,
@@ -1025,10 +1030,10 @@
     "lines": [
      {
       "text": "Laprak, Gorkha",
-      "at": 7.939
+      "at": 7.94
      }
     ],
-    "durationSeconds": 9.928
+    "durationSeconds": 9.929
    }
   },
   {
@@ -1039,36 +1044,21 @@
    "end": 208.154,
    "kind": "flow",
    "clip": "FIXERS_NIGHT",
+   "take": "AI_CLIP_FIXERS_NIGHT.mp4",
    "desc": "Night storm: three or four headlamps climbing a corniced crest",
+   "file": "episodes/02/flow/AI_CLIP_FIXERS_NIGHT.mp4",
    "trim": 0.0,
    "rate": 1.0,
    "ramp": [
     {
      "at": 0,
-     "rate": 0.94
+     "rate": 0.903
     }
    ],
    "float": 2.5,
-   "bg": {
-    "file": "episodes/02/media/BG_P17.jpg",
-    "isVideo": false,
-    "srcId": "P17",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    }
-   },
-   "bgTag": true,
    "seconds": 8.265,
-   "sourceSeconds": 7.77
+   "xfade": 0.5,
+   "sourceSeconds": 8.0
   },
   {
    "id": "s035",
@@ -1128,41 +1118,27 @@
     "at": 0.5,
     "secs": 2.6
    },
-   "seconds": 5.136
+   "seconds": 5.136,
+   "xfade": 0.6
   },
   {
    "id": "s036",
    "row": "31",
-   "note": "'But the snow did not stop.' (use 1/2)",
+   "note": "'But the snow did not stop.' (use 1/1): zoomed 1.1x past the clip's baked-in film border and its numbers",
    "start": 213.29,
    "end": 218.435,
    "kind": "flow",
    "clip": "SNOW_TENTS",
+   "take": "AI_CLIP_SNOW_TENTS.mp4",
    "desc": "Deserted high camp, tents sagging under heavy snowfall",
+   "file": "episodes/02/flow/AI_CLIP_SNOW_TENTS.mp4",
    "trim": 0.0,
    "rate": 1.0,
    "float": 2.5,
-   "bg": {
-    "file": "episodes/02/media/BG_V01_CAMPWIND.mp4",
-    "isVideo": true,
-    "srcId": "V01",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    },
-    "rate": 1.0
-   },
-   "bgTag": true,
+   "zoom": 1.1,
    "seconds": 5.145,
-   "sourceSeconds": 5.14
+   "xfade": 0.6,
+   "sourceSeconds": 5.64
   },
   {
    "id": "s037",
@@ -1177,6 +1153,7 @@
    "rate": 1.0,
    "push": 1.04,
    "seconds": 20.875,
+   "xfade": 0.5,
    "compSeconds": 20.875,
    "props": {
     "ground": "ink",
@@ -1244,7 +1221,7 @@
       "pos": 0.3333333333333333,
       "lane": -2,
       "text": "Nelson & Morrison stop, C3–C4",
-      "at": 17.43,
+      "at": 17.431,
       "accent": true
      }
     ],
@@ -1265,6 +1242,7 @@
    "offset": 0.0,
    "rate": 1.0,
    "seconds": 6.945,
+   "xfade": 0.5,
    "compSeconds": 6.945,
    "props": {
     "ground": "ink",
@@ -1324,35 +1302,40 @@
   {
    "id": "s039",
    "row": "34",
-   "note": "'safe at base camp': base camp again, darker (use 2/2); her words as punchlines",
+   "note": "'safe at base camp': Manaslu base camp below the seracs, two climbers (Pasang Rinzee Sherpa, pending); her words as punchlines",
    "start": 246.255,
    "end": 256.889,
-   "kind": "photo",
-   "src": "episodes/02/stills/basecamp.jpg",
-   "credit": "Mt Manaslu from Manaslu basecamp · Udhabkc, CC BY-SA 4.0",
-   "photo": "basecamp",
+   "kind": "media",
+   "source": "real",
+   "key": "PRS_BC_SERAC",
+   "desc": "",
+   "file": "episodes/02/media/PRS_BC_SERAC.jpg",
+   "isVideo": false,
+   "realId": "PRS-BC_SERAC",
+   "label": "Manaslu base camp",
+   "trim": 0.0,
    "kb": {
     "from": [
-     1.14,
-     3,
-     -1
+     1.0,
+     0,
+     0
     ],
     "to": [
-     1.2,
-     1,
-     -2
+     1.04,
+     0,
+     -1
     ]
    },
-   "grade": "night",
-   "haze": 0.3,
-   "seconds": 10.634
+   "grade": "ice",
+   "seconds": 10.634,
+   "xfade": 0.5
   },
   {
    "id": "s040",
    "row": "35",
    "note": "'the mountain said no': Manaslu's peaks above Birendra Lake, dark, slow push (P10 use 1/2)",
    "start": 256.889,
-   "end": 261.805,
+   "end": 261.806,
    "kind": "media",
    "source": "real",
    "key": "RM_P10_A",
@@ -1376,14 +1359,15 @@
    },
    "grade": "night",
    "haze": 0.3,
-   "seconds": 4.916
+   "seconds": 4.917,
+   "xfade": 0.6
   },
   {
    "id": "s041",
    "row": "36",
    "note": "'She did not feel right on this mountain': Camp 3 (use 2/2, wider, cold)",
-   "start": 261.805,
-   "end": 265.332,
+   "start": 261.806,
+   "end": 265.333,
    "kind": "photo",
    "src": "episodes/02/stills/camp3.jpg",
    "credit": "Camp 3 of Mt. Manslu · AngeliSherpa, CC BY-SA 4.0",
@@ -1403,14 +1387,15 @@
    "grade": "night",
    "haze": 0.6,
    "label": "Camp 3, Manaslu (2025)",
-   "seconds": 3.527
+   "seconds": 3.527,
+   "xfade": 0.6
   },
   {
    "id": "s042",
    "row": "37",
    "note": "'sure-footed' line: base camp in rain and mist (real; replaces AI_BC_MIST)",
-   "start": 265.332,
-   "end": 274.039,
+   "start": 265.333,
+   "end": 273.94,
    "kind": "media",
    "source": "real",
    "key": "RM_BC_RAIN",
@@ -1420,40 +1405,56 @@
    "realId": "V06",
    "label": "Manaslu base camp, 2023",
    "trim": 0.0,
-   "seconds": 8.707,
+   "seconds": 8.607,
+   "xfade": 0.6,
    "rate": 1.0
   },
   {
    "id": "s043",
    "row": "38",
-   "note": "'they raced with their Sherpa team': skiers far below on a wet lower glacier (real; replaces AI_SKI_RACE)",
-   "start": 274.039,
-   "end": 280.2,
+   "note": "'But the same post had joy in it. Skiing down the lower slopes…': Hilaree skiing down from Camp 3, Sept 2022 (J1, Jim Morrison; B&W, contained: 475 px)",
+   "start": 273.94,
+   "end": 280.201,
    "kind": "media",
    "source": "real",
-   "key": "RM_SKI_LOWER",
-   "desc": "Three tiny skiers on a wet lower glacier in mist (illustrative)",
-   "label": "Illustrative footage",
-   "file": "episodes/02/media/RM_SKI_LOWER.mp4",
-   "isVideo": true,
-   "realId": "X03",
+   "key": "PP_J1",
+   "desc": "",
+   "portrait": "center",
+   "file": "episodes/02/media/PP_J1.jpg",
+   "isVideo": false,
+   "realId": "J1",
+   "label": "Hilaree Nelson skiing down from Camp 3, Manaslu, Sept 2022",
    "trim": 0.0,
-   "seconds": 6.161,
-   "rate": 1.0
+   "kb": {
+    "from": [
+     1.0,
+     0,
+     0
+    ],
+    "to": [
+     1.05,
+     0,
+     -1
+    ]
+   },
+   "grade": "bw",
+   "seconds": 6.261,
+   "xfade": 0.6
   },
   {
    "id": "s044",
    "row": "39",
    "note": "Her Sherpa team, each name on its word (ink ground, never over figures)",
-   "start": 280.2,
+   "start": 280.201,
    "end": 287.465,
    "kind": "comp",
    "composition": "Ep02-Names-SherpaTeam",
    "component": "TextCard",
    "offset": 0.0,
    "rate": 1.0,
-   "seconds": 7.265,
-   "compSeconds": 7.265,
+   "seconds": 7.264,
+   "xfade": 0.5,
+   "compSeconds": 7.264,
    "props": {
     "style": "statement",
     "ground": "ink",
@@ -1482,7 +1483,7 @@
     "note": "",
     "noteAt": 1.5,
     "typeSeconds": 2.5,
-    "durationSeconds": 7.265
+    "durationSeconds": 7.264
    }
   },
   {
@@ -1490,14 +1491,15 @@
    "row": "39b",
    "note": "'Smiling and laughing... felt amazing!' on ink",
    "start": 287.465,
-   "end": 292.313,
+   "end": 292.314,
    "kind": "comp",
    "composition": "Ep02-Punch-SmilingLaughing",
    "component": "TextCard",
    "offset": 0.0,
    "rate": 1.0,
-   "seconds": 4.848,
-   "compSeconds": 4.848,
+   "seconds": 4.849,
+   "xfade": 0.5,
+   "compSeconds": 4.849,
    "props": {
     "style": "punch",
     "ground": "ink",
@@ -1515,15 +1517,15 @@
     "note": "",
     "noteAt": 1.5,
     "typeSeconds": 2.5,
-    "durationSeconds": 4.848
+    "durationSeconds": 4.849
    }
   },
   {
    "id": "s046",
    "row": "39c",
    "note": "'The careful veteran had made the hard call': the gateway chorten into Samagaon, Manaslu behind",
-   "start": 292.313,
-   "end": 299.437,
+   "start": 292.314,
+   "end": 295.697,
    "kind": "media",
    "source": "real",
    "key": "RM_P13",
@@ -1548,40 +1550,75 @@
    "grade": "dusk",
    "parallax": 2.0,
    "haze": 0.25,
-   "seconds": 7.124
+   "seconds": 3.383,
+   "xfade": 0.5
   },
   {
    "id": "s047",
-   "row": "40a",
-   "note": "'you don't stop looking up': tilt up from tents to the summit",
-   "start": 299.437,
-   "end": 302.637,
+   "row": "39d",
+   "note": "'She had listened to the mountain, and she was alive.': base camp under the Milky Way (Pasang Rinzee Sherpa, pending)",
+   "start": 295.697,
+   "end": 299.337,
    "kind": "media",
    "source": "real",
-   "key": "RM_LOOKUP",
-   "desc": "Looking up at Manaslu from base camp: tents, then the peak (real video or photo)",
-   "file": "episodes/02/media/RM_LOOKUP.mp4",
-   "isVideo": true,
-   "realId": "V10",
-   "label": "Manaslu, 2020",
+   "key": "PRS_BC_NIGHT",
+   "desc": "",
+   "file": "episodes/02/media/PRS_BC_NIGHT.jpg",
+   "isVideo": false,
+   "realId": "PRS-BC_NIGHT",
+   "label": "Manaslu base camp at night",
    "trim": 0.0,
-   "seconds": 3.2,
-   "rate": 1.0
+   "kb": {
+    "from": [
+     1.0,
+     0,
+     0
+    ],
+    "to": [
+     1.04,
+     0,
+     -1
+    ]
+   },
+   "grade": "night",
+   "seconds": 3.64,
+   "xfade": 0.6
   },
   {
    "id": "s048",
+   "row": "40a",
+   "note": "'you don't stop looking up': a glacier collapse seen from base camp, 23 Sep 2022 (Bruno Serraz, permission requested)",
+   "start": 299.337,
+   "end": 302.637,
+   "kind": "media",
+   "source": "real",
+   "key": "PD_SERRAZ",
+   "desc": "",
+   "file": "episodes/02/media/PD_SERRAZ.mp4",
+   "isVideo": true,
+   "realId": "PD-SERRAZ",
+   "label": "A glacier collapse seen from base camp, Manaslu, 23 Sep 2022",
+   "trim": 0.0,
+   "grade": "dusk",
+   "seconds": 3.3,
+   "xfade": 0.6,
+   "rate": 1.0
+  },
+  {
+   "id": "s049",
    "row": "40",
    "note": "Three signs, each on its line; held through the BEAT",
    "start": 302.637,
-   "end": 321.092,
+   "end": 321.093,
    "kind": "comp",
    "composition": "Ep02-Signs-Three",
    "component": "Columns",
    "offset": 0.0,
    "rate": 1.0,
    "push": 1.05,
-   "seconds": 18.455,
-   "compSeconds": 18.455,
+   "seconds": 18.456,
+   "xfade": 0.5,
+   "compSeconds": 18.456,
    "props": {
     "variant": "signs",
     "ground": "ink",
@@ -1602,28 +1639,29 @@
      {
       "title": "A team on top",
       "sub": "22 Sep",
-      "at": 14.363,
+      "at": 14.364,
       "icon": "flag"
      }
     ],
     "footer": "",
     "footerAt": 0,
-    "durationSeconds": 18.455
+    "durationSeconds": 18.456
    }
   },
   {
-   "id": "s049",
+   "id": "s050",
    "row": "41",
    "note": "[LIFT] 'And she goes back up.' in orange on mono (her decision)",
-   "start": 321.092,
+   "start": 321.093,
    "end": 323.669,
    "kind": "comp",
    "composition": "Ep02-Text-WhatChanged",
    "component": "TextCard",
    "offset": 0.0,
    "rate": 1.0,
-   "seconds": 2.577,
-   "compSeconds": 2.577,
+   "cut": "[LIFT] her decision",
+   "seconds": 2.576,
+   "compSeconds": 2.576,
    "props": {
     "style": "statement",
     "ground": "mono",
@@ -1642,34 +1680,36 @@
     "note": "",
     "noteAt": 1.5,
     "typeSeconds": 2.5,
-    "durationSeconds": 2.577
+    "durationSeconds": 2.576
    }
   },
   {
-   "id": "s050",
+   "id": "s051",
    "row": "41b",
    "note": "'She left no public words about why': her, silent and distant, on the 2018 stage",
    "start": 323.669,
-   "end": 327.182,
+   "end": 327.183,
    "kind": "wef",
    "src": "episodes/02/wef_clips/wef_wide.mp4",
    "push": 1.05,
-   "seconds": 3.513,
+   "seconds": 3.514,
+   "xfade": 0.5,
    "trim": 1.5
   },
   {
-   "id": "s051",
+   "id": "s052",
    "row": "42",
    "note": "'she is climbing it again': the C3-C4 marker pulses",
-   "start": 327.182,
+   "start": 327.183,
    "end": 332.87,
    "kind": "comp",
    "composition": "Ep02-Route-Midroll",
    "component": "CampLadder",
    "offset": 0.0,
    "rate": 1.0,
-   "seconds": 5.688,
-   "compSeconds": 5.688,
+   "seconds": 5.687,
+   "xfade": 0.5,
+   "compSeconds": 5.687,
    "props": {
     "ground": "ink",
     "kicker": "Manaslu · normal route",
@@ -1722,22 +1762,23 @@
      "pulse": true
     },
     "notes": [],
-    "durationSeconds": 5.688
+    "durationSeconds": 5.687
    }
   },
   {
-   "id": "s052",
+   "id": "s053",
    "row": "42b",
    "note": "'who else is on it with her?' -> mid-roll",
    "start": 332.87,
-   "end": 336.873,
+   "end": 336.874,
    "kind": "comp",
    "composition": "Ep02-Text-WhoElse",
    "component": "TextCard",
    "offset": 0.0,
    "rate": 1.0,
-   "seconds": 4.003,
-   "compSeconds": 4.003,
+   "seconds": 4.004,
+   "xfade": 0.5,
+   "compSeconds": 4.004,
    "props": {
     "style": "statement",
     "ground": "ink",
@@ -1755,59 +1796,44 @@
     "note": "",
     "noteAt": 1.5,
     "typeSeconds": 2.5,
-    "durationSeconds": 4.003
+    "durationSeconds": 4.004
    }
   },
   {
-   "id": "s053",
+   "id": "s054",
    "row": "MR1",
    "note": "MID-ROLL 1: black",
-   "start": 336.873,
-   "end": 338.023,
+   "start": 336.874,
+   "end": 338.024,
    "kind": "black",
    "variant": "black",
+   "cut": "mid-roll",
    "seconds": 1.15
   },
   {
-   "id": "s054",
+   "id": "s055",
    "row": "43",
    "note": "'Almost everyone.' The line of load-carriers (use 1/2)",
-   "start": 338.023,
+   "start": 338.024,
    "end": 342.04,
    "kind": "flow",
    "clip": "LINE_C3C4",
+   "take": "AI_CLIP_LINE_C3C4.mp4",
    "desc": "A line of faceless climbers with loads on a broad snow slope, from behind",
+   "file": "episodes/02/flow/AI_CLIP_LINE_C3C4.mp4",
    "trim": 0.0,
    "rate": 1.0,
    "float": 2.5,
-   "bg": {
-    "file": "episodes/02/media/BG_V17_CLIMB2.mp4",
-    "isVideo": true,
-    "srcId": "V17",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    },
-    "rate": 1.0
-   },
-   "bgTag": true,
-   "seconds": 4.017,
-   "sourceSeconds": 4.02
+   "cut": "restart after the ad",
+   "seconds": 4.016,
+   "sourceSeconds": 4.62
   },
   {
-   "id": "s055",
+   "id": "s056",
    "row": "43b",
    "note": "'most other teams had gone up to Camp 4': a crowded high camp (real; trims AI time)",
    "start": 342.04,
-   "end": 346.614,
+   "end": 346.615,
    "kind": "media",
    "source": "real",
    "key": "RM_C4_TENTS",
@@ -1817,21 +1843,23 @@
    "realId": "V05",
    "label": "Camp 2, Manaslu, 2023",
    "trim": 0.0,
-   "seconds": 4.574,
+   "seconds": 4.575,
+   "xfade": 0.6,
    "rate": 1.0
   },
   {
-   "id": "s056",
+   "id": "s057",
    "row": "44",
    "note": "Lens 1 on paper; research label once",
-   "start": 346.614,
-   "end": 353.889,
+   "start": 346.615,
+   "end": 353.89,
    "kind": "comp",
    "composition": "Ep02-Lens1-Title",
    "component": "LensTitle",
    "offset": 0.0,
    "rate": 1.0,
    "seconds": 7.275,
+   "xfade": 0.5,
    "compSeconds": 7.275,
    "props": {
     "kicker": "Lens",
@@ -1842,11 +1870,11 @@
    }
   },
   {
-   "id": "s057",
+   "id": "s058",
    "row": "45",
    "note": "'Ian McCammon studied 715 avalanche accidents in the United States'",
-   "start": 353.889,
-   "end": 360.913,
+   "start": 353.89,
+   "end": 360.914,
    "kind": "media",
    "source": "real",
    "key": "RM_BACKCOUNTRY",
@@ -1857,20 +1885,22 @@
    "realId": "X02",
    "trim": 0.0,
    "seconds": 7.024,
+   "xfade": 0.5,
    "rate": 1.0
   },
   {
-   "id": "s058",
+   "id": "s059",
    "row": "46",
    "note": "Seven signs; the three conditions on 'A slope they knew'; 3 to 4 more on its words",
-   "start": 360.913,
-   "end": 385.39,
+   "start": 360.914,
+   "end": 385.391,
    "kind": "comp",
    "composition": "Ep02-Lens1-Signs",
    "component": "LensSigns",
    "offset": 0.0,
    "rate": 1.0,
    "seconds": 24.477,
+   "xfade": 0.5,
    "compSeconds": 24.477,
    "props": {
     "kicker": "Lens · 715 avalanche accidents",
@@ -1891,95 +1921,90 @@
    }
   },
   {
-   "id": "s059",
+   "id": "s060",
    "row": "46b",
-   "note": "'busy slopes can be a little safer'",
-   "start": 385.39,
+   "note": "'busy slopes can be a little safer': the 2022 queue between the seracs (Warner Rojas, permission requested)",
+   "start": 385.391,
    "end": 390.501,
    "kind": "media",
    "source": "real",
-   "key": "RM_BUSY_SLOPE",
-   "desc": "A busy ski slope, many tracks and people far off (illustrative)",
-   "label": "Illustrative footage",
-   "bg": {
-    "file": "episodes/02/media/BG_V13_CAMP.mp4",
-    "isVideo": true,
-    "srcId": "V13",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    },
-    "rate": 1.0
+   "key": "PD_ROJAS",
+   "desc": "",
+   "file": "episodes/02/media/PD_ROJAS.jpg",
+   "isVideo": false,
+   "realId": "PD-ROJAS",
+   "label": "A queue between seracs below Camp 2, Manaslu, Sept 2022",
+   "trim": 0.0,
+   "kb": {
+    "from": [
+     1.0,
+     0,
+     0
+    ],
+    "to": [
+     1.04,
+     0,
+     -1
+    ]
    },
-   "seconds": 5.111
+   "grade": "ice",
+   "seconds": 5.11,
+   "xfade": 0.5
   },
   {
-   "id": "s060",
+   "id": "s061",
    "row": "46c",
-   "note": "'It does not tell you about the snow'",
+   "note": "STAND-IN for RM_SNOW_LAYERS (BG_V09_FLAGS): 'It does not tell you about the snow'",
    "start": 390.501,
    "end": 396.354,
    "kind": "media",
    "source": "real",
    "key": "RM_SNOW_LAYERS",
    "desc": "Snow-pit layers, close: a weak layer under new snow (illustrative)",
-   "label": "Illustrative footage",
-   "bg": {
-    "file": "episodes/02/media/BG_V09_FLAGS.mp4",
-    "isVideo": true,
-    "srcId": "V09",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    },
-    "rate": 0.735
-   },
-   "seconds": 5.853
-  },
-  {
-   "id": "s061",
-   "row": "47",
-   "note": "'the signs of people were everywhere': Camp 2 again, tight on the climbers among the tents, no faces or logos (use 2/2)",
-   "start": 396.354,
-   "end": 405.089,
-   "kind": "photo",
-   "src": "episodes/02/stills/camp2.jpg",
-   "credit": "Camp 2.jpg · Yuwantikatensi, CC BY-SA 4.0",
-   "photo": "camp2",
-   "kb": {
-    "from": [
-     1.75,
-     -13.7,
-     -10.9
-    ],
-    "to": [
-     1.83,
-     -15,
-     -11.5
-    ]
-   },
+   "label": "Manaslu, 2016",
+   "file": "episodes/02/media/BG_V09_FLAGS.mp4",
+   "isVideo": true,
+   "realId": "V09",
+   "trim": 0.0,
+   "standin": "RM_SNOW_LAYERS",
    "grade": "ice",
-   "label": "Camp 2, Manaslu, 19 Sep 2022",
-   "seconds": 8.735
+   "seconds": 5.853,
+   "xfade": 0.6,
+   "rate": 0.735
   },
   {
    "id": "s062",
+   "row": "47",
+   "note": "'the signs of people were everywhere': Camp 1, tents and climbers on the glacier (Pasang Rinzee Sherpa, pending)",
+   "start": 396.354,
+   "end": 405.089,
+   "kind": "media",
+   "source": "real",
+   "key": "PRS_CAMP1",
+   "desc": "",
+   "file": "episodes/02/media/PRS_CAMP1.jpg",
+   "isVideo": false,
+   "realId": "PRS-CAMP1",
+   "label": "Camp 1, Manaslu",
+   "trim": 0.0,
+   "kb": {
+    "from": [
+     1.0,
+     0,
+     0
+    ],
+    "to": [
+     1.05,
+     0,
+     -1
+    ]
+   },
+   "grade": "ice",
+   "seconds": 8.735,
+   "xfade": 0.6
+  },
+  {
+   "id": "s063",
    "row": "47b",
    "note": "'None of this tells us what was in her mind': her, silent, close (black and white)",
    "start": 405.089,
@@ -1988,51 +2013,44 @@
    "src": "episodes/02/wef_clips/wef_close.mp4",
    "push": 1.06,
    "seconds": 3.058,
+   "xfade": 0.6,
    "trim": 1.5
   },
   {
-   "id": "s063",
+   "id": "s064",
    "row": "48",
-   "note": "'what pulls on all of us' + the subscribe line: Kathmandu at dawn (own footage F6)",
+   "note": "STAND-IN for F6 (BG_X10_KTM): 'what pulls on all of us' + the subscribe line: Kathmandu at dawn (own footage F6)",
    "start": 408.147,
    "end": 421.92,
    "kind": "media",
    "source": "creator",
    "key": "F6",
    "desc": "Kathmandu valley at dawn from a rooftop, first light, the Himalaya on the skyline",
-   "bg": {
-    "file": "episodes/02/media/BG_X10_KTM.mp4",
-    "isVideo": true,
-    "srcId": "X10",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    },
-    "rate": 1.0
-   },
-   "seconds": 13.773
+   "file": "episodes/02/media/BG_X10_KTM.mp4",
+   "isVideo": true,
+   "realId": "X10",
+   "trim": 0.0,
+   "label": "Kathmandu",
+   "standin": "F6",
+   "grade": "ice",
+   "seconds": 13.773,
+   "xfade": 0.6,
+   "rate": 1.0
   },
   {
-   "id": "s064",
+   "id": "s065",
    "row": "49",
    "note": "'The twenty-sixth of September.' Music out, wind only",
    "start": 421.92,
-   "end": 425.941,
+   "end": 425.841,
    "kind": "comp",
    "composition": "Ep02-Date-26Sep",
    "component": "TextCard",
    "offset": 0.0,
    "rate": 1.0,
-   "seconds": 4.021,
-   "compSeconds": 4.021,
+   "cut": "music out",
+   "seconds": 3.921,
+   "compSeconds": 3.921,
    "props": {
     "style": "statement",
     "ground": "mono",
@@ -2051,45 +2069,31 @@
     "note": "",
     "noteAt": 1.5,
     "typeSeconds": 2.5,
-    "durationSeconds": 4.021
+    "durationSeconds": 3.921
    }
   },
   {
-   "id": "s065",
+   "id": "s066",
    "row": "50",
-   "note": "'The rope-fixing team is climbing to the top again': the buried rope (use 1/1)",
-   "start": 425.941,
+   "note": "'The rope-fixing team is climbing to the top again': on the rope in deep snow, 2022 (Ngima Sherpa's video, permission requested)",
+   "start": 425.841,
    "end": 432.63,
-   "kind": "flow",
-   "clip": "ROPE_BURIED",
-   "desc": "Gloved hands pull a buried orange rope out of deep powder",
+   "kind": "media",
+   "source": "real",
+   "key": "PD_NGIMA",
+   "desc": "",
+   "file": "episodes/02/media/PD_NGIMA.mp4",
+   "isVideo": true,
+   "realId": "PD-NGIMA",
+   "label": "On the rope in deep snow, Manaslu, 2022",
    "trim": 0.0,
-   "rate": 1.0,
-   "float": 1.5,
-   "bg": {
-    "file": "episodes/02/media/BG_V01_CLOUDSEA.mp4",
-    "isVideo": true,
-    "srcId": "V01",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    },
-    "rate": 0.523
-   },
-   "bgTag": true,
-   "seconds": 6.689,
-   "sourceSeconds": 6.69
+   "grade": "ice",
+   "seconds": 6.789,
+   "xfade": 0.5,
+   "rate": 1.0
   },
   {
-   "id": "s066",
+   "id": "s067",
    "row": "51",
    "note": "Elite Exped's words on mono",
    "start": 432.63,
@@ -2100,6 +2104,7 @@
    "offset": 0.0,
    "rate": 1.0,
    "seconds": 3.381,
+   "xfade": 0.5,
    "compSeconds": 3.381,
    "props": {
     "style": "punch",
@@ -2122,7 +2127,7 @@
    }
   },
   {
-   "id": "s067",
+   "id": "s068",
    "row": "52",
    "note": "The four fixers, each name on its word (mono, never over figures)",
    "start": 436.011,
@@ -2133,6 +2138,7 @@
    "offset": 0.0,
    "rate": 1.0,
    "seconds": 11.364,
+   "xfade": 0.5,
    "compSeconds": 11.364,
    "props": {
     "style": "statement",
@@ -2171,52 +2177,54 @@
    }
   },
   {
-   "id": "s068",
+   "id": "s069",
    "row": "53",
-   "note": "'They fix new ropes': hands drive a fresh anchor (use 1/2; replaces AI_FIXERS_CLIMB)",
+   "note": "'They fix new ropes': a hammer drives the picket, the carabiner clips in (use 1/2; hammer and gate sounds on the actions)",
    "start": 447.375,
    "end": 451.104,
    "kind": "flow",
    "clip": "ANCHOR_BOOTS",
+   "take": "AI_CLIP_ANCHOR_BOOTS.mp4",
    "desc": "Hands drive a fresh snow anchor and clip new rope; boots beside it",
+   "file": "episodes/02/flow/AI_CLIP_ANCHOR_BOOTS.mp4",
    "trim": 0.0,
    "rate": 1.0,
    "float": 2.5,
-   "bg": {
-    "file": "episodes/02/media/BG_V17_CLIMB.mp4",
-    "isVideo": true,
-    "srcId": "V17",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    },
-    "rate": 1.0
-   },
-   "bgTag": true,
    "seconds": 3.729,
-   "sourceSeconds": 3.73
+   "xfade": 0.5,
+   "sourceSeconds": 4.23,
+   "hits": [
+    {
+     "name": "anchor_hammer1",
+     "clip": 0.15,
+     "t": 447.525
+    },
+    {
+     "name": "anchor_hammer2",
+     "clip": 0.55,
+     "t": 447.925
+    },
+    {
+     "name": "anchor_gate",
+     "clip": 1.9,
+     "t": 449.275
+    }
+   ]
   },
   {
-   "id": "s069",
+   "id": "s070",
    "row": "54",
    "note": "UP on 'going up', DOWN on 'coming down'",
    "start": 451.104,
-   "end": 458.2,
+   "end": 458.201,
    "kind": "comp",
    "composition": "Ep02-Ridge-TwoRopes",
    "component": "Ridge",
    "offset": 0.0,
    "rate": 1.0,
-   "seconds": 7.096,
-   "compSeconds": 7.096,
+   "seconds": 7.097,
+   "xfade": 0.5,
+   "compSeconds": 7.097,
    "props": {
     "mode": "ropes",
     "kicker": "Manaslu · the summit ridge",
@@ -2238,18 +2246,18 @@
      "gap": 0,
      "hedge": 0,
      "room": 0,
-     "extra": 1.316,
-     "extra2": 3.696
+     "extra": 1.317,
+     "extra2": 3.697
     },
-    "durationSeconds": 7.096
+    "durationSeconds": 7.097
    }
   },
   {
-   "id": "s070",
+   "id": "s071",
    "row": "54b",
    "note": "'the people who know these ropes best are rebuilding them'",
-   "start": 458.2,
-   "end": 462.766,
+   "start": 458.201,
+   "end": 462.767,
    "kind": "media",
    "source": "real",
    "key": "RM_FIXERS",
@@ -2260,20 +2268,22 @@
    "label": "On the fixed ropes, Manaslu, 2016",
    "trim": 0.0,
    "seconds": 4.566,
+   "xfade": 0.5,
    "rate": 1.0
   },
   {
-   "id": "s071",
+   "id": "s072",
    "row": "55",
    "note": "One guide keeps his team at Camp 3 (note on 'keeps his team')",
-   "start": 462.766,
-   "end": 468.967,
+   "start": 462.767,
+   "end": 468.968,
    "kind": "comp",
    "composition": "Ep02-Route-Watson",
    "component": "CampLadder",
    "offset": 0.0,
    "rate": 1.0,
    "seconds": 6.201,
+   "xfade": 0.5,
    "compSeconds": 6.201,
    "props": {
     "ground": "mono",
@@ -2330,76 +2340,63 @@
    }
   },
   {
-   "id": "s072",
+   "id": "s073",
    "row": "56",
-   "note": "'But higher up...' music in: a climber on the fixed rope near Manaslu's top, 2011 (anonymous; captioned with the year)",
-   "start": 468.967,
-   "end": 474.068,
+   "note": "'But higher up, Nelson and Morrison keep climbing…': Jim and Hilaree on Manaslu, Sept 2022 (J3, Jim Morrison; B&W, contained; TNF logo blurred)",
+   "start": 468.968,
+   "end": 474.069,
    "kind": "media",
    "source": "real",
-   "key": "RM_P03",
+   "key": "PP_J3",
    "desc": "",
-   "file": "episodes/02/media/RM_P03.jpg",
+   "portrait": "center",
+   "file": "episodes/02/media/PP_J3.jpg",
    "isVideo": false,
-   "realId": "P03",
-   "label": "On the fixed rope near Manaslu's top, 2011",
+   "realId": "J3",
+   "label": "Jim Morrison and Hilaree Nelson, Manaslu, Sept 2022",
    "trim": 0.0,
    "kb": {
     "from": [
-     1.04,
+     1.0,
      0,
      0
     ],
     "to": [
-     1.1,
-     1,
-     -2
+     1.05,
+     0,
+     -1
     ]
    },
-   "grade": "ice",
-   "haze": 0.35,
-   "seconds": 5.101
-  },
-  {
-   "id": "s073",
-   "row": "57",
-   "note": "'they reach the true summit' (use 2/2): altimeter steps to 10:42 here",
-   "start": 474.068,
-   "end": 479.606,
-   "kind": "flow",
-   "clip": "SUMMIT_CREST",
-   "desc": "Corniced summit crest, spindrift, two tiny distant silhouettes on top",
-   "trim": 0.0,
-   "rate": 1.0,
-   "float": 2.5,
-   "bg": {
-    "file": "episodes/02/media/BG_X04_PEAK.mp4",
-    "isVideo": true,
-    "srcId": "X04",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    },
-    "rate": 0.632
-   },
-   "bgTag": true,
-   "seconds": 5.538,
-   "sourceSeconds": 5.54
+   "grade": "bw",
+   "seconds": 5.101,
+   "xfade": 0.5
   },
   {
    "id": "s074",
+   "row": "57",
+   "note": "'they reach the true summit': a climber on Manaslu's final crest above the clouds, 2022 (Saila Mingma's video, permission requested; not them: captioned)",
+   "start": 474.069,
+   "end": 479.607,
+   "kind": "media",
+   "source": "real",
+   "key": "PD_V37",
+   "desc": "",
+   "file": "episodes/02/media/PD_V37.mp4",
+   "isVideo": true,
+   "realId": "PD-V37",
+   "label": "The final crest, Manaslu, 2022",
+   "trim": 0.0,
+   "grade": "ice",
+   "seconds": 5.538,
+   "xfade": 0.6,
+   "rate": 1.0
+  },
+  {
+   "id": "s075",
    "row": "57b",
    "note": "'tough conditions. Cold. Wind.'",
-   "start": 479.606,
-   "end": 487.993,
+   "start": 479.607,
+   "end": 487.994,
    "kind": "media",
    "source": "real",
    "key": "RM_WIND_CREST",
@@ -2422,14 +2419,15 @@
     ]
    },
    "grade": "ice",
-   "seconds": 8.387
+   "seconds": 8.387,
+   "xfade": 0.6
   },
   {
-   "id": "s075",
+   "id": "s076",
    "row": "59",
    "note": "'8,000 feet of air below' over the summit crown (use 2/2, tighter)",
-   "start": 487.993,
-   "end": 494.878,
+   "start": 487.994,
+   "end": 494.678,
    "kind": "photo",
    "src": "episodes/02/stills/summit2025.jpg",
    "credit": "Summit of Mt. Mansalu · AngeliSherpa, CC BY-SA 4.0",
@@ -2447,55 +2445,23 @@
     ]
    },
    "grade": "night",
-   "seconds": 6.885
-  },
-  {
-   "id": "s076",
-   "row": "59b",
-   "note": "'the prize of the season under her boots': the two on the ridge (use 1/2)",
-   "start": 494.878,
-   "end": 497.997,
-   "kind": "flow",
-   "clip": "RIDGE_PAIR",
-   "desc": "Two faceless ski mountaineers on a knife-edge ridge, one ahead, one following",
-   "trim": 0.0,
-   "rate": 1.0,
-   "float": 2.5,
-   "bg": {
-    "file": "episodes/02/media/BG_V09_SIL.mp4",
-    "isVideo": true,
-    "srcId": "V09",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    },
-    "rate": 0.737
-   },
-   "bgTag": true,
-   "seconds": 3.119,
-   "sourceSeconds": 3.12
+   "seconds": 6.684,
+   "xfade": 0.6
   },
   {
    "id": "s077",
    "row": "60",
    "note": "'Now she has to get down. But how?' (no ad here)",
-   "start": 497.997,
-   "end": 502.641,
+   "start": 494.678,
+   "end": 502.642,
    "kind": "comp",
    "composition": "Ep02-Ridge-ButHow",
    "component": "Ridge",
    "offset": 0.0,
    "rate": 1.0,
-   "seconds": 4.644,
-   "compSeconds": 4.644,
+   "seconds": 7.964,
+   "xfade": 0.5,
+   "compSeconds": 7.964,
    "props": {
     "mode": "cursor",
     "kicker": "Manaslu · the summit ridge",
@@ -2517,25 +2483,26 @@
      "gap": 0,
      "hedge": 0,
      "room": 0,
-     "extra": 2.887,
+     "extra": 6.207,
      "extra2": 0
     },
-    "durationSeconds": 4.644
+    "durationSeconds": 7.964
    }
   },
   {
    "id": "s078",
    "row": "61",
    "note": "Two ways down: branch A on k02, branch B on k03",
-   "start": 502.641,
+   "start": 502.642,
    "end": 518.552,
    "kind": "comp",
    "composition": "Ep02-Ridge-TwoWaysDown",
    "component": "Ridge",
    "offset": 0.0,
    "rate": 1.0,
-   "seconds": 15.911,
-   "compSeconds": 15.911,
+   "seconds": 15.91,
+   "xfade": 0.5,
+   "compSeconds": 15.91,
    "props": {
     "mode": "twoWays",
     "kicker": "Manaslu · the summit ridge",
@@ -2557,52 +2524,36 @@
      "gap": 0,
      "hedge": 0,
      "room": 0,
-     "extra": 2.936,
-     "extra2": 10.721
+     "extra": 2.935,
+     "extra2": 10.72
     },
-    "durationSeconds": 15.911
+    "durationSeconds": 15.91
    }
   },
   {
    "id": "s079",
    "row": "61b",
-   "note": "'Skiing from the very top is the whole point': goggles reflect the ridge (new, DP2 sequence)",
+   "note": "'Skiing from the very top is the whole point': goggles reflect the summit (use 2/2, later section)",
    "start": 518.552,
-   "end": 522.926,
+   "end": 522.925,
    "kind": "flow",
    "clip": "GOGGLE_RIDGE",
+   "take": "AI_CLIP_GOGGLE_RIDGE.mp4",
    "desc": "Close: mirrored goggles reflect the ridge, breath fogs the mask",
-   "trim": 0.0,
+   "file": "episodes/02/flow/AI_CLIP_GOGGLE_RIDGE.mp4",
+   "trim": 2.9,
    "rate": 1.0,
    "float": 2.5,
-   "bg": {
-    "file": "episodes/02/media/BG_V01_SIL.mp4",
-    "isVideo": true,
-    "srcId": "V01",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    },
-    "rate": 1.0
-   },
-   "bgTag": true,
-   "seconds": 4.374,
-   "sourceSeconds": 4.37
+   "seconds": 4.373,
+   "xfade": 0.5,
+   "sourceSeconds": 7.87
   },
   {
    "id": "s080",
    "row": "62",
    "note": "'they have done it before... Lhotse': the face, slow push",
-   "start": 522.926,
-   "end": 533.583,
+   "start": 522.925,
+   "end": 533.582,
    "kind": "photo",
    "src": "episodes/01/photos/lhotse-horrell.jpg",
    "credit": "Lhotse, 2009 · Mark Horrell, CC BY-SA 3.0",
@@ -2622,139 +2573,120 @@
    "grade": "ice",
    "haze": 0.4,
    "label": "Lhotse",
-   "seconds": 10.657
+   "seconds": 10.657,
+   "xfade": 0.6
   },
   {
    "id": "s081",
    "row": "63",
    "note": "'That same year...' her, then the ropes clip (WEF); punchline on the words",
-   "start": 533.583,
-   "end": 548.217,
+   "start": 533.582,
+   "end": 548.216,
    "kind": "wef",
    "src": "episodes/02/wef_clips/wef_k08.mp4",
    "punch": "all by yourself",
    "seconds": 14.634,
+   "xfade": 0.6,
    "trim": 0.956,
    "punchAt": 11.807
   },
   {
    "id": "s082",
    "row": "64",
-   "note": "'those ropes are right at her boots. Freshly laid. Anchored in the snow.' (use 2/2)",
-   "start": 548.217,
-   "end": 555.061,
+   "note": "'those ropes are right at her boots. Freshly laid. Anchored in the snow.' (use 2/2): the tied rope, the crampon beside it, 0.8x",
+   "start": 548.216,
+   "end": 555.06,
    "kind": "flow",
    "clip": "ANCHOR_BOOTS",
+   "take": "AI_CLIP_ANCHOR_BOOTS.mp4",
    "desc": "Hands drive a fresh snow anchor and clip new rope; boots beside it",
-   "trim": 1.0,
+   "file": "episodes/02/flow/AI_CLIP_ANCHOR_BOOTS.mp4",
+   "trim": 2.3,
    "rate": 1.0,
    "ramp": [
     {
      "at": 0,
-     "rate": 0.98
+     "rate": 0.765
     }
    ],
    "float": 2.5,
-   "bg": {
-    "file": "episodes/02/media/BG_V01_JUMAR.mp4",
-    "isVideo": true,
-    "srcId": "V01",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    },
-    "rate": 1.0
-   },
-   "bgTag": true,
    "seconds": 6.844,
-   "sourceSeconds": 7.71
+   "xfade": 0.6,
+   "sourceSeconds": 8.0,
+   "hits": [
+    {
+     "name": "anchor_crampon",
+     "clip": 2.7,
+     "t": 548.739
+    }
+   ]
   },
   {
    "id": "s083",
    "row": "64b",
-   "note": "'trading a lifeline for two metal edges': a ski tip over the drop (new, DP2 sequence)",
-   "start": 555.061,
-   "end": 561.714,
+   "note": "'trading a lifeline for two metal edges': skis on the knife-edge, the drop on both sides (POV)",
+   "start": 555.06,
+   "end": 562.013,
    "kind": "flow",
    "clip": "SKI_TIP_DROP",
+   "take": "AI_CLIP_SKI_TIP_DROP.mp4",
    "desc": "A ski tip edges out over the drop below the ridge, spindrift",
-   "trim": 0.0,
+   "file": "episodes/02/flow/AI_CLIP_SKI_TIP_DROP.mp4",
+   "trim": 0.3,
    "rate": 1.0,
    "float": 2.5,
-   "bg": {
-    "file": "episodes/02/media/BG_X06_DRONE.mp4",
-    "isVideo": true,
-    "srcId": "X06",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    },
-    "rate": 1.0
-   },
-   "bgTag": true,
-   "seconds": 6.653,
-   "sourceSeconds": 6.65
+   "seconds": 6.953,
+   "xfade": 0.6,
+   "sourceSeconds": 7.85
   },
   {
    "id": "s084",
    "row": "64c",
-   "note": "'Morrison later wrote down what happened next': skis come off the packs (use 2/2)",
-   "start": 561.714,
-   "end": 565.122,
+   "note": "N1 'Below her skis, the ridge drops away on both sides' -> 'Morrison later wrote down what happened next': the two on the knife-edge, spindrift tearing off the crest (use 1/1)",
+   "start": 562.013,
+   "end": 570.158,
    "kind": "flow",
    "clip": "RIDGE_PAIR",
+   "take": "AI_CLIP_RIDGE_PAIR.mp4",
    "desc": "Two faceless ski mountaineers on a knife-edge ridge, one ahead, one following",
-   "trim": 3.5,
+   "file": "episodes/02/flow/AI_CLIP_RIDGE_PAIR.mp4",
+   "trim": 0.0,
    "rate": 1.0,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 0.915
+    }
+   ],
    "float": 2.5,
-   "bg": {
-    "file": "episodes/02/media/BG_V14_CLOUD.mp4",
-    "isVideo": true,
-    "srcId": "V14",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
+   "seconds": 8.145,
+   "xfade": 0.6,
+   "sourceSeconds": 8.0,
+   "hits": [
+    {
+     "name": "pair_cut",
+     "clip": 0.0,
+     "t": 562.013
     },
-    "rate": 1.0
-   },
-   "bgTag": true,
-   "seconds": 3.408,
-   "sourceSeconds": 6.91
+    {
+     "name": "pair_harness",
+     "clip": 5.6,
+     "t": 568.133
+    }
+   ]
   },
   {
    "id": "s085",
    "row": "65",
-   "note": "'We quickly transitioned...' (use 2/2): ramps to 0.5x on 'from climbing to skiing'",
-   "start": 565.122,
-   "end": 573.799,
+   "note": "'We quickly transitioned...' (use 2/2): 0.5x from 'from climbing to skiing'; the lever snaps down mid-quote (FL16 on it)",
+   "start": 570.158,
+   "end": 578.834,
    "kind": "flow",
    "clip": "SKI_BINDING",
+   "take": "AI_CLIP_SKI_BINDING.mp4",
    "desc": "Gloved hand, boot clicks into a touring binding on the ridge",
-   "trim": 0.5,
+   "file": "episodes/02/flow/AI_CLIP_SKI_BINDING.mp4",
+   "trim": 0.4,
    "rate": 1.0,
    "ramp": [
     {
@@ -2767,34 +2699,23 @@
     }
    ],
    "float": 1.5,
-   "bg": {
-    "file": "episodes/02/media/BG_V05_TENTS.mp4",
-    "isVideo": true,
-    "srcId": "V05",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    },
-    "rate": 1.0
-   },
-   "bgTag": true,
-   "seconds": 8.677,
-   "sourceSeconds": 5.24
+   "seconds": 8.676,
+   "xfade": 0.6,
+   "sourceSeconds": 5.39,
+   "hits": [
+    {
+     "name": "binding2",
+     "clip": 3.4,
+     "t": 575.36
+    }
+   ]
   },
   {
    "id": "s086",
    "row": "66",
    "note": "'I skied first... Hilaree followed…' typed over Manaslu's shadow from ~8,000 m (P02 use 2/2), dark; the music goes to a pad",
-   "start": 573.799,
-   "end": 579.775,
+   "start": 578.834,
+   "end": 584.81,
    "kind": "comp",
    "composition": "Ep02-Quote-SkiedFirst",
    "component": "TextCard",
@@ -2819,6 +2740,7 @@
     "haze": 0.45
    },
    "seconds": 5.976,
+   "xfade": 0.5,
    "compSeconds": 5.976,
    "props": {
     "style": "typed",
@@ -2843,42 +2765,28 @@
   {
    "id": "s087",
    "row": "67",
-   "note": "CLIMAX: the speck, <= 2 s, total silence (used once; never in thumbnail/Shorts/end screen). Until the AI plate exists: a real wide snow face (P11, use 2/2), 'Reconstruction'",
-   "start": 579.775,
-   "end": 583.225,
+   "note": "CLIMAX: the speck, <= 2 s, total silence (used once; never in thumbnail/Shorts/end screen). AI plate SPECK2 (the vast face; no speck in either take), graded to the fall; the dot is drawn here; 'Reconstruction'",
+   "start": 584.81,
+   "end": 588.26,
    "kind": "flow",
    "clip": "SPECK",
+   "take": "AI_CLIP_SPECK2.mp4",
    "desc": "Plate: a vast face, loose snow pours down a gully (the speck is added in the edit)",
-   "trim": 0.0,
+   "file": "episodes/02/flow/AI_CLIP_SPECK2.mp4",
+   "trim": 1.0,
    "rate": 1.0,
    "float": 0,
-   "bg": {
-    "file": "episodes/02/media/RM_P11_SPECK.jpg",
-    "isVideo": false,
-    "srcId": "P11",
-    "kb": {
-     "from": [
-      1.03,
-      0,
-      0
-     ],
-     "to": [
-      1.05,
-      0,
-      0
-     ]
-    }
-   },
-   "bgTag": false,
+   "grade": "fall",
+   "cut": "the speck: into total silence",
    "seconds": 3.45,
-   "sourceSeconds": 3.45
+   "sourceSeconds": 5.35
   },
   {
    "id": "s088",
    "row": "67b",
    "note": "'Morrison said she triggered a small avalanche': Manaslu at first light (P25), drained to near-mono, slow push, falling snow",
-   "start": 583.225,
-   "end": 589.065,
+   "start": 588.26,
+   "end": 594.1,
    "kind": "media",
    "source": "real",
    "key": "RM_P25",
@@ -2902,14 +2810,15 @@
    },
    "grade": "fall",
    "haze": 0.6,
-   "seconds": 5.84
+   "seconds": 5.84,
+   "xfade": 0.9
   },
   {
    "id": "s089",
    "row": "68",
    "note": "'swept off her feet... down the south side': the high snow faces (P10 use 2/2), dark, slow push, spindrift; the punchline types over it",
-   "start": 589.065,
-   "end": 599.566,
+   "start": 594.1,
+   "end": 604.601,
    "kind": "media",
    "source": "real",
    "key": "RM_P10_B",
@@ -2933,24 +2842,26 @@
    },
    "grade": "fall",
    "haze": 0.7,
-   "seconds": 10.501
+   "seconds": 10.501,
+   "xfade": 0.9
   },
   {
    "id": "s090",
    "row": "—",
-   "note": "PAUSE after 'south side… of the mountain': near-black, slow snow (< 2 s)",
-   "start": 599.566,
-   "end": 600.816,
+   "note": "PAUSE after 'south side… of the mountain': near-black, slow snow (1.2 s)",
+   "start": 604.601,
+   "end": 605.851,
    "kind": "black",
    "variant": "snow",
-   "seconds": 1.25
+   "seconds": 1.25,
+   "xfade": 0.44
   },
   {
    "id": "s091",
    "row": "68b",
-   "note": "'He wrote that she fell over five thousand feet.': the massif above cloud from the air (P05 use 1/2), slow tilt down into the cloud",
-   "start": 600.816,
-   "end": 604.915,
+   "note": "'He wrote that she fell over five thousand feet.': the massif above cloud from the air (P05), slow tilt down into the cloud",
+   "start": 605.851,
+   "end": 611.2,
    "kind": "media",
    "source": "real",
    "key": "RM_P05_FALL",
@@ -2974,55 +2885,15 @@
    },
    "grade": "fall",
    "haze": 0.5,
-   "seconds": 4.099
+   "seconds": 5.349,
+   "xfade": 0.44
   },
   {
    "id": "s092",
-   "row": "69",
-   "note": "[LOW] 'Hilaree Nelson does not survive the fall.' The empty face (P06, real plate in place of AI FACE_EMPTY), cloud drifting",
-   "start": 604.915,
-   "end": 611.198,
-   "kind": "media",
-   "source": "real",
-   "key": "RM_P06",
-   "desc": "",
-   "file": "episodes/02/media/RM_P06.jpg",
-   "isVideo": false,
-   "realId": "P06",
-   "label": null,
-   "trim": 0.0,
-   "kb": {
-    "from": [
-     1.05,
-     0,
-     0
-    ],
-    "to": [
-     1.09,
-     0,
-     -1
-    ]
-   },
-   "grade": "fall",
-   "haze": 0.55,
-   "seconds": 6.283
-  },
-  {
-   "id": "s093",
-   "row": "—",
-   "note": "HOLD 2: black, 1.9 s (the only full black in the fall)",
-   "start": 611.198,
-   "end": 613.098,
-   "kind": "black",
-   "variant": "black",
-   "seconds": 1.9
-  },
-  {
-   "id": "s094",
-   "row": "70",
-   "note": "'Only Morrison has given a full first-hand account': peaks in drifting fog (was an orbit still at night, unreadable)",
-   "start": 613.098,
-   "end": 621.255,
+   "row": "68c",
+   "note": "MOVED q02 'I did everything I could to locate her... hoped to find her alive': peaks in drifting fog (X07), dark",
+   "start": 611.2,
+   "end": 620.631,
    "kind": "media",
    "source": "real",
    "key": "RM_FOG_PEAKS",
@@ -3030,25 +2901,104 @@
    "file": "episodes/02/media/RM_FOG_PEAKS.mp4",
    "isVideo": true,
    "realId": "X07",
-   "label": "Illustrative footage",
+   "label": null,
    "trim": 0.0,
    "grade": "fall",
-   "seconds": 8.157,
-   "rate": 1.0
+   "seconds": 9.431,
+   "xfade": 0.9,
+   "rate": 0.901
+  },
+  {
+   "id": "s093",
+   "row": "68d",
+   "note": "N2 'About fifteen minutes later, her expedition company gets the call.': base camp under a clouded glacier (V01, 2016); a faint radio in the sound",
+   "start": 620.631,
+   "end": 625.585,
+   "kind": "media",
+   "source": "real",
+   "key": "RM_V01_BCCLOUD",
+   "desc": "",
+   "file": "episodes/02/media/RM_V01_BCCLOUD.mp4",
+   "isVideo": true,
+   "realId": "V01",
+   "label": "Manaslu base camp, 2016",
+   "trim": 0.0,
+   "grade": "fall",
+   "seconds": 4.954,
+   "xfade": 0.9,
+   "rate": 0.848
+  },
+  {
+   "id": "s094",
+   "row": "69",
+   "note": "[LOW] 'Hilaree Nelson does not survive the fall.' The vast empty face, cloud pouring off the ridge (AI FACE_EMPTY1, use 1/1), graded to the fall, 0.85x; holds through HOLD 2 (no black)",
+   "start": 625.585,
+   "end": 632.718,
+   "kind": "flow",
+   "clip": "FACE_EMPTY",
+   "take": "AI_CLIP_FACE_EMPTY1.mp4",
+   "desc": "The vast deserted face, cloud drifting, wind off the ridge",
+   "file": "episodes/02/flow/AI_CLIP_FACE_EMPTY1.mp4",
+   "trim": 0.0,
+   "rate": 1.0,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 0.85
+    }
+   ],
+   "float": 0.8,
+   "grade": "fall",
+   "seconds": 7.133,
+   "xfade": 0.9,
+   "sourceSeconds": 7.08
   },
   {
    "id": "s095",
+   "row": "70",
+   "note": "'Only Morrison has given a full first-hand account': Manaslu from Timang, last light drained to grey (P26), slow push",
+   "start": 632.718,
+   "end": 640.875,
+   "kind": "media",
+   "source": "real",
+   "key": "RM_TIMANG",
+   "desc": "",
+   "xfade": 1.2,
+   "file": "episodes/02/media/RM_TIMANG.jpg",
+   "isVideo": false,
+   "realId": "P26",
+   "label": null,
+   "trim": 0.0,
+   "kb": {
+    "from": [
+     1.04,
+     0,
+     1
+    ],
+    "to": [
+     1.1,
+     0,
+     -1
+    ]
+   },
+   "grade": "fall",
+   "haze": 0.4,
+   "seconds": 8.157
+  },
+  {
+   "id": "s096",
    "row": "71",
-   "note": "HERO + STING: the split map, sweeping camera; each stick on its words",
-   "start": 621.255,
-   "end": 632.179,
+   "note": "HERO + STING: the split map, sweeping camera; each stick on its words; the avalanche-time tag (v5.4: not spoken) with the gap",
+   "start": 640.875,
+   "end": 651.204,
    "kind": "comp",
    "composition": "Ep02-Map-SameHour",
    "component": "TerrainSplit",
    "offset": 0.0,
    "rate": 1.0,
-   "seconds": 10.924,
-   "compSeconds": 10.924,
+   "cut": "split-map sting (dip)",
+   "seconds": 10.329,
+   "compSeconds": 10.329,
    "props": {
     "variant": "full",
     "kicker": "The same hour · 26 Sep 2022",
@@ -3070,7 +3020,7 @@
     "gapAt": 6.665,
     "southText": "south side",
     "tag": "~11:30 (also reported 8 am / afternoon)",
-    "tagAt": 99,
+    "tagAt": 6.865,
     "closing": "",
     "closingAt": 1.5,
     "plate": {
@@ -3102,7 +3052,7 @@
       1.26
      ]
     },
-    "durationSeconds": 10.924,
+    "durationSeconds": 10.329,
     "persp": {
      "src": "episodes/02/terrain/persp_hero.jpg",
      "size": [
@@ -3141,247 +3091,143 @@
    }
   },
   {
-   "id": "s096",
-   "row": "72",
-   "note": "'Sherpas and climbers are carrying loads' (use 2/2, later section; the map sits between it and the slide)",
-   "start": 632.179,
-   "end": 637.787,
-   "kind": "flow",
-   "clip": "LINE_C3C4",
-   "desc": "A line of faceless climbers with loads on a broad snow slope, from behind",
-   "trim": 2.0,
-   "rate": 1.0,
-   "float": 2.5,
-   "bg": {
-    "file": "episodes/02/media/BG_V13_FACE.mp4",
-    "isVideo": true,
-    "srcId": "V13",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    },
-    "rate": 1.0
-   },
-   "bgTag": true,
-   "seconds": 5.608,
-   "sourceSeconds": 7.61
-  },
-  {
    "id": "s097",
-   "row": "71b",
-   "note": "The map again, built: the avalanche time and its spread on 'eleven thirty'",
-   "start": 637.787,
-   "end": 646.049,
-   "kind": "comp",
-   "composition": "Ep02-Map-SameHour",
-   "component": "TerrainSplit",
-   "offset": 2.5,
-   "rate": 1.0,
-   "seconds": 8.262,
-   "compSeconds": 10.762,
-   "props": {
-    "variant": "full",
-    "kicker": "The same hour · 26 Sep 2022",
-    "upper": {
-     "label": "Hilaree Nelson",
-     "sub": "late morning",
-     "altText": "~8,150 m",
-     "alt": 8150,
-     "at": 0.2
-    },
-    "lower": {
-     "label": "Avalanche",
-     "sub": "",
-     "altText": "~7,000 m · Camp 3 to Camp 4",
-     "alt": 7000,
-     "at": 0.4
-    },
-    "gapText": "1,100+ m",
-    "gapAt": 0.6,
-    "southText": "south side",
-    "tag": "~11:30 (also reported 8 am / afternoon)",
-    "tagAt": 4.79,
-    "closing": "",
-    "closingAt": 1.5,
-    "plate": {
-     "src": "episodes/02/terrain/relief.jpg",
-     "band": "episodes/02/terrain/band_c3c4.png",
-     "width": 2999,
-     "height": 2993,
-     "summit": [
-      1499.4,
-      1496.6
-     ],
-     "avalanche": [
-      1681,
-      1308
-     ],
-     "metresPerPx": 5
-    },
-    "camera": {
-     "tilt": [
-      55,
-      57
-     ],
-     "rotate": [
-      47,
-      42
-     ],
-     "scale": [
-      1.18,
-      1.26
-     ]
-    },
-    "durationSeconds": 10.762,
-    "persp": {
-     "src": "episodes/02/terrain/persp_built.jpg",
-     "size": [
-      2304,
-      1296
-     ],
-     "summit": [
-      1152.0,
-      285.1
-     ],
-     "avalanche": [
-      1345.5,
-      580.3
-     ],
-     "under": [
-      1152.0,
-      640.7
-     ],
-     "south": [
-      803.0,
-      562.8
-     ],
-     "kb": {
-      "from": [
-       1.04,
-       -1,
-       0
-      ],
-      "to": [
-       1.1,
-       0,
-       -1
-      ]
-     }
-    }
-   }
+   "row": "72",
+   "note": "'…another slope breaks.' -> 'Here, between Camp 3 and Camp 4…': the 26 Sep 2022 release, filmed by Mountaineer Sandip (permitted 7 Nov; no people)",
+   "start": 651.204,
+   "end": 657.408,
+   "kind": "media",
+   "source": "real",
+   "key": "PM_SANDIP",
+   "desc": "",
+   "file": "episodes/02/media/PM_SANDIP.mp4",
+   "isVideo": true,
+   "realId": "PM1",
+   "label": "Manaslu, 26 September 2022",
+   "trim": 0.0,
+   "grade": "ice",
+   "seconds": 6.204,
+   "xfade": 0.5,
+   "rate": 1.0
   },
   {
    "id": "s098",
    "row": "73",
-   "note": "'More than thirteen people are swept away': a real avalanche cloud, Everest 2022 (real in place of AI_SLOPE_RELEASE)",
-   "start": 646.049,
-   "end": 651.265,
+   "note": "'More than thirteen people are swept away': the slope after the release, spindrift, an empty tent (ylu2MmB7BWc ~0:37-0:40, permitted 7 Nov)",
+   "start": 657.408,
+   "end": 660.21,
    "kind": "media",
    "source": "real",
-   "key": "RM_AVALANCHE",
-   "desc": "An avalanche cloud on a Himalayan wall",
-   "file": "episodes/02/media/RM_AVALANCHE.mp4",
+   "key": "PM_YLU_SLOPE",
+   "desc": "",
+   "file": "episodes/02/media/PM_YLU_SLOPE.mp4",
    "isVideo": true,
-   "realId": "V18",
-   "label": "An avalanche near Everest base camp, 2022",
+   "realId": "PM2",
+   "label": "Manaslu, 26 September 2022",
    "trim": 0.0,
-   "seconds": 5.216,
-   "rate": 0.92
-  },
-  {
-   "id": "s099",
-   "row": "74b",
-   "note": "'The climbers nearby start digging': shovel and probe in debris (no people in frame)",
-   "start": 651.265,
-   "end": 655.933,
-   "kind": "media",
-   "source": "real",
-   "key": "RM_DIGGING",
-   "desc": "Shovel and probe in avalanche debris, no people (illustrative)",
-   "label": "Illustrative footage",
-   "bg": {
-    "file": "episodes/02/media/BG_V19_BC.mp4",
-    "isVideo": true,
-    "srcId": "V19",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    },
-    "rate": 1.0
-   },
-   "seconds": 4.668
-  },
-  {
-   "id": "s100",
-   "row": "74c",
-   "note": "'At base camp, the Kathmandu Post finds...'",
-   "start": 655.933,
-   "end": 661.646,
-   "kind": "media",
-   "source": "real",
-   "key": "RM_BC2022",
-   "desc": "Manaslu base camp, autumn 2022 (real photo)",
-   "file": "episodes/02/media/RM_BC2022.mp4",
-   "isVideo": true,
-   "realId": "V06",
-   "label": "Manaslu base camp, 2023",
-   "trim": 0.0,
-   "seconds": 5.713,
+   "grade": "ice",
+   "seconds": 2.802,
+   "xfade": 0.6,
    "rate": 1.0
   },
   {
+   "id": "s099",
+   "row": "73b",
+   "note": "'…swept away. The climbers nearby start digging': an oxygen cylinder slides down the slope, no people (ylu2MmB7BWc ~0:49-0:51, permitted 7 Nov)",
+   "start": 660.21,
+   "end": 662.723,
+   "kind": "media",
+   "source": "real",
+   "key": "PM_YLU_CYL",
+   "desc": "",
+   "file": "episodes/02/media/PM_YLU_CYL.mp4",
+   "isVideo": true,
+   "realId": "PM2",
+   "label": "Manaslu, 26 September 2022",
+   "trim": 0.0,
+   "grade": "ice",
+   "seconds": 2.513,
+   "xfade": 0.6,
+   "rate": 1.0
+  },
+  {
+   "id": "s100",
+   "row": "74t",
+   "note": "'…start digging. One of them digs out…': the dig begins, seen wide (Tarso, UOL 0:19-0:21 inner picture; permission requested)",
+   "start": 662.723,
+   "end": 665.223,
+   "kind": "media",
+   "source": "real",
+   "key": "PD_TARSO",
+   "desc": "",
+   "file": "episodes/02/media/PD_TARSO.mp4",
+   "isVideo": true,
+   "realId": "PD-TARSO",
+   "label": "Climbers start digging, Manaslu, 26 Sep 2022",
+   "trim": 0.0,
+   "grade": "ice",
+   "seconds": 2.5,
+   "xfade": 0.6,
+   "rate": 0.8
+  },
+  {
    "id": "s101",
+   "row": "74c",
+   "note": "'One of them digs out the Sherpa…' (names line over it: no people) -> 'At base camp, the Kathmandu Post finds...': base camp in cloud that morning, 26 Sep 2022 (Purnima Shrestha, permission requested)",
+   "start": 665.223,
+   "end": 673.105,
+   "kind": "media",
+   "source": "real",
+   "key": "PD_ALT7",
+   "desc": "",
+   "file": "episodes/02/media/PD_ALT7.jpg",
+   "isVideo": false,
+   "realId": "PD-ALT7",
+   "label": "Manaslu base camp, morning of 26 Sep 2022",
+   "trim": 0.0,
+   "kb": {
+    "from": [
+     1.03,
+     0,
+     1
+    ],
+    "to": [
+     1.09,
+     0,
+     -1
+    ]
+   },
+   "grade": "ice",
+   "seconds": 7.882,
+   "xfade": 0.6
+  },
+  {
+   "id": "s102",
    "row": "74d",
-   "note": "'He talks about weight.'",
-   "start": 661.646,
-   "end": 666.737,
+   "note": "STAND-IN for RM_DEEP_SNOW (BG_V01_SERAC3): 'He talks about weight.'",
+   "start": 673.105,
+   "end": 678.195,
    "kind": "media",
    "source": "real",
    "key": "RM_DEEP_SNOW",
    "desc": "Deep fresh snow loading a slope, close (real)",
-   "label": "Illustrative footage",
-   "bg": {
-    "file": "episodes/02/media/BG_V01_SERAC3.mp4",
-    "isVideo": true,
-    "srcId": "V01",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    },
-    "rate": 0.982
-   },
-   "seconds": 5.091
+   "label": "Manaslu, 2016",
+   "file": "episodes/02/media/BG_V01_SERAC3.mp4",
+   "isVideo": true,
+   "realId": "V01",
+   "trim": 0.0,
+   "standin": "RM_DEEP_SNOW",
+   "grade": "ice",
+   "seconds": 5.09,
+   "xfade": 0.6,
+   "rate": 0.982
   },
   {
-   "id": "s102",
+   "id": "s103",
    "row": "75",
-   "note": "'15 days' over the range from orbit, darker (use 2/2)",
-   "start": 666.737,
-   "end": 677.454,
+   "note": "'15 days' over the range from orbit, darker (use 1/1)",
+   "start": 678.195,
+   "end": 681.78,
    "kind": "photo",
    "src": "episodes/02/stills/iss010.jpg",
    "credit": "ISS010-E-10635 · NASA JSC, public domain",
@@ -3399,24 +3245,65 @@
     ]
    },
    "grade": "night",
-   "seconds": 10.717
+   "seconds": 3.585,
+   "xfade": 0.6
   },
   {
-   "id": "s103",
+   "id": "s104",
+   "row": "75b",
+   "note": "'The area was covered in at least five to six feet of snow…': a high camp on Manaslu buried in snow, Sept 2022 (Pasang Rinzee Sherpa's reel, pending)",
+   "start": 681.78,
+   "end": 688.912,
+   "kind": "media",
+   "source": "real",
+   "key": "PRS_CAMP_SNOW",
+   "desc": "",
+   "file": "episodes/02/media/PRS_CAMP_SNOW.mp4",
+   "isVideo": true,
+   "realId": "PRS-CAMP_SNOW",
+   "label": "A high camp on Manaslu, September 2022",
+   "trim": 0.0,
+   "grade": "ice",
+   "seconds": 7.132,
+   "xfade": 0.6,
+   "rate": 0.841
+  },
+  {
+   "id": "s105",
    "row": "76",
-   "note": "Anup Rai: name on his name, 34 (33), Sankhuwasabha on the words",
-   "start": 677.454,
-   "end": 686.196,
+   "note": "Anup Rai: name on his name, 34 (33), Sankhuwasabha on the words; his own face beside the card (ExplorersWeb 'File image of Anup Rai. Photo: Abiral Rai'; controlled set #8, B&W)",
+   "start": 688.912,
+   "end": 697.653,
    "kind": "comp",
    "composition": "Ep02-Card-AnupRai",
    "component": "FactCard",
    "offset": 0.0,
    "rate": 1.0,
-   "seconds": 8.742,
-   "compSeconds": 8.742,
+   "under": {
+    "file": "episodes/02/media/PP_ANUP.jpg",
+    "srcId": "J-ANUP",
+    "kb": {
+     "from": [
+      1.0,
+      0,
+      0
+     ],
+     "to": [
+      1.04,
+      0,
+      -1
+     ]
+    },
+    "grade": "bw",
+    "haze": 0,
+    "portrait": "right"
+   },
+   "seconds": 8.741,
+   "xfade": 0.5,
+   "compSeconds": 8.741,
    "props": {
-    "ground": "ink",
-    "scrim": 0.5,
+    "ground": "none",
+    "scrim": 0.25,
     "kicker": "",
     "name": "Anup Rai",
     "nameAt": 2.346,
@@ -3431,15 +3318,15 @@
       "at": 6.046
      }
     ],
-    "durationSeconds": 8.742
+    "durationSeconds": 8.741
    }
   },
   {
-   "id": "s104",
+   "id": "s106",
    "row": "76b",
    "note": "'he stood on top of Everest, for the fourth time': Anup Rai with Montanari and Lanfri, spring 2022 (B03; which man is Anup is [VERIFY], so no name card, the source's caption instead)",
-   "start": 686.196,
-   "end": 691.033,
+   "start": 697.653,
+   "end": 702.49,
    "kind": "media",
    "source": "real",
    "key": "PP_B03",
@@ -3462,14 +3349,15 @@
     ]
    },
    "grade": "bw",
-   "seconds": 4.837
+   "seconds": 4.837,
+   "xfade": 0.5
   },
   {
-   "id": "s105",
+   "id": "s107",
    "row": "77",
    "note": "'the smiling Buddha': a hand with prayer beads, Manaslu circuit, Sep 2022 (P09; no face)",
-   "start": 691.033,
-   "end": 699.15,
+   "start": 702.49,
+   "end": 710.607,
    "kind": "media",
    "source": "real",
    "key": "RM_P09",
@@ -3492,56 +3380,62 @@
     ]
    },
    "grade": "warm",
-   "seconds": 8.117
-  },
-  {
-   "id": "s106",
-   "row": "78",
-   "note": "'Helicopters are close... the weather will not clear' (real; replaces AI_HELI_CLOUD)",
-   "start": 699.15,
-   "end": 706.439,
-   "kind": "media",
-   "source": "real",
-   "key": "RM_HELI",
-   "desc": "A helicopter on a high pad in thick cloud, rotors still (real footage)",
-   "label": "Illustrative footage",
-   "file": "episodes/02/media/RM_HELI.mp4",
-   "isVideo": true,
-   "realId": "V12",
-   "trim": 0.0,
-   "seconds": 7.289,
-   "rate": 1.0
-  },
-  {
-   "id": "s107",
-   "row": "78b",
-   "note": "'One helicopter tries to land... It cannot.'",
-   "start": 706.439,
-   "end": 711.816,
-   "kind": "media",
-   "source": "real",
-   "key": "RM_CLOUD_VALLEY",
-   "desc": "Cloud filling a high valley below a base camp (real)",
-   "file": "episodes/02/media/RM_CLOUD_VALLEY.mp4",
-   "isVideo": true,
-   "realId": "X07",
-   "label": "Illustrative footage",
-   "trim": 0.0,
-   "seconds": 5.377,
-   "rate": 1.0
+   "seconds": 8.117,
+   "xfade": 0.6
   },
   {
    "id": "s108",
+   "row": "78",
+   "note": "'Helicopters are close… Three of them… But the weather will not clear': rescuers in red by a helicopter in the rotor wash and whiteout (Pasang Rinzee Sherpa, permitted; reel 26.0-33.0 s)",
+   "start": 710.607,
+   "end": 717.896,
+   "kind": "media",
+   "source": "real",
+   "key": "PRS_HELI_A",
+   "desc": "",
+   "file": "episodes/02/media/PRS_HELI_A.mp4",
+   "isVideo": true,
+   "realId": "PRS-HELI",
+   "label": "Manaslu, Sept 2022 · rescue flight",
+   "trim": 0.0,
+   "grade": "ice",
+   "seconds": 7.289,
+   "xfade": 0.6,
+   "rate": 0.96
+  },
+  {
+   "id": "s109",
+   "row": "78b",
+   "note": "'One helicopter tries to land at base camp. It cannot.': the helicopter lifts away into the whiteout (reel 33.0-37.5 s)",
+   "start": 717.896,
+   "end": 723.273,
+   "kind": "media",
+   "source": "real",
+   "key": "PRS_HELI_B",
+   "desc": "",
+   "file": "episodes/02/media/PRS_HELI_B.mp4",
+   "isVideo": true,
+   "realId": "PRS-HELI",
+   "label": "Manaslu, Sept 2022 · rescue flight",
+   "trim": 0.0,
+   "grade": "ice",
+   "seconds": 5.377,
+   "xfade": 0.6,
+   "rate": 0.837
+  },
+  {
+   "id": "s110",
    "row": "79",
    "note": "Kantipur, rebuilt: the Nepali line, then 'Anup is unconscious.' on its spoken words",
-   "start": 711.816,
-   "end": 728.541,
+   "start": 723.273,
+   "end": 739.998,
    "kind": "comp",
    "composition": "Ep02-News-Kantipur",
    "component": "NewsCard",
    "offset": 0.0,
    "rate": 1.0,
    "seconds": 16.725,
+   "xfade": 0.5,
    "compSeconds": 16.725,
    "props": {
     "outlet": "Kantipur",
@@ -3556,21 +3450,22 @@
    }
   },
   {
-   "id": "s109",
+   "id": "s111",
    "row": "—",
    "note": "'Anup Rai dies on the mountain.' near-black, slow snow (<= 2 s)",
-   "start": 728.541,
-   "end": 730.541,
+   "start": 739.998,
+   "end": 741.998,
    "kind": "black",
    "variant": "snow",
+   "cut": "his death: into near-black",
    "seconds": 2.0
   },
   {
-   "id": "s110",
+   "id": "s112",
    "row": "79b",
    "note": "The Everest Chronicle's report over the range at dusk, dark (use 1/2)",
-   "start": 730.541,
-   "end": 743.578,
+   "start": 741.998,
+   "end": 751.359,
    "kind": "photo",
    "src": "episodes/02/stills/range.jpg",
    "credit": "Manaslu range · Samdesherpa, CC BY-SA 4.0",
@@ -3588,21 +3483,23 @@
     ]
    },
    "grade": "night",
-   "seconds": 13.037
+   "seconds": 9.361,
+   "xfade": 0.5
   },
   {
-   "id": "s111",
+   "id": "s113",
    "row": "80",
    "note": "$345 a month on ink",
-   "start": 743.578,
-   "end": 748.907,
+   "start": 751.359,
+   "end": 756.687,
    "kind": "comp",
    "composition": "Ep02-Stat-345",
    "component": "TextCard",
    "offset": 0.0,
    "rate": 1.0,
-   "seconds": 5.329,
-   "compSeconds": 5.329,
+   "seconds": 5.328,
+   "xfade": 0.5,
+   "compSeconds": 5.328,
    "props": {
     "style": "statement",
     "ground": "ink",
@@ -3621,22 +3518,23 @@
     "note": "about 45,800 rupees",
     "noteAt": 1,
     "typeSeconds": 2.5,
-    "durationSeconds": 5.329
+    "durationSeconds": 5.328
    }
   },
   {
-   "id": "s112",
+   "id": "s114",
    "row": "81",
    "note": "The split map returns (a third framing, from higher and further north-east): 'probably within about an hour'; 'Lost in the press' lands over it",
-   "start": 748.907,
-   "end": 765.355,
+   "start": 756.687,
+   "end": 773.134,
    "kind": "comp",
    "composition": "Ep02-Map-SameHour-Return",
    "component": "TerrainSplit",
    "offset": 0.0,
    "rate": 1.0,
-   "seconds": 16.448,
-   "compSeconds": 16.448,
+   "seconds": 16.447,
+   "xfade": 0.5,
+   "compSeconds": 16.447,
    "props": {
     "variant": "return",
     "kicker": "The same hour · 26 Sep 2022",
@@ -3690,7 +3588,7 @@
       1.3
      ]
     },
-    "durationSeconds": 16.448,
+    "durationSeconds": 16.447,
     "persp": {
      "src": "episodes/02/terrain/persp_return.jpg",
      "size": [
@@ -3729,11 +3627,11 @@
    }
   },
   {
-   "id": "s113",
+   "id": "s115",
    "row": "81b",
    "note": "'Many people who hear this story ask one question first.'",
-   "start": 765.355,
-   "end": 769.393,
+   "start": 773.134,
+   "end": 777.173,
    "kind": "media",
    "source": "real",
    "key": "RM_TRACKS",
@@ -3743,21 +3641,23 @@
    "isVideo": true,
    "realId": "X04",
    "trim": 0.0,
-   "seconds": 4.038,
-   "rate": 0.991
+   "seconds": 4.039,
+   "xfade": 0.5,
+   "rate": 0.99
   },
   {
-   "id": "s114",
+   "id": "s116",
    "row": "82",
    "note": "'Why would an expert ski a slope like that at all?' -> mid-roll",
-   "start": 769.393,
-   "end": 773.958,
+   "start": 777.173,
+   "end": 781.738,
    "kind": "comp",
    "composition": "Ep02-Text-WhySki",
    "component": "TextCard",
    "offset": 0.0,
    "rate": 1.0,
    "seconds": 4.565,
+   "xfade": 0.5,
    "compSeconds": 4.565,
    "props": {
     "style": "statement",
@@ -3780,26 +3680,28 @@
    }
   },
   {
-   "id": "s115",
+   "id": "s117",
    "row": "MR2",
    "note": "MID-ROLL 2: black",
-   "start": 773.958,
-   "end": 775.258,
+   "start": 781.738,
+   "end": 783.038,
    "kind": "black",
    "variant": "black",
+   "cut": "mid-roll",
    "seconds": 1.3
   },
   {
-   "id": "s116",
+   "id": "s118",
    "row": "83",
    "note": "Lens 2 on paper; research label once",
-   "start": 775.258,
-   "end": 780.458,
+   "start": 783.038,
+   "end": 788.238,
    "kind": "comp",
    "composition": "Ep02-Lens2-Title",
    "component": "LensTitle",
    "offset": 0.0,
    "rate": 1.0,
+   "cut": "restart after the ad",
    "seconds": 5.2,
    "compSeconds": 5.2,
    "props": {
@@ -3811,18 +3713,19 @@
    }
   },
   {
-   "id": "s117",
+   "id": "s119",
    "row": "84",
    "note": "Success rises with experience (on n04), death risk flat (on n05)",
-   "start": 780.458,
-   "end": 802.414,
+   "start": 788.238,
+   "end": 807.087,
    "kind": "comp",
    "composition": "Ep02-Lens2-Experience",
    "component": "LensExperience",
    "offset": 0.0,
    "rate": 1.0,
-   "seconds": 21.956,
-   "compSeconds": 21.956,
+   "seconds": 18.849,
+   "xfade": 0.5,
+   "compSeconds": 18.849,
    "props": {
     "kicker": "Lens · Himalayan Database",
     "headline": "~24,000 climbers · 40 years",
@@ -3831,20 +3734,20 @@
     "rightTitle": "Risk of dying",
     "rightNote": "no change",
     "axisLabel": "more expeditions",
-    "leftAt": 10.628,
-    "rightAt": 15.962,
+    "leftAt": 9.422,
+    "rightAt": 12.855,
     "research": "Westhoff et al., BMJ 2012",
     "footnote": "Hired high-altitude workers were not in the study.",
     "footnoteAt": 99,
-    "durationSeconds": 21.956
+    "durationSeconds": 18.849
    }
   },
   {
-   "id": "s118",
+   "id": "s120",
    "row": "84b",
    "note": "'they may choose harder goals'",
-   "start": 802.414,
-   "end": 812.18,
+   "start": 807.087,
+   "end": 816.312,
    "kind": "media",
    "source": "real",
    "key": "RM_HARDER",
@@ -3854,22 +3757,24 @@
    "isVideo": true,
    "realId": "X05",
    "trim": 0.0,
-   "seconds": 9.766,
+   "seconds": 9.225,
+   "xfade": 0.5,
    "rate": 1.0
   },
   {
-   "id": "s119",
+   "id": "s121",
    "row": "85",
-   "note": "Her 2019 words, on ink",
-   "start": 812.18,
-   "end": 818.649,
+   "note": "Her 2019 words, on ink; dissolves in from the face",
+   "start": 816.312,
+   "end": 823.321,
    "kind": "comp",
    "composition": "Ep02-Punch-HarderObjectives",
    "component": "TextCard",
    "offset": 0.0,
    "rate": 1.0,
-   "seconds": 6.469,
-   "compSeconds": 6.469,
+   "xfade": 0.9,
+   "seconds": 7.009,
+   "compSeconds": 7.009,
    "props": {
     "style": "punch",
     "ground": "ink",
@@ -3878,7 +3783,7 @@
     "lines": [
      {
       "text": "deeper into harder objectives",
-      "at": 1.25
+      "at": 4.04
      }
     ],
     "quoted": true,
@@ -3887,44 +3792,47 @@
     "note": "",
     "noteAt": 1.5,
     "typeSeconds": 2.5,
-    "durationSeconds": 6.469
+    "durationSeconds": 7.009
    }
   },
   {
-   "id": "s120",
+   "id": "s122",
    "row": "86",
-   "note": "'it left out the hired high-altitude workers': loads packed, hands only (own footage F2)",
-   "start": 818.649,
-   "end": 828.639,
+   "note": "STAND-IN for F2 (BG_P21): 'it left out the hired high-altitude workers': loads packed, hands only (own footage F2)",
+   "start": 823.321,
+   "end": 833.312,
    "kind": "media",
    "source": "creator",
    "key": "F2",
    "desc": "Loads strapped and weighed in a Kathmandu agency street, hands only",
-   "bg": {
-    "file": "episodes/02/media/BG_P21.jpg",
-    "isVideo": false,
-    "srcId": "P21",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    }
+   "file": "episodes/02/media/BG_P21.jpg",
+   "isVideo": false,
+   "realId": "P21",
+   "trim": 0.0,
+   "label": "Kathmandu, 2015",
+   "standin": "F2",
+   "grade": "ice",
+   "kb": {
+    "from": [
+     1.04,
+     0,
+     0
+    ],
+    "to": [
+     1.1,
+     0,
+     -1
+    ]
    },
-   "seconds": 9.99
+   "seconds": 9.991,
+   "xfade": 0.5
   },
   {
-   "id": "s121",
+   "id": "s123",
    "row": "86b",
    "note": "'So the line of too much keeps moving.'",
-   "start": 828.639,
-   "end": 835.917,
+   "start": 833.312,
+   "end": 840.59,
    "kind": "media",
    "source": "real",
    "key": "RM_RIDGE_CLOUD",
@@ -3935,14 +3843,15 @@
    "label": "Lobuche, Nepal",
    "trim": 0.0,
    "seconds": 7.278,
+   "xfade": 0.6,
    "rate": 1.0
   },
   {
-   "id": "s122",
+   "id": "s124",
    "row": "87",
-   "note": "'Morrison could not go down the face': Samdo below Manaslu the next morning (real, dated)",
-   "start": 835.917,
-   "end": 842.282,
+   "note": "'He skied down to base camp': Samdo below Manaslu the next morning (real, dated)",
+   "start": 840.59,
+   "end": 843.502,
    "kind": "media",
    "source": "real",
    "key": "RM_SAMDO_2022",
@@ -3965,51 +3874,23 @@
     ]
    },
    "grade": "ice",
-   "seconds": 6.365
+   "seconds": 2.912,
+   "xfade": 0.6
   },
   {
-   "id": "s123",
-   "row": "87b",
-   "note": "'unable to go down the face'",
-   "start": 842.282,
-   "end": 850.812,
-   "kind": "media",
-   "source": "real",
-   "key": "RM_SOUTH_FACE",
-   "desc": "Manaslu's steep south face (real photo, no people)",
-   "file": "episodes/02/media/RM_SOUTH_FACE.jpg",
-   "isVideo": false,
-   "realId": "P05",
-   "label": "The Manaslu massif from the air, 2013",
-   "trim": 0.0,
-   "kb": {
-    "from": [
-     1.05,
-     0,
-     1
-    ],
-    "to": [
-     1.12,
-     0,
-     -1
-    ]
-   },
-   "grade": "ice",
-   "seconds": 8.53
-  },
-  {
-   "id": "s124",
+   "id": "s125",
    "row": "88",
-   "note": "Route: the broken slope, their Sherpa team stuck above it (on 'stuck above')",
-   "start": 850.812,
-   "end": 860.131,
+   "note": "Route: the broken slope, their Sherpa team stuck above it (on 'waited at Camp Four')",
+   "start": 843.502,
+   "end": 849.524,
    "kind": "comp",
    "composition": "Ep02-Route-Search",
    "component": "CampLadder",
    "offset": 0.0,
    "rate": 1.0,
-   "seconds": 9.319,
-   "compSeconds": 9.319,
+   "seconds": 6.022,
+   "xfade": 0.5,
+   "compSeconds": 6.022,
    "props": {
     "ground": "ink",
     "kicker": "26 Sep 2022",
@@ -4066,25 +3947,26 @@
       "camp": "c4",
       "text": "Their Sherpa team, stuck above it",
       "small": "",
-      "at": 4.788
+      "at": 2.476
      }
     ],
-    "durationSeconds": 9.319
+    "durationSeconds": 6.022
    }
   },
   {
-   "id": "s125",
+   "id": "s126",
    "row": "89",
-   "note": "First reports: each on its line, none crossed out",
-   "start": 860.131,
-   "end": 871.897,
+   "note": "First reports, one at a time on 'And the first reports did not agree.' (v5.4: not spoken), none crossed out",
+   "start": 849.524,
+   "end": 855.149,
    "kind": "comp",
    "composition": "Ep02-Accounts-FirstReports",
    "component": "Columns",
    "offset": 0.0,
    "rate": 1.0,
-   "seconds": 11.766,
-   "compSeconds": 11.766,
+   "seconds": 5.625,
+   "xfade": 0.5,
+   "compSeconds": 5.625,
    "props": {
     "variant": "accounts",
     "ground": "ink",
@@ -4093,51 +3975,53 @@
      {
       "title": "a crevasse",
       "sub": "Himalayan Times",
-      "at": 2.787,
+      "at": 0.685,
       "icon": "none"
      },
      {
       "title": "a ski that “skidded off”",
       "sub": "her operator",
-      "at": 5.017,
+      "at": 1.485,
       "icon": "none"
      },
      {
       "title": "a small avalanche",
       "sub": "Jim Morrison",
-      "at": 8.401,
+      "at": 2.285,
       "icon": "none"
      }
     ],
     "footer": "",
     "footerAt": 0,
-    "durationSeconds": 11.766
+    "durationSeconds": 5.625
    }
   },
   {
-   "id": "s126",
+   "id": "s127",
    "row": "90",
-   "note": "'a pilot flew Morrison and a Sherpa search team' (real; replaces AI_HELI_CLOUD use 2)",
-   "start": 871.897,
-   "end": 877.525,
+   "note": "'a pilot flew Morrison and a Sherpa search team high onto the mountain': flying above the cloud (Pasang Rinzee Sherpa's reel 37.5-42.0 s, permitted; not that flight: caption says rescue flight)",
+   "start": 855.149,
+   "end": 859.423,
    "kind": "media",
    "source": "real",
-   "key": "RM_HELI_FLIGHT",
-   "desc": "A helicopter flying high above cloud, no people visible (real footage)",
-   "label": "Illustrative footage",
-   "file": "episodes/02/media/RM_HELI_FLIGHT.mp4",
+   "key": "PRS_HELI_C",
+   "desc": "",
+   "file": "episodes/02/media/PRS_HELI_C.mp4",
    "isVideo": true,
-   "realId": "V11",
+   "realId": "PRS-HELI",
+   "label": "Manaslu, Sept 2022 · rescue flight",
    "trim": 0.0,
-   "seconds": 5.628,
-   "rate": 0.924
+   "grade": "ice",
+   "seconds": 4.274,
+   "xfade": 0.5,
+   "rate": 1.0
   },
   {
-   "id": "s127",
+   "id": "s128",
    "row": "90b",
    "note": "'They found her.' The upper Manaslu valley, 28 Sep 2022 (P08; a trekker far off, no name card)",
-   "start": 877.525,
-   "end": 880.339,
+   "start": 859.423,
+   "end": 862.237,
    "kind": "media",
    "source": "real",
    "key": "RM_P08",
@@ -4160,43 +4044,67 @@
     ]
    },
    "grade": "dusk",
-   "seconds": 2.814
+   "seconds": 2.814,
+   "xfade": 0.6
   },
   {
-   "id": "s128",
+   "id": "s129",
    "row": "91",
-   "note": "'cremated at Swayambhunath, here in Kathmandu' (own footage F3/F4; nothing of a cremation)",
-   "start": 880.339,
-   "end": 885.274,
+   "note": "STAND-IN for F3 (BG_P24): 'cremated at Swayambhunath, here in Kathmandu' (own footage F3/F4; nothing of a cremation)",
+   "start": 862.237,
+   "end": 867.072,
    "kind": "media",
    "source": "creator",
    "key": "F3",
    "desc": "Swayambhunath: the stupa wide at first light, prayer wheels, butter lamps",
-   "bg": {
-    "file": "episodes/02/media/BG_P24.jpg",
-    "isVideo": false,
-    "srcId": "P24",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    }
+   "file": "episodes/02/media/BG_P24.jpg",
+   "isVideo": false,
+   "realId": "P24",
+   "trim": 0.0,
+   "label": "Near Swayambhunath, Kathmandu",
+   "standin": "F3",
+   "grade": "ice",
+   "kb": {
+    "from": [
+     1.04,
+     0,
+     0
+    ],
+    "to": [
+     1.1,
+     0,
+     -1
+    ]
    },
-   "seconds": 4.935
+   "seconds": 4.835,
+   "xfade": 0.6
   },
   {
-   "id": "s129",
+   "id": "s130",
+   "row": "92a",
+   "note": "'But the mountain was not finished': seracs under a blue sky, Manaslu 2016 (V01)",
+   "start": 867.072,
+   "end": 870.358,
+   "kind": "media",
+   "source": "real",
+   "key": "BG_V01_SERAC2",
+   "desc": "",
+   "file": "episodes/02/media/BG_V01_SERAC2.mp4",
+   "isVideo": true,
+   "realId": "V01",
+   "label": "Manaslu, 2016",
+   "trim": 0.0,
+   "grade": "ice",
+   "seconds": 3.286,
+   "xfade": 0.6,
+   "rate": 1.0
+  },
+  {
+   "id": "s131",
    "row": "92",
    "note": "2 Oct: Dawa Chhiring Sherpa, on his name; his own photo (B04, B&W) on the right, so the name sits beside him",
-   "start": 885.274,
-   "end": 894.552,
+   "start": 870.358,
+   "end": 877.451,
    "kind": "comp",
    "composition": "Ep02-Card-DawaChhiring",
    "component": "FactCard",
@@ -4221,84 +4129,51 @@
     "haze": 0,
     "portrait": "right"
    },
-   "seconds": 9.278,
-   "compSeconds": 9.278,
+   "seconds": 7.093,
+   "xfade": 0.5,
+   "compSeconds": 7.093,
    "props": {
     "ground": "none",
     "scrim": 0.25,
     "kicker": "2 October 2022",
     "name": "Dawa Chhiring Sherpa",
-    "nameAt": 4.746,
+    "nameAt": 1.561,
     "lines": [
      {
       "text": "Avalanche between Camp 1 and Camp 2",
-      "at": 6.146
+      "at": 2.961
      }
     ],
-    "durationSeconds": 9.278
+    "durationSeconds": 7.093
    }
   },
   {
-   "id": "s130",
-   "row": "93",
-   "note": "407 dots; 77 light on 'only seventy-seven'",
-   "start": 894.552,
-   "end": 902.299,
-   "kind": "comp",
-   "composition": "Ep02-Dots-77of407",
-   "component": "DotsOfTotal",
-   "offset": 0.0,
-   "rate": 1.0,
-   "seconds": 7.747,
-   "compSeconds": 7.747,
-   "props": {
-    "kicker": "Autumn 2022",
-    "total": 407,
-    "lit": 77,
-    "figure": "77",
-    "restLabel": "of 407 foreign climbers with permits",
-    "litLabel": "reached the top",
-    "fieldAt": 0.3,
-    "litAt": 3.808,
-    "durationSeconds": 7.747
-   }
-  },
-  {
-   "id": "s131",
+   "id": "s132",
    "row": "94",
-   "note": "'Lalita Rai told...' eastern hills or a quiet lane at dusk, no faces (own footage F7)",
-   "start": 902.299,
-   "end": 911.213,
+   "note": "STAND-IN for F7 (BG_V08_ROAD): 'Lalita Rai told...' eastern hills or a quiet lane at dusk, no faces (own footage F7)",
+   "start": 877.451,
+   "end": 886.216,
    "kind": "media",
    "source": "creator",
    "key": "F7",
    "desc": "Eastern-hills terraces at dusk, or a quiet Kathmandu lane; no faces, no houses",
-   "bg": {
-    "file": "episodes/02/media/BG_V08_ROAD.mp4",
-    "isVideo": true,
-    "srcId": "V08",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    },
-    "rate": 1.0
-   },
-   "seconds": 8.914
+   "file": "episodes/02/media/BG_V08_ROAD.mp4",
+   "isVideo": true,
+   "realId": "V08",
+   "trim": 0.0,
+   "label": "On the road west of Kathmandu, 2023",
+   "standin": "F7",
+   "grade": "ice",
+   "seconds": 8.765,
+   "xfade": 0.5,
+   "rate": 1.0
   },
   {
-   "id": "s132",
+   "id": "s133",
    "row": "95",
-   "note": "'a Nepali guide named Pur Bahadur Yukta Gurung, from Laprak': Gorkha hills (own footage F8)",
-   "start": 911.213,
-   "end": 919.256,
+   "note": "N3 'Pur Bahadur Yukta Gurung, from Laprak, kept climbing.': Laprak village, Gorkha (P14)",
+   "start": 886.216,
+   "end": 890.26,
    "kind": "media",
    "source": "creator",
    "key": "F8",
@@ -4321,77 +4196,15 @@
     ]
    },
    "grade": "ice",
-   "seconds": 8.043
-  },
-  {
-   "id": "s133",
-   "row": "96",
-   "note": "'the North Face line Morrison finally skied in 2025': Morrison with the award for that descent (P01; it is him)",
-   "start": 919.256,
-   "end": 923.636,
-   "kind": "media",
-   "source": "real",
-   "key": "RM_MORRISON",
-   "desc": "Jim Morrison, March 2026",
-   "file": "episodes/02/media/RM_MORRISON.jpg",
-   "isVideo": false,
-   "realId": "P01",
-   "label": null,
-   "trim": 0.0,
-   "kb": {
-    "from": [
-     1.05,
-     0,
-     1
-    ],
-    "to": [
-     1.12,
-     0,
-     -1
-    ]
-   },
-   "grade": "ice",
-   "seconds": 4.38
+   "seconds": 4.044,
+   "xfade": 0.6
   },
   {
    "id": "s134",
-   "row": "95b",
-   "note": "Yukta Gurung, 1989-2026, his words on the spoken quote",
-   "start": 923.636,
-   "end": 931.027,
-   "kind": "comp",
-   "composition": "Ep02-Card-YuktaLater",
-   "component": "FactCard",
-   "offset": 0.0,
-   "rate": 1.0,
-   "seconds": 7.391,
-   "compSeconds": 7.391,
-   "props": {
-    "ground": "ink",
-    "scrim": 0.5,
-    "kicker": "",
-    "name": "Pur Bahadur “Yukta” Gurung",
-    "nameAt": 0.3,
-    "lines": [
-     {
-      "text": "1989–2026",
-      "at": 1.0,
-      "color": "mist"
-     },
-     {
-      "text": "“I thought I was dead.”",
-      "at": 4.224
-     }
-    ],
-    "durationSeconds": 7.391
-   }
-  },
-  {
-   "id": "s135",
    "row": "95c",
-   "note": "'he died in an avalanche on Broad Peak in Pakistan': Yukta Gurung on a summit ridge (B05, B&W, contained)",
-   "start": 931.027,
-   "end": 940.454,
+   "note": "'he died in an avalanche on Broad Peak in Pakistan... He was thirty-seven.': Yukta Gurung on a summit ridge (B05, B&W, contained)",
+   "start": 890.26,
+   "end": 899.686,
    "kind": "media",
    "source": "real",
    "key": "PP_B05",
@@ -4409,27 +4222,29 @@
      0
     ],
     "to": [
-     1.05,
+     1.06,
      0,
      -1
     ]
    },
    "grade": "bw",
-   "seconds": 9.427
+   "seconds": 9.426,
+   "xfade": 0.6
   },
   {
-   "id": "s136",
+   "id": "s135",
    "row": "97",
-   "note": "September 2026: two names on their words, then the season closed",
-   "start": 940.454,
-   "end": 958.083,
+   "note": "N4 'In September 2026, two climbers died in an avalanche at Camp 3': the two names on screen (not spoken)",
+   "start": 899.686,
+   "end": 906.858,
    "kind": "comp",
    "composition": "Ep02-Card-2026",
    "component": "TextCard",
    "offset": 0.0,
    "rate": 1.0,
-   "seconds": 17.629,
-   "compSeconds": 17.629,
+   "seconds": 7.172,
+   "xfade": 0.5,
+   "compSeconds": 7.172,
    "props": {
     "style": "statement",
     "ground": "ink",
@@ -4438,19 +4253,13 @@
     "lines": [
      {
       "text": "Dhruba Jyoti Guha",
-      "at": 5.206,
+      "at": 3.14,
       "size": 80
      },
      {
       "text": "Fursemba Sherpa",
-      "at": 6.666,
+      "at": 3.94,
       "size": 80
-     },
-     {
-      "text": "Season closed · 493 permit holders sent home",
-      "at": 12.626,
-      "size": 46,
-      "color": "ice"
      }
     ],
     "quoted": false,
@@ -4459,15 +4268,34 @@
     "note": "",
     "noteAt": 1.5,
     "typeSeconds": 2.5,
-    "durationSeconds": 17.629
+    "durationSeconds": 7.172
    }
+  },
+  {
+   "id": "s136",
+   "row": "97a",
+   "note": "'the outfitters closed the season, and 493 permit holders went home': base camp (V06, 2023)",
+   "start": 906.858,
+   "end": 912.461,
+   "kind": "media",
+   "source": "real",
+   "key": "RM_CROWD",
+   "desc": "",
+   "file": "episodes/02/media/RM_CROWD.mp4",
+   "isVideo": true,
+   "realId": "V06",
+   "label": "Manaslu base camp, 2023",
+   "trim": 0.0,
+   "seconds": 5.603,
+   "xfade": 0.5,
+   "rate": 0.821
   },
   {
    "id": "s137",
    "row": "97b",
    "note": "'Four years earlier, the season had gone on.' Manaslu base camp at dusk, 2016 (V02)",
-   "start": 958.083,
-   "end": 962.253,
+   "start": 912.461,
+   "end": 916.632,
    "kind": "media",
    "source": "real",
    "key": "RM_BC_DUSK",
@@ -4477,33 +4305,36 @@
    "realId": "V02",
    "label": "Manaslu base camp, 2016",
    "trim": 0.0,
-   "seconds": 4.17,
+   "seconds": 4.171,
+   "xfade": 0.6,
    "rate": 0.839
   },
   {
    "id": "s138",
    "row": "98a",
    "note": "'Hilaree Nelson knew how to walk away from a mountain': her, silent and distant on stage (later in the wide clip)",
-   "start": 962.253,
-   "end": 968.567,
+   "start": 916.632,
+   "end": 922.946,
    "kind": "wef",
    "src": "episodes/02/wef_clips/wef_wide.mp4",
    "push": 1.06,
    "seconds": 6.314,
+   "xfade": 0.6,
    "trim": 5.5
   },
   {
    "id": "s139",
    "row": "98b",
    "note": "'She did it on Manaslu on the 22nd': the pause marker, built",
-   "start": 968.567,
-   "end": 972.771,
+   "start": 922.946,
+   "end": 927.15,
    "kind": "comp",
    "composition": "Ep02-Route-Pause",
    "component": "CampLadder",
    "offset": 3.4,
    "rate": 1.0,
    "seconds": 4.204,
+   "xfade": 0.5,
    "compSeconds": 7.604,
    "props": {
     "ground": "ink",
@@ -4563,84 +4394,68 @@
   {
    "id": "s140",
    "row": "98c",
-   "note": "'if you don't go up for the right reasons...': prayer flags in wind (own footage F5)",
-   "start": 972.771,
-   "end": 979.338,
+   "note": "STAND-IN for F5 (BG_V01_FLAGS2): 'if you don't go up for the right reasons...': prayer flags in wind (own footage F5)",
+   "start": 927.15,
+   "end": 933.717,
    "kind": "media",
    "source": "creator",
    "key": "F5",
    "desc": "Prayer flags in wind against the hills",
-   "bg": {
-    "file": "episodes/02/media/BG_V01_FLAGS2.mp4",
-    "isVideo": true,
-    "srcId": "V01",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    },
-    "rate": 0.761
-   },
-   "seconds": 6.567
+   "file": "episodes/02/media/BG_V01_FLAGS2.mp4",
+   "isVideo": true,
+   "realId": "V01",
+   "trim": 0.0,
+   "label": "Manaslu, 2016",
+   "standin": "F5",
+   "grade": "ice",
+   "seconds": 6.567,
+   "xfade": 0.5,
+   "rate": 0.761
   },
   {
    "id": "s141",
    "row": "98",
-   "note": "'Put yourself at Camp 3 on the 26th' (use 2/2)",
-   "start": 979.338,
-   "end": 986.528,
-   "kind": "flow",
-   "clip": "SNOW_TENTS",
-   "desc": "Deserted high camp, tents sagging under heavy snowfall",
-   "trim": 0.5,
-   "rate": 1.0,
-   "ramp": [
-    {
-     "at": 0,
-     "rate": 0.98
-    }
-   ],
-   "float": 2.5,
-   "bg": {
-    "file": "episodes/02/media/BG_P17.jpg",
-    "isVideo": false,
-    "srcId": "P17",
-    "kb": {
-     "from": [
-      1.18,
-      -6,
-      2
-     ],
-     "to": [
-      1.24,
-      -7,
-      1
-     ]
-    }
+   "note": "'So forget how you know this morning ends. Put yourself at Camp 3 on the 26th': deep snow at Camp 3 that day (Furtenbach Adventures, permission requested)",
+   "start": 933.717,
+   "end": 940.906,
+   "kind": "media",
+   "source": "real",
+   "key": "PD_FURT_SNOW",
+   "desc": "",
+   "file": "episodes/02/media/PD_FURT_SNOW.jpg",
+   "isVideo": false,
+   "realId": "PD-FURT_SNOW",
+   "label": "Deep snow at Camp 3, Manaslu, 26 Sep 2022",
+   "trim": 0.0,
+   "kb": {
+    "from": [
+     1.03,
+     0,
+     1
+    ],
+    "to": [
+     1.1,
+     0,
+     -1
+    ]
    },
-   "bgTag": true,
-   "seconds": 7.19,
-   "sourceSeconds": 7.55
+   "grade": "ice",
+   "seconds": 7.189,
+   "xfade": 0.6
   },
   {
    "id": "s142",
    "row": "98d",
    "note": "'Four days ago... too dangerous': the four days drawn",
-   "start": 986.528,
-   "end": 994.15,
+   "start": 940.906,
+   "end": 948.528,
    "kind": "comp",
    "composition": "Ep02-Timeline-FourDays",
    "component": "Timeline",
    "offset": 0.0,
    "rate": 1.0,
    "seconds": 7.622,
+   "xfade": 0.5,
    "compSeconds": 7.622,
    "props": {
     "ground": "ink",
@@ -4711,96 +4526,85 @@
   {
    "id": "s143",
    "row": "98e",
-   "note": "'Fresh ropes are fixed to the top. Almost every other team is climbing.'",
-   "start": 994.15,
-   "end": 999.413,
+   "note": "'Fresh ropes are fixed to the top. Almost every other team is climbing.': climbers on the fixed ropes, Sept 2022 (World Sherpas, permission requested)",
+   "start": 948.528,
+   "end": 953.792,
    "kind": "media",
    "source": "real",
-   "key": "RM_FIXED_ROPES",
-   "desc": "Climbers on fixed ropes on Manaslu's upper slopes (real photo; no name card)",
-   "file": "episodes/02/media/RM_FIXED_ROPES.mp4",
-   "isVideo": true,
-   "realId": "V01",
-   "label": "On the fixed ropes, Manaslu, 2016",
+   "key": "PD_WSHERPAS",
+   "desc": "",
+   "file": "episodes/02/media/PD_WSHERPAS.jpg",
+   "isVideo": false,
+   "realId": "PD-WSHERPAS",
+   "label": "Climbers on the fixed ropes, Manaslu, Sept 2022",
    "trim": 0.0,
-   "seconds": 5.263,
-   "rate": 1.0
+   "kb": {
+    "from": [
+     1.0,
+     0,
+     0
+    ],
+    "to": [
+     1.05,
+     0,
+     -1
+    ]
+   },
+   "grade": "ice",
+   "seconds": 5.264,
+   "xfade": 0.5
   },
   {
    "id": "s144",
    "row": "98f",
-   "note": "'Your skis are strapped to your pack.'",
-   "start": 999.413,
-   "end": 1002.034,
+   "note": "STAND-IN for RM_SKIS_PACK (BG_X02_END): 'Your skis are strapped to your pack.'",
+   "start": 953.792,
+   "end": 956.413,
    "kind": "media",
    "source": "real",
    "key": "RM_SKIS_PACK",
    "desc": "Skis strapped to a pack, close, at a high camp (real)",
-   "bg": {
-    "file": "episodes/02/media/BG_X02_END.mp4",
-    "isVideo": true,
-    "srcId": "X02",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    },
-    "rate": 1.0
-   },
-   "seconds": 2.621
+   "file": "episodes/02/media/BG_X02_END.mp4",
+   "isVideo": true,
+   "realId": "X02",
+   "trim": 0.0,
+   "label": "Illustrative footage",
+   "standin": "RM_SKIS_PACK",
+   "grade": "ice",
+   "seconds": 2.621,
+   "xfade": 0.6,
+   "rate": 1.0
   },
   {
    "id": "s145",
    "row": "99",
-   "note": "'You can walk away. Or you can go back up.' (use 2/2, later section)",
-   "start": 1002.034,
-   "end": 1007.818,
+   "note": "'You can walk away. Or you can go back up.' (take 1, the B take: two climbers hesitate on the rope in fog)",
+   "start": 956.413,
+   "end": 962.197,
    "kind": "flow",
    "clip": "TURNBACK_FOG",
+   "take": "AI_CLIP_TURNBACK_FOG.mp4",
    "desc": "Two faceless climbers in fog on a fixed rope stop, turn, start down",
-   "trim": 2.0,
+   "file": "episodes/02/flow/AI_CLIP_TURNBACK_FOG.mp4",
+   "trim": 1.5,
    "rate": 1.0,
    "float": 2.5,
-   "bg": {
-    "file": "episodes/02/media/BG_V15_LINE.mp4",
-    "isVideo": true,
-    "srcId": "V15",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    },
-    "rate": 1.0
-   },
-   "bgTag": true,
    "seconds": 5.784,
-   "sourceSeconds": 7.78
+   "xfade": 0.6,
+   "sourceSeconds": 7.28
   },
   {
    "id": "s146",
    "row": "100",
    "note": "'What would you have done?' then the comment prompt in the 3 s of wind",
-   "start": 1007.818,
-   "end": 1014.308,
+   "start": 962.197,
+   "end": 968.687,
    "kind": "comp",
    "composition": "Ep02-Text-Question",
    "component": "TextCard",
    "offset": 0.0,
    "rate": 1.0,
+   "cut": "the question",
    "seconds": 6.49,
    "compSeconds": 6.49,
    "props": {
@@ -4826,46 +4630,165 @@
   {
    "id": "s147",
    "row": "101",
-   "note": "Next episode: the Trishuli valley today (own footage F9; no flood images)",
-   "start": 1014.308,
-   "end": 1023.433,
+   "note": "STAND-IN for F9 (BG_V08_ROAD2): Next episode: the Trishuli valley today (own footage F9; no flood images)",
+   "start": 968.687,
+   "end": 977.712,
    "kind": "media",
    "source": "creator",
    "key": "F9",
    "desc": "The Trishuli river and valley today, calm water, wide",
-   "bg": {
-    "file": "episodes/02/media/BG_V08_ROAD2.mp4",
-    "isVideo": true,
-    "srcId": "V08",
-    "kb": {
-     "from": [
-      1.04,
-      0,
-      0
-     ],
-     "to": [
-      1.1,
-      0,
-      -1
-     ]
-    },
-    "rate": 1.0
-   },
-   "seconds": 9.125
+   "file": "episodes/02/media/BG_V08_ROAD2.mp4",
+   "isVideo": true,
+   "realId": "V08",
+   "trim": 0.0,
+   "label": "On the road west of Kathmandu, 2023",
+   "standin": "F9",
+   "grade": "ice",
+   "seconds": 9.025,
+   "xfade": 0.5,
+   "rate": 1.0
   },
   {
    "id": "s148",
+   "row": "102a",
+   "note": "'Before we leave Manaslu, there is one last thing worth remembering.' Manaslu at dawn (P06 use 2/2), B&W like the memorial",
+   "start": 977.712,
+   "end": 981.988,
+   "kind": "media",
+   "source": "real",
+   "key": "RM_P06",
+   "desc": "",
+   "xfade": 1.0,
+   "file": "episodes/02/media/RM_P06.jpg",
+   "isVideo": false,
+   "realId": "P06",
+   "label": null,
+   "trim": 0.0,
+   "kb": {
+    "from": [
+     1.04,
+     0,
+     0
+    ],
+    "to": [
+     1.09,
+     0,
+     -1
+    ]
+   },
+   "grade": "bw",
+   "haze": 0.3,
+   "seconds": 4.276
+  },
+  {
+   "id": "s149",
+   "row": "102b",
+   "note": "'Three people lost their lives... Hilaree Nelson.' her own photo by a mani wall (B01 use 2/2), B&W, slow push",
+   "start": 981.988,
+   "end": 988.759,
+   "kind": "media",
+   "source": "real",
+   "key": "PP_B01",
+   "desc": "",
+   "xfade": 1.0,
+   "file": "episodes/02/media/PP_B01.jpg",
+   "isVideo": false,
+   "realId": "B01",
+   "label": null,
+   "trim": 0.0,
+   "kb": {
+    "from": [
+     1.02,
+     0,
+     0
+    ],
+    "to": [
+     1.09,
+     -1,
+     -1
+    ]
+   },
+   "grade": "bw",
+   "seconds": 6.771
+  },
+  {
+   "id": "s150",
+   "row": "102c",
+   "note": "'Anup Rai.' over his own photo (Abiral Rai's file image; use 2/2), B&W, contained",
+   "start": 988.759,
+   "end": 991.32,
+   "kind": "media",
+   "source": "real",
+   "key": "PP_ANUP",
+   "desc": "",
+   "xfade": 0.8,
+   "portrait": "center",
+   "file": "episodes/02/media/PP_ANUP.jpg",
+   "isVideo": false,
+   "realId": "J-ANUP",
+   "label": null,
+   "trim": 0.0,
+   "kb": {
+    "from": [
+     1.0,
+     0,
+     0
+    ],
+    "to": [
+     1.05,
+     0,
+     -1
+    ]
+   },
+   "grade": "bw",
+   "seconds": 2.561
+  },
+  {
+   "id": "s151",
+   "row": "102d",
+   "note": "'Dawa Chhiring Sherpa.' his own photo (B04 use 2/2), B&W, contained",
+   "start": 991.32,
+   "end": 994.94,
+   "kind": "media",
+   "source": "real",
+   "key": "PP_B04",
+   "desc": "",
+   "xfade": 0.8,
+   "portrait": "center",
+   "file": "episodes/02/media/PP_B04.jpg",
+   "isVideo": false,
+   "realId": "B04",
+   "label": null,
+   "trim": 0.0,
+   "kb": {
+    "from": [
+     1.0,
+     0,
+     0
+    ],
+    "to": [
+     1.05,
+     0,
+     -1
+    ]
+   },
+   "grade": "bw",
+   "seconds": 3.62
+  },
+  {
+   "id": "s152",
    "row": "102",
-   "note": "Memorial: the three names on their words, hold together; then the people who helped",
-   "start": 1023.433,
-   "end": 1053.994,
+   "note": "The three names together (>= 3 s), then the people who helped on 'Alongside them…'",
+   "start": 994.94,
+   "end": 1008.373,
    "kind": "comp",
    "composition": "Ep02-Memorial",
    "component": "Memorial",
    "offset": 0.0,
    "rate": 1.0,
-   "seconds": 30.561,
-   "compSeconds": 30.561,
+   "xfade": 1.0,
+   "seconds": 13.433,
+   "compSeconds": 13.433,
    "props": {
     "image": "episodes/02/photos/manaslu-range-samdesherpa.jpg",
     "names": [
@@ -4874,35 +4797,38 @@
      "Dawa Chhiring Sherpa"
     ],
     "nameAt": [
-     9.803,
-     11.747,
-     13.608
+     0.3,
+     0.6,
+     0.9
     ],
     "closing": "The rope fixers. Her Sherpa team. The pilots.",
-    "closingAt": 16.529,
-    "durationSeconds": 30.561
+    "closingAt": 0.398,
+    "durationSeconds": 13.433
    }
   },
   {
-   "id": "s149",
+   "id": "s153",
    "row": "104",
    "note": "Her last words, first piece: her face (black and white)",
-   "start": 1053.994,
-   "end": 1056.561,
+   "start": 1008.373,
+   "end": 1010.94,
    "kind": "wef",
    "src": "episodes/02/wef_clips/wef_o09a.mp4",
    "seconds": 2.567,
+   "xfade": 0.5,
    "trim": 1.173
   },
   {
-   "id": "s150",
+   "id": "s154",
    "row": "105",
-   "note": "Second piece of her words over the empty ridge at dusk; crossfade on the hidden WEF join; HOLD 4",
-   "start": 1056.561,
-   "end": 1065.627,
+   "note": "Second piece of her words over the empty ridge at dusk (AI RIDGE_DUSK): a SLOW dissolve on the hidden WEF join; HOLD 4",
+   "start": 1010.94,
+   "end": 1020.006,
    "kind": "flow",
    "clip": "RIDGE_DUSK",
+   "take": "AI_CLIP_RIDGE_DUSK.mp4",
    "desc": "The empty summit ridge at dusk, long wind plume, last pink light",
+   "file": "episodes/02/flow/AI_CLIP_RIDGE_DUSK.mp4",
    "trim": 0.0,
    "rate": 1.0,
    "ramp": [
@@ -4912,34 +4838,16 @@
     }
    ],
    "float": 1.0,
-   "xfade": 0.6,
-   "bg": {
-    "file": "episodes/02/media/RM_P25.jpg",
-    "isVideo": false,
-    "srcId": "P25",
-    "kb": {
-     "from": [
-      1.3,
-      0,
-      8
-     ],
-     "to": [
-      1.36,
-      0,
-      7
-     ]
-    }
-   },
-   "bgTag": true,
+   "xfade": 1.6,
    "seconds": 9.066,
    "sourceSeconds": 7.25
   },
   {
-   "id": "s151",
+   "id": "s155",
    "row": "—",
    "note": "End screen; next episode = Trishuli (own footage F9 in the right slot)",
-   "start": 1065.627,
-   "end": 1085.627,
+   "start": 1020.006,
+   "end": 1040.006,
    "kind": "endscreen",
    "props": {
     "brand": "DECISION ALTITUDE",
@@ -4952,6 +4860,7 @@
    "teaserFrom": 1.2,
    "teaserSeconds": 13.5,
    "teaserBg": "episodes/02/media/BG_V08_ROAD2.mp4",
+   "teaserStandin": true,
    "seconds": 20.0
   }
  ],
@@ -5015,7 +4924,7 @@
   {
    "kind": "comp",
    "id": "o003",
-   "start": 63.83,
+   "start": 63.829,
    "end": 66.1,
    "composition": "Ep02-LowerThird-Nelson",
    "component": "Ep02LowerThird",
@@ -5025,7 +4934,7 @@
     "name": "Hilaree Nelson, 49",
     "role": "captain, The North Face athlete team",
     "size": "large",
-    "durationSeconds": 2.27
+    "durationSeconds": 2.271
    }
   },
   {
@@ -5211,7 +5120,7 @@
    "kind": "comp",
    "id": "o011",
    "start": 259.36,
-   "end": 261.805,
+   "end": 261.806,
    "composition": "Ep02-Punch-MountainSaidNo",
    "component": "TextCard",
    "offset": 0.0,
@@ -5233,14 +5142,14 @@
     "note": "",
     "noteAt": 1.5,
     "typeSeconds": 2.5,
-    "durationSeconds": 2.445
+    "durationSeconds": 2.446
    }
   },
   {
    "kind": "comp",
    "id": "o012",
-   "start": 266.54,
-   "end": 273.795,
+   "start": 266.541,
+   "end": 273.796,
    "composition": "Ep02-Quote-Homesick",
    "component": "TextCard",
    "offset": 0.0,
@@ -5282,8 +5191,8 @@
   {
    "kind": "comp",
    "id": "o014",
-   "start": 468.967,
-   "end": 487.993,
+   "start": 468.968,
+   "end": 487.994,
    "composition": "Ep02-Altimeter-SummitDay",
    "component": "Altimeter",
    "offset": 0.0,
@@ -5314,8 +5223,8 @@
   {
    "kind": "comp",
    "id": "o015",
-   "start": 479.506,
-   "end": 487.393,
+   "start": 479.507,
+   "end": 487.394,
    "composition": "Ep02-Tags-MorrisonAccount",
    "component": "TimeTags",
    "offset": 0.0,
@@ -5331,7 +5240,7 @@
      {
       "text": "11:30",
       "small": "operator",
-      "at": 1.914,
+      "at": 1.913,
       "color": "mist"
      }
     ],
@@ -5370,8 +5279,8 @@
   {
    "kind": "comp",
    "id": "o017",
-   "start": 530.7,
-   "end": 533.368,
+   "start": 530.699,
+   "end": 533.367,
    "composition": "Ep02-Punch-Nervous",
    "component": "TextCard",
    "offset": 0.0,
@@ -5399,8 +5308,8 @@
   {
    "kind": "comp",
    "id": "o018",
-   "start": 565.87,
-   "end": 573.66,
+   "start": 570.906,
+   "end": 578.695,
    "composition": "Ep02-Quote-Transitioned",
    "component": "TextCard",
    "offset": 0.0,
@@ -5422,14 +5331,14 @@
     "note": "",
     "noteAt": 1.5,
     "typeSeconds": 2.5,
-    "durationSeconds": 7.79
+    "durationSeconds": 7.789
    }
   },
   {
    "kind": "comp",
    "id": "o019",
-   "start": 579.775,
-   "end": 583.225,
+   "start": 584.81,
+   "end": 588.26,
    "composition": "Ep02-Speck-Overlay",
    "component": "SpeckOverlay",
    "offset": 0.0,
@@ -5438,15 +5347,15 @@
     "appearAt": 0.6,
     "visibleSeconds": 1.8,
     "from": [
-     918,
-     360
+     1068,
+     300
     ],
     "to": [
-     990,
-     600
+     1128,
+     468
     ],
-    "sizePx": 7,
-    "color": "#10161D",
+    "sizePx": 9,
+    "color": "#06090D",
     "reconstruction": false,
     "previewPlate": false,
     "durationSeconds": 3.45
@@ -5455,8 +5364,8 @@
   {
    "kind": "comp",
    "id": "o020",
-   "start": 590.88,
-   "end": 599.466,
+   "start": 595.915,
+   "end": 604.501,
    "composition": "Ep02-Text-SweptOff",
    "component": "TextCard",
    "offset": 0.0,
@@ -5484,8 +5393,8 @@
   {
    "kind": "comp",
    "id": "o021",
-   "start": 613.398,
-   "end": 620.935,
+   "start": 633.018,
+   "end": 640.555,
    "composition": "Ep02-Tags-MorrisonAccount",
    "component": "TimeTags",
    "offset": 0.0,
@@ -5505,8 +5414,8 @@
   {
    "kind": "comp",
    "id": "o022",
-   "start": 632.52,
-   "end": 637.732,
+   "start": 652.14,
+   "end": 657.353,
    "composition": "Ep02-Tags-MorrisonAccount",
    "component": "TimeTags",
    "offset": 0.0,
@@ -5520,14 +5429,14 @@
       "color": "ice"
      }
     ],
-    "durationSeconds": 5.212
+    "durationSeconds": 5.213
    }
   },
   {
    "kind": "comp",
    "id": "o023",
-   "start": 646.249,
-   "end": 651.265,
+   "start": 657.708,
+   "end": 662.723,
    "composition": "Ep02-Tags-Swept",
    "component": "TimeTags",
    "offset": 0.0,
@@ -5547,30 +5456,30 @@
       "color": "mist"
      }
     ],
-    "durationSeconds": 5.016
+    "durationSeconds": 5.015
    }
   },
   {
    "kind": "comp",
    "id": "o024",
-   "start": 652.08,
-   "end": 655.933,
+   "start": 665.323,
+   "end": 667.391,
    "composition": "Ep02-LowerThird-Tarso",
    "component": "Ep02LowerThird",
    "offset": 0.0,
-   "note": "Small names line (never over a visible person)",
+   "note": "Small names line (never over a visible person: starts after the Tarso dig shot)",
    "props": {
     "name": "Gabriel Tarso and his Sherpa, Dawa",
     "role": "",
     "size": "small",
-    "durationSeconds": 3.853
+    "durationSeconds": 2.068
    }
   },
   {
    "kind": "comp",
    "id": "o025",
-   "start": 668.91,
-   "end": 677.404,
+   "start": 680.368,
+   "end": 688.862,
    "composition": "Ep02-Punch-15Days",
    "component": "TextCard",
    "offset": 0.0,
@@ -5598,8 +5507,8 @@
   {
    "kind": "comp",
    "id": "o026",
-   "start": 688.34,
-   "end": 690.917,
+   "start": 699.797,
+   "end": 702.374,
    "composition": "Ep02-Tags-MorrisonAccount",
    "component": "TimeTags",
    "offset": 0.0,
@@ -5619,8 +5528,8 @@
   {
    "kind": "comp",
    "id": "o027",
-   "start": 694.44,
-   "end": 699.05,
+   "start": 705.897,
+   "end": 710.507,
    "composition": "Ep02-Punch-SmilingBuddha",
    "component": "TextCard",
    "offset": 0.0,
@@ -5648,12 +5557,12 @@
   {
    "kind": "comp",
    "id": "o028",
-   "start": 736.05,
-   "end": 743.329,
+   "start": 747.507,
+   "end": 751.329,
    "composition": "Ep02-Punch-LostInPress",
    "component": "TextCard",
    "offset": 0.0,
-   "note": "Verbatim from S25; the narration says it is not an official finding",
+   "note": "Verbatim from S25; v5.4 on-screen tag 'newspaper report, not an official finding'",
    "props": {
     "style": "punch",
     "ground": "none",
@@ -5666,19 +5575,19 @@
      }
     ],
     "quoted": true,
-    "attribution": "Everest Chronicle (a newspaper report)",
+    "attribution": "Everest Chronicle",
     "attributionAt": 0.9,
-    "note": "",
-    "noteAt": 1.5,
+    "note": "newspaper report, not an official finding",
+    "noteAt": 1.6,
     "typeSeconds": 2.5,
-    "durationSeconds": 7.279
+    "durationSeconds": 3.822
    }
   },
   {
    "kind": "comp",
    "id": "o029",
-   "start": 760.45,
-   "end": 765.355,
+   "start": 768.23,
+   "end": 773.134,
    "composition": "Ep02-Punch-LostInPress",
    "component": "TextCard",
    "offset": 0.0,
@@ -5700,14 +5609,14 @@
     "note": "",
     "noteAt": 1.5,
     "typeSeconds": 2.5,
-    "durationSeconds": 4.905
+    "durationSeconds": 4.904
    }
   },
   {
    "kind": "comp",
    "id": "o030",
-   "start": 872.36,
-   "end": 877.525,
+   "start": 855.349,
+   "end": 859.423,
    "composition": "Ep02-LowerThird-SearchFlight",
    "component": "Ep02LowerThird",
    "offset": 0.0,
@@ -5716,14 +5625,14 @@
     "name": "Capt. Surendra Paudel, Simrik Air",
     "role": "search leader Mingma Tenzi Sherpa",
     "size": "small",
-    "durationSeconds": 5.165
+    "durationSeconds": 4.074
    }
   },
   {
    "kind": "comp",
    "id": "o031",
-   "start": 907.74,
-   "end": 911.213,
+   "start": 882.893,
+   "end": 886.166,
    "composition": "Ep02-Punch-LifeBroken",
    "component": "TextCard",
    "offset": 0.0,
@@ -5745,30 +5654,35 @@
     "note": "",
     "noteAt": 1.5,
     "typeSeconds": 2.5,
-    "durationSeconds": 3.473
+    "durationSeconds": 3.273
    }
   },
   {
    "kind": "comp",
    "id": "o032",
-   "start": 919.556,
-   "end": 923.473,
-   "composition": "Ep02-LowerThird-Watson",
-   "component": "Ep02LowerThird",
+   "start": 907.158,
+   "end": 912.255,
+   "composition": "Ep02-Tags-MorrisonAccount",
+   "component": "TimeTags",
    "offset": 0.0,
-   "note": "Name card over his own photo",
+   "note": "September 2026",
    "props": {
-    "name": "Jim Morrison",
-    "role": "March 2026, with the award for the 2025 North Face ski",
-    "size": "small",
-    "durationSeconds": 3.917
+    "tags": [
+     {
+      "text": "Season closed",
+      "small": "493 permit holders sent home",
+      "at": 0.3,
+      "color": "ice"
+     }
+    ],
+    "durationSeconds": 5.097
    }
   },
   {
    "kind": "comp",
    "id": "o033",
-   "start": 1019.52,
-   "end": 1023.133,
+   "start": 973.899,
+   "end": 977.512,
    "composition": "Ep02-SubscribeTag",
    "component": "SubscribeTag",
    "offset": 0.0,
@@ -5781,8 +5695,56 @@
   {
    "kind": "comp",
    "id": "o034",
-   "start": 1055.38,
-   "end": 1062.627,
+   "start": 987.315,
+   "end": 988.709,
+   "composition": "Ep02-LowerThird-WEF",
+   "component": "Ep02LowerThird",
+   "offset": 0.0,
+   "note": "Memorial name 1, over her photo",
+   "props": {
+    "name": "Hilaree Nelson",
+    "role": "",
+    "size": "large",
+    "durationSeconds": 1.394
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o035",
+   "start": 989.259,
+   "end": 991.27,
+   "composition": "Ep02-LowerThird-WEF",
+   "component": "Ep02LowerThird",
+   "offset": 0.0,
+   "note": "Memorial name 2, over his own photo",
+   "props": {
+    "name": "Anup Rai",
+    "role": "",
+    "size": "large",
+    "durationSeconds": 2.011
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o036",
+   "start": 991.22,
+   "end": 994.94,
+   "composition": "Ep02-LowerThird-WEF",
+   "component": "Ep02LowerThird",
+   "offset": 0.0,
+   "note": "Memorial name 3, over his photo",
+   "props": {
+    "name": "Dawa Chhiring Sherpa",
+    "role": "",
+    "size": "large",
+    "durationSeconds": 3.72
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o037",
+   "start": 1009.759,
+   "end": 1017.006,
    "composition": "Ep02-Punch-FineLine",
    "component": "TextCard",
    "offset": 0.0,
@@ -5810,14 +5772,14 @@
  ],
  "dips": [
   {
-   "at": 621.255,
+   "at": 640.875,
    "out": 0.6,
    "hold": 0.15,
    "in": 0.3,
    "reason": "into the same hour (after the fall's END gap)"
   },
   {
-   "at": 1065.627,
+   "at": 1020.006,
    "out": 1.2,
    "hold": 0.1,
    "in": 0.6,
@@ -5834,7 +5796,7 @@
    "black": 0.53
   },
   {
-   "at": 468.817,
+   "at": 468.818,
    "dur": 0.35,
    "strength": 0.35,
    "seed": 20,
@@ -5842,7 +5804,7 @@
    "black": 0.0
   },
   {
-   "at": 718.845,
+   "at": 730.302,
    "dur": 0.55,
    "strength": 0.3,
    "seed": 37,
@@ -5850,7 +5812,7 @@
    "black": 0.0
   },
   {
-   "at": 852.724,
+   "at": 843.102,
    "dur": 0.3,
    "strength": 0.25,
    "seed": 54,
@@ -5860,7 +5822,7 @@
  ],
  "leaks": [
   {
-   "at": 59.63,
+   "at": 59.629,
    "dur": 2.4,
    "color": "ice",
    "side": "left",
@@ -5868,7 +5830,7 @@
    "reason": "title sting"
   },
   {
-   "at": 477.48,
+   "at": 477.481,
    "dur": 1.8,
    "color": "warm",
    "side": "right",
@@ -5876,7 +5838,7 @@
    "reason": "the true summit (the one warm mark)"
   },
   {
-   "at": 621.655,
+   "at": 641.275,
    "dur": 2.6,
    "color": "ice",
    "side": "right",
@@ -5884,7 +5846,7 @@
    "reason": "the split-map sting"
   },
   {
-   "at": 1057.561,
+   "at": 1011.94,
    "dur": 6.0,
    "color": "warm",
    "side": "left",
@@ -5898,7 +5860,7 @@
    "title": "She said no"
   },
   {
-   "t": 59.43,
+   "t": 59.429,
    "title": "Hilaree Nelson"
   },
   {
@@ -5910,7 +5872,7 @@
    "title": "Too dangerous"
   },
   {
-   "t": 346.614,
+   "t": 346.615,
    "title": "Why go back?"
   },
   {
@@ -5918,45 +5880,56 @@
    "title": "26 September"
   },
   {
-   "t": 502.641,
+   "t": 502.642,
    "title": "Two ways down"
   },
   {
-   "t": 621.255,
+   "t": 640.875,
    "title": "The same hour"
   },
   {
-   "t": 677.454,
+   "t": 688.912,
    "title": "Anup Rai"
   },
   {
-   "t": 775.258,
+   "t": 783.038,
    "title": "Why ski that?"
   },
   {
-   "t": 835.917,
+   "t": 840.59,
    "title": "The search"
   },
   {
-   "t": 885.274,
+   "t": 867.172,
    "title": "What changed"
   },
   {
-   "t": 962.253,
+   "t": 916.632,
    "title": "What would you have done?"
   },
   {
-   "t": 1023.433,
+   "t": 977.812,
    "title": "Remembering"
   }
  ],
+ "hits": {
+  "binding1": 34.8,
+  "serac_break": 141.07,
+  "anchor_hammer1": 447.525,
+  "anchor_hammer2": 447.925,
+  "anchor_gate": 449.275,
+  "anchor_crampon": 548.739,
+  "pair_cut": 562.013,
+  "pair_harness": 568.133,
+  "binding2": 575.36
+ },
  "midrolls": [
   {
-   "t": 336.873,
+   "t": 336.874,
    "why": "after 'who else is on it with her?' (restart answers: 'Almost everyone.')"
   },
   {
-   "t": 773.958,
+   "t": 781.738,
    "why": "after 'Why would an expert ski a slope like that at all?' (restart answers at once)"
   }
  ]

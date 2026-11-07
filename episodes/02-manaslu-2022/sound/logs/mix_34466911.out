@@ -1,0 +1,101 @@
+master 1017.01 s, mix 1040.01 s, speech 81 %
+foley guard -13.6 dB, music guard -8.2 dB
+pre-master -16.25 LUFS, gain +2.31 dB, ceiling -1.50, GR -3.5 dB -> -14.01 LUFS, -1.44 dBTP
+{
+ "mix": {
+  "lufs_i": -14.01,
+  "true_peak_dbtp": -1.44,
+  "limiter_ceiling_dbfs": -1.5,
+  "limiter_max_gr_db": -3.52,
+  "master_gain_db": 2.31,
+  "clipped_samples": 0
+ },
+ "stems": {
+  "narration": {
+   "lufs_i": -13.83,
+   "true_peak_dbtp": -1.14,
+   "max_short_term": -11.79
+  },
+  "wef": {
+   "lufs_i": -15.44,
+   "true_peak_dbtp": -1.67,
+   "max_short_term": -13.39
+  },
+  "music": {
+   "lufs_i": -36.39,
+   "true_peak_dbtp": -16.73,
+   "max_short_term": -31.51
+  },
+  "sfx": {
+   "lufs_i": -31.48,
+   "true_peak_dbtp": -2.57,
+   "max_short_term": -20.25
+  },
+  "ambience": {
+   "lufs_i": -34.47,
+   "true_peak_dbtp": -9.75,
+   "max_short_term": -22.34
+  },
+  "ME": {
+   "lufs_i": -32.06,
+   "true_peak_dbtp": -2.59,
+   "max_short_term": -20.19
+  }
+ },
+ "windows": {
+  "THE FALL: speck -> end of HOLD (G02)": {
+   "start_s": 584.814,
+   "end_s": 587.806,
+   "mix_peak": "digital silence",
+   "mix_momentary_max_lufs": -200.7
+  },
+  "signal-drop dropout (G01)": {
+   "start_s": 5.044,
+   "end_s": 5.566,
+   "mix_peak": "digital silence",
+   "mix_momentary_max_lufs": -200.7
+  },
+  "room tone under Morrison's words (f01-f06)": {
+   "start_s": 588.31,
+   "end_s": 640.555,
+   "mix_peak": -1.5,
+   "mix_momentary_max_lufs": -9.6,
+   "music_stem_peak": "digital silence"
+  },
+  "BEAT after 'Anup is unconscious.'": {
+   "start_s": 732.544,
+   "end_s": 734.294,
+   "mix_peak": -31.7,
+   "mix_momentary_max_lufs": -43.3
+  },
+  "her last WEF line (no music)": {
+   "start_s": 1008.673,
+   "end_s": 1015.506,
+   "mix_peak": -1.7,
+   "mix_momentary_max_lufs": -10.1,
+   "music_stem_peak": "digital silence"
+  }
+ },
+ "speech_to_music_while_a_word_sounds_db": {
+  "median": 21.9,
+  "p5": 16.9,
+  "min": 11.4,
+  "windows": 4854,
+  "definition": "400 ms windows fully inside speech with the voice within 6 dB of its median (-16.2 LUFS-M)"
+ },
+ "speech_to_music_1_4kHz_while_a_word_sounds_db": {
+  "median": 23.2,
+  "p5": 12.7,
+  "min": 1.5,
+  "windows": 4635
+ },
+ "beds_under_speech_max_short_term_lufs": {
+  "max": -21.61,
+  "window_s": [
+   58.2,
+   61.2
+  ],
+  "p95": -30.2,
+  "rule": "<= -20 LUFS-S (episode 01)"
+ }
+}

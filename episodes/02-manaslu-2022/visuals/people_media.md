@@ -98,3 +98,26 @@ Not searched further: Yulha Nurbu (Ila Nuru) Sherpa and Palden Namgye Sherpa. We
 | **Satori Adventures** (Anup Rai's 2022 employer; MD Rishiram Bhandari, S61) | Kathmandu | A photo of Anup Rai at work, with his family's consent (through the company, not by contacting the widow directly) | Confirms or replaces B03/ALT-2 |
 | **Purnima Shrestha** (photojournalist) | Kathmandu | ALT-7, and any Manaslu 2022 base camp people photos | Real 26 Sep base camp, Tier A |
 | **Jim Morrison** (remote: Template C) | Instagram DM | Originals of B01, B02, ALT-1 at full size | Hilaree "as she lived", at full resolution |
+
+---
+
+## In the publishable cut (edit v4, 8 Nov 2026): the controlled set, 8 of max 8
+
+Creator decisions 8 Nov: J1 and J3 (Jim Morrison's Manaslu 2022 photos) join the set even before his reply ("swap if
+Jim objects"); permission-requested items may stay while replies are pending (CLAUDE.md). All B&W, narration over,
+credited in the pinned comment, never next to the fall or the speck. Files: `punim0406/da_media/ep02/media_edit/`.
+Swap fallbacks: `../edit/README.md` "Pre-publish checklist".
+
+| # | ID | In the cut | Uses | On screen | Credit (pinned comment) | Note |
+|---|---|---|---|---|---|---|
+| 1 | B01 | 1:56 "So in 2022 she was trying again"; 16:21 memorial, her name | 2 (≥ 90 s apart) | caption "Hilaree Nelson, Nepal, 2022" / her name | Photo: Hilaree Nelson / Facebook, via The Kathmandu Post | |
+| 2 | B02 | 1:12 "she and her partner, Jim Morrison" | 1 | "Jim Morrison and Hilaree Nelson" | Photo: Jim Morrison / Instagram | low resolution, contained |
+| 3 | B03 | 11:37 "he stood on top of Everest, for the fourth time" | 1 | the source's caption, no name card | Photo: Luca Montanari & Andrea Lanfri, via Montagna.tv | which man is Anup: still [VERIFY] |
+| 4 | B04 | 14:30 Dawa Chhiring card; 16:31 memorial | 2 | his name beside / under his photo | Photo: Dawa Chhiring Sherpa (family), via ExplorersWeb | |
+| 5 | B05 | 14:50 Broad Peak line | 1 | "Pur Bahadur "Yukta" Gurung" | Photo: Elite Exped, via Kantipur | flag logo framed out as far as the crop allows |
+| 6 | **J1** | 4:34 "But the same post had joy in it. Skiing down the lower slopes…" | 1 | "Hilaree Nelson skiing down from Camp 3, Manaslu, Sept 2022" | **Photo: Jim Morrison** (via ExplorersWeb, 23 Sep 2022) | 475 px source, upscaled, contained. Swap if Jim objects |
+| 7 | **J3** | 7:49 "But higher up, Nelson and Morrison keep climbing" | 1 | "Jim Morrison and Hilaree Nelson, Manaslu, Sept 2022" | **Photo: Jim Morrison** (via ExplorersWeb, 27 Sep 2022) | The North Face logo on his jacket blurred in our copy. Swap if Jim objects |
+| 8 | **Anup Rai** (NEW, ExplorersWeb 28 Sep 2022: "File image of Anup Rai. Photo: Abiral Rai") | 11:28 beside his card; 16:28 memorial, his name | 2 | his name (card / memorial) | **Photo: Abiral Rai, via ExplorersWeb** | identity from the outlet's caption; others in the frame are at the edge, unnamed. Permission: ask Abiral Rai / the family via Satori Adventures |
+
+Not used (would exceed 8): A02 is Tier A but unused; Kristin Harila's true-summit photo, Maciel's base-camp selfie,
+Capt. Paudel's cockpit portrait, Mingma Tenzi Sherpa, Alpine Ascents puja photo, B06, B07, ALT-1/2/4.

@@ -34,6 +34,14 @@ TAIL = 21.0   # mix runs 21 s past the end of the narration master unless edit/e
 EDL = HERE.parent / "edit" / "edl.json"
 
 
+def hit(name):
+    """v4: a picture moment of an AI clip (edit/build_edl_v4.py `hits`: the binding lever, the hammer, the gate)."""
+    h = json.loads(EDL.read_text()).get("hits", {}) if EDL.exists() else {}
+    if name not in h:
+        raise SystemExit(f"picture hit {name!r} missing from edit/edl.json (run build_edl_v4.py)")
+    return T(h[name])
+
+
 def programme_end(tl):
     if EDL.exists():
         return float(json.loads(EDL.read_text())["programmeEnd"])
@@ -101,8 +109,9 @@ def design(tl):
           why="out of the dropout: high-altitude summit wind under the cold open ([ROOM: high-altitude wind])"),
         C("A02", "ambience", W.format("high"), L("c08", "e", 0.2), T(STING1 + 0.4), -2.0, 1.2, 0.3,
           why="promise: the wind steps back a little; cut on the title sting"),
-        C("FL01", "foley", "gen/ski_binding_01.flac", L("c07", "e", 0.18), None, -9.0, 0, 0, 0.0,
-          "'And then, she clicked into her skis.' the binding's heel latch lands in the pause after the line", hit=0.23, fx="metal", pan=0.15),
+        C("FL01", "foley", "gen/ski_binding_01.flac", hit("binding1"), None, -9.0, 0, 0, 0.0,
+          "picture (v4): 'And then, she clicked into her skis.' the latch on SKI_BINDING's heel lever snapping down (0.5x), in the pause after the line",
+          hit=0.23, fx="metal", pan=0.15, sync="picture"),
         C("ST01", "sting", "gen/sting_title_01.flac", T(STING1), None, -6.0, 0, 0, 0.0,
           "[STING] 1 of 2: title card DECISION ALTITUDE / MANASLU 2022 (reverse swell, sub hit on D, cold harmonics)", hit=1.2, sync="picture"),
 
@@ -116,6 +125,10 @@ def design(tl):
           why="Yukta's team on the summit ridge at night in waist-deep snow: a rope team's crampons, far and low", fx="steps", pan=-0.2, offset=4.0),
         C("FL03", "foley", "gen/rope_carabiner_03.flac", L("r12", "e", 0.15), None, -10.0, 0, 0, 0.0,
           "'Now a rope ran all the way to the top.' a rope pulled through a carabiner in the BEAT", fx="metal", pan=0.2),
+
+        C("SX02", "sfx", "gen/avalanche_rumble_distant_01.flac", hit("serac_break"), None, -21.0, 0.3, 0, -6.0,
+          "picture (v4): 'avalanches cause nearly half of all deaths': SLOPE_RELEASE's serac breaks; a distant rumble, low under the words",
+          sync="picture"),
 
         # ---------------------------------------------------------------- 3. decision point 1
         C("A05", "ambience", W.format("slope"), L("r13", "e", 0.8), L("d05", "e", 1.0), 0.0, 1.0, 1.5,
@@ -136,8 +149,14 @@ def design(tl):
           why="[DROP MUSIC] [ROOM: wind] the 26th: high wind, thicker than any before it"),
         C("FL05", "foley", "gen/crampons_walk_group_01.flac", L("t02", "s", -0.3), L("t13", "e", 1.5), -12.0, 1.0, 1.5,
           why="the rope-fixing team climbing to the top again (four of them, staggered and panned)", fx="steps", pan=-0.1),
-        C("FL06", "foley", "gen/rope_carabiner_02.flac", L("t10", "e", 0.06), None, -8.0, 0, 0, 0.0,
-          "'They fix new ropes.' rope through a carabiner in the pause", fx="metal", pan=-0.3),
+        C("FL06", "foley", "gen/carabiner_click_02.flac", hit("anchor_gate"), None, -9.0, 0, 0, 0.0,
+          "picture (v4): ANCHOR_BOOTS, the carabiner clips into the picket, just before 'They fix new ropes.'", fx="metal", pan=-0.3,
+          sync="picture"),
+        C("FL23", "foley", "ep01/impact_soft_01.flac", hit("anchor_hammer1"), None, -15.0, 0, 0, -3.0,
+          "picture (v4): ANCHOR_BOOTS, the hammer strikes the picket (1 of 2)", fx="metal", pan=-0.2, dur=0.5, sync="picture"),
+        C("FL24", "foley", "ep01/impact_soft_01.flac", hit("anchor_hammer2"), None, -16.0, 0, 0, -3.0,
+          "picture (v4): ANCHOR_BOOTS, the hammer strikes the picket (2 of 2)", fx="metal", pan=-0.15, dur=0.5, rate=(1.06, 1.06),
+          sync="picture"),
         C("FL07", "foley", "gen/carabiner_click_01.flac", L("t11", "e", 0.12), None, -9.0, 0, 0, 0.0,
           "'One line for going up.' a gate clicks shut", fx="metal", pan=-0.35),
         C("FL08", "foley", "gen/carabiner_click_02.flac", L("t12", "e", 0.12), None, -9.0, 0, 0, 0.0,
@@ -150,16 +169,18 @@ def design(tl):
           "MOTIF (faint): squelch as the summit-day altimeter appears", sync="picture"),
         C("RS02", "radio", "ep01/radio_squelch_close_03.flac", L("t15", "s", -0.42), None, -26.0, 0, 0, 0.0,
           "squelch tail of the altimeter cue", sync="picture"),
-        C("A11", "ambience", W.format("summit"), L("t15", "s", -0.6), T(SPECK), -1.0, 1.5, 0.0,
-          why="'But higher up': summit-ridge wind (the thickest of the film), cut dead at the speck"),
+        C("A11", "ambience", W.format("summit"), L("t15", "s", -0.6), T(SPECK), -1.5, 1.5, 0.0,
+          why="'But higher up': summit-ridge wind (the thickest of the film), rising +2.5 dB through DP2 into the fall, cut dead at the speck",
+          ramp=2.5),
         C("FL10", "foley", "gen/crampons_walk_slow_01.flac", L("t15", "s", 0.0), L("t16", "e", 0.6), -14.0, 0.8, 1.0,
           why="Nelson and Morrison keep climbing; crampons stop on the summit", fx="steps", pan=0.1, offset=11.0),
         C("FL11", "foley", breath, L("t15", "s", 0.6), T(SPECK), -21.0, 3.0, 0.0,
           why="breath under masks on 26 Sep: low, never over the narration (voice guard), cut at the speck", fx="breath", pan=-0.1, rate=(0.95, 1.08)),
         C("FL12", "foley", "ep01/oxygen_regulator_breath_loop_01.flac", L("t16", "s", 0.0), T(SPECK), -21.0, 3.0, 0.0,
           why="second mask (the regulator click and hiss), opposite side, cut at the speck", fx="breath", pan=0.35, rate=(1.0, 1.06)),
-        C("PU01", "sfx", "gen/pulse_build_01.flac", L("t15", "s", -0.3), T(SPECK), -15.0, 2.0, 0.0, -7.0,
-          "a slow low pulse, heartbeat-like, building 50 -> 66 bpm through the summit morning; cut dead at the speck"),
+        C("PU01", "sfx", "gen/pulse_build_01.flac", L("t15", "s", -0.3), T(SPECK), -16.0, 2.0, 0.0, -7.0,
+          "a slow low pulse, heartbeat-like, building 50 -> 66 bpm and +3 dB through the summit morning into the fall; cut dead at the speck",
+          ramp=3.0),
 
         # ---------------------------------------------------------------- 5. decision point 2
         C("FL13", "foley", "gen/carabiner_click_03.flac", A("clip into the brand-new ropes", "s", 0.35), None, -12.0, 0, 0, 0.0,
@@ -168,26 +189,42 @@ def design(tl):
           "'Or they can click into their skis right here, on the true summit.' a binding in the pause", hit=0.23, fx="metal", pan=0.2),
         C("FL15", "foley", "gen/carabiner_click_01.flac", L("k12", "s", -0.45), None, -10.0, 0, 0, 0.0,
           "'Unclipping from them…' a gate opens in the pause before the line", fx="metal", pan=0.25, rate=(0.92, 0.92)),
-        C("FL16", "foley", "gen/ski_binding_01.flac", L("k14", "e", 0.08), None, -8.0, 0, 0, 0.0,
-          "'…from climbing to skiing…' (Morrison) the binding locks in the pause after the line", hit=0.23, fx="metal", pan=-0.15, rate=(0.97, 0.97)),
+        # edit v3: the two-skier ridge sequence (N1): a gate unclips on the cut to the pair, a binding is checked in the pause
+        C("FL21", "foley", "gen/carabiner_click_03.flac", L("k12a", "s", -0.3), None, -13.0, 0, 0, 0.0,
+          "picture: the cut to the two skiers on the ridge (N1 'Below her skis…'): a gate unclips, low", fx="metal", pan=-0.3,
+          rate=(0.94, 0.94), sync="picture"),
+        C("FL22", "foley", "gen/carabiner_click_01.flac", hit("pair_harness"), None, -13.0, 0, 0, -3.0,
+          "picture (v4): RIDGE_PAIR, the lead skier's hand goes to his harness: a gate, low", fx="metal",
+          pan=0.3, rate=(0.95, 0.95), sync="picture"),
+        C("FL25", "foley", rec("steps_hardsnow_crunch"), hit("anchor_crampon"), None, -17.0, 0.02, 0.3, -4.0,
+          "picture (v4): ANCHOR_BOOTS use 2, the crampon settles beside the anchor ('right at her boots')", fx="steps", pan=0.25, dur=0.8,
+          sync="picture"),
+        C("FL16", "foley", "gen/ski_binding_01.flac", hit("binding2"), None, -9.0, 0, 0, -2.0,
+          "picture (v4): '…from climbing to skiing…' (Morrison) SKI_BINDING use 2, the lever snaps down at 0.5x mid-quote", hit=0.23,
+          fx="metal", pan=-0.15, rate=(0.97, 0.97), sync="picture"),
 
         # ---------------------------------------------------------------- the fall (G02 gate = total silence)
         C("RM01", "ambience", "ep01/roomtone_01.flac", T(HOLD_END), L("f06", "e", 0.35), -12.0, 0.9, 0.3, 0.0,
-          why="after the silence: room tone only under Morrison's words ([DROP MUSIC], room tone only)"),
+          why="after the silence: room tone only under Morrison's words, his search sentence (moved here, v5.4) and the HOLD 2 ([DROP MUSIC])"),
+        C("RF01", "radio", "ep01/radio_squelch_open_03.flac", L("f03b", "s", -0.55), None, -31.0, 0, 0, 0.0,
+          "v5.4 N2 'About fifteen minutes later, her expedition company gets the call.': one faint, distant squelch before the line "
+          "(the radio motif as the call; nothing else in the fall)", pan=-0.4, sync="picture"),
 
         # ---------------------------------------------------------------- 6. the same hour
         C("ST02", "sting", "gen/sting_split_01.flac", T(STING2), None, -5.0, 0, 0, 0.0,
           "[STING] 2 of 2: the split-map build (two slab cracks, left then right, a thousand metres apart)", hit=0.6, sync="picture"),
         C("A12", "ambience", W.format("slope"), T(STING2 + 0.3), L("h07", "e", 1.0), -3.0, 1.5, 1.5,
           why="C3-C4: the slope where Sherpas and climbers carry loads"),
-        C("SX01", "sfx", "gen/avalanche_rumble_distant_01.flac", A("another slope breaks", "s", -0.2), None, -13.0, 0, 0, -6.0,
-          "'another slope breaks': a distant rumble, far below, no crack"),
+        C("SX01", "sfx", "gen/avalanche_rumble_distant_01.flac", L("h02", "e", 0.25), None, -13.0, 0, 0, -6.0,
+          "picture: the cut to the real 26 Sep release (Mountaineer Sandip) after 'another slope breaks': a distant rumble, far below, no crack",
+          sync="picture"),
         C("FL17", "foley", "gen/shovel_snow_01.flac", L("h06", "e", 0.05), None, -14.0, 0.05, 1.5, -3.0,
           "'The climbers nearby start digging.'", fx="steps", pan=0.2),
         C("A13", "ambience", W.format("bc"), L("h08", "s", -0.8), L("a10", "e", 0.0), -6.0, 1.5, 0.3,
           why="base camp: the Kathmandu Post, Anup Rai's story; out before the crackle"),
-        C("FL18", "foley", heli, L("a05", "s", -1.2), L("a09", "e", 2.6), -16.0, 2.0, 2.4,
-          why="'Helicopters are close… It cannot.' a helicopter far off in cloud, approaches and recedes without landing",
+        C("FL18", "foley", heli, L("a05", "s", -1.2), L("a09", "e", 2.6), -11.0, 2.0, 2.4,
+          why="'Helicopters are close… It cannot.' v4: Pasang Rinzee's real rescue-flight footage is on screen, so the rotor is "
+          "closer (+5 dB) and carries the picture with the wind; still ducked under the words",
           fx="heli_far", offset=11.5, rate=(0.98, 0.98)),
         C("RC01", "radio", "gen/radio_crackle_hard_01.flac", L("a11", "s", -0.6), None, -6.0, 0, 0, 0.0,
           "MOTIF: a hard crackle into 'Anup is unconscious.' (ends before the first word)", dur=0.55),
@@ -200,16 +237,16 @@ def design(tl):
 
         # ---------------------------------------------------------------- lens 2, the search
         C("A15", "ambience", W.format("bc"), L("n01", "s", 0.0), L("n11", "e", 0.8), -12.0, 2.0, 1.0, why="lens 2: lighter"),
-        C("A16", "ambience", W.format("high"), L("q01", "s", -0.8), L("q03b", "e", 1.0), -3.0, 1.5, 2.0,
-          why="'High on the mountain, Jim Morrison could not go down the face'"),
-        C("RT01", "radio", "gen/radio_transmission_distant_01.flac", L("q01", "s", -1.0), L("q03b", "s", 0.4), -13.0, 2.5, 1.0, -6.0,
+        C("A16", "ambience", W.format("high"), L("q03a", "s", -0.8), L("q03b", "e", 1.0), -3.0, 1.5, 2.0,
+          why="'He skied down to base camp' (v5.4: the search now opens here)"),
+        C("RT01", "radio", "gen/radio_transmission_distant_01.flac", L("q03a", "s", -1.0), L("q03b", "s", 0.4), -13.0, 2.5, 1.0, -6.0,
           "MOTIF: a distant transmission bed as the search begins (keyed static, unintelligible, far away)"),
         C("RT02", "radio", "gen/radio_transmission_distant_01.flac", L("q03b", "s", -0.6), L("q09", "e", 0.4), -9.0, 1.0, 1.4, -8.0,
           "'Their Sherpa team radioed the news': the transmissions come a little closer, then stop on 'They found her.'", offset=17.0),
         C("A17", "ambience", W.format("slope"), L("q03b", "e", 0.0), L("q09", "e", 1.2), -5.0, 2.0, 1.5, why="the search"),
-        C("FL19", "foley", heli2, L("q08", "s", -0.5), L("q08", "e", 1.4), -17.0, 1.5, 1.8,
+        C("FL19", "foley", heli2, A("a pilot flew", "s", -0.2), L("q08", "e", 1.4), -17.0, 1.5, 1.8,
           why="'a pilot flew Morrison and a Sherpa search team high onto the mountain': a helicopter, distant", fx="heli_far", offset=46.0),
-        C("A18", "ambience", W.format("bc"), L("w11", "s", -0.5), L("w14", "e", 0.8), -9.0, 2.0, 1.0,
+        C("A18", "ambience", W.format("bc"), L("w12", "s", -0.5), L("w14", "e", 0.8), -9.0, 2.0, 1.0,
           why="'And Manaslu?' 2026: the mountain's air again, low under the music"),
 
         # ---------------------------------------------------------------- 7. close + memorial

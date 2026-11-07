@@ -247,16 +247,21 @@ export const FlowShotView02: React.FC<{ shot: FlowShot; file: string | null }> =
     src += ((to - from) / fps) * s.rate;
     return p;
   });
+  const g = shot.grade ? GRADES[shot.grade] : null;
   return (
     <AbsoluteFill style={{ backgroundColor: "#060A12", overflow: "hidden" }}>
       <AiLook float={shot.float ?? 0}>
-        {parts.map((p, i) => (
-          <Sequence key={i} from={p.from} durationInFrames={p.dur} layout="none">
-            <AbsoluteFill>
-              <ClipVideo src={staticFile(file)} muted trimBefore={Math.round(p.trim * fps)} playbackRate={p.rate} />
-            </AbsoluteFill>
-          </Sequence>
-        ))}
+        <AbsoluteFill style={{ transform: shot.zoom ? `scale(${shot.zoom})` : undefined, filter: g ? g.filter : undefined }}>
+          {parts.map((p, i) => (
+            <Sequence key={i} from={p.from} durationInFrames={p.dur} layout="none">
+              <AbsoluteFill>
+                <ClipVideo src={staticFile(file)} muted trimBefore={Math.round(p.trim * fps)} playbackRate={p.rate} />
+              </AbsoluteFill>
+            </Sequence>
+          ))}
+        </AbsoluteFill>
+        {g ? <AbsoluteFill style={{ background: g.wash }} /> : null}
+        {g && g.tintO ? <AbsoluteFill style={{ backgroundColor: g.tint, mixBlendMode: "color", opacity: g.tintO }} /> : null}
       </AiLook>
     </AbsoluteFill>
   );
@@ -353,9 +358,9 @@ export const EndScreenView02: React.FC<{ shot: EndScreenShot; teaser: string | n
           ) : shot.teaserBg ? (
             <AbsoluteFill>
               <ClipVideo src={staticFile(shot.teaserBg)} muted />
-              <div style={{ position: "absolute", right: 14, top: 12, fontFamily: "Inter, sans-serif", color: "#FFB27A", fontSize: 18, letterSpacing: 4, textTransform: "uppercase", background: "rgba(8,12,18,0.7)", padding: "5px 10px", borderRadius: 3 }}>
+              {shot.teaserStandin ? null : <div style={{ position: "absolute", right: 14, top: 12, fontFamily: "Inter, sans-serif", color: "#FFB27A", fontSize: 18, letterSpacing: 4, textTransform: "uppercase", background: "rgba(8,12,18,0.7)", padding: "5px 10px", borderRadius: 3 }}>
                 Creator footage to come · F9
-              </div>
+              </div>}
             </AbsoluteFill>
           ) : (
             <AbsoluteFill style={{ background: "#120E0A", border: "1px dashed #FFB27A66", alignItems: "center", justifyContent: "center", textAlign: "center", padding: 30 }}>

@@ -1,0 +1,32 @@
+timecode_30fps,start_s,end_s,cue,sync,note
+00:00:04:19,4.620,6.320,RD01 RADIO,picture,"MOTIF: after her first WEF clip, a radio signal drop: static burst with stutter, hard cut to zero (G01), faint re-acquire"
+00:00:05:01,5.040,5.570,G01 GATE,picture,SIGNAL DROP dropout: every stem (narration bed too) at digital zero; picture: image break-up frames run from the burst to here
+00:00:20:23,20.752,61.749,MUS1 MUSIC,narration,cold open + promise: the cold Manaslu theme over a D drone; ends on the title sting
+00:00:34:18,34.600,35.500,FL01 FOLEY,narration,"'And then, she clicked into her skis.' the binding's heel latch lands in the pause after the line"
+00:00:59:10,59.349,65.849,ST01 STING,picture,"[STING] 1 of 2: title card DECISION ALTITUDE / MANASLU 2022 (reverse swell, sub hit on D, cold harmonics)"
+00:01:01:01,61.029,185.001,MUS2 MUSIC,narration,"[MUSIC IN: air] setup + re-hook: airy, then the cold theme at 'Mountain of the Spirit'"
+00:03:05:05,185.151,212.740,MUS3 MUSIC,narration,the rope fixers: first statement of the warm human theme (solo cello)
+00:04:51:03,291.114,336.874,MUS4 MUSIC,narration,"base camp, looking up: tension builds, music STOPS in the BEAT 2, re-enters on 'And she goes back up', unresolved into mid-roll 1"
+00:05:47:03,347.115,422.170,MUS5 MUSIC,narration,"lens 1: lighter and curious (pizzicato, piano, vibraphone); turns dark on 'Now, back to Camp Three'"
+00:07:48:25,468.818,469.382,RS01 RADIO,picture,MOTIF (faint): squelch as the summit-day altimeter appears
+00:07:48:29,468.968,584.810,MUS6 MUSIC,narration,[MUSIC IN: pulse] summit morning: cold harmonics and a low drone over the heartbeat; low sub pad only from k13; CUT at the speck
+00:07:49:04,469.148,469.555,RS02 RADIO,picture,squelch tail of the altimeter cue
+00:07:49:08,469.268,584.810,PU01 SFX,narration,"a slow low pulse, heartbeat-like, building 50 -> 66 bpm and +3 dB through the summit morning into the fall; cut dead at the speck"
+00:08:37:24,517.815,518.715,FL14 FOLEY,narration,"'Or they can click into their skis right here, on the true summit.' a binding in the pause"
+00:09:38:04,578.145,579.073,FL16 FOLEY,narration,'…from climbing to skiing…' (Morrison) the binding locks in the pause after the line
+00:09:44:24,584.810,587.810,G02 GATE,picture,THE FALL: total silence from the speck's first frame through the HOLD (narration room bed cut as well); the loudest moment of the film
+00:09:47:24,587.810,640.905,RM01 AMBIENCE,narration,"after the silence: room tone only under Morrison's words, his search sentence (moved here, v5.4) and the HOLD 2 ([DROP MUSIC])"
+00:10:19:14,619.481,620.014,RF01 RADIO,picture,"v5.4 N2 'About fifteen minutes later, her expedition company gets the call.': one faint, distant squelch before the line (the radio motif as the call; nothing else in the fall)"
+00:10:40:08,640.275,646.275,ST02 STING,picture,"[STING] 2 of 2: the split-map build (two slab cracks, left then right, a thousand metres apart)"
+00:10:40:26,640.875,689.212,MUS7 MUSIC,narration,"[MUSIC IN: tension] the same hour: low tremolo strings, a heavy slow figure under 'weight'"
+00:10:51:06,651.204,665.204,SX01 SFX,picture,"picture: the cut to the real 26 Sep release (Mountaineer Sandip) after 'another slope breaks': a distant rumble, far below, no crack"
+00:11:28:27,688.912,730.225,MUS8 MUSIC,narration,"Anup Rai as he lived: the warm theme, piano and cello; out before the crackle"
+00:12:10:09,730.302,730.852,RC01 RADIO,narration,MOTIF: a hard crackle into 'Anup is unconscious.' (ends before the first word)
+00:12:10:26,730.852,732.454,RC02 RADIO,narration,"thin static under the words, then a dead stop into the [BEAT 2]"
+00:12:14:09,734.314,738.598,RC03 RADIO,narration,"'We are preparing to rescue…' the same message, fainter"
+00:12:22:19,742.649,781.738,MUS9 MUSIC,narration,after 'Anup Rai dies on the mountain': the warm theme in sorrow; a question chord into mid-roll 2
+00:13:02:19,782.638,840.890,MUS10 MUSIC,narration,"lens 2: light and curious, a different colour from lens 1 (harp, piano, clarinet)"
+00:14:00:06,840.190,844.102,RT01 RADIO,narration,"MOTIF: a distant transmission bed as the search begins (keyed static, unintelligible, far away)"
+00:14:03:03,843.102,861.037,RT02 RADIO,narration,"'Their Sherpa team radioed the news': the transmissions come a little closer, then stop on 'They found her.'"
+00:14:26:14,866.472,916.132,MUS11 MUSIC,narration,[MUSIC IN: sorrow] what changed: cello; the warm theme for Lalita Rai and Yukta Gurung; the cold theme for 2026
+00:16:17:09,977.312,1008.523,MUS12 MUSIC,narration,memorial: warm theme + the channel motif complete in D; gone before her last WEF line (no music under her voice)

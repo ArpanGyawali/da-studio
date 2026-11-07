@@ -8,43 +8,43 @@
  },
  "MUS10": {
   "file": "/data/gpfs/projects/punim0406/da_render/ep02_sound/score/MUS10_lens2.wav",
-  "slot_start_s": 774.858,
-  "seconds": 61.359,
-  "samples": 2945232,
+  "slot_start_s": 782.638,
+  "seconds": 58.252,
+  "samples": 2796096,
   "lufs_i": -24.5,
-  "true_peak_dbtp": -11.2,
-  "compressor_max_gr_db": -1.7,
+  "true_peak_dbtp": -11.6,
+  "compressor_max_gr_db": -1.8,
   "octave_band_energy_pct": {
    "31.5": 0.01,
-   "63": 11.57,
-   "125": 21.8,
-   "250": 39.32,
-   "500": 23.16,
-   "1000": 1.51,
-   "2000": 2.55,
-   "4000": 0.08,
+   "63": 13.12,
+   "125": 21.28,
+   "250": 41.14,
+   "500": 21.97,
+   "1000": 1.1,
+   "2000": 1.31,
+   "4000": 0.05,
    "8000": 0.0,
    "16000": 0.0
   },
   "parts": {
    "strings": {
     "notes": 2,
-    "raw_lufs": -42.3,
+    "raw_lufs": -44.3,
     "gain_db": -6
    },
    "bass": {
-    "notes": 18,
-    "raw_lufs": -53.9,
+    "notes": 17,
+    "raw_lufs": -54.3,
     "gain_db": -7
    },
    "harp": {
-    "notes": 144,
+    "notes": 136,
     "raw_lufs": -49.4,
     "gain_db": -2
    },
    "clar": {
     "notes": 11,
-    "raw_lufs": -45.7,
+    "raw_lufs": -45.1,
     "gain_db": -3
    }
   },
@@ -52,53 +52,53 @@
  },
  "MUS11": {
   "file": "/data/gpfs/projects/punim0406/da_render/ep02_sound/score/MUS11_sorrow.wav",
-  "slot_start_s": 884.574,
-  "seconds": 77.179,
-  "samples": 3704592,
+  "slot_start_s": 866.472,
+  "seconds": 49.66,
+  "samples": 2383680,
   "lufs_i": -23.5,
-  "true_peak_dbtp": -10.2,
-  "compressor_max_gr_db": -2.7,
+  "true_peak_dbtp": -11.21,
+  "compressor_max_gr_db": -2.5,
   "octave_band_energy_pct": {
-   "31.5": 20.23,
-   "63": 14.32,
-   "125": 18.93,
-   "250": 10.78,
-   "500": 22.3,
-   "1000": 9.65,
-   "2000": 3.3,
-   "4000": 0.46,
+   "31.5": 22.86,
+   "63": 16.52,
+   "125": 19.04,
+   "250": 10.96,
+   "500": 21.55,
+   "1000": 7.28,
+   "2000": 1.47,
+   "4000": 0.28,
    "8000": 0.02,
    "16000": 0.0
   },
   "parts": {
    "piano": {
-    "notes": 13,
-    "raw_lufs": -45.7,
+    "notes": 11,
+    "raw_lufs": -45.6,
     "gain_db": -2
    },
    "strings": {
-    "notes": 22,
-    "raw_lufs": -47.7,
+    "notes": 20,
+    "raw_lufs": -47.8,
     "gain_db": -4
    },
    "cello": {
     "notes": 3,
-    "raw_lufs": -39.4,
+    "raw_lufs": -38.8,
     "gain_db": -2
    },
    "bass": {
-    "notes": 11,
+    "notes": 10,
     "raw_lufs": -52.7,
     "gain_db": -7
    },
    "glass": {
     "notes": 0,
-    "raw_lufs": -22.4,
+    "raw_lufs": -22.3,
     "gain_db": -6
    },
    "sub": {
     "notes": 0,
-    "raw_lufs": -15.5,
+    "raw_lufs": -15.8,
     "gain_db": -8
    }
   },
@@ -108,80 +108,72 @@
     "chord Dm"
    ],
    [
-    9.68,
+    9.33,
     "chord Bbmaj7"
    ],
    [
-    16.33,
+    9.58,
     "chord F/A"
    ],
    [
-    25.14,
+    18.39,
     "chord Bbmaj7"
    ],
    [
-    25.16,
+    18.41,
     "warm theme (Lalita Rai, Yukta Gurung) phrase 1"
    ],
    [
-    26.24,
+    19.49,
     "chord F"
    ],
    [
-    38.52,
+    23.36,
     "warm theme (Lalita Rai, Yukta Gurung) phrase 2"
    ],
    [
-    38.76,
-    "chord C/E"
-   ],
-   [
-    45.92,
-    "warm theme (Lalita Rai, Yukta Gurung) phrase 3"
-   ],
-   [
-    46.15,
+    23.59,
     "chord Dm"
    ],
    [
-    53.1,
-    "warm theme (Lalita Rai, Yukta Gurung) phrase 4"
+    30.54,
+    "warm theme (Lalita Rai, Yukta Gurung) phrase 3"
    ],
    [
-    54.88,
+    32.31,
     "chord Bbmaj7"
    ],
    [
-    55.48,
+    32.91,
     "chord Dm9"
    ],
    [
-    66.86,
+    39.34,
     "chord Gm9"
    ],
    [
-    73.21,
+    45.69,
     "chord Dm"
    ]
   ]
  },
  "MUS12": {
   "file": "/data/gpfs/projects/punim0406/da_render/ep02_sound/score/MUS12_memorial.wav",
-  "slot_start_s": 1022.933,
+  "slot_start_s": 977.312,
   "seconds": 31.211,
   "samples": 1498128,
   "lufs_i": -23.0,
-  "true_peak_dbtp": -10.33,
-  "compressor_max_gr_db": -3.4,
+  "true_peak_dbtp": -10.26,
+  "compressor_max_gr_db": -3.3,
   "octave_band_energy_pct": {
    "31.5": 0.02,
-   "63": 8.38,
-   "125": 30.37,
-   "250": 26.75,
-   "500": 27.39,
-   "1000": 5.1,
-   "2000": 1.77,
-   "4000": 0.21,
+   "63": 8.86,
+   "125": 32.74,
+   "250": 27.54,
+   "500": 26.0,
+   "1000": 3.86,
+   "2000": 0.86,
+   "4000": 0.13,
    "8000": 0.0,
    "16000": 0.0
   },
@@ -260,21 +252,21 @@
  },
  "MUS4": {
   "file": "/data/gpfs/projects/punim0406/da_render/ep02_sound/score/MUS4_lookingup.wav",
-  "slot_start_s": 291.113,
+  "slot_start_s": 291.114,
   "seconds": 45.76,
   "samples": 2196480,
   "lufs_i": -24.0,
-  "true_peak_dbtp": -9.2,
+  "true_peak_dbtp": -10.12,
   "compressor_max_gr_db": -2.4,
   "octave_band_energy_pct": {
-   "31.5": 16.0,
-   "63": 17.0,
-   "125": 30.32,
-   "250": 18.73,
-   "500": 11.28,
-   "1000": 4.33,
-   "2000": 2.09,
-   "4000": 0.24,
+   "31.5": 16.67,
+   "63": 17.83,
+   "125": 31.25,
+   "250": 19.26,
+   "500": 10.62,
+   "1000": 3.24,
+   "2000": 0.99,
+   "4000": 0.15,
    "8000": 0.01,
    "16000": 0.0
   },
@@ -286,7 +278,7 @@
    },
    "cello": {
     "notes": 18,
-    "raw_lufs": -39.3,
+    "raw_lufs": -39.2,
     "gain_db": -3
    },
    "bass": {
@@ -364,28 +356,28 @@
  },
  "MUS9": {
   "file": "/data/gpfs/projects/punim0406/da_render/ep02_sound/score/MUS9_anup2.wav",
-  "slot_start_s": 731.192,
-  "seconds": 42.766,
-  "samples": 2052768,
+  "slot_start_s": 742.649,
+  "seconds": 39.089,
+  "samples": 1876272,
   "lufs_i": -24.0,
-  "true_peak_dbtp": -11.25,
-  "compressor_max_gr_db": -1.1,
+  "true_peak_dbtp": -11.81,
+  "compressor_max_gr_db": -1.0,
   "octave_band_energy_pct": {
    "31.5": 0.01,
-   "63": 9.47,
-   "125": 38.24,
-   "250": 22.84,
-   "500": 18.99,
-   "1000": 6.72,
-   "2000": 3.31,
-   "4000": 0.4,
+   "63": 9.77,
+   "125": 41.48,
+   "250": 24.78,
+   "500": 17.5,
+   "1000": 4.69,
+   "2000": 1.53,
+   "4000": 0.22,
    "8000": 0.01,
    "16000": 0.0
   },
   "parts": {
    "strings": {
     "notes": 14,
-    "raw_lufs": -47.3,
+    "raw_lufs": -47.5,
     "gain_db": -4
    },
    "cello": {
@@ -395,12 +387,12 @@
    },
    "bass": {
     "notes": 7,
-    "raw_lufs": -52.7,
+    "raw_lufs": -52.6,
     "gain_db": -7
    },
    "glass": {
     "notes": 0,
-    "raw_lufs": -23.1,
+    "raw_lufs": -23.0,
     "gain_db": -7
    }
   },
@@ -418,36 +410,693 @@
     "warm theme in sorrow (cello) phrase 1"
    ],
    [
-    16.82,
+    13.14,
     "chord Gm9"
    ],
    [
-    16.84,
+    13.16,
     "warm theme in sorrow (cello) phrase 2"
    ],
    [
-    23.5,
+    19.83,
     "chord Dm"
    ],
    [
-    23.52,
+    19.85,
     "warm theme in sorrow (cello) phrase 3"
    ],
    [
-    33.36,
+    29.69,
     "chord F/A"
    ],
    [
-    33.38,
+    29.71,
     "warm theme in sorrow (cello) phrase 4"
    ],
    [
-    33.96,
+    30.28,
     "chord Gm/D"
    ],
    [
-    37.74,
+    34.07,
     "chord Bb#11"
+   ]
+  ]
+ },
+ "MUS1": {
+  "file": "/data/gpfs/projects/punim0406/da_render/ep02_sound/score/MUS1_coldopen.wav",
+  "slot_start_s": 20.752,
+  "seconds": 40.997,
+  "samples": 1967856,
+  "lufs_i": -24.0,
+  "true_peak_dbtp": -11.13,
+  "compressor_max_gr_db": -0.8,
+  "octave_band_energy_pct": {
+   "31.5": 71.55,
+   "63": 12.13,
+   "125": 6.23,
+   "250": 3.67,
+   "500": 4.51,
+   "1000": 1.51,
+   "2000": 0.34,
+   "4000": 0.05,
+   "8000": 0.0,
+   "16000": 0.0
+  },
+  "parts": {
+   "strings": {
+    "notes": 8,
+    "raw_lufs": -45.0,
+    "gain_db": -3
+   },
+   "cello": {
+    "notes": 8,
+    "raw_lufs": -41.3,
+    "gain_db": -4
+   },
+   "bass": {
+    "notes": 1,
+    "raw_lufs": -51.9,
+    "gain_db": -6
+   },
+   "sub": {
+    "notes": 0,
+    "raw_lufs": -10.9,
+    "gain_db": -3
+   },
+   "glass": {
+    "notes": 0,
+    "raw_lufs": -20.0,
+    "gain_db": -6
+   }
+  },
+  "marks": [
+   [
+    14.15,
+    "cold theme note 74"
+   ],
+   [
+    14.9,
+    "cold theme note 79"
+   ],
+   [
+    15.65,
+    "cold theme note 81"
+   ],
+   [
+    17.63,
+    "cold theme note 79"
+   ],
+   [
+    18.28,
+    "chord Dm9"
+   ],
+   [
+    18.33,
+    "cold theme note 74"
+   ],
+   [
+    24.4,
+    "chord Bbmaj7"
+   ],
+   [
+    29.28,
+    "chord Gm9"
+   ],
+   [
+    32.35,
+    "chord Asus4"
+   ]
+  ]
+ },
+ "MUS2": {
+  "file": "/data/gpfs/projects/punim0406/da_render/ep02_sound/score/MUS2_setup.wav",
+  "slot_start_s": 61.029,
+  "seconds": 123.972,
+  "samples": 5950656,
+  "lufs_i": -24.0,
+  "true_peak_dbtp": -9.28,
+  "compressor_max_gr_db": -1.8,
+  "octave_band_energy_pct": {
+   "31.5": 22.19,
+   "63": 6.98,
+   "125": 27.81,
+   "250": 17.21,
+   "500": 19.54,
+   "1000": 4.35,
+   "2000": 1.62,
+   "4000": 0.29,
+   "8000": 0.01,
+   "16000": 0.0
+  },
+  "parts": {
+   "piano": {
+    "notes": 4,
+    "raw_lufs": -47.3,
+    "gain_db": -4
+   },
+   "strings": {
+    "notes": 22,
+    "raw_lufs": -45.9,
+    "gain_db": -2
+   },
+   "cello": {
+    "notes": 22,
+    "raw_lufs": -44.7,
+    "gain_db": -4
+   },
+   "bass": {
+    "notes": 5,
+    "raw_lufs": -50.9,
+    "gain_db": -7
+   },
+   "sub": {
+    "notes": 0,
+    "raw_lufs": -14.1,
+    "gain_db": -8
+   },
+   "glass": {
+    "notes": 0,
+    "raw_lufs": -20.3,
+    "gain_db": -6
+   }
+  },
+  "marks": [
+   [
+    0.0,
+    "chord Fmaj7"
+   ],
+   [
+    11.13,
+    "chord C/E"
+   ],
+   [
+    20.05,
+    "chord Dm9"
+   ],
+   [
+    40.42,
+    "chord Bbmaj7"
+   ],
+   [
+    54.28,
+    "chord F/A"
+   ],
+   [
+    61.8,
+    "chord Csus2"
+   ],
+   [
+    68.88,
+    "chord Dm9"
+   ],
+   [
+    68.88,
+    "chord Dm9"
+   ],
+   [
+    75.4,
+    "cold theme 74"
+   ],
+   [
+    75.78,
+    "cold theme 79"
+   ],
+   [
+    82.5,
+    "cold theme 81"
+   ],
+   [
+    89.36,
+    "cold theme 79"
+   ],
+   [
+    89.69,
+    "chord Bbmaj7"
+   ],
+   [
+    89.69,
+    "chord Bbmaj7"
+   ],
+   [
+    89.79,
+    "cold theme 74"
+   ],
+   [
+    102.86,
+    "chord Gm9"
+   ],
+   [
+    102.86,
+    "chord Gm9"
+   ],
+   [
+    115.8,
+    "chord Asus4"
+   ],
+   [
+    115.8,
+    "chord Asus4"
+   ],
+   [
+    116.04,
+    "chord Dm"
+   ],
+   [
+    116.04,
+    "chord Dm"
+   ]
+  ]
+ },
+ "MUS3": {
+  "file": "/data/gpfs/projects/punim0406/da_render/ep02_sound/score/MUS3_fixers.wav",
+  "slot_start_s": 185.151,
+  "seconds": 27.589,
+  "samples": 1324272,
+  "lufs_i": -23.0,
+  "true_peak_dbtp": -9.7,
+  "compressor_max_gr_db": -2.7,
+  "octave_band_energy_pct": {
+   "31.5": 0.02,
+   "63": 13.03,
+   "125": 32.57,
+   "250": 31.5,
+   "500": 18.14,
+   "1000": 3.59,
+   "2000": 1.03,
+   "4000": 0.12,
+   "8000": 0.01,
+   "16000": 0.0
+  },
+  "parts": {
+   "cello": {
+    "notes": 12,
+    "raw_lufs": -40.5,
+    "gain_db": -1
+   },
+   "bass": {
+    "notes": 5,
+    "raw_lufs": -56.2,
+    "gain_db": -8
+   },
+   "ensemble": {
+    "notes": 15,
+    "raw_lufs": -49.2,
+    "gain_db": -4
+   }
+  },
+  "marks": [
+   [
+    0.0,
+    "chord F"
+   ],
+   [
+    4.09,
+    "chord C/E"
+   ],
+   [
+    4.11,
+    "warm theme (cello) phrase 1"
+   ],
+   [
+    14.39,
+    "chord Dm"
+   ],
+   [
+    14.41,
+    "warm theme (cello) phrase 2"
+   ],
+   [
+    23.01,
+    "chord Bbmaj7"
+   ],
+   [
+    23.03,
+    "warm theme (cello) phrase 3"
+   ],
+   [
+    26.39,
+    "chord F"
+   ],
+   [
+    26.41,
+    "warm theme (cello) phrase 4"
+   ]
+  ]
+ },
+ "MUS5": {
+  "file": "/data/gpfs/projects/punim0406/da_render/ep02_sound/score/MUS5_lens1.wav",
+  "slot_start_s": 347.115,
+  "seconds": 75.055,
+  "samples": 3602640,
+  "lufs_i": -24.5,
+  "true_peak_dbtp": -8.15,
+  "compressor_max_gr_db": -2.9,
+  "octave_band_energy_pct": {
+   "31.5": 2.8,
+   "63": 7.39,
+   "125": 67.03,
+   "250": 12.99,
+   "500": 8.64,
+   "1000": 1.02,
+   "2000": 0.12,
+   "4000": 0.02,
+   "8000": 0.0,
+   "16000": 0.0
+  },
+  "parts": {
+   "piano": {
+    "notes": 6,
+    "raw_lufs": -43.4,
+    "gain_db": -3
+   },
+   "strings": {
+    "notes": 3,
+    "raw_lufs": -47.2,
+    "gain_db": -6
+   },
+   "pizz": {
+    "notes": 100,
+    "raw_lufs": -52.5,
+    "gain_db": -2
+   },
+   "vibes": {
+    "notes": 52,
+    "raw_lufs": -53.4,
+    "gain_db": -5
+   },
+   "sub": {
+    "notes": 0,
+    "raw_lufs": -16.9,
+    "gain_db": -8
+   },
+   "glass": {
+    "notes": 0,
+    "raw_lufs": -22.2,
+    "gain_db": -8
+   }
+  },
+  "marks": [
+   [
+    72.74,
+    "turn: pizz out, D sub + A glass ('Now, back to Camp Three')"
+   ]
+  ]
+ },
+ "MUS6": {
+  "file": "/data/gpfs/projects/punim0406/da_render/ep02_sound/score/MUS6_summit.wav",
+  "slot_start_s": 468.968,
+  "seconds": 115.842,
+  "samples": 5560416,
+  "lufs_i": -24.0,
+  "true_peak_dbtp": -10.25,
+  "compressor_max_gr_db": -2.2,
+  "octave_band_energy_pct": {
+   "31.5": 67.67,
+   "63": 15.26,
+   "125": 8.22,
+   "250": 5.09,
+   "500": 2.13,
+   "1000": 1.35,
+   "2000": 0.23,
+   "4000": 0.06,
+   "8000": 0.01,
+   "16000": 0.0
+  },
+  "parts": {
+   "strings": {
+    "notes": 12,
+    "raw_lufs": -46.8,
+    "gain_db": -7
+   },
+   "cello": {
+    "notes": 10,
+    "raw_lufs": -42.6,
+    "gain_db": -4
+   },
+   "bass": {
+    "notes": 5,
+    "raw_lufs": -48.8,
+    "gain_db": -6
+   },
+   "sub": {
+    "notes": 0,
+    "raw_lufs": -10.8,
+    "gain_db": -2
+   },
+   "glass": {
+    "notes": 0,
+    "raw_lufs": -21.5,
+    "gain_db": -6
+   }
+  },
+  "marks": [
+   [
+    10.29,
+    "glass 74"
+   ],
+   [
+    10.59,
+    "glass 79"
+   ],
+   [
+    13.48,
+    "glass 81"
+   ],
+   [
+    18.32,
+    "glass 79"
+   ],
+   [
+    18.72,
+    "glass 74"
+   ],
+   [
+    24.96,
+    "glass 74"
+   ],
+   [
+    25.26,
+    "glass 79"
+   ],
+   [
+    25.61,
+    "glass 81"
+   ],
+   [
+    33.27,
+    "chord Dm(no3)"
+   ],
+   [
+    36.1,
+    "glass 81"
+   ],
+   [
+    53.48,
+    "chord Bbmaj7"
+   ],
+   [
+    63.9,
+    "chord Gm/D"
+   ],
+   [
+    70.63,
+    "glass 86"
+   ],
+   [
+    77.95,
+    "chord Gm9"
+   ],
+   [
+    85.49,
+    "chord Ebmaj7"
+   ],
+   [
+    97.98,
+    "low sub pad only from here"
+   ]
+  ]
+ },
+ "MUS7": {
+  "file": "/data/gpfs/projects/punim0406/da_render/ep02_sound/score/MUS7_tension.wav",
+  "slot_start_s": 640.875,
+  "seconds": 48.337,
+  "samples": 2320176,
+  "lufs_i": -24.0,
+  "true_peak_dbtp": -11.18,
+  "compressor_max_gr_db": -1.4,
+  "octave_band_energy_pct": {
+   "31.5": 40.46,
+   "63": 14.16,
+   "125": 27.67,
+   "250": 12.91,
+   "500": 4.0,
+   "1000": 0.74,
+   "2000": 0.06,
+   "4000": 0.0,
+   "8000": 0.0,
+   "16000": 0.0
+  },
+  "parts": {
+   "piano": {
+    "notes": 10,
+    "raw_lufs": -45.9,
+    "gain_db": -5
+   },
+   "cello": {
+    "notes": 18,
+    "raw_lufs": -43.3,
+    "gain_db": -3
+   },
+   "bass": {
+    "notes": 5,
+    "raw_lufs": -50.1,
+    "gain_db": -5
+   },
+   "trem": {
+    "notes": 10,
+    "raw_lufs": -53.8,
+    "gain_db": -2
+   },
+   "sub": {
+    "notes": 0,
+    "raw_lufs": -15.3,
+    "gain_db": -6
+   }
+  },
+  "marks": [
+   [
+    0.0,
+    "chord Dm(no3)"
+   ],
+   [
+    10.62,
+    "chord Eb/D"
+   ],
+   [
+    16.33,
+    "chord Dm(no3)"
+   ],
+   [
+    26.22,
+    "chord Gm/D"
+   ],
+   [
+    37.02,
+    "chord Dm(no3)"
+   ]
+  ]
+ },
+ "MUS8": {
+  "file": "/data/gpfs/projects/punim0406/da_render/ep02_sound/score/MUS8_anup.wav",
+  "slot_start_s": 688.912,
+  "seconds": 41.313,
+  "samples": 1983024,
+  "lufs_i": -23.5,
+  "true_peak_dbtp": -9.21,
+  "compressor_max_gr_db": -3.7,
+  "octave_band_energy_pct": {
+   "31.5": 0.02,
+   "63": 11.09,
+   "125": 31.72,
+   "250": 26.44,
+   "500": 26.5,
+   "1000": 3.33,
+   "2000": 0.79,
+   "4000": 0.11,
+   "8000": 0.0,
+   "16000": 0.0
+  },
+  "parts": {
+   "piano": {
+    "notes": 12,
+    "raw_lufs": -44.2,
+    "gain_db": -1
+   },
+   "cello": {
+    "notes": 10,
+    "raw_lufs": -43.6,
+    "gain_db": -4
+   },
+   "bass": {
+    "notes": 8,
+    "raw_lufs": -54.6,
+    "gain_db": -8
+   },
+   "ensemble": {
+    "notes": 24,
+    "raw_lufs": -47.5,
+    "gain_db": -4
+   }
+  },
+  "marks": [
+   [
+    0.0,
+    "chord F"
+   ],
+   [
+    0.0,
+    "chord F"
+   ],
+   [
+    3.83,
+    "chord C/E"
+   ],
+   [
+    3.83,
+    "chord C/E"
+   ],
+   [
+    3.85,
+    "warm theme (piano) phrase 1"
+   ],
+   [
+    8.2,
+    "chord Dm"
+   ],
+   [
+    8.2,
+    "chord Dm"
+   ],
+   [
+    8.22,
+    "warm theme (piano) phrase 2"
+   ],
+   [
+    13.06,
+    "chord Bbmaj7"
+   ],
+   [
+    13.06,
+    "chord Bbmaj7"
+   ],
+   [
+    13.08,
+    "warm theme (piano) phrase 3"
+   ],
+   [
+    20.69,
+    "chord F/A"
+   ],
+   [
+    20.69,
+    "chord F/A"
+   ],
+   [
+    20.71,
+    "warm theme (piano) phrase 4"
+   ],
+   [
+    26.05,
+    "chord Dm"
+   ],
+   [
+    32.29,
+    "chord Bbmaj7"
+   ],
+   [
+    34.06,
+    "chord Gm9"
    ]
   ]
  }

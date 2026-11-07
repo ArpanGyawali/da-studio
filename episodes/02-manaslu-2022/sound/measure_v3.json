@@ -1,0 +1,583 @@
+{
+ "tag": "v3",
+ "narration": "/data/gpfs/projects/punim0406/da_render/ep02_voice/full/ep02_narration_master_fx.wav",
+ "timeline": "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/02-manaslu-2022/voice/full/timeline_AP.csv",
+ "mix_seconds": 1040.006,
+ "mix": {
+  "lufs_i": -14.01,
+  "true_peak_dbtp": -1.44,
+  "limiter_ceiling_dbfs": -1.5,
+  "limiter_max_gr_db": -3.52,
+  "master_gain_db": 2.31,
+  "clipped_samples": 0
+ },
+ "dialog": {
+  "dialog_chain": {
+   "speech_ref_dbfs": -27.8,
+   "leveller_max_gr_db": -4.9,
+   "compressor_max_gr_db": -7.0,
+   "limiter_max_gr_db": -4.3
+  },
+  "wef_archive": {
+   "band": "170 Hz - 6 kHz (24 dB/oct)",
+   "presence": "+2 dB at 1.6 kHz",
+   "saturation": "tanh drive 1.6",
+   "room": "RT60 0.5 s, 32 % wet",
+   "hiss": "-60 dBFS RMS inside the clips",
+   "level_vs_narration_db": -1.5
+  }
+ },
+ "guards": {
+  "foley_voice_guard_max_cut_db": -13.6,
+  "foley_bus_limiter_gr_db": -3.5,
+  "music_voice_guard_max_cut_db": -8.3,
+  "music_duck_db": -10.0,
+  "music_guard_db": 20.0
+ },
+ "stems": {
+  "narration": {
+   "lufs_i": -13.83,
+   "true_peak_dbtp": -1.14,
+   "max_short_term": -11.79
+  },
+  "wef": {
+   "lufs_i": -15.44,
+   "true_peak_dbtp": -1.67,
+   "max_short_term": -13.39
+  },
+  "music": {
+   "lufs_i": -36.39,
+   "true_peak_dbtp": -16.71,
+   "max_short_term": -31.47
+  },
+  "sfx": {
+   "lufs_i": -31.48,
+   "true_peak_dbtp": -2.57,
+   "max_short_term": -20.25
+  },
+  "ambience": {
+   "lufs_i": -34.47,
+   "true_peak_dbtp": -9.75,
+   "max_short_term": -22.34
+  },
+  "ME": {
+   "lufs_i": -32.06,
+   "true_peak_dbtp": -2.59,
+   "max_short_term": -20.19
+  }
+ },
+ "sections": {
+  "Cold open (Option A)": {
+   "span_s": [
+    0.6,
+    38.2
+   ],
+   "music_present_pct": 45,
+   "speech_to_music_db": {
+    "median": 24.4,
+    "p10_closest": 20.5,
+    "min": 17.6
+   },
+   "speech_to_all_other_db": {
+    "median": 17.3,
+    "p10_closest": 13.0,
+    "min": 3.9
+   },
+   "speech_to_music_1_4kHz_db": {
+    "median": 35.5,
+    "p10_closest": 25.5,
+    "min": 15.2
+   },
+   "speech_to_all_other_1_4kHz_db": {
+    "median": 12.4,
+    "p10_closest": 5.7
+   },
+   "windows": 230
+  },
+  "Promise line": {
+   "span_s": [
+    39.3,
+    60.3
+   ],
+   "music_present_pct": 100,
+   "speech_to_music_db": {
+    "median": 20.8,
+    "p10_closest": 17.5,
+    "min": 13.7
+   },
+   "speech_to_all_other_db": {
+    "median": 18.2,
+    "p10_closest": 14.6,
+    "min": 4.4
+   },
+   "speech_to_music_1_4kHz_db": {
+    "median": 21.9,
+    "p10_closest": 17.6,
+    "min": 9.7
+   },
+   "speech_to_all_other_1_4kHz_db": {
+    "median": 16.4,
+    "p10_closest": 7.5
+   },
+   "windows": 156
+  },
+  "Setup": {
+   "span_s": [
+    61.8,
+    129.2
+   ],
+   "music_present_pct": 99,
+   "speech_to_music_db": {
+    "median": 22.5,
+    "p10_closest": 19.0,
+    "min": 14.5
+   },
+   "speech_to_all_other_db": {
+    "median": 19.7,
+    "p10_closest": 14.2,
+    "min": 4.8
+   },
+   "speech_to_music_1_4kHz_db": {
+    "median": 21.8,
+    "p10_closest": 15.7,
+    "min": 9.7
+   },
+   "speech_to_all_other_1_4kHz_db": {
+    "median": 19.0,
+    "p10_closest": 9.5
+   },
+   "windows": 457
+  },
+  "Re-hook and the true summit": {
+   "span_s": [
+    130.3,
+    215.3
+   ],
+   "music_present_pct": 94,
+   "speech_to_music_db": {
+    "median": 21.0,
+    "p10_closest": 16.7,
+    "min": 11.3
+   },
+   "speech_to_all_other_db": {
+    "median": 19.3,
+    "p10_closest": 15.0,
+    "min": 9.7
+   },
+   "speech_to_music_1_4kHz_db": {
+    "median": 22.4,
+    "p10_closest": 14.3,
+    "min": 6.2
+   },
+   "speech_to_all_other_1_4kHz_db": {
+    "median": 18.6,
+    "p10_closest": 11.6
+   },
+   "windows": 629
+  },
+  "Decision point 1": {
+   "span_s": [
+    216.8,
+    346.5
+   ],
+   "music_present_pct": 33,
+   "speech_to_music_db": {
+    "median": 22.1,
+    "p10_closest": 18.5,
+    "min": 15.0
+   },
+   "speech_to_all_other_db": {
+    "median": 23.1,
+    "p10_closest": 16.1,
+    "min": 6.7
+   },
+   "speech_to_music_1_4kHz_db": {
+    "median": 25.1,
+    "p10_closest": 18.0,
+    "min": 3.7
+   },
+   "speech_to_all_other_1_4kHz_db": {
+    "median": 23.1,
+    "p10_closest": 12.2
+   },
+   "windows": 905
+  },
+  "Lens break 1": {
+   "span_s": [
+    347.6,
+    421.8
+   ],
+   "music_present_pct": 100,
+   "speech_to_music_db": {
+    "median": 22.8,
+    "p10_closest": 18.1,
+    "min": 12.6
+   },
+   "speech_to_all_other_db": {
+    "median": 20.9,
+    "p10_closest": 16.6,
+    "min": 12.1
+   },
+   "speech_to_music_1_4kHz_db": {
+    "median": 37.3,
+    "p10_closest": 25.5,
+    "min": 15.9
+   },
+   "speech_to_all_other_1_4kHz_db": {
+    "median": 26.9,
+    "p10_closest": 17.3
+   },
+   "windows": 528
+  },
+  "The turn: the morning of the 26th": {
+   "span_s": [
+    423.3,
+    501.5
+   ],
+   "music_present_pct": 41,
+   "speech_to_music_db": {
+    "median": 23.9,
+    "p10_closest": 19.6,
+    "min": 17.0
+   },
+   "speech_to_all_other_db": {
+    "median": 18.3,
+    "p10_closest": 13.9,
+    "min": 9.6
+   },
+   "speech_to_music_1_4kHz_db": {
+    "median": 29.3,
+    "p10_closest": 21.5,
+    "min": 10.3
+   },
+   "speech_to_all_other_1_4kHz_db": {
+    "median": 12.8,
+    "p10_closest": 5.3
+   },
+   "windows": 515
+  },
+  "Decision point 2": {
+   "span_s": [
+    502.6,
+    584.3
+   ],
+   "music_present_pct": 100,
+   "speech_to_music_db": {
+    "median": 21.5,
+    "p10_closest": 17.4,
+    "min": 12.9
+   },
+   "speech_to_all_other_db": {
+    "median": 15.3,
+    "p10_closest": 11.2,
+    "min": 5.7
+   },
+   "speech_to_music_1_4kHz_db": {
+    "median": 24.4,
+    "p10_closest": 18.8,
+    "min": 7.0
+   },
+   "speech_to_all_other_1_4kHz_db": {
+    "median": 13.6,
+    "p10_closest": 6.6
+   },
+   "windows": 580
+  },
+  "The fall": {
+   "span_s": [
+    588.3,
+    640.6
+   ],
+   "music_present_pct": 0,
+   "speech_to_music_db": "no music under words",
+   "speech_to_all_other_db": {
+    "median": 17.4,
+    "p10_closest": 14.1,
+    "min": 10.5
+   },
+   "speech_to_music_1_4kHz_db": "no music under words",
+   "speech_to_all_other_1_4kHz_db": {
+    "median": 16.0,
+    "p10_closest": 8.6
+   },
+   "windows": 353
+  },
+  "Aftermath: the same hour": {
+   "span_s": [
+    642.1,
+    688.4
+   ],
+   "music_present_pct": 100,
+   "speech_to_music_db": {
+    "median": 21.7,
+    "p10_closest": 18.5,
+    "min": 14.6
+   },
+   "speech_to_all_other_db": {
+    "median": 18.5,
+    "p10_closest": 13.5,
+    "min": 8.9
+   },
+   "speech_to_music_1_4kHz_db": {
+    "median": 33.9,
+    "p10_closest": 26.2,
+    "min": 17.3
+   },
+   "speech_to_all_other_1_4kHz_db": {
+    "median": 24.6,
+    "p10_closest": 14.8
+   },
+   "windows": 349
+  },
+  "Anup Rai": {
+   "span_s": [
+    689.5,
+    781.1
+   ],
+   "music_present_pct": 84,
+   "speech_to_music_db": {
+    "median": 21.9,
+    "p10_closest": 18.4,
+    "min": 13.5
+   },
+   "speech_to_all_other_db": {
+    "median": 20.5,
+    "p10_closest": 16.0,
+    "min": 9.6
+   },
+   "speech_to_music_1_4kHz_db": {
+    "median": 24.0,
+    "p10_closest": 16.5,
+    "min": 4.2
+   },
+   "speech_to_all_other_1_4kHz_db": {
+    "median": 20.5,
+    "p10_closest": 12.4
+   },
+   "windows": 619
+  },
+  "Lens break 2": {
+   "span_s": [
+    783.1,
+    839.7
+   ],
+   "music_present_pct": 100,
+   "speech_to_music_db": {
+    "median": 22.3,
+    "p10_closest": 18.4,
+    "min": 12.4
+   },
+   "speech_to_all_other_db": {
+    "median": 21.2,
+    "p10_closest": 17.4,
+    "min": 12.1
+   },
+   "speech_to_music_1_4kHz_db": {
+    "median": 31.8,
+    "p10_closest": 18.3,
+    "min": 8.6
+   },
+   "speech_to_all_other_1_4kHz_db": {
+    "median": 27.2,
+    "p10_closest": 16.7
+   },
+   "windows": 428
+  },
+  "The search": {
+   "span_s": [
+    841.2,
+    865.7
+   ],
+   "music_present_pct": 0,
+   "speech_to_music_db": "no music under words",
+   "speech_to_all_other_db": {
+    "median": 24.4,
+    "p10_closest": 17.7,
+    "min": 13.5
+   },
+   "speech_to_music_1_4kHz_db": "no music under words",
+   "speech_to_all_other_1_4kHz_db": {
+    "median": 24.4,
+    "p10_closest": 13.3
+   },
+   "windows": 162
+  },
+  "What changed, and what didn't": {
+   "span_s": [
+    867.2,
+    915.1
+   ],
+   "music_present_pct": 99,
+   "speech_to_music_db": {
+    "median": 21.7,
+    "p10_closest": 17.8,
+    "min": 13.8
+   },
+   "speech_to_all_other_db": {
+    "median": 21.1,
+    "p10_closest": 17.4,
+    "min": 13.7
+   },
+   "speech_to_music_1_4kHz_db": {
+    "median": 21.7,
+    "p10_closest": 14.7,
+    "min": 4.7
+   },
+   "speech_to_all_other_1_4kHz_db": {
+    "median": 21.0,
+    "p10_closest": 14.5
+   },
+   "windows": 340
+  },
+  "Close: what would you have done?": {
+   "span_s": [
+    916.6,
+    976.7
+   ],
+   "music_present_pct": 0,
+   "speech_to_music_db": "no music under words",
+   "speech_to_all_other_db": {
+    "median": 22.2,
+    "p10_closest": 12.3,
+    "min": 5.8
+   },
+   "speech_to_music_1_4kHz_db": "no music under words",
+   "speech_to_all_other_1_4kHz_db": {
+    "median": 20.4,
+    "p10_closest": 10.9
+   },
+   "windows": 370
+  },
+  "Memorial": {
+   "span_s": [
+    977.8,
+    1015.5
+   ],
+   "music_present_pct": 80,
+   "speech_to_music_db": {
+    "median": 20.9,
+    "p10_closest": 17.4,
+    "min": 12.5
+   },
+   "speech_to_all_other_db": {
+    "median": 18.0,
+    "p10_closest": 14.5,
+    "min": 8.5
+   },
+   "speech_to_music_1_4kHz_db": {
+    "median": 24.6,
+    "p10_closest": 16.5,
+    "min": 10.9
+   },
+   "speech_to_all_other_1_4kHz_db": {
+    "median": 22.2,
+    "p10_closest": 11.0
+   },
+   "windows": 236
+  }
+ },
+ "windows": {
+  "THE FALL: speck -> end of HOLD (G02)": {
+   "start_s": 584.814,
+   "end_s": 587.806,
+   "mix_peak": "digital silence",
+   "mix_momentary_max_lufs": -200.7
+  },
+  "signal-drop dropout (G01)": {
+   "start_s": 5.044,
+   "end_s": 5.566,
+   "mix_peak": "digital silence",
+   "mix_momentary_max_lufs": -200.7
+  },
+  "room tone under Morrison's words (f01-f06)": {
+   "start_s": 588.31,
+   "end_s": 640.555,
+   "mix_peak": -1.5,
+   "mix_momentary_max_lufs": -9.6,
+   "music_stem_peak": "digital silence"
+  },
+  "BEAT after 'Anup is unconscious.'": {
+   "start_s": 732.544,
+   "end_s": 734.294,
+   "mix_peak": -31.7,
+   "mix_momentary_max_lufs": -43.3
+  },
+  "her last WEF line (no music)": {
+   "start_s": 1008.673,
+   "end_s": 1015.506,
+   "mix_peak": -1.7,
+   "mix_momentary_max_lufs": -10.1,
+   "music_stem_peak": "digital silence"
+  }
+ },
+ "speech_to_music_1_4kHz_while_a_word_sounds_db": {
+  "median": 25.5,
+  "p5": 15.0,
+  "min": 3.7,
+  "windows": 4613
+ },
+ "speech_to_music_while_a_word_sounds_db": {
+  "median": 21.9,
+  "p5": 16.8,
+  "min": 11.3,
+  "windows": 4854,
+  "definition": "400 ms windows fully inside speech with the voice within 6 dB of its median (-16.2 LUFS-M)"
+ },
+ "beds_under_speech_max_short_term_lufs": {
+  "max": -21.61,
+  "window_s": [
+   58.2,
+   61.2
+  ],
+  "p95": -30.2,
+  "rule": "<= -20 LUFS-S (episode 01)"
+ },
+ "previews": {
+  "1_cold_open_signal_drop": {
+   "seconds": 65.3,
+   "source_spans": [
+    [
+     0.0,
+     65.33
+    ]
+   ]
+  },
+  "2_summit_morning_to_silence": {
+   "seconds": 114.9,
+   "source_spans": [
+    [
+     461.27,
+     498.56
+    ],
+    [
+     554.06,
+     632.42
+    ]
+   ]
+  },
+  "3_anup_rai": {
+   "seconds": 57.3,
+   "source_spans": [
+    [
+     687.91,
+     745.25
+    ]
+   ]
+  }
+ },
+ "outputs": [
+  "/data/gpfs/projects/punim0406/da_render/ep02_sound/mix/ep02_mix_v3.wav",
+  "/data/gpfs/projects/punim0406/da_render/ep02_sound/mix/ep02_mix_v3.mp3",
+  "/data/gpfs/projects/punim0406/da_render/ep02_sound/stems/ep02_narration_v3.flac",
+  "/data/gpfs/projects/punim0406/da_render/ep02_sound/stems/ep02_wef_v3.flac",
+  "/data/gpfs/projects/punim0406/da_render/ep02_sound/stems/ep02_music_v3.flac",
+  "/data/gpfs/projects/punim0406/da_render/ep02_sound/stems/ep02_sfx_v3.flac",
+  "/data/gpfs/projects/punim0406/da_render/ep02_sound/stems/ep02_ambience_v3.flac",
+  "/data/gpfs/projects/punim0406/da_render/ep02_sound/stems/ep02_ME_v3.flac",
+  "/data/gpfs/projects/punim0406/da_render/ep02_sound/stems/ep02_ME_wef_v3.flac",
+  "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/02-manaslu-2022/sound/preview/ep02_preview_v3.mp3",
+  "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/02-manaslu-2022/sound/preview/ep02_preview_v3_1_cold_open_signal_drop.mp3",
+  "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/02-manaslu-2022/sound/preview/ep02_preview_v3_2_summit_morning_to_silence.mp3",
+  "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/02-manaslu-2022/sound/preview/ep02_preview_v3_3_anup_rai.mp3"
+ ]
+}

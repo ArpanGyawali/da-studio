@@ -1008,8 +1008,13 @@ RV = {
     "RV_WSHERPAS": ("NEW (not in kit) · Ask: World Sherpas / Furtemba Sherpa", "Climbers on the fixed ropes, Manaslu, Sept 2022", "ice", False),
     "RV_AAI_PUJA": ("NEW (not in kit) · Ask: Alpine Ascents", "Jim Morrison and Hilaree Nelson at the base camp puja, Sept 2022", "bw", False),
     # On the kit's "Do not request" list; PRIVATE review cut only, at the creator's request (7 Nov), clean seconds only.
-    "RV_YLU_SLOPE": ("Ask: Mount Everest 8848.86M (filmer unconfirmed)", "Manaslu, 26 September 2022", "ice", True),
-    "RV_YLU_CLIMBERS": ("Ask: Mount Everest 8848.86M (filmer unconfirmed)", "Manaslu, 26 September 2022", "ice", True),
+    "RV_YLU_SLOPE": ("Permission: Mount Everest 8848.86M (creator, 7 Nov) · screenshot pending", "Manaslu, 26 September 2022", "ice", True),
+    "RV_YLU_CYL": ("Permission: Mount Everest 8848.86M (creator, 7 Nov) · screenshot pending", "Manaslu, 26 September 2022", "ice", True),
+    # Creator allowance (7 Nov): distant, unidentifiable rescue in progress; no injury, body or victim discernible.
+    "RV_TARSO": ("T1-3 · Ask: Gabriel Tarso", "Climbers start digging after the avalanche, Manaslu, 26 Sep 2022", "ice", False),
+    "RV_TARSO_POV": ("T1-3 · Ask: Gabriel Tarso · POV, filmer survived", "Gabriel Tarso's own camera, the avalanche, Manaslu, 26 Sep 2022", "ice", False),
+    "RV_JULIAN": ("T3-17 · Ask: juliantothewild (date [VERIFY])", "A helicopter lands at Camp 3, Manaslu, 2022 · YouTube frame", "dusk", False),
+    "RV_GELBU": ("T2-12 · Ask: Gelbu P Sherpa", "A rescue helicopter at Camp 3 (6,888 m), Manaslu, Sept 2022 · YouTube frame", "ice", True),
     "RV_V20": ("CC BY · OK (WEF)", "Hilaree Nelson (then O'Neill), World Economic Forum, 2018", "bw", False),
     "RV_X08": ("Pexels · OK", "Swayambhunath, Kathmandu", "dusk", False),
 }
@@ -1035,6 +1040,12 @@ def lic_tag(src_id: str | None) -> str | None:
     return t if t.startswith("T") else f"{t} · OK"
 
 
+# Seconds of each review clip (review_prep.py: YouTube sections, V20, X08).
+RV_SECS = {"RV_SANDIP": 13.0, "RV_ZGKON": 12.0, "RV_MYS": 10.0, "RV_V37": 12.0, "RV_FAKAG": 4.5, "RV_MAARTEN": 10.5,
+           "RV_ZDDOW": 8.0, "RV_PUJA": 11.0, "RV_SERRAZ": 20.0, "RV_NGIMA": 7.0, "RV_GELBU": 6.0, "RV_YLU_SLOPE": 3.3,
+           "RV_YLU_CYL": 3.3, "RV_V20": 6.0, "RV_X08": 6.0, "RV_TARSO": 2.0, "RV_TARSO_POV": 2.85}
+
+
 def rv_shot(start, key, row, note, kb=None, xfade=None):
     tag, cap, grade, contained = RV[key]
     ext = "mp4" if (REVIEW_DIR / f"{key}.mp4").exists() else "jpg"
@@ -1043,7 +1054,7 @@ def rv_shot(start, key, row, note, kb=None, xfade=None):
     s = media(start, "real", key, row, note, cap, label=cap or None, xfade=xfade)
     s.update(file=f"episodes/02/review/{key}.{ext}", isVideo=ext == "mp4", realId=key, trim=0.0, reviewTag=tag, grade=grade)
     if ext == "mp4":
-        s["_srcSecs"] = {"RV_SANDIP": 7.2, "RV_SERRAZ": 7.2, "RV_YLU_SLOPE": 3.3, "RV_YLU_CLIMBERS": 3.3}.get(key, 6.0)
+        s["_srcSecs"] = RV_SECS.get(key, 6.0)
     else:
         k = kb or (((1.0, 0, 0), (1.03, 0, 0)) if contained else ((1.03, 0, 1), (1.09, 0, -1)))
         s["kb"] = {"from": list(k[0]), "to": list(k[1])}
@@ -1116,16 +1127,29 @@ if REVIEW:
     by_row("71")["nohold"] = True
     rv_shot(W("h02", "another slope breaks|another slope", off=-0.2), "RV_YLU_SLOPE", "71y",
             "REVIEW (creator request): 'another slope breaks': ylu2MmB7BWc 0:37-0:39, slope and cloud, no people (storyboard frames)")
-    by_row("72")["start"] = round(W("h02", "another slope breaks|another slope", off=-0.2) + 3.0, 3)
-    rv_shot(T("h06", "s", -0.8), "RV_YLU_CLIMBERS", "74y",
-            "REVIEW (creator request): 'The climbers nearby start digging': ylu2MmB7BWc 0:46-0:48, climbers from behind, alive (storyboard frames)")
+    POV0 = round(W("h02", "another slope breaks|another slope", off=-0.2) + 3.0, 3)
+    rv_shot(POV0, "RV_TARSO_POV", "71t", "REVIEW (creator request): just after 'another slope breaks': Tarso's own POV in the slide, UOL 0:09.0-0:11.85, only him in frame")
+    by_row("72")["start"] = round(POV0 + 2.85, 3)
+    rv_shot(T("h06", "s", -0.8), "RV_YLU_CYL", "74y",
+            "REVIEW (creator request): '...swept away. The climbers nearby start digging': ylu2MmB7BWc 0:49-0:51, an oxygen cylinder slides down the slope, no people (storyboard frames)")
+    # Tarso (creator re-check 7 Nov): UOL re-edit 0:19.0-0:21.0 only, right after "start digging"; the names line
+    # moves after it, onto the people-free underlay (never over unidentified people).
+    dg = by_row("74b")
+    TN = round(dg["start"] + 2.0, 3)
+    rv_shot(dg["start"], "RV_TARSO", "74t", "REVIEW: '...start digging. One of them digs out...': UOL re-edit 0:19-0:21, the dig begins, seen wide")
+    dg["start"] = TN
+    for o in OVERLAYS:
+        if o["composition"] == "Ep02-LowerThird-Tarso":
+            o["start"] = round(TN + 0.1, 3)
     swap("73", "RV_SANDIP", "'More than thirteen people are swept away': the 26 Sep release from far off, no people (3 frames of the 16 s clip)")
     swap("74c", "RV_ALT7", "'At base camp, the Kathmandu Post finds...': base camp in cloud, morning of 26 Sep 2022")
-    swap("74d", "RV_7YJ", "'He talks about weight.': climbers crossing broken snow, 2022 (date/place [VERIFY] with the filmer)")
+    # (RV_7YJ dropped: age-restricted on YouTube, not downloadable; the RM_DEEP_SNOW placeholder stays.)
     under_card("76", "RV_ABIRAL")
     swap("77", "RV_ALT2", "'the smiling Buddha': Daniel Hug's portrait, captioned Anup Rai by ExplorersWeb ([VERIFY])")
-    swap("78", "RV_FAKAG", "'Helicopters are close': Camp 3 tents, a helicopter in the distance, 2022")
-    rv_shot(T("a06", "s", -0.1), "RV_ALT6", "78h", "REVIEW: 'Three of them, around base camp': a Heli Everest helicopter on Manaslu, Sept 2022")
+    # (RV_JULIAN dropped: in the moving clip the helicopter shot cuts to a person lying in a bag.)
+    swap("78", "RV_FAKAG", "'Helicopters are close... Three of them': Camp 3 tents, a helicopter in the distance, 2022")
+    rv_shot(T("a07", "s", -0.1), "RV_GELBU", "78g", "REVIEW (allowance 7 Nov): 'But the weather will not clear': a rescue helicopter at Camp 3 in cloud, seen far off")
+    swap("78b", "RV_ALT6", "'One helicopter tries to land at base camp. It cannot.': a Heli Everest helicopter in cloud on Manaslu, Sept 2022")
     swap("86", "RV_PUJA", "'it left out the hired high-altitude workers, many of them Sherpas': the Imagine Nepal team, 2022")
     # The search
     swap("87b", "RV_J3", "'He wrote: I did everything I could...': the two of them on Manaslu the week before, over his words")

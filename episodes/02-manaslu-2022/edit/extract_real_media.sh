@@ -82,3 +82,7 @@ vid BG_V01_SIL     $V01 132.0 5.0 "$Z"
 vid BG_V01_SERAC3  $V01 340.0 5.0 "$Z"
 vid BG_V01_FLAGS2  $V01 151.0 5.0 "$Z"
 vid BG_X04_PEAK    "$V/pexels/pexels_29633317.mp4" 4.5 3.5
+# ---- 7 Nov 2026, edit v3 (narration v5.4 re-time, faster setup/aftermath) -------------------
+WEFP="$V/yt_k-6f0vhrSDU_WEF_Climate_Two_Degrees_section_34m50-50m30.mkv"
+vid RM_V20         "$WEFP" 638.5 7.0                 # V20: her alone on the Davos panel, silent (B&W in the edit)
+vid RM_V01_BCCLOUD $V01 287.0 4.2 "$Z"               # V01: Manaslu base camp under a clouded glacier, no people

@@ -77,6 +77,11 @@ export type FlowShot = ShotBase & {
   // Until the clip exists: a real image under a small "AI clip to come" tag (bgTag false: no tag).
   bg?: Underlay;
   bgTag?: boolean;
+  // v4: zoom past a baked-in border (1.1 = 10 %); a still grade on the clip (the speck plate, the empty face).
+  zoom?: number;
+  grade?: PhotoShot["grade"];
+  take?: string;
+  hits?: { name: string; clip: number; t: number }[];
 };
 
 export type WefShot = ShotBase & {
@@ -120,6 +125,8 @@ export type EndScreenShot = ShotBase & {
   teaserFrom: number;
   teaserSeconds: number;
   teaserBg?: string;
+  // v4: the teaser background is a stand-in shown without the "to come" tag.
+  teaserStandin?: boolean;
 };
 
 export type Shot = CompShot | PhotoShot | FlowShot | WefShot | MediaShot | BlackShot | EndScreenShot;

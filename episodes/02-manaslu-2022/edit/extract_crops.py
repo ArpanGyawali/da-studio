@@ -40,6 +40,9 @@ CROPS = {
     "PP_B03": ("../people/B03_anup_rai_with_montanari_lanfri_spring2022.jpg", None),
     "PP_B04": ("../people/B04_dawa_chhiring_sherpa_own_photo_via_explorersweb.jpg", (0.0, 0.0, 1.0, 0.78)),
     "PP_B05": ("../people/B05_yukta_gurung_summit_elite_exped_via_ekantipur.jpg", (0.5, 0.0, 0.98, 0.285)),
+    # edit v3 (7 Nov): Manaslu at last light from Timang (Gregw66, CC BY-SA 2.0; derivative crop without people)
+    "RM_P12": ("Samagaun_Village_Manaslu_Circuit_04.jpg", (0.0, 0.0, 1.0, 0.86)),
+    "RM_TIMANG": ("../stills/Manaslu_-_Thulagi_Chuli_-_Ngadi_Chuli.jpg", None),
 }
 
 for key, (f, box) in CROPS.items():

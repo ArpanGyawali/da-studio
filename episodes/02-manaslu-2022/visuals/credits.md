@@ -89,3 +89,28 @@ crop is no longer used.
 
 Terrain (split map): Copernicus DEM GLO-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018,
 provided under COPERNICUS by the European Union and ESA (data, not a CC licence; see style.md).
+
+## Pinned-comment credit block, edit v4 (8 Nov 2026: supersedes the block above for the publishable cut)
+
+Generated from the sources actually on screen in `../edit/edl.json` (v4). Paste as is; "(pending)" lines are items whose
+owners have been asked (remove the marker once the reply is in; if refused, blur in Studio and drop the line).
+
+```
+Photos and video (cropped, graded and animated for this video). Commons items via Wikimedia Commons.
+Manaslu photos: Sunuwargr; Yuwantikatensi (Camp 2, 19 Sep 2022); AngeliSherpa (summit, Camp 3, shadow of Manaslu); 8848hehe; Martin (camptocamp.org, CC BY-SA 3.0); Samdesherpa; Hendrikz; Shivagautam1; Sangyam adventurer; Sonam Lama; Nirojsedhai; Solundir (CC BY-SA 3.0); Gregw66 / Rupert Pupkin (CC BY-SA 2.0): CC BY-SA 4.0 unless noted
+Laprak: Suzalgurungz, CC BY-SA 4.0 · Porters near Lobuche: Niklassletteland, CC BY-SA 3.0 · Kathmandu: Juan Antonio Segal, CC BY 2.0 · Near Swayambhunath: Immanuelle, CC BY 4.0
+Lhotse: AceNotorious, CC BY-SA 3.0; Mark Horrell, CC BY-SA 3.0 · Everest North Face: Luca Galuzzi, CC BY-SA 2.5
+Astronaut photographs ISS010-E-10635, ISS064-E-12602: NASA Johnson Space Center, public domain
+Video (CC BY, YouTube): World Economic Forum ("Hilaree O'Neill: Failure Frees Us from Perfection", 2018; Davos panel, 2018) · 2x14x8000 / Alberto Zerain · Marc Grün Extrembergsteiger · Danilo Callegari · etkRJMQ5Oj0 (road west of Kathmandu; channel as in real_media.md V08)
+Video (Pexels): Kassandre Pedro; Alex Moliski; Chandra Man Dongol; Nepal in Frame; and the Pexels authors of videos 29632693, 31677824, 17437720
+Video, with permission: Mountaineer Sandip (26 Sep 2022 avalanche, youtube.com/watch?v=NGwfFxpbKUY) · Mount Everest 8848.86M (youtube.com/watch?v=ylu2MmB7BWc) · Pasang Rinzee Sherpa (rescue flight, Instagram @pasang_rinzee)
+Video (pending): Ngima Sherpa · Saila Mingma Sherpa · Bruno Serraz · Gabriel Tarso · Pasang Rinzee Sherpa (high camp, Sept 2022)
+Photos of the people (used briefly, in black and white): Hilaree Nelson / Facebook, via The Kathmandu Post · Jim Morrison (3) · Luca Montanari & Andrea Lanfri, via Montagna.tv · Abiral Rai, via ExplorersWeb · Dawa Chhiring Sherpa (family), via ExplorersWeb · Elite Exped, via Kantipur
+Photos (pending): Furtenbach Adventures (2) · Warner Rojas · Purnima Shrestha · World Sherpas · Pasang Rinzee Sherpa (3)
+Terrain: Copernicus DEM GLO-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA
+Some scenes are AI reconstructions (labelled on screen). Licences: creativecommons.org/licenses/by-sa/4.0 · by-sa/3.0 · by-sa/2.5 · by-sa/2.0 · by/4.0 · by/3.0 · by/2.0
+```
+
+Before posting: open the three Pexels pages marked "creator not opened" in real_media.md (X05, X07, X10) and put the
+author names in; confirm the V08 channel name. ISS010 is now used once (2:19 no longer; 11:18 "15 days"). The 2016
+360° summit video line is no longer needed (row 23 now shows P11). Pasang Rinzee Sherpa is credited as "Video/Photo: Pasang Rinzee Sherpa".

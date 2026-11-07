@@ -5,6 +5,90 @@ silence. The motif is **the radio**.
 
 **Nobody has listened to any of this yet.** Every check below is a measurement or a spectrogram, not an ear.
 
+## Mix v4, 8 Nov 2026 (edit v4, the publishable candidate): change log
+
+**Files:** `BULK/mix/ep02_mix_v4.wav` (+ `.mp3`), stems `BULK/stems/ep02_{narration,wef,music,sfx,ambience,ME,ME_wef}_v4.flac`
+(M&E rebuilt for the Hindi dub), `measure_v4.json`, `markers_v4.csv`. Programme 1040.006 s (= `edit/edl.json` v4).
+Rerun order used: `$PY cues.py` → `music/compose_score.py` (node22 python, sbatch) → `sbatch mix.slurm --keep-cues --tag v4`.
+
+**What changed:** the picture now has the creator's AI clips, so the hits follow the clips' real actions. `cues.py`
+has `hit(name)`, which reads the `hits` that `edit/build_edl_v4.py` writes into `edl.json` (programme time of a named
+moment in a clip, after trims and speed ramps):
+- FL01 binding latch → SKI_BINDING's heel lever snapping down (34.57 s, in the pause after "she clicked into her skis").
+- FL16 binding → SKI_BINDING use 2, mid-quote at 0.5× (575.13 s; was after the line).
+- FL23/FL24 (new) hammer on the picket and FL06 (now a gate click) → ANCHOR_BOOTS (447.5, 447.9, 449.3 s).
+- FL25 (new) crampon crunch → ANCHOR_BOOTS use 2 ("right at her boots", 548.7 s).
+- FL22 → a gate as the lead skier's hand goes to his harness in RIDGE_PAIR (568.1 s; was a binding with nothing on screen).
+- SX02 (new) a distant rumble, low under the words, on SLOPE_RELEASE's serac break (141.1 s); SX01 stays on the cut
+  to Mountaineer Sandip's real release (651.2 s).
+- FL18 (the helicopter, a05–a09) +5 dB (−11): Pasang Rinzee Sherpa's real rescue-flight footage is now on screen, so
+  the rotor and the wind carry it (still ducked under the words).
+- Unchanged: the speck silence G02 584.81–587.81 s (digital silence, measured −200 LUFS-M), signal drop, stings.
+  The score was re-rendered from the same cue slots (same narration timeline; cue lengths identical).
+
+**Measured (`measure_v4.json`):** full mix **−14.01 LUFS integrated, −1.44 dBTP**, 0 clipped samples. Speech over music
+while a word sounds: **median 21.9 dB** (p5 16.8), 1–4 kHz median 25.5 dB. Beds under speech max −21.6 LUFS-S
+(rule ≤ −20). M&E −2.59 dBTP (no limiter: put −1 dBTP on the dub bus). Music stem is digital silence through the fall
+and under her last WEF line. Nobody has listened yet: check FL23/FL24 (a soft impact standing in for a hammer) by ear.
+
+## Mix v3, 7 Nov 2026 (narration v5.4, edit v3): change log
+
+**Files:** `BULK/mix/ep02_mix_v3.wav` (+ `.mp3`), stems `BULK/stems/ep02_{narration,wef,music,sfx,ambience,ME,ME_wef}_v3.flac`
+(M&E for the Hindi dub: `ep02_ME_v3.flac`; with her archive voice: `ep02_ME_wef_v3.flac`), measurements `measure_v3.json`,
+markers `markers_v3.csv`, previews `preview/ep02_preview_v3*.mp3`. Programme 1040.006 s (= `edit/edl.json`, end screen
+included). Mix v1 files are kept for the old cut.
+
+**What changed**
+- **Re-anchored to v5.4** (`cues.py`, `music/compose_score.py`): the search opens on q03a (A16, RT01; q01 is gone); 2026
+  air from N4 (w12); MUS10's clarinet answer moved from n04 to n03; MUS11 rebuilt on the new lines (Lalita Rai → N3
+  "kept climbing" → Broad Peak → "He was thirty-seven." → N4 → the closure; three warm phrases instead of four; the cold
+  theme on glass after N4 and w13). Every cue was recomposed (`score_report.json`).
+- **The fall (v5.4, 52 s):** pulse (PU01) and summit wind (A11) now *rise* through the summit morning and DP2 (+3 dB /
+  +2.5 dB ramps) and are cut dead at the speck; **digital silence 584.81–587.81 s** (G02, every stem); then room tone
+  only (RM01) under Morrison's words, his moved search sentence (q02), N2 and HOLD 2 — the music stem is digital
+  silence for the whole of f01–f06; one faint distant squelch (RF01, −31 dB) just before N2 "…her expedition company
+  gets the call."; then the split-map sting (ST02) at 640.875 s = the picture's dip/map.
+- **Picture-locked hits re-synced to edit v3:** signal drop 4.62 / gate 5.04–5.57; title sting 60.55; altimeter
+  squelch 468.82; speck 584.81; split map 640.875; **rumble (SX01) moved onto the cut to Mountaineer Sandip's real
+  release (651.20 s)**; crackle into "Anup is unconscious." 730.30; search transmissions 843.10; the search helicopter
+  (FL19) now starts on "a pilot flew" (the picture's helicopter); **two-skier sequence: a gate unclips on the cut to
+  the pair (FL21, 562.01 s) and a binding is checked in the pause after "…on both sides." (FL22, 566.87 s)**, then the
+  binding locks after "…from climbing to skiing" (FL16) as before.
+- **Intelligibility:** the score's voice pocket is deeper (−5.5 dB at 2.5 kHz, −3 dB at 1.5 kHz; was −3.5/−1.5), so the
+  1–4 kHz band is clearer without lowering the music overall. `mix.py` now also reports speech-to-music in 1–4 kHz.
+
+**Measured (`measure_v3.json`)**
+- Full mix **−14.01 LUFS integrated, −1.44 dBTP**, 0 clipped samples (limiter max 3.5 dB).
+- Speech over music while a word sounds (4,854 × 400 ms): **median 21.9 dB**, p5 16.8, min 11.3. In the **1–4 kHz band:
+  median 25.5 dB**, p5 15.0 (was 23.2 / 12.7 before the deeper pocket).
+- Silences: the speck HOLD and the signal-drop gate are digital silence; music stem silent under Morrison's words
+  (f01–f06) and under her last WEF line; the BEAT after "Anup is unconscious." peaks −43 LUFS-M.
+- Beds under speech: max −21.6 LUFS-S (title sting), p95 −30.2 (rule ≤ −20: pass). Stems: narration −13.8, WEF −15.4,
+  music −36.4, sfx −31.5, ambience −34.5, **M&E −32.1 LUFS / −2.6 dBTP** (no limiter on the M&E: put −1 dBTP on the dub bus).
+
+| Section | Music under words | Speech − music (median / closest 10 %) | Same, 1–4 kHz | Speech − everything else |
+| --- | --- | --- | --- | --- |
+| Cold open | 45 % | 24.4 / 20.5 | 35.5 / 25.5 | 17.3 / 13.0 |
+| Promise | 100 % | 20.8 / 17.5 | 21.9 / 17.6 | 18.2 / 14.6 |
+| Setup | 99 % | 22.5 / 19.0 | 21.8 / 15.7 | 19.7 / 14.2 |
+| Re-hook, true summit | 94 % | 21.0 / 16.7 | 22.4 / 14.3 | 19.3 / 15.0 |
+| DP1 | 33 % | 22.1 / 18.5 | 25.1 / 18.0 | 23.1 / 16.1 |
+| Lens 1 | 100 % | 22.8 / 18.1 | 37.3 / 25.5 | 20.9 / 16.6 |
+| The turn, 26 Sep | 41 % | 23.9 / 19.6 | 29.3 / 21.5 | 18.3 / 13.9 |
+| DP2 | 100 % | 21.5 / 17.4 | 24.4 / 18.8 | 15.3 / 11.2 (rising wind + pulse: the intended build) |
+| The fall | 0 % | – | – | 17.4 / 14.1 (room tone) |
+| The same hour | 100 % | 21.7 / 18.5 | 33.9 / 26.2 | 18.5 / 13.5 |
+| Anup Rai | 84 % | 21.9 / 18.4 | 24.0 / 16.5 | 20.5 / 16.0 |
+| Lens 2 | 100 % | 22.3 / 18.4 | 31.8 / 18.3 | 21.2 / 17.4 |
+| The search | 0 % | – | – | 24.4 / 17.7 |
+| What changed | 99 % | 21.7 / 17.8 | 21.7 / 14.7 | 21.1 / 17.4 |
+| Close | 0 % | – | – | 22.2 / 12.3 (wind) |
+| Memorial | 80 % | 20.9 / 17.4 | 24.6 / 16.5 | 18.0 / 14.5 |
+
+Rerun: `$PY cues.py`, `node22 python music/compose_score.py`, `sbatch mix.slurm --keep-cues --tag v3`. Nobody has
+listened yet: listen first to DP2 → the fall (is the rising pulse too much under k12–k15?), RF01 (audible but not a
+"cue"?), and the memorial's piano under the names.
+
 ## Listen
 
 | What | Where |

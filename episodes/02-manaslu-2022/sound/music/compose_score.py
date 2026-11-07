@@ -460,7 +460,7 @@ def mus10(s0, s1):
         sc.note("bass", t, 4 * beat, V[nm]["b"][0] + 12, 36)
         t += 4 * beat
         k += 1
-    for lid, notes in (("n01", [(0.35, 72), (0.9, 69)]), ("n02", [(0.35, 74), (1.0, 72)]), ("n04", [(0.35, 69), (0.35, 72), (1.2, 77)]),
+    for lid, notes in (("n01", [(0.35, 72), (0.9, 69)]), ("n02", [(0.35, 74), (1.0, 72)]), ("n03", [(0.35, 69), (0.35, 72), (1.2, 77)]),
                        ("n06", [(0.35, 76), (1.2, 72)]), ("n10", [(0.4, 69), (1.4, 65)])):
         phrase(sc, "clar", sc.rel(gap_after(lid)[0]) + 0.1, notes, 50, hold_last=1.6)
     sc.chord("strings", miss, end2 - miss, [62, 69], 36)
@@ -474,24 +474,25 @@ def mus11(s0, s1):
     Rai and Yukta Gurung; one piano note after 'He was thirty-seven.'; the cold theme on glass for 2026."""
     L = s1 - s0
     sc = Score("MUS11", "sorrow", s0, L, 56, SEED + 11)
+    # v5.4 (edit v3): w02, w05-w08 and w11 are gone; N3 (w08b) and N4 (w12) are new.
     lal = sc.rel(at("w03", "s")) - 0.4
-    yuk = sc.rel(at("w05", "s")) - 0.4
+    yuk = sc.rel(at("w08b", "s")) - 0.4
     y37 = sc.rel(gap_after("w10")[0])
-    m26 = sc.rel(at("w11", "s")) - 0.4
-    plan = [(0.0, "Dm"), (sc.rel(at("w02", "s")) - 0.3, "Bbmaj7"), (lal, "F/A"), (sc.rel(gap_after("w04")[0]) + 0.1, "Bbmaj7"),
-            (yuk, "F"), (sc.rel(at("w07", "s")) - 0.3, "C/E"), (sc.rel(at("w09", "s")) - 0.3, "Dm"), (y37 + 0.1, "Bbmaj7"),
+    m26 = sc.rel(at("w12", "s")) - 0.4
+    plan = [(0.0, "Dm"), (sc.rel(gap_after("w01")[0]) + 0.1, "Bbmaj7"), (lal, "F/A"), (sc.rel(gap_after("w04")[0]) + 0.1, "Bbmaj7"),
+            (yuk, "F"), (sc.rel(at("w09", "s")) - 0.3, "Dm"), (y37 + 0.1, "Bbmaj7"),
             (m26, "Dm9"), (sc.rel(at("w13", "s")) - 0.3, "Gm9"), (sc.rel(at("w14", "s")) - 0.3, "Dm")]
     chords(sc, plan, L - 0.5, parts=("strings", "bass"), vel={"strings": 40, "bass": 40})
     g1 = sc.rel(gap_after("w01")[0])
     phrase(sc, "cello", g1 + 0.1, [(0.8, 62), (0.8, 67), (4.0, 69)], 56)            # the cold theme, low, in sorrow
-    gs = [(sc.rel(a), sc.rel(b)) for a, b in (gap_after("w04"), gap_after("w06"), gap_after("w08"), gap_after("w09"))]
+    gs = [(sc.rel(a), sc.rel(b)) for a, b in (gap_after("w04"), gap_after("w08b"), gap_after("w09"))]
     phrases_in_gaps(sc, "piano", WARM, gs, 40, hold=2.6, label="warm theme (Lalita Rai, Yukta Gurung)")
     sc.note("piano", y37 + 0.15, 3.0, 62, 36)
-    gl = [sc.rel(gap_after(x)[0]) for x in ("w11", "w12", "w13")]
-    sc.synth["glass"] = glass(L, [(gl[0] + 0.1, 0.6, 74, 0.08), (gl[0] + 0.4, 3.0, 79, 0.08), (gl[1] + 0.1, 4.0, 81, 0.08),
-                                  (gl[2] + 0.1, 0.7, 79, 0.08), (gl[2] + 0.5, L - gl[2] - 1.0, 74, 0.08)], SEED + 111)
+    gl = [sc.rel(gap_after(x)[0]) for x in ("w12", "w13")]
+    sc.synth["glass"] = glass(L, [(gl[0] + 0.1, 0.6, 74, 0.08), (gl[0] + 0.4, 3.0, 79, 0.08), (gl[1] + 0.1, 0.7, 81, 0.08),
+                                  (gl[1] + 0.5, L - gl[1] - 1.0, 74, 0.08)], SEED + 111)
     sc.synth["sub"] = subpad(L, [(m26, L, 26, 0.6)], SEED + 112)
-    sc.pedal([lal] + [p[0] for p in plan[3:8]], m26)
+    sc.pedal([lal] + [p[0] for p in plan[3:7]], m26)
     for part, base in (("strings", 66), ("bass", 62), ("cello", 84)):
         sc.ramp(part, [(0, 0), (3.0, base), (L - 3.0, base - 4), (L - 0.3, 0)])
     return sc
@@ -569,7 +570,7 @@ def build(sc):
     wet = np.stack([signal.fftconvolve(wet_in[:, c], ir[:, c])[:n] for c in range(2)], 1)
     x = dry + wet * 0.55
     x = signal.sosfilt(signal.butter(2, 28, "highpass", fs=SR, output="sos"), x, axis=0)
-    for f0, gdb, q in ((2500, -3.5, 0.8), (1200, -1.5, 0.9), (250, -1.5, 1.0)):   # voice pocket
+    for f0, gdb, q in ((2500, -5.5, 0.7), (1500, -3.0, 0.8), (250, -1.5, 1.0)):   # voice pocket (v3: deeper in 1-4 kHz)
         b, a = cs1.peaking(f0, gdb, q)
         x = signal.lfilter(b, a, x, axis=0)
     x, gr = cs1.compress(x, 2.0)
