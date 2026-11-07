@@ -365,3 +365,25 @@ Notes:
   - Length: 994.7 s (**16:35**), 2,228 words. Lens 1: 62.4 s (was 74.2); lens 2: 48.6 s (was 56.6).
   - Seam check: 200/200 gaps on plan, nothing in any gap, no clicks.
   - Word check of the names and every neighbour of a cut: all match.
+
+## 8 Nov: fixers' names as one line; new closing line
+
+- **Fixers' names, now one line.**
+  - t05–t08 are replaced by one line, t05a "Pam Dorjee, Karma Gelje, Pasang Nima, Dawa Chettar." (same
+    respellings, "Passung"). It was read as a list, in 12 takes; the target was 160 wpm, with no added pauses.
+  - The model's natural list read runs 4.1–5.3 s; 3 s would need a 1.4× speed-up, which was not used.
+  - Chosen: **s5007**, 4.09 s at tempo 1.0 (the four separate takes plus gaps were 4.97 s). It was word-clean, had
+    the shortest inner pauses (0.19 s), no breath noise and a normal level.
+  - Two takes misread "Pam" ("Am", "Hom") and were rejected.
+  - The gaps before (0.63 s) and after (1.1 s) are unchanged. Takes t05–t08 are deleted (copy of the old copy:
+    `logs/recording_copy_v55_sep_names.md` on punim0406).
+- **Closing line.**
+  - e01 is now "Next on Decision Altitude: another decision that decided everything." (creator-approved). e02,
+    "Subscribe, so you're there for the next decision.", keeps its take.
+  - 8 takes, all word-clean. Chosen: **s100007**, 3.98 s, −21.3 dB, 107 Hz, spread 3.4 st, 136 wpm. The close
+    around it (x14, e02, o01) runs −20.7 to −22.4 dB, 100–120 Hz, spread 2.1–3.3 st, 127–183 wpm.
+  - The 4.0 s hold before it and the gap after are unchanged.
+- **Results:**
+  - Length: 993.3 s (**16:33**). Every other take and gap is unchanged (checked against `full/timeline_AP_v55.csv`).
+  - Seam check: 197/197 gaps on plan, nothing in any gap, no clicks.
+  - Word check of t04, t05a, t09, x14, e01, e02 and o01 on the finished master: all match.

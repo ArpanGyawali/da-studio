@@ -1,7 +1,11 @@
-# Episode 02 edit: the timed cut in Remotion (edit v4, 8 Nov 2026: the publishable candidate; narration v5.4, 17:20)
+# Episode 02 edit: the timed cut in Remotion (edit v5, 8 Nov 2026: the publishable candidate; narration v5.5, 16:56 with end screen)
 
-**Edit v4 is built by `build_edl_v4.py`** (a fork of `build_edl_v3.py`, which is kept for history; both write the same
-`edl.json`, so run only v4). `build_edl.py` / `edl_review.json` are still the PRIVATE review cut: do not touch.
+**Edit v5 is built by `build_edl_v5.py`** (forked from `build_edl_v4.py`, kept with v3 for history; all write the same
+`edl.json`, so run only v5). Renders: `/data/gpfs/projects/punim0406/da_render/ep02_edit/v5/` —
+`Ep02-Episode_v5_1080p_mix_v5.mp4` (candidate) and `Ep02-Episode_v5_540p_mix_v5.mp4`. The v4 MP4s stay in `v4/` until
+the creator approves v5.
+
+(v4 note:) **Edit v4 is built by `build_edl_v4.py`**. `build_edl.py` / `edl_review.json` are still the PRIVATE review cut: do not touch.
 Renders: `/data/gpfs/projects/punim0406/da_render/ep02_edit/v4/` — `Ep02-Episode_v4_1080p_mix_v4.mp4` (the publishable
 candidate, 1920×1080, sound mix v4) and `Ep02-Episode_v4_540p_mix_v4.mp4` (quick viewing). Check stills in `v4/stills/`.
 
@@ -44,6 +48,8 @@ leaks / archive look / AI look / placeholders / rope line, `registry.ts`, `types
 ## Rebuild and render
 
 ```
+# v5 (8 Nov): build_edl_v5.py; sound: make_sfx_v5.py (page/rewind) -> cues.py -> compose_score.py -> mix.slurm --tag v5; render as below into v5/chunks, then sbatch scripts/finish-ep02-v5.sh
+# RW_REWIND.mp4: ffmpeg, 5 inputs (FACE_EMPTY1 1.0+2.4 s, SPECK2 1.0+2.0, RIDGE_PAIR 3.0+2.4, RM_P02_HIGH.jpg zoom-out 0.6 s, FIXERS_NIGHT 1.0+2.4), each reverse + setpts/3.2, /3.33, /4, /2.4, concat, eq, rgbashift=rh=3:bh=-3, drawgrid h=4 black@0.16, noise 7
 # v4 (8 Nov): python3 ../episodes/02-manaslu-2022/edit/build_edl_v4.py, then ../sound: cues.py -> compose_score.py -> mix.slurm --keep-cues --tag v4,
 # then: sbatch --mem=120G --export=ALL,CRF=18,CONCURRENCY=6 --array=0-7 scripts/render-ep02-cut.slurm chunk ARRAY 8 /data/gpfs/projects/punim0406/da_render/ep02_edit/v4/chunks
 #       sbatch --dependency=afterok:<array job> scripts/finish-ep02-v4.sh      (join + mix v4 -> 1080p + 540p, deletes chunks)
@@ -86,6 +92,81 @@ key is the placeholder's tag (e.g. `RM_HELI`, `F3`); stills get a default slow p
 
 
 ## Change log
+
+### Edit v5, 8 Nov 2026: narration v5.5, the Lens notebook, the Rewind, a larger helicopter
+
+Programme **16:56.3** (1016.33 s: narration 16:31.8 + 4.5 s hold + 20 s end screen; the narration master is 993.3 s).
+156 shots, 37 overlays. **Audit: 0 problems.** One full render (8 chunks) with sound mix v5.
+
+1. **Re-timed to `timeline_AP.csv` v5.5.** Cut lines and what happened on screen: l08 "Most days…" (the Rojas queue
+   moves to l09 "But it tells you about people."); l12/l13 "None of this tells us… / It tells us what pulls…" (the WEF
+   close-up is gone; the Kathmandu-dawn stand-in now starts on u01, the subscribe line); n01 "Part of the answer…"
+   (Lens 2 opens 0.5 s after the ad black); n09 "Their risk…" (nothing hung on it). New closing line e01 "Next on
+   Decision Altitude: another decision that decided everything." over a drone shot of Lobuche (Pexels X06, captioned);
+   the subscribe tag uses the channel line; **the end screen is the neutral channel layout** ("Watch next" /
+   "Recommended for you", no teaser).
+2. **The fixers' names** (one 4.09 s line, t05a): all four build together as the line starts (0.15 s apart) and hold.
+3. **THE LENS, a recurring brand device (both lenses):** it opens on the "THE LENS" title card as the paper layer slides
+   in from the right over the story (ease-out, a slight tilt settling, a soft edge shadow; page-turn sound PG01/PG03)
+   and closes on a paper card (Lens 1: the seven signs, built, on "It does not tell you about the snow."; Lens 2: the
+   experience chart, built, on "So the line of too much keeps moving.") that slides away to the left (the page sound
+   reversed, PG02/PG04), revealing the story (Camp 1 at 6:31; Samdo at 13:37). Code: `enter: "page"` / `exitPage` on a
+   shot (`PageMove` in `Episode02.tsx`).
+4. **THE REWIND, the channel's new signature (15:10, 3.5 s, on "So forget how you know this morning ends."):** the key
+   shots run backwards at 2.4–4×: the empty face → the speck plate (no dot) → the two skiers on the ridge → near the
+   top (P02) → the fixers' night crest; faint scan lines, a 3 px chroma split and grain; a synthesised tape/radio
+   wind-back (RW01) with a soft clunk on the landing. Hard cut in and out. It lands on **SNOW_TENTS** (Camp 3, "Put
+   yourself at Camp Three on the twenty-sixth"), then **ANCHOR_BOOTS** (boots, crampon, anchor; "Your skis are strapped
+   to your pack"), then the **TURNBACK B take** ("You can walk away. Or you can go back up."). The rewind file is
+   `media_edit/RW_REWIND.mp4` (ffmpeg command in "Rebuild and render"). Its AI content (3.0 s) is the second use of
+   FACE_EMPTY1, SPECK2, RIDGE_PAIR and FIXERS_NIGHT. To stay within ≤ 2 uses, ANCHOR_BOOTS left "They fix new ropes"
+   (now real fixers footage, V01) and the Furtenbach deep-snow photo is out.
+5. **The helicopter (Pasang Rinzee):** re-cut larger (the picture scaled to 1500 px high inside the 16:9, top/bottom
+   cropped to the action, ~25 % more of the frame), lifted a touch (brightness +0.05, contrast 1.08), the blurred fill
+   subtler, and played without the edit's darker grade. Same seconds (reel 26–42 s).
+6. **Sound (mix v5):** cues, score and mix re-run on v5.5; new cues PG01–PG04 (page in / reversed out) and RW01 (rewind);
+   the speck silence G02 kept on the picture; see `../sound/README.md`.
+
+**AI (v5):** 14 files, 18 placements, **108.6 s** + 3.0 s inside the Rewind = **~1:52**. Each clip ≤ 2 uses (counting
+the Rewind): ANCHOR_BOOTS 8:52, 15:30 · FACE_EMPTY1 10:10 + Rewind · FIXERS_NIGHT 3:19 + Rewind · GOGGLE_RIDGE 0:24,
+8:23 · LINE_C3C4 5:38 · RIDGE_DUSK 16:27 · RIDGE_PAIR 9:06 + Rewind · SKI_BINDING 0:31, 9:14 · SKI_TIP_DROP 8:59 ·
+SLOPE_RELEASE 2:19 · SNOW_TENTS 3:33, 15:13 · SPECK2 9:29 + Rewind (plate only) · TURNBACK_FOG2 0:13 · TURNBACK_FOG 15:33.
+
+**Chapters (v5):** 0:00 She said no · 0:59 Hilaree Nelson · 2:10 The true summit · 3:36 Too dangerous · 5:46 Why go
+back? · 6:50 26 September · 8:07 Two ways down · 10:25 The same hour · 11:13 Anup Rai · 12:46 Why ski that? · 13:37 The
+search · 14:03 What changed · 14:53 What would you have done? · 15:54 Remembering. **Mid-rolls: 5:36.9 (336.87 s),
+12:46.5 (766.47 s).** End screen from 16:36.3.
+
+### Pre-publish checklist v5 (permission-pending items; supersedes the v4 table below)
+
+Rule as in v4 (ask before publishing; if refused: Studio → Editor → Blur at once, then swap in the fallback).
+Pending video on screen: **25.3 s** (Serraz 3.3, Ngima 6.8, Saila 5.5, Tarso 2.5, Pasang Rinzee camp 7.1).
+
+| # | At (v5) | Item | Owner · route | Status | Fallback if refused |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 4:33 | J1 photo | Jim Morrison · IG DM @jimwmorrison | [ ] | Pexels X03 skiers |
+| 2 | 7:33 | J3 photo | Jim Morrison · as above | [ ] | P03 climber on the fixed rope, 2011 |
+| 3 | 1:12; 1:56, 15:58 | B02; B01 | Jim Morrison · as above | [ ] | Lhotse still / P06 |
+| 4 | 11:22 | B03 | Montanari & Lanfri; Satori Adventures | [ ] | ep01 Everest still |
+| 5 | 11:13, 16:05 | Anup Rai photo (Abiral Rai) | Abiral Rai / family via Satori | [ ] | card on ink; memorial over P12 |
+| 6 | 14:07, 16:07 | B04 | family via Seven Summit Treks / Arnold Coster | [ ] | card on ink; memorial over P12 |
+| 7 | 14:27 | B05 | Elite Exped, Kathmandu | [ ] | P14 Laprak continues |
+| 8 | 0:53 | Furtenbach Camp 3, 20 Sep (photo) | Furtenbach Adventures | [ ] | V05 Camp 2, 2023 |
+| 9 | 4:59 | Serraz glacier collapse (video 3.3 s) | Bruno Serraz · YouTube/IG | [ ] | V10 Chhewang |
+| 10 | 6:25 | Rojas queue (photo) | Warner Rojas · IG | [ ] | V13 Camp 2, Everest 2012 |
+| 11 | 6:54 | Ngima rope (video 6.8 s) | Ngima Sherpa · YouTube/IG | [ ] | AI ROPE_BURIED (unused, 0 uses) |
+| 12 | 7:38 | Saila final crest (video 5.5 s) | Saila Mingma Sherpa · YouTube/IG | [ ] | still hellmuth |
+| 13 | 10:47 | Tarso dig (video 2.5 s; UOL re-edit: ask for the original) | Gabriel Tarso · IG | [ ] | V06 base camp |
+| 14 | 10:49 | Purnima Shrestha base camp, 26 Sep (photo) | Purnima Shrestha · in person/IG | [ ] | V06 base camp 2023 |
+| 15 | 11:35, 11:42, 13:51 | Pasang Rinzee helicopter reel (video) | Pasang Rinzee Sherpa · IG @pasang_rinzee | **GRANTED** (`visuals/permissions evidence/T2-5.png`) | — |
+| 15a | 4:06 | Pasang Rinzee base camp below the seracs (photo) | as above | [x] asked, pending | still basecamp (Udhabkc) |
+| 15b | 4:55 | Pasang Rinzee base camp, Milky Way (photo) | as above | [x] asked, pending | P13 continues |
+| 15c | 6:31 | Pasang Rinzee Camp 1 (photo) | as above | [x] asked, pending | still camp2 (19 Sep 2022) |
+| 15d | 11:06 | Pasang Rinzee buried high camp, Sept 2022 (video 7.1 s) | as above | [x] asked, pending | ISS010 continues |
+| 17 | 15:25 | World Sherpas fixed ropes (photo) | World Sherpas / Furtemba Sherpa | [ ] | V01 fixed ropes, 2016 |
+
+Out in v5: Furtenbach deep snow (#16 in v4; the Rewind and SNOW_TENTS replace it).
+
 
 ### Edit v4, 8 Nov 2026: the creator's 16 AI clips, real 2022 media where it wins, no placeholders (publishable candidate)
 
@@ -189,7 +270,7 @@ pending-seconds audit); `remotion/src/Ep02Edit/{types.ts,shots.tsx}` (AI shot zo
 `teaserStandin`); `remotion/scripts/finish-ep02-v4.sh` (join + mix + 540p, deletes chunks after a verified join);
 `../sound/cues.py` (`hit()` reads `edl.json` hits). Lint and `tsc` clean.
 
-### Pre-publish checklist: permission-pending items (swap list)
+### Pre-publish checklist (v4 times; superseded by the v5 checklist above)
 
 Rule (CLAUDE.md, 8 Nov): an item may stay only if its owner has been ASKED before publishing. If an owner says no:
 **YouTube Studio → Editor → Blur (custom blur over the whole frame for that time range) at once**, then replace it with

@@ -103,6 +103,8 @@ Not searched further: Yulha Nurbu (Ila Nuru) Sherpa and Palden Namgye Sherpa. We
 
 ## In the publishable cut (edit v4, 8 Nov 2026): the controlled set, 8 of max 8
 
+(Edit v5 times: B02 1:12, B01 1:56 + 15:58, J1 4:33, J3 7:33, Anup Rai 11:13 + 16:05, B03 11:22, B04 14:07 + 16:07, B05 14:27; same set, same uses.)
+
 Creator decisions 8 Nov: J1 and J3 (Jim Morrison's Manaslu 2022 photos) join the set even before his reply ("swap if
 Jim objects"); permission-requested items may stay while replies are pending (CLAUDE.md). All B&W, narration over,
 credited in the pinned comment, never next to the fall or the speck. Files: `punim0406/da_media/ep02/media_edit/`.

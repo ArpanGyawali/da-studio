@@ -20,6 +20,10 @@ type ShotBase = {
   label?: string;
   // PRIVATE REVIEW CUT only (edl_review.json): kit ID + owner, or licence + OK, drawn in a corner.
   reviewTag?: string;
+  // v5 "the Lens" notebook: "page" = this shot slides in from the right over the previous one (for `xfade` s);
+  // exitPage = this shot stays on top for that many seconds past its end and slides away to the left.
+  enter?: "page";
+  exitPage?: number;
 };
 
 // A real image/clip drawn under a placeholder card or a ground-"none" card (7 Nov 2026).
@@ -127,6 +131,8 @@ export type EndScreenShot = ShotBase & {
   teaserBg?: string;
   // v4: the teaser background is a stand-in shown without the "to come" tag.
   teaserStandin?: boolean;
+  // v5.5: neutral channel end screen, no next-episode teaser.
+  noTeaser?: boolean;
 };
 
 export type Shot = CompShot | PhotoShot | FlowShot | WefShot | MediaShot | BlackShot | EndScreenShot;

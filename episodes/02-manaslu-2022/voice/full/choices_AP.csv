@@ -76,10 +76,7 @@ t01,7,1,1,,,The 26th of September.,0.78,0.92,170.9,9.36,6.12,,suspense,0.76,0.22
 t02,2007,1,1,,,The rope-fixing team is climbing to the top again.,2.01,0.867,219.2,4.81,5.95,noise before words 0.42 s; noise after words 0.57 s,suspense,0.76,0.22,0.75,
 t03,7,1,1,,,"Their company, Elite Exped, says it plainly, the snow had buried the rope and made it dangerous.",0.39,0.92,191.7,7.3,5.77,end rises +1.8 st,suspense,0.76,0.22,0.75,
 t04,3007,1,1,,,So four of them go back up.,1.89,0.84,321.8,7.0,5.24,,suspense,0.76,0.22,0.75,
-t05,7,1,1,,,Pam Dorjee.,1.82,0.92,143.2,11.3,8.17,,suspense,0.76,0.22,0.75,
-t06,4007,1,1,,,Karma Gelje.,2.79,0.92,109.6,14.51,8.19,,suspense,0.76,0.22,0.75,
-t07,605007,1,1,,,Pasang Nima.,2.88,0.92,106.8,14.28,6.72,,suspense,0.76,0.22,0.75,
-t08,7,1,1,,chettar -> chhitter,Dawa Chhitter.,3.27,0.92,102.9,10.54,1.92,,suspense,0.76,0.22,0.75,
+t05a,5007,1,1,,,"Pam Dorjee, Karma Gelje, Pasang Nima, Dawa Chettar,",4.52,1.0,117.3,8.4,5.72,,suspense+slow,0.76,0.18,0.75,160
 t09,3007,1,1,,,They climb to the top again.,0.92,0.84,231.2,5.59,6.16,,suspense,0.76,0.22,0.75,
 t10,3007,1,1,,,They fix new ropes.,0.74,0.92,203.3,5.46,6.26,,suspense,0.76,0.22,0.75,
 t11,1007,1,1,,,One line for going up.,0.43,0.884,214.9,13.12,11.63,,suspense,0.76,0.22,0.75,
@@ -186,7 +183,7 @@ x11,2007,1,1,,,Your skis are strapped to your pack.,0.84,0.84,233.3,6.07,5.26,,c
 x12,4007,1,1,,,You can walk away.,0.42,0.918,206.9,12.94,9.35,,calm,0.66,0.25,0.75,
 x13,1007,1,1,,,"Or, you can go back up.",0.44,0.84,228.6,9.09,8.66,,calm,0.66,0.25,0.75,
 x14,4007,1,1,,,What would you have done?,-1.82,0.93,137.6,10.04,7.32,,suspense+reveal,0.8,0.22,0.75,128
-e01,1007,1,1,,,"Next on Decision Altitude, a flood, a school and one decision.",0.65,0.92,161.8,9.73,6.1,,calm,0.66,0.25,0.75,
+e01,100007,1,1,,,"Next on Decision Altitude, another decision that decided everything.",1.08,0.92,147.5,11.43,7.42,,calm,0.66,0.25,0.75,
 e02,2007,1,1,,,Subscribe so you're there for the next decision.,0.29,0.92,178.0,12.18,9.53,,calm,0.66,0.25,0.75,
 o01,3007,1,1,,,"Before we leave Manaslu, there is one last thing worth remembering.",0.5,0.92,198.9,7.6,6.25,,calm,0.66,0.25,0.75,
 o02,7,1,1,,,Three people lost their lives on this mountain in the autumn of 2022.,0.43,0.855,222.2,10.96,8.89,,calm,0.66,0.25,0.75,

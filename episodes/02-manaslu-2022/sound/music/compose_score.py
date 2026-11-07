@@ -335,10 +335,10 @@ def mus5(s0, s1):
             sc.chord("vibes", t, 8 * beat, vib[nm], 34, roll=0.02)
         t += 4 * beat
         k += 1
-    for lid, notes in (("l04", [(0.3, 81), (0.9, 77)]), ("l05", [(0.3, 79), (1.0, 74)]), ("l09", [(0.4, 76)]), ("l12", [(0.4, 74)])):
+    for lid, notes in (("l04", [(0.3, 81), (0.9, 77)]), ("l05", [(0.3, 79), (1.0, 74)]), ("l09", [(0.4, 76)]), ("l10", [(0.4, 74)])):  # v5.5: l12/l13 cut
         g = sc.rel(gap_after(lid)[0]) + 0.1
         phrase(sc, "piano", g, notes, 40)
-    swell = sc.rel(gap_after("l13")[0])
+    swell = sc.rel(gap_after("l11")[0])  # v5.5: was l13 (cut)
     sc.chord("strings", swell, turn - swell + 0.5, [65, 69, 74], 40)
     sc.synth["sub"] = subpad(L, [(turn, L, 26, 0.8)], SEED + 51)
     sc.synth["glass"] = glass(L, [(turn + 0.2, L - turn, 81, 0.08)], SEED + 52)
@@ -460,7 +460,8 @@ def mus10(s0, s1):
         sc.note("bass", t, 4 * beat, V[nm]["b"][0] + 12, 36)
         t += 4 * beat
         k += 1
-    for lid, notes in (("n01", [(0.35, 72), (0.9, 69)]), ("n02", [(0.35, 74), (1.0, 72)]), ("n03", [(0.35, 69), (0.35, 72), (1.2, 77)]),
+    for lid, notes in (("n02", [(0.35, 74), (1.0, 72)]),  # v5.5: n01 cut
+                       ("n03", [(0.35, 69), (0.35, 72), (1.2, 77)]),
                        ("n06", [(0.35, 76), (1.2, 72)]), ("n10", [(0.4, 69), (1.4, 65)])):
         phrase(sc, "clar", sc.rel(gap_after(lid)[0]) + 0.1, notes, 50, hold_last=1.6)
     sc.chord("strings", miss, end2 - miss, [62, 69], 36)

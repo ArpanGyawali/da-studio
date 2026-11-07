@@ -5,6 +5,23 @@ silence. The motif is **the radio**.
 
 **Nobody has listened to any of this yet.** Every check below is a measurement or a spectrogram, not an ear.
 
+## Mix v5, 8 Nov 2026 (narration v5.5, edit v5)
+
+**Files:** `BULK/mix/ep02_mix_v5.wav` (+ `.mp3`), stems `BULK/stems/ep02_*_v5.flac` (M&E rebuilt), `measure_v5.json`,
+`markers_v5.csv`. Programme 1016.33 s (= `edit/edl.json` v5).
+- Re-anchored to v5.5 (four lens lines cut, the fixers' names one line, the new closing line): `cues.py` (A15/MUS10 start
+  on n02 after the ad), `music/compose_score.py` (lens 1 piano answer after l10, the swell after l11; lens 2 clarinet
+  without n01). The score re-render needs `DA_NARR=v7` set (it imports episode 01's score helpers, whose default v2
+  narration files were removed from `episodes/01-everest-1996/voice_test/full_story` on 8 Nov by another process).
+- New brand sounds (`make_sfx_v5.py`, procedural, owned): **page_turn_01** (the Lens opens: PG01 at 5:46.6, PG03 at
+  12:47.0) and **page_turn_rev_01** (the Lens closes: PG02 at 6:31.1, PG04 at 13:37.4), **tape_rewind_01** (the
+  Rewind, RW01 15:10.3–15:13.8: a warbling wind-back that speeds up, garbled chatter, hiss, a soft clunk on the landing;
+  ducked under "So forget how you know this morning ends.").
+- Picture hits re-read from the v5 EDL (bindings 0:34.6 / 9:19.9, crampon 8:53.5, the pair 9:06.7 / 9:12.9, serac
+  2:21.1); the v4 hammer hits are gone with that ANCHOR_BOOTS shot (FL06 is narration-anchored again).
+- **Measured:** −14.01 LUFS, −1.45 dBTP, 0 clipped; speech over music median **21.9 dB** (p5 16.8), 1–4 kHz 25.4 dB;
+  beds under speech max −21.6 LUFS-S; the speck G02 (9:29.5–9:32.5) digital silence; M&E −32.0 LUFS / −2.5 dBTP.
+
 ## Mix v4, 8 Nov 2026 (edit v4, the publishable candidate): change log
 
 **Files:** `BULK/mix/ep02_mix_v4.wav` (+ `.mp3`), stems `BULK/stems/ep02_{narration,wef,music,sfx,ambience,ME,ME_wef}_v4.flac`

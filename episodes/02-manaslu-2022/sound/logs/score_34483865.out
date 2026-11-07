@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/02-manaslu-2022/sound/music/compose_score.py", line 51, in <module>
+    _spec.loader.exec_module(cs1)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/sound/music/score/compose_score.py", line 82, in <module>
+    WAV, ROWS, VER = timings.load()
+                     ^^^^^^^^^^^^^^
+  File "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/sound/timings.py", line 126, in load
+    return load_v1()
+           ^^^^^^^^^
+  File "/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/sound/timings.py", line 56, in load_v1
+    for r in csv.DictReader(open(V1_DIR / "tts_lines.csv", newline="")):
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/full_story/tts_lines.csv'

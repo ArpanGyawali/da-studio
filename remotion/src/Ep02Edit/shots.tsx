@@ -351,7 +351,7 @@ export const EndScreenView02: React.FC<{ shot: EndScreenShot; teaser: string | n
   return (
     <AbsoluteFill>
       <C {...shot.props} />
-      <Sequence from={Math.round(shot.teaserFrom * fps)} durationInFrames={Math.round(shot.teaserSeconds * fps)} layout="none">
+      {shot.noTeaser ? null : <Sequence from={Math.round(shot.teaserFrom * fps)} durationInFrames={Math.round(shot.teaserSeconds * fps)} layout="none">
         <div style={{ position: "absolute", left: r.x, top: r.y, width: r.w, height: r.h, borderRadius: 8, overflow: "hidden" }}>
           {teaser ? (
             <ClipVideo src={staticFile(teaser)} muted />
@@ -369,7 +369,7 @@ export const EndScreenView02: React.FC<{ shot: EndScreenShot; teaser: string | n
             </AbsoluteFill>
           )}
         </div>
-      </Sequence>
+      </Sequence>}
     </AbsoluteFill>
   );
 };

@@ -90,7 +90,7 @@ crop is no longer used.
 Terrain (split map): Copernicus DEM GLO-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018,
 provided under COPERNICUS by the European Union and ESA (data, not a CC licence; see style.md).
 
-## Pinned-comment credit block, edit v4 (8 Nov 2026: supersedes the block above for the publishable cut)
+## Pinned-comment credit block, edit v4/v5 (8 Nov 2026: supersedes the block above for the publishable cut; v5: one Furtenbach photo, the WEF close-up and V06 base camp section unchanged in the list)
 
 Generated from the sources actually on screen in `../edit/edl.json` (v4). Paste as is; "(pending)" lines are items whose
 owners have been asked (remove the marker once the reply is in; if refused, blur in Studio and drop the line).
@@ -106,7 +106,7 @@ Video (Pexels): Kassandre Pedro; Alex Moliski; Chandra Man Dongol; Nepal in Fram
 Video, with permission: Mountaineer Sandip (26 Sep 2022 avalanche, youtube.com/watch?v=NGwfFxpbKUY) · Mount Everest 8848.86M (youtube.com/watch?v=ylu2MmB7BWc) · Pasang Rinzee Sherpa (rescue flight, Instagram @pasang_rinzee)
 Video (pending): Ngima Sherpa · Saila Mingma Sherpa · Bruno Serraz · Gabriel Tarso · Pasang Rinzee Sherpa (high camp, Sept 2022)
 Photos of the people (used briefly, in black and white): Hilaree Nelson / Facebook, via The Kathmandu Post · Jim Morrison (3) · Luca Montanari & Andrea Lanfri, via Montagna.tv · Abiral Rai, via ExplorersWeb · Dawa Chhiring Sherpa (family), via ExplorersWeb · Elite Exped, via Kantipur
-Photos (pending): Furtenbach Adventures (2) · Warner Rojas · Purnima Shrestha · World Sherpas · Pasang Rinzee Sherpa (3)
+Photos (pending): Furtenbach Adventures · Warner Rojas · Purnima Shrestha · World Sherpas · Pasang Rinzee Sherpa (3)
 Terrain: Copernicus DEM GLO-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA
 Some scenes are AI reconstructions (labelled on screen). Licences: creativecommons.org/licenses/by-sa/4.0 · by-sa/3.0 · by-sa/2.5 · by-sa/2.0 · by/4.0 · by/3.0 · by/2.0
 ```

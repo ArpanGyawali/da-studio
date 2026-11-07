@@ -335,7 +335,7 @@ capitals. Whisper cannot judge any of these: **every name needs a human listen.*
 | x12 |  | You can walk away. |  |
 | x13 |  | Or you can go back up. | BEAT 2 |
 | x14 | QUESTION | What would you have done? | HOLD 3 |
-| e01 |  | Next on Decision Altitude: a flood, a school, and one decision. |  |
+| e01 |  | Next on Decision Altitude: another decision that decided everything. |  |
 | e02 |  | Subscribe, so you're there for the next decision. | ¶ |
 
 ## 7b. Memorial · mood: memorial

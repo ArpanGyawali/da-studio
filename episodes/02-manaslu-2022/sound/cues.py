@@ -130,6 +130,19 @@ def design(tl):
           "picture (v4): 'avalanches cause nearly half of all deaths': SLOPE_RELEASE's serac breaks; a distant rumble, low under the words",
           sync="picture"),
 
+        # ---------------------------------------------------------------- v5 brand devices (picture marks from edit/edl.json)
+        C("PG01", "foley", "gen/page_turn_01.flac", hit("lens_in_1"), None, -11.0, 0, 0, -2.0,
+          "picture (v5): THE LENS opens, the notebook page slides in (lens 1)", fx="fabric", pan=0.2, sync="picture"),
+        C("PG02", "foley", "gen/page_turn_rev_01.flac", hit("lens_out_1"), None, -12.0, 0, 0, -2.0,
+          "picture (v5): THE LENS closes, the page slides away (the page sound reversed), lens 1", fx="fabric", pan=-0.2, sync="picture"),
+        C("PG03", "foley", "gen/page_turn_01.flac", hit("lens_in_2"), None, -11.0, 0, 0, -2.0,
+          "picture (v5): THE LENS opens after the ad (lens 2)", fx="fabric", pan=0.2, sync="picture"),
+        C("PG04", "foley", "gen/page_turn_rev_01.flac", hit("lens_out_2"), None, -12.0, 0, 0, -2.0,
+          "picture (v5): THE LENS closes onto Samdo (lens 2)", fx="fabric", pan=-0.2, sync="picture"),
+        C("RW01", "sfx", "gen/tape_rewind_01.flac", hit("rewind"), None, -10.0, 0.05, 0, -7.0,
+          "picture (v5): THE REWIND, a tape / radio wind-back under 'So forget how you know this morning ends.', the clunk on the "
+          "landing at Camp 3 (ducked under the words)", sync="picture"),
+
         # ---------------------------------------------------------------- 3. decision point 1
         C("A05", "ambience", W.format("slope"), L("r13", "e", 0.8), L("d05", "e", 1.0), 0.0, 1.0, 1.5,
           why="three feet of new snow, 120 people turn back, the slope between C3 and C4: heavy wind"),
@@ -149,14 +162,9 @@ def design(tl):
           why="[DROP MUSIC] [ROOM: wind] the 26th: high wind, thicker than any before it"),
         C("FL05", "foley", "gen/crampons_walk_group_01.flac", L("t02", "s", -0.3), L("t13", "e", 1.5), -12.0, 1.0, 1.5,
           why="the rope-fixing team climbing to the top again (four of them, staggered and panned)", fx="steps", pan=-0.1),
-        C("FL06", "foley", "gen/carabiner_click_02.flac", hit("anchor_gate"), None, -9.0, 0, 0, 0.0,
-          "picture (v4): ANCHOR_BOOTS, the carabiner clips into the picket, just before 'They fix new ropes.'", fx="metal", pan=-0.3,
-          sync="picture"),
-        C("FL23", "foley", "ep01/impact_soft_01.flac", hit("anchor_hammer1"), None, -15.0, 0, 0, -3.0,
-          "picture (v4): ANCHOR_BOOTS, the hammer strikes the picket (1 of 2)", fx="metal", pan=-0.2, dur=0.5, sync="picture"),
-        C("FL24", "foley", "ep01/impact_soft_01.flac", hit("anchor_hammer2"), None, -16.0, 0, 0, -3.0,
-          "picture (v4): ANCHOR_BOOTS, the hammer strikes the picket (2 of 2)", fx="metal", pan=-0.15, dur=0.5, rate=(1.06, 1.06),
-          sync="picture"),
+        C("FL06", "foley", "gen/rope_carabiner_02.flac", L("t10", "e", 0.06), None, -8.0, 0, 0, 0.0,
+          "'They fix new ropes.' rope through a carabiner in the pause (v5: real fixers footage on screen, no AI action to sync)",
+          fx="metal", pan=-0.3),
         C("FL07", "foley", "gen/carabiner_click_01.flac", L("t11", "e", 0.12), None, -9.0, 0, 0, 0.0,
           "'One line for going up.' a gate clicks shut", fx="metal", pan=-0.35),
         C("FL08", "foley", "gen/carabiner_click_02.flac", L("t12", "e", 0.12), None, -9.0, 0, 0, 0.0,
@@ -236,7 +244,7 @@ def design(tl):
           why="aftermath: low air"),
 
         # ---------------------------------------------------------------- lens 2, the search
-        C("A15", "ambience", W.format("bc"), L("n01", "s", 0.0), L("n11", "e", 0.8), -12.0, 2.0, 1.0, why="lens 2: lighter"),
+        C("A15", "ambience", W.format("bc"), L("n02", "s", -0.9), L("n11", "e", 0.8), -12.0, 2.0, 1.0, why="lens 2: lighter"),
         C("A16", "ambience", W.format("high"), L("q03a", "s", -0.8), L("q03b", "e", 1.0), -3.0, 1.5, 2.0,
           why="'He skied down to base camp' (v5.4: the search now opens here)"),
         C("RT01", "radio", "gen/radio_transmission_distant_01.flac", L("q03a", "s", -1.0), L("q03b", "s", 0.4), -13.0, 2.5, 1.0, -6.0,
@@ -271,7 +279,7 @@ def design(tl):
         ("MUS7", "tension", T(STING2), L("h12", "e", 0.8), "[MUSIC IN: tension] the same hour: low tremolo strings, a heavy slow figure under 'weight'"),
         ("MUS8", "anup", L("a01", "s", -0.6), L("a10", "e", 0.0), "Anup Rai as he lived: the warm theme, piano and cello; out before the crackle"),
         ("MUS9", "anup2", L("a13", "e", 0.4), L("z02", "e", 0.6), "after 'Anup Rai dies on the mountain': the warm theme in sorrow; a question chord into mid-roll 2"),
-        ("MUS10", "lens2", L("n01", "s", -0.5), L("n11", "e", 1.2), "lens 2: light and curious, a different colour from lens 1 (harp, piano, clarinet)"),
+        ("MUS10", "lens2", L("n02", "s", -0.9), L("n11", "e", 1.2), "lens 2: light and curious, a different colour from lens 1 (harp, piano, clarinet)"),
         ("MUS11", "sorrow", L("w01", "s", -0.7), L("w14", "e", 1.0), "[MUSIC IN: sorrow] what changed: cello; the warm theme for Lalita Rai and Yukta Gurung; the cold theme for 2026"),
         ("MUS12", "memorial", L("o01", "s", -0.5), L("o09", "s", -0.15), "memorial: warm theme + the channel motif complete in D; gone before her last WEF line (no music under her voice)"),
     ]

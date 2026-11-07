@@ -123,14 +123,16 @@ const EpisodeCut: React.FC<Episode02Props & { EDL: Edl }> = ({ audioSrc, EDL }) 
           {shots.map((s, i) => {
             const from = f(s.start);
             const next = shots[i + 1];
-            const tail = next && next.xfade ? f(next.xfade) : 0;
+            const tail = s.exitPage ? f(s.exitPage) : next && next.xfade ? f(next.xfade) : 0;
             const dur = Math.min(f(s.end) - from + tail, durationInFrames - from);
             if (dur <= 0) return null;
             return (
-              <Sequence key={s.id} from={from} durationInFrames={dur} name={`${s.id} · ${s.note}`}>
-                <FadeIn seconds={s.xfade ?? 0}>
+              <Sequence key={s.id} from={from} durationInFrames={dur} name={`${s.id} · ${s.note}`} style={s.exitPage ? { zIndex: 2 } : undefined}>
+                <PageMove enter={s.enter === "page" ? (s.xfade ?? 0.8) : 0} exitAt={s.exitPage ? f(s.end) - from : 0} exitSeconds={s.exitPage ?? 0}>
+                <FadeIn seconds={s.enter === "page" ? 0 : (s.xfade ?? 0)}>
                   <ShotView shot={s} />
                 </FadeIn>
+                </PageMove>
               </Sequence>
             );
           })}
@@ -191,6 +193,35 @@ const EpisodeCut: React.FC<Episode02Props & { EDL: Edl }> = ({ audioSrc, EDL }) 
 
 export const Episode02: React.FC<Episode02Props> = (p) => <EpisodeCut {...p} EDL={EDL_MAIN} />;
 export const Episode02Review: React.FC<Episode02Props> = (p) => <EpisodeCut {...p} EDL={EDL_REVIEW} />;
+
+// v5 "the Lens" notebook move: the page slides in from the right (ease-out, a slight tilt settling, a soft shadow on
+// its leading edge) and later slides away to the left the same way, revealing the shot underneath.
+const PageMove: React.FC<{ enter: number; exitAt: number; exitSeconds: number; children: React.ReactNode }> = ({ enter, exitAt, exitSeconds, children }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  if (!enter && !exitSeconds) return <>{children}</>;
+  const ease = (k: number) => 1 - Math.pow(1 - k, 3);
+  const easeIn = (k: number) => k * k * k;
+  let x = 0;
+  let rot = 0;
+  if (enter) {
+    const k = Math.min(1, Math.max(0, frame / (enter * fps)));
+    x += (1 - ease(k)) * 104;
+    rot += (1 - ease(k)) * 1.6;
+  }
+  if (exitSeconds && frame >= exitAt) {
+    const k = Math.min(1, Math.max(0, (frame - exitAt) / (exitSeconds * fps)));
+    x -= easeIn(k) * 104;
+    rot -= easeIn(k) * 1.6;
+  }
+  const moving = x !== 0;
+  return (
+    <AbsoluteFill style={{ transform: `translateX(${x.toFixed(3)}%) rotate(${rot.toFixed(3)}deg)`, transformOrigin: "50% 120%",
+      boxShadow: moving ? "0 0 70px 18px rgba(0,0,0,0.55)" : undefined }}>
+      {children}
+    </AbsoluteFill>
+  );
+};
 
 const FadeIn: React.FC<{ seconds: number; children: React.ReactNode }> = ({ seconds, children }) => {
   const frame = useCurrentFrame();
