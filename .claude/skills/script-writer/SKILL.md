@@ -48,3 +48,4 @@ The script decides engagement: intense, expressive, hooking, never a report. Rea
 - Never place a mid-roll right after a death; drop an ad slot rather than break the climax.
 - Tension from the decision and the clock, never from injury.
 - After the draft, do a second "script doctor" pass against `docs/script_craft.md` before it goes to the creator.
+- Brand signature "the Rewind" (playbook §2): write the close so a ~3 s rewind of the episode's key shots can land on the decision moment before "What would you have done?"; mark it [REWIND → place/time] in the script and shots.md.

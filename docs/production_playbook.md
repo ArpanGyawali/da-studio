@@ -19,6 +19,7 @@ production craft. Episode 01 is the worked example: `episodes/01-everest-1996/ed
   (ep 01 bug: a typed-in 948.43 put the question card 9 s early after a new line was added).
 
 ## 2. Subscribe and engagement (creator-approved pattern)
+- **Brand signature: "the Rewind" (decided 8 Nov 2026, first used in ep02).** Just before "What would you have done?", the film rewinds: the episode's key shots run backwards in ~3 s over a tape-rewind sound in that episode's audio motif, landing on the moment of the decision (place + time), then POV/close shots put the viewer in the protagonist's position. One per episode, always at the decision question; vary the shots and the landing image, keep the device. Narration cue: a line like "So forget how you know this ends." (wording varies per episode, creator approves).
 
 - **Mid-video spoken ask**, once, at the end of the first lens break, right before the "turn" chapter:
   "Every episode, we stop at one decision like this. Subscribe, and you'll be there for the next one. Now, back to the
