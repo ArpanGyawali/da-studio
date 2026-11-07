@@ -1,7 +1,7 @@
 # Script: Manaslu 2022: she said no, then went back
 
 Target length: ≈16 min (~2,200 spoken words at 145 wpm, plus WEF clips, holds and the memorial). Creator guide: never pad.
-Status: draft v5.4 (7 Nov: fall sequence strengthened, aftermath tightened, memorial over photos; 4 new lines N1–N4 to record) — was v5.3 (4 narration tweaks approved 5 Nov: rope-fixing team, climbing writer, Camp 4 split, promise split) (creator checks done 5 Nov 2026: WEF clips by ear, Sherpa spellings, shots rows 19 and 23; fact-check ❌1–3 fixed, WEF cut points set, optional items 2–4, 6–13 applied)
+Status: draft v5.5 (8 Nov: lens breaks trimmed, fixers' names in one breath, rewind hook at the close) — was v5.4 (7 Nov: fall sequence strengthened, aftermath tightened, memorial over photos; 4 new lines N1–N4 to record) — was v5.3 (4 narration tweaks approved 5 Nov: rope-fixing team, climbing writer, Camp 4 split, promise split) (creator checks done 5 Nov 2026: WEF clips by ear, Sherpa spellings, shots rows 19 and 23; fact-check ❌1–3 fixed, WEF cut points set, optional items 2–4, 6–13 applied)
 — prior: draft v5 (creator rewrite of cold open, promise, DP1, DP2, close and subscribe lines merged 5 Nov 2026; mid-roll 2 dropped; next-episode line = flood) — was draft v4 (script-writer, 5 Nov 2026). Creator decisions on v3 applied: Lens 2 moved after "The same hour" (DP2 now runs straight into the fall); trim list applied; true-summit stretch tightened; background sentences merged (~12–14 words), short sentences kept for 26 Sep and the climax; new promise line; ends on her own voice. Not creator-rewritten, not fact-checked.
 Hook type used: **reversal in her own voice** (her WEF line, then "she had already said no"). Episode 01 used a decision cold open; log this one so episode 03 avoids it.
 Protagonist: Hilaree Nelson. Second perspective: the Nepali workers on the same mountain that morning: rope-fixing leader Pur Bahadur "Yukta" Gurung and the four fixers who re-rigged the ropes (a scene); Anup Rai and his widow Lalita Rai (a scene); her own Sherpa team (Palden Namgye, Yulha Nurbu, Pemba Sharwa).
@@ -162,10 +162,10 @@ No faces of real people (no WEF frame of Nelson: it reads as using her face to s
 > A slope they knew. And other people nearby. (L1)
 > The best-trained victims, on a slope they knew and with other people near, walked past more warning signs. (L1)
 > On average, they walked into three to four more clear danger signs than when those things were missing. (L1)
-> Most days, this shortcut works, and busy slopes can be a little safer. (L1)
+<!-- CUT v5.5 (lens 1 shorter): Most days, this shortcut works, and busy slopes can be a little safer. (L1) -->
 > But it tells you about people. It does not tell you about the snow.
 > And on Manaslu, the signs of people were everywhere: a rope to the top, a team that had stood there, a crowd moving up. (S3, S10, S31)
-> None of this tells us what was in her mind. It tells us what pulls on all of us.
+<!-- CUT v5.5 (lens 1 shorter): None of this tells us what was in her mind. It tells us what pulls on all of us. -->
 
 <!-- CREATOR APPROVES WORDING: mid-video subscribe line (playbook §2) -->
 > Every episode on this channel breaks down one life-or-death decision. Subscribe so you don't miss the next one. Now, back to Camp 3. <!-- creator wording; "at altitude" dropped so it fits a flood episode too -->
@@ -286,13 +286,13 @@ No faces of real people (no WEF frame of Nelson: it reads as using her face to s
 ### Lens break 2: skill gets spent on harder goals (≈65 s)
 <!-- Restart: answers within 20 s -->
 [On-screen research label: "Westhoff et al., BMJ 2012 · Himalayan Database"]
-> Part of the answer is simple: she was one of the best in the world at it.
+<!-- CUT v5.5 (lens 2 shorter): Part of the answer is simple: she was one of the best in the world at it. -->
 > But does skill keep you safe? Researchers in the United States studied the Himalayan Database, almost twenty-four thousand climbers over forty years. (L2)
 > But a veteran of many climbs was no more and no less likely to die than someone on a first expedition. (L2)
 > The researchers suggest one reason: as climbers learn, they may choose harder goals. (L2)
 > In 2019, Nelson said something close to this: learning to control fear "allowed me to push myself deeper into adventures and deeper into harder objectives." (S69)
 > And one group is missing from that study: it left out the hired high-altitude workers, many of them Sherpas. (L2)
-> Their risk is not in those numbers.
+<!-- CUT v5.5 (lens 2 shorter): Their risk is not in those numbers. -->
 > Skill is real, and it makes hard things possible. So the line of "too much" keeps moving.
 
 ### The search
