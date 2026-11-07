@@ -416,3 +416,101 @@ T3-1 The North Face press · T3-2 Mark Horrell · T3-3 Jackson Groves (true-summ
 | T1-7 | Seven Summit Treks | | | | | | | |
 | T1-8 | Elite Exped | | | | | | | |
 | T2-… | | | | | | | | |
+| TV-1 | Galaxy 4K (+ Purnima Shrestha) | | | | | | | |
+| TV-2 | Kantipur TV HD (Kantipur Media Group) | | | | | | | |
+| TV-3 | Ray Television HD | | | | | | | |
+
+---
+
+## 6. Nepali TV
+
+Added 7 Nov 2026. Searched with 12 YouTube Data API searches (Nepali and English, 25 Sep – 5 Oct 2022, region NP), then video and channel lookups, and a few web searches. Each candidate report was checked on YouTube's own storyboard previews (one small frame every 1–5 s) to see what it shows. Nothing was downloaded for use. Outlets checked: Kantipur TV HD, Galaxy 4K, News24 Nepal, AP1HD, Avenues Khabar, Yoho TV, Prime Television, Ray Television HD, Nepal Times (online TV), Deshsanchar. Himalaya TV, Image Channel, NTV and Mountain TV did not show up with a Manaslu report from 26–28 Sep 2022 in the API searches (absence not proven).
+
+**Main finding: no Nepali TV crew filmed on the mountain on 26–28 Sep 2022.** Kantipur's own article that day says the nearest official was in Samagaon, "4 hours from base camp" (ekantipur, 26 Sep 2022, https://ekantipur.com/news/2022/09/26/1664189221871200.html), and the reporters were in Kathmandu or Gorkha. Every mountain shot in the bulletins is either (a) a climber's phone clip sent to the newsroom, (b) a file shot, or (c) stock. So **a TV station can only give what it owns**: its own camera (studio, reporter live from Gorkha, Kathmandu) and any clip a climber gave it with rights. For climbers' clips, the station's real value is to **tell us who filmed it and pass our request on**. Everything below is asked on that basis.
+
+**Clips not to use from these outlets:** Avenues Khabar (ay8SufeJY6I, 27 Sep): the avalanche is a stock-style powder cloud and the climbing shots (0:51–1:17) are older Everest-style footage, one a close-up of a climber in a red suit in snow; not original, not 26 Sep. Prime Television (dtmwDB4gQu4): generic snowy scrub, not Manaslu. Nepal Times online TV (SgpecrwcScc): already in section 0; its base camp and icefall shots (0:32–0:46) look like file footage. News24 Nepal (khfHedUVpHc, 0:50–0:58): a file photo of base camp. AP1HD: only 1-hour bulletins; no Manaslu item seen in the headlines. Any clip with injured people being carried (all the airport and hospital arrivals, 26–27 Sep) or Hilaree Nelson's body (28 Sep onwards): never.
+
+**House-rule check before sending (creator decision):** CLAUDE.md lists "film/TV clips" as not allowed, and section 0 above calls TV news footage a house rule; CLAUDE.md also allows "anything the owner has permitted in writing". These requests only ask for (1) the name of the climber who filmed a clip, and (2) the station's own non-news material, never a news package as broadcast. If the creator wants no TV-sourced material at all, send only question (1).
+
+### Ranking
+
+| # | Outlet | Report (own official channel) | Usable seconds (≈, from storyboards: watch once and fix) | Who owns it | Beat | Contact checked |
+|---|---|---|---|---|---|---|
+| **TV-1** | **Galaxy 4K** (@galaxy4k, 893k subs) | "मनास्लु आधार शिविरबाट स्थलगत विवरण \| Galaxy News Report", https://youtu.be/3I38KYkbLzY, uploaded **26 Sep 2022, 14:52 UTC** (20:37 NPT), 2:34 | **Manaslu base camp in cloud, aired 26 Sep** (filmed that day or just before `[VERIFY]` with her): 0:10–0:18 and 0:52–1:06 (prayer flags, yellow tents, the glacier fading into fog, no people); 1:54–2:04 (vertical phone shot, tents far below in cloud). Purnima Shrestha speaking at base camp, 1:34–1:52 and 2:06–2:14 (alive, her own selfie report, named on screen "पूर्णिमा श्रेष्ठ, पर्वतारोही"). **Skip** 0:20–0:50 and 2:16–2:24 (serac and avalanche clips: source and date unknown, likely Tendi Sherpa's 24–25 Sep clip) and the studio parts | **Purnima Shrestha** (climber, at base camp; her phone footage), aired by Galaxy. Galaxy's own: the studio only | **≈11:17–11:35** "Helicopters are close… But the weather will not clear" and "One helicopter tries to land at base camp. It cannot." (the real base camp, that day, in that cloud); also the same ask as T2-2 | YouTube description of this video (API): Facebook /G4KTVNepal, Instagram @galaxy4knepal, X @Galaxy4KNepal. Email, phone and office address not found `[VERIFY]` |
+| **TV-2** | **Kantipur TV HD** (Kantipur Media Group, @kantipurtvhd, 3.8M subs) | "मनास्लु हिमालको आधार शिविरमा हिमपहिरो । Kantipur Samachar", https://youtu.be/yWTZiXPMAXA, uploaded **26 Sep 2022, 11:49 UTC** (17:34 NPT), 4:47. Also "Kantipur English News, September 27, 2022", https://youtu.be/iXOssN9rECo (6:58; Manaslu item ≈1:30–2:40) | Base camp in cloud, 1:16–1:35 and 2:00–2:19 (the same shots as Galaxy's: almost certainly the same climber's clip); a clear-day Manaslu summit, 1:12–1:15 (file shot, date unknown); a sunny slope with tents, 1:36–1:43 and 2:22–2:28 (source unknown; not 26 Sep weather). **Own camera:** the reporter's live two-way with the "GORKHA" tag, 0:24–1:10 and 1:46–1:55 (a hillside town, not the mountain). In the 27 Sep English bulletin: a Hilaree Nelson photo at 2:30 (**skip**: not theirs) | Own: studio and the Gorkha live shot. Base camp clips: a climber's (ask them who) | **≈11:40** "At 4:32 that afternoon, the newspaper *Kantipur* publishes the words of the man who runs his company" (script source S61 is their own paper): ask KMG for a **screenshot of the 26 Sep ekantipur article** on screen; the TV clips only if they confirm the filmer | KMG group page (opened, kmg.com.np/kantipur-television): Central Business Park, Thapathali, Kathmandu; +977-1-5135000; info@kmg.com.np. kantipurtv.com (opened, no contact shown). Description links: Instagram @kantipurtelevision, X @kantipurtvhd, Facebook /kantipurtelevisionnetwork. News-desk email `[VERIFY]` |
+| **TV-3** | **Ray Television HD** (@raytvhd, 8k subs: small, but the only rare footage) | "मनास्लु हिमालमा आज गएको भिषण पहिरोमा परि एकजना नेपाली पर्वतारोहीको मृत्यु…", https://youtu.be/DMPhqujXAGU, uploaded **26 Sep 2022, 17:08 UTC** (22:53 NPT), 1:34 | **Manaslu base camp filmed from a helicopter**: 0:34–1:34 (a sunny day: the tent city, the glacier, the mountain; the cabin window shows at 0:57–0:58 and 1:27–1:28, so it was shot from inside a helicopter). **Skip** 0:07–0:33 (a big serac fall above base camp, likely Tendi Sherpa's 24–25 Sep clip) | Unknown: a passenger's or pilot's clip, aired by Ray. The description credits Ray's camera team, but they were in Kathmandu | **Weather does not match 26 Sep**: never caption it as that day. Use for **~4:30–5:00** base camp between the pushes, or **15:58** "the season had gone on" (the huge 2022 base camp), with an honest caption "Manaslu base camp from a helicopter, September 2022" once the date is confirmed | YouTube description (API): "सामाखुशी - काठमाडौं", raymedianepal@gmail.com; Facebook /rayenews; raynewsdaily.com (opened, no contact page) |
+
+---
+
+### TV-1 Galaxy 4K — base camp in cloud, 26 September (with Purnima Shrestha)
+
+**What:** in "मनास्लु आधार शिविरबाट स्थलगत विवरण" (3I38KYkbLzY, 26 Sep 2022): the base camp shots 0:10–0:18, 0:52–1:06 and 1:54–2:04 (no people), and optionally a few seconds of Purnima Shrestha speaking at base camp (1:34–1:52). We need the clean file without the ticker, and **written confirmation of who owns it**. If she filmed it, Galaxy only confirms that and introduces us; the yes comes from her (send T2-2 at the same time; one combined ask is fine).
+**Beat:** **≈11:17–11:35** "Helicopters are close. Three of them, around base camp. But the weather will not clear. One helicopter tries to land at base camp. It cannot." Today this is generic cloud; this would be the real base camp on the real day. **Faces:** Purnima Shrestha (alive, her own report), only if she agrees; no name card on any other person.
+**Why:** the only footage found that shows Manaslu base camp **on (or just before) 26 Sep 2022**, in the weather that grounded the helicopters. Confirm the day with her before captioning it.
+
+**Nepali (primary; native speaker check):**
+> नमस्ते, Galaxy 4K समाचार टिम,
+> म [YOUR NAME], काठमाडौंबाट Decision Altitude नामको युट्युब डकुमेन्ट्री च्यानल चलाउँछु ([CHANNEL LINK])। म २०२२ सेप्टेम्बरको मनास्लु दुर्घटनाबारे एउटा सम्मानजनक एपिसोड बनाउँदै छु, जसमा अनुप राई र शेर्पा आरोहीहरूको कथा पनि छ।
+> तपाईंहरूको २०७९ असोज १० (२६ सेप्टेम्बर २०२२) को रिपोर्ट "मनास्लु आधार शिविरबाट स्थलगत विवरण" (https://youtu.be/3I38KYkbLzY) मा आधार शिविरको बादल लागेको दृश्य छ (०:१०–०:१८, ०:५२–१:०६, १:५४–२:०४)। मानिस नदेखिने यी करिब १५ सेकेन्ड प्रयोग गर्ने अनुमति चाहन्छु।
+> दुई कुरा सोध्न चाहन्छु: (१) यो भिडियो कसले खिचेको हो? पूर्णिमा श्रेष्ठ दिदीले हो भने उहाँसँग पनि अनुमति लिन्छु। (२) Galaxy 4K को अधिकार भएको भागका लागि लिखित अनुमति (इमेल वा लेटरहेड) दिन सक्नुहुन्छ?
+> सर्त: एउटा युट्युब एपिसोड, त्यसका Shorts र हिन्दी डब संस्करणमा मात्र, निःशुल्क र गैर-विशेष (non-exclusive) प्रयोग; स्क्रिनमा र पिन गरिएको कमेन्टमा "Footage: Galaxy 4K" (वा तपाईंले भनेको नाम) र तपाईंको भिडियोको लिंक; अर्थ बदलिने गरी सम्पादन गरिने छैन; घाइते वा शव देखिने कुनै दृश्य प्रयोग हुँदैन; विज्ञापनमा प्रयोग हुँदैन; प्रकाशनअघि लिंक पठाउँछु।
+> धन्यवाद। [YOUR NAME] · [PHONE] · [EMAIL]
+
+**English:**
+> Dear Galaxy 4K news team, I am [YOUR NAME], a documentary maker in Kathmandu ([CHANNEL LINK]). I am making a respectful episode on Manaslu, September 2022, including Anup Rai and the Sherpa climbers. Your 26 Sep 2022 report from base camp (https://youtu.be/3I38KYkbLzY) shows the camp in cloud (0:10–0:18, 0:52–1:06, 1:54–2:04), with no people. May I use about 15 seconds of it? Two questions: (1) who filmed it? If it was Purnima Shrestha, I will ask her too; (2) can you confirm in writing (email or letterhead) for the part Galaxy owns? Terms: free, non-exclusive use in one YouTube episode, its Shorts and its Hindi-dubbed version; credit "Footage: Galaxy 4K" on screen and in the pinned comment, with a link to your video; no edits that change the meaning; nothing showing injured people or bodies; no ads; I will send the link before it goes live. Thank you, [YOUR NAME] · [PHONE] · [EMAIL]
+
+**Channel:** a short Facebook/Instagram message to @galaxy4knepal asking for the news-desk email, then the letter above by email and printed at their office `[VERIFY]` the address before you go. Purnima Shrestha: see T2-2.
+
+---
+
+### TV-2 Kantipur TV HD / Kantipur Media Group — the newspaper line, and who filmed base camp
+
+**What (in order of value):** (1) permission to show a **screenshot of the ekantipur article of 26 Sep 2022** ("मनास्लुमा कम्तीमा १३ जना बेपत्ता, उद्धार उडानमा समस्या", https://ekantipur.com/news/2022/09/26/1664189221871200.html, 16:32; this is script source S61) for 3–4 s, as the source on screen; (2) the name of the climber who filmed the base camp clips in their 26 Sep report (yWTZiXPMAXA, 1:16–1:35), so we can ask that person; (3) if Kantipur TV has **its own camera footage from Samagaon or the Manaslu area that autumn** (place, weather, helicopters at Samagaon; no injured, no recovery), ~10 s of it.
+**Beat:** **≈11:40** "At 4:32 that afternoon, the newspaper *Kantipur* publishes the words of the man who runs his company. 'Anup is unconscious.'" (S61). A real Kantipur page on screen makes the line concrete without showing anyone hurt.
+**Why:** Kantipur is the source the script quotes, the biggest channel (3.8M), and the group most Nepali viewers trust; one letter covers paper and TV.
+
+**Nepali (primary; native speaker check):**
+> आदरणीय समाचार प्रमुखज्यू / डिजिटल टिम, कान्तिपुर मिडिया ग्रुप,
+> म [YOUR NAME], काठमाडौंबाट Decision Altitude युट्युब डकुमेन्ट्री च्यानल ([CHANNEL LINK]) चलाउँछु। २०२२ सेप्टेम्बरको मनास्लु दुर्घटनाबारे एपिसोडमा हामीले कान्तिपुरको २६ सेप्टेम्बरको समाचारलाई स्रोतका रूपमा उद्धृत गरेका छौं ("अनुप बेहोस छन्")।
+> तीन कुरामा अनुमति/सहयोग चाहन्छु:
+> १) ekantipur को त्यो समाचारको स्क्रिनसट ३–४ सेकेन्ड स्क्रिनमा देखाउन;
+> २) कान्तिपुर टिभीको २०७९ असोज १० को समाचार (https://youtu.be/yWTZiXPMAXA) मा आधार शिविरको बादल लागेको दृश्य (१:१६–१:३५) कसले खिचेको हो, बताइदिन, ताकि म उहाँसँग अनुमति माग्न सकूँ;
+> ३) त्यो हप्ता सामागाउँ वा मनास्लु क्षेत्रमा कान्तिपुरकै क्यामेराले खिचेको दृश्य (हिमाल, मौसम, हेलिकप्टर; घाइते वा शव नदेखिने) छ भने करिब १० सेकेन्ड।
+> सर्त: एउटा युट्युब एपिसोड, त्यसका Shorts र हिन्दी डबमा मात्र, निःशुल्क र गैर-विशेष प्रयोग; "Footage: Kantipur TV HD" / "Source: Kantipur" स्क्रिन र पिन गरिएको कमेन्टमा, तपाईंको लिंकसहित; अर्थ बदलिने सम्पादन हुँदैन; विज्ञापनमा प्रयोग हुँदैन; प्रकाशनअघि लिंक पठाउँछु। इमेल वा लेटरहेडमा लिखित जवाफ पाए आभारी हुनेछु।
+> धन्यवाद। [YOUR NAME] · [PHONE] · [EMAIL]
+
+**English:**
+> Dear News Chief / Digital team, Kantipur Media Group, I am [YOUR NAME], a documentary maker in Kathmandu ([CHANNEL LINK]). My episode on Manaslu, September 2022, quotes Kantipur's 26 Sep report as a source ("Anup is unconscious"). I would like to ask for: (1) permission to show a screenshot of that ekantipur article for 3–4 seconds; (2) the name of the person who filmed the base camp shots in your 26 Sep bulletin (https://youtu.be/yWTZiXPMAXA, 1:16–1:35), so I can ask them directly; (3) if Kantipur's own camera filmed in Samagaon or the Manaslu area that week (mountain, weather, helicopters; nothing with injured people or bodies), about 10 seconds of it. Terms: free, non-exclusive, one YouTube episode, its Shorts and its Hindi dub; credit "Footage: Kantipur TV HD" / "Source: Kantipur" on screen and in the pinned comment, with a link; no edits that change the meaning; no ads; link sent before publishing. A reply by email or on letterhead would be ideal. Thank you, [YOUR NAME] · [PHONE] · [EMAIL]
+
+**Channel:** printed letter to the KMG office (Central Business Park, Thapathali; reception +977-1-5135000), addressed to the Kantipur TV news chief and the digital head; copy to info@kmg.com.np and ask reception for the TV news desk's own email `[VERIFY]`. This also covers T3-15 for Kantipur.
+
+---
+
+### TV-3 Ray Television HD — base camp from a helicopter
+
+**What:** in DMPhqujXAGU (26 Sep 2022): the aerial shots 0:34–1:34 (base camp tents, glacier, Manaslu, filmed through a helicopter window), about 10–15 s. First ask **who filmed it and on what date**. If a pilot or passenger filmed it, Ray introduces us and the yes comes from that person (it may be Capt. Surendra Paudel, Heli Everest or Kailash: then it joins T1-4 / T2-8).
+**Beat:** the sunny weather rules out the morning of 26 Sep. Use at **~4:30–5:00** ("But at base camp, you don't stop looking up") or **15:58** ("the season had gone on", the crowd), captioned only with what is confirmed, e.g. "Manaslu base camp, September 2022". **Faces:** none (tents at a distance).
+**Why:** the only aerial of the 2022 base camp found in a Nepali source; it shows the size of that season's crowd.
+
+**Nepali (primary; native speaker check):**
+> नमस्ते, Ray Television HD समाचार टिम,
+> म [YOUR NAME], काठमाडौंबाट Decision Altitude युट्युब डकुमेन्ट्री च्यानल ([CHANNEL LINK]) चलाउँछु। २०२२ सेप्टेम्बरको मनास्लु दुर्घटनाबारे एपिसोड बनाउँदै छु।
+> तपाईंहरूको २०७९ असोज १० को समाचार (https://youtu.be/DMPhqujXAGU) मा हेलिकप्टरबाट खिचिएको मनास्लु आधार शिविरको दृश्य (०:३४–१:३४) छ। यो दृश्य कसले र कुन दिन खिचेको हो, बताइदिन सक्नुहुन्छ? Ray TV कै हो भने करिब १० सेकेन्ड प्रयोग गर्ने लिखित अनुमति (इमेल वा लेटरहेड) चाहन्छु; अरूको हो भने उहाँको सम्पर्क दिनुभए म आफैं अनुमति माग्छु।
+> सर्त: एउटा युट्युब एपिसोड, त्यसका Shorts र हिन्दी डबमा मात्र, निःशुल्क र गैर-विशेष प्रयोग; "Footage: Ray Television HD" (वा खिच्नेको नाम) स्क्रिन र पिन गरिएको कमेन्टमा, लिंकसहित; अर्थ बदलिने सम्पादन हुँदैन; मिति पक्का नभएसम्म "२६ सेप्टेम्बर" भनेर देखाइँदैन; विज्ञापनमा प्रयोग हुँदैन; प्रकाशनअघि लिंक पठाउँछु।
+> धन्यवाद। [YOUR NAME] · [PHONE] · [EMAIL]
+
+**English:**
+> Dear Ray Television HD news team, I am [YOUR NAME], a documentary maker in Kathmandu ([CHANNEL LINK]), making an episode on Manaslu, September 2022. Your 26 Sep 2022 report (https://youtu.be/DMPhqujXAGU) shows Manaslu base camp filmed from a helicopter (0:34–1:34). Could you tell me who filmed it and on what date? If Ray TV owns it, may I use about 10 seconds, with written permission by email or letterhead? If someone else filmed it, I would be grateful for their contact so I can ask them. Terms: free, non-exclusive, one YouTube episode, its Shorts and its Hindi dub; credit "Footage: Ray Television HD" (or the filmer's name) on screen and in the pinned comment, with a link; no edits that change the meaning; no "26 September" label unless the date is confirmed; no ads; link sent before publishing. Thank you, [YOUR NAME] · [PHONE] · [EMAIL]
+
+**Channel:** email raymedianepal@gmail.com (from their own video description) + Facebook /rayenews; visit the Samakhushi office if there is no reply in a week `[VERIFY]` the street address by phone first.
+
+---
+
+### How to approach a Nepali TV station
+
+1. **Who to ask.** The **news chief / news-desk head** (समाचार प्रमुख) decides on news footage; the **archive / library in-charge** finds the file; the **digital head** runs the YouTube channel and usually answers fastest. Not the anchor, not the reporter on screen, not the general info line alone (it rarely reaches the newsroom). For Kantipur, ask reception to route the letter to the TV news chief and the digital head.
+2. **Best route.** Visit the office with a **printed, signed letter** (the Nepali text above on one page, English below, the video link and the exact seconds, your phone), ask for a **received stamp/signature (दर्ता)** on your copy, and send the same letter by email the same day. A **WhatsApp or Viber note from a reporter or editor you know** at that station, saying who you are, gets a reply much faster; then send the letter so there is something formal to answer. Avoid the week of Dashain/Tihar and election days.
+3. **What to offer.** Credit **on screen and in the pinned comment**: "Footage: <channel name>" (or their exact wording), plus a **link back** to their original video; **no edits that change the meaning** (no re-voicing, no added captions that say more than the clip shows); **free, non-exclusive use in one YouTube episode, its Shorts and its Hindi dub**; no ads, no resale; the link before it goes live. Offer to tag their channel in the community post.
+4. **Ask about ownership in every letter.** Stations re-air climbers' phone clips. Ask: "Did your camera film this, or did someone send it to you?" Only the owner's yes counts; if the station did not film it, its reply should name the filmer, and the yes then comes from that person.
+5. **What written proof to get.** A reply **by email from the station's domain or the official account**, or a **letter on letterhead with a signature and stamp**, that names the video link, the seconds, the uses (episode, Shorts, Hindi dub) and the credit line. A verbal "हुन्छ" in the office counts only after the follow-up email is answered. Save it as in section 5, item 5 (`…/permissions/YYYY-MM-DD_<station>_<item>.pdf`).
+6. **If they ask for a fee.** Thank them, say plainly that the channel is new and has no budget for licences for now, and ask once whether a **credit-and-link only** arrangement is possible for a few seconds. If the answer is still a fee: **stop**, log it ("fee asked: amount, date") in the record table, tell the creator, and use the free alternative (the climber's own clip, T2-2 / T1-5, or the current placeholder). Never pay on the spot, never sign a station's standard licence form without the creator reading it, and never use the clip "because they said maybe".
