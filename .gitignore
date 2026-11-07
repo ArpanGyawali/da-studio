@@ -47,3 +47,4 @@ episodes/*/voice/**/*.mp3
 
 # Permission screenshots (private messages; kept on GPFS, never committed)
 episodes/*/visuals/permissions evidence/
+episodes/*/visuals/media_incoming/
