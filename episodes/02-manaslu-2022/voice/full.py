@@ -73,6 +73,9 @@ def detached(x, words):
     return B.fade(y, 0.01, 0.03), cut, a / SR
 
 
+NO_WIDEN = {"t05a"}     # the fixers' names as one brisk list: pace target only, no added pauses
+
+
 def est_widen(text):
     inner = text.rstrip(' ."?!…')
     return sum(L.AP_WIDEN.get(m, 0) for m in re.findall(r"…|\.\.\.|[,:;.]", inner))
@@ -83,7 +86,7 @@ def tempo_ap(r, t):
     p = t["pros"]
     if not target:
         return min(L.A_TEMPO, max(0.84, L.AP_MAX_WPM / p["wpm"]))
-    rate = p["words"] / (p["span_s"] + est_widen(r["text"])) * 60
+    rate = p["words"] / (p["span_s"] + (0 if r["id"] in NO_WIDEN else est_widen(r["text"]))) * 60
     lo = 0.75 if "LOW" in r["cues"] else 0.80
     return min(1.0, max(lo, target / rate))
 
@@ -92,7 +95,7 @@ def cost_ap(r, t, med):
     p = t["pros"]
     tempo = tempo_ap(r, t)
     target = L.ap_target(r) or B.A_TARGET
-    rate = p["words"] / (p["span_s"] + (est_widen(r["text"]) if L.ap_target(r) else 0)) * 60 * tempo
+    rate = p["words"] / (p["span_s"] + (est_widen(r["text"]) if L.ap_target(r) and r["id"] not in NO_WIDEN else 0)) * 60 * tempo
     c, _, flags = B.cost("A", r, t, med)
     c -= 4.0 * abs(math.log(p["wpm"] * L.A_TEMPO / B.A_TARGET))      # replace A's pace term
     c += (10.0 if L.ap_target(r) else 4.0) * abs(math.log(rate / target))   # pace is the point of the slow lines
@@ -157,7 +160,7 @@ def line_audio(r, pk):
     x, cut, off = detached(B.read(tk), words)
     words = [[w, s - off, e - off, pr] for w, s, e, pr in words]
     added = 0.0
-    if L.ap_target(r):
+    if L.ap_target(r) and r["id"] not in NO_WIDEN:
         x, added = B.widen(x, words, "AP")
     return B.atempo(x, float(pk["tempo"])), cut, added
 
@@ -181,7 +184,7 @@ def sequence(alts=()):
     return rows
 
 
-FROZEN = FULL / "timeline_AP_v53.csv"   # v5.4 restructure (7 Nov): every kept line keeps its v5.3 gap exactly
+FROZEN = FULL / "timeline_AP_v54.csv"   # v5.5 (8 Nov; v5.4 used v5.3): every kept line keeps its previous gap exactly
 
 
 def assemble(rows, pk, tag=""):

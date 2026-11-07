@@ -240,6 +240,8 @@ def gap_after(r, v, nxt, rng):
         return para + 0.5
     if a == "~":
         return rng.uniform(0.25, 0.35)
+    if a == "ROLL":
+        return rng.uniform(0.12, 0.18)
     if a == "NAME":
         return {"A": 1.0, "AP": 1.0, "B": 0.8, "C": 1.0}[v]
     if a.startswith("BEAT"):
@@ -365,7 +367,7 @@ AP_WIDEN = {",": 0.28, ":": 0.32, ";": 0.32, ".": 0.32, "…": 0.42}   # [SLOW]/
 # Chatterbox's own pace. d22 also gets a pace target (round 1 ran 282 wpm on a five-word reveal).
 AP_OVERRIDE = {"p02": (0.62, 0.12, 0.72), "f03": (0.72, 0.12, 0.75), "f06": (0.72, 0.12, 0.75),
                "d22": (0.80, 0.15, 0.75)}
-AP_TARGET_EXTRA = {"d22": 150, "k12a": 135}   # k12a = N1 (v5.4), "taut, quiet, ~135 wpm"
+AP_TARGET_EXTRA = {"d22": 150, "k12a": 135, "t05a": 160}   # t05a: the four fixers as one line, ~3 s (v5.5)   # k12a = N1 (v5.4), "taut, quiet, ~135 wpm"
 AP_MAX_WPM = 190     # any other line: tempo eases a take faster than this (after 0.92) down to it, not below 0.84
 
 

@@ -66,12 +66,9 @@ l04,3007,1,1,,,A slope they knew.,0.34,0.92,199.2,8.82,4.31,,calm,0.66,0.25,0.75
 l05,1007,1,1,,,and other people nearby.,0.59,0.92,200.9,5.72,4.42,,calm,0.66,0.25,0.75,
 l06,3007,1,1,,,"The best trained victims, on a slope they knew and with other people near, walked past more warning signs.",0.25,0.92,201.1,11.4,7.97,,calm,0.66,0.25,0.75,
 l07,7,1,1,,,"On average, they walked into three to four more clear danger signs than when those things were missing.",0.28,0.92,187.5,7.6,7.91,,calm,0.66,0.25,0.75,
-l08,3007,1,1,,,"Most days this shortcut works, and busy slopes can be a little safer.",0.23,0.92,186.6,8.8,7.52,,calm,0.66,0.25,0.75,
 l09,2007,1,1,,,But it tells you about people.,0.64,0.92,204.1,12.9,5.62,,calm,0.66,0.25,0.75,
 l10,1007,1,1,,,It does not tell you about the snow.,0.45,0.85,223.5,12.0,6.71,,calm,0.66,0.25,0.75,
 l11,2007,1,1,,,"And on Manaslu, the signs of people were everywhere, a rope to the top, a team that had stood there, a crowd moving up.",0.4,0.92,203.4,9.37,7.6,,calm,0.66,0.25,0.75,
-l12,2007,1,1,,,None of this tells us what was in her mind.,1.48,0.84,292.4,9.81,7.93,,calm,0.66,0.25,0.75,
-l13,3007,1,1,,,It tells us what pulls on all of us.,1.09,0.84,238.9,4.5,6.78,,calm,0.66,0.25,0.75,
 u01,7,1,1,,,Every episode on this channel breaks down one life or death decision.,0.78,0.92,157.5,12.45,7.82,,calm,0.66,0.25,0.75,
 u02,1007,1,1,,,Subscribe so you don't miss the next one.,0.89,0.84,249.2,12.97,10.23,,calm,0.66,0.25,0.75,
 u03,7,1,1,,,"Now, back to Camp Three.",0.47,0.92,196.4,9.87,5.5,,suspense,0.76,0.22,0.75,
@@ -109,7 +106,7 @@ k09,3007,1,1,,,"Today, those ropes are right at her boots.",0.16,0.92,189.6,11.2
 k10,5007,1,1,,,Freshly laid.,0.8,0.92,171.5,5.74,5.75,,suspense,0.76,0.22,0.75,
 k11,2007,1,1,,,Anchored in the snow.,0.53,0.9,211.1,12.31,7.53,,suspense,0.76,0.22,0.75,
 k12,2007,1,1,,,Unclipping from them means trading a lifeline for two metal edges on that same knife-edge ridge.,0.6,0.92,169.4,8.5,7.71,,suspense,0.76,0.22,0.75,
-k12a,102007,8,4,,,"Below her skis, the ridge drops away on both sides.",0.13,0.923,157.0,8.7,9.38,,suspense+slow,0.76,0.18,0.75,135
+k12a,102007,1,1,,,"Below her skis, the ridge drops away on both sides.",0.13,0.923,157.0,8.7,9.38,,suspense+slow,0.76,0.18,0.75,135
 k13,7,1,1,,,Morrison later wrote down what happened next.,0.77,0.92,179.9,4.37,2.57,,suspense,0.76,0.22,0.75,
 k14,5007,1,1,,transitioned -> transition,We quickly transition from climbing to skiing in cold and wind with a plan to ski around the corner and regroup with our Sherpa team.,0.74,0.92,200.5,10.76,7.81,,suspense,0.76,0.22,0.75,
 k15,4007,1,1,,,"He wrote, I skied first, and after a few turns Hilaree followed,",0.83,0.8,194.5,10.6,6.08,,suspense+slow,0.76,0.18,0.75,132
@@ -117,7 +114,7 @@ f01,5007,1,1,,,Morrison said she triggered a small avalanche as she followed him
 f02,5007,1,1,,,"In his words, she was swept off her feet and carried down a narrow snow slope down the south side of the mountain.",0.03,0.92,155.4,12.23,8.09,,suspense+slow,0.76,0.18,0.75,132
 f03,202007,1,1,,,"He wrote that she fell over 5,000 feet.",0.72,0.8,170.8,4.0,8.22,,suspense+r2,0.72,0.12,0.75,135
 q02,1007,1,1,,,"He wrote, I did everything I could to locate her but was unable to go down the face as I hoped to find her alive.",0.81,0.84,230.3,10.34,7.51,,calm,0.66,0.25,0.75,
-f03b,103007,8,8,,,"About 15 minutes later, her expedition company gets the call.",0.43,0.828,176.4,5.76,5.98,,suspense+slow,0.76,0.18,0.75,135
+f03b,103007,1,1,,,"About 15 minutes later, her expedition company gets the call.",0.43,0.828,176.4,5.76,5.98,,suspense+slow,0.76,0.18,0.75,135
 f04,4007,1,1,,,Hilaree Nelson does not survive the fall.,-2.03,0.839,150.2,9.6,7.3,,suspense+reveal,0.66,0.18,0.72,126
 f05,3007,1,1,,,Only Morrison has given a full first-hand account.,0.02,0.878,153.7,10.08,7.71,,suspense+slow,0.76,0.18,0.75,135
 f06,203007,1,1,,,And the first reports will not agree with him.,1.75,0.8,190.7,8.55,8.96,,suspense+r2,0.72,0.12,0.75,135
@@ -152,14 +149,12 @@ a18,2007,1,1,,,And one of them was nearly forgotten.,0.37,0.844,225.2,11.19,9.44
 a19,501007,1,1,,,"The climbing journalist Alan Arnette wrote, Lost in the press is the death of 34-year-old Anup Rai.",1.04,0.92,180.7,7.82,6.19,,calm,0.66,0.25,0.75,
 z01,7,1,1,,,Many people who hear this story ask one question first.,0.34,0.92,198.7,9.27,7.64,,calm,0.66,0.25,0.75,
 z02,1007,1,1,,,Why would an expert ski a slope like that at all?,1.19,0.92,190.5,3.5,5.63,noise after words 0.49 s,calm,0.66,0.25,0.75,
-n01,3007,1,1,,,"Part of the answer is simple, she was one of the best in the world at it.",1.13,0.84,269.4,9.66,6.63,,calm,0.66,0.25,0.75,
 n02,7,1,1,,,But does skill keep you safe?,0.73,0.92,194.1,11.5,8.14,noise before words 0.45 s,calm,0.66,0.25,0.75,
 n03,7,1,1,,,"Researchers in the United States studied the Himalayan Database, almost 24,000 climbers over 40 years.",1.4,0.92,146.3,10.16,6.3,,calm,0.66,0.25,0.75,
 n05,102007,1,1,,climbs -> climes,But a veteran of many climes was no more and no less likely to die than someone on a first expedition.,0.7,0.92,184.2,10.04,7.1,,calm,0.66,0.25,0.75,
 n06,2007,1,1,,,"The researchers suggest one reason, as climbers learn, they may choose harder goals.",0.48,0.92,179.1,8.46,7.47,,calm,0.66,0.25,0.75,
 n07,4007,1,1,,,"In 2019, Nelson said something close to this, learning to control fear allowed me to push myself deeper into adventures and deeper into harder objectives.",0.56,0.92,171.5,7.9,6.26,,calm,0.66,0.25,0.75,
 n08,2007,1,1,,,"And one group is missing from that study. It left out the hired high altitude workers, many of them Sherpas.",0.2,0.92,187.9,9.01,7.77,,calm,0.66,0.25,0.75,
-n09,1007,1,1,,,Their risk is not in those numbers.,0.68,0.84,239.5,9.5,5.7,,calm,0.66,0.25,0.75,
 n10,7,1,1,,,"Skill is real, and it makes hard things possible.",0.47,0.907,209.5,15.6,7.35,,calm,0.66,0.25,0.75,
 n11,1007,1,1,,,So the line of too much keeps moving.,0.06,0.92,189.9,9.44,8.08,,calm,0.66,0.25,0.75,
 q03a,301007,1,1,,,He skied down to base camp.,0.54,0.854,222.6,13.66,8.29,,calm,0.66,0.25,0.75,
@@ -171,10 +166,10 @@ q10,3007,1,1,,,She was cremated at Swayambhunath here in Kathmandu.,0.93,0.92,15
 w01,7,1,1,,,"But the mountain was not finished. On the 2nd of October, another avalanche killed Dawa Chhiring Sherpa between Camp One and Camp Two.",1.06,0.92,175.7,8.66,7.87,,calm,0.66,0.25,0.75,
 w03,703007,1,1,,,"Months later, Anup Rai's widow, Lalita Rai, told the Thomson Reuters Foundation,",1.18,0.92,153.2,7.97,6.87,,calm,0.66,0.25,0.75,
 w04,2007,1,1,,,I don't have any income. My life is broken.,0.34,0.841,225.9,11.1,8.27,,calm,0.66,0.25,0.75,
-w08b,303007,8,8,,,Pur Bahadur Yukta Gurung from Laprak kept climbing.,1.36,0.92,156.0,7.6,6.71,,calm,0.66,0.25,0.75,
+w08b,303007,1,1,,,Pur Bahadur Yukta Gurung from Laprak kept climbing.,1.36,0.92,156.0,7.6,6.71,,calm,0.66,0.25,0.75,
 w09,3007,1,1,,,"In July, 2026, he died in an avalanche on Broad Peak in Pakistan with Nirmal Purja and eight others.",0.36,0.92,199.7,8.8,8.63,,calm,0.66,0.25,0.75,
 w10,5007,1,1,,,He was 37.,0.55,0.92,183.0,6.25,7.47,,calm,0.66,0.25,0.75,
-w12,2007,8,6,,,"And Manaslu, in September 2026, two climbers died in an avalanche at Camp Three.",0.8,0.92,171.0,10.73,7.39,,calm,0.66,0.25,0.75,
+w12,2007,1,1,,,"And Manaslu, in September 2026, two climbers died in an avalanche at Camp Three.",0.8,0.92,171.0,10.73,7.39,,calm,0.66,0.25,0.75,
 w13,7,1,1,,,"This time, the outfitters closed the season and 493 permit holders went home.",0.13,0.92,185.1,10.9,6.42,,calm,0.66,0.25,0.75,
 w14,1007,1,1,,,"Four years earlier, the season had gone on.",0.18,0.92,195.3,12.91,10.96,,calm,0.66,0.25,0.75,
 x01,1007,1,1,,,Hilaree Nelson knew how to walk away from a mountain.,0.16,0.92,187.3,9.48,5.35,,calm,0.66,0.25,0.75,

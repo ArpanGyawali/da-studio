@@ -339,7 +339,7 @@ No faces of real people (no WEF frame of Nelson: it reads as using her face to s
 [Comment prompt card: "Walk away, or go back up? Tell us in the comments."]
 
 <!-- CREATOR APPROVES WORDING: closing next-episode + subscribe line. Next episode = Trishuli flood 2026 (planned); line commits to no details. -->
-> Next on Decision Altitude: a flood, a school, and one decision. Subscribe, so you're there for the next decision.
+> Next on Decision Altitude: another decision that decided everything. Subscribe, so you're there for the next decision. <!-- v5.5: non-committal (creator, 8 Nov); next topic chosen later -->
 
 > Before we leave Manaslu, there is one last thing worth remembering.
 > Three people lost their lives on this mountain in the autumn of 2022. (S1)

@@ -350,3 +350,18 @@ Notes:
   - Word check on the finished master: the new lines and every neighbour of an insertion, move or removal (26
     lines) match the script (`full/fullcheck_subset.txt`).
   - Rejected takes and the takes of removed lines are deleted.
+
+## 8 Nov: script v5.5 (no new recordings)
+
+- **Removed:** l08 ("Most days, this shortcut works…"), l12–l13 ("None of this tells us…"), n01 ("Part of the
+  answer is simple…") and n09 ("Their risk is not in those numbers."). Their takes are deleted.
+  - l11 now ends lens 1 with the 1.1 s paragraph gap that l13 had before the subscribe line.
+- **Fixers' names** (t05–t08) now run as one quick roll: 0.12 / 0.13 / 0.14 s between the names (were 1.0 s; new
+  `ROLL` cue).
+  - The group lasts 4.97 s (was 7.57 s), with the 0.63 s gap before and 1.1 s after unchanged.
+  - The name takes themselves are unchanged. They are slowish one-word reads; a faster roll would need new takes.
+- **Unchanged:** every other take and gap (from `full/timeline_AP_v54.csv`).
+- **Results:**
+  - Length: 994.7 s (**16:35**), 2,228 words. Lens 1: 62.4 s (was 74.2); lens 2: 48.6 s (was 56.6).
+  - Seam check: 200/200 gaps on plan, nothing in any gap, no clicks.
+  - Word check of the names and every neighbour of a cut: all match.

@@ -1,2 +1,2 @@
-202 lines checked (subset); 0 with word differences
-n05 name/accepted climbs -> climes | heard: But a veteran of many climes was no more and no less likely to die than someone on a first expedition.
+197 lines checked (subset); 0 with word differences
+t08 name/accepted chettar -> chhitter | heard: Dawa Chhitter.

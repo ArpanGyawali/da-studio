@@ -1,6 +1,6 @@
 # Recording copy: Manaslu 2022 (episode 02), English narration
 
-From `../script.md` **draft v5.4 (7 Nov: fall sequence strengthened, aftermath tightened; new lines N1–N4)**; was v5.3 (v5.2 + the four approved tweaks): cold open Option A, promise, beats 2–7, both lenses, both
+From `../script.md` **draft v5.5 (8 Nov: four lens lines cut, fixers' names as one quick roll)**; v5.4 (7 Nov: fall sequence strengthened, aftermath tightened; new lines N1–N4); was v5.3 (v5.2 + the four approved tweaks): cold open Option A, promise, beats 2–7, both lenses, both
 subscribe lines and the memorial, in order. Source IDs, HTML comments, on-screen text, options B/C and production
 notes are left out. **Wording is the script's; nothing is reworded.** Only the spoken forms of numbers and times
 are written out (below), one comma is added inside two long quotes for breath (marked †), and the quote marks stay
@@ -21,7 +21,7 @@ the same reference as episode 01). Never the creator's clone, never the Chatterb
 - **after** = the quiet after the line (the timing sheet, `timing_sheet.csv`, gives seconds per variant):
   blank = phrase gap inside a paragraph · `¶` = paragraph gap · `PAUSE` = paragraph gap + 0.5 s ·
   `BEAT n` = exactly n s of quiet · `HOLD n` = n s of picture with no words, plus 0.5 s either side ·
-  `NAME` = gap inside a name roll · `~` = a comma join inside one sentence (0.25–0.35 s) ·
+  `NAME` = gap inside a name roll · `ROLL` = a quick name roll, 0.12–0.18 s (v5.5, the four fixers) · `~` = a comma join inside one sentence (0.25–0.35 s) ·
   `MIDROLL` = chapter end (2 s in the narration file; the ad slot is in the edit) · `END` = end of the file.
 - Music cues ([DROP MUSIC], [MUSIC IN], [ROOM], [STING]) are listed in the timing sheet for the edit; they are
   never spoken and never in the TTS text.
@@ -172,12 +172,9 @@ capitals. Whisper cannot judge any of these: **every name needs a human listen.*
 | l05 |  | And other people nearby. |  |
 | l06 |  | The best-trained victims, on a slope they knew and with other people near, walked past more warning signs. |  |
 | l07 |  | On average, they walked into three to four more clear danger signs than when those things were missing. |  |
-| l08 |  | Most days, this shortcut works, and busy slopes can be a little safer. |  |
 | l09 |  | But it tells you about people. |  |
 | l10 |  | It does not tell you about the snow. |  |
-| l11 |  | And on Manaslu, the signs of people were everywhere: a rope to the top, a team that had stood there, a crowd moving up. |  |
-| l12 |  | None of this tells us what was in her mind. |  |
-| l13 |  | It tells us what pulls on all of us. | ¶ |
+| l11 |  | And on Manaslu, the signs of people were everywhere: a rope to the top, a team that had stood there, a crowd moving up. | ¶ |
 | u01 |  | Every episode on this channel breaks down one life-or-death decision. |  |
 | u02 |  | Subscribe so you don't miss the next one. | BEAT 1 |
 | u03 | TENSE | Now, back to Camp Three. | END |
@@ -190,10 +187,7 @@ capitals. Whisper cannot judge any of these: **every name needs a human listen.*
 | t02 |  | The rope-fixing team is climbing to the top again. |  |
 | t03 |  | Their company, Elite Exped, says it plainly: the snow "had buried the rope and made it dangerous." |  |
 | t04 |  | So four of them go back up. |  |
-| t05 | NAME | Pam Dorjee. | NAME |
-| t06 | NAME | Karma Gelje. | NAME |
-| t07 | NAME | Pasang Nima. | NAME |
-| t08 | NAME | Dawa Chettar. | ¶ |
+| t05a | NAME | Pam Dorjee, Karma Gelje, Pasang Nima, Dawa Chettar. | ¶ |
 | t09 |  | They climb to the top again. |  |
 | t10 |  | They fix new ropes. |  |
 | t11 |  | One line for going up. |  |
@@ -289,14 +283,12 @@ capitals. Whisper cannot judge any of these: **every name needs a human listen.*
 
 | id | cue | text | after |
 | --- | --- | --- | --- |
-| n01 |  | Part of the answer is simple: she was one of the best in the world at it. |  |
 | n02 |  | But does skill keep you safe? |  |
 | n03 |  | Researchers in the United States studied the Himalayan Database, almost twenty-four thousand climbers over forty years. |  |
 | n05 |  | But a veteran of many climbs was no more and no less likely to die than someone on a first expedition. |  |
 | n06 |  | The researchers suggest one reason: as climbers learn, they may choose harder goals. |  |
 | n07 | QUOTE | In twenty nineteen, Nelson said something close to this: learning to control fear "allowed me to push myself deeper into adventures and deeper into harder objectives." |  |
 | n08 |  | And one group is missing from that study: it left out the hired high-altitude workers, many of them Sherpas. |  |
-| n09 |  | Their risk is not in those numbers. |  |
 | n10 |  | Skill is real, and it makes hard things possible. |  |
 | n11 |  | So the line of "too much" keeps moving. | END |
 
