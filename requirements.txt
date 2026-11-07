@@ -20,3 +20,4 @@ pyloudnorm==0.2.0
 #   https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/
 librosa==0.11.0         # candidate analysis + library re-cuts (music/analyse_candidates.py, prepare_library.py)
 #   + Rubber Band 4.0 CLI from conda-forge (time-stretch, pitch kept): conda install -p <node22> -c conda-forge rubberband
+yt-dlp==2026.10.26     # fetch YouTube clips (CC BY / permitted / private review only)

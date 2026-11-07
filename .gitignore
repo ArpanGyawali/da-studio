@@ -44,3 +44,6 @@ data/*.jpg
 # Episode narration audio (rendered; never committed)
 episodes/*/voice/**/*.wav
 episodes/*/voice/**/*.mp3
+
+# Permission screenshots (private messages; kept on GPFS, never committed)
+episodes/*/visuals/permissions evidence/
