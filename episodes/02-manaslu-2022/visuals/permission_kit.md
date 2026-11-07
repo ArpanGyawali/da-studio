@@ -110,6 +110,8 @@ T3-1 The North Face press · T3-2 Mark Horrell · T3-3 Jackson Groves (true-summ
 
 ### T1-3 Gabriel Tarso — the 26 September video, safe seconds only
 
+> **Update 7 Nov 2026 (review-cut check):** the moving footage shows people lying in the debris and one being dug out — fails the sensitivity rule. Do NOT ask for the 26 Sep video. Ask Gabriel only for his base-camp photos of that week (Hilaree and Jim, the Elite Exped Sherpas, tents/weather) and, if he likes, a photo of himself on the mountain.
+
 **What:** his Instagram post Ci-vgErpwwf (26/27 Sep 2022; "Crédito: Gabriel Tarso 26.set.22" on UOL's re-edit https://youtu.be/yzhRIp-yMfM). From the frames, ask only for: (a) the slope and the avalanche cloud **before it reaches anyone**; (b) the climbers digging, **seen wide** (no buried face, no injured person); (c) him on the slope after it, alive (if he wants his face shown). Plus any 2022 base camp stills he shot (he is a professional photographer, filming for Maciel), especially of Hilaree and Jim, or the Elite Exped Sherpas.
 **Beat:** **10:21–11:17** "The same hour": "More than thirteen people are swept away" (now V18, an Everest 2022 cloud) and "The climbers nearby start digging… [Gabriel Tarso and his Sherpa, Dawa]" (now a people-free placeholder). **Faces:** Tarso; Dawa Sherpa (alive). The name card stays off any frame where a person other than Tarso is seen.
 **Why:** the only first-person footage of 26 Sep from someone who helped. It shows the turn and the Sherpa side together.
