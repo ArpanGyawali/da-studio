@@ -1,0 +1,1554 @@
+{
+ "c01": {
+  "text": "बाईस सितंबर, दो हज़ार बाईस। मनास्लु की ऊँचाई पर, हिलारी नेल्सन ने एक कड़ा फ़ैसला लिया।",
+  "hi": "22 सितमबर 2020 मनासलो की उचाई पर हिलारी नेलसन ने एक करा फैस्ला लिया",
+  "en": "On 22nd September 2022, at the height of Manasloh, Hillary Nielsen made a big decision.",
+  "word_acc": 0.419,
+  "cer": 0.317,
+  "mtime": 1794129534.9955978
+ },
+ "p01a": {
+  "text": "और लगभग उसी वक़्त, उनसे हज़ार मीटर नीचे, एक और ढलान क्यों टूटी?",
+  "hi": "और लबबग उसी वक्त उन्से हाजार मीटर नीछे एक और दलान क्यो तूटी",
+  "en": "And at the same time, 1000 meters below them, another hole was broken.",
+  "word_acc": 0.6,
+  "cer": 0.152,
+  "mtime": 1794129535.079277
+ },
+ "s06": {
+  "text": "लगातार नाकाम सफ़रों के बाद, उन्होंने दो साल तक बड़े एक्सपीडिशन छोड़ दिए।",
+  "hi": "लगातार नाकाम सफ्रों के बात उनोने दो साल तब बड़े एकस्पीटीशन चोर दिये",
+  "en": "After a long and difficult journey, he left a long expedition for two years.",
+  "word_acc": 0.577,
+  "cer": 0.2,
+  "mtime": 1794129535.2865887
+ },
+ "r05": {
+  "text": "पतझड़ में, उन्नीस सौ छिहत्तर के बाद, पैंतालीस साल तक, उस पर कोई खड़ा ही नहीं हुआ।",
+  "hi": "पत्जर में, उन्निस्व्ष्ट्टर के बाद, पैटालिस साल तक उसपर कोई कह़ा ही नहीं हूँँ.",
+  "en": "After 1976, no one stood against it for 45 years.",
+  "word_acc": 0.607,
+  "cer": 0.282,
+  "mtime": 1794129535.4375887
+ },
+ "r13": {
+  "text": "पर बर्फ़ नहीं रुकी।",
+  "hi": "पर बर्फ नहीं रूकी",
+  "en": "But the snow did not stop.",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1794129535.5731878
+ },
+ "d08": {
+  "text": "पार्टनर जिम मॉरिसन ने, चार शब्दों में कहा: पहाड़ ने ना कहा।",
+  "hi": "पार्टनर जिम मुरिसन ने चार शब्दो मे कहा, पाहार ने ना कहा.",
+  "en": "Partner Jim Morrison said it in four words. The mountain did not say it.",
+  "word_acc": 0.85,
+  "cer": 0.037,
+  "mtime": 1794129535.6899188
+ },
+ "d16": {
+  "text": "उन्होंने पहाड़ की बात सुनी, और वो ज़िंदा थीं।",
+  "hi": "उनहो ने पहार की बाद सुनी और वो जिन्दा तीं",
+  "en": "He heard about the mountain and he was alive.",
+  "word_acc": 0.6,
+  "cer": 0.222,
+  "mtime": 1794129535.8112502
+ },
+ "d24": {
+  "text": "जिस ढलान को चार दिन पहले बहुत ख़तरनाक कहा था, उसी पर वो फिर चढ़ रही हैं।",
+  "hi": "जिस दलान को चार दिन पहले बहुत खतरनाग कहाता, उसी पर वो फिल च़र रही है",
+  "en": "The dam, which was said to be very dangerous four days ago, is now on fire.",
+  "word_acc": 0.792,
+  "cer": 0.139,
+  "mtime": 1794129535.9063816
+ },
+ "l05": {
+  "text": "और आसपास, दूसरे लोग।",
+  "hi": "और आस्पास तुस्रे लोग",
+  "en": "or ASPAS, DUSRELOG.",
+  "word_acc": 0.286,
+  "cer": 0.091,
+  "mtime": 1794129536.0411882
+ },
+ "u03": {
+  "text": "अब चलिए, वापस कैंप थ्री।",
+  "hi": "अब चलिये वापस कैंप त्री",
+  "en": "Now let's go back to Camp 3.",
+  "word_acc": 0.778,
+  "cer": 0.167,
+  "mtime": 1794129536.1474874
+ },
+ "t11": {
+  "text": "एक लाइन, ऊपर जाने की।",
+  "hi": "एक लाईन उपर जाने की",
+  "en": "one line goes up.",
+  "word_acc": 0.714,
+  "cer": 0.182,
+  "mtime": 1794129536.2220247
+ },
+ "t19": {
+  "text": "ठंड। हवा।",
+  "hi": "तन्द हवा",
+  "en": "Tundhawa.",
+  "word_acc": 0.333,
+  "cer": 0.75,
+  "mtime": 1794129536.3197672
+ },
+ "k04": {
+  "text": "ठीक चोटी से स्की करना, यही तो इस एक्सपीडिशन का मक़सद है।",
+  "hi": "तीट चोटी से स्की करना यही तो इस एकसपीटीशन का मकसद है",
+  "en": "This is the purpose of this expedition.",
+  "word_acc": 0.722,
+  "cer": 0.107,
+  "mtime": 1794129536.4481912
+ },
+ "k12a": {
+  "text": "उनकी स्की के नीचे, धार दोनों तरफ़, गहरी गिरती है।",
+  "hi": "उनकिस की के नीचे दार दोनो तरव गेहरी गिरती है",
+  "en": "There is a deep fall on both sides of the spine.",
+  "word_acc": 0.733,
+  "cer": 0.091,
+  "mtime": 1794129536.5612404
+ },
+ "f03b": {
+  "text": "क़रीब पंद्रह मिनट बाद, उनकी एक्सपीडिशन कंपनी को कॉल आता है।",
+  "hi": "करीब पन्द्रा मिनद्बाद उनकी एक्ष्पिटिशन कमपनी को खाल आता है",
+  "en": "After about 15 minutes, his expedition company gets a call.",
+  "word_acc": 0.571,
+  "cer": 0.226,
+  "mtime": 1794129536.6873734
+ },
+ "h06": {
+  "text": "पास के क्लाइंबर्स, खोदने लगते हैं।",
+  "hi": "पासके क्लीमबर्ज खोदने लकते है",
+  "en": "Pass climbers start digging.",
+  "word_acc": 0.5,
+  "cer": 0.188,
+  "mtime": 1794129536.7631204
+ },
+ "a02": {
+  "text": "चौंतीस साल के, पूर्वी नेपाल के संखुवासभा से।",
+  "hi": "च्छान्तिज् साल के पुर्वी नेपाल के संख्वा सबह से",
+  "en": "34-year-old former Nepal's Sankhubha Sabha.",
+  "word_acc": 0.778,
+  "cer": 0.263,
+  "mtime": 1794129536.8703268
+ },
+ "a10": {
+  "text": "उस दोपहर चार बजकर बत्तीस पर, अख़बार कान्तिपुर छापता है, उनकी कंपनी चलाने वाले के शब्द।",
+  "hi": "उस दोपहर चार बजकर बतिस पर अखबार कान्तिपृर छबता है, उनकी कमपनी चलाने वाले के शब्द",
+  "en": "On that afternoon at 4.30 pm, the newspaper Kantipur publishes the words of the company's owner.",
+  "word_acc": 0.833,
+  "cer": 0.065,
+  "mtime": 1794129536.956056
+ },
+ "a19": {
+  "text": "क्लाइंबिंग पत्रकार ऐलन आर्नेट ने लिखा: प्रेस में खो गई है, चौंतीस साल के अनुप राई की मौत।",
+  "hi": "प्लाइ्म्बिंब्प्ट्रकार एलं आरनेट लिखा प्रेस में खो गगाई है चाँँतिछ साब के अनुप्राई की मुद्द",
+  "en": "Climbing journalist Alan Arnett has written that the press has lost the death of the 34-year-old Anuprayi.",
+  "word_acc": 0.571,
+  "cer": 0.286,
+  "mtime": 1794129537.0825949
+ },
+ "n08": {
+  "text": "और उस स्टडी में एक ग्रुप है ही नहीं: ऊँचाई पर मज़दूरी करने वाले वर्कर्स, जिनमें कई शेर्पा हैं।",
+  "hi": "उचाई पर मज्दूरी करने वाले वरकर्स जिन में कईश्यर्पा है",
+  "en": "and there is not a single group in that study. Workers who work hard for higher education in which there are many cities.",
+  "word_acc": 0.29,
+  "cer": 0.4,
+  "mtime": 1794129537.2302506
+ },
+ "q10": {
+  "text": "उनका अंतिम संस्कार, यहीं काठमाडौं के स्वयम्भूनाथ में हुआ।",
+  "hi": "उनका अन्तिम शंशकार, यही कातमाडो के स्वेम भूनात मे हूँधु।",
+  "en": "Their last culture was in Kathmandu's own culture.",
+  "word_acc": 0.571,
+  "cer": 0.259,
+  "mtime": 1794129537.3475063
+ },
+ "w13": {
+  "text": "इस बार, आउटफ़िटर्स ने सीज़न बंद कर दिया, और चार सौ तिरानवे परमिट वाले, घर लौट गए।",
+  "hi": "इस भार, अट्विटर्स ने सीजन बंद कर दिया, और चार्सो ती रानवे परमिट वाले गर लोड गये.",
+  "en": "This time, Outfitters stopped the season and returned home with 433 permits.",
+  "word_acc": 0.793,
+  "cer": 0.167,
+  "mtime": 1794129537.515316
+ },
+ "x07": {
+  "text": "चार दिन पहले, आपके मन ने कहा था, ये ढलान बहुत ख़तरनाक है।",
+  "hi": "चार दिन पहले आपके मनने कहाता, ये द्हलान बहुत खतरनाख है",
+  "en": "Four days ago, your mind said that this dhalan is very dangerous.",
+  "word_acc": 0.667,
+  "cer": 0.138,
+  "mtime": 1794129537.6081975
+ },
+ "e01": {
+  "text": "Decision Altitude पर अगली बार, एक और फ़ैसला, जिसने सब तय किया।",
+  "hi": "this is an altitude पर अगली बार एक और फैसला जिसने सब तै किया",
+  "en": "This is an altitude per ugly bar a core Faisal who's nice sub take your",
+  "word_acc": 0.929,
+  "cer": 0.043,
+  "mtime": 1794129537.6916358
+ },
+ "o07": {
+  "text": "वो क्लाइंबर्स, जिन्होंने दबे लोग खोद निकाले,",
+  "hi": "वो क्लामबस जिनोने दबे लोग खोड निकाले",
+  "en": "the climb bus which they took out by themselves.",
+  "word_acc": 0.722,
+  "cer": 0.2,
+  "mtime": 1794129537.777409
+ },
+ "c02": {
+  "text": "वो रुक गईं।",
+  "hi": "वो रुग गई",
+  "en": "VORU GAYE",
+  "word_acc": 0.75,
+  "cer": 0.2,
+  "mtime": 1794129535.0037758
+ },
+ "p01b": {
+  "text": "और उसने वो जान क्यों ली, जिसकी ख़बर, दुनिया में मुश्किल से छपी?",
+  "hi": "और उसने वो जान क्यों लिए जिसकी खबर दूनिया में मुष्किल से चबी",
+  "en": "And why did he take that life, whose news was published in the world with difficulty?",
+  "word_acc": 0.857,
+  "cer": 0.143,
+  "mtime": 1794129535.0901544
+ },
+ "s07": {
+  "text": "म्यांमार की दूर-दराज़ चोटी काकाबो राज़ी पर, बाद में उन्होंने ये कहा।",
+  "hi": "म्यामार की दूर दराज चोटी काकाखो राजी पर, बार में उनोनी ये कहा.",
+  "en": "He later said, on the small Kakaobo Raji, which is far away from Myanmar.",
+  "word_acc": 0.88,
+  "cer": 0.103,
+  "mtime": 1794129535.2973661
+ },
+ "r06": {
+  "text": "सितंबर दो हज़ार इक्कीस तक।",
+  "hi": "सितमबर 2021 तक",
+  "en": "September 2021.",
+  "word_acc": 0.2,
+  "cer": 0.643,
+  "mtime": 1794129535.4456234
+ },
+ "d01": {
+  "text": "बीस सितंबर तक, पहाड़ के ऊपरी हिस्से पर, तीन फ़ुट तक नई बर्फ़ जम चुकी थी।",
+  "hi": "भी सितमबर तक पहार के उपरी हिसे पर, तीन फोट तक नहीं बर्फ जम्चूकी ती.",
+  "en": "On the upper part of the mountain by 20th September, the new snow had already frozen for three feet.",
+  "word_acc": 0.654,
+  "cer": 0.222,
+  "mtime": 1794129535.587386
+ },
+ "d09": {
+  "text": "इस पहाड़ पर, उन्हें कुछ ठीक नहीं लग रहा था।",
+  "hi": "इस पहाडपर उने कुछ तीक नहीं लग रहा था",
+  "en": "They were not feeling well on this mountain.",
+  "word_acc": 0.714,
+  "cer": 0.095,
+  "mtime": 1794129535.6993866
+ },
+ "d17": {
+  "text": "पर बेस कैंप पर, नज़र ऊपर ही रहती है।",
+  "hi": "पर भेस कंपर नजर उपर ही रहती है",
+  "en": "But the base camp is on top of the view.",
+  "word_acc": 0.727,
+  "cer": 0.158,
+  "mtime": 1794129535.8203743
+ },
+ "d25": {
+  "text": "और जब वो आसपास देखती हैं, तो उनके साथ कौन-कौन है?",
+  "hi": "और जब वो आस्पास देकती है, तो उनके साथ कुन कुन है",
+  "en": "And when she looks around, then who is with them?",
+  "word_acc": 0.824,
+  "cer": 0.042,
+  "mtime": 1794129535.9290817
+ },
+ "l06": {
+  "text": "सबसे ट्रेंड लोग, जानी-पहचानी ढलान पर, दूसरों के बीच, ख़तरे के ज़्यादा इशारे पार कर गए।",
+  "hi": "सबसे ट्रेंड लोग, जानी पैचानी द्हलान पर, दूस्रों के भीच खत्रे के ज्यादा इशारे पार कर गए.",
+  "en": "The most trendy people crossed the line of danger among others on the unknown road.",
+  "word_acc": 0.69,
+  "cer": 0.098,
+  "mtime": 1794129536.0575643
+ },
+ "t01": {
+  "text": "छब्बीस सितंबर।",
+  "hi": "चब बिस सिटमबर",
+  "en": "26th September",
+  "word_acc": 0.5,
+  "cer": 0.375,
+  "mtime": 1794129536.1555989
+ },
+ "t12": {
+  "text": "एक लाइन, नीचे आने की।",
+  "hi": "एक लैन नीचे अने की",
+  "en": "one line below.",
+  "word_acc": 0.714,
+  "cer": 0.2,
+  "mtime": 1794129536.2292995
+ },
+ "t20": {
+  "text": "एक अनुभवी गाइड ने इसे कहा, छज्जेदार, चाकू जैसी धार, नीचे आठ हज़ार फ़ुट हवा।",
+  "hi": "एक अनुबवी गाईदने इसे कहा चजजेदार, चाकूजेसी दार, निचे 8,000 फुत हवा",
+  "en": "An experienced guide said to him, Chhajjedar, Chaku-jaisidhar, below 8000 feet high.",
+  "word_acc": 0.615,
+  "cer": 0.306,
+  "mtime": 1794129536.3569176
+ },
+ "k05": {
+  "text": "और ये, वो पहले भी कर चुके हैं।",
+  "hi": "और ये वो पहले भी कर चुके है",
+  "en": "and they have already done this.",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1794129536.4563265
+ },
+ "k13": {
+  "text": "फिर क्या हुआ, मॉरिसन ने बाद में लिखा:",
+  "hi": "फिर क्या हूँ? मुरिसन ने बाद में लिखा",
+  "en": "Then what happened? Morison later wrote",
+  "word_acc": 0.933,
+  "cer": 0.062,
+  "mtime": 1794129536.5701542
+ },
+ "f04": {
+  "text": "हिलारी नेल्सन… बच नहीं पातीं।",
+  "hi": "हिलारी नेल्सन बच नहीं पाती",
+  "en": "Hilari Nelsan, Bach Nahi Pati.",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1794129536.6979184
+ },
+ "h07": {
+  "text": "उनमें से एक, साथ चढ़ने वाले शेर्पा को खोद निकालते हैं।",
+  "hi": "उन्में से एक सार चदनेवाले शर्पा को खुड निकालते है",
+  "en": "One of them is the one who takes out the Sherpa himself.",
+  "word_acc": 0.611,
+  "cer": 0.125,
+  "mtime": 1794129536.7851427
+ },
+ "a03": {
+  "text": "उसी साल मई में, वो चौथी बार एवरेस्ट की चोटी पर खड़े हुए थे।",
+  "hi": "उसी साल मही में वो चोत्ती बार आवरेस्ट की चोटी पर खडे हुए ते",
+  "en": "In the same month, he was standing on the Everest summit for the fourth time.",
+  "word_acc": 0.762,
+  "cer": 0.185,
+  "mtime": 1794129536.8818634
+ },
+ "a11": {
+  "text": "अनुप बेहोश हैं।",
+  "hi": "अनुप बेहुश है",
+  "en": "Anup Bihosh Hai.",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1794129536.9639466
+ },
+ "z01": {
+  "text": "ये कहानी सुनकर, बहुत लोग पहले एक ही सवाल पूछते हैं।",
+  "hi": "ये कहानी सुनकर बहुत लोग पहले एक ही सवाल पुचते है",
+  "en": "After listening to this story, many people ask the same question.",
+  "word_acc": 0.941,
+  "cer": 0.038,
+  "mtime": 1794129537.105548
+ },
+ "n10": {
+  "text": "हुनर असली है, और इससे मुश्किल काम मुमकिन होते हैं।",
+  "hi": "वूनर अस्ली है, और इस से मुष्किल काम मुमकिन होते है",
+  "en": "Munnar is real and it is possible to work with it.",
+  "word_acc": 0.667,
+  "cer": 0.08,
+  "mtime": 1794129537.251647
+ },
+ "w01": {
+  "text": "पर पहाड़ अभी रुका नहीं था: दो अक्टूबर को, कैंप वन और कैंप टू के बीच, एक और एवलांच में, दावा छिरिङ शेर्पा की जान गई।",
+  "hi": "पहाड अभी रुका नहीं ता, दो अक्तूबर को काम्प वन और काम्प तुके भीज एक और एव लाँच में दावा चिरिंग शर्पा की जान गय.",
+  "en": "but the mountain was not stopped yet. On 2nd October, in the middle of Camp 1 and Camp 2, in another event, Dawa Chiring Sherpa died.",
+  "word_acc": 0.641,
+  "cer": 0.231,
+  "mtime": 1794129537.3694232
+ },
+ "w14": {
+  "text": "चार साल पहले, सीज़न चलता रहा था।",
+  "hi": "चार साल पहले सीजन चलता रहा था",
+  "en": "Four years ago, the season was going on.",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1794129537.5241897
+ },
+ "x08": {
+  "text": "आज, मौसम बेहतर दिख रहा है।",
+  "hi": "आज मोसम बहतर दिख रहा है",
+  "en": "Today the weather is looking better.",
+  "word_acc": 0.778,
+  "cer": 0.0,
+  "mtime": 1794129537.617328
+ },
+ "e02": {
+  "text": "सब्सक्राइब कीजिए, ताकि अगले फ़ैसले पर आप साथ हों।",
+  "hi": "ताकी अगले फैसले पर आप साथ हूँ",
+  "en": "Subscribe ki jie, ta ki agli faisal par aap saath hoon.",
+  "word_acc": 0.588,
+  "cer": 0.4,
+  "mtime": 1794129537.7024424
+ },
+ "o08": {
+  "text": "और वो पायलट, जो लोगों को घर लाने उड़े।",
+  "hi": "और वो पालेट जो लोगो को गर लाने उडे",
+  "en": "and the pilot who is about to bring people home.",
+  "word_acc": 0.75,
+  "cer": 0.118,
+  "mtime": 1794129537.7870445
+ },
+ "c03": {
+  "text": "और वापस मुड़ गईं।",
+  "hi": "और वापस मुड़ गई",
+  "en": "and back to normal.",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1794129535.011765
+ },
+ "p02": {
+  "text": "ये सुबह ख़त्म होने से पहले, आप वहीं खड़े होंगे जहाँ वो खड़ी थीं, कैंप थ्री पर। और तय करेंगे, कि आप वापस ऊपर जाते, या नहीं।",
+  "hi": "ये सुबग कहत्म होने से पहले, आप वही खडे होंगे, जहाँ वो खडी फीं कांप फ्रीपर. और ताई करेंगे, की आप वापस उपर जाते या नहीं.",
+  "en": "Before this morning ends, you will be standing there where it was on Camp 3. And decide whether you will go back up or not.",
+  "word_acc": 0.806,
+  "cer": 0.13,
+  "mtime": 1794129535.1085227
+ },
+ "s09": {
+  "text": "तो दो हज़ार बाईस में, वो फिर कोशिश कर रही थीं, मॉरिसन के साथ अब तक के सबसे बड़े प्लान पर।",
+  "hi": "तो 2022 में वो फिर कोशिश कर रही थी, मौरिसन के साथ अब तके सबसे बड़े प्लान पर.",
+  "en": "So in 2022, they were still trying, along with Morrison on the biggest plan so far.",
+  "word_acc": 0.806,
+  "cer": 0.19,
+  "mtime": 1794129535.3264658
+ },
+ "r07": {
+  "text": "अक्टूबर दो हज़ार इक्कीस में, नेपाल की चढ़ाइयों के मुख्य रिकॉर्ड, हिमालयन डेटाबेस ने नियम बदल दिया: दो हज़ार बाईस से, सिर्फ़ असली चोटी गिनी जाएगी।",
+  "hi": "अक्तूबर 2021 में नेपाल की च़़ाईों के मुख्ध्या रिकोड रेखार्द रेदाबेस ने नियम बड़ल दिया. 2022 से सर्फ आस्ली चोटी गिनी जाएगी.",
+  "en": "In October 2021, the Himalayan database changed the rules of Nepal's main record. Only real harvest will be counted from 2022.",
+  "word_acc": 0.491,
+  "cer": 0.435,
+  "mtime": 1794129535.4662044
+ },
+ "d02": {
+  "text": "अगले दिन, एवलांच के ख़तरे की वजह से, क़रीब एक सौ बीस लोग लौट गए।",
+  "hi": "अगले दिन एब लान्ज के खत्रे की बज़ासे करीब एक सो बी सलो ब लोड गय.",
+  "en": "The next day, due to the danger of avalanche, about 120 people went back.",
+  "word_acc": 0.429,
+  "cer": 0.25,
+  "mtime": 1794129535.598873
+ },
+ "d10": {
+  "text": "उन्होंने लिखा: मनास्लु पर मेरे क़दम उतने पक्के नहीं रहे, जितने पहले, ऊँचे हिमालय की पतली हवा में रहे।",
+  "hi": "उन्हो ने लिखा, मनास्लू पर मेरे कदम उतने पक्के नहीं रहें, जितने पहले उचे हीमाले की पत्ली हवामे रहें.",
+  "en": "He wrote, My steps on Manaslu are not as firm as the high Himalayas' thin air.",
+  "word_acc": 0.833,
+  "cer": 0.042,
+  "mtime": 1794129535.7181463
+ },
+ "d18": {
+  "text": "एक वेदर फ़ोरकास्टर कह चुके थे, कि ऊपर का पहाड़ आख़िरकार सूख रहा है।",
+  "hi": "एक वेदर फोर्कास्टर कहे चुके ते, ही उपर का पहार अकिरकार सुख रहा है",
+  "en": "A weather forecaster had said that the top mountain is finally drying.",
+  "word_acc": 0.696,
+  "cer": 0.176,
+  "mtime": 1794129535.8466444
+ },
+ "m01": {
+  "text": "लगभग सब।",
+  "hi": "लगभक सब",
+  "en": "Lakbhaksab.",
+  "word_acc": 0.5,
+  "cer": 0.167,
+  "mtime": 1794129535.9360845
+ },
+ "l07": {
+  "text": "औसतन, वो ख़तरे के तीन-चार ज़्यादा साफ़ इशारे पार कर गए, उसके मुक़ाबले जब ये बातें नहीं थीं।",
+  "hi": "औसतन, वो खत्रे के 3-4 जादा साफ इशारे पार कर गए, उसके मुकाबले जब ये बाते नहीं ती.",
+  "en": "And when these things did not happen, he crossed three or four more clear signs of danger.",
+  "word_acc": 0.724,
+  "cer": 0.143,
+  "mtime": 1794129536.0720093
+ },
+ "t02": {
+  "text": "रस्सी बाँधने वाली टीम, फिर ऊपर चढ़ रही है।",
+  "hi": "रस्सी बाजने वाली तीम फिर उपर चट रही है",
+  "en": "Rassi Banjne wali team, phir upar chat rahi hai.",
+  "word_acc": 0.714,
+  "cer": 0.2,
+  "mtime": 1794129536.1668952
+ },
+ "t13": {
+  "text": "समिट के दिन, रस्सियों के उस्ताद ही, उन्हें फिर बाँध रहे हैं।",
+  "hi": "समिट के दिन रस्सियों के उस्ताद ही उनहे फिर बांद रहे है",
+  "en": "On the summit, the leaders of the Russians have been tying them together again.",
+  "word_acc": 0.857,
+  "cer": 0.038,
+  "mtime": 1794129536.2383058
+ },
+ "t21": {
+  "text": "सीज़न का सबसे बड़ा इनाम, उनके पैरों तले है।",
+  "hi": "सीजन का सबसे बड़ा इनाम उनके पैरो तले है",
+  "en": "The biggest reward of the season is under their feet.",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1794129536.3789897
+ },
+ "k06": {
+  "text": "चार साल पहले, ल्होत्से के बाद, उन्होंने कहा था: हमने ठीक चोटी पर स्की पहनीं। मैं बहुत घबराई हुई थी।",
+  "hi": "चार साल पहले लहुत्से के बाज उनहु ने कहा था हमने थीक चोटी पर स्की पहनी मैं बहुत गवराइ गुई ती",
+  "en": "Four years ago, after Lhotsa, he said, I was really scared to wear a ski suit.",
+  "word_acc": 0.706,
+  "cer": 0.152,
+  "mtime": 1794129536.4755683
+ },
+ "k14": {
+  "text": "ठंड और हवा में, हमने जल्दी से चढ़ाई छोड़ स्की की तैयारी की। प्लान था, मोड़ के पार स्की करके, शेर्पा टीम से मिलेंगे।",
+  "hi": "तन्द और हवाँ में, हमने जल्दी से च़डाई चोर सकी की तैयारी की पलान था, मोड के पार सकी करके शेर्पा टीम से मिलेंगे.",
+  "en": "In the cold and in the air, we quickly left the stove and prepared the ski. The plan was to ski on the turn and meet the Sherpa team.",
+  "word_acc": 0.732,
+  "cer": 0.122,
+  "mtime": 1794129536.5911236
+ },
+ "f05": {
+  "text": "पूरा आँखों-देखा ब्योरा, सिर्फ़ मॉरिसन ने दिया है।",
+  "hi": "पूरा आखो देखा भ्योरा सर्फ मारिसन ने दिया है",
+  "en": "The whole view of the Biora is only given by Morrison.",
+  "word_acc": 0.737,
+  "cer": 0.05,
+  "mtime": 1794129536.707984
+ },
+ "h08": {
+  "text": "बेस कैंप पर, काठमांडू पोस्ट को मिलते हैं, युक्ता गुरुङ नाम के एक आइसफ़ॉल डॉक्टर।",
+  "hi": "बेस काम पर कात्मान्दू पोस्ट को मिलते है, युक्ता गुरुंग नाम के एक अईस्फाल डौक्तर.",
+  "en": "On base camp, on Kathmandu Post, there is a doctor named Yukta Gurung, an ice-fall doctor.",
+  "word_acc": 0.69,
+  "cer": 0.216,
+  "mtime": 1794129536.8109913
+ },
+ "a04": {
+  "text": "उन्हें जानने वाले योस्ट कोबुश ने कहा: हम उन्हें मुस्कुराता बुद्ध कहते थे… कुछ भी उन्हें उदास नहीं कर पाता था।",
+  "hi": "उने जानने वाले योस्ट कुबुष्ने कहा, हम उने मुस्कुराता बुद्द कहते थे, फुज्भी उने उदास नहीं कर पाता था.",
+  "en": "Kibusha, who knew him, said, we used to call him Muskurata-Buddha. He was not able to do anything sad.",
+  "word_acc": 0.821,
+  "cer": 0.14,
+  "mtime": 1794129536.8999445
+ },
+ "a12": {
+  "text": "मौसम खुलते ही, हम घायलों को बचाने की तैयारी में हैं।",
+  "hi": "मोसम खुलते ही, हम खाईलो को बचाने की तैयारी में है",
+  "en": "As soon as the weather is clear, we are ready to save Khaylo.",
+  "word_acc": 0.882,
+  "cer": 0.091,
+  "mtime": 1794129536.9736743
+ },
+ "z02": {
+  "text": "कोई एक्सपर्ट, ऐसी ढलान पर स्की करेगा ही क्यों?",
+  "hi": "कोई experts आसी दलान पर सकी करेगा ही क्यों",
+  "en": "What will an expert do on such a mess?",
+  "word_acc": 0.562,
+  "cer": 0.348,
+  "mtime": 1794129537.115484
+ },
+ "n11": {
+  "text": "तो बहुत ज़्यादा की लकीर, खिसकती रहती है।",
+  "hi": "तो बहुत ज्यादा कि लकीर खिसक्ती रहती है",
+  "en": "then a lot of lakir keeps on playing.",
+  "word_acc": 0.846,
+  "cer": 0.0,
+  "mtime": 1794129537.2606037
+ },
+ "w03": {
+  "text": "महीनों बाद, अनुप राई की पत्नी ललिता ने, थॉमसन रॉयटर्स फ़ाउंडेशन से कहा:",
+  "hi": "महीनोबाद, अरुप्राई की पतनी ललिताने तोम्सन राइटर्स फाँव्डशन से कहा.",
+  "en": "A month later, Anuprai's wife Lalitha told the Thomson Writers Foundation.",
+  "word_acc": 0.6,
+  "cer": 0.114,
+  "mtime": 1794129537.3849056
+ },
+ "x01": {
+  "text": "हिलारी नेल्सन जानती थीं, कि पहाड़ से कैसे लौटा जाता है।",
+  "hi": "हिलारी नेज्सन जानती ती की पहार से कैसे लोटा जाता है",
+  "en": "The Hilary Nation knew how to return from the mountains.",
+  "word_acc": 0.85,
+  "cer": 0.13,
+  "mtime": 1794129537.5371342
+ },
+ "x09": {
+  "text": "चोटी तक, ताज़ा रस्सियाँ बँधी हैं।",
+  "hi": "चोटी तक ताजा रस्स्सिया बंदी है",
+  "en": "Choti Tak Tazaar Assiya Bandi Hai",
+  "word_acc": 0.818,
+  "cer": 0.154,
+  "mtime": 1794129537.626186
+ },
+ "o01": {
+  "text": "मनास्लु छोड़ने से पहले, एक आख़िरी बात याद रखिए।",
+  "hi": "मनास्लु चोडने से पहले एक आखरी बात याद रख हीए",
+  "en": "Before leaving Manaslu, remember one last thing.",
+  "word_acc": 0.75,
+  "cer": 0.087,
+  "mtime": 1794129537.7152364
+ },
+ "c04": {
+  "text": "उन्होंने लिखा, ढलान बहुत ख़तरनाक थी।",
+  "hi": "उन्होने लिखा, दलान बहुत खटरनाक थी",
+  "en": "He wrote, Dalan was very dangerous.",
+  "word_acc": 0.833,
+  "cer": 0.111,
+  "mtime": 1794129535.020812
+ },
+ "s01": {
+  "text": "उनचास साल की हिलारी नेल्सन, टेलुराइड, कोलोराडो में रहती थीं।",
+  "hi": "उन्चास्साल की हिलारी नेल्सन, तेलूराइद कुलोराडो मे रहती थी",
+  "en": "The 49-year-old Hilary Nielsen used to live in Colorado, Colorado.",
+  "word_acc": 0.818,
+  "cer": 0.071,
+  "mtime": 1794129535.1856897
+ },
+ "s10": {
+  "text": "दो हज़ार तेईस में, वो एवरेस्ट की नॉर्थ फ़ेस से स्की करना चाहते थे। और पहले, मनास्लु।",
+  "hi": "2020 में, वो अवरेष्ट की नोर्ट फेष्टेस की करना चाते ते और पहले मना स्लूँ",
+  "en": "In 2013, he wanted to do the North Faces of Everest and first Manaslu.",
+  "word_acc": 0.571,
+  "cer": 0.359,
+  "mtime": 1794129535.3645866
+ },
+ "r08": {
+  "text": "उस पतझड़, नेपाल ने मनास्लु के रिकॉर्ड चार सौ चार परमिट दिए। पिछले साल थे, एक सौ इकहत्तर।",
+  "hi": "उस पज्जड नेपाल ने मनास्यु के रिकोट चार सो चार पर्मिट दिये पिच्ले साल थे एक सो एक हटर",
+  "en": "That rock, Nepal has given a record of 404 permits to Manasayukh, which was 171 last year.",
+  "word_acc": 0.625,
+  "cer": 0.222,
+  "mtime": 1794129535.4824364
+ },
+ "d03": {
+  "text": "बाईस को, क्रिस्टिन हारिला की टीम, उन्नीस घंटे लगाकर असली चोटी तक पहुँच गई।",
+  "hi": "बाइस को क्रिस्टिन रारिला की तीम उन्निज गन्टे लगाकर अस्ली चोटी तक पहुच गयी",
+  "en": "22, the team of Christine Harila arrived by 19 o'clock in the morning.",
+  "word_acc": 0.714,
+  "cer": 0.189,
+  "mtime": 1794129535.6131897
+ },
+ "d11": {
+  "text": "पर उसी पोस्ट में, ख़ुशी भी थी।",
+  "hi": "वर उसी पोस्ट में खुशी भी ती",
+  "en": "But she was happy in the same post.",
+  "word_acc": 0.8,
+  "cer": 0.167,
+  "mtime": 1794129535.726274
+ },
+ "d19": {
+  "text": "अब आसपास की टीमें, समिट विंडो की तैयारी में थीं।",
+  "hi": "अब आस्पास की ती में समित विन्डो की तैयारी में ती",
+  "en": "Now the team was preparing for the summit window",
+  "word_acc": 0.625,
+  "cer": 0.2,
+  "mtime": 1794129535.8571348
+ },
+ "m02": {
+  "text": "एक गाइड के मुताबिक़, छब्बीस तक ज़्यादातर टीमें, कैंप फ़ोर की ओर निकल चुकी थीं, या वहाँ पहुँच चुकी थीं।",
+  "hi": "एक गाएड के मुताभेट चब भीस दक ज़ादा तर्टी में कम फोर की और निकर चुकी थी या वहां पहुच चुकी थी",
+  "en": "According to a guide, most of the camp 4s had already left the camp on the 26th.",
+  "word_acc": 0.694,
+  "cer": 0.222,
+  "mtime": 1794129535.9539497
+ },
+ "l09": {
+  "text": "ये लोगों के बारे में बताती है।",
+  "hi": "ये लोगो के बारे में बताती है",
+  "en": "She tells us about the people.",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1794129536.0807707
+ },
+ "t03": {
+  "text": "उनकी कंपनी एलीट एक्सपेड साफ़ कहती है, बर्फ़ ने रस्सी दबाकर, ख़तरनाक बना दी थी।",
+  "hi": "उनकी कमपनी एलिट एक्सपेट साप कहती है बर्फने रसी दबाकर, खतरनाग बना दी थी",
+  "en": "His company, Elite Exped, is known as SAF. Barf had pushed the rope and made it dangerous.",
+  "word_acc": 0.667,
+  "cer": 0.125,
+  "mtime": 1794129536.181545
+ },
+ "t14": {
+  "text": "नीचे कैंप थ्री पर, एक गाइड बर्फ़ देखते हैं, और अपनी टीम को वहीं रोक लेते हैं।",
+  "hi": "निचे कैंप त्रीपर एक गाईद बर्फ देकते है, और अपनी तीम को वही रोक लेते है.",
+  "en": "At Camp 3, they see a guide barf and stop their team there.",
+  "word_acc": 0.846,
+  "cer": 0.143,
+  "mtime": 1794129536.2523615
+ },
+ "t22": {
+  "text": "अब उन्हें नीचे उतरना है।",
+  "hi": "अब उने नीचे उतरना है",
+  "en": "Now they have to go down.",
+  "word_acc": 0.857,
+  "cer": 0.083,
+  "mtime": 1794129536.3879623
+ },
+ "k07": {
+  "text": "उसी साल उन्होंने बताया, कि एवरेस्ट की बँधी रस्सियाँ, एक क्लाइंबर से क्या छीन लेती हैं।",
+  "hi": "उसी साल उनुने बताया, की अवरेष्ट की बंदी रस्सिया एक खलाईमबर से क्या चीन लेती है?",
+  "en": "He said that what does Everest's closed roots take from a climber?",
+  "word_acc": 0.71,
+  "cer": 0.205,
+  "mtime": 1794129536.5058372
+ },
+ "k15": {
+  "text": "उन्होंने लिखा: पहले मैंने स्की की, और कुछ मोड़ों के बाद, हिलारी पीछे आईं…",
+  "hi": "उनहो ने लिखा, पहले मैंने स्की की, और कुछ मोडो के बाद, रिलारी पीचे आई.",
+  "en": "He wrote, I skied first and after a few turns I came back to the back of the hill.",
+  "word_acc": 0.84,
+  "cer": 0.067,
+  "mtime": 1794129536.6033473
+ },
+ "f06": {
+  "text": "और पहली ख़बरें, उनसे मेल नहीं खाएँगी।",
+  "hi": "और पहली खब्रे उन्से मेल नहीं खाएंगी",
+  "en": "and the first news won't get an email from them.",
+  "word_acc": 0.6,
+  "cer": 0.0,
+  "mtime": 1794129536.7165518
+ },
+ "h09": {
+  "text": "वो बदक़िस्मती की बात नहीं करते।",
+  "hi": "वो बद किस्मति की बात नहीं करतें",
+  "en": "They don't talk about misfortune.",
+  "word_acc": 0.778,
+  "cer": 0.0,
+  "mtime": 1794129536.8198054
+ },
+ "a05": {
+  "text": "हेलिकॉप्टर पास हैं।",
+  "hi": "हेलिकोःटर पास है",
+  "en": "Helicopter pass",
+  "word_acc": 0.875,
+  "cer": 0.111,
+  "mtime": 1794129536.9074612
+ },
+ "a13": {
+  "text": "अनुप राई, पहाड़ पर दम तोड़ देते हैं।",
+  "hi": "अनुप्राई अहार पर दम तोर देते है",
+  "en": "Anuprayi, ahad par dumtor detehe.",
+  "word_acc": 0.769,
+  "cer": 0.176,
+  "mtime": 1794129536.9818304
+ },
+ "n02": {
+  "text": "पर क्या हुनर, आपको बचाता है?",
+  "hi": "पर क्या हूनर आपको बचाता है?",
+  "en": "But what, Hooner, does it save you?",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1794129537.1241436
+ },
+ "q03a": {
+  "text": "मॉरिसन स्की करके बेस कैंप लौटे।",
+  "hi": "मारिशन्स की करके बेस्काम प्लोटे",
+  "en": "Morrison's kicker's base cam plotter.",
+  "word_acc": 0.833,
+  "cer": 0.133,
+  "mtime": 1794129537.2798889
+ },
+ "w04": {
+  "text": "कोई कमाई नहीं है, मेरी ज़िंदगी टूट गई है।",
+  "hi": "कोई कमाई नहीं है, मेरी जिंदगी तुट गई है",
+  "en": "koi kamaai nahi hai, meri zindagi toot gayi hai.",
+  "word_acc": 0.929,
+  "cer": 0.056,
+  "mtime": 1794129537.3943615
+ },
+ "x02": {
+  "text": "बरसों से यही करती आई थीं।",
+  "hi": "बर्सों से यही करती आई ती",
+  "en": "This was what she had been doing for years.",
+  "word_acc": 0.5,
+  "cer": 0.083,
+  "mtime": 1794129537.546428
+ },
+ "x10": {
+  "text": "लगभग हर टीम, ऊपर जा रही है।",
+  "hi": "लगभग हर team उपर जारही है",
+  "en": "Almost every team is going up.",
+  "word_acc": 0.625,
+  "cer": 0.2,
+  "mtime": 1794129537.6352358
+ },
+ "o02": {
+  "text": "दो हज़ार बाईस के पतझड़ में, इस पहाड़ पर तीन लोगों ने जान गँवाई।",
+  "hi": "2020 के पतज़ में, इस पहार पर तीन लोगोने जान गवाई",
+  "en": "In the fall of 2022, three people died on this mountain.",
+  "word_acc": 0.591,
+  "cer": 0.333,
+  "mtime": 1794129537.728828
+ },
+ "c05": {
+  "text": "चार दिन बाद, वो उसी ढलान पर फिर चढ़ीं।",
+  "hi": "चार दिन बाद, वो उसी धलान पर फिर चडी.",
+  "en": "Four days later, he fell on the same cliff again.",
+  "word_acc": 0.857,
+  "cer": 0.111,
+  "mtime": 1794129535.0310557
+ },
+ "s02": {
+  "text": "बायोलॉजी पढ़ी, फिर एक स्की सीज़न के लिए फ़्रांस के शैमोनी गईं, और छह साल वहीं रह गईं।",
+  "hi": "बायोलोगी पड़ी, फिर एक्स की सीजन के लिए फ्रान्स के शैमूनी गई और चैह साल वही रहागें",
+  "en": "Biology studied, then went to France for the XK season and stayed there for 6 years.",
+  "word_acc": 0.8,
+  "cer": 0.128,
+  "mtime": 1794129535.2007208
+ },
+ "r01": {
+  "text": "पर उस पतझड़, कुछ साबित करने मनास्लु आने वाली, वो अकेली नहीं थीं।",
+  "hi": "उस पजज़ कुछ साभिद करने मनास्यो आने वाली वो अकेली नहीं तुछ",
+  "en": "But she was not the only one who refused to prove it.",
+  "word_acc": 0.65,
+  "cer": 0.323,
+  "mtime": 1794129535.3773835
+ },
+ "r09": {
+  "text": "चार सौ लोग, बिना रस्सी, चाकू-सी धार नहीं चढ़ सकते।",
+  "hi": "चार सो लोग बिना रस्सी चाकुसी दार नहीं चड सकते",
+  "en": "400 people can't climb a tree without rope.",
+  "word_acc": 0.882,
+  "cer": 0.091,
+  "mtime": 1794129535.491696
+ },
+ "d04": {
+  "text": "उसी दिन, हिलारी नेल्सन और जिम मॉरिसन, कैंप थ्री और कैंप फ़ोर के बीच की ढलान पर थे।",
+  "hi": "उसी दिन, हिलारी नेलसन और जिम मुरिसन, काम त्री, और काम फोर के बीच की डलान पर थे",
+  "en": "That day, Hilary Nielsen and Jim Morrison were on the brink of Camp 3 and Camp 4.",
+  "word_acc": 0.812,
+  "cer": 0.103,
+  "mtime": 1794129535.62771
+ },
+ "d12": {
+  "text": "निचली ढलानों पर स्की करते हुए, उन्होंने शेर्पा टीम से रेस लगाई: पाल्देन नाम्ग्ये, युल्हा नुर्बु, और पेम्बा शर्वा।",
+  "hi": "निछली दलानोपस की करते हुए, उन्होंने शेर्पा तीम से रेस लगाए, पाल्देन नम्गे, युल्हा नुर्बू और पेम्बा शर्वा.",
+  "en": "While skiing at the Dhalanopas, they raced from the Sherpa team. Palden Namge, Yulha Nurbu and Pemba Sharwa.",
+  "word_acc": 0.791,
+  "cer": 0.115,
+  "mtime": 1794129535.771981
+ },
+ "d20": {
+  "text": "रस्सी पहले ही, असली चोटी तक बँध चुकी है।",
+  "hi": "रस्सी पहले ही आस्ली चोटी तर बन चो की है",
+  "en": "The rope has already been made into a real rope.",
+  "word_acc": 0.615,
+  "cer": 0.158,
+  "mtime": 1794129535.8674417
+ },
+ "l01": {
+  "text": "तो एक सावधान एक्सपर्ट, उस ढलान पर वापस क्यों जाएगी, जिसे उसने ख़ुद बहुत ख़तरनाक कहा था?",
+  "hi": "तो एक साव्दान ऐस्पर्ट उस दलान पर बापस क्युं जाएगी? जिसे उसने कहुत बहुत खतरनाक कहा था",
+  "en": "then why would an expert go back to that valley, which he himself had said was very dangerous?",
+  "word_acc": 0.724,
+  "cer": 0.174,
+  "mtime": 1794129535.9703321
+ },
+ "l10": {
+  "text": "बर्फ़ के बारे में, ये कुछ नहीं बताती।",
+  "hi": "बर्व के बारे में ये कुछ नहीं बताती",
+  "en": "She doesn't tell me anything about the snow.",
+  "word_acc": 0.917,
+  "cer": 0.067,
+  "mtime": 1794129536.0891259
+ },
+ "t04": {
+  "text": "तो चार, फिर ऊपर जाते हैं।",
+  "hi": "तो चार फिर उपर जाते है",
+  "en": "then 4 then go up.",
+  "word_acc": 0.889,
+  "cer": 0.091,
+  "mtime": 1794129536.188978
+ },
+ "t15": {
+  "text": "पर ऊपर, नेल्सन और मॉरिसन, शेर्पा टीम के साथ चढ़ते जाते हैं।",
+  "hi": "उपर उपर, नेलसन और मारिसन शेरपार तीम के साथ चटते जाते है",
+  "en": "On top of that, Nielsen and Morrison continue to play with the Sherpa team.",
+  "word_acc": 0.619,
+  "cer": 0.172,
+  "mtime": 1794129536.278121
+ },
+ "t23": {
+  "text": "पर कैसे?",
+  "hi": "पर के से?",
+  "en": "because",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1794129536.3957417
+ },
+ "k09": {
+  "text": "आज, वही रस्सियाँ, उनके पैरों के पास हैं।",
+  "hi": "आज वही रस्सिया उनके पैरो के पास है",
+  "en": "Today, the same seeds are with their feet.",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1794129536.5163867
+ },
+ "f01": {
+  "text": "मॉरिसन के मुताबिक़, उनके पीछे उतरते हुए, हिलारी से एक छोटा एवलांच शुरू हो गया।",
+  "hi": "मुरिसन के मुताबिक उनके बीचे उतरते हुए, हिलारी से एक चोता एवलाईंच शुरू हो गया.",
+  "en": "According to Morrison, a small avalanche began from Hilary following him.",
+  "word_acc": 0.815,
+  "cer": 0.135,
+  "mtime": 1794129536.6162817
+ },
+ "h01": {
+  "text": "पर आज सुबह, सिर्फ़ उनकी ढलान नहीं खिसक रही।",
+  "hi": "पर आज सुबः सर्फ उनकी दलान नहीं के सक रहीं",
+  "en": "But this morning only he could not play dhalan.",
+  "word_acc": 0.643,
+  "cer": 0.13,
+  "mtime": 1794129536.7251518
+ },
+ "h10": {
+  "text": "वो वज़न की बात करते हैं।",
+  "hi": "वो वजन की बात करते हैं",
+  "en": "wajan ki baat karthe hai.",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1794129536.8275409
+ },
+ "a06": {
+  "text": "तीन, बेस कैंप के आसपास।",
+  "hi": "तीन बेस्केंप के आस्पास",
+  "en": "three around Base Camp.",
+  "word_acc": 0.778,
+  "cer": 0.0,
+  "mtime": 1794129536.9145021
+ },
+ "a14": {
+  "text": "एवरेस्ट क्रॉनिकल ने बाद में लिखा, कि फ़्लाइट परमिट के कारण हेलिकॉप्टर्स लेट हुए, और उनकी मौत वक़्त पर रेस्क्यू न मिलने से हुई।",
+  "hi": "अवरेस क्रोनिकल ले बाद में लिखा, की फ्लाइट परमिट के कारन हेलिकोप्तर्स लेट हुए और उनकी मात वक्त पर रेस्किव ना मिलने से हुई",
+  "en": "Everest Chronicle later stated that helicopters were delayed due to the flight permit and they were not able to meet the rescue on time.",
+  "word_acc": 0.878,
+  "cer": 0.095,
+  "mtime": 1794129537.0036461
+ },
+ "n03": {
+  "text": "अमेरिका के रिसर्चर्स ने हिमालयन डेटाबेस को परखा: चालीस साल में, लगभग चौबीस हज़ार क्लाइंबर्स।",
+  "hi": "अमेरिका के रीशर्चर्स ने हीमालें देटाबेस को परखा चालिस साल में लब भक चाँबिस हाजार क्लीमबर्स",
+  "en": "American researchers studied the Himalayan database. In the 40th year, about 24,000 climbers.",
+  "word_acc": 0.743,
+  "cer": 0.149,
+  "mtime": 1794129537.1412804
+ },
+ "q03b": {
+  "text": "शेर्पा टीम ने रेडियो पर ख़बर दी, फिर टूटी ढलान के ऊपर, कैंप फ़ोर पर फँसी रही।",
+  "hi": "शेर्पार टीम ने रेडियो पर खबर दी फिल्टूटी दलान के उपर काम फोर पर फसी रही",
+  "en": "The Sherpa team reported on the radio that the camp was stuck on the 4th floor of Phil Tutti Dhalan.",
+  "word_acc": 0.75,
+  "cer": 0.139,
+  "mtime": 1794129537.2942095
+ },
+ "w08b": {
+  "text": "लाप्राक के पुर बहादुर युक्ता गुरुङ, चढ़ते रहे।",
+  "hi": "लाप्राके पोर बहादूर युख्ता गुरुंग चडते रहे",
+  "en": "La pra ke pur bahadur yukta gurung chad te rahe.",
+  "word_acc": 0.765,
+  "cer": 0.19,
+  "mtime": 1794129537.4039738
+ },
+ "x03": {
+  "text": "मनास्लु पर भी, बाईस सितंबर को, यही किया।",
+  "hi": "मनासलोपर भी 22 सितमबर को यही किया",
+  "en": "Manaslu also did the same on 22nd September.",
+  "word_acc": 0.571,
+  "cer": 0.211,
+  "mtime": 1794129537.5578532
+ },
+ "x11": {
+  "text": "स्की, आपकी पीठ पर बँधी हैं।",
+  "hi": "सकी आपकी पीट पर बन्दी है",
+  "en": "Ski is tied to your back.",
+  "word_acc": 0.444,
+  "cer": 0.25,
+  "mtime": 1794129537.6448133
+ },
+ "o03": {
+  "text": "हिलारी नेल्सन।",
+  "hi": "हिलारी नेलसन",
+  "en": "Hillary Nielsen",
+  "word_acc": 0.667,
+  "cer": 0.0,
+  "mtime": 1794129537.7359822
+ },
+ "c06": {
+  "text": "सुबह दस बजकर बयालीस पर, पार्टनर के मुताबिक़, वो असली चोटी पर खड़ी थीं। आठ हज़ार मीटर से ऊपर।",
+  "hi": "सुबर दस बचकर बयालीस पर पाटनर के मुताबिक वो अस्ली चोटी पर कहडी थी अट धाजार मिटर से उपर",
+  "en": "At 10 in the morning, at Bayalis, according to the partner, she was standing on the real ladder, above 8000 meters.",
+  "word_acc": 0.667,
+  "cer": 0.188,
+  "mtime": 1794129535.0477643
+ },
+ "s03": {
+  "text": "दो हज़ार अठारह में, वो और पार्टनर जिम मॉरिसन, चौथे सबसे ऊँचे पहाड़, ल्होत्से से, पहली बार स्की करके उतरे।",
+  "hi": "2018 में, वो और पातनर जिम मौरिसन, चोथे सब से उचे पहार्ड, लोजसे से पहली भार सकी करके उत्रे.",
+  "en": "In 2018, the partner Jim Morrison, the fourth-largest mountain climber from Lhotsa, skied for the first time.",
+  "word_acc": 0.457,
+  "cer": 0.294,
+  "mtime": 1794129535.242963
+ },
+ "r02": {
+  "text": "इसके नाम का मतलब है, आत्मा का पहाड़। और यहाँ लगभग आधी मौतें, एवलांच से होती हैं।",
+  "hi": "इसके नाम का मतलव है, आत्मका पहर, और यहां लगबग आदी मुते एव लांच से होती है।",
+  "en": "Its name means the mountain of the soul and here about half of the deaths are caused by avalanche.",
+  "word_acc": 0.609,
+  "cer": 0.105,
+  "mtime": 1794129535.3953786
+ },
+ "r10": {
+  "text": "ये काम मिला, रस्सी बाँधने वाले आठ लोगों को। उनके लीडर थे पुर बहादुर गुरुङ, जिन्हें युक्ता कहते हैं, गोरखा के लाप्राक गाँव से।",
+  "hi": "ये काम मिला रस्सी बान्तनेवाले आत्हलुगों को उनके लीडर ते पुर बहादुर गुरुंग जिने युक्ता कहते हैं गोर्खा के लाप्राग गाँं से",
+  "en": "This work was done by eight people from Rashee Bandh, who were their leaders, the Mahadur Gurung, who are known as Yukta from Gorkha's Laprak village.",
+  "word_acc": 0.75,
+  "cer": 0.167,
+  "mtime": 1794129535.5109296
+ },
+ "d05": {
+  "text": "और वो रुक गए।",
+  "hi": "और वो रुग गए",
+  "en": "and he stopped.",
+  "word_acc": 0.8,
+  "cer": 0.143,
+  "mtime": 1794129535.6361315
+ },
+ "d13": {
+  "text": "बेस कैंप पहुँचे, तो पूरे भीगे हुए।",
+  "hi": "बेस कम पहुचे तो पुरे भीगे हुए",
+  "en": "When the base cam reached, it was completely wet.",
+  "word_acc": 0.846,
+  "cer": 0.071,
+  "mtime": 1794129535.7811468
+ },
+ "d21": {
+  "text": "एक टीम, चोटी पर खड़ी हो चुकी है।",
+  "hi": "एक team चोटी पर ख़ी हो चो की है",
+  "en": "A team has been formed on a boat.",
+  "word_acc": 0.727,
+  "cer": 0.214,
+  "mtime": 1794129535.8770447
+ },
+ "l02": {
+  "text": "अमेरिकी एवलांच रिसर्चर इयन मैकैमन ने, अमेरिका में सात सौ पंद्रह एवलांच हादसों को परखा।",
+  "hi": "अमेरिका में साथ सो पंद्रा एवलाँच हजसो को परखा",
+  "en": "America's avalanche researcher Ian McKamon studied 715 avalanche threats in the US",
+  "word_acc": 0.414,
+  "cer": 0.545,
+  "mtime": 1794129535.9855177
+ },
+ "l11": {
+  "text": "और मनास्लु पर, लोगों के इशारे हर तरफ़ थे: चोटी तक रस्सी, एक टीम जो वहाँ खड़ी हो चुकी थी, और ऊपर बढ़ती भीड़।",
+  "hi": "अर मनास्लुपर लोगो के इशारे हर तरणफ ते चोटी तक रस्सी एक तीम जो वहां खडी हो चुकी ती और उपर बरती भिड",
+  "en": "and Manaslu, people's signs were on every side. Until Chhoti, Rassi, a team that had been standing there and on top, Bharti Bhird.",
+  "word_acc": 0.788,
+  "cer": 0.14,
+  "mtime": 1794129536.1064367
+ },
+ "t05a": {
+  "text": "पाम दोर्जी, कर्मा गेल्जे, पासाङ निमा, दावा छेतर।",
+  "hi": "पाम्दोर्जी कर्मागेलजे पासांगनीमा दावाच्ठेतर",
+  "en": "Paam Durji, Karma Gelje, Pasang Nima, Dawa Chhetar",
+  "word_acc": 0.722,
+  "cer": 0.15,
+  "mtime": 1794129536.1983159
+ },
+ "t16": {
+  "text": "दस बजकर बयालीस पर, मॉरिसन के मुताबिक़, वो असली चोटी पर पहुँचते हैं।",
+  "hi": "दस बचकर भायालीस पर, मुरिसन के मुताबिक वो अस्ली चोटी पर पहुचते है.",
+  "en": "At 10 o'clock in the morning, they arrive at the real hut, according to Morrison.",
+  "word_acc": 0.773,
+  "cer": 0.059,
+  "mtime": 1794129536.293195
+ },
+ "k01": {
+  "text": "इस चोटी से उतरने के, बस दो रास्ते हैं।",
+  "hi": "इस चोटी से उतरने के बस दो रास्ते है",
+  "en": "There are only two ways to get down from this ladder.",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1794129536.4054022
+ },
+ "k10": {
+  "text": "ताज़ा बँधी।",
+  "hi": "ताजा बन्ती",
+  "en": "Taza Banti",
+  "word_acc": 0.5,
+  "cer": 0.5,
+  "mtime": 1794129536.5237393
+ },
+ "f02": {
+  "text": "उनके शब्दों में: वो पैरों से उखड़ गईं, और एक तंग बर्फ़ीली ढलान से, नीचे बहती चली गईं। पहाड़ की… दक्षिणी तरफ़।",
+  "hi": "उनके शबदो में वो पैरो से उख़गएं और एक तंक बरफीली धलान से निचे बहती चली गएं पहार की दखषनी तरव",
+  "en": "In their words, they stood up from their feet and went down from a barf-like slope. On the south side of the mountain,",
+  "word_acc": 0.562,
+  "cer": 0.18,
+  "mtime": 1794129536.645876
+ },
+ "h02": {
+  "text": "लगभग उसी वक़्त, उनसे हज़ार मीटर से भी ज़्यादा नीचे, एक और ढलान टूटती है।",
+  "hi": "लबबग उसी वक्त उन्से हाजार मीटर से भी ज्यादा निचे एक और दलान तुट्ती है",
+  "en": "At the same time, more than 1,000 meters from it, another wave breaks.",
+  "word_acc": 0.652,
+  "cer": 0.111,
+  "mtime": 1794129536.7365355
+ },
+ "h11": {
+  "text": "वो कहते हैं, पंद्रह दिन तक, लगातार बर्फ़ गिरी थी।",
+  "hi": "वो कहते है, अंद्रा दिन तक लगातार बर्फ गिली थी.",
+  "en": "It is said that the snow had fallen for 15 days.",
+  "word_acc": 0.824,
+  "cer": 0.13,
+  "mtime": 1794129536.8372743
+ },
+ "a07": {
+  "text": "पर मौसम नहीं खुलता।",
+  "hi": "पर मोसम नहीं खुलता",
+  "en": "but the weather does not open.",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1794129536.9223304
+ },
+ "a16": {
+  "text": "इस काम के लिए, उन्हें महीने के क़रीब तीन सौ पैंतालीस डॉलर मिलते थे।",
+  "hi": "इस काम के लिए, उनहे महीने के करीब 345 डूलर मिलते ते",
+  "en": "for this work, they would get around $345 per month.",
+  "word_acc": 0.6,
+  "cer": 0.258,
+  "mtime": 1794129537.0152035
+ },
+ "n05": {
+  "text": "पर कई चढ़ाइयों वाले अनुभवी के मरने का ख़तरा, पहली बार जाने वाले से, न ज़्यादा था, न कम।",
+  "hi": "पर कही चड़ायो वाले अनुभवी के मरने का खत्रा पहली भार जानेवाले से ना जादा था ना कम",
+  "en": "But the danger of the death of many climbers was not less than the first time.",
+  "word_acc": 0.741,
+  "cer": 0.125,
+  "mtime": 1794129537.1561048
+ },
+ "q04": {
+  "text": "और पहली ख़बरें, मेल नहीं खाती थीं।",
+  "hi": "और पहली खवरे मेल नहीं खाती फीं",
+  "en": "and the first news was that she didn't eat mails.",
+  "word_acc": 0.778,
+  "cer": 0.133,
+  "mtime": 1794129537.3029063
+ },
+ "w09": {
+  "text": "जुलाई दो हज़ार छब्बीस में, पाकिस्तान के ब्रॉड पीक पर, एवलांच में मारे गए, निर्मल पुर्जा और आठ और के संग।",
+  "hi": "जुलाई 2016 में पाकिस्तान के ब्रोड़ पीक पर एवलाच में मारे गए निरमल पुलजा और आर्ट होरके सन्",
+  "en": "In July 2026, at the broad peak of Pakistan, Nirmal Purja and Art Horkesan were killed in the avalanche.",
+  "word_acc": 0.625,
+  "cer": 0.26,
+  "mtime": 1794129537.4375625
+ },
+ "x04": {
+  "text": "उन्होंने कहा था: ग़लत वजह से ऊपर जाओ, तो ख़तरे कई गुना हो जाते हैं।",
+  "hi": "उनु ने कहा था, गलत वज़ा से उपर जाओ, तो खत्रे कैई गुना हो जाते है।",
+  "en": "He said that if you go above the wrong path, you will face many dangerous crimes.",
+  "word_acc": 0.65,
+  "cer": 0.097,
+  "mtime": 1794129537.5745797
+ },
+ "x12": {
+  "text": "आप लौट सकते हैं।",
+  "hi": "अप लोट सकते हैं",
+  "en": "You can come back.",
+  "word_acc": 0.8,
+  "cer": 0.125,
+  "mtime": 1794129537.6520734
+ },
+ "o04": {
+  "text": "अनुप राई।",
+  "hi": "अनुप्राई",
+  "en": "Anuprahi.",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1794129537.7431705
+ },
+ "c07": {
+  "text": "और फिर, उन्होंने स्की पहन लीं।",
+  "hi": "और फिर उन्होने सकी पहन्ली",
+  "en": "and then they understood it.",
+  "word_acc": 0.8,
+  "cer": 0.0,
+  "mtime": 1794129535.0589528
+ },
+ "s04": {
+  "text": "पर चोटियाँ, उनकी बस आधी कहानी हैं। बाक़ी आधी है, नाकामी।",
+  "hi": "पर चोटिया उनकी बस आदी कहनी है बाखी आदी है नकामी",
+  "en": "But they have only half of the story. The rest is incomplete.",
+  "word_acc": 0.588,
+  "cer": 0.125,
+  "mtime": 1794129535.2563062
+ },
+ "r03": {
+  "text": "इसकी चोटी, बर्फ़ की पतली धार है। दशकों तक, लगभग सब, थोड़ा नीचे ही रुकते रहे।",
+  "hi": "इसकी चोटी बर्व की पतली दार है, दशको तक लबबख सब तोड़ा नीचे ही रुकते रहें.",
+  "en": "It has a thin layer of snow. Until the tens, all the particles will stay a little below.",
+  "word_acc": 0.818,
+  "cer": 0.167,
+  "mtime": 1794129535.4103663
+ },
+ "r11": {
+  "text": "पंद्रह सितंबर, रात आठ बजकर अट्ठाईस पर, उनकी टीम असली चोटी तक पहुँची, भयानक मौसम, और कमर तक बर्फ़ में।",
+  "hi": "पन्द्रा सिटमबर रात आत बचकर अट्टाइस पर, उनकी तीम अस्ली चोटी तक पहुची, भ्यानक मोसम और कमर तक बर्फ में.",
+  "en": "On 15th September, at 8 p.m. on 28th, their team arrived at the real Chhoti. In a terrible weather and in a stormy snow.",
+  "word_acc": 0.606,
+  "cer": 0.161,
+  "mtime": 1794129535.5555747
+ },
+ "d06": {
+  "text": "अगले दिन, बेस कैंप पर सुरक्षित, उन्होंने बताया कि वो क्यों लौटे:",
+  "hi": "अगले दिन बेस कामपर सुरक्षित उनो ने बताया की वो क्यों लोडे",
+  "en": "The next day, the security guard at the base camp told us why he came back.",
+  "word_acc": 0.826,
+  "cer": 0.103,
+  "mtime": 1794129535.661463
+ },
+ "d14": {
+  "text": "उन्होंने लिखा: हँसते-मुस्कुराते, कमाल लगा!",
+  "hi": "उन्होने लिखा हस्ते मुस्कुराति कमाल लगा",
+  "en": "He wrote, Haste Muskurati, Kamal Laga.",
+  "word_acc": 0.867,
+  "cer": 0.0,
+  "mtime": 1794129535.7910955
+ },
+ "d22": {
+  "text": "और वो फिर ऊपर चल पड़ती हैं।",
+  "hi": "और वो फिर उपल चल परती हैं",
+  "en": "and then it goes up.",
+  "word_acc": 0.75,
+  "cer": 0.214,
+  "mtime": 1794129535.8852928
+ },
+ "l03": {
+  "text": "उन्होंने देखा, बर्फ़ खिसकने से ठीक पहले, आसपास क्या था। दो बातें बार-बार दिखीं।",
+  "hi": "उनोने देखा, बर्फ खिषकने से तीक पहले आस्पास क्या ता, दो बाते बार-बार दिखी.",
+  "en": "He saw what was around him earlier than being able to pull the barf. He saw two things again and again.",
+  "word_acc": 0.778,
+  "cer": 0.114,
+  "mtime": 1794129536.0243127
+ },
+ "u01": {
+  "text": "इस चैनल का हर एपिसोड, ज़िंदगी-मौत के एक फ़ैसले को खोलकर देखता है।",
+  "hi": "इस चानल का हर अपीसोड जिन्दगी मोद के एक फैसले को खुलकर देकता है",
+  "en": "Every episode of this channel looks at a decision of life and death.",
+  "word_acc": 0.818,
+  "cer": 0.125,
+  "mtime": 1794129536.1170483
+ },
+ "t09": {
+  "text": "वो फिर चोटी तक चढ़ते हैं।",
+  "hi": "वो फिर चोटी तक चडते है",
+  "en": "They then climb up to the ladder.",
+  "word_acc": 0.875,
+  "cer": 0.091,
+  "mtime": 1794129536.206217
+ },
+ "t17": {
+  "text": "उनके ऑपरेटर ने वक़्त बताया, साढ़े ग्यारह।",
+  "hi": "उनके अपरेटर ने वक्त बताया साधे गयारा",
+  "en": "His operator told him the time. It's 11.30.",
+  "word_acc": 0.615,
+  "cer": 0.143,
+  "mtime": 1794129536.303545
+ },
+ "k02": {
+  "text": "वो शेर्पा टीम के साथ, ताज़ा रस्सियों में क्लिप होकर, धार पर पैदल उतर सकते हैं, और स्की नीचे जाकर पहनें।",
+  "hi": "वो शेर्पा team के साथ, ताजा रस्यो में कलिप होकर, दार पर पैदल उतर सकते है, और इसकी नीचे जाकर पैने.",
+  "en": "With the Sherpa team, they can get off the track with a fresh video clip and go under the ski.",
+  "word_acc": 0.722,
+  "cer": 0.125,
+  "mtime": 1794129536.4262292
+ },
+ "k11": {
+  "text": "बर्फ़ में गड़ी।",
+  "hi": "बर्फ में गडी",
+  "en": "Burf Meghadi",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1794129536.5314171
+ },
+ "f03": {
+  "text": "उन्होंने लिखा, कि वो पाँच हज़ार फ़ुट से ज़्यादा नीचे गिरीं।",
+  "hi": "उन्हो ने लिखा, की वो पाच हाजार फुट से जेदा नीचे गिरी.",
+  "en": "He wrote that he fell more than 5,000 feet down.",
+  "word_acc": 0.857,
+  "cer": 0.043,
+  "mtime": 1794129536.6563532
+ },
+ "h03": {
+  "text": "कैंप थ्री और फ़ोर के बीच, शेर्पा और क्लाइंबर्स, सामान लेकर चढ़ रहे हैं।",
+  "hi": "कम 3 और 4 के भीच शेर्पा और क्लामबर्स, सामा लेकर चवड रहे है",
+  "en": "Camp 3 and 4 are climbing with Sherpa and Climbers.",
+  "word_acc": 0.593,
+  "cer": 0.303,
+  "mtime": 1794129536.7472734
+ },
+ "h12": {
+  "text": "उस इलाक़े में, कम से कम पाँच-छह फ़ुट बर्फ़ थी। जमा हुआ बोझ, आख़िर ढह गया।",
+  "hi": "उस इलाके में, कम से कम पाच फुट बर्फ ती जमा हूँ बोज आखिर दह गया",
+  "en": "In that area, there were atleast 5-6 feet of snow. The collected burden was gone.",
+  "word_acc": 0.792,
+  "cer": 0.176,
+  "mtime": 1794129536.85209
+ },
+ "a08": {
+  "text": "एक हेलिकॉप्टर, उतरने की कोशिश करता है।",
+  "hi": "एक हेलिकोप्टर उतरनी की कोशिज करता है",
+  "en": "A helicopter tries to get off.",
+  "word_acc": 0.923,
+  "cer": 0.05,
+  "mtime": 1794129536.9315295
+ },
+ "a17": {
+  "text": "तो उस दिन मनास्लु पर, दो जानें गईं। दो अलग हादसों में, शायद घंटे भर के अंदर।",
+  "hi": "तो उस्दिन मनास्लू पर तो जाने गएं। तो गलग हाँच्सों में शाएद खन्ते बरके अंदर।",
+  "en": "So on that day, two went to Manaslu. In two different places, maybe within an hour.",
+  "word_acc": 0.56,
+  "cer": 0.286,
+  "mtime": 1794129537.0536761
+ },
+ "n06": {
+  "text": "रिसर्चर्स का अंदाज़ा है: सीखकर, क्लाइंबर शायद मुश्किल लक्ष्य चुनते हैं।",
+  "hi": "रिसर्चर्स का अंदाजा है, सीक कर तलाईमबर शायद मुष्किल लक्षे चुनते है.",
+  "en": "Researchers have an idea. By learning, climbers may choose difficult goals.",
+  "word_acc": 0.778,
+  "cer": 0.171,
+  "mtime": 1794129537.1889966
+ },
+ "q08": {
+  "text": "अट्ठाईस को, एक पायलट मॉरिसन और शेर्पा सर्च टीम को, पहाड़ पर ऊपर ले गया।",
+  "hi": "18 को एक पिलेट मोरिसन और शर्पा सर्च तीम को पहाड पर उपर ले गया",
+  "en": "On the 28th, a pilot Morrison and Sherpa search team went up the mountain.",
+  "word_acc": 0.64,
+  "cer": 0.211,
+  "mtime": 1794129537.3186119
+ },
+ "w10": {
+  "text": "वो सैंतीस साल के थे।",
+  "hi": "वो 37 साल के तहें",
+  "en": "He was 37 years old.",
+  "word_acc": 0.5,
+  "cer": 0.625,
+  "mtime": 1794129537.4461257
+ },
+ "x05": {
+  "text": "तो भूल जाइए, कि ये सुबह कैसे ख़त्म होती है।",
+  "hi": "तो भूल जाएए कि ये सुबग कैसे कहत्म होती है",
+  "en": "then forget how it ends in the morning.",
+  "word_acc": 0.812,
+  "cer": 0.211,
+  "mtime": 1794129537.5857048
+ },
+ "x13": {
+  "text": "या फिर ऊपर जा सकते हैं।",
+  "hi": "या फिर उपर जा सकते हैं",
+  "en": "or you can go up.",
+  "word_acc": 0.857,
+  "cer": 0.091,
+  "mtime": 1794129537.6603467
+ },
+ "o05": {
+  "text": "दावा छिरिङ शेर्पा।",
+  "hi": "दावा चिरीं शिर्पा",
+  "en": "Dawa Chiring Sherpa",
+  "word_acc": 0.857,
+  "cer": 0.143,
+  "mtime": 1794129537.751389
+ },
+ "c08": {
+  "text": "चार दिन में, ऐसा क्या बदल गया?",
+  "hi": "चार दिन में, एसा क्या बदल गया?",
+  "en": "What has changed in the last four days?",
+  "word_acc": 0.9,
+  "cer": 0.071,
+  "mtime": 1794129535.0674539
+ },
+ "s05": {
+  "text": "दो हज़ार तेरह में पापसुरा, चौदह में काकाबो राज़ी, और दो हज़ार बीस में माउंट टायरी। तीनों बार, चोटी तक नहीं पहुँचीं।",
+  "hi": "2013 में पाप्सुरा, 2014 में काकाखाबो राजी और 2020 में मांद ताईरी, 3 बार चोटी तक नहीं पहुची.",
+  "en": "In 2013, Paap Surah, in 2014, Kaka Boraji and in 2020, Mount Tyree. They didn't reach Chhoti 3 times.",
+  "word_acc": 0.487,
+  "cer": 0.469,
+  "mtime": 1794129535.2745433
+ },
+ "r04": {
+  "text": "असली चोटी, यानी ट्रू समिट, छह-सात मीटर और ऊपर है। बस दो लोगों जितनी जगह।",
+  "hi": "अस्ली चोटी, यानी त्रू समित, चैसाथ मीटर और उपर है, बस दो लोगो जितनी जगा.",
+  "en": "Asli Choti, i.e. True Summit, is 6-7 meters high. Just two people as much as possible.",
+  "word_acc": 0.667,
+  "cer": 0.194,
+  "mtime": 1794129535.4250836
+ },
+ "r12": {
+  "text": "अब एक रस्सी, सीधे चोटी तक जाती थी।",
+  "hi": "अब एक रस्सी सीदे चोटी तक जाती थी",
+  "en": "Now one rope goes straight to the small one.",
+  "word_acc": 0.917,
+  "cer": 0.062,
+  "mtime": 1794129535.5658283
+ },
+ "d07": {
+  "text": "कल हमने समिट की कोशिश रोक दी, जब लगा कि सी थ्री से सी फ़ोर जाना, बहुत ख़तरनाक है।",
+  "hi": "कल हम ने समिट की कोशिश रोग दी जब लगा की सी तरी से सी फोर जाना बहुत कतरनाख है",
+  "en": "We tried to stop the summit yesterday when it was very dangerous to go from C3 to C4.",
+  "word_acc": 0.75,
+  "cer": 0.105,
+  "mtime": 1794129535.6761236
+ },
+ "d15": {
+  "text": "सावधान अनुभवी ने, कड़ा फ़ैसला लिया था।",
+  "hi": "साव्दान अनुब्वीने कर्डा फैस्ला लिया था",
+  "en": "Saudhaan Anubhavi made a tough decision.",
+  "word_acc": 0.333,
+  "cer": 0.176,
+  "mtime": 1794129535.8024142
+ },
+ "d23": {
+  "text": "क्यों, ये उन्होंने कभी खुलकर नहीं बताया।",
+  "hi": "क्यों? ये उनोने कभी खुलकर नहीं बताया",
+  "en": "Why? He never revealed it.",
+  "word_acc": 0.917,
+  "cer": 0.056,
+  "mtime": 1794129535.893888
+ },
+ "l04": {
+  "text": "जानी-पहचानी ढलान।",
+  "hi": "जानी पहचानी धलान",
+  "en": "Jani Pahajani Dhalan",
+  "word_acc": 0.833,
+  "cer": 0.111,
+  "mtime": 1794129536.0326126
+ },
+ "u02": {
+  "text": "सब्सक्राइब कीजिए, अगला न छूटे।",
+  "hi": "सब्स्क्राइब कीजे अगला ना चुटे",
+  "en": "Subscribe ki je agla na chhute.",
+  "word_acc": 0.636,
+  "cer": 0.125,
+  "mtime": 1794129536.1391158
+ },
+ "t10": {
+  "text": "ताज़ा रस्सियाँ बाँधते हैं।",
+  "hi": "ताजा रस्स्या बान्दते है",
+  "en": "taza rassiya baandate hai.",
+  "word_acc": 0.75,
+  "cer": 0.2,
+  "mtime": 1794129536.2141788
+ },
+ "t18": {
+  "text": "मॉरिसन ने कहा, मुश्किल हालात।",
+  "hi": "मुरिसन ने कहा, मुशकिल हालात",
+  "en": "Morrison said, difficult situation.",
+  "word_acc": 0.833,
+  "cer": 0.0,
+  "mtime": 1794129536.3123171
+ },
+ "k03": {
+  "text": "या फिर, यहीं, असली चोटी पर ही, स्की पहन सकते हैं।",
+  "hi": "या फिर यही आसली चोटी पर ही सकी पहन सकते है",
+  "en": "or you can wear it on a real dress.",
+  "word_acc": 0.786,
+  "cer": 0.045,
+  "mtime": 1794129536.4366083
+ },
+ "k12": {
+  "text": "क्लिप खोलने का मतलब है, लाइफ़लाइन छोड़कर, लोहे के दो किनारों पर टिकना, उसी चाकू जैसी धार पर।",
+  "hi": "क्लिब खोलने का मतलब है, लाईप्लाई चोडखर लोहे के दो किनारो पर तिकना उसी चाकु जैसी दार पर.",
+  "en": "The meaning of opening the clip is to leave the lifeline and stick it on the two sides of the lohe, on the same knife like a thread.",
+  "word_acc": 0.742,
+  "cer": 0.205,
+  "mtime": 1794129536.5501986
+ },
+ "q02": {
+  "text": "उन्होंने लिखा: मैंने उन्हें ढूँढने की हर कोशिश की, पर ढलान से नीचे नहीं उतर पाया, जबकि उम्मीद थी, वो ज़िंदा मिलें।",
+  "hi": "उन्हुने लिखा, मैंने उने दून्ने की हर कोषिष की, पर दलान से नीचे नहीं उतर पाया, जब की उमीद फी, वो जिन्दा मिले.",
+  "en": "He wrote, I tried my best to find them, but I couldn't get down from the cliff, while I was hoping to find them alive.",
+  "word_acc": 0.703,
+  "cer": 0.184,
+  "mtime": 1794129536.6756823
+ },
+ "h05": {
+  "text": "तेरह से ज़्यादा लोग, बह जाते हैं।",
+  "hi": "तेरा से ज्यादा लोग बहाज आते है",
+  "en": "13 more people die.",
+  "word_acc": 0.833,
+  "cer": 0.143,
+  "mtime": 1794129536.7559798
+ },
+ "a01": {
+  "text": "बर्फ़ के नीचे दबे लोगों में एक हैं, अनुप राई।",
+  "hi": "बर्व के निचे दबे लोगो में एक है, अनुप्राई",
+  "en": "One of the people under the roof is Anuprai.",
+  "word_acc": 0.933,
+  "cer": 0.053,
+  "mtime": 1794129536.8612316
+ },
+ "a09": {
+  "text": "नहीं उतर पाता।",
+  "hi": "नहीं उतर पाता",
+  "en": "not be able to get down.",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1794129536.9384189
+ },
+ "a18": {
+  "text": "और उनमें से एक, लगभग भुला दिए गए।",
+  "hi": "और उन में से एक लबभग भुला दिये गए",
+  "en": "and one of them was forgotten.",
+  "word_acc": 0.6,
+  "cer": 0.111,
+  "mtime": 1794129537.0633445
+ },
+ "n07": {
+  "text": "दो हज़ार उन्नीस में, नेल्सन ने कुछ ऐसा ही कहा: डर पर क़ाबू करना सीखकर, मैं ख़ुद को रोमांच में और गहरे, और मुश्किल लक्ष्यों की ओर धकेल पाई।",
+  "hi": "2019 में, नेर्सन ने कुछ एसा ही कहा, दर्पल काबू करना सीख कर, मैं कुछ को रोमाच में और गारे और मुशकिल लक्षों की और दھकेल पाई.",
+  "en": "In 2019, Nilsson said something like this By learning how to control fear I was able to push myself towards the goal of romance, and home, and difficult goals.",
+  "word_acc": 0.553,
+  "cer": 0.292,
+  "mtime": 1794129537.21346
+ },
+ "q09": {
+  "text": "वो मिल गईं।",
+  "hi": "वो मिलगाई",
+  "en": "o milgain.",
+  "word_acc": 0.5,
+  "cer": 0.0,
+  "mtime": 1794129537.3254807
+ },
+ "w12": {
+  "text": "और मनास्लु? सितंबर दो हज़ार छब्बीस में, कैंप थ्री पर एवलांच में, दो क्लाइंबर्स मारे गए।",
+  "hi": "और मनास्लु, सितमबर 2016 में, काम्प 3 पर एब लांच में, दोग क्लामबर्स मारे गय.",
+  "en": "And Manaslu, in September 2026, two climbers were killed in the camp 3 at Evlanche.",
+  "word_acc": 0.452,
+  "cer": 0.39,
+  "mtime": 1794129537.4836795
+ },
+ "x06": {
+  "text": "ख़ुद को रखिए, छब्बीस सितंबर, कैंप थ्री पर।",
+  "hi": "खुद को रखिए चब्विस सिटमबर, काम्प त्रीपर",
+  "en": "Kodko rakhiye 26th September, Camp 3 par.",
+  "word_acc": 0.625,
+  "cer": 0.3,
+  "mtime": 1794129537.59618
+ },
+ "x14": {
+  "text": "आप क्या करते?",
+  "hi": "आप क्या करते?",
+  "en": "What do you do?",
+  "word_acc": 1.0,
+  "cer": 0.0,
+  "mtime": 1794129537.6686854
+ },
+ "o06": {
+  "text": "उनके साथ, नेपाली कामगार, जिन्होंने बोझ ढोया, और गहरी बर्फ़ में दो बार रस्सी बाँधी,",
+  "hi": "उनके सात नेपाली कामगार जिन होने बोजध होया और गेहरी बरफ में दो बार रस्सी बांदी.",
+  "en": "along with Nepali workers, who washed their clothes and tied a rope twice in the heavy snow.",
+  "word_acc": 0.759,
+  "cer": 0.135,
+  "mtime": 1794129537.7672307
+ }
+}

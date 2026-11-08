@@ -1,0 +1,35 @@
+{
+ "samples": 48783648,
+ "seconds": 1016.326,
+ "english_v5_mix_samples": 48783648,
+ "equal_length": true,
+ "english_narration_stem_lufs": -13.85,
+ "hindi_dialog_lufs_before_match": -16.09,
+ "mix_lufs": -14.05,
+ "true_peak_dbtp": -1.44,
+ "limiter_ceiling_dbfs": -1.5,
+ "limiter_max_gr_db": -3.5,
+ "master_gain_db": -0.06,
+ "dialog_chain": {
+  "speech_ref_dbfs": -25.6,
+  "leveller_max_gr_db": -2.8,
+  "compressor_max_gr_db": -5.4,
+  "limiter_max_gr_db": -3.5
+ },
+ "extra_me_duck_db": -4.0,
+ "extra_duck_active_s": 73.7,
+ "speech_over_me_db": {
+  "median": 21.1,
+  "p5": 9.6,
+  "min": -5.7,
+  "windows": 2013
+ },
+ "gates_peak_abs": [
+  0.0,
+  0.0
+ ],
+ "ffmpeg_ebur128_I": "-14.1",
+ "ffmpeg_true_peak": "-1.4",
+ "m4a_seconds": 1016.32,
+ "me_stem": "ep02_ME_wef_v5.flac"
+}
