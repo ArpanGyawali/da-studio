@@ -1,0 +1,1857 @@
+[
+ {
+  "n": 1,
+  "start": 0.73,
+  "end": 4.62,
+  "text": "Hilaree Nelson: Failure in my line of work can often mean life or death.",
+  "line": "c00"
+ },
+ {
+  "n": 2,
+  "start": 6.26,
+  "end": 9.22,
+  "text": "On the twenty-second of September, 2022,",
+  "line": "c01"
+ },
+ {
+  "n": 3,
+  "start": 9.26,
+  "end": 12.76,
+  "text": "high on Manaslu, Hilaree Nelson made the hard call.",
+  "line": "c01"
+ },
+ {
+  "n": 4,
+  "start": 13.39,
+  "end": 14.39,
+  "text": "She stopped.",
+  "line": "c02"
+ },
+ {
+  "n": 5,
+  "start": 14.79,
+  "end": 16.12,
+  "text": "And she turned back.",
+  "line": "c03"
+ },
+ {
+  "n": 6,
+  "start": 16.73,
+  "end": 20.19,
+  "text": "The slope above her, she wrote, was \"too dangerous.\"",
+  "line": "c04"
+ },
+ {
+  "n": 7,
+  "start": 21.06,
+  "end": 24.31,
+  "text": "Four days later, she climbed that same slope again.",
+  "line": "c05"
+ },
+ {
+  "n": 8,
+  "start": 24.85,
+  "end": 28.1,
+  "text": "At 10:42 in the morning, by her partner's account,",
+  "line": "c06"
+ },
+ {
+  "n": 9,
+  "start": 28.18,
+  "end": 31.93,
+  "text": "she stood on the true summit, more than eight thousand metres up.",
+  "line": "c06"
+ },
+ {
+  "n": 10,
+  "start": 32.31,
+  "end": 34.75,
+  "text": "And then, she clicked into her skis.",
+  "line": "c07"
+ },
+ {
+  "n": 11,
+  "start": 36.28,
+  "end": 38.4,
+  "text": "So what changed in four days?",
+  "line": "c08"
+ },
+ {
+  "n": 12,
+  "start": 39.33,
+  "end": 43.02,
+  "text": "And why, at about the same time, did a second slope break,",
+  "line": "p01a"
+ },
+ {
+  "n": 13,
+  "start": 43.34,
+  "end": 45.26,
+  "text": "a thousand metres below her?",
+  "line": "p01a"
+ },
+ {
+  "n": 14,
+  "start": 45.89,
+  "end": 50.14,
+  "text": "And why did it take a life the global headlines barely mentioned?",
+  "line": "p01b"
+ },
+ {
+  "n": 15,
+  "start": 50.6,
+  "end": 56.32,
+  "text": "Before this morning is over, you will stand where she stood at Camp 3,",
+  "line": "p02"
+ },
+ {
+  "n": 16,
+  "start": 56.62,
+  "end": 60.46,
+  "text": "and decide if you would have gone back up.",
+  "line": "p02"
+ },
+ {
+  "n": 17,
+  "start": 61.83,
+  "end": 65.61,
+  "text": "Hilaree Nelson was forty-nine, and she lived in Telluride, Colorado.",
+  "line": "s01"
+ },
+ {
+  "n": 18,
+  "start": 66.2,
+  "end": 70.24,
+  "text": "She studied biology, then went to Chamonix in France for one ski season,",
+  "line": "s02"
+ },
+ {
+  "n": 19,
+  "start": 70.28,
+  "end": 72.14,
+  "text": "and stayed six years.",
+  "line": "s02"
+ },
+ {
+  "n": 20,
+  "start": 72.56,
+  "end": 75.54,
+  "text": "In 2018, she and her partner, Jim Morrison,",
+  "line": "s03"
+ },
+ {
+  "n": 21,
+  "start": 75.58,
+  "end": 80.61,
+  "text": "made the first ski descent of Lhotse, the world's fourth-highest mountain.",
+  "line": "s03"
+ },
+ {
+  "n": 22,
+  "start": 81.49,
+  "end": 86.65,
+  "text": "But her summits are only half of her story, and the other half is failure.",
+  "line": "s04"
+ },
+ {
+  "n": 23,
+  "start": 87.32,
+  "end": 90.92,
+  "text": "Papsura in 2013, Hkakabo Razi in 2014",
+  "line": "s05"
+ },
+ {
+  "n": 24,
+  "start": 90.96,
+  "end": 95.26,
+  "text": "and Mount Tyree in 2020 all ended without a summit.",
+  "line": "s05"
+ },
+ {
+  "n": 25,
+  "start": 95.88,
+  "end": 101.09,
+  "text": "After one run of failed trips, she stopped going on big expeditions for two years.",
+  "line": "s06"
+ },
+ {
+  "n": 26,
+  "start": 101.75,
+  "end": 106.91,
+  "text": "Of Hkakabo Razi, a remote peak in Myanmar, she later said this.",
+  "line": "s07"
+ },
+ {
+  "n": 27,
+  "start": 106.95,
+  "end": 110.25,
+  "text": "It was pretty much the closest I'd ever come to quitting climbing.",
+  "line": "s08"
+ },
+ {
+  "n": 28,
+  "start": 111.13,
+  "end": 114.86,
+  "text": "Yet somehow I never wished that we hadn't tried.",
+  "line": "s08"
+ },
+ {
+  "n": 29,
+  "start": 116.56,
+  "end": 118.96,
+  "text": "So in 2022 she was trying again,",
+  "line": "s09"
+ },
+ {
+  "n": 30,
+  "start": 119.0,
+  "end": 122.54,
+  "text": "and she and Morrison had their biggest plan yet.",
+  "line": "s09"
+ },
+ {
+  "n": 31,
+  "start": 123.12,
+  "end": 127.06,
+  "text": "They wanted to ski down Everest's North Face in 2023,",
+  "line": "s10"
+ },
+ {
+  "n": 32,
+  "start": 127.36,
+  "end": 129.31,
+  "text": "and Manaslu came first.",
+  "line": "s10"
+ },
+ {
+  "n": 33,
+  "start": 130.31,
+  "end": 134.32,
+  "text": "But she was not the only one who came to Manaslu that autumn",
+  "line": "r01"
+ },
+ {
+  "n": 34,
+  "start": 134.53,
+  "end": 136.12,
+  "text": "with something to prove.",
+  "line": "r01"
+ },
+ {
+  "n": 35,
+  "start": 137.14,
+  "end": 139.98,
+  "text": "Its name means \"Mountain of the Spirit,\"",
+  "line": "r02"
+ },
+ {
+  "n": 36,
+  "start": 140.15,
+  "end": 143.52,
+  "text": "and avalanches cause nearly half of all deaths on it.",
+  "line": "r02"
+ },
+ {
+  "n": 37,
+  "start": 144.24,
+  "end": 146.4,
+  "text": "Its summit is a thin ridge of snow,",
+  "line": "r03"
+ },
+ {
+  "n": 38,
+  "start": 146.44,
+  "end": 150.49,
+  "text": "and for decades almost everyone stopped at a lower point on it.",
+  "line": "r03"
+ },
+ {
+  "n": 39,
+  "start": 151.09,
+  "end": 155.06,
+  "text": "The real top, the true summit, is about six or seven metres higher,",
+  "line": "r04"
+ },
+ {
+  "n": 40,
+  "start": 155.24,
+  "end": 157.21,
+  "text": "with room for about two people.",
+  "line": "r04"
+ },
+ {
+  "n": 41,
+  "start": 157.71,
+  "end": 163.7,
+  "text": "In autumn, for forty-five years, after 1976, nobody stood on it at all.",
+  "line": "r05"
+ },
+ {
+  "n": 42,
+  "start": 164.19,
+  "end": 166.03,
+  "text": "Until September 2021.",
+  "line": "r06"
+ },
+ {
+  "n": 43,
+  "start": 166.64,
+  "end": 171.98,
+  "text": "In October 2021, the Himalayan Database, the main record of climbs in Nepal,",
+  "line": "r07"
+ },
+ {
+  "n": 44,
+  "start": 172.31,
+  "end": 176.75,
+  "text": "changed its rule: from 2022, only the true summit would count.",
+  "line": "r07"
+ },
+ {
+  "n": 45,
+  "start": 177.37,
+  "end": 181.86,
+  "text": "That autumn, Nepal gave out a record four hundred and four permits for Manaslu,",
+  "line": "r08"
+ },
+ {
+  "n": 46,
+  "start": 181.9,
+  "end": 184.61,
+  "text": "against one hundred and seventy-one the year before.",
+  "line": "r08"
+ },
+ {
+  "n": 47,
+  "start": 185.5,
+  "end": 189.32,
+  "text": "But four hundred people cannot climb a knife-edge without a rope.",
+  "line": "r09"
+ },
+ {
+  "n": 48,
+  "start": 189.76,
+  "end": 195.55,
+  "text": "That job went to eight rope fixers, led by Pur Bahadur Gurung,",
+  "line": "r10"
+ },
+ {
+  "n": 49,
+  "start": 195.68,
+  "end": 199.35,
+  "text": "known as Yukta, from the village of Laprak in Gorkha.",
+  "line": "r10"
+ },
+ {
+  "n": 50,
+  "start": 200.15,
+  "end": 203.35,
+  "text": "On the fifteenth of September, at 8:28 at night,",
+  "line": "r11"
+ },
+ {
+  "n": 51,
+  "start": 203.42,
+  "end": 208.28,
+  "text": "his team reached the true summit in \"terrible weather and waist-deep snow.\"",
+  "line": "r11"
+ },
+ {
+  "n": 52,
+  "start": 208.75,
+  "end": 211.69,
+  "text": "Now a rope ran all the way to the top.",
+  "line": "r12"
+ },
+ {
+  "n": 53,
+  "start": 213.44,
+  "end": 215.42,
+  "text": "But the snow did not stop.",
+  "line": "r13"
+ },
+ {
+  "n": 54,
+  "start": 216.84,
+  "end": 218.62,
+  "text": "By the twentieth of September,",
+  "line": "d01"
+ },
+ {
+  "n": 55,
+  "start": 218.78,
+  "end": 222.57,
+  "text": "up to three feet of new snow lay on the upper mountain.",
+  "line": "d01"
+ },
+ {
+  "n": 56,
+  "start": 223.15,
+  "end": 224.9,
+  "text": "The next day, about a hundred",
+  "line": "d02"
+ },
+ {
+  "n": 57,
+  "start": 224.94,
+  "end": 228.93,
+  "text": "and twenty people turned back because of the avalanche danger.",
+  "line": "d02"
+ },
+ {
+  "n": 58,
+  "start": 229.53,
+  "end": 233.34,
+  "text": "On the twenty-second, Kristin Harila's team pushed through to the true summit",
+  "line": "d03"
+ },
+ {
+  "n": 59,
+  "start": 233.46,
+  "end": 234.91,
+  "text": "after nineteen hours.",
+  "line": "d03"
+ },
+ {
+  "n": 60,
+  "start": 235.666,
+  "end": 238.52,
+  "text": "That same day, Hilaree Nelson and Jim Morrison",
+  "line": "d04"
+ },
+ {
+  "n": 61,
+  "start": 238.73,
+  "end": 242.0,
+  "text": "were on the slope between Camp 3 and Camp 4.",
+  "line": "d04"
+ },
+ {
+  "n": 62,
+  "start": 242.43,
+  "end": 243.43,
+  "text": "And they stopped.",
+  "line": "d05"
+ },
+ {
+  "n": 63,
+  "start": 244.95,
+  "end": 249.29,
+  "text": "The next day, safe at base camp, she explained why they quit:",
+  "line": "d06"
+ },
+ {
+  "n": 64,
+  "start": 249.54,
+  "end": 253.3,
+  "text": "\"Yesterday we ended our summit bid when we decided it was too dangerous",
+  "line": "d07"
+ },
+ {
+  "n": 65,
+  "start": 253.46,
+  "end": 256.07,
+  "text": "to move from C3 to C4.\"",
+  "line": "d07"
+ },
+ {
+  "n": 66,
+  "start": 256.91,
+  "end": 261.41,
+  "text": "Her partner, Jim Morrison, put it in four words: \"the mountain said no.\"",
+  "line": "d08"
+ },
+ {
+  "n": 67,
+  "start": 261.82,
+  "end": 264.77,
+  "text": "She did not feel right on this mountain.",
+  "line": "d09"
+ },
+ {
+  "n": 68,
+  "start": 265.52,
+  "end": 268.3,
+  "text": "She wrote: \"I haven't felt as sure-footed on Manaslu",
+  "line": "d10"
+ },
+ {
+  "n": 69,
+  "start": 268.34,
+  "end": 273.6,
+  "text": "as I have on past adventure into the thin atmosphere of the high Himalaya.\"",
+  "line": "d10"
+ },
+ {
+  "n": 70,
+  "start": 274.04,
+  "end": 276.46,
+  "text": "But the same post had joy in it.",
+  "line": "d11"
+ },
+ {
+  "n": 71,
+  "start": 277.05,
+  "end": 280.37,
+  "text": "Skiing down the lower slopes, they raced with their Sherpa team:",
+  "line": "d12"
+ },
+ {
+  "n": 72,
+  "start": 280.7,
+  "end": 284.36,
+  "text": "Palden Namgye, Yulha Nurbu and Pemba Sharwa.",
+  "line": "d12"
+ },
+ {
+  "n": 73,
+  "start": 284.77,
+  "end": 287.1,
+  "text": "They reached base camp soaking wet.",
+  "line": "d13"
+ },
+ {
+  "n": 74,
+  "start": 288.0,
+  "end": 290.91,
+  "text": "\"Smiling and laughing,\" she wrote, \"felt amazing!\"",
+  "line": "d14"
+ },
+ {
+  "n": 75,
+  "start": 292.31,
+  "end": 295.26,
+  "text": "The careful veteran had made the hard call.",
+  "line": "d15"
+ },
+ {
+  "n": 76,
+  "start": 295.8,
+  "end": 298.94,
+  "text": "She had listened to the mountain, and she was alive.",
+  "line": "d16"
+ },
+ {
+  "n": 77,
+  "start": 299.44,
+  "end": 302.32,
+  "text": "But at base camp, you don't stop looking up.",
+  "line": "d17"
+ },
+ {
+  "n": 78,
+  "start": 302.7,
+  "end": 304.56,
+  "text": "A weather forecaster had already said",
+  "line": "d18"
+ },
+ {
+  "n": 79,
+  "start": 304.6,
+  "end": 307.44,
+  "text": "the upper mountain was \"finally drying out.\"",
+  "line": "d18"
+ },
+ {
+  "n": 80,
+  "start": 307.89,
+  "end": 311.88,
+  "text": "Now the teams around her were getting ready for a summit window.",
+  "line": "d19"
+ },
+ {
+  "n": 81,
+  "start": 312.47,
+  "end": 316.41,
+  "text": "A fixed rope already runs all the way to the true summit.",
+  "line": "d20"
+ },
+ {
+  "n": 82,
+  "start": 316.91,
+  "end": 319.43,
+  "text": "Another team has already stood on top.",
+  "line": "d21"
+ },
+ {
+  "n": 83,
+  "start": 321.31,
+  "end": 323.14,
+  "text": "And she goes back up.",
+  "line": "d22"
+ },
+ {
+  "n": 84,
+  "start": 323.67,
+  "end": 326.26,
+  "text": "She left no public words about why.",
+  "line": "d23"
+ },
+ {
+  "n": 85,
+  "start": 327.2,
+  "end": 332.4,
+  "text": "Four days after she called that slope too dangerous, she is climbing it again.",
+  "line": "d24"
+ },
+ {
+  "n": 86,
+  "start": 332.87,
+  "end": 336.57,
+  "text": "And when she looks around, who else is on it with her?",
+  "line": "d25"
+ },
+ {
+  "n": 87,
+  "start": 338.38,
+  "end": 339.67,
+  "text": "Almost everyone.",
+  "line": "m01"
+ },
+ {
+  "n": 88,
+  "start": 340.21,
+  "end": 345.16,
+  "text": "By the twenty-sixth, one guide said, most other teams had gone up to Camp 4,",
+  "line": "m02"
+ },
+ {
+  "n": 89,
+  "start": 345.29,
+  "end": 346.72,
+  "text": "or were already there.",
+  "line": "m02"
+ },
+ {
+  "n": 90,
+  "start": 347.62,
+  "end": 353.52,
+  "text": "So why would a careful expert go back to a slope she had called too dangerous?",
+  "line": "l01"
+ },
+ {
+  "n": 91,
+  "start": 353.99,
+  "end": 356.64,
+  "text": "The American avalanche researcher Ian McCammon",
+  "line": "l02"
+ },
+ {
+  "n": 92,
+  "start": 356.68,
+  "end": 360.61,
+  "text": "studied 715 avalanche accidents in the United States.",
+  "line": "l02"
+ },
+ {
+  "n": 93,
+  "start": 361.2,
+  "end": 365.04,
+  "text": "He looked at what was around the victims just before the snow moved,",
+  "line": "l03"
+ },
+ {
+  "n": 94,
+  "start": 365.2,
+  "end": 367.3,
+  "text": "and two things kept coming up.",
+  "line": "l03"
+ },
+ {
+  "n": 95,
+  "start": 367.9,
+  "end": 369.31,
+  "text": "A slope they knew.",
+  "line": "l04"
+ },
+ {
+  "n": 96,
+  "start": 369.78,
+  "end": 371.27,
+  "text": "And other people nearby.",
+  "line": "l05"
+ },
+ {
+  "n": 97,
+  "start": 371.9,
+  "end": 375.74,
+  "text": "The best-trained victims, on a slope they knew and with other people near,",
+  "line": "l06"
+ },
+ {
+  "n": 98,
+  "start": 375.93,
+  "end": 377.85,
+  "text": "walked past more warning signs.",
+  "line": "l06"
+ },
+ {
+  "n": 99,
+  "start": 378.5,
+  "end": 380.92,
+  "text": "On average, they walked into three to four",
+  "line": "l07"
+ },
+ {
+  "n": 100,
+  "start": 380.96,
+  "end": 384.84,
+  "text": "more clear danger signs than when those things were missing.",
+  "line": "l07"
+ },
+ {
+  "n": 101,
+  "start": 385.58,
+  "end": 387.45,
+  "text": "But it tells you about people.",
+  "line": "l09"
+ },
+ {
+  "n": 102,
+  "start": 388.01,
+  "end": 390.74,
+  "text": "It does not tell you about the snow.",
+  "line": "l10"
+ },
+ {
+  "n": 103,
+  "start": 391.344,
+  "end": 395.87,
+  "text": "And on Manaslu, the signs of people were everywhere: a rope to the top,",
+  "line": "l11"
+ },
+ {
+  "n": 104,
+  "start": 395.94,
+  "end": 399.25,
+  "text": "a team that had stood there, a crowd moving up.",
+  "line": "l11"
+ },
+ {
+  "n": 105,
+  "start": 400.15,
+  "end": 404.5,
+  "text": "Every episode on this channel breaks down one life-or-death decision.",
+  "line": "u01"
+ },
+ {
+  "n": 106,
+  "start": 405.11,
+  "end": 407.58,
+  "text": "Subscribe so you don't miss the next one.",
+  "line": "u02"
+ },
+ {
+  "n": 107,
+  "start": 408.37,
+  "end": 410.24,
+  "text": "Now, back to Camp 3.",
+  "line": "u03"
+ },
+ {
+  "n": 108,
+  "start": 411.54,
+  "end": 413.25,
+  "text": "The twenty-sixth of September.",
+  "line": "t01"
+ },
+ {
+  "n": 109,
+  "start": 414.16,
+  "end": 417.16,
+  "text": "The rope-fixing team is climbing to the top again.",
+  "line": "t02"
+ },
+ {
+  "n": 110,
+  "start": 417.94,
+  "end": 420.81,
+  "text": "Their company, Elite Exped, says it plainly:",
+  "line": "t03"
+ },
+ {
+  "n": 111,
+  "start": 420.85,
+  "end": 423.81,
+  "text": "the snow \"had buried the rope and made it dangerous.\"",
+  "line": "t03"
+ },
+ {
+  "n": 112,
+  "start": 424.26,
+  "end": 426.02,
+  "text": "So four of them go back up.",
+  "line": "t04"
+ },
+ {
+  "n": 113,
+  "start": 426.66,
+  "end": 430.73,
+  "text": "Pam Dorjee, Karma Gelje, Pasang Nima, Dawa Chettar.",
+  "line": "t05a"
+ },
+ {
+  "n": 114,
+  "start": 431.61,
+  "end": 433.7,
+  "text": "They climb to the top again.",
+  "line": "t09"
+ },
+ {
+  "n": 115,
+  "start": 434.2,
+  "end": 435.66,
+  "text": "They fix new ropes.",
+  "line": "t10"
+ },
+ {
+  "n": 116,
+  "start": 436.26,
+  "end": 438.05,
+  "text": "One line for going up.",
+  "line": "t11"
+ },
+ {
+  "n": 117,
+  "start": 438.64,
+  "end": 440.47,
+  "text": "One line for coming down.",
+  "line": "t12"
+ },
+ {
+  "n": 118,
+  "start": 440.88,
+  "end": 445.71,
+  "text": "On a summit day, the people who know these ropes best are rebuilding them.",
+  "line": "t13"
+ },
+ {
+  "n": 119,
+  "start": 447.5,
+  "end": 453.32,
+  "text": "Lower down, at Camp 3, one guide looks at the snow and keeps his team at Camp 3.",
+  "line": "t14"
+ },
+ {
+  "n": 120,
+  "start": 454.31,
+  "end": 458.32,
+  "text": "But higher up, Nelson and Morrison keep climbing, with their Sherpa team.",
+  "line": "t15"
+ },
+ {
+  "n": 121,
+  "start": 458.81,
+  "end": 464.11,
+  "text": "At 10:42, by Morrison's account, they reach the true summit of Manaslu.",
+  "line": "t16"
+ },
+ {
+  "n": 122,
+  "start": 464.61,
+  "end": 467.25,
+  "text": "Their operator gave the time as 11:30.",
+  "line": "t17"
+ },
+ {
+  "n": 123,
+  "start": 467.87,
+  "end": 469.94,
+  "text": "Morrison called it \"tough conditions.\"",
+  "line": "t18"
+ },
+ {
+  "n": 124,
+  "start": 470.74,
+  "end": 472.08,
+  "text": "Cold. Wind.",
+  "line": "t19"
+ },
+ {
+  "n": 125,
+  "start": 472.73,
+  "end": 474.58,
+  "text": "One experienced guide described this top",
+  "line": "t20"
+ },
+ {
+  "n": 126,
+  "start": 474.62,
+  "end": 478.72,
+  "text": "as \"a knife-edge corniced ridge with 8,000 feet of air below.\"",
+  "line": "t20"
+ },
+ {
+  "n": 127,
+  "start": 479.61,
+  "end": 482.7,
+  "text": "She has the prize of the season under her boots.",
+  "line": "t21"
+ },
+ {
+  "n": 128,
+  "start": 483.33,
+  "end": 485.19,
+  "text": "Now she has to get down.",
+  "line": "t22"
+ },
+ {
+  "n": 129,
+  "start": 485.62,
+  "end": 486.62,
+  "text": "But how?",
+  "line": "t23"
+ },
+ {
+  "n": 130,
+  "start": 487.38,
+  "end": 489.73,
+  "text": "There are only two ways off this peak.",
+  "line": "k01"
+ },
+ {
+  "n": 131,
+  "start": 490.31,
+  "end": 494.06,
+  "text": "They can clip into the brand-new ropes with their Sherpa team,",
+  "line": "k02"
+ },
+ {
+  "n": 132,
+  "start": 494.16,
+  "end": 497.47,
+  "text": "walk down the ridge, and put their skis on lower down.",
+  "line": "k02"
+ },
+ {
+  "n": 133,
+  "start": 498.1,
+  "end": 502.77,
+  "text": "Or they can click into their skis right here, on the true summit.",
+  "line": "k03"
+ },
+ {
+  "n": 134,
+  "start": 503.7,
+  "end": 507.26,
+  "text": "Skiing from the very top is the whole point of this expedition.",
+  "line": "k04"
+ },
+ {
+  "n": 135,
+  "start": 507.859,
+  "end": 510.14,
+  "text": "And they have done it before.",
+  "line": "k05"
+ },
+ {
+  "n": 136,
+  "start": 510.6,
+  "end": 513.66,
+  "text": "Four years earlier, after skiing Lhotse, she said:",
+  "line": "k06"
+ },
+ {
+  "n": 137,
+  "start": 513.86,
+  "end": 517.65,
+  "text": "\"We put our skis on right on the summit. I was really nervous.\"",
+  "line": "k06"
+ },
+ {
+  "n": 138,
+  "start": 518.32,
+  "end": 522.18,
+  "text": "That same year, she spoke about what the fixed ropes on Everest",
+  "line": "k07"
+ },
+ {
+  "n": 139,
+  "start": 522.41,
+  "end": 523.9,
+  "text": "take away from a climber.",
+  "line": "k07"
+ },
+ {
+  "n": 140,
+  "start": 524.34,
+  "end": 528.0,
+  "text": "…there are ropes the entire way. And those ropes eliminate that need",
+  "line": "k08"
+ },
+ {
+  "n": 141,
+  "start": 528.04,
+  "end": 531.49,
+  "text": "and that reliance on a partner. You can do it all by yourself.",
+  "line": "k08"
+ },
+ {
+  "n": 142,
+  "start": 532.96,
+  "end": 535.81,
+  "text": "Today, those ropes are right at her boots.",
+  "line": "k09"
+ },
+ {
+  "n": 143,
+  "start": 536.48,
+  "end": 537.48,
+  "text": "Freshly laid.",
+  "line": "k10"
+ },
+ {
+  "n": 144,
+  "start": 538.02,
+  "end": 539.35,
+  "text": "Anchored in the snow.",
+  "line": "k11"
+ },
+ {
+  "n": 145,
+  "start": 539.8,
+  "end": 543.96,
+  "text": "Unclipping from them means trading a lifeline for two metal edges,",
+  "line": "k12"
+ },
+ {
+  "n": 146,
+  "start": 544.07,
+  "end": 546.15,
+  "text": "on that same knife-edge ridge.",
+  "line": "k12"
+ },
+ {
+  "n": 147,
+  "start": 547.05,
+  "end": 551.58,
+  "text": "Below her skis, the ridge drops away on both sides.",
+  "line": "k12a"
+ },
+ {
+  "n": 148,
+  "start": 552.3,
+  "end": 554.74,
+  "text": "Morrison later wrote down what happened next:",
+  "line": "k13"
+ },
+ {
+  "n": 149,
+  "start": 554.9,
+  "end": 558.6,
+  "text": "\"We quickly transitioned from climbing to skiing in cold and wind",
+  "line": "k14"
+ },
+ {
+  "n": 150,
+  "start": 558.64,
+  "end": 563.27,
+  "text": "with a plan to ski around the corner and regroup with our Sherpa team.\"",
+  "line": "k14"
+ },
+ {
+  "n": 151,
+  "start": 563.72,
+  "end": 569.18,
+  "text": "He wrote: \"I skied first and after a few turns Hilaree followed…\"",
+  "line": "k15"
+ },
+ {
+  "n": 152,
+  "start": 573.04,
+  "end": 578.55,
+  "text": "Morrison said she triggered a small avalanche as she followed him down.",
+  "line": "f01"
+ },
+ {
+  "n": 153,
+  "start": 579.14,
+  "end": 583.78,
+  "text": "In his words: \"She was swept off her feet and carried down",
+  "line": "f02"
+ },
+ {
+  "n": 154,
+  "start": 583.82,
+  "end": 589.3,
+  "text": "a narrow snow slope down the south side… of the mountain.\"",
+  "line": "f02"
+ },
+ {
+  "n": 155,
+  "start": 590.71,
+  "end": 594.82,
+  "text": "He wrote that she fell over five thousand feet.",
+  "line": "f03"
+ },
+ {
+  "n": 156,
+  "start": 596.25,
+  "end": 599.64,
+  "text": "He wrote: \"I did everything I could to locate her,",
+  "line": "q02"
+ },
+ {
+  "n": 157,
+  "start": 599.68,
+  "end": 604.11,
+  "text": "but was unable to go down the face as I hoped to find her alive.\"",
+  "line": "q02"
+ },
+ {
+  "n": 158,
+  "start": 604.77,
+  "end": 609.42,
+  "text": "About fifteen minutes later, her expedition company gets the call.",
+  "line": "f03b"
+ },
+ {
+  "n": 159,
+  "start": 611.26,
+  "end": 614.75,
+  "text": "Hilaree Nelson does not survive the fall.",
+  "line": "f04"
+ },
+ {
+  "n": 160,
+  "start": 617.55,
+  "end": 621.29,
+  "text": "Only Morrison has given a full first-hand account.",
+  "line": "f05"
+ },
+ {
+  "n": 161,
+  "start": 621.92,
+  "end": 625.49,
+  "text": "And the first reports will not agree with him.",
+  "line": "f06"
+ },
+ {
+  "n": 162,
+  "start": 626.79,
+  "end": 630.24,
+  "text": "But hers is not the only slope moving on Manaslu this morning.",
+  "line": "h01"
+ },
+ {
+  "n": 163,
+  "start": 630.75,
+  "end": 632.18,
+  "text": "At about the same time,",
+  "line": "h02"
+ },
+ {
+  "n": 164,
+  "start": 632.28,
+  "end": 635.87,
+  "text": "more than a thousand metres below her, another slope breaks.",
+  "line": "h02"
+ },
+ {
+  "n": 165,
+  "start": 636.54,
+  "end": 639.04,
+  "text": "Here, between Camp 3 and Camp 4,",
+  "line": "h03"
+ },
+ {
+  "n": 166,
+  "start": 639.08,
+  "end": 641.81,
+  "text": "Sherpas and climbers are carrying loads up the mountain.",
+  "line": "h03"
+ },
+ {
+  "n": 167,
+  "start": 642.24,
+  "end": 644.93,
+  "text": "More than thirteen people are swept away.",
+  "line": "h05"
+ },
+ {
+  "n": 168,
+  "start": 645.45,
+  "end": 647.46,
+  "text": "The climbers nearby start digging.",
+  "line": "h06"
+ },
+ {
+  "n": 169,
+  "start": 648.06,
+  "end": 651.36,
+  "text": "One of them digs out the Sherpa who climbs with him.",
+  "line": "h07"
+ },
+ {
+  "n": 170,
+  "start": 652.23,
+  "end": 657.3,
+  "text": "At base camp, the Kathmandu Post finds an icefall doctor named Yukta Gurung.",
+  "line": "h08"
+ },
+ {
+  "n": 171,
+  "start": 657.85,
+  "end": 660.18,
+  "text": "He does not talk about bad luck.",
+  "line": "h09"
+ },
+ {
+  "n": 172,
+  "start": 660.79,
+  "end": 662.39,
+  "text": "He talks about weight.",
+  "line": "h10"
+ },
+ {
+  "n": 173,
+  "start": 662.94,
+  "end": 666.67,
+  "text": "He says: \"It had snowed unceasingly for 15 days.\"",
+  "line": "h11"
+ },
+ {
+  "n": 174,
+  "start": 666.81,
+  "end": 670.4,
+  "text": "\"The area was covered in at least five to six feet of snow;",
+  "line": "h12"
+ },
+ {
+  "n": 175,
+  "start": 670.46,
+  "end": 673.35,
+  "text": "the piled-up snow ultimately gave way.\"",
+  "line": "h12"
+ },
+ {
+  "n": 176,
+  "start": 674.24,
+  "end": 677.58,
+  "text": "One of the people under the snow is Anup Rai.",
+  "line": "a01"
+ },
+ {
+  "n": 177,
+  "start": 678.03,
+  "end": 681.96,
+  "text": "He is thirty-four, from Sankhuwasabha, in eastern Nepal.",
+  "line": "a02"
+ },
+ {
+  "n": 178,
+  "start": 682.49,
+  "end": 686.82,
+  "text": "That May, he stood on top of Everest, for the fourth time.",
+  "line": "a03"
+ },
+ {
+  "n": 179,
+  "start": 687.23,
+  "end": 691.84,
+  "text": "A climber who knew him, Jost Kobusch, said: \"We called him 'the smiling Buddha'…",
+  "line": "a04"
+ },
+ {
+  "n": 180,
+  "start": 691.88,
+  "end": 694.36,
+  "text": "because nothing could make him sad.\"",
+  "line": "a04"
+ },
+ {
+  "n": 181,
+  "start": 695.62,
+  "end": 696.86,
+  "text": "Helicopters are close.",
+  "line": "a05"
+ },
+ {
+  "n": 182,
+  "start": 697.37,
+  "end": 699.39,
+  "text": "Three of them, around base camp.",
+  "line": "a06"
+ },
+ {
+  "n": 183,
+  "start": 700.0,
+  "end": 702.08,
+  "text": "But the weather will not clear.",
+  "line": "a07"
+ },
+ {
+  "n": 184,
+  "start": 702.76,
+  "end": 705.61,
+  "text": "One helicopter tries to land at base camp.",
+  "line": "a08"
+ },
+ {
+  "n": 185,
+  "start": 706.12,
+  "end": 707.13,
+  "text": "It cannot.",
+  "line": "a09"
+ },
+ {
+  "n": 186,
+  "start": 708.02,
+  "end": 709.72,
+  "text": "At 4:32 that afternoon,",
+  "line": "a10"
+ },
+ {
+  "n": 187,
+  "start": 709.76,
+  "end": 714.9,
+  "text": "the newspaper Kantipur publishes the words of the man who runs his company.",
+  "line": "a10"
+ },
+ {
+  "n": 188,
+  "start": 715.76,
+  "end": 717.26,
+  "text": "\"Anup is unconscious.\"",
+  "line": "a11"
+ },
+ {
+  "n": 189,
+  "start": 719.17,
+  "end": 723.41,
+  "text": "\"We are preparing to rescue the injured as soon as the weather clears.\"",
+  "line": "a12"
+ },
+ {
+  "n": 190,
+  "start": 724.83,
+  "end": 727.19,
+  "text": "Anup Rai dies on the mountain.",
+  "line": "a13"
+ },
+ {
+  "n": 191,
+  "start": 727.74,
+  "end": 729.28,
+  "text": "The Everest Chronicle later reported",
+  "line": "a14"
+ },
+ {
+  "n": 192,
+  "start": 729.32,
+  "end": 731.88,
+  "text": "that a flight permit had delayed the helicopters,",
+  "line": "a14"
+ },
+ {
+  "n": 193,
+  "start": 732.19,
+  "end": 735.69,
+  "text": "and that he \"died due to lack of timely rescue.\"",
+  "line": "a14"
+ },
+ {
+  "n": 194,
+  "start": 736.2,
+  "end": 740.62,
+  "text": "For this work, he earned about three hundred and forty-five dollars a month.",
+  "line": "a16"
+ },
+ {
+  "n": 195,
+  "start": 741.53,
+  "end": 744.04,
+  "text": "So two people died on Manaslu that day,",
+  "line": "a17"
+ },
+ {
+  "n": 196,
+  "start": 744.08,
+  "end": 747.32,
+  "text": "in two separate accidents, probably within about an hour.",
+  "line": "a17"
+ },
+ {
+  "n": 197,
+  "start": 747.87,
+  "end": 750.23,
+  "text": "And one of them was nearly forgotten.",
+  "line": "a18"
+ },
+ {
+  "n": 198,
+  "start": 750.84,
+  "end": 753.08,
+  "text": "The climbing journalist Alan Arnette wrote:",
+  "line": "a19"
+ },
+ {
+  "n": 199,
+  "start": 753.13,
+  "end": 757.16,
+  "text": "\"Lost in the press is the death of 34-year-old Anup Rai.\"",
+  "line": "a19"
+ },
+ {
+  "n": 200,
+  "start": 758.07,
+  "end": 761.45,
+  "text": "Many people who hear this story ask one question first.",
+  "line": "z01"
+ },
+ {
+  "n": 201,
+  "start": 762.11,
+  "end": 766.07,
+  "text": "Why would an expert ski a slope like that at all?",
+  "line": "z02"
+ },
+ {
+  "n": 202,
+  "start": 767.88,
+  "end": 770.0,
+  "text": "But does skill keep you safe?",
+  "line": "n02"
+ },
+ {
+  "n": 203,
+  "start": 770.54,
+  "end": 773.93,
+  "text": "Researchers in the United States studied the Himalayan Database,",
+  "line": "n03"
+ },
+ {
+  "n": 204,
+  "start": 774.2,
+  "end": 777.86,
+  "text": "almost twenty-four thousand climbers over forty years.",
+  "line": "n03"
+ },
+ {
+  "n": 205,
+  "start": 778.4,
+  "end": 781.5,
+  "text": "But a veteran of many climbs was no more",
+  "line": "n05"
+ },
+ {
+  "n": 206,
+  "start": 781.69,
+  "end": 786.04,
+  "text": "and no less likely to die than someone on a first expedition.",
+  "line": "n05"
+ },
+ {
+  "n": 207,
+  "start": 786.85,
+  "end": 788.52,
+  "text": "The researchers suggest one reason:",
+  "line": "n06"
+ },
+ {
+  "n": 208,
+  "start": 788.56,
+  "end": 791.53,
+  "text": "as climbers learn, they may choose harder goals.",
+  "line": "n06"
+ },
+ {
+  "n": 209,
+  "start": 792.2,
+  "end": 795.08,
+  "text": "In 2019, Nelson said something close to this:",
+  "line": "n07"
+ },
+ {
+  "n": 210,
+  "start": 795.12,
+  "end": 798.34,
+  "text": "learning to control fear \"allowed me to push myself deeper",
+  "line": "n07"
+ },
+ {
+  "n": 211,
+  "start": 798.38,
+  "end": 802.25,
+  "text": "into adventures and deeper into harder objectives.\"",
+  "line": "n07"
+ },
+ {
+  "n": 212,
+  "start": 802.86,
+  "end": 805.34,
+  "text": "And one group is missing from that study:",
+  "line": "n08"
+ },
+ {
+  "n": 213,
+  "start": 805.38,
+  "end": 809.64,
+  "text": "it left out the hired high-altitude workers, many of them Sherpas.",
+  "line": "n08"
+ },
+ {
+  "n": 214,
+  "start": 810.09,
+  "end": 813.15,
+  "text": "Skill is real, and it makes hard things possible.",
+  "line": "n10"
+ },
+ {
+  "n": 215,
+  "start": 813.74,
+  "end": 816.68,
+  "text": "So the line of \"too much\" keeps moving.",
+  "line": "n11"
+ },
+ {
+  "n": 216,
+  "start": 817.98,
+  "end": 820.0,
+  "text": "He skied down to base camp.",
+  "line": "q03a"
+ },
+ {
+  "n": 217,
+  "start": 820.5,
+  "end": 822.46,
+  "text": "Their Sherpa team radioed the news,",
+  "line": "q03b"
+ },
+ {
+  "n": 218,
+  "start": 822.62,
+  "end": 826.26,
+  "text": "then waited at Camp 4, stuck above the broken slope.",
+  "line": "q03b"
+ },
+ {
+  "n": 219,
+  "start": 826.88,
+  "end": 829.51,
+  "text": "And the first reports did not agree.",
+  "line": "q04"
+ },
+ {
+  "n": 220,
+  "start": 830.07,
+  "end": 832.5,
+  "text": "On the twenty-eighth, a pilot flew Morrison",
+  "line": "q08"
+ },
+ {
+  "n": 221,
+  "start": 832.54,
+  "end": 835.99,
+  "text": "and a Sherpa search team high onto the mountain.",
+  "line": "q08"
+ },
+ {
+  "n": 222,
+  "start": 836.41,
+  "end": 837.53,
+  "text": "They found her.",
+  "line": "q09"
+ },
+ {
+  "n": 223,
+  "start": 839.03,
+  "end": 842.65,
+  "text": "She was cremated at Swayambhunath, here in Kathmandu.",
+  "line": "q10"
+ },
+ {
+  "n": 224,
+  "start": 843.95,
+  "end": 847.31,
+  "text": "But the mountain was not finished: on the second of October,",
+  "line": "w01"
+ },
+ {
+  "n": 225,
+  "start": 847.4,
+  "end": 850.3,
+  "text": "another avalanche killed Dawa Chhiring Sherpa,",
+  "line": "w01"
+ },
+ {
+  "n": 226,
+  "start": 850.4,
+  "end": 852.48,
+  "text": "between Camp 1 and Camp 2.",
+  "line": "w01"
+ },
+ {
+  "n": 227,
+  "start": 853.28,
+  "end": 856.18,
+  "text": "Months later, Anup Rai's widow, Lalita Rai,",
+  "line": "w03"
+ },
+ {
+  "n": 228,
+  "start": 856.22,
+  "end": 858.38,
+  "text": "told the Thomson Reuters Foundation:",
+  "line": "w03"
+ },
+ {
+  "n": 229,
+  "start": 858.68,
+  "end": 861.74,
+  "text": "\"I don't have any income… my life is broken.\"",
+  "line": "w04"
+ },
+ {
+  "n": 230,
+  "start": 863.14,
+  "end": 866.71,
+  "text": "Pur Bahadur \"Yukta\" Gurung, from Laprak, kept climbing.",
+  "line": "w08b"
+ },
+ {
+  "n": 231,
+  "start": 867.13,
+  "end": 871.4,
+  "text": "In July 2026, he died in an avalanche on Broad Peak in Pakistan,",
+  "line": "w09"
+ },
+ {
+  "n": 232,
+  "start": 871.69,
+  "end": 873.85,
+  "text": "with Nirmal Purja and eight others.",
+  "line": "w09"
+ },
+ {
+  "n": 233,
+  "start": 874.4,
+  "end": 875.67,
+  "text": "He was thirty-seven.",
+  "line": "w10"
+ },
+ {
+  "n": 234,
+  "start": 876.56,
+  "end": 877.83,
+  "text": "And Manaslu?",
+  "line": "w12"
+ },
+ {
+  "n": 235,
+  "start": 877.87,
+  "end": 882.5,
+  "text": "In September 2026, two climbers died in an avalanche at Camp 3.",
+  "line": "w12"
+ },
+ {
+  "n": 236,
+  "start": 882.89,
+  "end": 885.22,
+  "text": "This time, the outfitters closed the season,",
+  "line": "w13"
+ },
+ {
+  "n": 237,
+  "start": 885.26,
+  "end": 888.72,
+  "text": "and four hundred and ninety-three permit holders went home.",
+  "line": "w13"
+ },
+ {
+  "n": 238,
+  "start": 889.26,
+  "end": 892.11,
+  "text": "Four years earlier, the season had gone on.",
+  "line": "w14"
+ },
+ {
+  "n": 239,
+  "start": 893.56,
+  "end": 897.07,
+  "text": "Hilaree Nelson knew how to walk away from a mountain.",
+  "line": "x01"
+ },
+ {
+  "n": 240,
+  "start": 897.54,
+  "end": 899.31,
+  "text": "She had done it for years.",
+  "line": "x02"
+ },
+ {
+  "n": 241,
+  "start": 899.94,
+  "end": 903.28,
+  "text": "She did it on Manaslu on the twenty-second of September.",
+  "line": "x03"
+ },
+ {
+  "n": 242,
+  "start": 903.93,
+  "end": 909.09,
+  "text": "She once said that if you don't go up for the right reasons, the dangers multiply.",
+  "line": "x04"
+ },
+ {
+  "n": 243,
+  "start": 910.5,
+  "end": 913.33,
+  "text": "So forget how you know this morning ends.",
+  "line": "x05"
+ },
+ {
+  "n": 244,
+  "start": 914.0,
+  "end": 917.27,
+  "text": "Put yourself at Camp 3 on the twenty-sixth of September.",
+  "line": "x06"
+ },
+ {
+  "n": 245,
+  "start": 917.92,
+  "end": 922.09,
+  "text": "Four days ago, your instincts told you this slope was too dangerous.",
+  "line": "x07"
+ },
+ {
+  "n": 246,
+  "start": 922.76,
+  "end": 924.79,
+  "text": "Today, the forecast looks better.",
+  "line": "x08"
+ },
+ {
+  "n": 247,
+  "start": 925.4,
+  "end": 927.33,
+  "text": "Fresh ropes are fixed to the top.",
+  "line": "x09"
+ },
+ {
+  "n": 248,
+  "start": 927.88,
+  "end": 929.96,
+  "text": "Almost every other team is climbing.",
+  "line": "x10"
+ },
+ {
+  "n": 249,
+  "start": 930.56,
+  "end": 932.83,
+  "text": "Your skis are strapped to your pack.",
+  "line": "x11"
+ },
+ {
+  "n": 250,
+  "start": 933.39,
+  "end": 934.86,
+  "text": "You can walk away.",
+  "line": "x12"
+ },
+ {
+  "n": 251,
+  "start": 935.26,
+  "end": 937.34,
+  "text": "Or you can go back up.",
+  "line": "x13"
+ },
+ {
+  "n": 252,
+  "start": 939.2,
+  "end": 941.67,
+  "text": "What would you have done?",
+  "line": "x14"
+ },
+ {
+  "n": 253,
+  "start": 945.46,
+  "end": 949.65,
+  "text": "Next on Decision Altitude: another decision that decided everything.",
+  "line": "e01"
+ },
+ {
+  "n": 254,
+  "start": 950.2,
+  "end": 953.25,
+  "text": "Subscribe, so you're there for the next decision.",
+  "line": "e02"
+ },
+ {
+  "n": 255,
+  "start": 954.13,
+  "end": 957.96,
+  "text": "Before we leave Manaslu, there is one last thing worth remembering.",
+  "line": "o01"
+ },
+ {
+  "n": 256,
+  "start": 958.41,
+  "end": 962.92,
+  "text": "Three people lost their lives on this mountain in the autumn of 2022.",
+  "line": "o02"
+ },
+ {
+  "n": 257,
+  "start": 964.0,
+  "end": 965.1,
+  "text": "Hilaree Nelson.",
+  "line": "o03"
+ },
+ {
+  "n": 258,
+  "start": 966.02,
+  "end": 967.02,
+  "text": "Anup Rai.",
+  "line": "o04"
+ },
+ {
+  "n": 259,
+  "start": 967.74,
+  "end": 969.75,
+  "text": "Dawa Chhiring Sherpa.",
+  "line": "o05"
+ },
+ {
+  "n": 260,
+  "start": 970.68,
+  "end": 973.98,
+  "text": "Alongside them were the Nepali workers who carried the loads",
+  "line": "o06"
+ },
+ {
+  "n": 261,
+  "start": 974.1,
+  "end": 976.74,
+  "text": "and fixed the lines twice in deep snow,",
+  "line": "o06"
+ },
+ {
+  "n": 262,
+  "start": 977.08,
+  "end": 979.97,
+  "text": "the climbers who dug others out of the avalanche,",
+  "line": "o07"
+ },
+ {
+  "n": 263,
+  "start": 980.23,
+  "end": 983.65,
+  "text": "and the pilots who flew in to bring people home.",
+  "line": "o08"
+ },
+ {
+  "n": 264,
+  "start": 985.36,
+  "end": 987.1,
+  "text": "There's a very, very, very fine line…",
+  "line": "o09"
+ },
+ {
+  "n": 265,
+  "start": 987.14,
+  "end": 991.8,
+  "text": "between life and death, success and failure, risk and complacency.",
+  "line": "o09"
+ }
+]
