@@ -2427,7 +2427,7 @@ export const RemotionRoot: React.FC = () => {
         ))}
       </Folder>
       <Folder name="Thumbnails-Ep02">
-        {([["A1", "fourdays"], ["A2", "fourdays_climber"], ["B", "samehour"], ["C", "sixmetres"]] as const).map(([slot, v]) => (
+        {([["A1", "fourdays"], ["A2", "fourdays_climber"], ["B", "samehour"], ["C", "sixmetres"], ["D", "fourdays_portrait"], ["C2", "sixmetres_photo"]] as const).map(([slot, v]) => (
           <Still
             key={v}
             id={`ThumbEp02-${slot}-${v.replace("_", "-")}`}

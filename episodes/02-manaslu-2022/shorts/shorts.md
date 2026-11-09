@@ -36,7 +36,7 @@ Video: Mountaineer Sandip (avalanche); Pasang Rinzee Sherpa (helicopter). Photo 
 **①** ▼ Full documentary ↗ [link]
 On 22 September 2022 Hilaree Nelson turned back below Camp 4: "too dangerous", she wrote. Four days later she climbed
 that same slope again and reached Manaslu's true summit. What changed in 4 days? Tell us what you would have done.
-Photos: Sunuwargr (CC BY-SA 4.0); AngeliSherpa (CC BY-SA 4.0). Base camp video: Marc Grün (CC BY). Her voice: World Economic Forum (CC BY).
+Photos: Sunuwargr (CC BY-SA 4.0); AngeliSherpa (CC BY-SA 4.0). Base camp video: Marc Grün (CC BY). Her voice: World Economic Forum (CC BY). Cover photo of Hilaree Nelson: World Economic Forum, CC BY 3.0.
 
 **②** ▼ Full documentary ↗ [link]
 For decades almost everyone stopped a few metres below Manaslu's real top. From 2022 only the true summit counted, and
@@ -114,4 +114,6 @@ Brand logos on Anup Rai's suit (Millet, The North Face) are blurred.
 - Spec / build: `shorts_spec.json`, `build_shorts.py` → `timelines/<slug>.json`, `_audio.csv`, `shorts_scripts.md`
 - Sound: `mix_shorts.py` → `/data/gpfs/projects/punim0406/da_shorts/ep02/audio/<slug>_{voice,mix}.wav`; `join_check.py` → `timelines/join_check.json`
 - Picture: `remotion/src/ShortsEp02/` (compositions `Ep02-Short-*`, covers `Ep02-Short-*-Cover`); `render_shorts.slurm` + `mux_shorts.sh` → `/data/gpfs/projects/punim0406/da_shorts/ep02/final/<id>.mp4`
+- ① cover v2 (9 Nov, creator-approved): her real WEF photo (Commons "Hilaree Nelson (cropped).jpg", World Economic Forum, CC BY 3.0) in B&W, crop/scale/contrast only; `covers/Ep02-Short-1-SheSaidNo-Cover.jpg` (old: `_v1`); code `remotion/src/ShortsEp02/CoverS1.tsx`. Long-video thumbnail D uses the same photo (`renders/02-manaslu-2022/thumbs/ThumbEp02-D-fourdays-portrait.png`): credit "Photo: World Economic Forum, CC BY 3.0" in the long video's pinned comment if D is used.
+- **AI images (Gemini, made by the creator, 9 Nov 2026; anonymous, no faces, no logos):** `goggle_climber.jpg` → long-video thumbnail A2; `ridge_two_summits.jpg` → thumbnail C2 and the ② cover (v2); `s5_pov.jpg` → the ⑤ cover (v2). Files in `/data/gpfs/projects/punim0406/da_media/ep02/thumbs/`. No on-image label, but any upload that uses one ticks **"altered or synthetic content"**; credit line "AI image (Gemini)". Old covers kept as `covers/*_v1.jpg`.
 - Vertical extracts of the permitted phone clips: `/data/gpfs/projects/punim0406/da_shorts/ep02/media/` (SANDIP_V 2–15 s cropped above his burnt-in title; HELI_V_A/B = reel 26–33 s / 33–37.5 s, Instagram UI cropped out), linked as `remotion/public/episodes/02/shorts_media`

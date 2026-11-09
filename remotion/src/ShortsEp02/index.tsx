@@ -5,6 +5,8 @@ import s2 from "../../../episodes/02-manaslu-2022/shorts/timelines/s2_sixmetres.
 import s3 from "../../../episodes/02-manaslu-2022/shorts/timelines/s3_samehour.json";
 import s4 from "../../../episodes/02-manaslu-2022/shorts/timelines/s4_buddha.json";
 import s5 from "../../../episodes/02-manaslu-2022/shorts/timelines/s5_twoways.json";
+import { CoverS2, CoverS5 } from "./CoverAI";
+import { CoverS1 } from "./CoverS1";
 import { V } from "./layout";
 import { Ep02Short, Ep02ShortCover, ep02ShortMetadata } from "./Short";
 import type { Ep02ShortTimeline } from "./types";
@@ -30,5 +32,8 @@ export const ShortsEp02Compositions: React.FC = () => (
     {SHORTS.map((t) => (
       <Still key={`${t.id}-Cover`} id={`${t.id}-Cover`} component={Ep02ShortCover} width={V.W} height={V.H} defaultProps={{ timeline: t }} />
     ))}
+    <Still id="Ep02-Short-1-SheSaidNo-Cover-v2" component={CoverS1} width={V.W} height={V.H} />
+    <Still id="Ep02-Short-2-SixMetres-Cover-v2" component={CoverS2} width={V.W} height={V.H} />
+    <Still id="Ep02-Short-5-TwoWays-Cover-v2" component={CoverS5} width={V.W} height={V.H} />
   </Folder>
 );

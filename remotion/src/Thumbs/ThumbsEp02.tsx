@@ -10,6 +10,10 @@ import { E2 } from "../Ep02/style";
 //      remotion/public/episodes/02/thumbs/goggle_climber.jpg (until then a marked placeholder shows).
 //   B  "SAME HOUR": Sandip's real 26 Sep 2022 avalanche frame | thin orange line | the bright summit.
 //   C  "6 METRES": glowing ridge diagram, fore-summit grey, true summit orange.
+//   D  "4 DAYS LATER" with her: her REAL photo (World Economic Forum, CC BY 3.0, Commons "Hilaree Nelson (cropped).jpg",
+//      copied as thumbs/hilaree_wef_commons.jpg) in B&W on the left, the bright summit + orange dot on the right, the
+//      23 SEP card small. Creator-approved 9 Nov 2026. Only crop, scale, B&W and gentle contrast on her photo: no AI,
+//      no retouching, no background replacement.
 // Media (public/episodes/02/thumbs -> punim0406/da_media/ep02/thumbs):
 //   summit_sunuwargr.jpg   "Mount Manaslu (8,163 m) close-up view from Samagaun", Sunuwargr, CC BY-SA 4.0 (3200 px copy)
 //   sandip_avalanche_f04.jpg  Mountaineer Sandip, NGwfFxpbKUY at 4.0 s, crop above the burnt-in title, 2x; permission
@@ -92,7 +96,7 @@ const Words: React.FC<{ lines: Word[]; style: React.CSSProperties; align?: "left
 );
 
 // Small "MANASLU 2022" pill.
-const Pill: React.FC<{ style: React.CSSProperties }> = ({ style }) => (
+export const Pill: React.FC<{ style: React.CSSProperties }> = ({ style }) => (
   <div
     style={{
       position: "absolute",
@@ -145,7 +149,7 @@ const SummitDot: React.FC<{ x: number; y: number; r?: number }> = ({ x, y, r = 8
 
 // Her Instagram post, 23 Sep 2022 (about the 22 Sep turnaround), as quoted in S12 / S31 / S33:
 // "Yesterday we ended our summit bid when we decided it was too dangerous to move from C3 to C4."
-const NoticeCard: React.FC<{ date: string; style: React.CSSProperties }> = ({ date, style }) => (
+export const NoticeCard: React.FC<{ date: string; style: React.CSSProperties }> = ({ date, style }) => (
   <div
     style={{
       position: "absolute",
@@ -516,10 +520,107 @@ const SixMetres: React.FC = () => {
   );
 };
 
+// ---------------------------------------------------------------------------- D: 4 DAYS LATER (her photo)
+
+export const HILAREE_SRC = "episodes/02/thumbs/hilaree_wef_commons.jpg"; // 759x966, WEF CC BY 3.0
+const FourDaysPortrait: React.FC<{ date: string }> = ({ date }) => {
+  const tip = { x: 905, y: 205 };
+  const pic = placeSummit(2120, tip.x, tip.y);
+  return (
+    <AbsoluteFill style={{ backgroundColor: E2.ink, overflow: "hidden" }}>
+      <Img src={thumb("summit_sunuwargr.jpg")} style={{ position: "absolute", ...pic, filter: "contrast(1.06) saturate(1.08)" }} />
+      <AbsoluteFill style={{ background: "linear-gradient(0deg, rgba(6,14,26,0.55) 0%, rgba(6,14,26,0) 40%)" }} />
+      {/* her photo, left ~45 %, B&W, soft edge into the mountain */}
+      <div
+        style={{
+          position: "absolute",
+          left: 0,
+          top: 0,
+          width: 600,
+          height: H,
+          WebkitMaskImage: "linear-gradient(to right, rgba(0,0,0,1) 78%, rgba(0,0,0,0) 100%)",
+          maskImage: "linear-gradient(to right, rgba(0,0,0,1) 78%, rgba(0,0,0,0) 100%)",
+        }}
+      >
+        <Img
+          src={staticFile(HILAREE_SRC)}
+          style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 22%", filter: "grayscale(1) contrast(1.08) brightness(0.98)" }}
+        />
+        <AbsoluteFill style={{ background: "linear-gradient(0deg, rgba(6,14,26,0.85) 0%, rgba(6,14,26,0.35) 38%, rgba(6,14,26,0) 60%)" }} />
+      </div>
+      <SummitDot x={tip.x} y={tip.y} />
+      <Pill style={{ right: 40, top: 36 }} />
+      <Words
+        lines={[
+          { t: "4 DAYS", size: 118, color: E2.orange },
+          { t: "LATER", size: 118, gap: 2 },
+        ]}
+        style={{ left: 36, top: 462 }}
+      />
+      <div style={{ position: "absolute", left: 640, top: 500, width: 540, transform: "scale(0.82)", transformOrigin: "0 0" }}>
+        <NoticeCard date={date} style={{ left: 0, top: 0 }} />
+      </div>
+      <Finish vignette={0.3} />
+    </AbsoluteFill>
+  );
+};
+
+// ---------------------------------------------------------------------------- AI images (Gemini, creator, 9 Nov 2026)
+// goggle_climber.jpg / ridge_two_summits.jpg (2752x1536): anonymous, no faces, no logos (checked by the main session).
+// AI images: no on-image label on thumbnails, but the upload ticks "altered or synthetic content" (shorts.md).
+
+// A2: the masked climber with the summit in the goggles (left), words and card on the clear sky (right).
+const FourDaysClimber: React.FC<{ date: string; src: string }> = ({ date, src }) => (
+  <AbsoluteFill style={{ backgroundColor: E2.ink, overflow: "hidden" }}>
+    <Img src={staticFile(src)} style={{ position: "absolute", left: -20, top: 0, width: 1320, height: 737, objectFit: "cover", filter: "contrast(1.04)" }} />
+    <AbsoluteFill style={{ background: "linear-gradient(90deg, rgba(6,14,26,0) 52%, rgba(6,14,26,0.45) 100%)" }} />
+    <Pill style={{ right: 40, top: 36 }} />
+    <Words
+      lines={[
+        { t: "4 DAYS", size: 138, color: E2.orange },
+        { t: "LATER", size: 138, gap: 4 },
+      ]}
+      align="right"
+      style={{ right: 40, top: 104 }}
+    />
+    <div style={{ position: "absolute", left: 700, top: 420, width: 540, transform: "scale(0.98)", transformOrigin: "100% 0" }}>
+      <NoticeCard date={date} style={{ left: 0, top: 0 }} />
+    </div>
+    <Finish vignette={0.3} />
+  </AbsoluteFill>
+);
+
+// C2: the photo version of "6 METRES": the lower top (climbers, flags) and the golden true summit, joined by a thin
+// dotted line, a grey dot and the orange dot; a subtle bracket only (no survey-style measurement line).
+export const RIDGE_SRC = { file: "episodes/02/thumbs/ridge_two_summits.jpg", w: 2752, h: 1536, tip: [1690, 445], bump: [1120, 690] } as const;
+const SixMetresPhoto: React.FC = () => {
+  const k = H / RIDGE_SRC.h;
+  const w = RIDGE_SRC.w * k;
+  const ox = (W - w) / 2;
+  const P = (p: readonly number[]) => ({ x: ox + p[0] * k, y: p[1] * k });
+  const tip = P(RIDGE_SRC.tip);
+  const bump = P(RIDGE_SRC.bump);
+  return (
+    <AbsoluteFill style={{ backgroundColor: E2.ink, overflow: "hidden" }}>
+      <Img src={staticFile(RIDGE_SRC.file)} style={{ position: "absolute", left: ox, top: 0, width: w, height: H, filter: "contrast(1.04)" }} />
+      <AbsoluteFill style={{ background: "linear-gradient(0deg, rgba(6,14,26,0.6) 0%, rgba(6,14,26,0) 34%)" }} />
+      <svg viewBox={`0 0 ${W} ${H}`} style={{ position: "absolute", left: 0, top: 0, width: W, height: H }}>
+        <line x1={bump.x} y1={bump.y - 26} x2={tip.x} y2={tip.y - 8} stroke="rgba(255,255,255,0.9)" strokeWidth={3} strokeDasharray="2 9" strokeLinecap="round" />
+        <circle cx={bump.x} cy={bump.y - 26} r={7} fill={E2.slate} stroke={INK} strokeWidth={2.5} />
+        <path d={`M ${tip.x + 40} ${tip.y - 8} h 12 V ${bump.y - 26} h -12`} fill="none" stroke="rgba(255,255,255,0.7)" strokeWidth={2.5} />
+      </svg>
+      <SummitDot x={tip.x} y={tip.y - 8} r={7} />
+      <Pill style={{ left: 40, top: 36 }} />
+      <Words lines={[{ t: "6 METRES", size: 150 }]} style={{ left: 40, top: 534 }} />
+      <Finish vignette={0.3} />
+    </AbsoluteFill>
+  );
+};
+
 // ---------------------------------------------------------------------------- composition
 
 export const ep02ThumbSchema = z.object({
-  variant: z.enum(["fourdays", "fourdays_climber", "samehour", "sixmetres"]),
+  variant: z.enum(["fourdays", "fourdays_climber", "samehour", "sixmetres", "fourdays_portrait", "sixmetres_photo"]),
   // Date on the notification card. Her post went up on 23 Sep 2022 (S59 "posted Friday", S34);
   // the turnaround itself was 22 Sep.
   cardDate: z.string(),
@@ -550,6 +651,9 @@ export const ep02ThumbMetadata: CalculateMetadataFunction<Ep02ThumbProps> = asyn
 export const Ep02Thumb: React.FC<Ep02ThumbProps> = ({ variant, cardDate, climberImage, climberExists }) => {
   if (variant === "samehour") return <SameHour />;
   if (variant === "sixmetres") return <SixMetres />;
+  if (variant === "fourdays_portrait") return <FourDaysPortrait date={cardDate} />;
+  if (variant === "sixmetres_photo") return <SixMetresPhoto />;
+  if (variant === "fourdays_climber" && climberExists) return <FourDaysClimber date={cardDate} src={climberImage} />;
   return (
     <FourDays
       date={cardDate}
