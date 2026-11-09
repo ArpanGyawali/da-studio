@@ -125,7 +125,7 @@
    "first_last_ok": true
   }
  ],
- "s3_samehour": [
+ "s3_twonames": [
   {
    "seg": "n3a",
    "kind": "NEW",
@@ -154,24 +154,6 @@
    "first_last_ok": true
   },
   {
-   "seg": "h05",
-   "kind": "REUSE",
-   "line": "h05",
-   "ok": true,
-   "heard": "More than 13 people are swept away.",
-   "diff": [],
-   "first_last_ok": true
-  },
-  {
-   "seg": "a01",
-   "kind": "REUSE",
-   "line": "a01",
-   "ok": true,
-   "heard": "One of the people under the snow is Anup Rai.",
-   "diff": [],
-   "first_last_ok": true
-  },
-  {
    "seg": "n3c",
    "kind": "NEW",
    "line": null,
@@ -181,26 +163,6 @@
    "first_last_ok": true
   },
   {
-   "seg": "a11",
-   "kind": "REUSE",
-   "line": "a11",
-   "ok": true,
-   "heard": "Anup is unconscious.",
-   "diff": [],
-   "first_last_ok": true
-  },
-  {
-   "seg": "a18",
-   "kind": "REUSE",
-   "line": "a18",
-   "ok": true,
-   "heard": "And one of them was nearly forgotten.",
-   "diff": [],
-   "first_last_ok": true
-  }
- ],
- "s4_buddha": [
-  {
    "seg": "a04",
    "kind": "REUSE",
    "line": "a04",
@@ -209,27 +171,6 @@
    "diff": [
     "'the -> the",
     "buddha' -> buddha"
-   ],
-   "first_last_ok": true
-  },
-  {
-   "seg": "n4a",
-   "kind": "NEW",
-   "line": null,
-   "ok": true,
-   "heard": "Four times on top of Everest, 34 years old.",
-   "diff": [],
-   "first_last_ok": true
-  },
-  {
-   "seg": "n4b",
-   "kind": "NEW",
-   "line": null,
-   "ok": false,
-   "heard": "On the 26th of September, 2022, he was working high on Manaslu, helping others reach the summit.",
-   "diff": [
-    "- -> the",
-    "- -> of"
    ],
    "first_last_ok": true
   },
@@ -252,16 +193,27 @@
    "first_last_ok": true
   },
   {
+   "seg": "a11",
+   "kind": "REUSE",
+   "line": "a11",
+   "ok": true,
+   "heard": "Anup is unconscious.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
    "seg": "a13",
    "kind": "REUSE",
    "line": "a13",
-   "ok": true,
-   "heard": "Anup Rai dies on the mountain.",
-   "diff": [],
-   "first_last_ok": true
+   "ok": false,
+   "heard": "Noop Rai dies on the mountain.",
+   "diff": [
+    "anup -> noop"
+   ],
+   "first_last_ok": false
   }
  ],
- "s5_twoways": [
+ "s4_twoways": [
   {
    "seg": "k08",
    "kind": "REUSE",

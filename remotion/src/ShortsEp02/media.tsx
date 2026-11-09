@@ -27,6 +27,10 @@ const GRADE: Record<string, { filter: string; wash: string }> = {
   dim: { filter: "saturate(0.5) contrast(1.0) brightness(0.55) blur(1px)", wash: "rgba(8,17,28,0.35)" },
   night: { filter: "saturate(0.5) contrast(1.1) brightness(0.62)", wash: "rgba(8,17,28,0.25)" },
   bw: { filter: "grayscale(1) contrast(1.08) brightness(0.88)", wash: "rgba(6,10,18,0.08)" },
+  // the episode's archive look for her WEF talk: black and white, a little contrast, extra grain (added in VMedia)
+  archive: { filter: "grayscale(1) contrast(1.12) brightness(1.04)", wash: "rgba(6,10,18,0.08)" },
+  // phone footage shot in whiteout (the helicopter): lifted so it reads at phone size
+  lift: { filter: "saturate(0.85) contrast(1.1) brightness(1.18)", wash: "rgba(0,0,0,0)" },
   none: { filter: "none", wash: "rgba(0,0,0,0)" },
 };
 
@@ -132,6 +136,7 @@ export const VMedia: React.FC<{ l: Extract<Layer, { kind: "media" }>; boxH?: num
     <AbsoluteFill style={{ backgroundColor: C.ink, overflow: "hidden" }}>
       <VideoWindow src={l.src} sw={sw} sh={sh} focus={l.focus ?? [sw / 2, sh / 2]} z={z} rate={l.rate} trimBefore={l.trimBefore} fps={fps} filter={g.filter} boxH={boxH} />
       <AbsoluteFill style={{ background: g.wash }} />
+      {l.grade === "archive" ? <GrainV opacity={0.16} /> : null}
     </AbsoluteFill>
   );
 };

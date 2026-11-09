@@ -71,17 +71,23 @@
  ],
  "visuals": [
   {
-   "kind": "photo",
-   "src": "episodes/02/thumbs/summit_sunuwargr.jpg",
+   "kind": "media",
+   "src": "episodes/02/shorts_media/WEF_C00_V.mp4",
+   "native": [
+    1080,
+    1920
+   ],
+   "fit": "cover",
    "focus": [
-    0.5,
-    0.42
+    540,
+    960
    ],
    "zoom": [
     1.0,
-    1.08
+    1.04
    ],
-   "grade": "bright",
+   "grade": "archive",
+   "note": "WEF talk 1 Mar 2018 (CC BY), webm 24.905-29.355 s, 270x480 crop around her (x 1227, y 230), 4x; the clip's t=0 is Short t=0, so her lips match c00 (master 0.6 s = webm 25.025 s, cross-correlated)",
    "start": 0.0,
    "end": 5.52
   },
@@ -194,14 +200,14 @@
    "kind": "title",
    "text": "SHE SAID\nNO.",
    "accent": "NO.",
-   "y": 470,
-   "size": 190,
+   "y": 380,
+   "size": 150,
    "start": 0.0,
    "end": 4.15
   },
   {
    "kind": "chip",
-   "text": "Hilaree Nelson, in her own voice (2018)",
+   "text": "Hilaree Nelson, 2018",
    "start": 0.3,
    "end": 4.15
   },

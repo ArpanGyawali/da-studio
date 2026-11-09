@@ -1,0 +1,10 @@
+seg,kind,line,at_s,src_in_s,src_out_s,dur_s,text
+n3a,NEW,,3.4,,,3.551,Two people died on this mountain the same day.
+n3b,NEW,,7.301,,,3.666,Many people think one avalanche killed them both. It didn't.
+h02,REUSE,h02,11.317,630.749,635.688,4.939,"At about the same time, more than a thousand metres below her, another slope breaks."
+n3c,NEW,,17.056,,,4.984,One was famous. The other earned about $345 a month.
+a04,REUSE,a04,22.49,687.224,694.241,7.017,"A climber who knew him, Jost Kobusch, said: ""We called him 'the smiling Buddha'… because nothing could make him sad."""
+a05,REUSE,a05,30.007,695.341,696.671,1.33,Helicopters are close.
+a07,REUSE,a07,31.637,699.993,701.895,1.902,But the weather will not clear.
+a11,REUSE,a11,34.389,715.636,717.128,1.492,"""Anup is unconscious."""
+a13,REUSE,a13,36.631,724.832,726.983,2.151,Anup Rai dies on the mountain.

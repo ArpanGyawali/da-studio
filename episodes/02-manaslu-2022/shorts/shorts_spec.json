@@ -138,17 +138,23 @@
    "visuals": [
     {
      "from": 0,
-     "kind": "photo",
-     "src": "episodes/02/thumbs/summit_sunuwargr.jpg",
+     "kind": "media",
+     "src": "episodes/02/shorts_media/WEF_C00_V.mp4",
+     "native": [
+      1080,
+      1920
+     ],
+     "fit": "cover",
      "focus": [
-      0.5,
-      0.42
+      540,
+      960
      ],
      "zoom": [
       1.0,
-      1.08
+      1.04
      ],
-     "grade": "bright"
+     "grade": "archive",
+     "note": "WEF talk 1 Mar 2018 (CC BY), webm 24.905-29.355 s, 270x480 crop around her (x 1227, y 230), 4x; the clip's t=0 is Short t=0, so her lips match c00 (master 0.6 s = webm 25.025 s, cross-correlated)"
     },
     {
      "from": "n1a",
@@ -255,14 +261,14 @@
      "to": "c00.e+0.05",
      "text": "SHE SAID\nNO.",
      "accent": "NO.",
-     "y": 470,
-     "size": 190
+     "y": 380,
+     "size": 150
     },
     {
      "kind": "chip",
      "from": 0.3,
      "to": "c00.e+0.05",
-     "text": "Hilaree Nelson, in her own voice (2018)"
+     "text": "Hilaree Nelson, 2018"
     },
     {
      "kind": "phone",
@@ -486,7 +492,8 @@
     "Her post went up on 23 Sep about the 22 Sep turn-around (S59, factcheck): the phone card says \"23 SEP 2022 · about 22 SEP\"; the split and the calendar count from the turn-around (22 SEP), as the episode does.",
     "\"At 10:42 … by her partner's account\" keeps the episode's hedge; the chip adds \"the operator said 11:30\" (S24).",
     "Calendar checks: \"A rope to the top.\" (fixers 15 Sep, S27), \"Another team on top.\" (Harila 22 Sep, S11), \"The forecast clears.\" (forecaster \"finally drying out\", d18 source): they are on screen only.",
-    "NEW n1b \"Then, day by day, she got more reasons to go back up.\" (approved 9 Nov): the reasons are the on-screen checks (rope to the top, another team on top, the forecast), each sourced above."
+    "NEW n1b \"Then, day by day, she got more reasons to go back up.\" (approved 9 Nov): the reasons are the on-screen checks (rope to the top, another team on top, the forecast), each sourced above.",
+    "Opening (creator, 9 Nov): her REAL WEF talk video, B&W with grain, lip-synced to her own line (c00). The talk films this line only in a wide stage shot, so the 9:16 frame is a 4x crop around her (face mid-frame, soft); the close shots in the talk carry other words, so they are not used here. Lower third \"Hilaree Nelson, 2018\" once."
    ]
   },
   {
@@ -905,28 +912,28 @@
    ]
   },
   {
-   "id": "Ep02-Short-3-SameHour",
-   "slug": "s3_samehour",
+   "id": "Ep02-Short-3-TwoNames",
+   "slug": "s3_twonames",
    "num": "③",
-   "name": "Same hour",
+   "name": "One hour, two names",
    "post_day": 2,
    "title": "Two Deaths. One Hour. The World Only Heard of One.",
-   "loop_note": "Ends on Anup Rai's photo and the question, dissolving into frame 1: the real avalanche of 26 September.",
+   "loop_note": "Ends on \"Remember his name.\" over Anup Rai's photo, dissolving into frame 1: the real avalanche of 26 September.",
    "pinned_bar": {
-    "text": "Why did the world only hear about one?",
+    "text": "Why did the world hear only one name?",
     "endText": "Full story ↗ (link in comments)",
-    "endAt": "beat.e"
+    "endAt": "strike+0.2"
    },
    "cover": {
     "visual": 0,
-    "title": "TWO DEATHS.\nSAME DAY.",
-    "accent": "SAME DAY."
+    "title": "ONE HOUR.\nTWO NAMES.",
+    "accent": "TWO NAMES."
    },
    "ff": {
     "at": "ff",
-    "glimpse": "end-1.1"
+    "glimpse": "end-1.0"
    },
-   "tail": 3.2,
+   "tail": 0.1,
    "segments": [
     {
      "id": "hook",
@@ -941,34 +948,30 @@
     {
      "id": "n3a",
      "new": "Two people died on this mountain the same day.",
-     "est": 2.9,
+     "id_take": "s3a2",
      "gap": 0.3,
      "src": [
       "S1",
       "S2",
-      "S23",
-      "S12"
-     ],
-     "alt": "",
-     "id_take": "s3a2",
-     "note": "take s3a2/s6007 (A+ slow settings, 164 wpm); the first pick s3a/s4007 ran 202 wpm"
+      "S12",
+      "S23"
+     ]
     },
     {
      "id": "n3b",
      "new": "Many people think one avalanche killed them both. It didn't.",
-     "est": 1.1,
+     "id_take": "s3b",
      "gap": 0.35,
      "src": [
       "S1",
       "S2",
       "S23"
-     ],
-     "id_take": "s3b"
+     ]
     },
     {
      "id": "h02",
      "line": "h02",
-     "gap": 0.4,
+     "gap": 0.35,
      "caption": "At about the same time, more than 1,000 metres below her, another slope breaks.",
      "src": [
       "S1",
@@ -978,43 +981,49 @@
     },
     {
      "id": "hold",
-     "pause": 1.0,
+     "pause": 0.5,
      "gap": 0.0
-    },
-    {
-     "id": "h05",
-     "line": "h05",
-     "gap": 0.2,
-     "caption": "More than 13 people are swept away.",
-     "src": [
-      "S12",
-      "S23"
-     ]
-    },
-    {
-     "id": "a01",
-     "line": "a01",
-     "gap": 0.45,
-     "src": [
-      "S1",
-      "S23"
-     ]
     },
     {
      "id": "n3c",
      "new": "One was famous. The other earned about $345 a month.",
-     "est": 3.4,
-     "gap": 0.45,
+     "id_take": "s3c",
+     "gap": 0.3,
      "src": [
       "S38"
-     ],
-     "alt": "a16 \"For this work, he earned about three hundred and forty-five dollars a month.\"",
-     "id_take": "s3c"
+     ]
+    },
+    {
+     "id": "a04",
+     "line": "a04",
+     "gap": 0.45,
+     "caption": "A climber who knew him, Jost Kobusch, said: \"We called him 'the smiling Buddha'… because nothing could make him sad.\"",
+     "src": [
+      "S30"
+     ]
+    },
+    {
+     "id": "a05",
+     "line": "a05",
+     "gap": 0.5,
+     "src": [
+      "S25",
+      "S61"
+     ]
+    },
+    {
+     "id": "a07",
+     "line": "a07",
+     "gap": 0.3,
+     "src": [
+      "S25",
+      "S61"
+     ]
     },
     {
      "id": "radio",
-     "pause": 1.5,
-     "gap": 0.3
+     "pause": 0.6,
+     "gap": 0.25
     },
     {
      "id": "a11",
@@ -1025,18 +1034,23 @@
      ]
     },
     {
-     "id": "a18",
-     "line": "a18",
-     "gap": 0.6,
+     "id": "a13",
+     "line": "a13",
+     "gap": 0.75,
      "src": [
-      "S12",
-      "S30"
+      "S1",
+      "S23"
      ]
     },
     {
-     "id": "beat",
+     "id": "after",
      "pause": 0.8,
      "gap": 0.1
+    },
+    {
+     "id": "strike",
+     "pause": 3.2,
+     "gap": 0.0
     }
    ],
    "visuals": [
@@ -1060,32 +1074,18 @@
      "kind": "ink"
     },
     {
-     "from": "h05",
-     "kind": "media",
-     "src": "episodes/02/media/PM_YLU_SLOPE.mp4",
-     "focus": [
-      960,
-      540
-     ],
-     "zoom": [
-      1.0,
-      1.05
-     ],
-     "grade": "cold"
-    },
-    {
-     "from": "a01",
-     "kind": "photo",
-     "src": "episodes/02/media/PP_ANUP.jpg",
+     "from": "a04",
      "focus": [
       0.58,
-      0.3
+      0.32
      ],
      "zoom": [
-      1.0,
-      1.05
+      1.04,
+      1.12
      ],
-     "grade": "bw",
+     "grade": "bw2color",
+     "kind": "photo",
+     "src": "episodes/02/media/PP_ANUP.jpg",
      "size": [
       835,
       900
@@ -1106,11 +1106,7 @@
      ]
     },
     {
-     "from": "n3c",
-     "kind": "ink"
-    },
-    {
-     "from": "radio",
+     "from": "a05",
      "kind": "media",
      "src": "episodes/02/shorts_media/HELI_V_A.mp4",
      "native": [
@@ -1126,21 +1122,44 @@
       1.0,
       1.04
      ],
-     "grade": "cold"
+     "grade": "lift"
     },
     {
-     "from": "a18",
-     "kind": "photo",
-     "src": "episodes/02/media/PP_ANUP.jpg",
+     "from": "a07",
+     "kind": "media",
+     "src": "episodes/02/shorts_media/HELI_V_B.mp4",
+     "native": [
+      1080,
+      1920
+     ],
+     "fit": "cover",
      "focus": [
-      0.58,
-      0.3
+      540,
+      960
      ],
      "zoom": [
-      1.05,
-      1.12
+      1.0,
+      1.05
+     ],
+     "grade": "lift"
+    },
+    {
+     "from": "a13-0.15",
+     "kind": "black"
+    },
+    {
+     "from": "strike",
+     "focus": [
+      0.58,
+      0.32
+     ],
+     "zoom": [
+      1.0,
+      1.04
      ],
      "grade": "bw",
+     "kind": "photo",
+     "src": "episodes/02/media/PP_ANUP.jpg",
      "size": [
       835,
       900
@@ -1166,10 +1185,10 @@
      "kind": "title",
      "from": 0,
      "to": "ff",
-     "text": "Two people died\non Manaslu\nthat day.",
-     "accent": "that day.",
+     "text": "ONE HOUR.\nTWO NAMES.",
+     "accent": "TWO NAMES.",
      "y": 400,
-     "size": 120
+     "size": 140
     },
     {
      "kind": "chip",
@@ -1219,22 +1238,9 @@
      "gapText": "1,100+ m"
     },
     {
-     "kind": "chip",
-     "from": "h05+0.1",
-     "to": "h05.e+0.2",
-     "text": "Manaslu, 26 Sep 2022 · after the slide"
-    },
-    {
-     "kind": "name",
-     "from": "a01.w:Anup",
-     "to": "a01.e+0.3",
-     "name": "Anup Rai",
-     "role": "34 · Sankhuwasabha, Nepal"
-    },
-    {
      "kind": "duo",
      "from": "n3c",
-     "to": "radio",
+     "to": "a04",
      "bAt": "n3c.w:other",
      "a": {
       "name": "Hilaree Nelson",
@@ -1248,32 +1254,51 @@
      }
     },
     {
+     "kind": "chip",
+     "from": "a04+0.2",
+     "to": "a04.e+0.2",
+     "text": "— Jost Kobusch, climber who knew him",
+     "pos": "lower"
+    },
+    {
+     "kind": "name",
+     "from": "a04+0.2",
+     "to": "a04.e+0.3",
+     "name": "Anup Rai",
+     "role": "4× Everest · 34 · Sankhuwasabha, Nepal",
+     "pos": "upper"
+    },
+    {
+     "kind": "chip",
+     "from": "a05+0.1",
+     "to": "a11.e+0.3",
+     "text": "Rescue helicopter, Manaslu, Sept 2022",
+     "pos": "upper"
+    },
+    {
      "kind": "news",
-     "from": "radio+0.2",
+     "from": "radio",
      "to": "a11.e+0.4",
      "ne": "अनुप बेहोस छन्",
      "en": "\"Anup is unconscious.\"",
      "src": "Kantipur · 26 Sep 2022 · 4:32 pm"
     },
     {
-     "kind": "chip",
-     "from": "radio+0.1",
-     "to": "a11.e+0.4",
-     "text": "Rescue helicopter, Manaslu, Sept 2022",
-     "pos": "upper"
-    },
-    {
-     "kind": "end",
-     "from": "beat.e",
+     "kind": "strike",
+     "from": "strike",
      "to": "end",
-     "text": "Why did the world only\nhear about one?",
-     "sub": "Tell us below."
+     "a": "Lost in the press",
+     "attr": "Alan Arnette, 2022: \"Lost in the press is the death of 34-year-old Anup Rai.\"",
+     "b": "Remember his name.",
+     "typeTo": "strike+0.8",
+     "strikeAt": "strike+1.2",
+     "swapAt": "strike+1.7"
     }
    ],
    "silence": [
     [
-     "beat",
-     "beat.e"
+     "a13.e+0.1",
+     "after.e"
     ]
    ],
    "bed": [
@@ -1309,7 +1334,7 @@
     {
      "file": "MUS7_tension.wav",
      "from": "n3a",
-     "to": "a01",
+     "to": "a04",
      "offset": 4,
      "gain": -8,
      "duck_db": 7,
@@ -1318,7 +1343,7 @@
     },
     {
      "file": "sting_split_01.flac",
-     "from": "n3b",
+     "from": "n3b.w:It",
      "gain": -9,
      "fade_in": 0.003,
      "fade_out": 1.2,
@@ -1327,30 +1352,30 @@
     {
      "file": "avalanche_rumble_distant_01.flac",
      "from": "h02.w:another",
-     "to": "h05.e",
+     "to": "hold.e",
      "offset": 0.8,
      "gain": -14,
      "duck_db": 6,
-     "fade_out": 0.6
+     "fade_out": 0.4
     },
     {
      "file": "MUS8_anup.wav",
-     "from": "a01-0.3",
-     "to": "beat",
+     "from": "a04-0.3",
+     "to": "a05",
      "offset": 2.0,
-     "gain": -7,
+     "gain": -6,
      "duck_db": 7,
      "fade_in": 0.6,
-     "fade_out": 0.01
+     "fade_out": 0.6
     },
     {
-     "file": "wind_bc_01.flac",
-     "from": "radio",
-     "to": "a18",
-     "gain": -12,
+     "file": "wind_high_01.flac",
+     "from": "a05",
+     "to": "a13-0.15",
+     "gain": -11,
      "duck_db": 4,
      "fade_in": 0.2,
-     "fade_out": 0.4
+     "fade_out": 0.02
     },
     {
      "file": "radio_transmission_distant_01.flac",
@@ -1368,518 +1393,33 @@
      "loop": false
     },
     {
-     "file": "MUS11_sorrow.wav",
-     "from": "beat.e",
+     "file": "MUS9_anup2.wav",
+     "from": "strike",
      "to": "end",
-     "offset": 3.0,
+     "offset": 2.0,
      "gain": -7,
-     "fade_in": 0.5,
+     "fade_in": 0.6,
      "fade_out": 0.2
     }
    ],
    "flags": [
-    "Title and pinned question use \"the world only heard of one\": Anup Rai's death WAS reported in Nepal (Kantipur, Kathmandu Post); Arnette's phrase is \"lost in the press\" (S12). Do not say \"only one made the news\".",
-    "NEW n3a \"the same day\" (approved 9 Nov; was \"the same morning\"): safe against every source (S1, S2, S11, S12, S23).",
-    "NEW n3b \"Many people think one avalanche killed them both. It didn't.\" (approved 9 Nov). \"Many people think\" rests on the dossier's YouTube-comment scan (dossier.md:129). On screen: \"One avalanche killed them both?\" + red X on \"It didn't\".",
-    "Duo card: \"world-famous ski mountaineer\" / \"high-altitude worker\" / \"~$345 a month\" (S38, average monthly earnings). \"headlines everywhere\" is characterisation. Never \"Sherpa\" for Anup Rai (he was Rai).",
-    "Kantipur headline words \"अनुप बेहोस छन्\" are Satori MD Rishiram Bhandari's quote in S61 (16:32): attributed on screen to Kantipur, as in the episode.",
+    "Merged from the former ③ \"Same hour\" and ④ \"The smiling Buddha\" (creator, 9 Nov 2026).",
+    "Title and pinned question: \"the world only heard of one\" / \"hear only one name\": Anup Rai's death WAS reported in Nepal (Kantipur, Kathmandu Post); Arnette's phrase is \"lost in the press\" (S12).",
+    "\"the same day\" (n3a) and \"Many people think one avalanche killed them both. It didn't.\" (n3b): see sources.md \"Shorts (episode 02)\".",
     "Map times: 10:42 = her summit (by Morrison; operator 11:30); ~11:30 = the avalanche. Neither is a time of death.",
-    "Sandip's clip: the real_media note says tiny dark specks in the first seconds read as rocks or poles; the vertical crop keeps the upper part of the frame (one or two specks remain small and far): creator to confirm by eye.",
-    "PP_ANUP (Abiral Rai's file image via ExplorersWeb) is permission-PENDING (edit/README.md #5).",
-    "Frame 1 text now \"Two people died on Manaslu that day.\" (consistent with n3a); the cover reads \"TWO DEATHS. SAME DAY.\". The YouTube title keeps \"One Hour\" (the episode: \"probably within about an hour\")."
+    "Duo card: \"high-altitude worker\", \"~$345 a month\" (S38, average monthly earnings). Never \"Sherpa\" for Anup Rai (he was Rai).",
+    "\"4× Everest · 34 · Sankhuwasabha, Nepal\" on screen only (S67, S23, S1; the episode says 34).",
+    "Kantipur words are Satori MD Rishiram Bhandari's quote in S61 (16:32), attributed on screen to Kantipur.",
+    "PP_ANUP (Abiral Rai's file image) is permission-PENDING: it appears inside the Short (21-30 s and the end), not on the cover. Brand logos on his suit blurred.",
+    "Sandip's clip: the tiny dark specks note (real_media.md PM1) still applies: creator to confirm by eye."
    ]
   },
   {
-   "id": "Ep02-Short-4-SmilingBuddha",
-   "slug": "s4_buddha",
+   "id": "Ep02-Short-4-TwoWays",
+   "slug": "s4_twoways",
    "num": "④",
-   "name": "The smiling Buddha",
-   "post_day": 5,
-   "title": "The Nepali Climber the Headlines Forgot",
-   "loop_note": "Ends on \"Remember his name.\" over his photo, which dissolves into frame 1: his photo and \"THE SMILING BUDDHA\".",
-   "pinned_bar": {
-    "text": "Who was Anup Rai?",
-    "endText": "Full story ↗ (link in comments)",
-    "endAt": "strike+0.2"
-   },
-   "cover": {
-    "visual": 0,
-    "title": "THE SMILING\nBUDDHA",
-    "accent": "BUDDHA"
-   },
-   "ff": {
-    "at": "ff",
-    "glimpse": "end-1.1"
-   },
-   "tail": 3.0,
-   "segments": [
-    {
-     "id": "hook",
-     "pause": 2.0,
-     "gap": 0.0
-    },
-    {
-     "id": "ff",
-     "pause": 1.0,
-     "gap": 0.1
-    },
-    {
-     "id": "a04",
-     "line": "a04",
-     "gap": 0.3,
-     "caption": "A climber who knew him, Jost Kobusch, said: \"We called him 'the smiling Buddha'… because nothing could make him sad.\"",
-     "src": [
-      "S30"
-     ]
-    },
-    {
-     "id": "n4a",
-     "new": "Four times on top of Everest. Thirty-four years old.",
-     "est": 3.2,
-     "gap": 0.45,
-     "src": [
-      "S67",
-      "S1",
-      "S23"
-     ],
-     "alt": "a03 \"That May, he stood on top of Everest, for the fourth time.\"",
-     "id_take": "s4a",
-     "caption": "4 times on top of Everest. 34 years old."
-    },
-    {
-     "id": "n4b",
-     "new": "On 26 September 2022, he was working high on Manaslu, helping others reach the summit.",
-     "est": 5.3,
-     "gap": 0.45,
-     "src": [
-      "S1",
-      "S23",
-      "S61"
-     ],
-     "id_take": "s4b",
-     "caption": "On the 26th of September 2022, he was working high on Manaslu, helping others reach the summit."
-    },
-    {
-     "id": "a05",
-     "line": "a05",
-     "gap": 0.5,
-     "src": [
-      "S25",
-      "S61"
-     ]
-    },
-    {
-     "id": "a07",
-     "line": "a07",
-     "gap": 0.35,
-     "src": [
-      "S25",
-      "S61"
-     ]
-    },
-    {
-     "id": "a13",
-     "line": "a13",
-     "gap": 0.7,
-     "src": [
-      "S1",
-      "S23"
-     ]
-    },
-    {
-     "id": "after",
-     "pause": 1.0,
-     "gap": 0.0
-    },
-    {
-     "id": "lalita",
-     "pause": 3.0,
-     "gap": 0.0
-    },
-    {
-     "id": "strike",
-     "pause": 3.4,
-     "gap": 0.1
-    }
-   ],
-   "visuals": [
-    {
-     "from": 0,
-     "kind": "photo",
-     "src": "episodes/02/media/PP_ANUP.jpg",
-     "focus": [
-      0.58,
-      0.32
-     ],
-     "zoom": [
-      1.0,
-      1.04
-     ],
-     "grade": "bw",
-     "size": [
-      835,
-      900
-     ],
-     "blur": [
-      [
-       0.29,
-       0.44,
-       0.13,
-       0.12
-      ],
-      [
-       0.64,
-       0.32,
-       0.1,
-       0.09
-      ]
-     ]
-    },
-    {
-     "from": "a04",
-     "kind": "photo",
-     "src": "episodes/02/media/PP_ANUP.jpg",
-     "focus": [
-      0.58,
-      0.32
-     ],
-     "zoom": [
-      1.04,
-      1.12
-     ],
-     "grade": "bw2color",
-     "size": [
-      835,
-      900
-     ],
-     "blur": [
-      [
-       0.29,
-       0.44,
-       0.13,
-       0.12
-      ],
-      [
-       0.64,
-       0.32,
-       0.1,
-       0.09
-      ]
-     ]
-    },
-    {
-     "from": "n4a",
-     "kind": "photo",
-     "src": "episodes/02/media/PP_ANUP.jpg",
-     "focus": [
-      0.52,
-      0.45
-     ],
-     "zoom": [
-      1.0,
-      1.0
-     ],
-     "grade": "dim",
-     "size": [
-      835,
-      900
-     ],
-     "blur": [
-      [
-       0.29,
-       0.44,
-       0.13,
-       0.12
-      ],
-      [
-       0.64,
-       0.32,
-       0.1,
-       0.09
-      ]
-     ]
-    },
-    {
-     "from": "n4b",
-     "kind": "media",
-     "src": "episodes/02/media/PD_NGIMA.mp4",
-     "focus": [
-      960,
-      540
-     ],
-     "zoom": [
-      1.0,
-      1.05
-     ],
-     "grade": "cold"
-    },
-    {
-     "from": "a05",
-     "kind": "media",
-     "src": "episodes/02/shorts_media/HELI_V_A.mp4",
-     "native": [
-      1080,
-      1920
-     ],
-     "fit": "cover",
-     "focus": [
-      540,
-      960
-     ],
-     "zoom": [
-      1.0,
-      1.04
-     ],
-     "grade": "cold"
-    },
-    {
-     "from": "a07",
-     "kind": "media",
-     "src": "episodes/02/shorts_media/HELI_V_B.mp4",
-     "native": [
-      1080,
-      1920
-     ],
-     "fit": "cover",
-     "focus": [
-      540,
-      960
-     ],
-     "zoom": [
-      1.0,
-      1.05
-     ],
-     "grade": "cold"
-    },
-    {
-     "from": "a13-0.15",
-     "kind": "black"
-    },
-    {
-     "from": "lalita",
-     "kind": "photo",
-     "src": "episodes/02/stills/samdo.jpg",
-     "focus": [
-      0.5,
-      0.6
-     ],
-     "zoom": [
-      1.0,
-      1.04
-     ],
-     "grade": "night"
-    },
-    {
-     "from": "strike",
-     "kind": "photo",
-     "src": "episodes/02/media/PP_ANUP.jpg",
-     "focus": [
-      0.58,
-      0.32
-     ],
-     "zoom": [
-      1.0,
-      1.04
-     ],
-     "grade": "bw",
-     "size": [
-      835,
-      900
-     ],
-     "blur": [
-      [
-       0.29,
-       0.44,
-       0.13,
-       0.12
-      ],
-      [
-       0.64,
-       0.32,
-       0.1,
-       0.09
-      ]
-     ]
-    }
-   ],
-   "cards": [
-    {
-     "kind": "title",
-     "from": 0,
-     "to": "ff",
-     "text": "THE SMILING\nBUDDHA",
-     "accent": "BUDDHA",
-     "y": 430,
-     "size": 150
-    },
-    {
-     "kind": "chip",
-     "from": 0.2,
-     "to": "ff",
-     "text": "Anup Rai · Manaslu, 2022"
-    },
-    {
-     "kind": "chip",
-     "from": "a04+0.3",
-     "to": "a04.e+0.2",
-     "text": "Jost Kobusch, climber"
-    },
-    {
-     "kind": "facts",
-     "from": "n4a",
-     "to": "n4b",
-     "items": [
-      {
-       "at": "n4a",
-       "text": "4× EVEREST",
-       "sub": "summits"
-      },
-      {
-       "at": "n4a.w:34",
-       "text": "34",
-       "sub": "years old"
-      },
-      {
-       "at": "n4a.w:old-0.1",
-       "text": "SANKHUWASABHA",
-       "sub": "eastern Nepal"
-      }
-     ]
-    },
-    {
-     "kind": "chip",
-     "from": "n4b+0.2",
-     "to": "n4b.e",
-     "text": "Manaslu, 2022 · not Anup Rai"
-    },
-    {
-     "kind": "date",
-     "from": "n4b",
-     "to": "n4b.e",
-     "text": "26 SEP 2022"
-    },
-    {
-     "kind": "chip",
-     "from": "a05+0.1",
-     "to": "a07.e+0.2",
-     "text": "Rescue helicopter, Manaslu, Sept 2022",
-     "pos": "upper"
-    },
-    {
-     "kind": "quote",
-     "from": "lalita",
-     "to": "lalita.e",
-     "text": "\"…my life is broken.\"",
-     "attr": "Lalita Rai, his widow, 2023"
-    },
-    {
-     "kind": "strike",
-     "from": "strike",
-     "to": "end",
-     "a": "Lost in the press",
-     "attr": "Alan Arnette, 2022: \"Lost in the press is the death of 34-year-old Anup Rai.\"",
-     "b": "Remember his name.",
-     "typeTo": "strike+0.9",
-     "strikeAt": "strike+1.4",
-     "swapAt": "strike+2.0"
-    }
-   ],
-   "nocaps": [],
-   "silence": [
-    [
-     "a13.e+0.1",
-     "after.e"
-    ]
-   ],
-   "bed": [
-    {
-     "file": "sting_title_01.flac",
-     "from": 0,
-     "gain": -11,
-     "fade_in": 0.005,
-     "fade_out": 1.0,
-     "to": "ff"
-    },
-    {
-     "file": "wind_bc_01.flac",
-     "from": 0,
-     "to": "ff",
-     "gain": -19,
-     "fade_in": 0.01,
-     "fade_out": 0.06
-    },
-    {
-     "file": "tape_rewind_01.flac",
-     "from": "ff",
-     "to": "ff.e",
-     "gain": -6,
-     "rate": 3.5,
-     "fade_in": 0.005,
-     "fade_out": 0.05
-    },
-    {
-     "file": "MUS8_anup.wav",
-     "from": "a04-0.2",
-     "to": "a05",
-     "offset": 1.5,
-     "gain": -6,
-     "duck_db": 7,
-     "fade_in": 0.6,
-     "fade_out": 0.6
-    },
-    {
-     "file": "crampons_walk_group_01.flac",
-     "from": "n4b",
-     "to": "a05",
-     "gain": -17,
-     "duck_db": 5,
-     "fade_in": 0.3,
-     "fade_out": 0.3
-    },
-    {
-     "file": "wind_high_01.flac",
-     "from": "a05",
-     "to": "a13-0.15",
-     "gain": -11,
-     "duck_db": 4,
-     "fade_in": 0.2,
-     "fade_out": 0.02
-    },
-    {
-     "file": "radio_transmission_distant_01.flac",
-     "from": "a05",
-     "to": "a13-0.15",
-     "offset": 1.0,
-     "gain": -20,
-     "duck_db": 6,
-     "fade_out": 0.02
-    },
-    {
-     "file": "MUS9_anup2.wav",
-     "from": "lalita",
-     "to": "end",
-     "offset": 2.0,
-     "gain": -7,
-     "fade_in": 0.8,
-     "fade_out": 0.3
-    }
-   ],
-   "flags": [
-    "Never \"Sherpa\" for Anup Rai (he was ethnically Rai): checked in every card and caption of ③ and ④.",
-    "\"4× EVEREST\": a03 \"That May, he stood on top of Everest, for the fourth time.\" (S67 HDB EVER22126; S23). \"34\" and \"Sankhuwasabha\" as a02 (S1, S23; one source says 33: the episode says 34).",
-    "NEW n4b \"On 26 September 2022, he was working high on Manaslu, helping others reach the summit.\" (approved 9 Nov): S1, S23, S61 (loads ferried C3 to C4 for clients).",
-    "PD_NGIMA (Ngima Sherpa's 2022 rope footage) is permission-PENDING; captioned \"Manaslu, 2022 · not Anup Rai\". Fallback: RM_FIXERS (V01, Manaslu 2016, CC BY).",
-    "PP_ANUP (Abiral Rai's file image) is permission-PENDING (edit/README.md #5); it is frame 1 and the cover of this Short: ask before posting.",
-    "\"Lost in the press\" is Alan Arnette's phrase (S12), attributed on screen; \"…my life is broken.\" is Lalita Rai to the Thomson Reuters Foundation (S38, 2023), on screen only.",
-    "B&W → colour: the source photo is colour; the episode shows it B&W. The colour lands during the Kobusch quote."
-   ]
-  },
-  {
-   "id": "Ep02-Short-5-TwoWays",
-   "slug": "s5_twoways",
-   "num": "⑤",
    "name": "Two ways down",
-   "post_day": 6,
+   "post_day": 5,
    "title": "Ropes or Skis? She Had to Choose at 8,163 m",
    "loop_note": "Ends on black (\"What happened next is still argued about.\") and dissolves into frame 1: the rope anchor at her boots and her voice, \"You can do it all by yourself.\"",
    "pinned_bar": {

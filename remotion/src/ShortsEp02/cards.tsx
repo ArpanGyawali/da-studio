@@ -479,7 +479,7 @@ const NameCard: React.FC<{ c: Card }> = ({ c }) => {
   const o = useInOut(0.25, 0.25);
   return (
     <AbsoluteFill style={{ pointerEvents: "none" }}>
-      <div style={{ position: "absolute", left: Z.left, top: Z.chipTop, opacity: o, padding: "14px 26px 16px 22px", borderRadius: 14, background: "rgba(6,10,18,0.94)", borderLeft: `8px solid ${C.ice}` }}>
+      <div style={{ position: "absolute", left: Z.left, top: c.pos === "upper" ? Z.reconY : Z.chipTop, opacity: o, padding: "14px 26px 16px 22px", borderRadius: 14, background: "rgba(6,10,18,0.94)", borderLeft: `8px solid ${C.ice}` }}>
         <div style={{ fontFamily: DATA_FONT, fontWeight: 800, fontSize: 56, color: C.white }}>{c.name}</div>
         <div style={{ fontFamily: DATA_FONT, fontWeight: 600, fontSize: 36, color: C.mist }}>{c.role}</div>
       </div>

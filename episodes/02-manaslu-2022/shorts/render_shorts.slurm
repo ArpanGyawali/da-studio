@@ -15,7 +15,7 @@ export MUTED=1 CONCURRENCY=${CONCURRENCY:-1}   # Remotion sees 1 core on these n
 echo "node=$(hostname) nproc=$(nproc)"
 cd /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/remotion
 OUT=/data/gpfs/projects/punim0406/da_shorts/ep02/video; mkdir -p $OUT
-IDS=${IDS:-"Ep02-Short-1-SheSaidNo Ep02-Short-2-SixMetres Ep02-Short-3-SameHour Ep02-Short-4-SmilingBuddha Ep02-Short-5-TwoWays"}
+IDS=${IDS:-"Ep02-Short-1-SheSaidNo Ep02-Short-2-SixMetres Ep02-Short-3-TwoNames Ep02-Short-4-TwoWays"}
 for id in $IDS; do
   # CLI render: progress goes to the log unbuffered; a frame that stalls fails after 60 s; the whole Short after 50 min
   timeout 50m npx remotion render src/index.ts $id $OUT/${id}_picture.mp4 --muted --concurrency=${CONCURRENCY} \

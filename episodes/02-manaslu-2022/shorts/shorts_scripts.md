@@ -15,8 +15,8 @@ is a silent placeholder of its estimated length, its caption outlined.
 
 | Time | Picture | On screen | Narration | Sources |
 | --- | --- | --- | --- | --- |
-| 0.1–4.1 | photo `summit_sunuwargr` | title: SHE SAID / NO.; chip: Hilaree Nelson, in her own voice (2018) | WEF c00 (0:00.6–0:04.6): "Failure in my line of work can often mean life or death." — her own voice, frame 1 | WEF talk, 1 Mar 2018 (CC BY) |
-| 4.2–5.2 | photo `summit_sunuwargr` |  | (no voice) — flash-forward: glimpse of the split, then rewind |  |
+| 0.1–4.1 | media `WEF_C00_V` | title: SHE SAID / NO.; chip: Hilaree Nelson, 2018 | WEF c00 (0:00.6–0:04.6): "Failure in my line of work can often mean life or death." — her own voice, frame 1 | WEF talk, 1 Mar 2018 (CC BY) |
+| 4.2–5.2 | media `WEF_C00_V` |  | (no voice) — flash-forward: glimpse of the split, then rewind |  |
 | 5.5–8.3 | media `RM_BC_RAIN` | phone: Yesterday we ended our summit bid when we decided it was too dangerous to move from C3 to C4. | **NEW** (recorded): "Four days before the summit, she turned back." (REUSE alternative: c03 "And she turned back.") | S2, S12, S33 |
 | 8.7–15.3 | media `RM_BC_RAIN` | phone: Yesterday we ended our summit bid when we decided it was too dangerous to move from C3 to C4. | REUSE d07 (4:09.5–4:16.1): ""Yesterday we ended our summit bid when we decided it was too dangerous to move from C three to C four."" | S12, S31, S33 |
 | 15.7–20.0 | AI `TURNBACK_FOG2` | calendar | **NEW** (recorded): "Then, day by day, she got more reasons to go back up." | S3, S11, S27, dossier DP1 |
@@ -33,6 +33,7 @@ is a silent placeholder of its estimated length, its caption outlined.
 - "At 10:42 … by her partner's account" keeps the episode's hedge; the chip adds "the operator said 11:30" (S24).
 - Calendar checks: "A rope to the top." (fixers 15 Sep, S27), "Another team on top." (Harila 22 Sep, S11), "The forecast clears." (forecaster "finally drying out", d18 source): they are on screen only.
 - NEW n1b "Then, day by day, she got more reasons to go back up." (approved 9 Nov): the reasons are the on-screen checks (rope to the top, another team on top, the forecast), each sourced above.
+- Opening (creator, 9 Nov): her REAL WEF talk video, B&W with grain, lip-synced to her own line (c00). The talk films this line only in a wide stage shot, so the 9:16 frame is a 4x crop around her (face mid-frame, soft); the close shots in the talk carry other words, so they are not used here. Lower third "Hilaree Nelson, 2018" once.
 
 ## ② Six metres (`Ep02-Short-2-SixMetres`)
 
@@ -62,77 +63,47 @@ is a silent placeholder of its estimated length, its caption outlined.
 - Permits 171 → 404 (r08, S5). Base camp footage is Oct 2023 (V06, CC BY), captioned 2023.
 - "his team" (r11) is Yukta Gurung's fixing team; the date card says "The rope fixers reach the top". No name card over the AI clip.
 
-## ③ Same hour (`Ep02-Short-3-SameHour`)
+## ③ One hour, two names (`Ep02-Short-3-TwoNames`)
 
-- **Length:** 39.2 s. **Post:** day 2. **Pinned question bar:** "Why did the world only hear about one?" → "Full story ↗ (link in comments)"
+- **Length:** 43.0 s. **Post:** day 2. **Pinned question bar:** "Why did the world hear only one name?" → "Full story ↗ (link in comments)"
 - **Title:** Two Deaths. One Hour. The World Only Heard of One. (50 chars)
-- **Flash-forward:** 2.1–3.1 s, glimpse of 38.1 s
-- **Loop:** Ends on Anup Rai's photo and the question, dissolving into frame 1: the real avalanche of 26 September.
+- **Flash-forward:** 2.1–3.1 s, glimpse of 42.0 s
+- **Loop:** Ends on "Remember his name." over Anup Rai's photo, dissolving into frame 1: the real avalanche of 26 September.
 
 | Time | Picture | On screen | Narration | Sources |
 | --- | --- | --- | --- | --- |
-| 0.0–2.0 | media `SANDIP_V` | title: Two people died / on Manaslu / that day.; chip: Manaslu, 26 September 2022 | (no voice) |  |
+| 0.0–2.0 | media `SANDIP_V` | title: ONE HOUR. / TWO NAMES.; chip: Manaslu, 26 September 2022 | (no voice) |  |
 | 2.1–3.1 | media `SANDIP_V` | chip: Manaslu, 26 September 2022 | (no voice) |  |
-| 3.4–7.0 | media `SANDIP_V` | chip: Manaslu, 26 September 2022 | **NEW** (recorded): "Two people died on this mountain the same day." — take s3a2/s6007 (A+ slow settings, 164 wpm); the first pick s3a/s4007 ran 202 wpm | S1, S2, S23, S12 |
+| 3.4–7.0 | media `SANDIP_V` | chip: Manaslu, 26 September 2022 | **NEW** (recorded): "Two people died on this mountain the same day." | S1, S2, S12, S23 |
 | 7.3–11.0 | ink | xmark: One avalanche / killed them both? | **NEW** (recorded): "Many people think one avalanche killed them both. It didn't." | S1, S2, S23 |
-| 11.4–16.3 | ink | splitmap | REUSE h02 (10:30.7–10:35.7): "At about the same time, more than a thousand metres below her, another slope breaks." | S1, S2, S23 |
-| 16.3–17.3 | ink | splitmap | (no voice) |  |
-| 17.5–20.0 | media `PM_YLU_SLOPE` | chip: Manaslu, 26 Sep 2022 · after the slide | REUSE h05 (10:42.2–10:44.7): "More than thirteen people are swept away." | S12, S23 |
-| 20.4–23.5 | photo `PP_ANUP` | name: Anup Rai | REUSE a01 (11:14.2–11:17.4): "One of the people under the snow is Anup Rai." | S1, S23 |
-| 24.0–29.0 | ink | duo | **NEW** (recorded): "One was famous. The other earned about $345 a month." (REUSE alternative: a16 "For this work, he earned about three hundred and forty-five dollars a month.") | S38 |
-| 29.3–30.8 | media `HELI_V_A` | news; chip: Rescue helicopter, Manaslu, Sept 2022 | (no voice) |  |
-| 30.8–32.3 | media `HELI_V_A` | news; chip: Rescue helicopter, Manaslu, Sept 2022 | REUSE a11 (11:55.6–11:57.1): ""Anup is unconscious."" | S61 (Kantipur, 26 Sep 2022, 16:32) |
-| 32.9–35.1 | photo `PP_ANUP` |  | REUSE a18 (12:27.8–12:30.0): "And one of them was nearly forgotten." | S12, S30 |
-| 35.2–36.0 | photo `PP_ANUP` |  | (no voice) |  |
-| 36.0–39.2 | photo `PP_ANUP` → dissolve into frame 1 | end: Why did the world only / hear about one? | (no voice) | |
+| 11.3–16.3 | ink | splitmap | REUSE h02 (10:30.7–10:35.7): "At about the same time, more than a thousand metres below her, another slope breaks." | S1, S2, S23 |
+| 16.3–16.8 | ink | splitmap | (no voice) |  |
+| 17.1–22.0 | ink | duo | **NEW** (recorded): "One was famous. The other earned about $345 a month." | S38 |
+| 22.5–29.5 | photo `PP_ANUP` | chip: — Jost Kobusch, climber who knew him; name: Anup Rai | REUSE a04 (11:27.2–11:34.2): "A climber who knew him, Jost Kobusch, said: "We called him 'the smiling Buddha'… because nothing could make him sad."" | S30 |
+| 30.0–31.3 | media `HELI_V_A` | chip: Rescue helicopter, Manaslu, Sept 2022 | REUSE a05 (11:35.3–11:36.7): "Helicopters are close." | S25, S61 |
+| 31.6–33.5 | media `HELI_V_B` | chip: Rescue helicopter, Manaslu, Sept 2022 | REUSE a07 (11:40.0–11:41.9): "But the weather will not clear." | S25, S61 |
+| 33.8–34.4 | media `HELI_V_B` | chip: Rescue helicopter, Manaslu, Sept 2022; news | (no voice) |  |
+| 34.4–35.9 | media `HELI_V_B` | chip: Rescue helicopter, Manaslu, Sept 2022; news | REUSE a11 (11:55.6–11:57.1): ""Anup is unconscious."" | S61 (Kantipur, 26 Sep 2022, 16:32) |
+| 36.6–38.8 | black |  | REUSE a13 (12:04.8–12:07.0): "Anup Rai dies on the mountain." | S1, S23 |
+| 38.9–39.7 | black |  | (no voice) |  |
+| 39.7–42.9 | photo `PP_ANUP` | strike: Lost in the press | (no voice) |  |
+| 42.9–43.0 | photo `PP_ANUP` → dissolve into frame 1 |  | (no voice) | |
 
 **Fact flags**
 
-- Title and pinned question use "the world only heard of one": Anup Rai's death WAS reported in Nepal (Kantipur, Kathmandu Post); Arnette's phrase is "lost in the press" (S12). Do not say "only one made the news".
-- NEW n3a "the same day" (approved 9 Nov; was "the same morning"): safe against every source (S1, S2, S11, S12, S23).
-- NEW n3b "Many people think one avalanche killed them both. It didn't." (approved 9 Nov). "Many people think" rests on the dossier's YouTube-comment scan (dossier.md:129). On screen: "One avalanche killed them both?" + red X on "It didn't".
-- Duo card: "world-famous ski mountaineer" / "high-altitude worker" / "~$345 a month" (S38, average monthly earnings). "headlines everywhere" is characterisation. Never "Sherpa" for Anup Rai (he was Rai).
-- Kantipur headline words "अनुप बेहोस छन्" are Satori MD Rishiram Bhandari's quote in S61 (16:32): attributed on screen to Kantipur, as in the episode.
+- Merged from the former ③ "Same hour" and ④ "The smiling Buddha" (creator, 9 Nov 2026).
+- Title and pinned question: "the world only heard of one" / "hear only one name": Anup Rai's death WAS reported in Nepal (Kantipur, Kathmandu Post); Arnette's phrase is "lost in the press" (S12).
+- "the same day" (n3a) and "Many people think one avalanche killed them both. It didn't." (n3b): see sources.md "Shorts (episode 02)".
 - Map times: 10:42 = her summit (by Morrison; operator 11:30); ~11:30 = the avalanche. Neither is a time of death.
-- Sandip's clip: the real_media note says tiny dark specks in the first seconds read as rocks or poles; the vertical crop keeps the upper part of the frame (one or two specks remain small and far): creator to confirm by eye.
-- PP_ANUP (Abiral Rai's file image via ExplorersWeb) is permission-PENDING (edit/README.md #5).
-- Frame 1 text now "Two people died on Manaslu that day." (consistent with n3a); the cover reads "TWO DEATHS. SAME DAY.". The YouTube title keeps "One Hour" (the episode: "probably within about an hour").
+- Duo card: "high-altitude worker", "~$345 a month" (S38, average monthly earnings). Never "Sherpa" for Anup Rai (he was Rai).
+- "4× Everest · 34 · Sankhuwasabha, Nepal" on screen only (S67, S23, S1; the episode says 34).
+- Kantipur words are Satori MD Rishiram Bhandari's quote in S61 (16:32), attributed on screen to Kantipur.
+- PP_ANUP (Abiral Rai's file image) is permission-PENDING: it appears inside the Short (21-30 s and the end), not on the cover. Brand logos on his suit blurred.
+- Sandip's clip: the tiny dark specks note (real_media.md PM1) still applies: creator to confirm by eye.
 
-## ④ The smiling Buddha (`Ep02-Short-4-SmilingBuddha`)
+## ④ Two ways down (`Ep02-Short-4-TwoWays`)
 
-- **Length:** 39.9 s. **Post:** day 5. **Pinned question bar:** "Who was Anup Rai?" → "Full story ↗ (link in comments)"
-- **Title:** The Nepali Climber the Headlines Forgot (39 chars)
-- **Flash-forward:** 2.1–3.1 s, glimpse of 38.8 s
-- **Loop:** Ends on "Remember his name." over his photo, which dissolves into frame 1: his photo and "THE SMILING BUDDHA".
-
-| Time | Picture | On screen | Narration | Sources |
-| --- | --- | --- | --- | --- |
-| 0.0–2.0 | photo `PP_ANUP` | title: THE SMILING / BUDDHA; chip: Anup Rai · Manaslu, 2022 | (no voice) |  |
-| 2.1–3.1 | photo `PP_ANUP` |  | (no voice) |  |
-| 3.4–10.4 | photo `PP_ANUP` | chip: Jost Kobusch, climber | REUSE a04 (11:27.2–11:34.2): "A climber who knew him, Jost Kobusch, said: "We called him 'the smiling Buddha'… because nothing could make him sad."" | S30 |
-| 10.9–14.7 | photo `PP_ANUP` | facts | **NEW** (recorded): "Four times on top of Everest. Thirty-four years old." (REUSE alternative: a03 "That May, he stood on top of Everest, for the fourth time.") | S67, S1, S23 |
-| 15.2–22.4 | media `PD_NGIMA` | chip: Manaslu, 2022 · not Anup Rai; date: 26 SEP 2022 | **NEW** (recorded): "On 26 September 2022, he was working high on Manaslu, helping others reach the summit." | S1, S23, S61 |
-| 22.9–24.3 | media `HELI_V_A` | chip: Rescue helicopter, Manaslu, Sept 2022 | REUSE a05 (11:35.3–11:36.7): "Helicopters are close." | S25, S61 |
-| 24.6–26.5 | media `HELI_V_B` | chip: Rescue helicopter, Manaslu, Sept 2022 | REUSE a07 (11:40.0–11:41.9): "But the weather will not clear." | S25, S61 |
-| 27.2–29.4 | black |  | REUSE a13 (12:04.8–12:07.0): "Anup Rai dies on the mountain." | S1, S23 |
-| 29.4–30.4 | black |  | (no voice) |  |
-| 30.4–33.4 | photo `samdo` | quote: "…my life is broken." | (no voice) |  |
-| 33.5–36.9 | photo `PP_ANUP` | strike: Lost in the press | (no voice) |  |
-| 36.9–39.9 | photo `PP_ANUP` → dissolve into frame 1 |  | (no voice) | |
-
-**Fact flags**
-
-- Never "Sherpa" for Anup Rai (he was ethnically Rai): checked in every card and caption of ③ and ④.
-- "4× EVEREST": a03 "That May, he stood on top of Everest, for the fourth time." (S67 HDB EVER22126; S23). "34" and "Sankhuwasabha" as a02 (S1, S23; one source says 33: the episode says 34).
-- NEW n4b "On 26 September 2022, he was working high on Manaslu, helping others reach the summit." (approved 9 Nov): S1, S23, S61 (loads ferried C3 to C4 for clients).
-- PD_NGIMA (Ngima Sherpa's 2022 rope footage) is permission-PENDING; captioned "Manaslu, 2022 · not Anup Rai". Fallback: RM_FIXERS (V01, Manaslu 2016, CC BY).
-- PP_ANUP (Abiral Rai's file image) is permission-PENDING (edit/README.md #5); it is frame 1 and the cover of this Short: ask before posting.
-- "Lost in the press" is Alan Arnette's phrase (S12), attributed on screen; "…my life is broken." is Lalita Rai to the Thomson Reuters Foundation (S38, 2023), on screen only.
-- B&W → colour: the source photo is colour; the episode shows it B&W. The colour lands during the Kobusch quote.
-
-## ⑤ Two ways down (`Ep02-Short-5-TwoWays`)
-
-- **Length:** 36.7 s. **Post:** day 6. **Pinned question bar:** "Ropes… or skis?" → "Full story ↗ (link in comments)"
+- **Length:** 36.7 s. **Post:** day 5. **Pinned question bar:** "Ropes… or skis?" → "Full story ↗ (link in comments)"
 - **Title:** Ropes or Skis? She Had to Choose at 8,163 m (43 chars)
 - **Flash-forward:** 2.1–3.1 s, glimpse of 35.6 s
 - **Loop:** Ends on black ("What happened next is still argued about.") and dissolves into frame 1: the rope anchor at her boots and her voice, "You can do it all by yourself."

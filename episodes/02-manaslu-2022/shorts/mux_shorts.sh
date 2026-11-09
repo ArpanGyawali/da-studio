@@ -5,8 +5,8 @@ set -euo pipefail
 FF=/data/gpfs/projects/punim0406/anaconda3/envs/node22/lib/python3.11/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v7.0.2
 D=/data/gpfs/projects/punim0406/da_shorts/ep02
 mkdir -p "$D/final"
-declare -A SLUG=([Ep02-Short-1-SheSaidNo]=s1_saidno [Ep02-Short-2-SixMetres]=s2_sixmetres [Ep02-Short-3-SameHour]=s3_samehour
-                 [Ep02-Short-4-SmilingBuddha]=s4_buddha [Ep02-Short-5-TwoWays]=s5_twoways)
+declare -A SLUG=([Ep02-Short-1-SheSaidNo]=s1_saidno [Ep02-Short-2-SixMetres]=s2_sixmetres [Ep02-Short-3-TwoNames]=s3_twonames
+                 [Ep02-Short-4-TwoWays]=s4_twoways)
 for id in ${IDS:-"${!SLUG[@]}"}; do
   pic="$D/video/${id}_picture.mp4"
   [ -s "$pic" ] || { echo "missing $pic"; continue; }

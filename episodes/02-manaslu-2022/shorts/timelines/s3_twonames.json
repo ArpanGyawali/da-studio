@@ -1,8 +1,8 @@
 {
- "id": "Ep02-Short-3-SameHour",
- "slug": "s3_samehour",
+ "id": "Ep02-Short-3-TwoNames",
+ "slug": "s3_twonames",
  "fps": 30,
- "duration": 39.181,
+ "duration": 42.982,
  "audio": [
   {
    "seg": "n3a",
@@ -25,58 +25,68 @@
    "kind": "REUSE",
    "line": "h02",
    "wef": false,
-   "at": 11.367,
+   "at": 11.317,
    "srcIn": 630.749,
    "srcOut": 635.688,
    "text": "At about the same time, more than a thousand metres below her, another slope breaks."
   },
   {
-   "seg": "h05",
-   "kind": "REUSE",
-   "line": "h05",
-   "wef": false,
-   "at": 17.506,
-   "srcIn": 642.241,
-   "srcOut": 644.692,
-   "text": "More than thirteen people are swept away."
-  },
-  {
-   "seg": "a01",
-   "kind": "REUSE",
-   "line": "a01",
-   "wef": false,
-   "at": 20.407,
-   "srcIn": 674.246,
-   "srcOut": 677.38,
-   "text": "One of the people under the snow is Anup Rai."
-  },
-  {
    "seg": "n3c",
    "kind": "NEW",
-   "at": 23.991,
+   "at": 17.056,
    "dur": 4.984,
    "text": "One was famous. The other earned about $345 a month.",
    "file": "s3c.wav"
+  },
+  {
+   "seg": "a04",
+   "kind": "REUSE",
+   "line": "a04",
+   "wef": false,
+   "at": 22.49,
+   "srcIn": 687.224,
+   "srcOut": 694.241,
+   "text": "A climber who knew him, Jost Kobusch, said: \"We called him 'the smiling Buddha'… because nothing could make him sad.\""
+  },
+  {
+   "seg": "a05",
+   "kind": "REUSE",
+   "line": "a05",
+   "wef": false,
+   "at": 30.007,
+   "srcIn": 695.341,
+   "srcOut": 696.671,
+   "text": "Helicopters are close."
+  },
+  {
+   "seg": "a07",
+   "kind": "REUSE",
+   "line": "a07",
+   "wef": false,
+   "at": 31.637,
+   "srcIn": 699.993,
+   "srcOut": 701.895,
+   "text": "But the weather will not clear."
   },
   {
    "seg": "a11",
    "kind": "REUSE",
    "line": "a11",
    "wef": false,
-   "at": 30.775,
+   "at": 34.389,
    "srcIn": 715.636,
    "srcOut": 717.128,
    "text": "\"Anup is unconscious.\""
   },
   {
-   "seg": "a18",
+   "seg": "a13",
    "kind": "REUSE",
-   "line": "a18",
+   "line": "a13",
    "wef": false,
-   "at": 32.867,
-   "srcIn": 747.792,
-   "srcOut": 750.006,
-   "text": "And one of them was nearly forgotten."
+   "at": 36.631,
+   "srcIn": 724.832,
+   "srcOut": 726.983,
+   "text": "Anup Rai dies on the mountain."
   }
  ],
  "visuals": [
@@ -99,35 +109,20 @@
   {
    "kind": "ink",
    "start": 7.301,
-   "end": 17.506
+   "end": 22.49
   },
   {
-   "kind": "media",
-   "src": "episodes/02/media/PM_YLU_SLOPE.mp4",
-   "focus": [
-    960,
-    540
-   ],
-   "zoom": [
-    1.0,
-    1.05
-   ],
-   "grade": "cold",
-   "start": 17.506,
-   "end": 20.407
-  },
-  {
-   "kind": "photo",
-   "src": "episodes/02/media/PP_ANUP.jpg",
    "focus": [
     0.58,
-    0.3
+    0.32
    ],
    "zoom": [
-    1.0,
-    1.05
+    1.04,
+    1.12
    ],
-   "grade": "bw",
+   "grade": "bw2color",
+   "kind": "photo",
+   "src": "episodes/02/media/PP_ANUP.jpg",
    "size": [
     835,
     900
@@ -146,13 +141,8 @@
      0.09
     ]
    ],
-   "start": 20.407,
-   "end": 23.991
-  },
-  {
-   "kind": "ink",
-   "start": 23.991,
-   "end": 29.275
+   "start": 22.49,
+   "end": 30.007
   },
   {
    "kind": "media",
@@ -170,22 +160,47 @@
     1.0,
     1.04
    ],
-   "grade": "cold",
-   "start": 29.275,
-   "end": 32.867
+   "grade": "lift",
+   "start": 30.007,
+   "end": 31.637
   },
   {
-   "kind": "photo",
-   "src": "episodes/02/media/PP_ANUP.jpg",
+   "kind": "media",
+   "src": "episodes/02/shorts_media/HELI_V_B.mp4",
+   "native": [
+    1080,
+    1920
+   ],
+   "fit": "cover",
    "focus": [
-    0.58,
-    0.3
+    540,
+    960
    ],
    "zoom": [
-    1.05,
-    1.12
+    1.0,
+    1.05
+   ],
+   "grade": "lift",
+   "start": 31.637,
+   "end": 36.481
+  },
+  {
+   "kind": "black",
+   "start": 36.481,
+   "end": 39.682
+  },
+  {
+   "focus": [
+    0.58,
+    0.32
+   ],
+   "zoom": [
+    1.0,
+    1.04
    ],
    "grade": "bw",
+   "kind": "photo",
+   "src": "episodes/02/media/PP_ANUP.jpg",
    "size": [
     835,
     900
@@ -204,17 +219,17 @@
      0.09
     ]
    ],
-   "start": 32.867,
-   "end": 39.181
+   "start": 39.682,
+   "end": 42.982
   }
  ],
  "cards": [
   {
    "kind": "title",
-   "text": "Two people died\non Manaslu\nthat day.",
-   "accent": "that day.",
+   "text": "ONE HOUR.\nTWO NAMES.",
+   "accent": "TWO NAMES.",
    "y": 400,
-   "size": 120,
+   "size": 140,
    "start": 0.0,
    "end": 2.1
   },
@@ -229,7 +244,7 @@
    "text": "One avalanche\nkilled them both?",
    "markAt": 3.04,
    "start": 7.301,
-   "end": 11.367
+   "end": 11.317
   },
   {
    "kind": "splitmap",
@@ -262,21 +277,8 @@
    "secondAt": 2.984,
    "gapAt": 2.264,
    "gapText": "1,100+ m",
-   "start": 11.367,
-   "end": 17.306
-  },
-  {
-   "kind": "chip",
-   "text": "Manaslu, 26 Sep 2022 · after the slide",
-   "start": 17.606,
-   "end": 20.157
-  },
-  {
-   "kind": "name",
-   "name": "Anup Rai",
-   "role": "34 · Sankhuwasabha, Nepal",
-   "start": 22.153,
-   "end": 23.841
+   "start": 11.317,
+   "end": 16.756
   },
   {
    "kind": "duo",
@@ -291,30 +293,49 @@
     "role": "high-altitude worker",
     "line": "~$345 a month"
    },
-   "start": 23.991,
-   "end": 29.275
+   "start": 17.056,
+   "end": 22.49
+  },
+  {
+   "kind": "chip",
+   "text": "— Jost Kobusch, climber who knew him",
+   "pos": "lower",
+   "start": 22.69,
+   "end": 29.707
+  },
+  {
+   "kind": "name",
+   "name": "Anup Rai",
+   "role": "4× Everest · 34 · Sankhuwasabha, Nepal",
+   "pos": "upper",
+   "start": 22.69,
+   "end": 29.807
+  },
+  {
+   "kind": "chip",
+   "text": "Rescue helicopter, Manaslu, Sept 2022",
+   "pos": "upper",
+   "start": 30.107,
+   "end": 36.181
   },
   {
    "kind": "news",
    "ne": "अनुप बेहोस छन्",
    "en": "\"Anup is unconscious.\"",
    "src": "Kantipur · 26 Sep 2022 · 4:32 pm",
-   "start": 29.475,
-   "end": 32.667
+   "start": 33.789,
+   "end": 36.281
   },
   {
-   "kind": "chip",
-   "text": "Rescue helicopter, Manaslu, Sept 2022",
-   "pos": "upper",
-   "start": 29.375,
-   "end": 32.667
-  },
-  {
-   "kind": "end",
-   "text": "Why did the world only\nhear about one?",
-   "sub": "Tell us below.",
-   "start": 35.981,
-   "end": 39.181
+   "kind": "strike",
+   "a": "Lost in the press",
+   "attr": "Alan Arnette, 2022: \"Lost in the press is the death of 34-year-old Anup Rai.\"",
+   "b": "Remember his name.",
+   "typeTo": 0.8,
+   "strikeAt": 1.2,
+   "swapAt": 1.7,
+   "start": 39.682,
+   "end": 42.982
   }
  ],
  "captions": [
@@ -444,318 +465,397 @@
    ]
   },
   {
-   "s": 11.317,
-   "e": 11.761,
+   "s": 11.267,
+   "e": 11.711,
    "new": false,
    "words": [
     {
      "w": "At",
-     "s": 11.367
+     "s": 11.317
     },
     {
      "w": "about",
-     "s": 11.451
+     "s": 11.401
     },
     {
      "w": "the",
-     "s": 11.631
+     "s": 11.581
     }
    ]
   },
   {
-   "s": 11.761,
-   "e": 12.841,
+   "s": 11.711,
+   "e": 12.791,
    "new": false,
    "words": [
     {
      "w": "same",
-     "s": 11.811
+     "s": 11.761
     },
     {
      "w": "time,",
-     "s": 12.071
+     "s": 12.021
     }
    ]
   },
   {
-   "s": 12.841,
-   "e": 13.241,
+   "s": 12.791,
+   "e": 13.191,
    "new": false,
    "words": [
     {
      "w": "more",
-     "s": 12.891
+     "s": 12.841
     },
     {
      "w": "than",
-     "s": 12.991
+     "s": 12.941
     },
     {
      "w": "1,000",
-     "s": 13.151
+     "s": 13.101
     }
    ]
   },
   {
-   "s": 13.241,
-   "e": 14.301,
+   "s": 13.191,
+   "e": 14.251,
    "new": false,
    "words": [
     {
      "w": "metres",
-     "s": 13.291
+     "s": 13.241
     },
     {
      "w": "below",
-     "s": 13.631
+     "s": 13.581
     },
     {
      "w": "her,",
-     "s": 13.931
+     "s": 13.881
     }
    ]
   },
   {
-   "s": 14.301,
-   "e": 16.361,
+   "s": 14.251,
+   "e": 16.311,
    "new": false,
    "words": [
     {
      "w": "another",
-     "s": 14.351
+     "s": 14.301
     },
     {
      "w": "slope",
-     "s": 15.111
+     "s": 15.061
     },
     {
      "w": "breaks.",
-     "s": 15.331
+     "s": 15.281
     }
    ]
   },
   {
-   "s": 17.507,
-   "e": 18.967,
-   "new": false,
-   "words": [
-    {
-     "w": "More",
-     "s": 17.557
-    },
-    {
-     "w": "than",
-     "s": 17.697
-    },
-    {
-     "w": "13",
-     "s": 17.917
-    },
-    {
-     "w": "people",
-     "s": 18.537
-    }
-   ]
-  },
-  {
-   "s": 18.967,
-   "e": 20.087,
-   "new": false,
-   "words": [
-    {
-     "w": "are",
-     "s": 19.017
-    },
-    {
-     "w": "swept",
-     "s": 19.157
-    },
-    {
-     "w": "away.",
-     "s": 19.397
-    }
-   ]
-  },
-  {
-   "s": 20.357,
-   "e": 21.103,
+   "s": 17.006,
+   "e": 18.226,
    "new": false,
    "words": [
     {
      "w": "One",
-     "s": 20.407
-    },
-    {
-     "w": "of",
-     "s": 20.653
-    },
-    {
-     "w": "the",
-     "s": 20.813
-    },
-    {
-     "w": "people",
-     "s": 20.893
-    }
-   ]
-  },
-  {
-   "s": 21.103,
-   "e": 21.843,
-   "new": false,
-   "words": [
-    {
-     "w": "under",
-     "s": 21.153
-    },
-    {
-     "w": "the",
-     "s": 21.393
-    },
-    {
-     "w": "snow",
-     "s": 21.593
-    }
-   ]
-  },
-  {
-   "s": 21.843,
-   "e": 23.543,
-   "new": false,
-   "words": [
-    {
-     "w": "is",
-     "s": 21.893
-    },
-    {
-     "w": "Anup",
-     "s": 22.153
-    },
-    {
-     "w": "Rai.",
-     "s": 22.673
-    }
-   ]
-  },
-  {
-   "s": 23.941,
-   "e": 25.161,
-   "new": false,
-   "words": [
-    {
-     "w": "One",
-     "s": 23.991
+     "s": 17.056
     },
     {
      "w": "was",
-     "s": 24.391
+     "s": 17.456
     },
     {
      "w": "famous.",
-     "s": 24.591
+     "s": 17.656
     }
    ]
   },
   {
-   "s": 25.461,
-   "e": 26.401,
+   "s": 18.526,
+   "e": 19.466,
    "new": false,
    "words": [
     {
      "w": "The",
-     "s": 25.511
+     "s": 18.576
     },
     {
      "w": "other",
-     "s": 25.631
+     "s": 18.696
     },
     {
      "w": "earned",
-     "s": 25.871
+     "s": 18.936
     },
     {
      "w": "about",
-     "s": 26.171
+     "s": 19.236
     }
    ]
   },
   {
-   "s": 26.401,
-   "e": 28.861,
+   "s": 19.466,
+   "e": 21.926,
    "new": false,
    "words": [
     {
      "w": "$345",
-     "s": 26.451
+     "s": 19.516
     },
     {
      "w": "a",
-     "s": 27.431
+     "s": 20.496
     },
     {
      "w": "month.",
-     "s": 28.311
+     "s": 21.376
     }
    ]
   },
   {
-   "s": 30.78,
-   "e": 32.12,
+   "s": 22.44,
+   "e": 23.127,
+   "new": false,
+   "words": [
+    {
+     "w": "A",
+     "s": 22.49
+    },
+    {
+     "w": "climber",
+     "s": 22.617
+    },
+    {
+     "w": "who",
+     "s": 23.037
+    }
+   ]
+  },
+  {
+   "s": 23.127,
+   "e": 23.687,
+   "new": false,
+   "words": [
+    {
+     "w": "knew",
+     "s": 23.177
+    },
+    {
+     "w": "him,",
+     "s": 23.417
+    }
+   ]
+  },
+  {
+   "s": 23.687,
+   "e": 25.327,
+   "new": false,
+   "words": [
+    {
+     "w": "Jost",
+     "s": 23.737
+    },
+    {
+     "w": "Kobusch,",
+     "s": 24.217
+    },
+    {
+     "w": "said:",
+     "s": 24.697
+    }
+   ]
+  },
+  {
+   "s": 25.327,
+   "e": 26.047,
+   "new": false,
+   "words": [
+    {
+     "w": "\"We",
+     "s": 25.377
+    },
+    {
+     "w": "called",
+     "s": 25.537
+    },
+    {
+     "w": "him",
+     "s": 25.837
+    }
+   ]
+  },
+  {
+   "s": 26.047,
+   "e": 27.107,
+   "new": false,
+   "words": [
+    {
+     "w": "'the",
+     "s": 26.097
+    },
+    {
+     "w": "smiling",
+     "s": 26.297
+    },
+    {
+     "w": "Buddha'…",
+     "s": 26.777
+    }
+   ]
+  },
+  {
+   "s": 27.107,
+   "e": 28.527,
+   "new": false,
+   "words": [
+    {
+     "w": "because",
+     "s": 27.157
+    },
+    {
+     "w": "nothing",
+     "s": 27.737
+    },
+    {
+     "w": "could",
+     "s": 28.177
+    }
+   ]
+  },
+  {
+   "s": 28.527,
+   "e": 29.667,
+   "new": false,
+   "words": [
+    {
+     "w": "make",
+     "s": 28.577
+    },
+    {
+     "w": "him",
+     "s": 28.797
+    },
+    {
+     "w": "sad.\"",
+     "s": 29.037
+    }
+   ]
+  },
+  {
+   "s": 29.957,
+   "e": 31.447,
+   "new": false,
+   "words": [
+    {
+     "w": "Helicopters",
+     "s": 30.007
+    },
+    {
+     "w": "are",
+     "s": 30.657
+    },
+    {
+     "w": "close.",
+     "s": 30.817
+    }
+   ]
+  },
+  {
+   "s": 31.587,
+   "e": 32.545,
+   "new": false,
+   "words": [
+    {
+     "w": "But",
+     "s": 31.637
+    },
+    {
+     "w": "the",
+     "s": 31.895
+    },
+    {
+     "w": "weather",
+     "s": 32.255
+    }
+   ]
+  },
+  {
+   "s": 32.545,
+   "e": 33.705,
+   "new": false,
+   "words": [
+    {
+     "w": "will",
+     "s": 32.595
+    },
+    {
+     "w": "not",
+     "s": 32.815
+    },
+    {
+     "w": "clear.",
+     "s": 33.055
+    }
+   ]
+  },
+  {
+   "s": 34.394,
+   "e": 35.734,
    "new": false,
    "words": [
     {
      "w": "\"Anup",
-     "s": 30.83
+     "s": 34.444
     },
     {
      "w": "is",
-     "s": 31.27
+     "s": 34.884
     },
     {
      "w": "unconscious.\"",
-     "s": 31.41
+     "s": 35.024
     }
    ]
   },
   {
-   "s": 32.817,
-   "e": 33.459,
+   "s": 36.581,
+   "e": 37.7,
    "new": false,
    "words": [
     {
-     "w": "And",
-     "s": 32.867
+     "w": "Anup",
+     "s": 36.631
     },
     {
-     "w": "one",
-     "s": 33.049
+     "w": "Rai",
+     "s": 36.95
     },
     {
-     "w": "of",
-     "s": 33.249
-    },
-    {
-     "w": "them",
-     "s": 33.369
+     "w": "dies",
+     "s": 37.27
     }
    ]
   },
   {
-   "s": 33.459,
-   "e": 35.159,
+   "s": 37.7,
+   "e": 38.88,
    "new": false,
    "words": [
     {
-     "w": "was",
-     "s": 33.509
+     "w": "on",
+     "s": 37.75
     },
     {
-     "w": "nearly",
-     "s": 33.769
+     "w": "the",
+     "s": 38.05
     },
     {
-     "w": "forgotten.",
-     "s": 34.229
+     "w": "mountain.",
+     "s": 38.19
     }
    ]
   }
@@ -798,43 +898,43 @@
    "fade_in": 0.4,
    "fade_out": 0.6,
    "start": 3.4,
-   "end": 20.407
+   "end": 22.49
   },
   {
    "file": "sting_split_01.flac",
    "gain": -9,
    "fade_in": 0.003,
    "fade_out": 1.2,
-   "start": 7.301,
-   "end": 11.367
+   "start": 10.341,
+   "end": 11.317
   },
   {
    "file": "avalanche_rumble_distant_01.flac",
    "offset": 0.8,
    "gain": -14,
    "duck_db": 6,
-   "fade_out": 0.6,
-   "start": 14.351,
-   "end": 19.957
+   "fade_out": 0.4,
+   "start": 14.301,
+   "end": 16.756
   },
   {
    "file": "MUS8_anup.wav",
    "offset": 2.0,
-   "gain": -7,
+   "gain": -6,
    "duck_db": 7,
    "fade_in": 0.6,
-   "fade_out": 0.01,
-   "start": 20.107,
-   "end": 35.181
+   "fade_out": 0.6,
+   "start": 22.19,
+   "end": 30.007
   },
   {
-   "file": "wind_bc_01.flac",
-   "gain": -12,
+   "file": "wind_high_01.flac",
+   "gain": -11,
    "duck_db": 4,
    "fade_in": 0.2,
-   "fade_out": 0.4,
-   "start": 29.275,
-   "end": 32.867
+   "fade_out": 0.02,
+   "start": 30.007,
+   "end": 36.481
   },
   {
    "file": "radio_transmission_distant_01.flac",
@@ -842,49 +942,49 @@
    "gain": -12,
    "fade_in": 0.05,
    "fade_out": 0.2,
-   "start": 29.275,
-   "end": 30.775
+   "start": 33.789,
+   "end": 34.389
   },
   {
    "file": "radio_crackle_hard_01.flac",
    "gain": -10,
    "loop": false,
-   "start": 30.525,
+   "start": 34.139,
    "end": null
   },
   {
-   "file": "MUS11_sorrow.wav",
-   "offset": 3.0,
+   "file": "MUS9_anup2.wav",
+   "offset": 2.0,
    "gain": -7,
-   "fade_in": 0.5,
+   "fade_in": 0.6,
    "fade_out": 0.2,
-   "start": 35.981,
-   "end": 39.181
+   "start": 39.682,
+   "end": 42.982
   }
  ],
  "loop": true,
  "title": "Two Deaths. One Hour. The World Only Heard of One.",
  "silence": [
   [
-   35.181,
-   35.981
+   38.882,
+   39.682
   ]
  ],
  "ff": {
   "at": 2.1,
   "dur": 1.0,
-  "glimpse": 38.081,
+  "glimpse": 41.982,
   "hold": 0.38
  },
  "pinned": {
-  "text": "Why did the world only hear about one?",
+  "text": "Why did the world hear only one name?",
   "endText": "Full story ↗ (link in comments)",
-  "endAt": 35.981
+  "endAt": 39.882
  },
  "cover": {
   "visual": 0,
-  "title": "TWO DEATHS.\nSAME DAY.",
-  "accent": "SAME DAY."
+  "title": "ONE HOUR.\nTWO NAMES.",
+  "accent": "TWO NAMES."
  },
  "context": "MANASLU · SEPT 2022"
 }
