@@ -1,6 +1,6 @@
 # Publish kit: Manaslu 2022 (episode 02)
 
-Written 10 Nov 2026 for cut v5 (narration v5.5, sound mix v5, programme **16:56.3**, 1080p30). Step by step and every
+Written 10 Nov 2026 (final plan: launch Thu 19 Nov, 10 Shorts) for cut v5 (narration v5.5, sound mix v5, programme **16:56.3**, 1080p30). Step by step and every
 text to paste: `PUBLISHING_GUIDE.md`. Nothing here is committed.
 
 ## 1. Files to upload
@@ -11,8 +11,8 @@ text to paste: `PUBLISHING_GUIDE.md`. Nothing here is committed.
 | 2 | Hindi dub audio | `episodes/02-manaslu-2022/dub_hi/ep02_mix_hi.m4a` | It is **being re-rendered for one word** ("ख़तरनाक" line, `dub_hi/full/kw_tests.txt`). Use the **newest** file only (the current one is dated 8 Nov 20:19; the right one will be dated 10 Nov or later). Claude confirms its length = 1016.32 s (same as the master). The creator must have listened and approved the Hindi wording (`dub_hi/REVIEW.md`); nobody has listened yet. |
 | 3 | Subtitles | `episodes/02-manaslu-2022/edit/captions_en.srt`, `captions_hi.srt`, `captions_ne.srt` (265 cues each, same timing) | EN is approved. **HI and NE are drafts**: a native speaker checks them first (`edit/captions_hi_review.md`, `captions_ne_review.md`). |
 | 4 | Thumbnails (Test & Compare) | `renders/02-manaslu-2022/thumbs/ThumbEp02-A2-fourdays-climber.png` (A2), `ThumbEp02-C2-sixmetres-photo.png` (C2), `ThumbEp02-D-fourdays-portrait.png` (D) | 1280×720, all under 2 MB (1.56 / 1.46 / 1.58 MB). A2 and C2 are Gemini AI images; D is her real WEF photo (CC BY 3.0) + an AI-enhanced Manaslu (Gemini). |
-| 5 | Shorts | `/data/gpfs/projects/punim0406/da_shorts/ep02/final/Ep02-Short-3-TwoNames.mp4`, `Ep02-Short-1-SheSaidNo.mp4`, `Ep02-Short-2-SixMetres.mp4`, `Ep02-Short-4-TwoWays.mp4` | 1080×1920. **Ignore every `_v1/_v2/_v3` file and `Short-3-SameHour_v1` / `Short-4-SmilingBuddha_v1`** (superseded). |
-| 6 | Shorts covers | `/data/gpfs/projects/punim0406/da_shorts/ep02/covers/Ep02-Short-3-TwoNames-Cover.jpg`, `Ep02-Short-1-SheSaidNo-Cover.jpg`, `Ep02-Short-2-SixMetres-Cover.jpg`, `Ep02-Short-4-TwoWays-Cover.jpg` | 1080×1920; again no `_v*` files. |
+| 5 | Shorts: 10 files (5 English + 5 Hindi) | `/data/gpfs/projects/punim0406/da_shorts/ep02/final/`: `Ep02-Short-3-TwoNames.mp4` + `-HI.mp4`, `Ep02-Short-1-SheSaidNo.mp4` + `Ep02-Short-1-SheSaidNo-HI.mp4`, `Ep02-Short-2-SixMetres.mp4` + `-HI`, `Ep02-Short-4-TwoWays.mp4` + `-HI`, `Ep02-Short-5-<Name>.mp4` + `-HI` (rope-fixer Short; the 10 Nov candidate is `Ep02-Short-5-Camp3_v1.mp4`, final name to come). Hindi pattern: `Ep02-Short-N-<Name>-HI.mp4` | 1080×1920. On 10 Nov only `Short-3-TwoNames-HI.mp4` exists; the other Hindi Shorts are still rendering: Claude confirms all 10 before scheduling. **Ignore every `_v1/_v2/_v3/_v4` file and `Short-3-SameHour_v1` / `Short-4-SmilingBuddha_v1`** (superseded). |
+| 6 | Shorts covers | `/data/gpfs/projects/punim0406/da_shorts/ep02/covers/Ep02-Short-N-<Name>-Cover.jpg` and `…-HI-Cover.jpg` (on 10 Nov: ①②③④ English, ③ Hindi; ⑤ and the other Hindi covers to come) | 1080×1920; again no `_v*` files. |
 | 7 | Text | `PUBLISHING_GUIDE.md` §8 (title, description, tags, pinned comment, Hindi title/description, Shorts texts, FB/IG captions) | Hindi texts checked by a Hindi speaker. |
 
 Copy all of it to your laptop (Studio uploads from your computer), including this folder so you can paste the texts.
@@ -84,29 +84,45 @@ Upload A2 as the thumbnail, then **Test & compare → Thumbnail only → A2, C2,
 
 **Any box above still empty on launch day = that request was never sent: send it before publishing, or blur/swap first.**
 
-### 6.4 Other checks
-- [ ] Creator listened to the Hindi dub and approved its wording; the re-rendered m4a is the newest file.
-- [ ] Hindi and Nepali subtitles checked by native speakers; Hindi title/description checked.
+### 6.4 Deadlines and other checks
+- [ ] **By Mon 16 Nov:** every permission request in 6.2–6.3 sent (offices reopen after Tihar). **Jim Morrison** (J1, J3, B01, B02) included.
+- [ ] **Anup Rai photo** (Satori Adventures / his family via Abiral Rai): request sent **before Fri 20 Nov**, the day Short ③ (English + Hindi) uses it; sooner is better since the main video carries it from 19 Nov.
+- [ ] **By Tue 17 Nov:** Hindi and Nepali subtitles checked by native speakers; Hindi title/description and the Hindi Shorts texts checked.
+- [ ] **Final listen to the Hindi dub fixes** (the one-word re-render): creator approves; the m4a uploaded is the newest file.
 - [ ] Chapter titles approved (they are the edit's wording, `edit/chapters.txt`).
 - [ ] **Caption at 2:48 says "Where most climbers stopped, 2016"**, but the picture is P11, Hendrikz's photo of the summit area **from Samdo, 2019** (`build_edl_v5.py` l.682; the v5 note itself maps P11 to "Manaslu from Samdo, 2019"). Honest-caption rule: fix the label in a re-render (Claude), or accept knowingly.
-- [ ] Facebook/Instagram/TikTok: Sandip and Pasang Rinzee agreed to **YouTube only** → Short ③ and the long video stay off Meta/TikTok until they say yes to more (guide §6).
+- [ ] Facebook/Instagram/TikTok: Sandip and Pasang Rinzee agreed to **YouTube only** → Shorts ③ (EN + HI) and ⑤, and the long video, stay off Meta/TikTok until they say yes to more (guide §4).
+- [ ] Short ⑤ (as cut on 10 Nov) uses two pending items (World Sherpas fixed-ropes photo; Pasang Rinzee's high-camp clip; re-check if the rope-fixer version changes its media): their requests are sent before it goes live on Tue 24 Nov.
 
-## 7. When to publish (creator decides; recommendation)
-**Recommended: Thursday 19 November 2026, 9:45 pm Nepal** = 11:00 am US Eastern = 4:00 pm UK = 9:30 pm India (scheduled upload, not a Premiere; same slot that ep01 used). Why that week: it leaves time for the pending replies, the Hindi listen and native-speaker checks, the dub re-render and a possible master re-render; it does not clash with ep01's Facebook launch (Thu 12 Nov); Shorts end before US Thanksgiving (26 Nov). Faster option, only if all of §6 is ticked by Wed 11 Nov: Thu 12 Nov, same times (then move ep01's Facebook post).
+## 7. When to publish (decided)
+**Thursday 19 November 2026, 9:45 pm Nepal (21:45 NPT)** = 11:00 am US Eastern = 4:00 pm UK = 9:30 pm India. After
+Tihar (7–11 Nov 2026, Bhai Tika 11 Nov), when Kathmandu offices are open again to answer permission requests. Upload
+**Unlisted first**, review it on phone and TV, then **Visibility → Schedule** (exact steps: guide §2.1 step 10 and
+§2.3). Not a Premiere.
 
-Shorts at **8:45 pm Nepal** = 10:00 am ET = 3:00 pm UK = 8:30 pm India:
-| Day | Date (if launch 19 Nov) | Short | Title |
-| --- | --- | --- | --- |
-| 1 | Thu 19 Nov, 21:45 NPT | long video | She Said It Was Too Dangerous. Then She Went Back. |
-| 2 | Fri 20 Nov | ③ | Two Deaths. One Hour. The World Only Heard of One. |
-| 3 | Sat 21 Nov | ① | She Said "Too Dangerous." 4 Days Later She Went Back. |
-| 4 | Sun 22 Nov | ② | Most People Who 'Climbed' This Mountain Never Reached the Top |
-| 5 | Mon 23 Nov | ④ | Ropes or Skis? She Had to Choose at 8,163 m |
+**Shorts: 10 uploads (each English Short has a Hindi version).** English at **20:45 NPT** = 10:00 ET = 15:00 UK =
+20:30 India. Hindi at **~19:45 NPT = ~19:30 IST** (09:00 ET), same day, as separate uploads.
+| Day | Date | Short | English title (20:45 NPT) | Hindi version (~19:30 IST) |
+| --- | --- | --- | --- | --- |
+| 1 | Thu 19 Nov, 21:45 NPT | long video | She Said It Was Too Dangerous. Then She Went Back. | Hindi dub track on the same video |
+| 2 | Fri 20 Nov | ③ One hour, two names | Two Deaths. One Hour. The World Only Heard of One. | दो मौतें। एक घंटा। दुनिया ने सिर्फ़ एक नाम सुना। |
+| 3 | Sat 21 Nov | ① She said no | She Said "Too Dangerous." 4 Days Later She Went Back. | Hindi title from `shorts/shorts.md` |
+| 4 | Sun 22 Nov | ② Six metres | Most People Who 'Climbed' This Mountain Never Reached the Top | Hindi title from `shorts/shorts.md` |
+| 5 | Mon 23 Nov | ④ Ropes or skis? | Ropes or Skis? She Had to Choose at 8,163 m | Hindi title from `shorts/shorts.md` |
+| 6 | Tue 24 Nov | ⑤ Rope fixer | You're a Rope Fixer on Manaslu. The Ropes Are Buried. Do You Go? | Hindi title from `shorts/shorts.md` · **Poll sticker "Go up / Wait" on both** |
 
-Schedule all four Shorts the day before launch, Related video = the long episode. Share the link with your own network at launch.
+Every Short: upload **Unlisted → review → Schedule**; **Related video = the main episode** (the Short's end text
+"Full story: tap the video link ↓" points to it); **Altered or synthetic content: YES**; **collaborator invite to
+Mountaineer Sandip on ③ (English and Hindi; it uses his clip)**. Hindi titles, descriptions and pinned comments: from
+`shorts/shorts.md` (on 10 Nov only ③ HI is written there; the others must be added and checked by a Hindi speaker
+before Tue 17 Nov). Share the main video's link with your own network at launch.
+
+**Platform scope:** Sandip's and Pasang Rinzee Sherpa's permissions are **YouTube only**. Any Short or video that uses
+their footage (③ English and Hindi: both; ⑤: Pasang Rinzee's high-camp clip, which is also still pending) stays off
+Facebook, Instagram and TikTok unless they extend it. The long video is not posted on Facebook for the same reason.
 
 ## 8. First 48 hours
 - Pin the comment at once; reply to early comments; correct any factual point in the pinned comment ("Correction: …").
-- Day 2 Community poll (guide §2.4). Shorts days 2–5 with their pinned comments.
+- Day 2 Community poll (guide §2.4). Shorts days 2–6 (English + Hindi) with their pinned comments.
 - After ep02 is live: in **episode 01**, point the end screen's left "WATCH NEXT" box to episode 02 (its teaser already says "Manaslu, 2022").
 - Test & Compare result after ~14 days (~Thu 3 Dec). Don't change title/thumbnail before that.
