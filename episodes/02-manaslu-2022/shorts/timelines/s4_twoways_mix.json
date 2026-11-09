@@ -3,9 +3,9 @@
  "seconds": 36.667,
  "lufs_i": -14.03,
  "true_peak_dbtp": -1.73,
- "bed_minus_voice_lu": -18.5,
+ "bed_minus_voice_lu": -18.1,
  "speech_over_bed_db_median": 22.3,
- "speech_over_bed_db_p5": 14.2,
+ "speech_over_bed_db_p5": 12.6,
  "joins": [
   {
    "seg": "k08",

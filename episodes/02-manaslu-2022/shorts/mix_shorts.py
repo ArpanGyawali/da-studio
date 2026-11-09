@@ -133,7 +133,9 @@ def voice_envelope(v):
 
 
 def resolve(file):
-    for base in (SND / "sfx_gen", SND / "score"):
+    # sfx_gen / score: the episode's own sound; da_shorts/ep02/sfx: Shorts-only sounds cut from them
+    # (sig_cue_01.wav = the channel's 0.48 s signature: radio crackle + one heartbeat thump, under every frame-1 hook)
+    for base in (SND / "sfx_gen", SND / "score", Path("/data/gpfs/projects/punim0406/da_shorts/ep02/sfx")):
         if (base / file).exists():
             return base / file
     raise SystemExit(f"bed file not found: {file}")

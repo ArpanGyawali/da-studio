@@ -1,6 +1,6 @@
 # Shorts from episode 02: Manaslu 2022 (final candidates, 9 Nov 2026)
 
-Four vertical Shorts (9 Nov 2026: the former ③ "Same hour" and ④ "The smiling Buddha" are merged into one ③; the former ⑤ is now ④), built from the final narration v5.5 (voice stems of mix v5) and the episode's own score and SFX.
+Five English Shorts + one Hindi Short (10 Nov 2026: ⑤ "You are at Camp 3" and the Hindi ③ added; 9 Nov 2026: the former ③ "Same hour" and ④ "The smiling Buddha" are merged into one ③; the former ⑤ is now ④), built from the final narration v5.5 (voice stems of mix v5) and the episode's own score and SFX.
 **Status:** the 11 NEW lines were approved on 9 Nov 2026 (wording below) and recorded with the episode's A+ voice
 (Chatterbox from the synthetic Kokoro am_onyx voice, never the creator's clone), 8 takes each, word check + pitch/pace
 match; all five Shorts are rendered with them. Nothing is committed.
@@ -8,12 +8,30 @@ Second-by-second scripts: `shorts_scripts.md` (generated). The only file to edit
 
 | # | Title (≤ 60 chars) | Pinned question bar → end | Frame-1 hook | Length | Post |
 | --- | --- | --- | --- | --- | --- |
-| ③ | Two Deaths. One Hour. The World Only Heard of One. | "Why did the world hear only one name?" → "Full story ↗" | Sandip's real avalanche, 26 Sep 2022 + "ONE HOUR. TWO NAMES." + rumble | 43.0 s | **Day 2** |
-| ① | She Said "Too Dangerous." 4 Days Later She Went Back. | "What changed in 4 days?" → "Full story ↗" | her real WEF talk, B&W, lip-synced: "Failure in my line of work…" + "SHE SAID NO." | 38.6 s | **Day 3** |
-| ② | Most People Who 'Climbed' This Mountain Never Reached the Top | "Why did 404 come for 6 metres?" → "Full story ↗" | summit-ridge photo + the opening line on screen + wind hit | 36.8 s | Day 4 |
-| ④ | Ropes or Skis? She Had to Choose at 8,163 m | "Ropes… or skis?" → "Full story ↗" | rope anchor at the boots + "TWO WAYS DOWN." + her own voice | 36.7 s | Day 5 |
+| ③ | Two Deaths. One Hour. The World Only Heard of One. | "Why did the world hear only one name?" | Sandip's real avalanche, 26 Sep 2022 + "ONE HOUR. TWO NAMES." | 43.0 s | **Day 2** |
+| ① | She Said "Too Dangerous." 4 Days Later She Went Back. | "What changed in 4 days?" | her real WEF talk, B&W, lip-synced + "SHE SAID NO." | 38.6 s | **Day 3** |
+| ③ HI | दो मौतें। एक घंटा। दुनिया ने सिर्फ़ एक नाम सुना। | "दुनिया ने सिर्फ़ एक नाम क्यों सुना?" | same avalanche + "एक घंटा। दो नाम।" | 46.2 s | **Day 3, evening India time (~7–9 pm IST)** |
+| ② | Most People Who 'Climbed' This Mountain Never Reached the Top | "Why did 404 come for 6 metres?" | summit-ridge photo + the opening line on screen | 36.8 s | Day 4 |
+| ④ | Ropes or Skis? She Had to Choose at 8,163 m | "Ropes… or skis?" | ski tips over the drop + "TWO WAYS DOWN." + her own voice | 36.7 s | Day 5 |
+| ⑤ | You're at Camp 3 on Manaslu. Turn Back or Keep Going? | "Turn back or keep going?" | real Camp 3 + "YOU ARE AT CAMP 3." | 35.7 s | Day 6 |
 
-Long video on day 1. Long video day 1; ③ (merged) and ① are the strongest two, so they go out on days 2–3; ② day 4, ④ (two ways down) day 5 (Shorts within 3 days of the long
+⑤ title A/B alternative (note only): "4 Days Ago You Said "Too Dangerous." Now?"
+
+**End text (YouTube renders, 10 Nov):** the pinned bar turns into "Full story: tap the video link ↓" (Hindi:
+"पूरी कहानी: नीचे वीडियो लिंक पर टैप करें ↓"). It points at the **Related video** link under the title; set Related
+video = the long episode on every Short and check it shows on a phone. Links in Shorts comments are not clickable
+(docs/shorts_growth.md). **FB/IG variant:** same files are fine, but the caption/first comment carries the link
+("Full story: link in comments"); if a clean FB/IG render is wanted, set `pinned_bar.endText` to "Full story ↗ (link in
+comments)" and re-render (one field per Short in `shorts_spec.json`).
+
+**Signature sound (10 Nov):** every Short (and the Hindi one) has the same 0.48 s cue *under* the frame-1 hook:
+radio crackle + one heartbeat thump, cut from the episode's own SFX (`da_shorts/ep02/sfx/sig_cue_01.wav`, from
+`radio_crackle_hard_01` + `pulse_build_01`; owned, not in Content ID). Use the same cue under future cold opens.
+
+**⑤ at upload:** add YouTube's **Poll sticker** ("Turn back" / "Keep going") on the "Turn back or keep going? Vote ↓"
+beat (~27–30 s); the reveal follows ("She kept going." · 26 SEP · 10:42, by Morrison).
+
+Long video on day 1. Long video day 1; ③ (merged) and ① are the strongest two (days 2–3); the Hindi ③ on day 3 evening India time as a separate upload (Hindi title + description; Related video = the long episode, which has the Hindi dub); ② day 4, ④ day 5, ⑤ day 6 (Shorts within 3 days of the long
 video send it the most viewers). Set each Short's **Related video** to the full episode; tick **altered or synthetic
 content** (AI narration voice, AI reconstructions); upload the matching cover (`da_shorts/ep02/covers/`) if Studio
 offers a Shorts thumbnail. Facebook/Instagram Reels: same files (all > 10 s).
@@ -44,6 +62,13 @@ Photos: 8848hehe (CC BY-SA 4.0); AngeliSherpa (CC BY-SA 4.0). Base camp video: M
 On the true summit of Manaslu there were two ways down: the fresh ropes with her Sherpa team, or skis from the very top.
 Ropes or skis: what would you have done?
 Rope footage: Alberto Zerain / 2x14x8000 (CC BY). Her voice: World Economic Forum (CC BY).
+
+**③ HI** ▼ पूरी डॉक्यूमेंट्री: ऊपर वीडियो लिंक पर टैप करें (हिंदी ऑडियो के साथ)। 26 सितंबर 2022 को मनास्लु पर, दो अलग हादसों में, क़रीब एक घंटे के अंदर दो लोगों की जान गई। एक नाम दुनिया भर में छपा। दूसरे थे अनुप राई, 34 साल, संखुवासभा से, चार बार एवरेस्ट के शिखर पर। दुनिया ने सिर्फ़ एक नाम क्यों सुना? उनका नाम याद रखिए।
+वीडियो: Mountaineer Sandip (एवलांच); Pasang Rinzee Sherpa (हेलिकॉप्टर)। अनुप राई की फ़ोटो: Abiral Rai। नक्शा: Copernicus DEM (ESA/Airbus)। नैरेशन AI आवाज़ में है।
+
+**⑤** ▼ Full documentary: tap the video link above the comments.
+You're at Camp 3 on Manaslu, 26 September 2022. Four days ago you turned back: "too dangerous". Now the forecast looks better, a rope runs to the top, another team has already stood there. Turn back or keep going? Vote, then watch what she chose.
+Photos: Camp 3 (Commons, as the episode); 8848hehe (CC BY-SA 4.0); Sunuwargr (CC BY-SA 4.0); World Sherpas (fixed ropes, Sept 2022). Video: Pasang Rinzee Sherpa (high camp). AI reconstructions are labelled; narration is an AI voice.
 
 (Every comment ends with the same line as the long video: "AI reconstructions are labelled on screen; narration is an
 AI voice.")
@@ -81,6 +106,16 @@ Whisper word check, `check_new.py`), chosen by `voice/pick_new.py` (exact words 
 s3a (③ n3a) uses a second round, **s3a2 / s6007** (A+ [SLOW] settings: cfg 0.18, 165 wpm target): 3.55 s, 164 wpm,
 113 Hz, a firm falling end, 7/8 takes exact. The first pick (s3a / s4007, 202 wpm) sounded rushed on paper; it stays in
 `voice/` as an alternative.
+| ⑤ | s5x | It has snowed for fifteen days. | s6007 | 2.88 s | 135 wpm | 109 Hz | 8/8 |
+
+**⑤ reuses** the episode's own second-person close (x06–x13), d21 and d22; **⑤'s only new line** is s5x (S14).
+
+**Hindi ③** (`voice_hi/`): three NEW Hindi lines recorded with the dub's exact model, hm_psi reference and pilot-B settings
+(`gen_hi.slurm`, 8 seeds; `asr_pick_hi.py` = Whisper-small Hindi word check, lowest character error): n3a s7
+(CER 0.07), n3b s6007 (0.10), n3c s6007 (0.22); six lines (h02, a04, a05, a07, a11, a13) cut from the dub's dialogue stem
+(`da_dub_hi/ep02/ep02_dialog_hi.flac`, wording as `dub_hi/lines_hi.py`; Whisper-small CER 0.13–0.29 on them, its normal
+noise level for this voice). A native-speaker listen is still advised.
+
 Add each line + source to `../sources.md` (sources are in each Short's flags in `shorts_scripts.md`).
 
 ## Wording / fact checks for the creator (details in `shorts_scripts.md`, "Fact flags")
@@ -88,6 +123,8 @@ Add each line + source to `../sources.md` (sources are in each Short's flags in 
 - ③ now says "the same day" and "Many people think one avalanche killed them both. It didn't." (on screen: "One avalanche killed them both?" + a red X on "It didn't"). Frame 1: "Two people died on Manaslu that day."; cover "TWO DEATHS. SAME DAY."; the YouTube title keeps "One Hour" (the episode: "probably within about an hour").
 - ① her post is dated 23 SEP on the phone card (posted the day after the 22 Sep turn-back, S59); the split counts from the turn-back.
 - ② frame-1 line "Most people who 'climbed' this mountain never reached the top." (on screen only); "45 years" is not used anywhere.
+- ⑤: Whisper hears the episode's own x09 as "Fresh ropes affixed to the top" (a whole reused line, not a join): ear check.
+- ⑤ forecast card carries its date ("Forecast, 21 SEP: \"finally drying out\""); the reveal text says "She kept going." (spoken d22 "And she goes back up.").
 - ④ "What happened next is still argued about." must not read as blame (only Morrison gave a full first-hand account; the first reports did not agree).
 - Merged ③ uses s3a2, s3b, s3c (recorded) + REUSE h02, a04, a05, a07, a11, a13; "Four times on top of Everest…" and "On 26 September… helping others…" are no longer spoken (on screen: "4× Everest · 34 · Sankhuwasabha, Nepal"). The "…my life is broken." card is gone with the old ④.
 - ① now opens on her real WEF talk (B&W, lip-synced, the episode's own cut 24.9–29.4 s). The talk films that line only in a wide stage shot, so the vertical frame is a 4× crop around her: real, but soft; her face is mid-frame, not a close-up.
@@ -105,7 +142,7 @@ Brand logos on Anup Rai's suit (Millet, The North Face) are blurred.
 
 - Spec / build: `shorts_spec.json`, `build_shorts.py` → `timelines/<slug>.json`, `_audio.csv`, `shorts_scripts.md`
 - Sound: `mix_shorts.py` → `/data/gpfs/projects/punim0406/da_shorts/ep02/audio/<slug>_{voice,mix}.wav`; `join_check.py` → `timelines/join_check.json`
-- Picture: `remotion/src/ShortsEp02/` (compositions `Ep02-Short-1-SheSaidNo`, `-2-SixMetres`, `-3-TwoNames`, `-4-TwoWays`; covers `Ep02-Short-*-Cover`, v2 covers in `CoverS1.tsx` / `CoverAI.tsx`). Superseded renders and covers are kept as `*_v1` in `da_shorts/ep02/final/` and `covers/` until the creator approves; `render_shorts.slurm` + `mux_shorts.sh` → `/data/gpfs/projects/punim0406/da_shorts/ep02/final/<id>.mp4`
+- Picture: `remotion/src/ShortsEp02/` (compositions `Ep02-Short-1-SheSaidNo`, `-2-SixMetres`, `-3-TwoNames`, `-3-TwoNames-HI`, `-4-TwoWays`, `-5-Camp3`; covers `Ep02-Short-*-Cover`, v2 covers in `CoverS1.tsx` / `CoverAI.tsx`). Superseded renders and covers are kept as `*_v1` in `da_shorts/ep02/final/` and `covers/` until the creator approves; `render_shorts.slurm` + `mux_shorts.sh` → `/data/gpfs/projects/punim0406/da_shorts/ep02/final/<id>.mp4`
 - ① cover v2 (9 Nov, creator-approved): her real WEF photo (Commons "Hilaree Nelson (cropped).jpg", World Economic Forum, CC BY 3.0) in B&W, crop/scale/contrast only; `covers/Ep02-Short-1-SheSaidNo-Cover.jpg` (old: `_v1`); code `remotion/src/ShortsEp02/CoverS1.tsx`. Long-video thumbnail D uses the same photo (`renders/02-manaslu-2022/thumbs/ThumbEp02-D-fourdays-portrait.png`): credit "Photo: World Economic Forum, CC BY 3.0" in the long video's pinned comment if D is used.
 - **AI images (Gemini, made by the creator, 9 Nov 2026; anonymous, no faces, no logos):** `goggle_climber.jpg` → long-video thumbnail A2; `ridge_two_summits.jpg` → thumbnail C2 and the ② cover (v2); `s5_pov.jpg` → the ④ (two ways down) cover (v2). Files in `/data/gpfs/projects/punim0406/da_media/ep02/thumbs/`. No on-image label, but any upload that uses one ticks **"altered or synthetic content"**; credit line "AI image (Gemini)". Old covers kept as `covers/*_v1.jpg`. Thumbnail D's right side IS the creator's AI-enhanced Manaslu (Gemini, `visuals/media_incoming/gemini/D_right.jpg`): credit "AI image (Gemini)" and tick altered content if D is used. Test & Compare picks: A2, C2, D.
 - Vertical extracts of the permitted phone clips: `/data/gpfs/projects/punim0406/da_shorts/ep02/media/` (SANDIP_V 2–15 s cropped above his burnt-in title; HELI_V_A/B = reel 26–33 s / 33–37.5 s, Instagram UI cropped out), linked as `remotion/public/episodes/02/shorts_media`

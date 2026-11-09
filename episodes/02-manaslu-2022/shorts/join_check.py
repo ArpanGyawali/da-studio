@@ -18,8 +18,8 @@ SAME = {"10": "ten", "42": "fortytwo", "1000": "thousand", "13": "thirteen", "40
 model = WhisperModel("small.en", device="cpu", compute_type="int8")
 report, bad = {}, 0
 for tlp in sorted((HERE / "timelines").glob("s?_*.json")):
-    if tlp.stem.endswith("_mix"):
-        continue
+    if tlp.stem.endswith("_mix") or tlp.stem.endswith("_hi"):
+        continue  # the Hindi Short is word-checked in Hindi by voice_hi/asr_pick_hi.py
     tl = json.load(open(tlp))
     with wave.open(str(A / f"{tl['slug']}_voice.wav")) as w:  # 24-bit mono
         sr, raw = w.getframerate(), w.readframes(w.getnframes())

@@ -862,6 +862,16 @@
  ],
  "bed": [
   {
+   "file": "sig_cue_01.wav",
+   "gain": -4,
+   "loop": false,
+   "fade_in": 0.002,
+   "fade_out": 0.03,
+   "note": "signature cue (≤0.5 s, radio crackle + one heartbeat) under the frame-1 hook",
+   "start": 0.0,
+   "end": null
+  },
+  {
    "file": "avalanche_rumble_distant_01.flac",
    "offset": 1.6,
    "gain": -4,
@@ -978,7 +988,7 @@
  },
  "pinned": {
   "text": "Why did the world hear only one name?",
-  "endText": "Full story ↗ (link in comments)",
+  "endText": "Full story: tap the video link ↓",
   "endAt": 39.882
  },
  "cover": {

@@ -2,8 +2,9 @@ import { Video as MediaVideo } from "@remotion/media";
 import React from "react";
 import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Spindrift, Vignette } from "../brand/Atmosphere";
-import { clamp, DATA_FONT, easeInOut } from "../brand/theme";
+import { clamp, easeInOut } from "../brand/theme";
 import { GrainV } from "../Shorts/media";
+import { FONT } from "./cards";
 import { C, V, Z } from "./layout";
 import type { Layer } from "./types";
 
@@ -225,8 +226,8 @@ export const VStack: React.FC<{ l: Extract<Layer, { kind: "stack" }> }> = ({ l }
   const b = interpolate(frame, [(l.bAt ?? 0.8) * fps, ((l.bAt ?? 0.8) + 0.35) * fps], [0, 1], clamp);
   const label = (text: string, sub: string, y: number, o: number, color: string) => (
     <div style={{ position: "absolute", left: Z.left, top: y, opacity: o, translate: `${(1 - o) * -40}px 0` }}>
-      <div style={{ fontFamily: DATA_FONT, fontWeight: 900, fontSize: 120, lineHeight: 1, letterSpacing: -3, color, WebkitTextStroke: "12px rgba(4,6,10,0.95)", paintOrder: "stroke fill", textShadow: "0 6px 24px rgba(0,0,0,0.8)" }}>{text}</div>
-      <div style={{ marginTop: 10, display: "inline-block", padding: "6px 18px 9px", borderRadius: 12, background: "rgba(6,10,18,0.9)", fontFamily: DATA_FONT, fontWeight: 700, fontSize: 38, color: C.white }}>{sub}</div>
+      <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 120, lineHeight: 1, letterSpacing: -3, color, WebkitTextStroke: "12px rgba(4,6,10,0.95)", paintOrder: "stroke fill", textShadow: "0 6px 24px rgba(0,0,0,0.8)" }}>{text}</div>
+      <div style={{ marginTop: 10, display: "inline-block", padding: "6px 18px 9px", borderRadius: 12, background: "rgba(6,10,18,0.9)", fontFamily: FONT, fontWeight: 700, fontSize: 38, color: C.white }}>{sub}</div>
     </div>
   );
   return (
@@ -259,7 +260,7 @@ export const ReconChip: React.FC<{ top?: number; o?: number }> = ({ top = Z.reco
       padding: "6px 18px 8px 14px",
       borderRadius: 12,
       background: "rgba(6,10,18,0.9)",
-      fontFamily: DATA_FONT,
+      fontFamily: FONT,
       fontWeight: 700,
       fontSize: 34,
       color: "rgba(255,255,255,0.96)",

@@ -39,7 +39,8 @@ CAPTION_FIX = {"C": "C", "Hilaree": "Hilaree"}
 
 
 def norm(w: str) -> str:
-    return re.sub(r"[^a-z0-9]", "", w.lower())
+    # \w keeps Devanagari letters too (the Hindi Short's anchors); punctuation and quotes go
+    return re.sub(r"[^\w]", "", w.lower()).replace("_", "")
 
 
 def fmt(t: float) -> str:
@@ -112,6 +113,7 @@ TAKES: dict = json.load(open(HERE / "voice" / "takes.json")) if (HERE / "voice" 
 
 
 def build_short(spec, sh, lines, words):
+    takes = json.load(open(HERE / sh["takes"])) if sh.get("takes") else TAKES  # e.g. voice_hi/takes_hi.json
     t = 0.0
     segs, audio = [], []
     for idx, sg in enumerate(sh["segments"]):
@@ -155,7 +157,7 @@ def build_short(spec, sh, lines, words):
         else:
             text = sg["new"]
             toks = text.split()
-            take = TAKES.get(sg["id_take"]) if sg.get("id_take") else None
+            take = takes.get(sg["id_take"]) if sg.get("id_take") else None
             dur = take["dur"] if take else sg.get("est", round(len(toks) / 2.7 + 0.35, 2))
             weights = [len(x) + 2 for x in toks]
             tot, acc, seg_words = sum(weights), 0.0, []

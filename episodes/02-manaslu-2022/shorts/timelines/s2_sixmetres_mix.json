@@ -1,9 +1,9 @@
 {
  "slug": "s2_sixmetres",
  "seconds": 36.833,
- "lufs_i": -14.04,
+ "lufs_i": -14.05,
  "true_peak_dbtp": -1.73,
- "bed_minus_voice_lu": -17.5,
+ "bed_minus_voice_lu": -17.1,
  "speech_over_bed_db_median": 20.9,
  "speech_over_bed_db_p5": 9.1,
  "joins": [

@@ -24,5 +24,6 @@ LINES = [
      "On the twenty-sixth of September, twenty twenty-two, he was working high on Manaslu, helping others reach the summit.", "calm"),
     ("s5a", "Two ways off the summit. One was the whole point of the trip.", None, "susp"),
 ]
+LINES.append(("s5x", "It has snowed for fifteen days.", None, "susp"))   # Short ⑤ (approved 10 Nov)
 PARAMS = {"calm": (0.66, 0.25, 0.75), "susp": (0.76, 0.22, 0.75), "slow": (0.76, 0.18, 0.75)}
 SLOW_TARGET = 165   # wpm after tempo for "slow" lines (tempo 0.80-0.92)

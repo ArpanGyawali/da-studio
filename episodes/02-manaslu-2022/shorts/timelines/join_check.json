@@ -286,5 +286,108 @@
    "diff": [],
    "first_last_ok": true
   }
+ ],
+ "s5_camp3": [
+  {
+   "seg": "x06",
+   "kind": "REUSE",
+   "line": "x06",
+   "ok": true,
+   "heard": "Put yourself at Camp Three on the 26th of September.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "x07",
+   "kind": "REUSE",
+   "line": "x07",
+   "ok": true,
+   "heard": "Four days ago, your instincts told you this slope was too dangerous.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "n5x",
+   "kind": "NEW",
+   "line": null,
+   "ok": true,
+   "heard": "It has snowed for 15 days.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "x08",
+   "kind": "REUSE",
+   "line": "x08",
+   "ok": true,
+   "heard": "Today, the forecast looks better.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "x09",
+   "kind": "REUSE",
+   "line": "x09",
+   "ok": false,
+   "heard": "Fresh ropes affixed to the top.",
+   "diff": [
+    "are fixed -> affixed"
+   ],
+   "first_last_ok": true
+  },
+  {
+   "seg": "d21",
+   "kind": "REUSE",
+   "line": "d21",
+   "ok": true,
+   "heard": "Another team has already stood on top.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "x10",
+   "kind": "REUSE",
+   "line": "x10",
+   "ok": true,
+   "heard": "Almost every other team is climbing.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "x11",
+   "kind": "REUSE",
+   "line": "x11",
+   "ok": true,
+   "heard": "Your skis are strapped to your pack.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "x12",
+   "kind": "REUSE",
+   "line": "x12",
+   "ok": true,
+   "heard": "You can walk away.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "x13",
+   "kind": "REUSE",
+   "line": "x13",
+   "ok": true,
+   "heard": "Or, you can go back up.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "d22",
+   "kind": "REUSE",
+   "line": "d22",
+   "ok": true,
+   "heard": "And she goes back up.",
+   "diff": [],
+   "first_last_ok": true
+  }
  ]
 }

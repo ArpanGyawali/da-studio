@@ -1,9 +1,9 @@
 {
  "slug": "s3_twonames",
  "seconds": 43.0,
- "lufs_i": -14.1,
+ "lufs_i": -14.09,
  "true_peak_dbtp": -1.73,
- "bed_minus_voice_lu": -13.0,
+ "bed_minus_voice_lu": -12.8,
  "speech_over_bed_db_median": 22.5,
  "speech_over_bed_db_p5": 12.1,
  "joins": [

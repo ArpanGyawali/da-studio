@@ -1,0 +1,65 @@
+{
+ "slug": "s3_twonames_hi",
+ "seconds": 46.2,
+ "lufs_i": -14.06,
+ "true_peak_dbtp": -1.73,
+ "bed_minus_voice_lu": -12.6,
+ "speech_over_bed_db_median": 21.9,
+ "speech_over_bed_db_p5": 12.7,
+ "joins": [
+  {
+   "seg": "n3a",
+   "kind": "NEW",
+   "at": 3.4,
+   "end": 7.022
+  },
+  {
+   "seg": "n3b",
+   "kind": "NEW",
+   "at": 7.372,
+   "end": 12.873
+  },
+  {
+   "seg": "h02",
+   "kind": "NEW",
+   "at": 13.223,
+   "end": 18.522
+  },
+  {
+   "seg": "n3c",
+   "kind": "NEW",
+   "at": 19.322,
+   "end": 24.865
+  },
+  {
+   "seg": "a04",
+   "kind": "NEW",
+   "at": 25.315,
+   "end": 32.737
+  },
+  {
+   "seg": "a05",
+   "kind": "NEW",
+   "at": 33.237,
+   "end": 34.64
+  },
+  {
+   "seg": "a07",
+   "kind": "NEW",
+   "at": 34.94,
+   "end": 36.735
+  },
+  {
+   "seg": "a11",
+   "kind": "NEW",
+   "at": 37.585,
+   "end": 38.682
+  },
+  {
+   "seg": "a13",
+   "kind": "NEW",
+   "at": 39.432,
+   "end": 41.995
+  }
+ ]
+}

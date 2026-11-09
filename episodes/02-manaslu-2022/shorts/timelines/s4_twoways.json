@@ -695,6 +695,16 @@
  ],
  "bed": [
   {
+   "file": "sig_cue_01.wav",
+   "gain": -4,
+   "loop": false,
+   "fade_in": 0.002,
+   "fade_out": 0.03,
+   "note": "signature cue (≤0.5 s, radio crackle + one heartbeat) under the frame-1 hook",
+   "start": 0.0,
+   "end": null
+  },
+  {
    "file": "wind_summit_01.flac",
    "gain": -24,
    "duck_db": 5,
@@ -794,7 +804,7 @@
  },
  "pinned": {
   "text": "Ropes… or skis?",
-  "endText": "Full story ↗ (link in comments)",
+  "endText": "Full story: tap the video link ↓",
   "endAt": 31.855
  },
  "cover": {

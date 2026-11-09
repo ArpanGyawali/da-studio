@@ -1,10 +1,10 @@
 import React from "react";
 import { AbsoluteFill, CalculateMetadataFunction, Freeze, interpolate, random, Sequence, useCurrentFrame, useVideoConfig } from "remotion";
 import { Vignette } from "../brand/Atmosphere";
-import { clamp, DATA_FONT, easeInOut, easeOut } from "../brand/theme";
+import { clamp, easeInOut, easeOut } from "../brand/theme";
 import { GrainV } from "../Shorts/media";
 import { ShortsUiMock } from "../Shorts/UiMock";
-import { CAPTION_HIDING, CardView, fitSize, stroke } from "./cards";
+import { CAPTION_HIDING, CardView, fitSize, FONT, stroke } from "./cards";
 import { C, CAP_W, V, Z } from "./layout";
 import { LayerView, ReconChip } from "./media";
 import type { Ep02ShortTimeline } from "./types";
@@ -107,7 +107,7 @@ const Captions: React.FC<{ tl: Ep02ShortTimeline; hide: [number, number][] }> = 
           border: g.new ? `3px dashed ${C.orangeSoft}` : "3px solid transparent",
           textAlign: "center",
           textWrap: "balance",
-          fontFamily: DATA_FONT,
+          fontFamily: FONT,
           fontWeight: 900,
           fontSize: 80,
           lineHeight: 1.08,
@@ -149,8 +149,8 @@ export const PinnedBar: React.FC<{ tl: Ep02ShortTimeline; t: number }> = ({ tl, 
           boxShadow: "0 10px 30px rgba(0,0,0,0.55)",
         }}
       />
-      <div style={{ position: "absolute", left: 28, top: 12, fontFamily: DATA_FONT, fontWeight: 800, fontSize: 26, letterSpacing: 4, color: k > 0.5 ? "rgba(8,17,28,0.75)" : C.ice }}>{tl.context ?? "MANASLU · SEPT 2022"}</div>
-      <div style={{ position: "absolute", left: 28, right: 28, top: 46, height: 64, display: "flex", alignItems: "center", fontFamily: DATA_FONT, fontWeight: 800, whiteSpace: "nowrap" }}>
+      <div style={{ position: "absolute", left: 28, top: 12, fontFamily: FONT, fontWeight: 800, fontSize: 26, letterSpacing: 4, color: k > 0.5 ? "rgba(8,17,28,0.75)" : C.ice }}>{tl.context ?? "MANASLU · SEPT 2022"}</div>
+      <div style={{ position: "absolute", left: 28, right: 28, top: 46, height: 64, display: "flex", alignItems: "center", fontFamily: FONT, fontWeight: 800, whiteSpace: "nowrap" }}>
         <span style={{ position: "absolute", fontSize: size, color: C.white, opacity: 1 - k }}>{q}</span>
         <span style={{ position: "absolute", fontSize: sizeE, color: C.ink, opacity: k }}>{e}</span>
       </div>
@@ -201,7 +201,7 @@ const FlashForward: React.FC<{ tl: Ep02ShortTimeline }> = ({ tl }) => {
         <div key={i} style={{ position: "absolute", left: 0, top: s.y, width: V.W, height: s.h, background: `rgba(220,235,250,${s.o})`, mixBlendMode: "screen" }} />
       ))}
       <AbsoluteFill style={{ backgroundColor: "#fff", opacity: flash }} />
-      <div style={{ position: "absolute", right: 64, top: Z.pinTop + Z.pinH + 20, display: "flex", alignItems: "center", gap: 12, padding: "6px 18px 8px", borderRadius: 12, background: "rgba(6,10,18,0.85)", fontFamily: DATA_FONT, fontWeight: 900, fontSize: 40, color: C.white, letterSpacing: 2 }}>
+      <div style={{ position: "absolute", right: 64, top: Z.pinTop + Z.pinH + 20, display: "flex", alignItems: "center", gap: 12, padding: "6px 18px 8px", borderRadius: 12, background: "rgba(6,10,18,0.85)", fontFamily: FONT, fontWeight: 900, fontSize: 40, color: C.white, letterSpacing: 2 }}>
         {rewinding ? "◀◀" : "▶▶"}
       </div>
     </AbsoluteFill>
@@ -267,7 +267,7 @@ export const Ep02ShortCover: React.FC<Ep02ShortProps> = ({ timeline: tl }) => {
       {v.kind === "flow" ? <ReconChip /> : null}
       <div style={{ position: "absolute", left: 40, width: 1000, top: 470, textAlign: "center" }}>
         {lines.map((l, i) => (
-          <div key={i} style={{ fontFamily: DATA_FONT, fontWeight: 900, fontSize: size, lineHeight: 0.98, letterSpacing: -4, whiteSpace: "nowrap", ...stroke(size) }}>
+          <div key={i} style={{ fontFamily: FONT, fontWeight: 900, fontSize: size, lineHeight: 0.98, letterSpacing: -4, whiteSpace: "nowrap", ...stroke(size) }}>
             {accents.length && l.includes(accents[0]) ? (
               <>
                 <span style={{ color: C.white }}>{l.slice(0, l.indexOf(accents[0]))}</span>
@@ -280,7 +280,7 @@ export const Ep02ShortCover: React.FC<Ep02ShortProps> = ({ timeline: tl }) => {
           </div>
         ))}
         {cv.pill ? (
-          <div style={{ display: "inline-block", marginTop: 34, padding: "9px 24px 11px", borderRadius: 999, background: C.orange, boxShadow: "0 4px 14px rgba(0,0,0,0.5)", fontFamily: DATA_FONT, fontWeight: 900, fontSize: 40, letterSpacing: 2, color: C.ink, whiteSpace: "nowrap" }}>
+          <div style={{ display: "inline-block", marginTop: 34, padding: "9px 24px 11px", borderRadius: 999, background: C.orange, boxShadow: "0 4px 14px rgba(0,0,0,0.5)", fontFamily: FONT, fontWeight: 900, fontSize: 40, letterSpacing: 2, color: C.ink, whiteSpace: "nowrap" }}>
             {cv.pill}
           </div>
         ) : null}

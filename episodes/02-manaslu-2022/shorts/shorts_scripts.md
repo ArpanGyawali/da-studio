@@ -8,7 +8,7 @@ is a silent placeholder of its estimated length, its caption outlined.
 
 ## ① She said no (`Ep02-Short-1-SheSaidNo`)
 
-- **Length:** 38.6 s. **Post:** day 3. **Pinned question bar:** "What changed in 4 days?" → "Full story ↗ (link in comments)"
+- **Length:** 38.6 s. **Post:** day 3. **Pinned question bar:** "What changed in 4 days?" → "Full story: tap the video link ↓"
 - **Title:** She Said "Too Dangerous." 4 Days Later She Went Back. (53 chars)
 - **Flash-forward:** 4.2–5.2 s, glimpse of 36.3 s
 - **Loop:** Ends on the split 22 SEP: NO / 26 SEP: ? ("So what changed in four days?") and dissolves into frame 1: the bright summit and "SHE SAID NO.", her voice: "Failure in my line of work…".
@@ -38,7 +38,7 @@ is a silent placeholder of its estimated length, its caption outlined.
 
 ## ② Six metres (`Ep02-Short-2-SixMetres`)
 
-- **Length:** 36.8 s. **Post:** day 4. **Pinned question bar:** "Why did 404 come for 6 metres?" → "Full story ↗ (link in comments)"
+- **Length:** 36.8 s. **Post:** day 4. **Pinned question bar:** "Why did 404 come for 6 metres?" → "Full story: tap the video link ↓"
 - **Title:** Most People Who 'Climbed' This Mountain Never Reached the Top (61 chars)
 - **Flash-forward:** 2.1–3.1 s, glimpse of 35.7 s
 - **Loop:** Ends on the ridge with the orange dot on the true summit ("Would you climb 8,000 m for 6 more?") and dissolves into frame 1: the summit crest and the opening line.
@@ -66,7 +66,7 @@ is a silent placeholder of its estimated length, its caption outlined.
 
 ## ③ One hour, two names (`Ep02-Short-3-TwoNames`)
 
-- **Length:** 43.0 s. **Post:** day 2. **Pinned question bar:** "Why did the world hear only one name?" → "Full story ↗ (link in comments)"
+- **Length:** 43.0 s. **Post:** day 2. **Pinned question bar:** "Why did the world hear only one name?" → "Full story: tap the video link ↓"
 - **Title:** Two Deaths. One Hour. The World Only Heard of One. (50 chars)
 - **Flash-forward:** 2.1–3.1 s, glimpse of 42.0 s
 - **Loop:** Ends on "Remember his name." over Anup Rai's photo, dissolving into frame 1: the real avalanche of 26 September.
@@ -102,9 +102,43 @@ is a silent placeholder of its estimated length, its caption outlined.
 - PP_ANUP (Abiral Rai's file image) is permission-PENDING: it appears inside the Short (21-30 s and the end), not on the cover. Brand logos on his suit blurred.
 - Sandip's clip: the tiny dark specks note (real_media.md PM1) still applies: creator to confirm by eye.
 
+## ③ HI एक घंटा, दो नाम (Hindi) (`Ep02-Short-3-TwoNames-HI`)
+
+- **Length:** 46.2 s. **Post:** day 3. **Pinned question bar:** "दुनिया ने सिर्फ़ एक नाम क्यों सुना?" → "पूरी कहानी: नीचे वीडियो लिंक पर टैप करें ↓"
+- **Title:** दो मौतें। एक घंटा। दुनिया ने सिर्फ़ एक नाम सुना। (48 chars)
+- **Flash-forward:** 2.1–3.1 s, glimpse of 45.2 s
+- **Loop:** As the English ③; Hindi narration (dub voice), Hindi text and captions.
+
+| Time | Picture | On screen | Narration | Sources |
+| --- | --- | --- | --- | --- |
+| 0.0–2.0 | media `SANDIP_V` | title: एक घंटा। / दो नाम।; chip: मनास्लु, 26 सितंबर 2022 | (no voice) |  |
+| 2.1–3.1 | media `SANDIP_V` | chip: मनास्लु, 26 सितंबर 2022 | (no voice) |  |
+| 3.4–7.0 | media `SANDIP_V` | chip: मनास्लु, 26 सितंबर 2022 | **NEW** (recorded): "इस पहाड़ पर, एक ही दिन, दो लोगों की जान गई।" | S1, S2, S12, S23 |
+| 7.4–12.9 | ink | xmark: क्या एक ही एवलांच ने / दोनों की जान ली? | **NEW** (recorded): "बहुत लोग सोचते हैं कि दोनों एक ही एवलांच में मारे गए। ऐसा नहीं है।" | S1, S2, S23 |
+| 13.2–18.5 | ink | splitmap | **NEW** (recorded): "लगभग उसी वक़्त, उनसे हज़ार मीटर से भी ज़्यादा नीचे, एक और ढलान टूटती है।" | S1, S2, S23 |
+| 18.5–19.0 | ink | splitmap | (no voice) |  |
+| 19.3–24.9 | ink | duo | **NEW** (recorded): "एक दुनिया भर में मशहूर थीं। दूसरे को महीने के क़रीब तीन सौ पैंतालीस डॉलर मिलते थे।" | S38 |
+| 25.3–32.7 | photo `PP_ANUP` | chip: — योस्ट कोबुश, उन्हें जानने वाले पर्वतारोही; name: अनुप राई | **NEW** (recorded): "उन्हें जानने वाले योस्ट कोबुश ने कहा: 'हम उन्हें मुस्कुराता बुद्ध कहते थे… कुछ भी उन्हें उदास नहीं कर पाता था।'" | S30 |
+| 33.2–34.6 | media `HELI_V_A` | chip: बचाव हेलिकॉप्टर, मनास्लु, सितंबर 2022 | **NEW** (recorded): "हेलिकॉप्टर पास हैं।" | S25, S61 |
+| 34.9–36.7 | media `HELI_V_B` | chip: बचाव हेलिकॉप्टर, मनास्लु, सितंबर 2022 | **NEW** (recorded): "पर मौसम नहीं खुलता।" | S25, S61 |
+| 37.0–37.6 | media `HELI_V_B` | chip: बचाव हेलिकॉप्टर, मनास्लु, सितंबर 2022; news | (no voice) |  |
+| 37.6–38.7 | media `HELI_V_B` | chip: बचाव हेलिकॉप्टर, मनास्लु, सितंबर 2022; news | **NEW** (recorded): "'अनुप बेहोश हैं।'" | S61 (Kantipur, 26 Sep 2022, 16:32) |
+| 39.4–42.0 | black |  | **NEW** (recorded): "अनुप राई, पहाड़ पर दम तोड़ देते हैं।" | S1, S23 |
+| 42.1–42.9 | black |  | (no voice) |  |
+| 42.9–46.1 | photo `PP_ANUP` | strike: प्रेस में खो गई | (no voice) |  |
+| 46.1–46.2 | photo `PP_ANUP` → dissolve into frame 1 |  | (no voice) | |
+
+**Fact flags**
+
+- Hindi version of the merged ③ (approved by the main session, 10 Nov): same visuals and timing logic; narration = the episode's Hindi dub voice (Chatterbox Multilingual hi, hm_psi reference, pilot-B settings): three NEW Hindi lines recorded (voice_hi/), six reused from the dub dialogue stem.
+- Her name in Devanagari is "हिलारी नेल्सन" everywhere (as in our Hindi captions). Anup Rai is never called a Sherpa. Kantipur's words stay in the original Nepali with a Hindi caption.
+- Native-speaker listen still advised (the dub's REVIEW.md applies).
+- PP_ANUP (Abiral Rai's file image) is permission-PENDING: it appears inside the Short (21-30 s and the end), not on the cover. Brand logos on his suit blurred.
+- Sandip's clip: the tiny dark specks note (real_media.md PM1) still applies: creator to confirm by eye.
+
 ## ④ Two ways down (`Ep02-Short-4-TwoWays`)
 
-- **Length:** 36.7 s. **Post:** day 5. **Pinned question bar:** "Ropes… or skis?" → "Full story ↗ (link in comments)"
+- **Length:** 36.7 s. **Post:** day 5. **Pinned question bar:** "Ropes… or skis?" → "Full story: tap the video link ↓"
 - **Title:** Ropes or Skis? She Had to Choose at 8,163 m (43 chars)
 - **Flash-forward:** 2.1–3.1 s, glimpse of 35.6 s
 - **Loop:** Ends on black ("What happened next is still argued about.") and dissolves into frame 1: the rope anchor at her boots and her voice, "You can do it all by yourself."
@@ -132,4 +166,36 @@ is a silent placeholder of its estimated length, its caption outlined.
 - "26 SEP · 10:42" = by Morrison's account (the operator said 11:30): the full hedge is in the long video; add "(by Morrison)" to the card if the creator wants it here too.
 - "fresh lines · Sherpa team": the fixers re-laid two-way ropes that morning (S3); her Sherpa team is in k02. The ROPES half is real fixed-rope footage from Manaslu 2016 (V01, CC BY), not that morning.
 - Each clip once (creator, 10 Nov): SKI_TIP_DROP opens (frame 1 matches the cover); ANCHOR_BOOTS only in the ROPES half; GOGGLE_RIDGE in the SKIS half; k09-k11 over real Manaslu fixed rope, climber's own view (V01 Zerain, 2016, CC BY, captioned); "two metal edges" over real 2022 summit-crest footage (PD_V37, Saila Mingma, permission requested, captioned "not them").
+
+## ⑤ You are at Camp 3 (`Ep02-Short-5-Camp3`)
+
+- **Length:** 35.6 s. **Post:** day 6. **Pinned question bar:** "Turn back or keep going?" → "Full story: tap the video link ↓"
+- **Title:** You're at Camp 3 on Manaslu. Turn Back or Keep Going? (53 chars)
+- **Flash-forward:** 3.2–4.2 s, glimpse of 29.1 s
+- **Loop:** Ends on "She went back up." / 26 SEP · 10:42 and dissolves into frame 1: Camp 3, "YOU ARE AT CAMP 3".
+
+| Time | Picture | On screen | Narration | Sources |
+| --- | --- | --- | --- | --- |
+| 0.1–3.1 | photo `camp3` | title: YOU ARE / AT CAMP 3.; chip: Manaslu, Camp 3 · about 6,800 m | REUSE x06 (15:14.0–15:17.0): "Put yourself at Camp Three on the twenty-sixth of September." | S2, S31 |
+| 3.2–4.2 | photo `camp3` |  | (no voice) |  |
+| 4.5–8.6 | AI `TURNBACK_FOG` | chip: 22 SEP · she turned back here; phone: Yesterday we ended our summit bid when we decided it was too dangerous to move from C3 to C4. | REUSE x07 (15:17.9–15:21.9): "Four days ago, your instincts told you this slope was too dangerous." | S12, S31 |
+| 9.0–11.8 | media `PRS_CAMP_SNOW` | calendar; chip: A high camp on Manaslu, Sept 2022 | **NEW** (recorded): "It has snowed for fifteen days." | S14 |
+| 12.2–14.1 | photo `summit_sunuwargr` | calendar; chip: the forecast: 21 SEP | REUSE x08 (15:22.7–15:24.6): "Today, the forecast looks better." | S9 |
+| 14.5–16.4 | AI `LINE_C3C4` | calendar; chip: 26 SEP · re-fixed that morning | REUSE x09 (15:25.3–15:27.2): "Fresh ropes are fixed to the top." | S3 |
+| 16.7–19.1 | photo `hellmuth` | calendar; chip: 22 SEP · 2:36 PM; chip: Manaslu summit ridge, 2011 | REUSE d21 (5:16.9–5:19.3): "Another team has already stood on top." | S10, S11 |
+| 19.5–21.4 | photo `PD_WSHERPAS` | calendar; chip: 26 SEP · morning; chip: Climbers on the fixed ropes, Manaslu, Sept 2022 | REUSE x10 (15:27.9–15:29.8): "Almost every other team is climbing." | S31 |
+| 21.8–24.0 | AI `ANCHOR_BOOTS` |  | REUSE x11 (15:30.6–15:32.7): "Your skis are strapped to your pack." | S2 |
+| 24.4–25.7 | AI `GOGGLE_RIDGE` |  | REUSE x12 (15:33.4–15:34.7): "You can walk away." | (decision) |
+| 26.0–27.9 | AI `GOGGLE_RIDGE` |  | REUSE x13 (15:35.3–15:37.1): "Or you can go back up." | (decision) |
+| 28.2–30.8 | AI `GOGGLE_RIDGE` | end: Turn back / or keep going? | (no voice) — Poll sticker moment (creator adds YouTube's Poll at upload) |  |
+| 31.0–32.6 | black | punch: She kept / going. | REUSE d22 (5:21.3–5:22.9): "And she goes back up." | S2, S31 |
+| 32.6–35.6 | black → dissolve into frame 1 | date: 26 SEP · 10:42 | (no voice) | |
+
+**Fact flags**
+
+- Second person, real facts only (creator, 10 Nov; docs/shorts_growth.md rec. 4): the episode's own closing lines x06-x13 + d21 + d22; one NEW line ("It has snowed for fifteen days.", S14).
+- Time stamps shown are all sourced: 22 SEP turn-back (S12/S31), 22 SEP 2:36 PM another team on top (S10/S11), 26 SEP morning re-fix (S3), forecaster 21 SEP (S9), 26 SEP 10:42 summit by Morrison (S2; operator 11:30). No invented times.
+- Camp 3 still: Commons camp3 (credit as the episode). PRS_CAMP_SNOW (Pasang Rinzee, pending) and PD_WSHERPAS (World Sherpas, permission requested) under the pending rule.
+- Ends on the Poll moment (creator adds YouTube's Poll sticker "Turn back / Keep going" at upload), then the reveal. No fall, no death shown or said.
+- Reveal text "She kept going." (creator, 10 Nov): on 26 Sep she was continuing, not returning; the spoken REUSE d22 stays "And she goes back up.".
 

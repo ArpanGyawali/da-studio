@@ -1,0 +1,12 @@
+seg,kind,line,at_s,src_in_s,src_out_s,dur_s,text
+x06,REUSE,x06,0.1,914.005,917.043,3.038,Put yourself at Camp Three on the twenty-sixth of September.
+x07,REUSE,x07,4.538,917.879,921.903,4.024,"Four days ago, your instincts told you this slope was too dangerous."
+n5x,NEW,,8.962,,,2.885,It has snowed for fifteen days.
+x08,REUSE,x08,12.247,922.705,924.598,1.893,"Today, the forecast looks better."
+x09,REUSE,x09,14.49,925.302,927.176,1.874,Fresh ropes are fixed to the top.
+d21,REUSE,d21,16.714,316.885,319.293,2.408,Another team has already stood on top.
+x10,REUSE,x10,19.472,927.85,929.756,1.906,Almost every other team is climbing.
+x11,REUSE,x11,21.828,930.565,932.713,2.148,Your skis are strapped to your pack.
+x12,REUSE,x12,24.426,933.386,934.656,1.27,You can walk away.
+x13,REUSE,x13,26.046,935.257,937.12,1.863,Or you can go back up.
+d22,REUSE,d22,31.009,321.293,322.921,1.628,And she goes back up.

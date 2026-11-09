@@ -19,7 +19,7 @@
    "loop_note": "Ends on the split 22 SEP: NO / 26 SEP: ? (\"So what changed in four days?\") and dissolves into frame 1: the bright summit and \"SHE SAID NO.\", her voice: \"Failure in my line of work…\".",
    "pinned_bar": {
     "text": "What changed in 4 days?",
-    "endText": "Full story ↗ (link in comments)",
+    "endText": "Full story: tap the video link ↓",
     "endAt": "c08.e+0.2"
    },
    "cover": {
@@ -370,6 +370,15 @@
    ],
    "bed": [
     {
+     "file": "sig_cue_01.wav",
+     "from": 0.0,
+     "gain": -4,
+     "loop": false,
+     "fade_in": 0.002,
+     "fade_out": 0.03,
+     "note": "signature cue (≤0.5 s, radio crackle + one heartbeat) under the frame-1 hook"
+    },
+    {
      "file": "sting_title_01.flac",
      "from": 0,
      "gain": -20,
@@ -517,7 +526,7 @@
    "loop_note": "Ends on the ridge with the orange dot on the true summit (\"Would you climb 8,000 m for 6 more?\") and dissolves into frame 1: the summit crest and the opening line.",
    "pinned_bar": {
     "text": "Why did 404 come for 6 metres?",
-    "endText": "Full story ↗ (link in comments)",
+    "endText": "Full story: tap the video link ↓",
     "endAt": "beat.e"
    },
    "cover": {
@@ -830,6 +839,15 @@
    ],
    "bed": [
     {
+     "file": "sig_cue_01.wav",
+     "from": 0.0,
+     "gain": -4,
+     "loop": false,
+     "fade_in": 0.002,
+     "fade_out": 0.03,
+     "note": "signature cue (≤0.5 s, radio crackle + one heartbeat) under the frame-1 hook"
+    },
+    {
      "file": "sting_title_01.flac",
      "from": 0,
      "gain": -9,
@@ -932,7 +950,7 @@
    "loop_note": "Ends on \"Remember his name.\" over Anup Rai's photo, dissolving into frame 1: the real avalanche of 26 September.",
    "pinned_bar": {
     "text": "Why did the world hear only one name?",
-    "endText": "Full story ↗ (link in comments)",
+    "endText": "Full story: tap the video link ↓",
     "endAt": "strike+0.2"
    },
    "cover": {
@@ -1315,6 +1333,15 @@
    ],
    "bed": [
     {
+     "file": "sig_cue_01.wav",
+     "from": 0.0,
+     "gain": -4,
+     "loop": false,
+     "fade_in": 0.002,
+     "fade_out": 0.03,
+     "note": "signature cue (≤0.5 s, radio crackle + one heartbeat) under the frame-1 hook"
+    },
+    {
      "file": "avalanche_rumble_distant_01.flac",
      "from": 0,
      "to": "n3b",
@@ -1427,6 +1454,522 @@
    ]
   },
   {
+   "id": "Ep02-Short-3-TwoNames-HI",
+   "slug": "s3_twonames_hi",
+   "num": "③ HI",
+   "name": "एक घंटा, दो नाम (Hindi)",
+   "post_day": 3,
+   "title": "दो मौतें। एक घंटा। दुनिया ने सिर्फ़ एक नाम सुना।",
+   "loop_note": "As the English ③; Hindi narration (dub voice), Hindi text and captions.",
+   "pinned_bar": {
+    "text": "दुनिया ने सिर्फ़ एक नाम क्यों सुना?",
+    "endText": "पूरी कहानी: नीचे वीडियो लिंक पर टैप करें ↓",
+    "endAt": "strike+0.2"
+   },
+   "cover": {
+    "visual": 0,
+    "title": "एक घंटा।\nदो नाम।",
+    "accent": "दो नाम।",
+    "pill": "दूसरा कौन था?"
+   },
+   "ff": {
+    "at": "ff",
+    "glimpse": "end-1.0"
+   },
+   "tail": 0.1,
+   "segments": [
+    {
+     "id": "hook",
+     "pause": 2.0,
+     "gap": 0.0
+    },
+    {
+     "id": "ff",
+     "pause": 1.0,
+     "gap": 0.1
+    },
+    {
+     "id": "n3a",
+     "new": "इस पहाड़ पर, एक ही दिन, दो लोगों की जान गई।",
+     "id_take": "n3a",
+     "gap": 0.3,
+     "src": [
+      "S1",
+      "S2",
+      "S12",
+      "S23"
+     ]
+    },
+    {
+     "id": "n3b",
+     "new": "बहुत लोग सोचते हैं कि दोनों एक ही एवलांच में मारे गए। ऐसा नहीं है।",
+     "id_take": "n3b",
+     "gap": 0.35,
+     "src": [
+      "S1",
+      "S2",
+      "S23"
+     ]
+    },
+    {
+     "id": "h02",
+     "new": "लगभग उसी वक़्त, उनसे हज़ार मीटर से भी ज़्यादा नीचे, एक और ढलान टूटती है।",
+     "id_take": "h02",
+     "gap": 0.35,
+     "src": [
+      "S1",
+      "S2",
+      "S23"
+     ]
+    },
+    {
+     "id": "hold",
+     "pause": 0.5,
+     "gap": 0.0
+    },
+    {
+     "id": "n3c",
+     "new": "एक दुनिया भर में मशहूर थीं। दूसरे को महीने के क़रीब तीन सौ पैंतालीस डॉलर मिलते थे।",
+     "id_take": "n3c",
+     "gap": 0.3,
+     "src": [
+      "S38"
+     ]
+    },
+    {
+     "id": "a04",
+     "new": "उन्हें जानने वाले योस्ट कोबुश ने कहा: 'हम उन्हें मुस्कुराता बुद्ध कहते थे… कुछ भी उन्हें उदास नहीं कर पाता था।'",
+     "id_take": "a04",
+     "gap": 0.45,
+     "src": [
+      "S30"
+     ]
+    },
+    {
+     "id": "a05",
+     "new": "हेलिकॉप्टर पास हैं।",
+     "id_take": "a05",
+     "gap": 0.5,
+     "src": [
+      "S25",
+      "S61"
+     ]
+    },
+    {
+     "id": "a07",
+     "new": "पर मौसम नहीं खुलता।",
+     "id_take": "a07",
+     "gap": 0.3,
+     "src": [
+      "S25",
+      "S61"
+     ]
+    },
+    {
+     "id": "radio",
+     "pause": 0.6,
+     "gap": 0.25
+    },
+    {
+     "id": "a11",
+     "new": "'अनुप बेहोश हैं।'",
+     "id_take": "a11",
+     "gap": 0.0,
+     "src": [
+      "S61 (Kantipur, 26 Sep 2022, 16:32)"
+     ],
+     "caption": "'अनुप बेहोश हैं।'"
+    },
+    {
+     "id": "a13",
+     "new": "अनुप राई, पहाड़ पर दम तोड़ देते हैं।",
+     "id_take": "a13",
+     "gap": 0.75,
+     "src": [
+      "S1",
+      "S23"
+     ]
+    },
+    {
+     "id": "after",
+     "pause": 0.8,
+     "gap": 0.1
+    },
+    {
+     "id": "strike",
+     "pause": 3.2,
+     "gap": 0.0
+    }
+   ],
+   "visuals": [
+    {
+     "from": 0,
+     "kind": "media",
+     "src": "episodes/02/shorts_media/SANDIP_V.mp4",
+     "native": [
+      1080,
+      1226
+     ],
+     "fit": "contain",
+     "y": 330,
+     "zoom": [
+      1.0,
+      1.05
+     ]
+    },
+    {
+     "from": "n3b",
+     "kind": "ink"
+    },
+    {
+     "from": "a04",
+     "focus": [
+      0.58,
+      0.32
+     ],
+     "zoom": [
+      1.04,
+      1.12
+     ],
+     "grade": "bw2color",
+     "kind": "photo",
+     "src": "episodes/02/media/PP_ANUP.jpg",
+     "size": [
+      835,
+      900
+     ],
+     "blur": [
+      [
+       0.29,
+       0.44,
+       0.13,
+       0.12
+      ],
+      [
+       0.64,
+       0.32,
+       0.1,
+       0.09
+      ]
+     ]
+    },
+    {
+     "from": "a05",
+     "kind": "media",
+     "src": "episodes/02/shorts_media/HELI_V_A.mp4",
+     "native": [
+      1080,
+      1920
+     ],
+     "fit": "cover",
+     "focus": [
+      540,
+      960
+     ],
+     "zoom": [
+      1.0,
+      1.04
+     ],
+     "grade": "lift"
+    },
+    {
+     "from": "a07",
+     "kind": "media",
+     "src": "episodes/02/shorts_media/HELI_V_B.mp4",
+     "native": [
+      1080,
+      1920
+     ],
+     "fit": "cover",
+     "focus": [
+      540,
+      960
+     ],
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "grade": "lift"
+    },
+    {
+     "from": "a13-0.15",
+     "kind": "black"
+    },
+    {
+     "from": "strike",
+     "focus": [
+      0.58,
+      0.32
+     ],
+     "zoom": [
+      1.0,
+      1.04
+     ],
+     "grade": "bw",
+     "kind": "photo",
+     "src": "episodes/02/media/PP_ANUP.jpg",
+     "size": [
+      835,
+      900
+     ],
+     "blur": [
+      [
+       0.29,
+       0.44,
+       0.13,
+       0.12
+      ],
+      [
+       0.64,
+       0.32,
+       0.1,
+       0.09
+      ]
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "kind": "title",
+     "from": 0,
+     "to": "ff",
+     "text": "एक घंटा।\nदो नाम।",
+     "accent": "दो नाम।",
+     "y": 400,
+     "size": 150
+    },
+    {
+     "kind": "chip",
+     "from": 0.2,
+     "to": "n3b",
+     "text": "मनास्लु, 26 सितंबर 2022"
+    },
+    {
+     "kind": "xmark",
+     "from": "n3b",
+     "to": "h02",
+     "text": "क्या एक ही एवलांच ने\nदोनों की जान ली?",
+     "markAt": "n3b.w:ऐसा"
+    },
+    {
+     "kind": "splitmap",
+     "from": "h02",
+     "to": "hold.e",
+     "plate": "episodes/02/terrain/persp_preview.jpg",
+     "size": [
+      2304,
+      1296
+     ],
+     "summit": [
+      1152,
+      388.8
+     ],
+     "avalanche": [
+      1256.4,
+      538.1
+     ],
+     "upper": {
+      "label": "हिलारी नेल्सन",
+      "alt": "8,163 मी",
+      "time": "10:42",
+      "timeNote": "समिट, मॉरिसन के अनुसार"
+     },
+     "lower": {
+      "label": "एवलांच",
+      "alt": "~7,000 मी",
+      "time": "~11:30",
+      "timeNote": "कैंप 3–4"
+     },
+     "stickAt": "h02.w:उसी",
+     "secondAt": "h02.w:और",
+     "gapAt": "h02.w:नीचे",
+     "gapText": "1,100+ मी"
+    },
+    {
+     "kind": "duo",
+     "from": "n3c",
+     "to": "a04",
+     "bAt": "n3c.w:दूसरे",
+     "a": {
+      "name": "हिलारी नेल्सन",
+      "role": "दुनिया भर में मशहूर स्की पर्वतारोही",
+      "line": "हर जगह सुर्ख़ियाँ"
+     },
+     "b": {
+      "name": "अनुप राई",
+      "role": "हाई-ऑल्टिट्यूड वर्कर",
+      "line": "~$345 महीना"
+     }
+    },
+    {
+     "kind": "chip",
+     "from": "a04+0.2",
+     "to": "a04.e+0.2",
+     "text": "— योस्ट कोबुश, उन्हें जानने वाले पर्वतारोही",
+     "pos": "lower"
+    },
+    {
+     "kind": "name",
+     "from": "a04+0.2",
+     "to": "a04.e+0.3",
+     "name": "अनुप राई",
+     "role": "4× एवरेस्ट · 34 · संखुवासभा, नेपाल",
+     "pos": "upper"
+    },
+    {
+     "kind": "chip",
+     "from": "a05+0.1",
+     "to": "a11.e+0.3",
+     "text": "बचाव हेलिकॉप्टर, मनास्लु, सितंबर 2022",
+     "pos": "upper"
+    },
+    {
+     "kind": "news",
+     "from": "radio",
+     "to": "a11.e+0.4",
+     "ne": "अनुप बेहोस छन्",
+     "en": "“अनुप बेहोश हैं।”",
+     "src": "कांतिपुर · 26 सितंबर 2022 · शाम 4:32"
+    },
+    {
+     "kind": "strike",
+     "from": "strike",
+     "to": "end",
+     "a": "प्रेस में खो गई",
+     "attr": "ऐलन आर्नेट, 2022: “प्रेस में खो गई है, 34 साल के अनुप राई की मौत।”",
+     "b": "उनका नाम याद रखिए।",
+     "typeTo": "strike+0.8",
+     "strikeAt": "strike+1.2",
+     "swapAt": "strike+1.7"
+    }
+   ],
+   "silence": [
+    [
+     "a13.e+0.1",
+     "after.e"
+    ]
+   ],
+   "bed": [
+    {
+     "file": "sig_cue_01.wav",
+     "from": 0.0,
+     "gain": -4,
+     "loop": false,
+     "fade_in": 0.002,
+     "fade_out": 0.03,
+     "note": "signature cue (≤0.5 s, radio crackle + one heartbeat) under the frame-1 hook"
+    },
+    {
+     "file": "avalanche_rumble_distant_01.flac",
+     "from": 0,
+     "to": "n3b",
+     "offset": 1.6,
+     "gain": -4,
+     "duck_db": 6,
+     "fade_in": 0.005,
+     "fade_out": 0.3,
+     "ramp": [
+      [
+       "n3a-0.2",
+       0
+      ],
+      [
+       "n3a+0.2",
+       -8
+      ]
+     ]
+    },
+    {
+     "file": "tape_rewind_01.flac",
+     "from": "ff",
+     "to": "ff.e",
+     "gain": -6,
+     "rate": 3.5,
+     "fade_in": 0.005,
+     "fade_out": 0.05
+    },
+    {
+     "file": "MUS7_tension.wav",
+     "from": "n3a",
+     "to": "a04",
+     "offset": 4,
+     "gain": -8,
+     "duck_db": 7,
+     "fade_in": 0.4,
+     "fade_out": 0.6
+    },
+    {
+     "file": "sting_split_01.flac",
+     "from": "n3b.w:ऐसा",
+     "gain": -9,
+     "fade_in": 0.003,
+     "fade_out": 1.2,
+     "to": "h02"
+    },
+    {
+     "file": "avalanche_rumble_distant_01.flac",
+     "from": "h02.w:और",
+     "to": "hold.e",
+     "offset": 0.8,
+     "gain": -14,
+     "duck_db": 6,
+     "fade_out": 0.4
+    },
+    {
+     "file": "MUS8_anup.wav",
+     "from": "a04-0.3",
+     "to": "a05",
+     "offset": 2.0,
+     "gain": -6,
+     "duck_db": 7,
+     "fade_in": 0.6,
+     "fade_out": 0.6
+    },
+    {
+     "file": "wind_high_01.flac",
+     "from": "a05",
+     "to": "a13-0.15",
+     "gain": -11,
+     "duck_db": 4,
+     "fade_in": 0.2,
+     "fade_out": 0.02
+    },
+    {
+     "file": "radio_transmission_distant_01.flac",
+     "from": "radio",
+     "to": "a11",
+     "offset": 10.5,
+     "gain": -12,
+     "fade_in": 0.05,
+     "fade_out": 0.2
+    },
+    {
+     "file": "radio_crackle_hard_01.flac",
+     "from": "a11-0.25",
+     "gain": -10,
+     "loop": false
+    },
+    {
+     "file": "MUS9_anup2.wav",
+     "from": "strike",
+     "to": "end",
+     "offset": 2.0,
+     "gain": -7,
+     "fade_in": 0.6,
+     "fade_out": 0.2
+    }
+   ],
+   "flags": [
+    "Hindi version of the merged ③ (approved by the main session, 10 Nov): same visuals and timing logic; narration = the episode's Hindi dub voice (Chatterbox Multilingual hi, hm_psi reference, pilot-B settings): three NEW Hindi lines recorded (voice_hi/), six reused from the dub dialogue stem.",
+    "Her name in Devanagari is \"हिलारी नेल्सन\" everywhere (as in our Hindi captions). Anup Rai is never called a Sherpa. Kantipur's words stay in the original Nepali with a Hindi caption.",
+    "Native-speaker listen still advised (the dub's REVIEW.md applies).",
+    "PP_ANUP (Abiral Rai's file image) is permission-PENDING: it appears inside the Short (21-30 s and the end), not on the cover. Brand logos on his suit blurred.",
+    "Sandip's clip: the tiny dark specks note (real_media.md PM1) still applies: creator to confirm by eye."
+   ],
+   "context": "मनास्लु · सितंबर 2022",
+   "takes": "voice_hi/takes_hi.json"
+  },
+  {
    "id": "Ep02-Short-4-TwoWays",
    "slug": "s4_twoways",
    "num": "④",
@@ -1436,7 +1979,7 @@
    "loop_note": "Ends on black (\"What happened next is still argued about.\") and dissolves into frame 1: the rope anchor at her boots and her voice, \"You can do it all by yourself.\"",
    "pinned_bar": {
     "text": "Ropes… or skis?",
-    "endText": "Full story ↗ (link in comments)",
+    "endText": "Full story: tap the video link ↓",
     "endAt": "dark+2.2"
    },
    "cover": {
@@ -1715,6 +2258,15 @@
    ],
    "bed": [
     {
+     "file": "sig_cue_01.wav",
+     "from": 0.0,
+     "gain": -4,
+     "loop": false,
+     "fade_in": 0.002,
+     "fade_out": 0.03,
+     "note": "signature cue (≤0.5 s, radio crackle + one heartbeat) under the frame-1 hook"
+    },
+    {
      "file": "wind_summit_01.flac",
      "from": 0,
      "to": "ff",
@@ -1802,6 +2354,535 @@
     "\"26 SEP · 10:42\" = by Morrison's account (the operator said 11:30): the full hedge is in the long video; add \"(by Morrison)\" to the card if the creator wants it here too.",
     "\"fresh lines · Sherpa team\": the fixers re-laid two-way ropes that morning (S3); her Sherpa team is in k02. The ROPES half is real fixed-rope footage from Manaslu 2016 (V01, CC BY), not that morning.",
     "Each clip once (creator, 10 Nov): SKI_TIP_DROP opens (frame 1 matches the cover); ANCHOR_BOOTS only in the ROPES half; GOGGLE_RIDGE in the SKIS half; k09-k11 over real Manaslu fixed rope, climber's own view (V01 Zerain, 2016, CC BY, captioned); \"two metal edges\" over real 2022 summit-crest footage (PD_V37, Saila Mingma, permission requested, captioned \"not them\")."
+   ]
+  },
+  {
+   "id": "Ep02-Short-5-Camp3",
+   "slug": "s5_camp3",
+   "num": "⑤",
+   "name": "You are at Camp 3",
+   "post_day": 6,
+   "title": "You're at Camp 3 on Manaslu. Turn Back or Keep Going?",
+   "loop_note": "Ends on \"She went back up.\" / 26 SEP · 10:42 and dissolves into frame 1: Camp 3, \"YOU ARE AT CAMP 3\".",
+   "pinned_bar": {
+    "text": "Turn back or keep going?",
+    "endText": "Full story: tap the video link ↓",
+    "endAt": "d22.e+0.6"
+   },
+   "cover": {
+    "visual": 0,
+    "title": "YOU ARE\nAT CAMP 3.",
+    "accent": "CAMP 3.",
+    "pill": "TURN BACK OR KEEP GOING?"
+   },
+   "ff": {
+    "at": "ff",
+    "glimpse": "vote+0.9"
+   },
+   "tail": 3.0,
+   "segments": [
+    {
+     "id": "x06",
+     "line": "x06",
+     "gap": 0.1,
+     "caption": "Put yourself at Camp 3 on the 26th of September.",
+     "src": [
+      "S2",
+      "S31"
+     ]
+    },
+    {
+     "id": "ff",
+     "pause": 1.0,
+     "gap": 0.1
+    },
+    {
+     "id": "x07",
+     "line": "x07",
+     "gap": 0.3,
+     "src": [
+      "S12",
+      "S31"
+     ]
+    },
+    {
+     "id": "n5x",
+     "new": "It has snowed for fifteen days.",
+     "est": 2.0,
+     "gap": 0.4,
+     "caption": "It has snowed for 15 days.",
+     "src": [
+      "S14"
+     ],
+     "id_take": "s5x"
+    },
+    {
+     "id": "x08",
+     "line": "x08",
+     "gap": 0.4,
+     "src": [
+      "S9"
+     ]
+    },
+    {
+     "id": "x09",
+     "line": "x09",
+     "gap": 0.35,
+     "src": [
+      "S3"
+     ]
+    },
+    {
+     "id": "d21",
+     "line": "d21",
+     "gap": 0.35,
+     "src": [
+      "S10",
+      "S11"
+     ]
+    },
+    {
+     "id": "x10",
+     "line": "x10",
+     "gap": 0.35,
+     "src": [
+      "S31"
+     ]
+    },
+    {
+     "id": "x11",
+     "line": "x11",
+     "gap": 0.45,
+     "src": [
+      "S2"
+     ]
+    },
+    {
+     "id": "x12",
+     "line": "x12",
+     "gap": 0.45,
+     "src": [
+      "(decision)"
+     ]
+    },
+    {
+     "id": "x13",
+     "line": "x13",
+     "gap": 0.35,
+     "src": [
+      "(decision)"
+     ]
+    },
+    {
+     "id": "vote",
+     "pause": 2.6,
+     "gap": 0.3,
+     "note": "Poll sticker moment (creator adds YouTube's Poll at upload)"
+    },
+    {
+     "id": "d22",
+     "line": "d22",
+     "gap": 0.2,
+     "nocap": true,
+     "src": [
+      "S2",
+      "S31"
+     ]
+    }
+   ],
+   "visuals": [
+    {
+     "from": 0,
+     "kind": "photo",
+     "src": "episodes/02/stills/camp3.jpg",
+     "focus": [
+      0.42,
+      0.55
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "grade": "cold"
+    },
+    {
+     "from": "x07",
+     "kind": "flow",
+     "clip": "TURNBACK_FOG",
+     "focus": [
+      1100,
+      560
+     ],
+     "zoom": [
+      1.0,
+      1.06
+     ],
+     "lift": 1.1
+    },
+    {
+     "from": "n5x",
+     "kind": "media",
+     "src": "episodes/02/media/PRS_CAMP_SNOW.mp4",
+     "focus": [
+      960,
+      540
+     ],
+     "zoom": [
+      1.02,
+      1.08
+     ],
+     "grade": "none"
+    },
+    {
+     "from": "x08",
+     "kind": "photo",
+     "src": "episodes/02/thumbs/summit_sunuwargr.jpg",
+     "focus": [
+      0.54,
+      0.3
+     ],
+     "zoom": [
+      1.05,
+      1.12
+     ],
+     "grade": "bright"
+    },
+    {
+     "from": "x09",
+     "kind": "flow",
+     "clip": "LINE_C3C4",
+     "focus": [
+      1000,
+      560
+     ],
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    },
+    {
+     "from": "d21",
+     "kind": "photo",
+     "src": "episodes/02/stills/hellmuth.jpg",
+     "focus": [
+      0.45,
+      0.42
+     ],
+     "zoom": [
+      1.0,
+      1.06
+     ],
+     "grade": "cold"
+    },
+    {
+     "from": "x10",
+     "kind": "photo",
+     "src": "episodes/02/media/PD_WSHERPAS.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": [
+      1.0,
+      1.06
+     ],
+     "grade": "cold"
+    },
+    {
+     "from": "x11",
+     "kind": "flow",
+     "clip": "ANCHOR_BOOTS",
+     "focus": [
+      700,
+      600
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    },
+    {
+     "from": "x12",
+     "kind": "flow",
+     "clip": "GOGGLE_RIDGE",
+     "focus": [
+      930,
+      520
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ]
+    },
+    {
+     "from": "d22-0.1",
+     "kind": "black"
+    }
+   ],
+   "cards": [
+    {
+     "kind": "title",
+     "from": 0,
+     "to": "ff",
+     "text": "YOU ARE\nAT CAMP 3.",
+     "accent": "CAMP 3.",
+     "y": 420,
+     "size": 170
+    },
+    {
+     "kind": "chip",
+     "from": 0.3,
+     "to": "ff",
+     "text": "Manaslu, Camp 3 · about 6,800 m"
+    },
+    {
+     "kind": "chip",
+     "from": "x07",
+     "to": "x07.e+0.2",
+     "text": "22 SEP · she turned back here",
+     "pos": "upperRight"
+    },
+    {
+     "kind": "phone",
+     "from": "x07",
+     "to": "x07.e+0.25",
+     "who": "Hilaree Nelson",
+     "date": "23 SEP 2022",
+     "text": "Yesterday we ended our summit bid when we decided it was too dangerous to move from C3 to C4.",
+     "mode": "return",
+     "hi": "too dangerous",
+     "hiAt": "x07.w:too"
+    },
+    {
+     "kind": "calendar",
+     "from": "n5x",
+     "to": "x11",
+     "noDate": true,
+     "itemsTop": 420,
+     "dates": [
+      {
+       "at": "n5x",
+       "text": "26 SEP"
+      }
+     ],
+     "items": [
+      {
+       "at": "n5x+0.1",
+       "text": "15 days of snow"
+      },
+      {
+       "at": "x08+0.1",
+       "text": "Forecast, 21 SEP: \"finally drying out\""
+      },
+      {
+       "at": "x09+0.1",
+       "text": "A rope to the top"
+      },
+      {
+       "at": "d21+0.1",
+       "text": "Another team on top"
+      },
+      {
+       "at": "x10+0.1",
+       "text": "Almost everyone climbing"
+      }
+     ]
+    },
+    {
+     "kind": "chip",
+     "from": "n5x+0.2",
+     "to": "x08",
+     "text": "A high camp on Manaslu, Sept 2022"
+    },
+    {
+     "kind": "chip",
+     "from": "x08+0.2",
+     "to": "x08.e+0.2",
+     "text": "the forecast: 21 SEP",
+     "pos": "upperRight"
+    },
+    {
+     "kind": "chip",
+     "from": "x09+0.2",
+     "to": "x09.e+0.2",
+     "text": "26 SEP · re-fixed that morning",
+     "pos": "upperRight"
+    },
+    {
+     "kind": "chip",
+     "from": "d21+0.2",
+     "to": "d21.e+0.2",
+     "text": "22 SEP · 2:36 PM",
+     "pos": "upperRight"
+    },
+    {
+     "kind": "chip",
+     "from": "d21+0.3",
+     "to": "d21.e+0.2",
+     "text": "Manaslu summit ridge, 2011"
+    },
+    {
+     "kind": "chip",
+     "from": "x10+0.2",
+     "to": "x10.e+0.2",
+     "text": "26 SEP · morning",
+     "pos": "upperRight"
+    },
+    {
+     "kind": "chip",
+     "from": "x10+0.3",
+     "to": "x10.e+0.2",
+     "text": "Climbers on the fixed ropes, Manaslu, Sept 2022"
+    },
+    {
+     "kind": "end",
+     "from": "vote",
+     "to": "d22",
+     "text": "Turn back\nor keep going?",
+     "sub": "Vote ↓",
+     "y": 980,
+     "size": 110
+    },
+    {
+     "kind": "punch",
+     "from": "d22",
+     "to": "end",
+     "text": "She kept\ngoing.",
+     "y": 820,
+     "size": 120,
+     "plain": true
+    },
+    {
+     "kind": "date",
+     "from": "d22.e+0.3",
+     "to": "end",
+     "text": "26 SEP · 10:42",
+     "sub": "the true summit · by Morrison",
+     "y": 1090,
+     "size": 78
+    }
+   ],
+   "silence": [
+    [
+     "x13.e+0.05",
+     "vote+0.35"
+    ]
+   ],
+   "bed": [
+    {
+     "file": "sig_cue_01.wav",
+     "from": 0.0,
+     "gain": -4,
+     "loop": false,
+     "fade_in": 0.002,
+     "fade_out": 0.03
+    },
+    {
+     "file": "wind_high_01.flac",
+     "from": 0,
+     "to": "x13.e",
+     "gain": -15,
+     "duck_db": 4,
+     "fade_in": 0.05,
+     "fade_out": 0.01
+    },
+    {
+     "file": "tape_rewind_01.flac",
+     "from": "ff",
+     "to": "ff.e",
+     "gain": -6,
+     "rate": 3.5,
+     "fade_in": 0.005,
+     "fade_out": 0.05
+    },
+    {
+     "file": "pulse_build_01.flac",
+     "from": "x07",
+     "to": "x13.e",
+     "offset": 40,
+     "gain": -15,
+     "duck_db": 6,
+     "fade_in": 0.4,
+     "fade_out": 0.01,
+     "ramp": [
+      [
+       "x07",
+       -4
+      ],
+      [
+       "x11",
+       0
+      ],
+      [
+       "x13.e",
+       3
+      ]
+     ]
+    },
+    {
+     "file": "MUS7_tension.wav",
+     "from": "n5x",
+     "to": "x13.e",
+     "offset": 2,
+     "gain": -9,
+     "duck_db": 7,
+     "fade_in": 0.5,
+     "fade_out": 0.01,
+     "ramp": [
+      [
+       "n5x",
+       -3
+      ],
+      [
+       "x13",
+       2
+      ]
+     ]
+    },
+    {
+     "file": "carabiner_click_02.flac",
+     "from": "x09+0.05",
+     "gain": -8,
+     "loop": false
+    },
+    {
+     "file": "ski_binding_02.flac",
+     "from": "x11.e+0.05",
+     "gain": -8,
+     "loop": false
+    },
+    {
+     "file": "MUS6_summit.wav",
+     "from": "vote+0.35",
+     "to": "d22",
+     "offset": 5,
+     "gain": -14,
+     "fade_in": 0.5,
+     "fade_out": 0.1
+    },
+    {
+     "file": "sting_split_01.flac",
+     "from": "d22-0.05",
+     "gain": -10,
+     "fade_in": 0.003,
+     "fade_out": 1.5
+    },
+    {
+     "file": "MUS12_memorial.wav",
+     "from": "d22.e+0.2",
+     "to": "end",
+     "offset": 3,
+     "gain": -10,
+     "fade_in": 0.6,
+     "fade_out": 0.2
+    }
+   ],
+   "flags": [
+    "Second person, real facts only (creator, 10 Nov; docs/shorts_growth.md rec. 4): the episode's own closing lines x06-x13 + d21 + d22; one NEW line (\"It has snowed for fifteen days.\", S14).",
+    "Time stamps shown are all sourced: 22 SEP turn-back (S12/S31), 22 SEP 2:36 PM another team on top (S10/S11), 26 SEP morning re-fix (S3), forecaster 21 SEP (S9), 26 SEP 10:42 summit by Morrison (S2; operator 11:30). No invented times.",
+    "Camp 3 still: Commons camp3 (credit as the episode). PRS_CAMP_SNOW (Pasang Rinzee, pending) and PD_WSHERPAS (World Sherpas, permission requested) under the pending rule.",
+    "Ends on the Poll moment (creator adds YouTube's Poll sticker \"Turn back / Keep going\" at upload), then the reveal. No fall, no death shown or said.",
+    "Reveal text \"She kept going.\" (creator, 10 Nov): on 26 Sep she was continuing, not returning; the spoken REUSE d22 stays \"And she goes back up.\"."
    ]
   }
  ]

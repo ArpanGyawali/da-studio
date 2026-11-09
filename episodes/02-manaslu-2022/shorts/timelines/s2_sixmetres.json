@@ -715,6 +715,16 @@
  ],
  "bed": [
   {
+   "file": "sig_cue_01.wav",
+   "gain": -4,
+   "loop": false,
+   "fade_in": 0.002,
+   "fade_out": 0.03,
+   "note": "signature cue (≤0.5 s, radio crackle + one heartbeat) under the frame-1 hook",
+   "start": 0.0,
+   "end": null
+  },
+  {
    "file": "sting_title_01.flac",
    "gain": -9,
    "fade_in": 0.005,
@@ -815,7 +825,7 @@
  },
  "pinned": {
   "text": "Why did 404 come for 6 metres?",
-  "endText": "Full story ↗ (link in comments)",
+  "endText": "Full story: tap the video link ↓",
   "endAt": 33.633
  },
  "cover": {

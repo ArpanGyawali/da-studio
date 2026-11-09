@@ -5,7 +5,9 @@ import { clamp, DATA_FONT, easeInOut, easeOut } from "../brand/theme";
 import { C, CAP_W, TOP_W, V, Z } from "./layout";
 import type { Card } from "./types";
 
-const { fontFamily: DEVANAGARI } = loadDevanagari("normal", { weights: ["700"], subsets: ["devanagari", "latin"] });
+const { fontFamily: DEVANAGARI } = loadDevanagari("normal", { weights: ["600", "700", "800", "900"], subsets: ["devanagari", "latin"] });
+// Inter first (Latin), Noto Sans Devanagari for Hindi/Nepali text (the Hindi Short and the Kantipur card).
+export const FONT = `${DATA_FONT}, ${DEVANAGARI}`;
 
 // Cards for the episode 02 Shorts. Each card runs in its own <Sequence> (frame 0 = card start;
 // internal times such as hiAt / markAt arrive in seconds from the card's start).
@@ -44,7 +46,7 @@ export const fitSize = (lines: string[], weight: number, width: number, max: num
   if (!ctx) return max;
   let best = max;
   for (const l of lines) {
-    ctx.font = `${weight} 100px ${DATA_FONT}`;
+    ctx.font = `${weight} 100px ${FONT}`;
     const w100 = ctx.measureText(l).width + spacing * l.length;
     best = Math.min(best, Math.floor((width / w100) * 100));
   }
@@ -60,7 +62,7 @@ export const Chip: React.FC<{ children: React.ReactNode; accent?: string; style?
       padding: "8px 20px 10px 16px",
       borderRadius: 12,
       background: "rgba(6,10,18,0.92)",
-      fontFamily: DATA_FONT,
+      fontFamily: FONT,
       fontWeight: 700,
       fontSize: 36,
       lineHeight: 1.2,
@@ -113,7 +115,7 @@ export const Title: React.FC<{ c: Card }> = ({ c }) => {
     <AbsoluteFill style={{ pointerEvents: "none" }}>
       <div style={{ position: "absolute", left: 40, width: 1000, top: c.y ?? Z.top, textAlign: "center", opacity: o, scale: String(settle), transformOrigin: "50% 0%" }}>
         {lines.map((l, i) => (
-          <div key={i} style={{ fontFamily: DATA_FONT, fontWeight: 900, fontSize: size, lineHeight: 1.0, letterSpacing: -3, whiteSpace: "nowrap", ...stroke(size) }}>
+          <div key={i} style={{ fontFamily: FONT, fontWeight: 900, fontSize: size, lineHeight: 1.0, letterSpacing: -3, whiteSpace: "nowrap", ...stroke(size) }}>
             <Accented line={l} accents={accents} />
           </div>
         ))}
@@ -127,9 +129,15 @@ const ChipCard: React.FC<{ c: Card }> = ({ c }) => {
   const upper = c.pos === "upper";
   return (
     <AbsoluteFill style={{ pointerEvents: "none" }}>
-      <div style={{ position: "absolute", left: Z.left, maxWidth: CAP_W, top: upper ? Z.reconY : Z.chipTop, opacity: o }}>
-        <Chip>{c.text}</Chip>
-      </div>
+      {c.pos === "upperRight" ? (
+        <div style={{ position: "absolute", right: V.W - Z.right, top: Z.reconY, opacity: o }}>
+          <Chip accent={C.orange}>{c.text}</Chip>
+        </div>
+      ) : (
+        <div style={{ position: "absolute", left: Z.left, maxWidth: CAP_W, top: upper ? Z.reconY : Z.chipTop, opacity: o }}>
+          <Chip>{c.text}</Chip>
+        </div>
+      )}
     </AbsoluteFill>
   );
 };
@@ -141,7 +149,7 @@ const DateCard: React.FC<{ c: Card }> = ({ c }) => {
   return (
     <AbsoluteFill style={{ pointerEvents: "none" }}>
       <div style={{ position: "absolute", left: Z.left, width: TOP_W, top: c.y ?? Z.top, textAlign: "center", opacity: o, translate: `0 ${(1 - k) * 24}px` }}>
-        <div style={{ fontFamily: DATA_FONT, fontWeight: 900, fontSize: c.size ?? 104, lineHeight: 1, letterSpacing: -2, color: C.white, fontVariantNumeric: "lining-nums tabular-nums", ...stroke(c.size ?? 104) }}>{c.text}</div>
+        <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: c.size ?? 104, lineHeight: 1, letterSpacing: -2, color: C.white, fontVariantNumeric: "lining-nums tabular-nums", ...stroke(c.size ?? 104) }}>{c.text}</div>
         {c.sub ? (
           <div style={{ marginTop: 16 }}>
             <Chip style={{ fontSize: 38, fontWeight: 800 }}>{c.sub}</Chip>
@@ -162,7 +170,7 @@ const Punch: React.FC<{ c: Card }> = ({ c }) => {
     <AbsoluteFill style={{ pointerEvents: "none" }}>
       <div style={{ position: "absolute", left: Z.left, width: CAP_W, top: c.y ?? 860, translate: "0 -50%", textAlign: "center", opacity: o, scale: String(settle) }}>
         {lines.map((l, i) => (
-          <div key={i} style={{ fontFamily: DATA_FONT, fontWeight: 900, fontSize: size, lineHeight: 1.08, letterSpacing: -1.5, whiteSpace: "nowrap", color: c.plain ? C.white : C.ice, ...(c.plain ? { textShadow: SOFT } : stroke(size)) }}>
+          <div key={i} style={{ fontFamily: FONT, fontWeight: 900, fontSize: size, lineHeight: 1.08, letterSpacing: -1.5, whiteSpace: "nowrap", color: c.plain ? C.white : C.ice, ...(c.plain ? { textShadow: SOFT } : stroke(size)) }}>
             {l}
           </div>
         ))}
@@ -205,7 +213,7 @@ const Phone: React.FC<{ c: Card }> = ({ c }) => {
           boxShadow: "0 30px 80px rgba(0,0,0,0.65), 0 0 120px 50px rgba(4,8,14,0.32), 0 0 0 3px rgba(255,255,255,0.15)",
           padding: "36px 44px 44px 44px",
           color: C.paperInk,
-          fontFamily: DATA_FONT,
+          fontFamily: FONT,
         }}
       >
         <div style={{ display: "flex", alignItems: "center", gap: 22 }}>
@@ -245,13 +253,13 @@ const Calendar: React.FC<{ c: Card }> = ({ c }) => {
   const itemsO = interpolate(t, [itemsUntil - 0.25, itemsUntil], [1, 0], clamp);
   return (
     <AbsoluteFill style={{ pointerEvents: "none", opacity: o }}>
-      <div style={{ position: "absolute", left: (V.W - 420) / 2, top: Z.top, width: 420, perspective: 900 }}>
+      <div style={{ position: "absolute", left: (V.W - 420) / 2, top: Z.top, width: 420, perspective: 900, display: c.noDate ? "none" : "block" }}>
         <div style={{ borderRadius: 26, overflow: "hidden", boxShadow: "0 20px 50px rgba(0,0,0,0.6)", transform: `rotateX(${flip * 80}deg)`, transformOrigin: "50% 0%" }}>
-          <div style={{ height: 64, background: d.accent ? C.orange : C.glacier, color: d.accent ? C.ink : C.white, fontFamily: DATA_FONT, fontWeight: 900, fontSize: 36, letterSpacing: 6, display: "flex", alignItems: "center", justifyContent: "center" }}>2022</div>
-          <div style={{ height: 170, background: "rgba(238,244,248,0.97)", color: C.paperInk, fontFamily: DATA_FONT, fontWeight: 900, fontSize: 112, letterSpacing: -3, display: "flex", alignItems: "center", justifyContent: "center", fontVariantNumeric: "tabular-nums" }}>{d.text}</div>
+          <div style={{ height: 64, background: d.accent ? C.orange : C.glacier, color: d.accent ? C.ink : C.white, fontFamily: FONT, fontWeight: 900, fontSize: 36, letterSpacing: 6, display: "flex", alignItems: "center", justifyContent: "center" }}>2022</div>
+          <div style={{ height: 170, background: "rgba(238,244,248,0.97)", color: C.paperInk, fontFamily: FONT, fontWeight: 900, fontSize: 112, letterSpacing: -3, display: "flex", alignItems: "center", justifyContent: "center", fontVariantNumeric: "tabular-nums" }}>{d.text}</div>
         </div>
       </div>
-      <div style={{ position: "absolute", left: 120, top: 700, width: 800, opacity: itemsO }}>
+      <div style={{ position: "absolute", left: 100, top: c.itemsTop ?? 700, width: 840, opacity: itemsO }}>
         {(c.items ?? []).map((it: { at: number; text: string }, i: number) => {
           const k = ramp(t, it.at, 0.3);
           if (k <= 0) return null;
@@ -262,7 +270,7 @@ const Calendar: React.FC<{ c: Card }> = ({ c }) => {
                   <path d="M8 23 L18 33 L37 11" fill="none" stroke={C.ink} strokeWidth={7} strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
               </div>
-              <div style={{ fontFamily: DATA_FONT, fontWeight: 900, fontSize: 66, lineHeight: 1.05, color: C.white, letterSpacing: -1, ...stroke(66) }}>{it.text}</div>
+              <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 66, lineHeight: 1.05, color: C.white, letterSpacing: -1, ...stroke(66) }}>{it.text}</div>
             </div>
           );
         })}
@@ -290,7 +298,7 @@ const Ridge: React.FC<{ c: Card }> = ({ c }) => {
   const topGlow = dotMode ? 1 : c.dotAt !== undefined && c.dotAt < c.end - c.start ? ramp(t, c.dotAt, 0.5) : 0;
   const pulse = 1 + 0.18 * Math.sin((frame / 30) * Math.PI * 2 * 0.8) * topGlow;
   const label = (text: string, x: number, y: number, color: string, k: number, size = 40) => (
-    <text x={x} y={y} fill={color} opacity={k} style={{ fontFamily: DATA_FONT, fontWeight: 800, fontSize: size, letterSpacing: 2, paintOrder: "stroke", stroke: "rgba(4,6,10,0.9)", strokeWidth: 8 }}>
+    <text x={x} y={y} fill={color} opacity={k} style={{ fontFamily: FONT, fontWeight: 800, fontSize: size, letterSpacing: 2, paintOrder: "stroke", stroke: "rgba(4,6,10,0.9)", strokeWidth: 8 }}>
       {text}
     </text>
   );
@@ -340,7 +348,7 @@ const Stamp: React.FC<{ c: Card }> = ({ c }) => {
       <div style={{ position: "absolute", left: 0, width: V.W, top: Z.top + 10, display: "flex", justifyContent: "center", opacity: o }}>
         <div style={{ rotate: "-5deg", scale: String(s), translate: `${shake}px 0`, border: `8px solid ${C.orange}`, borderRadius: 18, padding: "14px 30px 18px", background: "rgba(8,17,28,0.55)", boxShadow: `0 0 30px rgba(255,138,61,0.35)` }}>
           {lines.map((l, i) => (
-            <div key={i} style={{ fontFamily: DATA_FONT, fontWeight: 900, fontSize: 62, lineHeight: 1.08, letterSpacing: 1, color: C.orange, textAlign: "center", ...stroke(62) }}>
+            <div key={i} style={{ fontFamily: FONT, fontWeight: 900, fontSize: 62, lineHeight: 1.08, letterSpacing: 1, color: C.orange, textAlign: "center", ...stroke(62) }}>
               {l}
             </div>
           ))}
@@ -361,8 +369,8 @@ const Counter: React.FC<{ c: Card }> = ({ c }) => {
     <AbsoluteFill style={{ pointerEvents: "none", opacity: o }}>
       <div style={{ position: "absolute", left: Z.left, width: TOP_W, top: Z.top, textAlign: "center" }}>
         <Chip style={{ fontSize: 40, fontWeight: 800, letterSpacing: 2, textTransform: "uppercase" }}>{c.label}</Chip>
-        <div style={{ marginTop: 26, fontFamily: DATA_FONT, fontWeight: 900, fontSize: 250, lineHeight: 0.95, letterSpacing: -8, color: C.white, fontVariantNumeric: "tabular-nums", scale: String(pop), ...stroke(250), textShadow: `0 0 40px rgba(143,195,232,0.55), ${HARD}` }}>{n}</div>
-        <div style={{ marginTop: 18, display: "flex", justifyContent: "center", gap: 30, fontFamily: DATA_FONT, fontWeight: 800, fontSize: 44, color: C.white }}>
+        <div style={{ marginTop: 26, fontFamily: FONT, fontWeight: 900, fontSize: 250, lineHeight: 0.95, letterSpacing: -8, color: C.white, fontVariantNumeric: "tabular-nums", scale: String(pop), ...stroke(250), textShadow: `0 0 40px rgba(143,195,232,0.55), ${HARD}` }}>{n}</div>
+        <div style={{ marginTop: 18, display: "flex", justifyContent: "center", gap: 30, fontFamily: FONT, fontWeight: 800, fontSize: 44, color: C.white }}>
           <span style={{ ...stroke(44), color: C.mist }}>
             {c.aLabel}: {c.a}
           </span>
@@ -417,12 +425,12 @@ const SplitMap: React.FC<{ c: Card }> = ({ c }) => {
   const bx = 870;
   const label = (s: { label: string; alt: string; time: string; timeNote: string }, color: string, left: number, top: number, k: number) => (
     <div style={{ position: "absolute", left, top, opacity: k, translate: `0 ${(1 - k) * 20}px` }}>
-      <div style={{ fontFamily: DATA_FONT, fontWeight: 900, fontSize: 48, color, letterSpacing: 1, ...stroke(48) }}>{s.label}</div>
+      <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 48, color, letterSpacing: 1, ...stroke(48) }}>{s.label}</div>
       <div style={{ display: "flex", alignItems: "center", gap: 16, marginTop: 8 }}>
         <MiniClock time={s.time} color={color} />
         <div>
-          <div style={{ fontFamily: DATA_FONT, fontWeight: 900, fontSize: 52, color: C.white, fontVariantNumeric: "tabular-nums", ...stroke(52) }}>{s.time}</div>
-          <div style={{ fontFamily: DATA_FONT, fontWeight: 700, fontSize: 34, color: C.white, ...stroke(34) }}>
+          <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 52, color: C.white, fontVariantNumeric: "tabular-nums", ...stroke(52) }}>{s.time}</div>
+          <div style={{ fontFamily: FONT, fontWeight: 700, fontSize: 34, color: C.white, ...stroke(34) }}>
             {s.alt} · {s.timeNote}
           </div>
         </div>
@@ -446,7 +454,7 @@ const SplitMap: React.FC<{ c: Card }> = ({ c }) => {
       </svg>
       {label(c.upper, C.orange, 72, sy - 240, k1)}
       {label(c.lower, C.ice, 72, ay - 250, k2)}
-      <div style={{ position: "absolute", left: bx - 440, width: 420, top: (sy + ay) / 2 - 50, textAlign: "right", whiteSpace: "nowrap", opacity: kg, fontFamily: DATA_FONT, fontWeight: 900, fontSize: 72, color: C.white, ...stroke(72) }}>{c.gapText}</div>
+      <div style={{ position: "absolute", left: bx - 440, width: 420, top: (sy + ay) / 2 - 50, textAlign: "right", whiteSpace: "nowrap", opacity: kg, fontFamily: FONT, fontWeight: 900, fontSize: 72, color: C.white, ...stroke(72) }}>{c.gapText}</div>
     </AbsoluteFill>
   );
 };
@@ -460,7 +468,7 @@ const XMark: React.FC<{ c: Card }> = ({ c }) => {
     <AbsoluteFill style={{ pointerEvents: "none", opacity: o }}>
       <div style={{ position: "absolute", left: Z.left, width: TOP_W, top: 560, textAlign: "center", opacity: 1 - 0.45 * m }}>
         {lines.map((l, i) => (
-          <div key={i} style={{ fontFamily: DATA_FONT, fontWeight: 900, fontSize: 76, lineHeight: 1.1, color: C.white, letterSpacing: -1, ...stroke(76) }}>
+          <div key={i} style={{ fontFamily: FONT, fontWeight: 900, fontSize: 76, lineHeight: 1.1, color: C.white, letterSpacing: -1, ...stroke(76) }}>
             {l}
           </div>
         ))}
@@ -480,8 +488,8 @@ const NameCard: React.FC<{ c: Card }> = ({ c }) => {
   return (
     <AbsoluteFill style={{ pointerEvents: "none" }}>
       <div style={{ position: "absolute", left: Z.left, top: c.pos === "upper" ? Z.reconY : Z.chipTop, opacity: o, padding: "14px 26px 16px 22px", borderRadius: 14, background: "rgba(6,10,18,0.94)", borderLeft: `8px solid ${C.ice}` }}>
-        <div style={{ fontFamily: DATA_FONT, fontWeight: 800, fontSize: 56, color: C.white }}>{c.name}</div>
-        <div style={{ fontFamily: DATA_FONT, fontWeight: 600, fontSize: 36, color: C.mist }}>{c.role}</div>
+        <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 56, color: C.white }}>{c.name}</div>
+        <div style={{ fontFamily: FONT, fontWeight: 600, fontSize: 36, color: C.mist }}>{c.role}</div>
       </div>
     </AbsoluteFill>
   );
@@ -495,9 +503,9 @@ const Duo: React.FC<{ c: Card }> = ({ c }) => {
   const kb = ramp(t, c.bAt ?? 1.5, 0.4);
   const card = (p: { name: string; role: string; line: string }, k: number, top: number, accent: string, bright: boolean) => (
     <div style={{ position: "absolute", left: 90, width: 900, top, opacity: k, translate: `${(1 - k) * (bright ? -60 : 60)}px 0`, borderRadius: 28, padding: "28px 36px 32px", background: bright ? "rgba(238,244,248,0.12)" : "rgba(6,10,18,0.8)", border: `3px solid ${accent}`, boxShadow: "0 20px 50px rgba(0,0,0,0.5)" }}>
-      <div style={{ fontFamily: DATA_FONT, fontWeight: 900, fontSize: 70, color: C.white, letterSpacing: -1, ...stroke(70) }}>{p.name}</div>
-      <div style={{ fontFamily: DATA_FONT, fontWeight: 700, fontSize: 40, color: C.mist, marginTop: 4 }}>{p.role}</div>
-      <div style={{ fontFamily: DATA_FONT, fontWeight: 900, fontSize: 60, color: accent, marginTop: 14, ...stroke(60) }}>{p.line}</div>
+      <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 70, color: C.white, letterSpacing: -1, ...stroke(70) }}>{p.name}</div>
+      <div style={{ fontFamily: FONT, fontWeight: 700, fontSize: 40, color: C.mist, marginTop: 4 }}>{p.role}</div>
+      <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 60, color: accent, marginTop: 14, ...stroke(60) }}>{p.line}</div>
     </div>
   );
   return (
@@ -516,10 +524,10 @@ const News: React.FC<{ c: Card }> = ({ c }) => {
   return (
     <AbsoluteFill style={{ pointerEvents: "none", opacity: o }}>
       <div style={{ position: "absolute", left: 100, width: 880, top: 520, rotate: "-1.5deg", translate: `0 ${(1 - k) * 50}px`, background: C.paper, borderRadius: 10, padding: "30px 40px 34px", boxShadow: "0 30px 70px rgba(0,0,0,0.7)" }}>
-        <div style={{ fontFamily: DATA_FONT, fontWeight: 700, fontSize: 30, letterSpacing: 4, color: "#6B6457", textTransform: "uppercase" }}>{c.src}</div>
+        <div style={{ fontFamily: FONT, fontWeight: 700, fontSize: 30, letterSpacing: 4, color: "#6B6457", textTransform: "uppercase" }}>{c.src}</div>
         <div style={{ height: 3, background: C.paperInk, margin: "14px 0 18px", opacity: 0.6 }} />
         <div style={{ fontFamily: DEVANAGARI, fontWeight: 700, fontSize: 104, lineHeight: 1.25, color: C.paperInk }}>{c.ne}</div>
-        <div style={{ fontFamily: DATA_FONT, fontWeight: 800, fontSize: 48, color: "#B9521A", marginTop: 6 }}>{c.en}</div>
+        <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 48, color: "#B9521A", marginTop: 6 }}>{c.en}</div>
       </div>
     </AbsoluteFill>
   );
@@ -536,7 +544,7 @@ const Facts: React.FC<{ c: Card }> = ({ c }) => {
           const size = fitSize([it.text], 900, 900, 130);
           return (
             <div key={i} style={{ marginBottom: 22, opacity: k, translate: `${(1 - k) * -50}px 0` }}>
-              <div style={{ fontFamily: DATA_FONT, fontWeight: 900, fontSize: size, lineHeight: 1, letterSpacing: -3, color: C.white, ...stroke(size) }}>{it.text}</div>
+              <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: size, lineHeight: 1, letterSpacing: -3, color: C.white, ...stroke(size) }}>{it.text}</div>
               {it.sub ? <Chip style={{ marginTop: 8, fontSize: 38 }}>{it.sub}</Chip> : null}
             </div>
           );
@@ -554,7 +562,7 @@ const Quote: React.FC<{ c: Card }> = ({ c }) => {
     <AbsoluteFill style={{ pointerEvents: "none", opacity: o }}>
       <AbsoluteFill style={{ background: "rgba(4,7,12,0.55)" }} />
       <div style={{ position: "absolute", left: Z.left, width: CAP_W, top: 760, translate: `0 calc(-50% + ${(1 - k) * 20}px)`, textAlign: "center" }}>
-        <div style={{ fontFamily: DATA_FONT, fontWeight: 900, fontSize: 96, lineHeight: 1.08, color: C.white, letterSpacing: -2, textShadow: SOFT }}>{c.text}</div>
+        <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 96, lineHeight: 1.08, color: C.white, letterSpacing: -2, textShadow: SOFT }}>{c.text}</div>
         <div style={{ marginTop: 34 }}>
           <Chip>{c.attr}</Chip>
         </div>
@@ -575,13 +583,13 @@ const Strike: React.FC<{ c: Card }> = ({ c }) => {
     <AbsoluteFill style={{ pointerEvents: "none", opacity: o }}>
       <AbsoluteFill style={{ background: "rgba(4,7,12,0.6)" }} />
       <div style={{ position: "absolute", left: Z.left, width: CAP_W, top: 640, textAlign: "center", opacity: 1 - 0.65 * sw }}>
-        <span style={{ position: "relative", display: "inline-block", fontFamily: DATA_FONT, fontWeight: 900, fontSize: 96, color: C.mist, letterSpacing: -2, textShadow: SOFT }}>
+        <span style={{ position: "relative", display: "inline-block", fontFamily: FONT, fontWeight: 900, fontSize: 96, color: C.mist, letterSpacing: -2, textShadow: SOFT }}>
           {a.slice(0, n)}
           <span style={{ position: "absolute", left: -10, top: "52%", height: 12, width: `calc(${s * 100}% + 20px)`, background: C.red, borderRadius: 6 }} />
         </span>
       </div>
       <div style={{ position: "absolute", left: Z.left, width: CAP_W, top: 800, textAlign: "center", opacity: sw, translate: `0 ${(1 - sw) * 24}px` }}>
-        <div style={{ fontFamily: DATA_FONT, fontWeight: 900, fontSize: 104, lineHeight: 1.05, color: C.white, letterSpacing: -2, textShadow: `0 0 40px rgba(143,195,232,0.45), ${SOFT}` }}>{c.b}</div>
+        <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 104, lineHeight: 1.05, color: C.white, letterSpacing: -2, textShadow: `0 0 40px rgba(143,195,232,0.45), ${SOFT}` }}>{c.b}</div>
       </div>
       <div style={{ position: "absolute", left: Z.left, maxWidth: CAP_W, top: Z.chipTop, opacity: ramp(t, 0.3, 0.4) }}>
         <Chip style={{ fontSize: 34 }}>{c.attr}</Chip>
@@ -597,8 +605,8 @@ const Split2: React.FC<{ c: Card }> = ({ c }) => {
   const kb = ramp(t, 0.35, 0.35);
   const row = (d: string, sub: string, color: string, top: number, k: number) => (
     <div style={{ position: "absolute", left: 0, width: V.W, top, textAlign: "center", opacity: k, scale: String(s) }}>
-      <div style={{ fontFamily: DATA_FONT, fontWeight: 800, fontSize: 64, color: C.mist, letterSpacing: 4, ...stroke(64) }}>{d}</div>
-      <div style={{ fontFamily: DATA_FONT, fontWeight: 900, fontSize: 230, lineHeight: 0.95, color, letterSpacing: -6, ...stroke(230) }}>{sub}</div>
+      <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 64, color: C.mist, letterSpacing: 4, ...stroke(64) }}>{d}</div>
+      <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 230, lineHeight: 0.95, color, letterSpacing: -6, ...stroke(230) }}>{sub}</div>
     </div>
   );
   return (
@@ -619,11 +627,11 @@ const End: React.FC<{ c: Card }> = ({ c }) => {
       <AbsoluteFill style={{ background: "rgba(4,7,12,0.5)" }} />
       <div style={{ position: "absolute", left: Z.left, width: CAP_W, top: c.y ?? 1020, translate: "0 -50%", textAlign: "center" }}>
         {lines.map((l, i) => (
-          <div key={i} style={{ fontFamily: DATA_FONT, fontWeight: 900, fontSize: size, lineHeight: 1.08, color: C.white, letterSpacing: -1.5, whiteSpace: "nowrap", textShadow: SOFT }}>
+          <div key={i} style={{ fontFamily: FONT, fontWeight: 900, fontSize: size, lineHeight: 1.08, color: C.white, letterSpacing: -1.5, whiteSpace: "nowrap", textShadow: SOFT }}>
             {l}
           </div>
         ))}
-        {c.sub ? <div style={{ marginTop: 26, fontFamily: DATA_FONT, fontWeight: 800, fontSize: 52, color: C.orange, ...stroke(52) }}>{c.sub}</div> : null}
+        {c.sub ? <div style={{ marginTop: 26, fontFamily: FONT, fontWeight: 800, fontSize: 52, color: C.orange, ...stroke(52) }}>{c.sub}</div> : null}
       </div>
     </AbsoluteFill>
   );
