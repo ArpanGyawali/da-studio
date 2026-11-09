@@ -523,12 +523,24 @@ const SixMetres: React.FC = () => {
 // ---------------------------------------------------------------------------- D: 4 DAYS LATER (her photo)
 
 export const HILAREE_SRC = "episodes/02/thumbs/hilaree_wef_commons.jpg"; // 759x966, WEF CC BY 3.0
-const FourDaysPortrait: React.FC<{ date: string }> = ({ date }) => {
+// Right side: the real summit photo, or (once the creator drops it in) an AI-enhanced Manaslu (Gemini):
+// visuals/media_incoming/gemini/D_right.jpg, served as episodes/02/gemini/D_right.jpg. Its summit tip (image px)
+// goes in D_RIGHT.tip so the orange dot sits on the summit.
+export const D_RIGHT = { file: "episodes/02/gemini/D_right.jpg", w: 2752, h: 1536, tip: [1460, 160] as [number, number], k: 0.585, at: { x: 905, y: 96 } };
+const FourDaysPortrait: React.FC<{ date: string; aiRight: boolean }> = ({ date, aiRight }) => {
   const tip = { x: 905, y: 205 };
   const pic = placeSummit(2120, tip.x, tip.y);
+  // AI right side: summit tip (1460, 160 in the 2752x1536 file) at (905, 96), scale 0.585 -> fills the frame; the plume runs right
+  const kAi = D_RIGHT.k;
+  const ai = { left: D_RIGHT.at.x - D_RIGHT.tip[0] * kAi, top: D_RIGHT.at.y - D_RIGHT.tip[1] * kAi, width: D_RIGHT.w * kAi, height: D_RIGHT.h * kAi };
+  const dot = aiRight ? D_RIGHT.at : tip;
   return (
     <AbsoluteFill style={{ backgroundColor: E2.ink, overflow: "hidden" }}>
-      <Img src={thumb("summit_sunuwargr.jpg")} style={{ position: "absolute", ...pic, filter: "contrast(1.06) saturate(1.08)" }} />
+      {aiRight ? (
+        <Img src={staticFile(D_RIGHT.file)} style={{ position: "absolute", ...ai }} />
+      ) : (
+        <Img src={thumb("summit_sunuwargr.jpg")} style={{ position: "absolute", ...pic, filter: "contrast(1.06) saturate(1.08)" }} />
+      )}
       <AbsoluteFill style={{ background: "linear-gradient(0deg, rgba(6,14,26,0.55) 0%, rgba(6,14,26,0) 40%)" }} />
       {/* her photo, left ~45 %, B&W, soft edge into the mountain */}
       <div
@@ -548,8 +560,8 @@ const FourDaysPortrait: React.FC<{ date: string }> = ({ date }) => {
         />
         <AbsoluteFill style={{ background: "linear-gradient(0deg, rgba(6,14,26,0.85) 0%, rgba(6,14,26,0.35) 38%, rgba(6,14,26,0) 60%)" }} />
       </div>
-      <SummitDot x={tip.x} y={tip.y} />
-      <Pill style={{ right: 40, top: 36 }} />
+      <SummitDot x={dot.x} y={dot.y} />
+      <Pill style={aiRight ? { left: 968, top: 434 } : { right: 40, top: 36 }} />
       <Words
         lines={[
           { t: "4 DAYS", size: 118, color: E2.orange },
@@ -559,6 +571,9 @@ const FourDaysPortrait: React.FC<{ date: string }> = ({ date }) => {
       />
       <div style={{ position: "absolute", left: 640, top: 500, width: 540, transform: "scale(0.82)", transformOrigin: "0 0" }}>
         <NoticeCard date={date} style={{ left: 0, top: 0 }} />
+      </div>
+      <div style={{ position: "absolute", left: 646, top: 436, padding: "6px 16px 8px", borderRadius: 999, background: E2.orange, boxShadow: "0 4px 14px rgba(0,0,0,0.5)", fontFamily: INTER, fontWeight: 900, fontSize: 28, letterSpacing: 2, color: E2.ink, whiteSpace: "nowrap" }}>
+        WHAT CHANGED?
       </div>
       <Finish vignette={0.3} />
     </AbsoluteFill>
@@ -590,6 +605,27 @@ const FourDaysClimber: React.FC<{ date: string; src: string }> = ({ date, src })
   </AbsoluteFill>
 );
 
+// Small photo label on a dark chip (leader lines are drawn separately).
+const LabelChip: React.FC<{ text: string; accent?: boolean; style: React.CSSProperties }> = ({ text, accent, style }) => (
+  <div
+    style={{
+      position: "absolute",
+      padding: "5px 13px 7px",
+      borderRadius: 10,
+      background: "rgba(8,17,28,0.88)",
+      border: `1.5px solid ${accent ? E2.orange : "rgba(255,255,255,0.55)"}`,
+      fontFamily: INTER,
+      fontWeight: 800,
+      fontSize: 26,
+      color: accent ? E2.orange : E2.white,
+      whiteSpace: "nowrap",
+      ...style,
+    }}
+  >
+    {text}
+  </div>
+);
+
 // C2: the photo version of "6 METRES": the lower top (climbers, flags) and the golden true summit, joined by a thin
 // dotted line, a grey dot and the orange dot; a subtle bracket only (no survey-style measurement line).
 export const RIDGE_SRC = { file: "episodes/02/thumbs/ridge_two_summits.jpg", w: 2752, h: 1536, tip: [1690, 445], bump: [1120, 690] } as const;
@@ -610,8 +646,17 @@ const SixMetresPhoto: React.FC = () => {
         <path d={`M ${tip.x + 40} ${tip.y - 8} h 12 V ${bump.y - 26} h -12`} fill="none" stroke="rgba(255,255,255,0.7)" strokeWidth={2.5} />
       </svg>
       <SummitDot x={tip.x} y={tip.y - 8} r={7} />
+      <svg viewBox={`0 0 ${W} ${H}`} style={{ position: "absolute", left: 0, top: 0, width: W, height: H }}>
+        <polyline points={`${bump.x - 14},${bump.y - 62} ${bump.x - 70},${bump.y - 140} ${bump.x - 120},${bump.y - 140}`} fill="none" stroke="rgba(255,255,255,0.9)" strokeWidth={2.5} />
+        <polyline points={`${tip.x + 22},${tip.y - 22} ${tip.x + 70},${tip.y - 70} ${tip.x + 110},${tip.y - 70}`} fill="none" stroke={E2.orange} strokeWidth={2.5} />
+      </svg>
+      <LabelChip text="where most stopped" style={{ right: W - (bump.x - 124), top: bump.y - 162 }} />
+      <LabelChip text="the real top" accent style={{ left: tip.x + 114, top: tip.y - 92 }} />
       <Pill style={{ left: 40, top: 36 }} />
       <Words lines={[{ t: "6 METRES", size: 150 }]} style={{ left: 40, top: 534 }} />
+      <div style={{ position: "absolute", left: 46, top: 470, fontFamily: INTER, fontWeight: 900, fontSize: 56, color: E2.orange, letterSpacing: -1, whiteSpace: "nowrap", WebkitTextStroke: `6px ${INK}`, paintOrder: "stroke fill", textShadow: SHADOW }}>
+        Worth it?
+      </div>
       <Finish vignette={0.3} />
     </AbsoluteFill>
   );
@@ -637,6 +682,16 @@ export const ep02ThumbDefaults: Omit<Ep02ThumbProps, "variant"> = {
 
 // Swap the climber placeholder for the real file as soon as it exists.
 export const ep02ThumbMetadata: CalculateMetadataFunction<Ep02ThumbProps> = async ({ props }) => {
+  if (props.variant === "fourdays_portrait") {
+    // D: "climberExists" doubles as "the AI right side (D_right.jpg) exists"
+    let ok = false;
+    try {
+      ok = (await fetch(staticFile(D_RIGHT.file), { method: "HEAD" })).ok;
+    } catch {
+      ok = false;
+    }
+    return { props: { ...props, climberExists: ok } };
+  }
   if (props.variant !== "fourdays_climber") return {};
   let exists = false;
   try {
@@ -651,7 +706,7 @@ export const ep02ThumbMetadata: CalculateMetadataFunction<Ep02ThumbProps> = asyn
 export const Ep02Thumb: React.FC<Ep02ThumbProps> = ({ variant, cardDate, climberImage, climberExists }) => {
   if (variant === "samehour") return <SameHour />;
   if (variant === "sixmetres") return <SixMetres />;
-  if (variant === "fourdays_portrait") return <FourDaysPortrait date={cardDate} />;
+  if (variant === "fourdays_portrait") return <FourDaysPortrait date={cardDate} aiRight={climberExists} />;
   if (variant === "sixmetres_photo") return <SixMetresPhoto />;
   if (variant === "fourdays_climber" && climberExists) return <FourDaysClimber date={cardDate} src={climberImage} />;
   return (
