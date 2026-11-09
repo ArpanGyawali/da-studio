@@ -44,6 +44,12 @@ Attach ref2. "Use this ridge."
 
 Make it more interesting: two sets of tracks starting from the summit, one following the rope, one fresh ski track curving away into the open slope (the choice, shown in the snow).
 
+
+### S5 — POV variant (creator request, 9 Nov)
+Attach ref2 ("use this summit ridge").
+> Ultra-realistic first-person photograph from the eyes of a ski mountaineer standing on the very top of a Himalayan summit at 8,000 metres, looking straight down the mountain. At the bottom of the frame, the tips of two skis and the end of a ski pole stick out over a sharp snow edge. Below them, a very steep, smooth white slope falls away for thousands of metres into a sea of clouds. On one side, the narrow corniced summit ridge runs away from the skis, with a thin fixed rope anchored in fresh snow along it. Late-morning sun, wind lifting fine snow off the edge, crisp detail, huge sense of height and exposure, slight wide-angle lens, natural colours, vertical 9:16, no people visible, no text, no logos.
+Make it more interesting: a faint ski track already curving away down the slope (someone went first); spindrift blowing across the ski tips.
+
 ## B and S3 (no Gemini)
 Built from the real 26 Sep avalanche frame (Sandip, permitted) plus our graphics: a thin orange split line, two small clocks (10:42 · ~11:30), "SAME HOUR" / "SAME DAY".
 
