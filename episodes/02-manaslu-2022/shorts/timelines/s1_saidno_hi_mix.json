@@ -1,0 +1,53 @@
+{
+ "slug": "s1_saidno_hi",
+ "seconds": 39.4,
+ "lufs_i": -14.04,
+ "true_peak_dbtp": -1.73,
+ "bed_minus_voice_lu": -16.6,
+ "speech_over_bed_db_median": 17.9,
+ "speech_over_bed_db_p5": 5.1,
+ "joins": [
+  {
+   "seg": "c00",
+   "kind": "REUSE",
+   "at": 0.12,
+   "end": 4.1
+  },
+  {
+   "seg": "n1a",
+   "kind": "NEW",
+   "at": 5.52,
+   "end": 8.858
+  },
+  {
+   "seg": "d07",
+   "kind": "NEW",
+   "at": 9.208,
+   "end": 15.836
+  },
+  {
+   "seg": "n1b",
+   "kind": "NEW",
+   "at": 16.236,
+   "end": 19.893
+  },
+  {
+   "seg": "c06",
+   "kind": "NEW",
+   "at": 23.893,
+   "end": 29.234
+  },
+  {
+   "seg": "n1c",
+   "kind": "NEW",
+   "at": 29.634,
+   "end": 33.269
+  },
+  {
+   "seg": "c08",
+   "kind": "NEW",
+   "at": 34.319,
+   "end": 36.497
+  }
+ ]
+}

@@ -1,0 +1,1251 @@
+{
+ "id": "Ep02-Short-5-RopeFixer",
+ "slug": "s5_fixer",
+ "fps": 30,
+ "duration": 50.564,
+ "audio": [
+  {
+   "seg": "f1",
+   "kind": "NEW",
+   "at": 0.1,
+   "dur": 2.492,
+   "text": "You are a rope fixer on Manaslu.",
+   "file": "f1.wav"
+  },
+  {
+   "seg": "f3",
+   "kind": "NEW",
+   "at": 4.042,
+   "dur": 2.448,
+   "text": "Days of snow have buried your ropes.",
+   "file": "f3.wav"
+  },
+  {
+   "seg": "t03",
+   "kind": "REUSE",
+   "line": "t03",
+   "wef": false,
+   "at": 6.84,
+   "srcIn": 417.825,
+   "srcOut": 423.607,
+   "text": "Their company, Elite Exped, says it plainly: the snow \"had buried the rope and made it dangerous.\""
+  },
+  {
+   "seg": "s5x",
+   "kind": "NEW",
+   "at": 12.972,
+   "dur": 2.885,
+   "text": "It has snowed for fifteen days.",
+   "file": "s5x.wav"
+  },
+  {
+   "seg": "f6",
+   "kind": "NEW",
+   "at": 16.257,
+   "dur": 3.388,
+   "text": "Below you, the slopes are heavy with new snow.",
+   "file": "f6.wav"
+  },
+  {
+   "seg": "f4",
+   "kind": "NEW",
+   "at": 20.045,
+   "dur": 3.106,
+   "text": "Today, climbers from almost every team will need them.",
+   "file": "f4.wav"
+  },
+  {
+   "seg": "f5",
+   "kind": "NEW",
+   "at": 23.551,
+   "dur": 6.508,
+   "text": "Eleven days ago, your team opened the way to the true summit, at night, in waist-deep snow.",
+   "file": "f5.wav"
+  },
+  {
+   "seg": "f7",
+   "kind": "NEW",
+   "at": 30.559,
+   "dur": 2.452,
+   "text": "Do you go back up, or wait?",
+   "file": "f7.wav"
+  },
+  {
+   "seg": "t04",
+   "kind": "REUSE",
+   "line": "t04",
+   "wef": false,
+   "at": 35.611,
+   "srcIn": 424.228,
+   "srcOut": 425.787,
+   "text": "So four of them go back up."
+  },
+  {
+   "seg": "t05a",
+   "kind": "REUSE",
+   "line": "t05a",
+   "wef": false,
+   "at": 37.47,
+   "srcIn": 426.417,
+   "srcOut": 430.509,
+   "text": "Pam Dorjee, Karma Gelje, Pasang Nima, Dawa Chettar."
+  },
+  {
+   "seg": "t10",
+   "kind": "REUSE",
+   "line": "t10",
+   "wef": false,
+   "at": 41.962,
+   "srcIn": 434.196,
+   "srcOut": 435.47,
+   "text": "They fix new ropes."
+  },
+  {
+   "seg": "t13",
+   "kind": "REUSE",
+   "line": "t13",
+   "wef": false,
+   "at": 43.736,
+   "srcIn": 440.873,
+   "srcOut": 445.501,
+   "text": "On a summit day, the people who know these ropes best are rebuilding them."
+  }
+ ],
+ "visuals": [
+  {
+   "kind": "flow",
+   "clip": "FIXERS_NIGHT",
+   "focus": [
+    960,
+    520
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "start": 0.0,
+   "end": 4.042
+  },
+  {
+   "kind": "flow",
+   "clip": "ROPE_BURIED",
+   "focus": [
+    1220,
+    560
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "lift": 1.3,
+   "start": 4.042,
+   "end": 6.84
+  },
+  {
+   "kind": "media",
+   "src": "episodes/02/media/PRS_CAMP_SNOW.mp4",
+   "focus": [
+    960,
+    540
+   ],
+   "zoom": [
+    1.02,
+    1.08
+   ],
+   "grade": "none",
+   "start": 6.84,
+   "end": 16.257
+  },
+  {
+   "kind": "photo",
+   "src": "episodes/02/media/RM_SOUTH_FACE.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "grade": "cold",
+   "start": 16.257,
+   "end": 20.045
+  },
+  {
+   "kind": "photo",
+   "src": "episodes/02/media/PD_WSHERPAS.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "grade": "bright",
+   "start": 20.045,
+   "end": 23.551
+  },
+  {
+   "kind": "flow",
+   "clip": "FIXERS_NIGHT",
+   "focus": [
+    1150,
+    560
+   ],
+   "zoom": [
+    1.06,
+    1.14
+   ],
+   "trimBefore": 3.0,
+   "start": 23.551,
+   "end": 30.559
+  },
+  {
+   "kind": "flow",
+   "clip": "ANCHOR_BOOTS",
+   "focus": [
+    700,
+    600
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "start": 30.559,
+   "end": 35.611
+  },
+  {
+   "kind": "media",
+   "src": "episodes/02/media/RM_FIXERS.mp4",
+   "focus": [
+    700,
+    540
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "grade": "bright",
+   "start": 35.611,
+   "end": 41.962
+  },
+  {
+   "kind": "media",
+   "src": "episodes/02/media/BG_V01_JUMAR.mp4",
+   "focus": [
+    330,
+    560
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "grade": "none",
+   "start": 41.962,
+   "end": 43.336
+  },
+  {
+   "kind": "flow",
+   "clip": "ANCHOR_BOOTS",
+   "focus": [
+    600,
+    640
+   ],
+   "zoom": [
+    1.08,
+    1.16
+   ],
+   "trimBefore": 3.0,
+   "start": 43.336,
+   "end": 43.736
+  },
+  {
+   "kind": "photo",
+   "src": "episodes/02/stills/summit2025.jpg",
+   "size": [
+    2880,
+    1920
+   ],
+   "focus": [
+    0.74,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "grade": "bright",
+   "rope": {
+    "pts": [
+     [
+      0.6,
+      1.0
+     ],
+     [
+      0.66,
+      0.82
+     ],
+     [
+      0.7,
+      0.66
+     ],
+     [
+      0.75,
+      0.52
+     ],
+     [
+      0.79,
+      0.41
+     ],
+     [
+      0.815,
+      0.335
+     ]
+    ],
+    "drawAt": 0.2,
+    "drawDur": 2.0
+   },
+   "start": 43.736,
+   "end": 50.564
+  }
+ ],
+ "cards": [
+  {
+   "kind": "title",
+   "text": "YOU ARE A\nROPE FIXER.",
+   "accent": "ROPE FIXER.",
+   "y": 420,
+   "size": 150,
+   "start": 0.0,
+   "end": 2.692
+  },
+  {
+   "kind": "chip",
+   "text": "26 SEP · MORNING",
+   "pos": "upperRight",
+   "start": 0.4,
+   "end": 6.69
+  },
+  {
+   "kind": "quote",
+   "text": "\"…had buried the rope and made it dangerous.\"",
+   "attr": "Elite Exped, the fixers' company",
+   "start": 6.84,
+   "end": 12.922
+  },
+  {
+   "kind": "date",
+   "text": "15 DAYS",
+   "sub": "of snow",
+   "start": 12.972,
+   "end": 16.157
+  },
+  {
+   "kind": "chip",
+   "text": "A high camp on Manaslu, Sept 2022",
+   "start": 13.172,
+   "end": 16.057
+  },
+  {
+   "kind": "chip",
+   "text": "That morning, the slope between Camp 3 and Camp 4 released (~11:30)",
+   "start": 16.457,
+   "end": 20.245
+  },
+  {
+   "kind": "chip",
+   "text": "Climbers on the fixed ropes, Manaslu, Sept 2022",
+   "start": 20.245,
+   "end": 23.351
+  },
+  {
+   "kind": "chip",
+   "text": "15 SEP · 8:28 PM",
+   "pos": "upperRight",
+   "start": 23.751,
+   "end": 30.259
+  },
+  {
+   "kind": "end",
+   "text": "Go up\nor wait?",
+   "sub": "Vote ↓",
+   "y": 980,
+   "size": 120,
+   "start": 33.211,
+   "end": 35.611
+  },
+  {
+   "kind": "punch",
+   "text": "They went.",
+   "y": 820,
+   "size": 130,
+   "plain": true,
+   "start": 35.611,
+   "end": 37.37
+  },
+  {
+   "kind": "chip",
+   "text": "26 SEP · MORNING",
+   "pos": "upperRight",
+   "start": 35.611,
+   "end": 41.562
+  },
+  {
+   "kind": "facts",
+   "items": [
+    {
+     "at": 0.1,
+     "text": "Pam Dorjee",
+     "sub": "Sherpa"
+    },
+    {
+     "at": 0.25,
+     "text": "Karma Gelje",
+     "sub": "Sherpa"
+    },
+    {
+     "at": 0.4,
+     "text": "Pasang Nima",
+     "sub": "Sherpa"
+    },
+    {
+     "at": 0.55,
+     "text": "Dawa Chettar",
+     "sub": "Sherpa"
+    }
+   ],
+   "start": 37.37,
+   "end": 42.162
+  },
+  {
+   "kind": "chip",
+   "text": "Fixed ropes on Manaslu, 2016",
+   "start": 42.162,
+   "end": 43.436
+  },
+  {
+   "kind": "stamp",
+   "text": "ONE LINE UP\nONE LINE DOWN",
+   "start": 43.336,
+   "end": 43.636
+  }
+ ],
+ "captions": [
+  {
+   "s": 0.05,
+   "e": 0.95,
+   "new": false,
+   "words": [
+    {
+     "w": "You",
+     "s": 0.1
+    },
+    {
+     "w": "are",
+     "s": 0.36
+    },
+    {
+     "w": "a",
+     "s": 0.64
+    },
+    {
+     "w": "rope",
+     "s": 0.78
+    }
+   ]
+  },
+  {
+   "s": 0.95,
+   "e": 2.61,
+   "new": false,
+   "words": [
+    {
+     "w": "fixer",
+     "s": 1.0
+    },
+    {
+     "w": "on",
+     "s": 1.52
+    },
+    {
+     "w": "Manaslu.",
+     "s": 1.66
+    }
+   ]
+  },
+  {
+   "s": 3.992,
+   "e": 5.232,
+   "new": false,
+   "words": [
+    {
+     "w": "Days",
+     "s": 4.042
+    },
+    {
+     "w": "of",
+     "s": 4.442
+    },
+    {
+     "w": "snow",
+     "s": 4.642
+    },
+    {
+     "w": "have",
+     "s": 5.062
+    }
+   ]
+  },
+  {
+   "s": 5.232,
+   "e": 6.432,
+   "new": false,
+   "words": [
+    {
+     "w": "buried",
+     "s": 5.282
+    },
+    {
+     "w": "your",
+     "s": 5.642
+    },
+    {
+     "w": "ropes.",
+     "s": 5.862
+    }
+   ]
+  },
+  {
+   "s": 6.79,
+   "e": 7.443,
+   "new": false,
+   "words": [
+    {
+     "w": "Their",
+     "s": 6.84
+    },
+    {
+     "w": "company,",
+     "s": 6.993
+    }
+   ]
+  },
+  {
+   "s": 7.443,
+   "e": 8.463,
+   "new": false,
+   "words": [
+    {
+     "w": "Elite",
+     "s": 7.493
+    },
+    {
+     "w": "Exped,",
+     "s": 7.893
+    }
+   ]
+  },
+  {
+   "s": 8.463,
+   "e": 9.683,
+   "new": false,
+   "words": [
+    {
+     "w": "says",
+     "s": 8.513
+    },
+    {
+     "w": "it",
+     "s": 8.853
+    },
+    {
+     "w": "plainly:",
+     "s": 9.093
+    }
+   ]
+  },
+  {
+   "s": 9.803,
+   "e": 10.843,
+   "new": false,
+   "words": [
+    {
+     "w": "the",
+     "s": 9.853
+    },
+    {
+     "w": "snow",
+     "s": 10.013
+    },
+    {
+     "w": "\"had",
+     "s": 10.313
+    },
+    {
+     "w": "buried",
+     "s": 10.513
+    }
+   ]
+  },
+  {
+   "s": 10.843,
+   "e": 11.483,
+   "new": false,
+   "words": [
+    {
+     "w": "the",
+     "s": 10.893
+    },
+    {
+     "w": "rope",
+     "s": 11.093
+    },
+    {
+     "w": "and",
+     "s": 11.333
+    }
+   ]
+  },
+  {
+   "s": 11.483,
+   "e": 12.763,
+   "new": false,
+   "words": [
+    {
+     "w": "made",
+     "s": 11.533
+    },
+    {
+     "w": "it",
+     "s": 11.713
+    },
+    {
+     "w": "dangerous.\"",
+     "s": 12.513
+    }
+   ]
+  },
+  {
+   "s": 12.922,
+   "e": 14.082,
+   "new": false,
+   "words": [
+    {
+     "w": "It",
+     "s": 12.972
+    },
+    {
+     "w": "has",
+     "s": 13.232
+    },
+    {
+     "w": "snowed",
+     "s": 13.452
+    }
+   ]
+  },
+  {
+   "s": 14.082,
+   "e": 15.722,
+   "new": false,
+   "words": [
+    {
+     "w": "for",
+     "s": 14.132
+    },
+    {
+     "w": "15",
+     "s": 14.312
+    },
+    {
+     "w": "days.",
+     "s": 14.952
+    }
+   ]
+  },
+  {
+   "s": 16.207,
+   "e": 17.307,
+   "new": false,
+   "words": [
+    {
+     "w": "Below",
+     "s": 16.257
+    },
+    {
+     "w": "you,",
+     "s": 16.657
+    }
+   ]
+  },
+  {
+   "s": 17.307,
+   "e": 18.487,
+   "new": false,
+   "words": [
+    {
+     "w": "the",
+     "s": 17.357
+    },
+    {
+     "w": "slopes",
+     "s": 17.457
+    },
+    {
+     "w": "are",
+     "s": 17.857
+    },
+    {
+     "w": "heavy",
+     "s": 18.117
+    }
+   ]
+  },
+  {
+   "s": 18.487,
+   "e": 19.627,
+   "new": false,
+   "words": [
+    {
+     "w": "with",
+     "s": 18.537
+    },
+    {
+     "w": "new",
+     "s": 18.837
+    },
+    {
+     "w": "snow.",
+     "s": 19.057
+    }
+   ]
+  },
+  {
+   "s": 19.995,
+   "e": 20.775,
+   "new": false,
+   "words": [
+    {
+     "w": "Today,",
+     "s": 20.045
+    }
+   ]
+  },
+  {
+   "s": 20.775,
+   "e": 21.515,
+   "new": false,
+   "words": [
+    {
+     "w": "climbers",
+     "s": 20.825
+    },
+    {
+     "w": "from",
+     "s": 21.065
+    },
+    {
+     "w": "almost",
+     "s": 21.345
+    }
+   ]
+  },
+  {
+   "s": 21.515,
+   "e": 22.435,
+   "new": false,
+   "words": [
+    {
+     "w": "every",
+     "s": 21.565
+    },
+    {
+     "w": "team",
+     "s": 21.985
+    },
+    {
+     "w": "will",
+     "s": 22.305
+    }
+   ]
+  },
+  {
+   "s": 22.435,
+   "e": 23.215,
+   "new": false,
+   "words": [
+    {
+     "w": "need",
+     "s": 22.485
+    },
+    {
+     "w": "them.",
+     "s": 22.705
+    }
+   ]
+  },
+  {
+   "s": 23.601,
+   "e": 24.758,
+   "new": false,
+   "words": [
+    {
+     "w": "Eleven",
+     "s": 23.651
+    },
+    {
+     "w": "days",
+     "s": 24.114
+    },
+    {
+     "w": "ago,",
+     "s": 24.461
+    }
+   ]
+  },
+  {
+   "s": 24.758,
+   "e": 25.916,
+   "new": false,
+   "words": [
+    {
+     "w": "your",
+     "s": 24.808
+    },
+    {
+     "w": "team",
+     "s": 25.156
+    },
+    {
+     "w": "opened",
+     "s": 25.503
+    }
+   ]
+  },
+  {
+   "s": 25.916,
+   "e": 26.726,
+   "new": false,
+   "words": [
+    {
+     "w": "the",
+     "s": 25.966
+    },
+    {
+     "w": "way",
+     "s": 26.255
+    },
+    {
+     "w": "to",
+     "s": 26.545
+    }
+   ]
+  },
+  {
+   "s": 26.726,
+   "e": 27.883,
+   "new": false,
+   "words": [
+    {
+     "w": "the",
+     "s": 26.776
+    },
+    {
+     "w": "true",
+     "s": 27.065
+    },
+    {
+     "w": "summit,",
+     "s": 27.413
+    }
+   ]
+  },
+  {
+   "s": 27.883,
+   "e": 28.578,
+   "new": false,
+   "words": [
+    {
+     "w": "at",
+     "s": 27.933
+    },
+    {
+     "w": "night,",
+     "s": 28.165
+    }
+   ]
+  },
+  {
+   "s": 28.578,
+   "e": 30.209,
+   "new": false,
+   "words": [
+    {
+     "w": "in",
+     "s": 28.628
+    },
+    {
+     "w": "waist-deep",
+     "s": 28.859
+    },
+    {
+     "w": "snow.",
+     "s": 29.554
+    }
+   ]
+  },
+  {
+   "s": 30.509,
+   "e": 30.989,
+   "new": false,
+   "words": [
+    {
+     "w": "Do",
+     "s": 30.559
+    },
+    {
+     "w": "you",
+     "s": 30.819
+    },
+    {
+     "w": "go",
+     "s": 30.919
+    }
+   ]
+  },
+  {
+   "s": 30.989,
+   "e": 31.649,
+   "new": false,
+   "words": [
+    {
+     "w": "back",
+     "s": 31.039
+    },
+    {
+     "w": "up,",
+     "s": 31.339
+    }
+   ]
+  },
+  {
+   "s": 31.649,
+   "e": 32.829,
+   "new": false,
+   "words": [
+    {
+     "w": "or",
+     "s": 31.699
+    },
+    {
+     "w": "wait?",
+     "s": 32.219
+    }
+   ]
+  },
+  {
+   "s": 35.561,
+   "e": 36.35,
+   "new": false,
+   "words": [
+    {
+     "w": "So",
+     "s": 35.611
+    },
+    {
+     "w": "four",
+     "s": 35.76
+    },
+    {
+     "w": "of",
+     "s": 36.12
+    },
+    {
+     "w": "them",
+     "s": 36.28
+    }
+   ]
+  },
+  {
+   "s": 36.35,
+   "e": 37.42,
+   "new": false,
+   "words": [
+    {
+     "w": "go",
+     "s": 36.4
+    },
+    {
+     "w": "back",
+     "s": 36.58
+    },
+    {
+     "w": "up.",
+     "s": 36.88
+    }
+   ]
+  },
+  {
+   "s": 41.912,
+   "e": 43.31,
+   "new": false,
+   "words": [
+    {
+     "w": "They",
+     "s": 41.962
+    },
+    {
+     "w": "fix",
+     "s": 42.1
+    },
+    {
+     "w": "new",
+     "s": 42.4
+    },
+    {
+     "w": "ropes.",
+     "s": 42.7
+    }
+   ]
+  },
+  {
+   "s": 43.686,
+   "e": 44.988,
+   "new": false,
+   "words": [
+    {
+     "w": "On",
+     "s": 43.736
+    },
+    {
+     "w": "a",
+     "s": 43.818
+    },
+    {
+     "w": "summit",
+     "s": 43.938
+    },
+    {
+     "w": "day,",
+     "s": 44.298
+    }
+   ]
+  },
+  {
+   "s": 45.008,
+   "e": 45.748,
+   "new": false,
+   "words": [
+    {
+     "w": "the",
+     "s": 45.058
+    },
+    {
+     "w": "people",
+     "s": 45.138
+    },
+    {
+     "w": "who",
+     "s": 45.338
+    },
+    {
+     "w": "know",
+     "s": 45.578
+    }
+   ]
+  },
+  {
+   "s": 45.748,
+   "e": 46.848,
+   "new": false,
+   "words": [
+    {
+     "w": "these",
+     "s": 45.798
+    },
+    {
+     "w": "ropes",
+     "s": 46.078
+    },
+    {
+     "w": "best",
+     "s": 46.378
+    }
+   ]
+  },
+  {
+   "s": 46.848,
+   "e": 48.614,
+   "new": false,
+   "words": [
+    {
+     "w": "are",
+     "s": 46.898
+    },
+    {
+     "w": "rebuilding",
+     "s": 47.238
+    },
+    {
+     "w": "them.",
+     "s": 47.878
+    }
+   ]
+  }
+ ],
+ "bed": [
+  {
+   "file": "sig_cue_01.wav",
+   "gain": -4,
+   "loop": false,
+   "fade_in": 0.002,
+   "fade_out": 0.03,
+   "start": 0.0,
+   "end": null
+  },
+  {
+   "file": "wind_high_01.flac",
+   "gain": -13,
+   "duck_db": 4,
+   "fade_in": 0.05,
+   "fade_out": 0.01,
+   "start": 0.0,
+   "end": 33.111
+  },
+  {
+   "file": "crampons_walk_slow_01.flac",
+   "gain": -16,
+   "duck_db": 4,
+   "start": 0.3,
+   "end": 2.692
+  },
+  {
+   "file": "tape_rewind_01.flac",
+   "gain": -6,
+   "rate": 3.5,
+   "fade_in": 0.005,
+   "fade_out": 0.05,
+   "start": 2.692,
+   "end": 3.692
+  },
+  {
+   "file": "rope_carabiner_02.flac",
+   "gain": -9,
+   "loop": false,
+   "start": 5.282,
+   "end": null
+  },
+  {
+   "file": "pulse_build_01.flac",
+   "offset": 40,
+   "gain": -15,
+   "duck_db": 6,
+   "fade_in": 0.4,
+   "fade_out": 0.01,
+   "ramp": [
+    [
+     4.042,
+     -4
+    ],
+    [
+     23.551,
+     0
+    ],
+    [
+     33.011,
+     3
+    ]
+   ],
+   "start": 4.042,
+   "end": 33.111
+  },
+  {
+   "file": "MUS7_tension.wav",
+   "offset": 6,
+   "gain": -9,
+   "duck_db": 7,
+   "fade_in": 0.5,
+   "fade_out": 0.01,
+   "ramp": [
+    [
+     6.84,
+     -3
+    ],
+    [
+     30.559,
+     2
+    ]
+   ],
+   "start": 6.84,
+   "end": 33.111
+  },
+  {
+   "file": "avalanche_rumble_distant_01.flac",
+   "offset": 1.0,
+   "gain": -16,
+   "duck_db": 5,
+   "fade_out": 0.5,
+   "start": 16.257,
+   "end": 20.045
+  },
+  {
+   "file": "MUS3_fixers.wav",
+   "offset": 0.5,
+   "gain": -7,
+   "duck_db": 6,
+   "fade_in": 0.6,
+   "fade_out": 0.3,
+   "start": 35.411,
+   "end": 50.564
+  },
+  {
+   "file": "carabiner_click_01.flac",
+   "gain": -8,
+   "loop": false,
+   "start": 43.286,
+   "end": null
+  },
+  {
+   "file": "rope_carabiner_03.flac",
+   "gain": -12,
+   "loop": false,
+   "start": 43.336,
+   "end": null
+  },
+  {
+   "file": "wind_summit_01.flac",
+   "gain": -24,
+   "duck_db": 3,
+   "fade_in": 0.5,
+   "start": 35.611,
+   "end": 50.564
+  }
+ ],
+ "loop": true,
+ "title": "You're a Rope Fixer on Manaslu. The Ropes Are Buried. Do You Go?",
+ "silence": [
+  [
+   33.111,
+   33.711
+  ]
+ ],
+ "ff": {
+  "at": 2.692,
+  "dur": 1.0,
+  "glimpse": 41.362,
+  "hold": 0.38
+ },
+ "pinned": {
+  "text": "Go up or wait?",
+  "endText": "Full story: tap the video link ↓",
+  "endAt": 48.664
+ },
+ "cover": {
+  "visual": 0,
+  "title": "YOU ARE A\nROPE FIXER.",
+  "accent": "ROPE FIXER.",
+  "pill": "THE ROPES ARE BURIED. DO YOU GO?"
+ },
+ "context": "MANASLU · SEPT 2022"
+}

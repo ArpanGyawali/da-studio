@@ -36,6 +36,38 @@ is a silent placeholder of its estimated length, its caption outlined.
 - Opening (creator, 9 Nov): her REAL WEF talk video, B&W with grain, lip-synced to her own line (c00). The talk films this line only in a wide stage shot, so the 9:16 frame is a 4x crop around her (face mid-frame, soft); the close shots in the talk carry other words, so they are not used here. Lower third "Hilaree Nelson, 2018" once.
 - Behind the post card (n1a-d07): AI_CLIP_ROPE_BURIED (Reconstruction), darkened, under slope wind (creator, 10 Nov).
 
+## ① HI She said no (Hindi) (`Ep02-Short-1-SheSaidNo-HI`)
+
+- **Length:** 39.4 s. **Post:** day 3. **Pinned question bar:** "4 दिन में क्या बदला?" → "पूरी कहानी हिंदी ऑडियो में भी
+नीचे वीडियो लिंक पर टैप करें ↓"
+- **Title:** उन्होंने कहा "बहुत ख़तरनाक"। 4 दिन बाद वो फिर गईं। (50 chars)
+- **Flash-forward:** 4.2–5.2 s, glimpse of 37.1 s
+- **Loop:** Ends on the split 22 SEP: NO / 26 SEP: ? ("So what changed in four days?") and dissolves into frame 1: the bright summit and "SHE SAID NO.", her voice: "Failure in my line of work…".
+
+| Time | Picture | On screen | Narration | Sources |
+| --- | --- | --- | --- | --- |
+| 0.1–4.1 | media `WEF_C00_V` | title: उन्होंने कहा / ना।; chip: हिलारी नेल्सन, 2018 | WEF c00 (0:00.6–0:04.6): "Failure in my line of work can often mean life or death." — her own voice, frame 1 | WEF talk, 1 Mar 2018 (CC BY) |
+| 4.2–5.2 | media `WEF_C00_V` |  | (no voice) — flash-forward: glimpse of the split, then rewind |  |
+| 5.5–8.9 | AI `ROPE_BURIED` | phone: कल हमने समिट की कोशिश रोक दी, जब लगा कि C3 से C4 जाना बहुत ख़तरनाक है। | **NEW** (recorded): "समिट से चार दिन पहले, वो लौट आई थीं।" | S2, S12, S33 |
+| 9.2–15.8 | AI `ROPE_BURIED` | phone: कल हमने समिट की कोशिश रोक दी, जब लगा कि C3 से C4 जाना बहुत ख़तरनाक है। | **NEW** (recorded): "'कल हमने समिट की कोशिश रोक दी, जब लगा कि सी थ्री से सी फ़ोर जाना, बहुत ख़तरनाक है।'" | S12, S31, S33 |
+| 16.2–19.9 | AI `TURNBACK_FOG2` | calendar | **NEW** (recorded): "फिर, दिन-ब-दिन, ऊपर लौटने की वजहें बढ़ती गईं।" | S3, S11, S27, dossier DP1 |
+| 20.0–23.6 | photo `summit2025` | calendar | (no voice) — three checks land on sound hits: rope, another team, forecast |  |
+| 23.9–29.2 | AI `GOGGLE_RIDGE` | calendar; chip: 10:42, मॉरिसन के अनुसार · ऑपरेटर: 11:30 | **NEW** (recorded): "सुबह दस बजकर बयालीस पर, पार्टनर के मुताबिक़, वो असली चोटी पर खड़ी थीं।" | S2, S24 |
+| 29.6–33.3 | ink | phone: कल हमने समिट की कोशिश रोक दी, जब लगा कि C3 से C4 जाना बहुत ख़तरनाक है। | **NEW** (recorded): "चार दिन पहले, उन्होंने इसे बहुत ख़तरनाक कहा था।" | S12, S33 |
+| 33.3–34.2 | black |  | (no voice) — the held beat: hard cut to digital silence |  |
+| 34.3–36.5 | black | split2: 22 सितंबर | **NEW** (recorded): "चार दिन में, ऐसा क्या बदल गया?" | (question) |
+| 36.5–39.4 | black → dissolve into frame 1 | endprompt: क्या बदला? नीचे बताइए। | (no voice) | |
+
+**Fact flags**
+
+- Hindi version of ① (creator-approved lines, 10 Nov 2026): Hindi dub voice; her WEF voice stays English with a Hindi caption; on-screen text in Hindi; "हिलारी नेल्सन".
+- Her post went up on 23 Sep about the 22 Sep turn-back (S59, factcheck): the phone card says "23 SEP 2022" and her own words ("Yesterday…") place the turn-back on the 22nd; the split and the calendar count from the turn-back (22 SEP), as the episode does.
+- "At 10:42 … by her partner's account" keeps the episode's hedge; the chip adds "the operator said 11:30" (S24).
+- Calendar checks: "A rope to the top." (fixers 15 Sep, S27), "Another team on top." (Harila 22 Sep, S11), "The forecast clears." (forecaster "finally drying out", d18 source): they are on screen only.
+- NEW n1b "Then, day by day, she got more reasons to go back up." (approved 9 Nov): the reasons are the on-screen checks (rope to the top, another team on top, the forecast), each sourced above.
+- Opening (creator, 9 Nov): her REAL WEF talk video, B&W with grain, lip-synced to her own line (c00). The talk films this line only in a wide stage shot, so the 9:16 frame is a 4x crop around her (face mid-frame, soft); the close shots in the talk carry other words, so they are not used here. Lower third "Hilaree Nelson, 2018" once.
+- Behind the post card (n1a-d07): AI_CLIP_ROPE_BURIED (Reconstruction), darkened, under slope wind (creator, 10 Nov).
+
 ## ② Six metres (`Ep02-Short-2-SixMetres`)
 
 - **Length:** 36.8 s. **Post:** day 4. **Pinned question bar:** "Why did 404 come for 6 metres?" → "Full story: tap the video link ↓"
@@ -58,6 +90,36 @@ is a silent placeholder of its estimated length, its caption outlined.
 
 **Fact flags**
 
+- Frame-1 line "Most people who 'climbed' this mountain never reached the top.": the episode's r03 says "for decades almost everyone stopped at a lower point" (S1, S2). Most summits on record were before 2021, so the claim holds for the record as a whole; creator to confirm the wording (it is on screen, not spoken).
+- NEW n2a "For decades, almost everyone stopped here, a few metres below the real top." (approved 9 Nov) follows the episode's r03; "45 years" is not used (that figure is autumn only, r05).
+- "6–7 m" on the ridge with "NOT TO SCALE" (r04: "about six or seven metres higher"; some say 3–6 m).
+- Permits 171 → 404 (r08, S5). Base camp footage is Oct 2023 (V06, CC BY), captioned 2023.
+- "his team" (r11) is Yukta Gurung's fixing team; the date card says "The rope fixers reach the top". No name card over the AI clip.
+
+## ② HI Six metres (Hindi) (`Ep02-Short-2-SixMetres-HI`)
+
+- **Length:** 37.6 s. **Post:** day 4. **Pinned question bar:** "6 मीटर के लिए 404 लोग क्यों आए?" → "पूरी कहानी हिंदी ऑडियो में भी
+नीचे वीडियो लिंक पर टैप करें ↓"
+- **Title:** इस पहाड़ पर 'चढ़ने' वाले ज़्यादातर लोग चोटी तक पहुँचे ही नहीं (61 chars)
+- **Flash-forward:** 2.1–3.1 s, glimpse of 36.5 s
+- **Loop:** Ends on the ridge with the orange dot on the true summit ("Would you climb 8,000 m for 6 more?") and dissolves into frame 1: the summit crest and the opening line.
+
+| Time | Picture | On screen | Narration | Sources |
+| --- | --- | --- | --- | --- |
+| 0.0–2.0 | photo `hellmuth` | title: इस पहाड़ पर / 'चढ़ने' वाले / ज़्यादातर लोग / चोटी तक / पहुँचे ही नहीं।; chip: मनास्लु की चोटी की धार, 2011 | (no voice) — frame-1 text, wind + hit |  |
+| 2.1–3.1 | photo `hellmuth` |  | (no voice) |  |
+| 3.4–8.8 | ink | ridge | **NEW** (recorded): "दशकों तक, लगभग हर कोई यहीं रुक जाता था, असली चोटी से कुछ मीटर नीचे।" | S1, S2, r03-r05 sources |
+| 9.1–12.4 | ink | ridge; stamp: 2022: अब सिर्फ़ / असली चोटी गिनी जाएगी | **NEW** (recorded): "दो हज़ार बाईस से, सिर्फ़ असली चोटी गिनी जाएगी।" | S1, S2 |
+| 12.8–17.4 | media `RM_BC2022` | counter; chip: मनास्लु बेस कैंप, 2023 | **NEW** (recorded): "तो दो हज़ार बाईस में, उन्हीं कुछ मीटर के लिए, रिकॉर्ड भीड़ आई।" | S5 (404 vs 171 permits) |
+| 18.0–21.9 | photo `hellmuth` | counter; chip: मनास्लु की चोटी की धार, 2011 | **NEW** (recorded): "चार सौ लोग, बिना रस्सी, चाकू-सी धार नहीं चढ़ सकते।" | S3 |
+| 22.3–30.5 | AI `FIXERS_NIGHT` | date: 15 सितंबर · रात 8:28; punch: “कमर तक बर्फ़” | **NEW** (recorded): "पंद्रह सितंबर, रात आठ बजकर अट्ठाईस पर, उनकी टीम असली चोटी तक पहुँची, 'भयानक मौसम, और कमर तक बर्फ़ में'।" | S3, S27 |
+| 30.9–33.5 | photo `summit2025` |  | **NEW** (recorded): "अब एक रस्सी, सीधे चोटी तक जाती थी।" | S3 |
+| 33.6–34.4 | ink | ridge | (no voice) |  |
+| 34.4–37.6 | ink → dissolve into frame 1 | end: क्या आप 6 मीटर और के लिए / 8,000 मीटर चढ़ेंगे? | (no voice) | |
+
+**Fact flags**
+
+- Hindi version of ② (creator-approved lines, 10 Nov 2026): Hindi dub voice; her WEF voice stays English with a Hindi caption; on-screen text in Hindi; "हिलारी नेल्सन".
 - Frame-1 line "Most people who 'climbed' this mountain never reached the top.": the episode's r03 says "for decades almost everyone stopped at a lower point" (S1, S2). Most summits on record were before 2021, so the claim holds for the record as a whole; creator to confirm the wording (it is on screen, not spoken).
 - NEW n2a "For decades, almost everyone stopped here, a few metres below the real top." (approved 9 Nov) follows the episode's r03; "45 years" is not used (that figure is autumn only, r05).
 - "6–7 m" on the ridge with "NOT TO SCALE" (r04: "about six or seven metres higher"; some say 3–6 m).
@@ -104,7 +166,8 @@ is a silent placeholder of its estimated length, its caption outlined.
 
 ## ③ HI एक घंटा, दो नाम (Hindi) (`Ep02-Short-3-TwoNames-HI`)
 
-- **Length:** 46.2 s. **Post:** day 3. **Pinned question bar:** "दुनिया ने सिर्फ़ एक नाम क्यों सुना?" → "पूरी कहानी: नीचे वीडियो लिंक पर टैप करें ↓"
+- **Length:** 46.2 s. **Post:** day 3. **Pinned question bar:** "दुनिया ने सिर्फ़ एक नाम क्यों सुना?" → "पूरी कहानी हिंदी ऑडियो में भी
+नीचे वीडियो लिंक पर टैप करें ↓"
 - **Title:** दो मौतें। एक घंटा। दुनिया ने सिर्फ़ एक नाम सुना। (48 chars)
 - **Flash-forward:** 2.1–3.1 s, glimpse of 45.2 s
 - **Loop:** As the English ③; Hindi narration (dub voice), Hindi text and captions.
@@ -167,35 +230,104 @@ is a silent placeholder of its estimated length, its caption outlined.
 - "fresh lines · Sherpa team": the fixers re-laid two-way ropes that morning (S3); her Sherpa team is in k02. The ROPES half is real fixed-rope footage from Manaslu 2016 (V01, CC BY), not that morning.
 - Each clip once (creator, 10 Nov): SKI_TIP_DROP opens (frame 1 matches the cover); ANCHOR_BOOTS only in the ROPES half; GOGGLE_RIDGE in the SKIS half; k09-k11 over real Manaslu fixed rope, climber's own view (V01 Zerain, 2016, CC BY, captioned); "two metal edges" over real 2022 summit-crest footage (PD_V37, Saila Mingma, permission requested, captioned "not them").
 
-## ⑤ You are at Camp 3 (`Ep02-Short-5-Camp3`)
+## ④ HI Two ways down (Hindi) (`Ep02-Short-4-TwoWays-HI`)
 
-- **Length:** 35.6 s. **Post:** day 6. **Pinned question bar:** "Turn back or keep going?" → "Full story: tap the video link ↓"
-- **Title:** You're at Camp 3 on Manaslu. Turn Back or Keep Going? (53 chars)
-- **Flash-forward:** 3.2–4.2 s, glimpse of 29.1 s
-- **Loop:** Ends on "She went back up." / 26 SEP · 10:42 and dissolves into frame 1: Camp 3, "YOU ARE AT CAMP 3".
+- **Length:** 36.9 s. **Post:** day 5. **Pinned question bar:** "रस्सियाँ… या स्की?" → "पूरी कहानी हिंदी ऑडियो में भी
+नीचे वीडियो लिंक पर टैप करें ↓"
+- **Title:** रस्सियाँ या स्की? 8,163 मीटर पर उन्हें चुनना था (47 chars)
+- **Flash-forward:** 2.1–3.1 s, glimpse of 35.8 s
+- **Loop:** Ends on black ("What happened next is still argued about.") and dissolves into frame 1: the rope anchor at her boots and her voice, "You can do it all by yourself."
 
 | Time | Picture | On screen | Narration | Sources |
 | --- | --- | --- | --- | --- |
-| 0.1–3.1 | photo `camp3` | title: YOU ARE / AT CAMP 3.; chip: Manaslu, Camp 3 · about 6,800 m | REUSE x06 (15:14.0–15:17.0): "Put yourself at Camp Three on the twenty-sixth of September." | S2, S31 |
-| 3.2–4.2 | photo `camp3` |  | (no voice) |  |
-| 4.5–8.6 | AI `TURNBACK_FOG` | chip: 22 SEP · she turned back here; phone: Yesterday we ended our summit bid when we decided it was too dangerous to move from C3 to C4. | REUSE x07 (15:17.9–15:21.9): "Four days ago, your instincts told you this slope was too dangerous." | S12, S31 |
-| 9.0–11.8 | media `PRS_CAMP_SNOW` | calendar; chip: A high camp on Manaslu, Sept 2022 | **NEW** (recorded): "It has snowed for fifteen days." | S14 |
-| 12.2–14.1 | photo `summit_sunuwargr` | calendar; chip: the forecast: 21 SEP | REUSE x08 (15:22.7–15:24.6): "Today, the forecast looks better." | S9 |
-| 14.5–16.4 | AI `LINE_C3C4` | calendar; chip: 26 SEP · re-fixed that morning | REUSE x09 (15:25.3–15:27.2): "Fresh ropes are fixed to the top." | S3 |
-| 16.7–19.1 | photo `hellmuth` | calendar; chip: 22 SEP · 2:36 PM; chip: Manaslu summit ridge, 2011 | REUSE d21 (5:16.9–5:19.3): "Another team has already stood on top." | S10, S11 |
-| 19.5–21.4 | photo `PD_WSHERPAS` | calendar; chip: 26 SEP · morning; chip: Climbers on the fixed ropes, Manaslu, Sept 2022 | REUSE x10 (15:27.9–15:29.8): "Almost every other team is climbing." | S31 |
-| 21.8–24.0 | AI `ANCHOR_BOOTS` |  | REUSE x11 (15:30.6–15:32.7): "Your skis are strapped to your pack." | S2 |
-| 24.4–25.7 | AI `GOGGLE_RIDGE` |  | REUSE x12 (15:33.4–15:34.7): "You can walk away." | (decision) |
-| 26.0–27.9 | AI `GOGGLE_RIDGE` |  | REUSE x13 (15:35.3–15:37.1): "Or you can go back up." | (decision) |
-| 28.2–30.8 | AI `GOGGLE_RIDGE` | end: Turn back / or keep going? | (no voice) — Poll sticker moment (creator adds YouTube's Poll at upload) |  |
-| 31.0–32.6 | black | punch: She kept / going. | REUSE d22 (5:21.3–5:22.9): "And she goes back up." | S2, S31 |
-| 32.6–35.6 | black → dissolve into frame 1 | date: 26 SEP · 10:42 | (no voice) | |
+| 0.1–1.7 | AI `SKI_TIP_DROP` | title: उतरने के / दो रास्ते।; chip: हिलारी नेल्सन, 2018 | WEF k08 (8:49.8–8:51.4): "You can do it all by yourself." — her own voice; cut in at 529.80 s (the pause after "partner.") | WEF talk, 2018 (CC BY) |
+| 1.7–2.1 | AI `SKI_TIP_DROP` | title: उतरने के / दो रास्ते।; chip: हिलारी नेल्सन, 2018 | (no voice) |  |
+| 2.1–3.1 | AI `SKI_TIP_DROP` |  | (no voice) |  |
+| 3.4–8.1 | split ANCHOR_BOOTS / GOGGLE_RIDGE | date: 26 सितंबर · 10:42 | **NEW** (recorded): "चोटी से उतरने के दो रास्ते। एक ही इस सफ़र का असली मक़सद था।" | S2, S8 |
+| 8.6–11.8 | media `BG_V01_JUMAR` | chip: मनास्लु पर फ़िक्स्ड रस्सियाँ, 2016 | **NEW** (recorded): "आज, वही रस्सियाँ, उनके पैरों के पास हैं।" | S3 |
+| 12.1–13.1 | media `BG_V01_JUMAR` | chip: मनास्लु पर फ़िक्स्ड रस्सियाँ, 2016 | **NEW** (recorded): "ताज़ा बँधी।" | S3 |
+| 13.3–14.4 | media `BG_V01_JUMAR` | chip: मनास्लु पर फ़िक्स्ड रस्सियाँ, 2016 | **NEW** (recorded): "बर्फ़ में गड़ी।" | S3 |
+| 14.9–21.2 | AI `SKI_BINDING` | chip: मनास्लु की चोटी, 2022 · ये वो नहीं | **NEW** (recorded): "क्लिप खोलने का मतलब है, लाइफ़लाइन छोड़कर, लोहे के दो किनारों पर टिकना, उसी चाकू जैसी धार पर।" | S32, S2 |
+| 21.7–25.5 | AI `RIDGE_PAIR` |  | **NEW** (recorded): "उनकी स्की के नीचे, धार दोनों तरफ़, गहरी गिरती है।" | S32 |
+| 26.0–29.8 | AI `RIDGE_PAIR` | chip: जिम मॉरिसन, उनके पार्टनर, ने बाद में लिखा | **NEW** (recorded): "'पहले मैंने स्की की, और कुछ मोड़ों के बाद, हिलारी पीछे आईं…'" | S2 |
+| 29.9–33.9 | black | chip: जिम मॉरिसन, उनके पार्टनर, ने बाद में लिखा; punch: आगे क्या हुआ, / इस पर आज भी बहस है। | (no voice) — hard cut to black, digital silence; the text lands 1.8 s in |  |
+| 33.9–36.8 | black | punch: आगे क्या हुआ, / इस पर आज भी बहस है। | (no voice) |  |
+| 36.8–36.9 | black → dissolve into frame 1 |  | (no voice) | |
 
 **Fact flags**
 
-- Second person, real facts only (creator, 10 Nov; docs/shorts_growth.md rec. 4): the episode's own closing lines x06-x13 + d21 + d22; one NEW line ("It has snowed for fifteen days.", S14).
-- Time stamps shown are all sourced: 22 SEP turn-back (S12/S31), 22 SEP 2:36 PM another team on top (S10/S11), 26 SEP morning re-fix (S3), forecaster 21 SEP (S9), 26 SEP 10:42 summit by Morrison (S2; operator 11:30). No invented times.
-- Camp 3 still: Commons camp3 (credit as the episode). PRS_CAMP_SNOW (Pasang Rinzee, pending) and PD_WSHERPAS (World Sherpas, permission requested) under the pending rule.
-- Ends on the Poll moment (creator adds YouTube's Poll sticker "Turn back / Keep going" at upload), then the reveal. No fall, no death shown or said.
-- Reveal text "She kept going." (creator, 10 Nov): on 26 Sep she was continuing, not returning; the spoken REUSE d22 stays "And she goes back up.".
+- Hindi version of ④ (creator-approved lines, 10 Nov 2026): Hindi dub voice; her WEF voice stays English with a Hindi caption; on-screen text in Hindi; "हिलारी नेल्सन".
+- Never show or describe the fall: the Short stops on "…Hilaree followed…" (k15, Morrison's words) and cuts to black.
+- "What happened next is still argued about.": the episode says only Morrison gave a full first-hand account and the first reports did not agree with him (f05, f06; S2, S24, S31). Creator to approve the wording (it must not read as blame).
+- "26 SEP · 10:42" = by Morrison's account (the operator said 11:30): the full hedge is in the long video; add "(by Morrison)" to the card if the creator wants it here too.
+- "fresh lines · Sherpa team": the fixers re-laid two-way ropes that morning (S3); her Sherpa team is in k02. The ROPES half is real fixed-rope footage from Manaslu 2016 (V01, CC BY), not that morning.
+- Each clip once (creator, 10 Nov): SKI_TIP_DROP opens (frame 1 matches the cover); ANCHOR_BOOTS only in the ROPES half; GOGGLE_RIDGE in the SKIS half; k09-k11 over real Manaslu fixed rope, climber's own view (V01 Zerain, 2016, CC BY, captioned); "two metal edges" over real 2022 summit-crest footage (PD_V37, Saila Mingma, permission requested, captioned "not them").
+
+## ⑤ You are a rope fixer (`Ep02-Short-5-RopeFixer`)
+
+- **Length:** 50.6 s. **Post:** day 6. **Pinned question bar:** "Go up or wait?" → "Full story: tap the video link ↓"
+- **Title:** You're a Rope Fixer on Manaslu. The Ropes Are Buried. Do You Go? (64 chars)
+- **Flash-forward:** 2.7–3.7 s, glimpse of 41.4 s
+- **Loop:** Ends on the summit ridge with the rope drawn to the top ("…the people who know these ropes best are rebuilding them.") and dissolves into frame 1: head-torches in the night, "YOU ARE A ROPE FIXER."
+
+| Time | Picture | On screen | Narration | Sources |
+| --- | --- | --- | --- | --- |
+| 0.1–2.6 | AI `FIXERS_NIGHT` | title: YOU ARE A / ROPE FIXER.; chip: 26 SEP · MORNING | **NEW** (recorded): "You are a rope fixer on Manaslu." | S3, S27 |
+| 2.7–3.7 | AI `FIXERS_NIGHT` | chip: 26 SEP · MORNING | (no voice) |  |
+| 4.0–6.5 | AI `ROPE_BURIED` | chip: 26 SEP · MORNING | **NEW** (recorded): "Days of snow have buried your ropes." | S3 |
+| 6.8–12.6 | media `PRS_CAMP_SNOW` | quote: "…had buried the rope and made it dangerous." | REUSE t03 (6:57.8–7:03.6): "Their company, Elite Exped, says it plainly: the snow "had buried the rope and made it dangerous."" | S3 |
+| 13.0–15.9 | media `PRS_CAMP_SNOW` | date: 15 DAYS; chip: A high camp on Manaslu, Sept 2022 | **NEW** (recorded): "It has snowed for fifteen days." | S14 |
+| 16.3–19.6 | photo `RM_SOUTH_FACE` | chip: That morning, the slope between Camp 3 and Camp 4 released (~11:30) | **NEW** (recorded): "Below you, the slopes are heavy with new snow." | S8, S14, S23 |
+| 20.0–23.2 | photo `PD_WSHERPAS` | chip: That morning, the slope between Camp 3 and Camp 4 released (~11:30); chip: Climbers on the fixed ropes, Manaslu, Sept 2022 | **NEW** (recorded): "Today, climbers from almost every team will need them." | S31 |
+| 23.6–30.1 | AI `FIXERS_NIGHT` | chip: 15 SEP · 8:28 PM | **NEW** (recorded): "Eleven days ago, your team opened the way to the true summit, at night, in waist-deep snow." | S3, S27 |
+| 30.6–33.0 | AI `ANCHOR_BOOTS` |  | **NEW** (recorded): "Do you go back up, or wait?" | (decision) |
+| 33.2–35.4 | AI `ANCHOR_BOOTS` | end: Go up / or wait? | (no voice) |  |
+| 35.6–37.2 | media `RM_FIXERS` | punch: They went.; chip: 26 SEP · MORNING | REUSE t04 (7:04.2–7:05.8): "So four of them go back up." | S3 |
+| 37.5–41.6 | media `RM_FIXERS` | chip: 26 SEP · MORNING; facts | REUSE t05a (7:06.4–7:10.5): "Pam Dorjee, Karma Gelje, Pasang Nima, Dawa Chettar." | S3 |
+| 42.0–43.2 | media `BG_V01_JUMAR` | facts; chip: Fixed ropes on Manaslu, 2016 | REUSE t10 (7:14.2–7:15.5): "They fix new ropes." | S3 |
+| 43.7–48.4 | photo `summit2025` |  | REUSE t13 (7:20.9–7:25.5): "On a summit day, the people who know these ropes best are rebuilding them." | S3 |
+| 48.4–50.6 | photo `summit2025` → dissolve into frame 1 |  | (no voice) | |
+
+**Fact flags**
+
+- Second person, real facts only (creator, 10 Nov): the four fixers re-summited on the morning of 26 Sep because snow "had buried the rope and made it dangerous" and fixed separate up and down lines (S3, Elite Exped). They were from Yukta Gurung's team that opened the true summit on 15 Sep at 8:28 pm in waist-deep snow (S3, S27). 15 days of snow (S14). "Almost every team" (S31).
+- "Morning", not "before dawn"; "days of snow", not "overnight": as the sources say. No fixer is said or shown to be hurt; the chip "That morning, the slope between Camp 3 and Camp 4 released (~11:30)" (S23, S12) is the real avalanche risk that day.
+- Names on screen: Pam Dorjee · Karma Gelje · Pasang Nima · Dawa Chettar, each "Sherpa" (S3).
+- Visuals: FIXERS_NIGHT ×2, ROPE_BURIED ×1, ANCHOR_BOOTS ×2 (Reconstruction); real: V01 Zerain 2016 (CC BY), Pasang Rinzee high camp (pending), ylu2MmB7BWc slope (permitted), World Sherpas photo (requested). Poll sticker at upload on the vote beat.
+- Trimmed for pace (10 Nov): F2 "It is the morning of the twenty-sixth of September." is shown as the clock chip "26 SEP · MORNING" instead of spoken; t11/t12 (one line up, one line down) are an on-screen stamp.
+
+## ⑤ HI You are a rope fixer (Hindi) (`Ep02-Short-5-RopeFixer-HI`)
+
+- **Length:** 51.9 s. **Post:** day 6. **Pinned question bar:** "ऊपर जाएँ या रुकें?" → "पूरी कहानी हिंदी ऑडियो में भी
+नीचे वीडियो लिंक पर टैप करें ↓"
+- **Title:** आप मनास्लु पर रोप फ़िक्सर हैं। रस्सियाँ दबी हैं। क्या आप जाएँगे? (64 chars)
+- **Flash-forward:** 2.6–3.6 s, glimpse of 42.6 s
+- **Loop:** Ends on the summit ridge with the rope drawn to the top ("…the people who know these ropes best are rebuilding them.") and dissolves into frame 1: head-torches in the night, "YOU ARE A ROPE FIXER."
+
+| Time | Picture | On screen | Narration | Sources |
+| --- | --- | --- | --- | --- |
+| 0.1–2.5 | AI `FIXERS_NIGHT` | title: आप हैं / रोप फ़िक्सर।; chip: 26 सितंबर · सुबह | **NEW** (recorded): "आप मनास्लु पर रस्सियाँ लगाने वाले हैं।" | S3, S27 |
+| 2.6–3.6 | AI `FIXERS_NIGHT` | chip: 26 सितंबर · सुबह | (no voice) |  |
+| 4.0–6.9 | AI `ROPE_BURIED` | chip: 26 सितंबर · सुबह | **NEW** (recorded): "कई दिनों की बर्फ़ ने आपकी रस्सियाँ दबा दी हैं।" | S3 |
+| 7.3–13.2 | media `PRS_CAMP_SNOW` | quote: “…रस्सी दबाकर, ख़तरनाक बना दी थी।” | **NEW** (recorded): "उनकी कंपनी एलीट एक्सपेड साफ़ कहती है, बर्फ़ ने 'रस्सी दबाकर, ख़तरनाक बना दी थी'।" | S3 |
+| 13.5–15.4 | media `PRS_CAMP_SNOW` | date: 15 दिन; chip: मनास्लु का ऊँचा कैंप, सितंबर 2022 | **NEW** (recorded): "पंद्रह दिन से बर्फ़ गिर रही है।" | S14 |
+| 15.8–19.6 | photo `RM_SOUTH_FACE` | chip: उसी सुबह, कैंप 3 और 4 के बीच की ढलान टूटी (~11:30) | **NEW** (recorded): "आपके नीचे, ढलानों पर ताज़ा बर्फ़ का भारी बोझ है।" | S8, S14, S23 |
+| 20.0–24.3 | photo `PD_WSHERPAS` | chip: उसी सुबह, कैंप 3 और 4 के बीच की ढलान टूटी (~11:30); chip: फ़िक्स्ड रस्सियों पर पर्वतारोही, मनास्लु, सितंबर 2022 | **NEW** (recorded): "आज, लगभग हर टीम के पर्वतारोहियों को उनकी ज़रूरत होगी।" | S31 |
+| 24.7–31.0 | AI `FIXERS_NIGHT` | chip: 15 सितंबर · रात 8:28 | **NEW** (recorded): "ग्यारह दिन पहले, आपकी टीम ने रात में, कमर तक बर्फ़ में, असली चोटी तक रास्ता खोला था।" | S3, S27 |
+| 31.5–34.2 | AI `ANCHOR_BOOTS` |  | **NEW** (recorded): "क्या आप फिर ऊपर जाएँगे, या रुकेंगे?" | (decision) |
+| 34.4–36.6 | AI `ANCHOR_BOOTS` | end: ऊपर जाएँ / या रुकें? | (no voice) |  |
+| 36.8–38.6 | media `RM_FIXERS` | punch: वो गए।; chip: 26 सितंबर · सुबह | **NEW** (recorded): "तो चार, फिर ऊपर जाते हैं।" | S3 |
+| 38.9–42.8 | media `RM_FIXERS` | chip: 26 सितंबर · सुबह; facts | **NEW** (recorded): "पाम दोर्जी, कर्मा गेल्जे, पासाङ निमा, दावा छेतर।" | S3 |
+| 43.2–44.8 | media `BG_V01_JUMAR` | facts; chip: मनास्लु पर फ़िक्स्ड रस्सियाँ, 2016 | **NEW** (recorded): "ताज़ा रस्सियाँ बाँधते हैं।" | S3 |
+| 45.3–49.7 | photo `summit2025` |  | **NEW** (recorded): "समिट के दिन, रस्सियों के उस्ताद ही, उन्हें फिर बाँध रहे हैं।" | S3 |
+| 49.7–51.9 | photo `summit2025` → dissolve into frame 1 |  | (no voice) | |
+
+**Fact flags**
+
+- Hindi version of ⑤ (creator-approved lines, 10 Nov 2026): Hindi dub voice; her WEF voice stays English with a Hindi caption; on-screen text in Hindi; "हिलारी नेल्सन".
+- Second person, real facts only (creator, 10 Nov): the four fixers re-summited on the morning of 26 Sep because snow "had buried the rope and made it dangerous" and fixed separate up and down lines (S3, Elite Exped). They were from Yukta Gurung's team that opened the true summit on 15 Sep at 8:28 pm in waist-deep snow (S3, S27). 15 days of snow (S14). "Almost every team" (S31).
+- "Morning", not "before dawn"; "days of snow", not "overnight": as the sources say. No fixer is said or shown to be hurt; the chip "That morning, the slope between Camp 3 and Camp 4 released (~11:30)" (S23, S12) is the real avalanche risk that day.
+- Names on screen: Pam Dorjee · Karma Gelje · Pasang Nima · Dawa Chettar, each "Sherpa" (S3).
+- Visuals: FIXERS_NIGHT ×2, ROPE_BURIED ×1, ANCHOR_BOOTS ×2 (Reconstruction); real: V01 Zerain 2016 (CC BY), Pasang Rinzee high camp (pending), ylu2MmB7BWc slope (permitted), World Sherpas photo (requested). Poll sticker at upload on the vote beat.
+- Trimmed for pace (10 Nov): F2 "It is the morning of the twenty-sixth of September." is shown as the clock chip "26 SEP · MORNING" instead of spoken; t11/t12 (one line up, one line down) are an on-screen stamp.
 

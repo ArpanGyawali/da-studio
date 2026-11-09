@@ -6,7 +6,7 @@ FF=/data/gpfs/projects/punim0406/anaconda3/envs/node22/lib/python3.11/site-packa
 D=/data/gpfs/projects/punim0406/da_shorts/ep02
 mkdir -p "$D/final"
 declare -A SLUG=([Ep02-Short-1-SheSaidNo]=s1_saidno [Ep02-Short-2-SixMetres]=s2_sixmetres [Ep02-Short-3-TwoNames]=s3_twonames
-                 [Ep02-Short-4-TwoWays]=s4_twoways [Ep02-Short-5-Camp3]=s5_camp3 [Ep02-Short-3-TwoNames-HI]=s3_twonames_hi)
+                 [Ep02-Short-4-TwoWays]=s4_twoways [Ep02-Short-5-RopeFixer]=s5_fixer [Ep02-Short-1-SheSaidNo-HI]=s1_saidno_hi [Ep02-Short-2-SixMetres-HI]=s2_sixmetres_hi [Ep02-Short-4-TwoWays-HI]=s4_twoways_hi [Ep02-Short-5-RopeFixer-HI]=s5_fixer_hi [Ep02-Short-3-TwoNames-HI]=s3_twonames_hi)
 for id in ${IDS:-"${!SLUG[@]}"}; do
   pic="$D/video/${id}_picture.mp4"
   [ -s "$pic" ] || { echo "missing $pic"; continue; }

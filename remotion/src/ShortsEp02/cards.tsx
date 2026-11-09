@@ -256,7 +256,7 @@ const Calendar: React.FC<{ c: Card }> = ({ c }) => {
       <div style={{ position: "absolute", left: (V.W - 420) / 2, top: Z.top, width: 420, perspective: 900, display: c.noDate ? "none" : "block" }}>
         <div style={{ borderRadius: 26, overflow: "hidden", boxShadow: "0 20px 50px rgba(0,0,0,0.6)", transform: `rotateX(${flip * 80}deg)`, transformOrigin: "50% 0%" }}>
           <div style={{ height: 64, background: d.accent ? C.orange : C.glacier, color: d.accent ? C.ink : C.white, fontFamily: FONT, fontWeight: 900, fontSize: 36, letterSpacing: 6, display: "flex", alignItems: "center", justifyContent: "center" }}>2022</div>
-          <div style={{ height: 170, background: "rgba(238,244,248,0.97)", color: C.paperInk, fontFamily: FONT, fontWeight: 900, fontSize: 112, letterSpacing: -3, display: "flex", alignItems: "center", justifyContent: "center", fontVariantNumeric: "tabular-nums" }}>{d.text}</div>
+          <div style={{ height: 170, background: "rgba(238,244,248,0.97)", color: C.paperInk, fontFamily: FONT, fontWeight: 900, fontSize: Math.min(112, fitSize([d.text], 900, 380, 112, -3)), letterSpacing: -3, display: "flex", alignItems: "center", justifyContent: "center", fontVariantNumeric: "tabular-nums" }}>{d.text}</div>
         </div>
       </div>
       <div style={{ position: "absolute", left: 100, top: c.itemsTop ?? 700, width: 840, opacity: itemsO }}>
@@ -287,6 +287,8 @@ const Ridge: React.FC<{ c: Card }> = ({ c }) => {
   const o = useInOut(0.3, 0.25, Boolean(c.instant));
   const dotMode = c.mode === "dot";
   const draw = dotMode ? 1 : ramp(t, 0, 1.0);
+  // labels can be translated per Short (the Hindi versions): c.l = {fore, top, most, gap, scale}
+  const L0 = { fore: "FORE-SUMMIT", top: "TRUE SUMMIT", most: "where most stopped", gap: "6–7 m", scale: "NOT TO SCALE", ...(c.l ?? {}) };
   const fore = { x: 420, y: 740 };
   const top = { x: 700, y: 600 };
   const path = "M 40 1060 C 160 1000, 280 860, 360 780 S 400 742, 420 740 C 470 742, 520 770, 560 742 S 650 640, 700 600 C 760 640, 860 820, 1040 1000";
@@ -318,14 +320,14 @@ const Ridge: React.FC<{ c: Card }> = ({ c }) => {
           <line x1={fore.x} y1={fore.y} x2={830} y2={fore.y} stroke={C.mist} strokeWidth={3} strokeDasharray="10 10" />
           <line x1={top.x} y1={top.y} x2={830} y2={top.y} stroke={C.orange} strokeWidth={3} strokeDasharray="10 10" />
           <line x1={820} y1={top.y} x2={820} y2={top.y + (fore.y - top.y) * mark} stroke={C.white} strokeWidth={6} />
-          {label("6–7 m", 842, 690, C.white, mark, 60)}
-          {label("NOT TO SCALE", 842, 724, C.mist, mark, 26)}
+          {label(L0.gap, 842, 690, C.white, mark, 60)}
+          {label(L0.scale, 842, 724, C.mist, mark, 26)}
         </g>
         <circle cx={fore.x} cy={fore.y} r={16} fill={C.slate} stroke="rgba(4,6,10,0.9)" strokeWidth={4} opacity={draw} />
-        {label("FORE-SUMMIT", 210, 830, C.mist, draw, 36)}
-        {dotMode ? null : label("where most stopped", 210, 872, C.mist, mark, 32)}
+        {label(L0.fore, 210, 830, C.mist, draw, 36)}
+        {dotMode ? null : label(L0.most, 210, 872, C.mist, mark, 32)}
         <circle cx={top.x} cy={top.y} r={18 * pulse} fill={topGlow > 0 ? C.orange : C.slate} stroke="rgba(4,6,10,0.9)" strokeWidth={4} opacity={draw} style={{ filter: topGlow > 0 ? `drop-shadow(0 0 ${22 * topGlow}px ${C.orange})` : "none" }} />
-        {label("TRUE SUMMIT", 600, 560, topGlow > 0 ? C.orange : C.white, draw, 44)}
+        {label(L0.top, 600, 560, topGlow > 0 ? C.orange : C.white, draw, 44)}
         {dotMode ? null : (
           <g opacity={draw * (walk > 0 ? 1 : 0)}>
             <circle cx={wx} cy={wy - 26} r={12} fill={C.ice} stroke="rgba(4,6,10,0.9)" strokeWidth={3} />

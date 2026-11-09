@@ -45,7 +45,11 @@ def asr(f):
 
 
 out = {}
+prev = json.load(open(HERE / "takes_hi.json")) if (HERE / "takes_hi.json").exists() else {}
 for lid, text in H.NEW.items():
+    if lid in prev and prev[lid].get("take", "").startswith(lid + "_s") and (HERE / f"{lid}.wav").exists():
+        out[lid] = prev[lid]   # already picked (and trimmed): keep
+        continue
     rows = []
     for f in sorted(H.TAKES.glob(f"{lid}_s*.wav")):
         heard, ws = asr(f)
@@ -54,10 +58,30 @@ for lid, text in H.NEW.items():
     med = statistics.median(r["dur"] for r in rows)
     best = sorted(rows, key=lambda r: (round(r["cer"], 2), abs(r["dur"] - med)))[0]
     dst = HERE / f"{lid}.wav"
-    dst.write_bytes(best["f"].read_bytes())
+    # trim the take's edges (-45 dB, 50 ms before / 120 ms after) and shift its word times
+    with wave.open(str(best["f"])) as w:
+        sr = w.getframerate()
+        x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float64) / 32768
+    e = np.convolve(np.abs(x), np.ones(int(0.01 * sr)) / int(0.01 * sr), "same")
+    idx = np.where(e > 10 ** (-45 / 20))[0]
+    a, b = max(0, idx[0] - int(0.05 * sr)), min(len(x), idx[-1] + int(0.12 * sr))
+    y = x[a:b].copy()
+    n = int(0.01 * sr)
+    y[:n] *= np.linspace(0, 1, n)
+    y[-n:] *= np.linspace(1, 0, n)
+    with wave.open(str(dst), "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
+        w.writeframes((np.clip(y, -1, 1) * 32767).astype(np.int16).tobytes())
+    off = a / sr
+    best["dur"] = len(y) / sr
+    best["words"] = [{**w, "s": max(0.0, w["s"] - off), "e": max(0.05, w["e"] - off)} for w in best["words"]]
     out[lid] = {"file": f"../voice_hi/{lid}.wav", "take": best["f"].stem, "dur": round(best["dur"], 3), "cer": round(best["cer"], 3),
                 "heard": best["heard"], "words": [{"s": w["s"], "e": w["e"]} for w in best["words"]], "text": text}
-for lid in H.REUSE:
+TEXT.update(H.PARTIAL)
+for lid in list(H.REUSE) + list(H.PARTIAL):
+    if lid in prev and prev[lid].get("take") == "dub stem":
+        out[lid] = prev[lid]
+        continue
     f = HERE / f"{lid}.wav"
     heard, ws = asr(f)
     out[lid] = {"file": f"../voice_hi/{lid}.wav", "take": "dub stem", "dur": round(dur(f), 3), "cer": round(cer(TEXT[lid], heard), 3),

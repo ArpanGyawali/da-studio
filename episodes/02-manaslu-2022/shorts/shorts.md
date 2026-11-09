@@ -1,6 +1,6 @@
 # Shorts from episode 02: Manaslu 2022 (final candidates, 9 Nov 2026)
 
-Five English Shorts + one Hindi Short (10 Nov 2026: ⑤ "You are at Camp 3" and the Hindi ③ added; 9 Nov 2026: the former ③ "Same hour" and ④ "The smiling Buddha" are merged into one ③; the former ⑤ is now ④), built from the final narration v5.5 (voice stems of mix v5) and the episode's own score and SFX.
+Five English Shorts + their five Hindi versions (10 Nov 2026: ⑤ is now "You are a rope fixer"; Hindi versions of all five; 9 Nov 2026: the former ③ "Same hour" and ④ "The smiling Buddha" are merged into one ③; the former ⑤ is now ④), built from the final narration v5.5 (voice stems of mix v5) and the episode's own score and SFX.
 **Status:** the 11 NEW lines were approved on 9 Nov 2026 (wording below) and recorded with the episode's A+ voice
 (Chatterbox from the synthetic Kokoro am_onyx voice, never the creator's clone), 8 takes each, word check + pitch/pace
 match; all five Shorts are rendered with them. Nothing is committed.
@@ -8,12 +8,22 @@ Second-by-second scripts: `shorts_scripts.md` (generated). The only file to edit
 
 | # | Title (≤ 60 chars) | Pinned question bar → end | Frame-1 hook | Length | Post |
 | --- | --- | --- | --- | --- | --- |
-| ③ | Two Deaths. One Hour. The World Only Heard of One. | "Why did the world hear only one name?" | Sandip's real avalanche, 26 Sep 2022 + "ONE HOUR. TWO NAMES." | 43.0 s | **Day 2** |
+| ③ | Two Deaths. One Hour. The World Only Heard of One. | "Why did the world hear only one name?" | Sandip's real avalanche + "ONE HOUR. TWO NAMES." | 43.0 s | **Day 2** |
+| ③ HI | दो मौतें। एक घंटा। दुनिया ने सिर्फ़ एक नाम सुना। | "दुनिया ने सिर्फ़ एक नाम क्यों सुना?" | same + "एक घंटा। दो नाम।" | 46.2 s | **Day 2, evening IST** |
 | ① | She Said "Too Dangerous." 4 Days Later She Went Back. | "What changed in 4 days?" | her real WEF talk, B&W, lip-synced + "SHE SAID NO." | 38.6 s | **Day 3** |
-| ③ HI | दो मौतें। एक घंटा। दुनिया ने सिर्फ़ एक नाम सुना। | "दुनिया ने सिर्फ़ एक नाम क्यों सुना?" | same avalanche + "एक घंटा। दो नाम।" | 46.2 s | **Day 3, evening India time (~7–9 pm IST)** |
-| ② | Most People Who 'Climbed' This Mountain Never Reached the Top | "Why did 404 come for 6 metres?" | summit-ridge photo + the opening line on screen | 36.8 s | Day 4 |
-| ④ | Ropes or Skis? She Had to Choose at 8,163 m | "Ropes… or skis?" | ski tips over the drop + "TWO WAYS DOWN." + her own voice | 36.7 s | Day 5 |
-| ⑤ | You're at Camp 3 on Manaslu. Turn Back or Keep Going? | "Turn back or keep going?" | real Camp 3 + "YOU ARE AT CAMP 3." | 35.7 s | Day 6 |
+| ① HI | उन्होंने कहा "बहुत ख़तरनाक"। 4 दिन बाद वो फिर गईं। | "4 दिन में क्या बदला?" | same (her voice in English, Hindi caption) + "उन्होंने कहा ना।" | 39.4 s | Day 3, evening IST |
+| ② | Most People Who 'Climbed' This Mountain Never Reached the Top | "Why did 404 come for 6 metres?" | summit-ridge photo + the opening line | 36.8 s | Day 4 |
+| ② HI | इस पहाड़ पर 'चढ़ने' वाले ज़्यादातर लोग चोटी तक पहुँचे ही नहीं | "6 मीटर के लिए 404 लोग क्यों आए?" | same, Hindi line | 37.6 s | Day 4, evening IST |
+| ④ | Ropes or Skis? She Had to Choose at 8,163 m | "Ropes… or skis?" | ski tips over the drop + "TWO WAYS DOWN." + her voice | 36.7 s | Day 5 |
+| ④ HI | रस्सियाँ या स्की? 8,163 मीटर पर उन्हें चुनना था | "रस्सियाँ… या स्की?" | same + "उतरने के दो रास्ते।" | 36.9 s | Day 5, evening IST |
+| ⑤ | You're a Rope Fixer on Manaslu. The Ropes Are Buried. Do You Go? | "Go up or wait?" | head-torches at night + "YOU ARE A ROPE FIXER." | 50.6 s | Day 6 |
+| ⑤ HI | आप मनास्लु पर रोप फ़िक्सर हैं। रस्सियाँ दबी हैं। क्या आप जाएँगे? | "ऊपर जाएँ या रुकें?" | same + "आप हैं रोप फ़िक्सर।" | 51.9 s | Day 6, evening IST |
+
+The former ⑤ "You are at Camp 3" (overlapped ① on the same decision) is retired: `final/Ep02-Short-5-Camp3_v1.mp4`, not for posting.
+⑤ and ⑤ HI: add YouTube's **Poll sticker** ("Go up" / "Wait"; Hindi "ऊपर जाएँ" / "रुकें") on the vote beat (~29–32 s).
+
+**Hindi end text (creator, 10 Nov):** "पूरी कहानी हिंदी ऑडियो में भी / नीचे वीडियो लिंक पर टैप करें ↓" (two lines in the pinned bar).
+**Hindi descriptions** (Studio, each Hindi Short): first line "पूरी डॉक्यूमेंट्री हिंदी ऑडियो के साथ: ऊपर वीडियो लिंक पर टैप करें, फिर ⚙ → ऑडियो ट्रैक → हिंदी।", then the pinned comment text.
 
 ⑤ title A/B alternative (note only): "4 Days Ago You Said "Too Dangerous." Now?"
 
@@ -31,7 +41,7 @@ radio crackle + one heartbeat thump, cut from the episode's own SFX (`da_shorts/
 **⑤ at upload:** add YouTube's **Poll sticker** ("Turn back" / "Keep going") on the "Turn back or keep going? Vote ↓"
 beat (~27–30 s); the reveal follows ("She kept going." · 26 SEP · 10:42, by Morrison).
 
-Long video on day 1. Long video day 1; ③ (merged) and ① are the strongest two (days 2–3); the Hindi ③ on day 3 evening India time as a separate upload (Hindi title + description; Related video = the long episode, which has the Hindi dub); ② day 4, ④ day 5, ⑤ day 6 (Shorts within 3 days of the long
+Long video on day 1. Long video day 1; ③ (merged) and ① are the strongest two (days 2–3); ② day 4, ④ day 5, ⑤ (rope fixer) day 6. Each Hindi version goes out the same day, in the evening India time (~7–9 pm IST), as a separate upload (Hindi title + description; Related video = the long episode, which has the Hindi dub) (Shorts within 3 days of the long
 video send it the most viewers). Set each Short's **Related video** to the full episode; tick **altered or synthetic
 content** (AI narration voice, AI reconstructions); upload the matching cover (`da_shorts/ep02/covers/`) if Studio
 offers a Shorts thumbnail. Facebook/Instagram Reels: same files (all > 10 s).
@@ -63,12 +73,24 @@ On the true summit of Manaslu there were two ways down: the fresh ropes with her
 Ropes or skis: what would you have done?
 Rope footage: Alberto Zerain / 2x14x8000 (CC BY). Her voice: World Economic Forum (CC BY).
 
-**③ HI** ▼ पूरी डॉक्यूमेंट्री: ऊपर वीडियो लिंक पर टैप करें (हिंदी ऑडियो के साथ)। 26 सितंबर 2022 को मनास्लु पर, दो अलग हादसों में, क़रीब एक घंटे के अंदर दो लोगों की जान गई। एक नाम दुनिया भर में छपा। दूसरे थे अनुप राई, 34 साल, संखुवासभा से, चार बार एवरेस्ट के शिखर पर। दुनिया ने सिर्फ़ एक नाम क्यों सुना? उनका नाम याद रखिए।
+**③ HI** ▼ पूरी डॉक्यूमेंट्री हिंदी ऑडियो के साथ: वीडियो सेटिंग्स ⚙ → ऑडियो ट्रैक → हिंदी (ऊपर वीडियो लिंक पर टैप करें)। 26 सितंबर 2022 को मनास्लु पर, दो अलग हादसों में, क़रीब एक घंटे के अंदर दो लोगों की जान गई। एक नाम दुनिया भर में छपा। दूसरे थे अनुप राई, 34 साल, संखुवासभा से, चार बार एवरेस्ट के शिखर पर। दुनिया ने सिर्फ़ एक नाम क्यों सुना? उनका नाम याद रखिए।
 वीडियो: Mountaineer Sandip (एवलांच); Pasang Rinzee Sherpa (हेलिकॉप्टर)। अनुप राई की फ़ोटो: Abiral Rai। नक्शा: Copernicus DEM (ESA/Airbus)। नैरेशन AI आवाज़ में है।
 
+**① HI** ▼ पूरी डॉक्यूमेंट्री हिंदी ऑडियो के साथ: वीडियो सेटिंग्स ⚙ → ऑडियो ट्रैक → हिंदी (ऊपर वीडियो लिंक पर टैप करें)। 22 सितंबर 2022 को हिलारी नेल्सन मनास्लु पर लौट आईं: "बहुत ख़तरनाक", उन्होंने लिखा। चार दिन बाद वो उसी ढलान पर फिर चढ़ीं और असली चोटी तक पहुँचीं। 4 दिन में क्या बदला? आप क्या करते?
+फ़ोटो: Sunuwargr, AngeliSherpa (CC BY-SA 4.0)। उनकी आवाज़ और वीडियो: World Economic Forum (CC BY)। AI पुनर्निर्माण स्क्रीन पर लिखे हैं; नैरेशन AI आवाज़ में है।
+
+**② HI** ▼ पूरी डॉक्यूमेंट्री हिंदी ऑडियो के साथ: वीडियो सेटिंग्स ⚙ → ऑडियो ट्रैक → हिंदी (ऊपर वीडियो लिंक पर टैप करें)। दशकों तक लगभग हर कोई मनास्लु की असली चोटी से कुछ मीटर नीचे रुक जाता था। 2022 से सिर्फ़ असली चोटी गिनी गई, और नेपाल ने रिकॉर्ड 404 परमिट दिए। क्या आप 6 मीटर और के लिए 8,000 मीटर चढ़ेंगे?
+फ़ोटो: 8848hehe, AngeliSherpa (CC BY-SA 4.0)। बेस कैंप वीडियो: Marc Grün (CC BY)। नैरेशन AI आवाज़ में है।
+
+**④ HI** ▼ पूरी डॉक्यूमेंट्री हिंदी ऑडियो के साथ: वीडियो सेटिंग्स ⚙ → ऑडियो ट्रैक → हिंदी (ऊपर वीडियो लिंक पर टैप करें)। मनास्लु की असली चोटी पर उतरने के दो रास्ते थे: शेरपा टीम के साथ ताज़ा रस्सियाँ, या चोटी से ही स्की। आप क्या चुनते?
+वीडियो: Alberto Zerain / 2x14x8000 (CC BY); Saila Mingma (2022, चोटी)। उनकी आवाज़: World Economic Forum (CC BY)। AI पुनर्निर्माण स्क्रीन पर लिखे हैं; नैरेशन AI आवाज़ में है।
+
+**⑤ HI** ▼ पूरी डॉक्यूमेंट्री हिंदी ऑडियो के साथ: वीडियो सेटिंग्स ⚙ → ऑडियो ट्रैक → हिंदी (ऊपर वीडियो लिंक पर टैप करें)। 26 सितंबर 2022 की सुबह, बर्फ़ ने मनास्लु की रस्सियाँ दबा दी थीं। एलीट एक्सपेड के चार रोप फ़िक्सर फिर ऊपर गए और नई रस्सियाँ लगाईं, एक ऊपर जाने की, एक नीचे आने की: पाम दोर्जी, कर्मा गेल्जे, पासाङ निमा और दावा छेतर शेरपा। आप होते तो जाते या रुकते? वोट करें।
+वीडियो: Alberto Zerain (CC BY), Pasang Rinzee Sherpa, Mount Everest 8848.86M; फ़ोटो: World Sherpas, Sunuwargr। AI पुनर्निर्माण स्क्रीन पर लिखे हैं; नैरेशन AI आवाज़ में है।
+
 **⑤** ▼ Full documentary: tap the video link above the comments.
-You're at Camp 3 on Manaslu, 26 September 2022. Four days ago you turned back: "too dangerous". Now the forecast looks better, a rope runs to the top, another team has already stood there. Turn back or keep going? Vote, then watch what she chose.
-Photos: Camp 3 (Commons, as the episode); 8848hehe (CC BY-SA 4.0); Sunuwargr (CC BY-SA 4.0); World Sherpas (fixed ropes, Sept 2022). Video: Pasang Rinzee Sherpa (high camp). AI reconstructions are labelled; narration is an AI voice.
+You're a rope fixer on Manaslu, 26 September 2022. Days of snow have buried the ropes. Four of Elite Exped's fixers went back up and laid new lines, one up, one down: Pam Dorjee, Karma Gelje, Pasang Nima and Dawa Chettar Sherpa. Would you have gone? Vote.
+Video: Alberto Zerain / 2x14x8000 (CC BY); Pasang Rinzee Sherpa (high camp). Photos: World Sherpas (fixed ropes, Sept 2022); Manaslu from the air (Commons); AngeliSherpa (CC BY-SA 4.0). AI reconstructions are labelled; narration is an AI voice.
 
 (Every comment ends with the same line as the long video: "AI reconstructions are labelled on screen; narration is an
 AI voice.")
@@ -115,6 +137,67 @@ s3a (③ n3a) uses a second round, **s3a2 / s6007** (A+ [SLOW] settings: cfg 0.1
 (CER 0.07), n3b s6007 (0.10), n3c s6007 (0.22); six lines (h02, a04, a05, a07, a11, a13) cut from the dub's dialogue stem
 (`da_dub_hi/ep02/ep02_dialog_hi.flac`, wording as `dub_hi/lines_hi.py`; Whisper-small CER 0.13–0.29 on them, its normal
 noise level for this voice). A native-speaker listen is still advised.
+
+
+**⑤ rope fixer (approved 10 Nov), recorded:**
+
+| Id | Line | Take | Length | Rate |
+| --- | --- | --- | --- | --- |
+| f1 | You are a rope fixer on Manaslu. | s4007 | 2.49 s | 183 wpm |
+| f3 | Days of snow have buried your ropes. | s6007 | 2.45 s | 190 wpm |
+| f6 | Below you, the slopes are heavy with new snow. | s4007 | 3.39 s | 167 wpm |
+| f4 | Today, climbers from almost every team will need them. | s6007 | 3.11 s | 188 wpm |
+| f5 | Eleven days ago, your team opened the way to the true summit, at night, in waist-deep snow. | s6007 | 6.51 s | 172 wpm |
+| f7 | Do you go back up, or wait? | s4007 | 2.45 s | 192 wpm |
+| f2 | It is the morning of the twenty-sixth of September. | recorded, not used (shown as the clock chip, for pace) | | |
+
+**Hindi lines (approved 10 Nov; voice_hi/takes_hi.json):** NEW recorded with the dub's model/reference/settings, best of 8 by Whisper Hindi CER (f2 picked by hand: the CER counted "26" against "छब्बीस"); REUSE cut from the dub dialogue stem, partials c06p / r07p / k15p cut at sentence/colon pauses.
+
+| Id | Hindi | Take | Length | CER |
+| --- | --- | --- | --- | --- |
+| n3a | इस पहाड़ पर, एक ही दिन, दो लोगों की जान गई। | n3a_s7 | 3.62 s | 0.067 |
+| n3b | बहुत लोग सोचते हैं कि दोनों एक ही एवलांच में मारे गए। ऐसा नहीं है। | n3b_s6007 | 5.50 s | 0.096 |
+| n3c | एक दुनिया भर में मशहूर थीं। दूसरे को महीने के क़रीब तीन सौ पैंतालीस डॉलर मिलते थे। | n3c_s6007 | 5.54 s | 0.215 |
+| s1a | समिट से चार दिन पहले, वो लौट आई थीं। | s1a_s7007 | 3.34 s | 0.148 |
+| s1b | फिर, दिन-ब-दिन, ऊपर लौटने की वजहें बढ़ती गईं। | s1b_s7007 | 3.66 s | 0.182 |
+| s1c | चार दिन पहले, उन्होंने इसे बहुत ख़तरनाक कहा था। | s1c_s7 | 3.63 s | 0.054 |
+| s2a | दशकों तक, लगभग हर कोई यहीं रुक जाता था, असली चोटी से कुछ मीटर नीचे। | s2a_s4007 | 5.37 s | 0.098 |
+| s2b | तो दो हज़ार बाईस में, उन्हीं कुछ मीटर के लिए, रिकॉर्ड भीड़ आई। | s2b_s7007 | 4.55 s | 0.326 |
+| s5a | चोटी से उतरने के दो रास्ते। एक ही इस सफ़र का असली मक़सद था। | s5a_s7007 | 4.74 s | 0.136 |
+| f1 | आप मनास्लु पर रस्सियाँ लगाने वाले हैं। | f1_s7007 | 2.42 s | 0.094 |
+| f2 | छब्बीस सितंबर की सुबह है। | f2_s6007 | 1.83 s | 0.0 |
+| f3 | कई दिनों की बर्फ़ ने आपकी रस्सियाँ दबा दी हैं। | f3_s2007 | 2.94 s | 0.139 |
+| s5x | पंद्रह दिन से बर्फ़ गिर रही है। | s5x_s6007 | 1.91 s | 0.083 |
+| f6 | आपके नीचे, ढलानों पर ताज़ा बर्फ़ का भारी बोझ है। | f6_s7007 | 3.72 s | 0.139 |
+| f4 | आज, लगभग हर टीम के पर्वतारोहियों को उनकी ज़रूरत होगी। | f4_s4007 | 4.33 s | 0.119 |
+| f5 | ग्यारह दिन पहले, आपकी टीम ने रात में, कमर तक बर्फ़ में, असली चोटी तक रास्ता खोला था। | f5_s7 | 6.27 s | 0.095 |
+| f7 | क्या आप फिर ऊपर जाएँगे, या रुकेंगे? | f7_s7007 | 2.72 s | 0.074 |
+| h02 | लगभग उसी वक़्त, उनसे हज़ार मीटर से भी ज़्यादा नीचे, एक और ढलान टूटती है। | dub stem | 5.30 s | 0.245 |
+| a04 | उन्हें जानने वाले योस्ट कोबुश ने कहा: 'हम उन्हें मुस्कुराता बुद्ध कहते थे… कुछ भी उन्हें उदास नहीं कर पाता था।' | dub stem | 7.42 s | 0.207 |
+| a05 | हेलिकॉप्टर पास हैं। | dub stem | 1.40 s | 0.294 |
+| a07 | पर मौसम नहीं खुलता। | dub stem | 1.79 s | 0.125 |
+| a11 | 'अनुप बेहोश हैं।' | dub stem | 1.10 s | 0.231 |
+| a13 | अनुप राई, पहाड़ पर दम तोड़ देते हैं। | dub stem | 2.56 s | 0.231 |
+| c08 | चार दिन में, ऐसा क्या बदल गया? | dub stem | 2.18 s | 0.045 |
+| d07 | 'कल हमने समिट की कोशिश रोक दी, जब लगा कि सी थ्री से सी फ़ोर जाना, बहुत ख़तरनाक है।' | dub stem | 6.63 s | 0.254 |
+| r09 | चार सौ लोग, बिना रस्सी, चाकू-सी धार नहीं चढ़ सकते। | dub stem | 3.93 s | 0.135 |
+| r11 | पंद्रह सितंबर, रात आठ बजकर अट्ठाईस पर, उनकी टीम असली चोटी तक पहुँची, 'भयानक मौसम, और कमर तक बर्फ़ में'। | dub stem | 8.28 s | 0.143 |
+| r12 | अब एक रस्सी, सीधे चोटी तक जाती थी। | dub stem | 2.62 s | 0.077 |
+| k09 | आज, वही रस्सियाँ, उनके पैरों के पास हैं। | dub stem | 3.17 s | 0.129 |
+| k10 | ताज़ा बँधी। | dub stem | 0.99 s | 0.444 |
+| k11 | बर्फ़ में गड़ी। | dub stem | 1.09 s | 0.091 |
+| k12 | क्लिप खोलने का मतलब है, लाइफ़लाइन छोड़कर, लोहे के दो किनारों पर टिकना, उसी चाकू जैसी धार पर। | dub stem | 6.36 s | 0.157 |
+| k12a | उनकी स्की के नीचे, धार दोनों तरफ़, गहरी गिरती है। | dub stem | 3.84 s | 0.189 |
+| t03 | उनकी कंपनी एलीट एक्सपेड साफ़ कहती है, बर्फ़ ने 'रस्सी दबाकर, ख़तरनाक बना दी थी'। | dub stem | 5.93 s | 0.102 |
+| t04 | तो चार, फिर ऊपर जाते हैं। | dub stem | 1.83 s | 0.158 |
+| t05a | पाम दोर्जी, कर्मा गेल्जे, पासाङ निमा, दावा छेतर। | dub stem | 3.86 s | 0.237 |
+| t10 | ताज़ा रस्सियाँ बाँधते हैं। | dub stem | 1.65 s | 0.318 |
+| t11 | एक लाइन, ऊपर जाने की। | dub stem | 1.80 s | 0.312 |
+| t12 | एक लाइन, नीचे आने की। | dub stem | 1.86 s | 0.25 |
+| t13 | समिट के दिन, रस्सियों के उस्ताद ही, उन्हें फिर बाँध रहे हैं। | dub stem | 4.39 s | 0.128 |
+| c06p | सुबह दस बजकर बयालीस पर, पार्टनर के मुताबिक़, वो असली चोटी पर खड़ी थीं। | dub stem | 5.34 s | 0.151 |
+| r07p | दो हज़ार बाईस से, सिर्फ़ असली चोटी गिनी जाएगी। | dub stem | 3.32 s | 0.4 |
+| k15p | 'पहले मैंने स्की की, और कुछ मोड़ों के बाद, हिलारी पीछे आईं…' | dub stem | 3.77 s | 0.07 |
 
 Add each line + source to `../sources.md` (sources are in each Short's flags in `shorts_scripts.md`).
 

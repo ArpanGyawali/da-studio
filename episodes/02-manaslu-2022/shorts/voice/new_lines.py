@@ -25,5 +25,15 @@ LINES = [
     ("s5a", "Two ways off the summit. One was the whole point of the trip.", None, "susp"),
 ]
 LINES.append(("s5x", "It has snowed for fifteen days.", None, "susp"))   # Short ⑤ (approved 10 Nov)
+# Short ⑤ v2 "YOU are a rope fixer" (approved 10 Nov)
+LINES += [
+    ("f1", "You are a rope fixer on Manaslu.", None, "susp"),
+    ("f2", "It is the morning of the twenty-sixth of September.", None, "calm"),
+    ("f3", "Days of snow have buried your ropes.", None, "susp"),
+    ("f6", "Below you, the slopes are heavy with new snow.", None, "susp"),
+    ("f4", "Today, climbers from almost every team will need them.", None, "calm"),
+    ("f5", "Eleven days ago, your team opened the way to the true summit, at night, in waist-deep snow.", None, "calm"),
+    ("f7", "Do you go back up, or wait?", None, "susp"),
+]
 PARAMS = {"calm": (0.66, 0.25, 0.75), "susp": (0.76, 0.22, 0.75), "slow": (0.76, 0.18, 0.75)}
 SLOW_TARGET = 165   # wpm after tempo for "slow" lines (tempo 0.80-0.92)

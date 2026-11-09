@@ -1,0 +1,13 @@
+seg,kind,line,at_s,src_in_s,src_out_s,dur_s,text
+f1,NEW,,0.1,,,2.492,You are a rope fixer on Manaslu.
+f3,NEW,,4.042,,,2.448,Days of snow have buried your ropes.
+t03,REUSE,t03,6.84,417.825,423.607,5.782,"Their company, Elite Exped, says it plainly: the snow ""had buried the rope and made it dangerous."""
+s5x,NEW,,12.972,,,2.885,It has snowed for fifteen days.
+f6,NEW,,16.257,,,3.388,"Below you, the slopes are heavy with new snow."
+f4,NEW,,20.045,,,3.106,"Today, climbers from almost every team will need them."
+f5,NEW,,23.551,,,6.508,"Eleven days ago, your team opened the way to the true summit, at night, in waist-deep snow."
+f7,NEW,,30.559,,,2.452,"Do you go back up, or wait?"
+t04,REUSE,t04,35.611,424.228,425.787,1.559,So four of them go back up.
+t05a,REUSE,t05a,37.47,426.417,430.509,4.092,"Pam Dorjee, Karma Gelje, Pasang Nima, Dawa Chettar."
+t10,REUSE,t10,41.962,434.196,435.47,1.274,They fix new ropes.
+t13,REUSE,t13,43.736,440.873,445.501,4.628,"On a summit day, the people who know these ropes best are rebuilding them."

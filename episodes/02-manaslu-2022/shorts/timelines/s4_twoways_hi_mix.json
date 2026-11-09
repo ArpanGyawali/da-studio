@@ -1,0 +1,59 @@
+{
+ "slug": "s4_twoways_hi",
+ "seconds": 36.867,
+ "lufs_i": -14.03,
+ "true_peak_dbtp": -1.73,
+ "bed_minus_voice_lu": -17.5,
+ "speech_over_bed_db_median": 21.3,
+ "speech_over_bed_db_p5": 13.6,
+ "joins": [
+  {
+   "seg": "k08",
+   "kind": "REUSE",
+   "at": 0.15,
+   "end": 1.701
+  },
+  {
+   "seg": "n5a",
+   "kind": "NEW",
+   "at": 3.401,
+   "end": 8.142
+  },
+  {
+   "seg": "k09",
+   "kind": "NEW",
+   "at": 8.592,
+   "end": 11.759
+  },
+  {
+   "seg": "k10",
+   "kind": "NEW",
+   "at": 12.059,
+   "end": 13.05
+  },
+  {
+   "seg": "k11",
+   "kind": "NEW",
+   "at": 13.35,
+   "end": 14.443
+  },
+  {
+   "seg": "k12",
+   "kind": "NEW",
+   "at": 14.893,
+   "end": 21.249
+  },
+  {
+   "seg": "k12a",
+   "kind": "NEW",
+   "at": 21.699,
+   "end": 25.541
+  },
+  {
+   "seg": "k15",
+   "kind": "NEW",
+   "at": 26.041,
+   "end": 29.816
+  }
+ ]
+}

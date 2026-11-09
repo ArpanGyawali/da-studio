@@ -134,11 +134,12 @@ export const PinnedBar: React.FC<{ tl: Ep02ShortTimeline; t: number }> = ({ tl, 
   const k = interpolate(t, [tl.pinned.endAt, tl.pinned.endAt + 0.35], [0, 1], { ...clamp, easing: easeInOut });
   const snap = interpolate(t, [0, 0.2], [0.9, 1], { ...clamp, easing: easeOut });
   const q = tl.pinned.text;
-  const e = tl.pinned.endText;
+  const eLines = tl.pinned.endText.split("\n"); // the Hindi end text runs on two lines
   const size = Math.min(54, fitSize([q], 800, 840, 54));
-  const sizeE = Math.min(50, fitSize([e], 800, 840, 50));
+  const sizeE = Math.min(eLines.length > 1 ? 46 : 50, fitSize(eLines, 800, 900, 50));
+  const extra = (eLines.length - 1) * sizeE * 1.12 * k;
   return (
-    <div style={{ position: "absolute", left: 40, width: 1000, top: Z.pinTop, height: Z.pinH, scale: String(snap), transformOrigin: "50% 0%" }}>
+    <div style={{ position: "absolute", left: 40, width: 1000, top: Z.pinTop, height: Z.pinH + extra, scale: String(snap), transformOrigin: "50% 0%" }}>
       <div
         style={{
           position: "absolute",
@@ -152,7 +153,11 @@ export const PinnedBar: React.FC<{ tl: Ep02ShortTimeline; t: number }> = ({ tl, 
       <div style={{ position: "absolute", left: 28, top: 12, fontFamily: FONT, fontWeight: 800, fontSize: 26, letterSpacing: 4, color: k > 0.5 ? "rgba(8,17,28,0.75)" : C.ice }}>{tl.context ?? "MANASLU · SEPT 2022"}</div>
       <div style={{ position: "absolute", left: 28, right: 28, top: 46, height: 64, display: "flex", alignItems: "center", fontFamily: FONT, fontWeight: 800, whiteSpace: "nowrap" }}>
         <span style={{ position: "absolute", fontSize: size, color: C.white, opacity: 1 - k }}>{q}</span>
-        <span style={{ position: "absolute", fontSize: sizeE, color: C.ink, opacity: k }}>{e}</span>
+      </div>
+      <div style={{ position: "absolute", left: 28, right: 28, top: eLines.length > 1 ? 44 : 46, fontFamily: FONT, fontWeight: 800, whiteSpace: "nowrap", opacity: k, color: C.ink, fontSize: sizeE, lineHeight: 1.12, minHeight: 64, display: "flex", flexDirection: "column", justifyContent: "center" }}>
+        {eLines.map((l, i) => (
+          <span key={i}>{l}</span>
+        ))}
       </div>
     </div>
   );

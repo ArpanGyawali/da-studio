@@ -287,27 +287,38 @@
    "first_last_ok": true
   }
  ],
- "s5_camp3": [
+ "s5_fixer": [
   {
-   "seg": "x06",
-   "kind": "REUSE",
-   "line": "x06",
+   "seg": "f1",
+   "kind": "NEW",
+   "line": null,
    "ok": true,
-   "heard": "Put yourself at Camp Three on the 26th of September.",
+   "heard": "You are a rope-fixer on Manaslu.",
    "diff": [],
    "first_last_ok": true
   },
   {
-   "seg": "x07",
-   "kind": "REUSE",
-   "line": "x07",
+   "seg": "f3",
+   "kind": "NEW",
+   "line": null,
    "ok": true,
-   "heard": "Four days ago, your instincts told you this slope was too dangerous.",
+   "heard": "Days of snow have buried your ropes.",
    "diff": [],
    "first_last_ok": true
   },
   {
-   "seg": "n5x",
+   "seg": "t03",
+   "kind": "REUSE",
+   "line": "t03",
+   "ok": false,
+   "heard": "Their company, Elite Expeds, says it plainly. The snow had buried the rope and made it dangerous.",
+   "diff": [
+    "exped -> expeds"
+   ],
+   "first_last_ok": true
+  },
+  {
+   "seg": "s5x",
    "kind": "NEW",
    "line": null,
    "ok": true,
@@ -316,76 +327,80 @@
    "first_last_ok": true
   },
   {
-   "seg": "x08",
-   "kind": "REUSE",
-   "line": "x08",
+   "seg": "f6",
+   "kind": "NEW",
+   "line": null,
    "ok": true,
-   "heard": "Today, the forecast looks better.",
+   "heard": "Below you, the slopes are heavy with new snow.",
    "diff": [],
    "first_last_ok": true
   },
   {
-   "seg": "x09",
+   "seg": "f4",
+   "kind": "NEW",
+   "line": null,
+   "ok": true,
+   "heard": "Today, climbers from almost every team will need them.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "f5",
+   "kind": "NEW",
+   "line": null,
+   "ok": true,
+   "heard": "11 days ago, your team opened the way to the true summit, at night, in waist-deep snow.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "f7",
+   "kind": "NEW",
+   "line": null,
+   "ok": true,
+   "heard": "Do you go back up or wait?",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "t04",
    "kind": "REUSE",
-   "line": "x09",
+   "line": "t04",
    "ok": false,
-   "heard": "Fresh ropes affixed to the top.",
+   "heard": "So four of them got back up.",
    "diff": [
-    "are fixed -> affixed"
+    "go -> got"
    ],
    "first_last_ok": true
   },
   {
-   "seg": "d21",
+   "seg": "t05a",
    "kind": "REUSE",
-   "line": "d21",
+   "line": "t05a",
+   "ok": false,
+   "heard": "Palm Dorji, Karma Gelje, Pasan Nima, Dawah Cheddar.",
+   "diff": [
+    "pam dorjee -> palm dorji",
+    "pasang -> pasan",
+    "dawa chettar -> dawah cheddar"
+   ],
+   "first_last_ok": false
+  },
+  {
+   "seg": "t10",
+   "kind": "REUSE",
+   "line": "t10",
    "ok": true,
-   "heard": "Another team has already stood on top.",
+   "heard": "They fix new ropes.",
    "diff": [],
    "first_last_ok": true
   },
   {
-   "seg": "x10",
+   "seg": "t13",
    "kind": "REUSE",
-   "line": "x10",
+   "line": "t13",
    "ok": true,
-   "heard": "Almost every other team is climbing.",
-   "diff": [],
-   "first_last_ok": true
-  },
-  {
-   "seg": "x11",
-   "kind": "REUSE",
-   "line": "x11",
-   "ok": true,
-   "heard": "Your skis are strapped to your pack.",
-   "diff": [],
-   "first_last_ok": true
-  },
-  {
-   "seg": "x12",
-   "kind": "REUSE",
-   "line": "x12",
-   "ok": true,
-   "heard": "You can walk away.",
-   "diff": [],
-   "first_last_ok": true
-  },
-  {
-   "seg": "x13",
-   "kind": "REUSE",
-   "line": "x13",
-   "ok": true,
-   "heard": "Or, you can go back up.",
-   "diff": [],
-   "first_last_ok": true
-  },
-  {
-   "seg": "d22",
-   "kind": "REUSE",
-   "line": "d22",
-   "ok": true,
-   "heard": "And she goes back up.",
+   "heard": "On a summit day, the people who know these ropes best are rebuilding them.",
    "diff": [],
    "first_last_ok": true
   }

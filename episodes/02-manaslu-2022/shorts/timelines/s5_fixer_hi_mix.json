@@ -1,0 +1,83 @@
+{
+ "slug": "s5_fixer_hi",
+ "seconds": 51.933,
+ "lufs_i": -14.05,
+ "true_peak_dbtp": -1.72,
+ "bed_minus_voice_lu": -16.4,
+ "speech_over_bed_db_median": 19.2,
+ "speech_over_bed_db_p5": 8.0,
+ "joins": [
+  {
+   "seg": "f1",
+   "kind": "NEW",
+   "at": 0.1,
+   "end": 2.523
+  },
+  {
+   "seg": "f3",
+   "kind": "NEW",
+   "at": 3.973,
+   "end": 6.911
+  },
+  {
+   "seg": "t03",
+   "kind": "NEW",
+   "at": 7.261,
+   "end": 13.188
+  },
+  {
+   "seg": "s5x",
+   "kind": "NEW",
+   "at": 13.538,
+   "end": 15.447
+  },
+  {
+   "seg": "f6",
+   "kind": "NEW",
+   "at": 15.847,
+   "end": 19.563
+  },
+  {
+   "seg": "f4",
+   "kind": "NEW",
+   "at": 19.963,
+   "end": 24.296
+  },
+  {
+   "seg": "f5",
+   "kind": "NEW",
+   "at": 24.696,
+   "end": 30.963
+  },
+  {
+   "seg": "f7",
+   "kind": "NEW",
+   "at": 31.463,
+   "end": 34.186
+  },
+  {
+   "seg": "t04",
+   "kind": "NEW",
+   "at": 36.786,
+   "end": 38.616
+  },
+  {
+   "seg": "t05a",
+   "kind": "NEW",
+   "at": 38.916,
+   "end": 42.779
+  },
+  {
+   "seg": "t10",
+   "kind": "NEW",
+   "at": 43.179,
+   "end": 44.828
+  },
+  {
+   "seg": "t13",
+   "kind": "NEW",
+   "at": 45.328,
+   "end": 49.723
+  }
+ ]
+}

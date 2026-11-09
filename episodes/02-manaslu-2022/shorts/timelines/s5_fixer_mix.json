@@ -1,0 +1,83 @@
+{
+ "slug": "s5_fixer",
+ "seconds": 50.567,
+ "lufs_i": -14.06,
+ "true_peak_dbtp": -1.73,
+ "bed_minus_voice_lu": -17.4,
+ "speech_over_bed_db_median": 20.4,
+ "speech_over_bed_db_p5": 7.4,
+ "joins": [
+  {
+   "seg": "f1",
+   "kind": "NEW",
+   "at": 0.1,
+   "end": 2.592
+  },
+  {
+   "seg": "f3",
+   "kind": "NEW",
+   "at": 4.042,
+   "end": 6.49
+  },
+  {
+   "seg": "t03",
+   "kind": "REUSE",
+   "at": 6.84,
+   "end": 12.622
+  },
+  {
+   "seg": "s5x",
+   "kind": "NEW",
+   "at": 12.972,
+   "end": 15.857
+  },
+  {
+   "seg": "f6",
+   "kind": "NEW",
+   "at": 16.257,
+   "end": 19.645
+  },
+  {
+   "seg": "f4",
+   "kind": "NEW",
+   "at": 20.045,
+   "end": 23.151
+  },
+  {
+   "seg": "f5",
+   "kind": "NEW",
+   "at": 23.551,
+   "end": 30.059
+  },
+  {
+   "seg": "f7",
+   "kind": "NEW",
+   "at": 30.559,
+   "end": 33.011
+  },
+  {
+   "seg": "t04",
+   "kind": "REUSE",
+   "at": 35.611,
+   "end": 37.17
+  },
+  {
+   "seg": "t05a",
+   "kind": "REUSE",
+   "at": 37.47,
+   "end": 41.562
+  },
+  {
+   "seg": "t10",
+   "kind": "REUSE",
+   "at": 41.962,
+   "end": 43.236
+  },
+  {
+   "seg": "t13",
+   "kind": "REUSE",
+   "at": 43.736,
+   "end": 48.364
+  }
+ ]
+}

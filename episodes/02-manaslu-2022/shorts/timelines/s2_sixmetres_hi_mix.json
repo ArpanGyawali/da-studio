@@ -1,0 +1,47 @@
+{
+ "slug": "s2_sixmetres_hi",
+ "seconds": 37.633,
+ "lufs_i": -14.03,
+ "true_peak_dbtp": -1.73,
+ "bed_minus_voice_lu": -17.1,
+ "speech_over_bed_db_median": 21.5,
+ "speech_over_bed_db_p5": 10.8,
+ "joins": [
+  {
+   "seg": "n2a",
+   "kind": "NEW",
+   "at": 3.4,
+   "end": 8.772
+  },
+  {
+   "seg": "r07",
+   "kind": "NEW",
+   "at": 9.122,
+   "end": 12.442
+  },
+  {
+   "seg": "n2b",
+   "kind": "NEW",
+   "at": 12.842,
+   "end": 17.388
+  },
+  {
+   "seg": "r09",
+   "kind": "NEW",
+   "at": 17.988,
+   "end": 21.918
+  },
+  {
+   "seg": "r11",
+   "kind": "NEW",
+   "at": 22.268,
+   "end": 30.547
+  },
+  {
+   "seg": "r12",
+   "kind": "NEW",
+   "at": 30.897,
+   "end": 33.519
+  }
+ ]
+}
