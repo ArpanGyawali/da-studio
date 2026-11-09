@@ -4,29 +4,30 @@ Follow it top to bottom. Times are given as **NPT (Kathmandu)** and **ET (US Eas
 UK = ET + 5 h; India = NPT − 15 min. YouTube moves buttons now and then; where this guide says "if you see…", the option
 may be named differently or not exist yet for a new channel. Skip it, don't hunt.
 
-**Launch (decided): Thursday 19 November 2026, 21:45 NPT = 11:00 ET** (= 16:00 UK, 21:30 India). After Tihar
-(7–11 Nov 2026, Bhai Tika 11 Nov), when Kathmandu offices are open again for permission replies. Upload as
-**Unlisted**, review, then **Visibility → Schedule** (not a Premiere). Same slot as episode 01.
+**Launch (decided): Thursday 12 November 2026, 21:45 NPT = 11:00 ET** (= 16:00 UK, 21:30 India), one week after
+episode 01 (5 Nov) and its Shorts. Upload as **Unlisted by Wed 11 Nov night or Thu 12 Nov morning** (allow at least
+6 hours of processing before 21:45), review, then **Visibility → Schedule** (not a Premiere). Same slot as episode 01.
 **Shorts: 10 uploads** (5 English + their 5 Hindi versions), days 2–6: English at **20:45 NPT = 10:00 ET** (= 15:00 UK,
-20:30 India), Hindi at **~19:45 NPT = ~19:30 IST** (09:00 ET) the same day. Fri 20 ③, Sat 21 ①, Sun 22 ②, Mon 23 ④,
-Tue 24 ⑤. Each Short: Unlisted → review → Schedule.
+20:30 India), Hindi at **~19:45 NPT = ~19:30 IST** (09:00 ET) the same day. Fri 13 ③, Sat 14 ①, Sun 15 ②, Mon 16 ④,
+Tue 17 ⑤. Each Short: Unlisted → review → Schedule.
 
-**Deadlines:** permission requests sent by **Mon 16 Nov** (Jim Morrison included; the Anup Rai photo request to Satori /
-his family **before Fri 20 Nov**, when Short ③ uses it); Hindi and Nepali subtitles checked by a native speaker by
-**Tue 17 Nov**; final listen to the Hindi dub fixes before the upload on Wed 18 Nov.
+**Deadlines:** **send ALL permission requests by Wed 11 Nov** (Jim Morrison, the Anup Rai photo via Satori / his family,
+and every other pending owner in `README.md` §6; they only need to be sent, replies can come after; Kathmandu offices
+reopen after Bhai Tika, 11 Nov). **Final listen to the Hindi dub fixes by Thu 12 Nov midday.** **English subtitles at
+launch;** Hindi and Nepali subtitles are added after launch, once a native speaker has checked each.
 
 Every text to paste is in **§8** at the end.
 
 ---
 
-## 1. Pre-flight (by the day before launch)
+## 1. Pre-flight (by Wed 11 Nov)
 
 ### 1.1 Files (paths from the repo root `decision_altitude/` unless absolute)
 | # | What | File | Check |
 | --- | --- | --- | --- |
 | 1 | Long video | `/data/gpfs/projects/punim0406/da_render/ep02_edit/v5/Ep02-Episode_v5_1080p_mix_v5.mp4` | 16:56, 1080p30. **If Claude re-renders v5 with the "Audio also in Hindi (हिंदी)" title-card line, use that newer file.** Never the 540p or v4 files. |
 | 2 | Hindi dub | `episodes/02-manaslu-2022/dub_hi/ep02_mix_hi.m4a` | The **newest** file (one-word re-render in progress; the 8 Nov file is the old one). Length 1016.32 s. Creator has listened and approved. |
-| 3 | Subtitles | `episodes/02-manaslu-2022/edit/captions_en.srt`, `captions_hi.srt`, `captions_ne.srt` | HI/NE checked by native speakers. |
+| 3 | Subtitles | `episodes/02-manaslu-2022/edit/captions_en.srt`, `captions_hi.srt`, `captions_ne.srt` | English at launch; HI/NE added after launch, once a native speaker has checked each. |
 | 4 | Thumbnails | `renders/02-manaslu-2022/thumbs/ThumbEp02-A2-fourdays-climber.png` (A2), `ThumbEp02-C2-sixmetres-photo.png` (C2), `ThumbEp02-D-fourdays-portrait.png` (D) | 1280×720, < 2 MB |
 | 5 | Shorts (10) | `/data/gpfs/projects/punim0406/da_shorts/ep02/final/Ep02-Short-N-<Name>.mp4` and `…-HI.mp4` for ③ TwoNames, ① SheSaidNo, ② SixMetres, ④ TwoWays, ⑤ (rope fixer; final name to come) | no `_v*` files; Claude confirms all 10 (Hindi ones were still rendering on 10 Nov) |
 | 6 | Shorts covers | `/data/gpfs/projects/punim0406/da_shorts/ep02/covers/Ep02-Short-N-<Name>-Cover.jpg` and `…-HI-Cover.jpg` | 1080×1920 |
@@ -93,27 +94,29 @@ add these two, remove automatic breaks inside scenes, keep the pre-roll.
     and does not appear on the channel.) Then do §2.2 (Hindi dub, subtitles) on the unlisted video.
 11. **Review the unlisted video** on youtube.com with the link: on a phone **and** on a TV or large screen. Watch at least
     the first 2 minutes, the split map (10:25), the end screen (16:36); check the HD version is ready, the chapters show,
-    the card appears at 2:03, ⚙ → Audio track → Hindi plays in sync, subtitles EN/HI/NE are listed. Send the link to
+    the card appears at 2:03, ⚙ → Audio track → Hindi plays in sync, English subtitles are listed. Send the link to
     Claude if anything looks wrong. Do **not** share the link with anyone else yet.
-12. **Schedule:** Studio → Content → the video → **Visibility** (click "Unlisted") → **Schedule** → date **19 Nov 2026**,
+12. **Schedule:** Studio → Content → the video → **Visibility** (click "Unlisted") → **Schedule** → date **12 Nov 2026**,
     time **11:00**, time zone **(GMT-05:00) Eastern Time** (or **21:45, (GMT+05:45) Kathmandu**; zone and time must agree)
     → **Schedule** → the row now shows "Scheduled". It goes public by itself and notifies subscribers then.
     *Why not Premiere:* a new channel has no audience to fill a live chat, and a Premiere blocks the thumbnail test.
 
-### 2.2 Before launch: Hindi dub and subtitles
-Studio → **Languages** → the video:
+### 2.2 Before launch: Hindi dub (subtitles HI/NE after launch)
+Studio → **Languages** → the video. **At launch: the Hindi dub (required, because of the title-card line) and English
+subtitles.** The Hindi title/description only if a Hindi speaker has checked it. Hindi and Nepali subtitles: add them
+after launch, each once checked (the steps below work the same on a public video).
 1. **Add language → Hindi**:
    - **Dub → Add → Select file** → the newest `ep02_mix_hi.m4a` → wait → **Publish**.
      If the master carries "Audio also in Hindi (हिंदी)", the video **must not go public without this track**. If the
      dub column is missing, stop and tell Claude.
    - **Title & description → Add** → paste §8.5 (only the text under TITLE and DESCRIPTION) → **Publish**.
-   - **Subtitles → Add → Upload file → With timing** → `captions_hi.srt` → **Publish**.
-2. **Add language → Nepali → Subtitles → Add → Upload file → With timing** → `captions_ne.srt` → **Publish**.
+   - (after launch, once checked) **Subtitles → Add → Upload file → With timing** → `captions_hi.srt` → **Publish**.
+2. (after launch, once checked) **Add language → Nepali → Subtitles → Add → Upload file → With timing** → `captions_ne.srt` → **Publish**.
 3. The English row shows your uploaded subtitles as published.
 4. Preview the unlisted video: ⚙ → **Audio track** lists Hindi (play 30 s around 1:00 and 10:25 for sync); ⚙ → Subtitles:
-   English, Hindi, Nepali. Her own WEF voice is not dubbed (it plays in English under the Hindi track, by design).
+   English (Hindi and Nepali later). Her own WEF voice is not dubbed (it plays in English under the Hindi track, by design).
 
-### 2.3 Launch hour: Thu 19 Nov, 21:45 NPT / 11:00 ET
+### 2.3 Launch hour: Thu 12 Nov, 21:45 NPT / 11:00 ET
 1. Open the video on youtube.com: public, HD available.
 2. **Pinned comment at once:** paste §8.4 → **⋮ → Pin**. Reload: pinned and complete. If it is held for review (long
    comments with many names can be): Studio → Comments → Held for review → Approve, then pin again.
@@ -123,7 +126,7 @@ Studio → **Languages** → the video:
 6. In **episode 01**: Studio → Ep 01 → Editor → End screen → left "WATCH NEXT" box → Video → episode 02. Save.
 
 ### 2.4 Community posts (if your channel has the Create post option)
-- **Day 2, Fri 20 Nov, 21:45 NPT / 11:00 ET:** poll, image = a frame of the AI Camp 3 tents (3:33) or thumbnail C2.
+- **Day 2, Fri 13 Nov, 21:45 NPT / 11:00 ET:** poll, image = a frame of the AI Camp 3 tents (3:33) or thumbnail C2.
   Text: `Camp 3, Manaslu, 26 September 2022. Four days ago you called the slope above "too dangerous". The ropes are fixed again. Your skis are on your pack. What do you do?` Options: `Walk away` / `Go back up`. Link the video.
 - **Day 6–7:** image post with a mountain image (no person): `Anup Rai, 34, from Sankhuwasabha. Four times on top of Everest. Remember his name.` + link.
 
@@ -131,27 +134,27 @@ Studio → **Languages** → the video:
 
 ## 3. YouTube Shorts: 10 uploads (English + Hindi), days 2–6
 
-Upload all ten the day before launch (Wed 18 Nov), after the long video is set up: each as **Unlisted** first, review on a
+Upload the ten Shorts on Wed 11 Nov night or Thu 12 Nov (whichever files Claude has confirmed; ⑤ and the later Hindi ones may follow by Sat 14 Nov), after the long video is set up: each as **Unlisted** first, review on a
 phone, then **Schedule**. Files in `/data/gpfs/projects/punim0406/da_shorts/ep02/final/`; Hindi files follow the
 pattern `Ep02-Short-N-<Name>-HI.mp4` (some were still rendering on 10 Nov: Claude confirms all ten exist first). If the
 long video cannot be picked as Related video while it is unlisted/scheduled, schedule anyway and add the Related video
-on launch night (Thu 19 Nov, after 21:45 NPT).
+on launch night (Thu 12 Nov, after 21:45 NPT).
 
 | Day | Short | File | Title | Live (NPT / ET) |
 | --- | --- | --- | --- | --- |
-| 2 Fri 20 Nov | ③ One hour, two names (HI) | `Ep02-Short-3-TwoNames-HI.mp4` | दो मौतें। एक घंटा। दुनिया ने सिर्फ़ एक नाम सुना। | 19:45 / 09:00 (19:30 IST) |
-| 2 Fri 20 Nov | ③ One hour, two names | `Ep02-Short-3-TwoNames.mp4` | Two Deaths. One Hour. The World Only Heard of One. | 20:45 / 10:00 |
-| 3 Sat 21 Nov | ① She said no (HI) | `Ep02-Short-1-SheSaidNo-HI.mp4` | Hindi title from `shorts/shorts.md` | 19:45 / 09:00 |
-| 3 Sat 21 Nov | ① She said no | `Ep02-Short-1-SheSaidNo.mp4` | She Said "Too Dangerous." 4 Days Later She Went Back. | 20:45 / 10:00 |
-| 4 Sun 22 Nov | ② Six metres (HI) | `Ep02-Short-2-SixMetres-HI.mp4` | Hindi title from `shorts/shorts.md` | 19:45 / 09:00 |
-| 4 Sun 22 Nov | ② Six metres | `Ep02-Short-2-SixMetres.mp4` | Most People Who 'Climbed' This Mountain Never Reached the Top | 20:45 / 10:00 |
-| 5 Mon 23 Nov | ④ Ropes or skis? (HI) | `Ep02-Short-4-TwoWays-HI.mp4` | Hindi title from `shorts/shorts.md` | 19:45 / 09:00 |
-| 5 Mon 23 Nov | ④ Ropes or skis? | `Ep02-Short-4-TwoWays.mp4` | Ropes or Skis? She Had to Choose at 8,163 m | 20:45 / 10:00 |
-| 6 Tue 24 Nov | ⑤ Rope fixer (HI) | `Ep02-Short-5-<Name>-HI.mp4` | Hindi title from `shorts/shorts.md` | 19:45 / 09:00 |
-| 6 Tue 24 Nov | ⑤ Rope fixer | `Ep02-Short-5-<Name>.mp4` (10 Nov candidate: `Ep02-Short-5-Camp3_v1.mp4`) | You're a Rope Fixer on Manaslu. The Ropes Are Buried. Do You Go? | 20:45 / 10:00 |
+| 2 Fri 13 Nov | ③ One hour, two names (HI) | `Ep02-Short-3-TwoNames-HI.mp4` | दो मौतें। एक घंटा। दुनिया ने सिर्फ़ एक नाम सुना। | 19:45 / 09:00 (19:30 IST) |
+| 2 Fri 13 Nov | ③ One hour, two names | `Ep02-Short-3-TwoNames.mp4` | Two Deaths. One Hour. The World Only Heard of One. | 20:45 / 10:00 |
+| 3 Sat 14 Nov | ① She said no (HI) | `Ep02-Short-1-SheSaidNo-HI.mp4` | Hindi title from `shorts/shorts.md` | 19:45 / 09:00 |
+| 3 Sat 14 Nov | ① She said no | `Ep02-Short-1-SheSaidNo.mp4` | She Said "Too Dangerous." 4 Days Later She Went Back. | 20:45 / 10:00 |
+| 4 Sun 15 Nov | ② Six metres (HI) | `Ep02-Short-2-SixMetres-HI.mp4` | Hindi title from `shorts/shorts.md` | 19:45 / 09:00 |
+| 4 Sun 15 Nov | ② Six metres | `Ep02-Short-2-SixMetres.mp4` | Most People Who 'Climbed' This Mountain Never Reached the Top | 20:45 / 10:00 |
+| 5 Mon 16 Nov | ④ Ropes or skis? (HI) | `Ep02-Short-4-TwoWays-HI.mp4` | Hindi title from `shorts/shorts.md` | 19:45 / 09:00 |
+| 5 Mon 16 Nov | ④ Ropes or skis? | `Ep02-Short-4-TwoWays.mp4` | Ropes or Skis? She Had to Choose at 8,163 m | 20:45 / 10:00 |
+| 6 Tue 17 Nov | ⑤ Rope fixer (HI) | `Ep02-Short-5-<Name>-HI.mp4` | Hindi title from `shorts/shorts.md` | 19:45 / 09:00 |
+| 6 Tue 17 Nov | ⑤ Rope fixer | `Ep02-Short-5-<Name>.mp4` (10 Nov candidate: `Ep02-Short-5-Camp3_v1.mp4`) | You're a Rope Fixer on Manaslu. The Ropes Are Buried. Do You Go? | 20:45 / 10:00 |
 
 On 10 Nov `shorts/shorts.md` has the Hindi title and pinned comment for ③ only (copied in §8.6); the Hindi titles,
-descriptions and pinned comments of ①②④⑤ go into `shorts.md` and are checked by a Hindi speaker by Tue 17 Nov. ⑤'s title
+descriptions and pinned comments of ①②④⑤ go into `shorts.md` and are checked by a Hindi speaker before each is scheduled (③ HI and ① HI by Wed 11 Nov). ⑤'s title
 in `shorts.md` is still the older "You're at Camp 3…" one: use the rope-fixer title above.
 
 ### 3.1 Desktop (Studio), for each of the ten
@@ -240,7 +243,7 @@ change it to "Full story: Decision Altitude on YouTube (link in bio)" and put th
    clicks, Test & compare status.
 
 ### Don't touch
-- Title and thumbnails while Test & compare runs (~until Thu 3 Dec).
+- Title and thumbnails while Test & compare runs (~until Thu 26 Nov).
 - Don't delete/re-upload, don't flip private/public. Studio Editor only for a Blur (it re-processes; check the Hindi track is still there afterwards).
 - No bought views, no sub-for-sub, no posting into unrelated groups.
 
@@ -249,29 +252,30 @@ change it to "Full story: Decision Altitude on YouTube (link in bio)" and put th
 
 ---
 
-## 6. Launch-week table (launch Thu 19 Nov)
+## 6. Launch-week table (launch Thu 12 Nov)
 
 | Day | NPT | ET | Do |
 | --- | --- | --- | --- |
-| Mon 16 Nov | any | — | **Deadline:** every permission request sent (`README.md` §6.2–6.3), Jim Morrison included; the Anup Rai photo request (Satori / family) at the latest before Fri 20 Nov. |
-| Tue 17 Nov | any | — | **Deadline:** Hindi and Nepali subtitles, the Hindi title/description and the Hindi Shorts texts checked by native speakers. Final listen to the Hindi dub fixes; Claude confirms the newest m4a, any re-rendered master and all 10 Shorts. |
-| Wed 18 Nov | day | — | Upload long video **Unlisted** (2.1), Hindi dub + Hindi texts + HI/NE subtitles (2.2), review on phone and TV, then **Schedule 19 Nov 11:00 ET / 21:45 NPT**. Upload the 10 Shorts Unlisted, review, **Schedule** (3.1); Sandip collaborator invite on ③ EN + HI; Poll sticker on ⑤ EN + HI. |
-| **Thu 19 Nov** | **21:45** | **11:00** | **Long video public.** Pin the comment at once. Share the link. Check dub, chapters, card, end screen; Test & compare running. Set the Shorts' Related video if it was not selectable. Point ep01's end screen to ep02. Replies till ~23:45. |
-| Fri 20 Nov | 19:45 | 09:00 | Short ③ **Hindi** live (19:30 IST) → Hindi pinned comment. **YouTube only.** |
-| Fri 20 Nov | 20:45 | 10:00 | Short ③ English live → pinned comment → Related video. **YouTube only.** |
-| Fri 20 Nov | 21:45 | 11:00 | Community poll (2.4). Replies. |
-| Sat 21 Nov | 19:45 / 20:45 | 09:00 / 10:00 | Short ① Hindi, then English → pinned comments → English on FB, IG, TikTok. |
-| Sun 22 Nov | 19:45 / 20:45 | 09:00 / 10:00 | Short ② Hindi, then English → pinned comments → English on FB, IG, TikTok. |
-| Mon 23 Nov | 19:45 / 20:45 | 09:00 / 10:00 | Short ④ Hindi, then English → pinned comments → English on FB, IG, TikTok. |
-| Tue 24 Nov | 19:45 / 20:45 | 09:00 / 10:00 | Short ⑤ Hindi, then English (Poll sticker "Go up / Wait" on both) → pinned comments. **YouTube only.** |
-| Thu 26 Nov | — | — | Day 7: write down views, CTR, avg view duration, geographies, Hindi share, Shorts viewed-vs-swiped; send to Claude. (US Thanksgiving: nothing new goes out.) |
-| ~Thu 3 Dec | — | — | Test & compare result. Then decide any title change. |
+| Tue 10 – Wed 11 Nov | any | — | **Deadline Wed 11: send ALL permission requests** (`README.md` §6.2–6.3; Jim Morrison, Anup Rai photo via Satori / family, every other pending owner). Replies can come later. |
+| Wed 11 Nov night (or Thu 12 morning) | — | — | Upload the long video **Unlisted** (2.1), Hindi dub (2.2), English subtitles; at least 6 h before 21:45 NPT. Upload the Shorts that Claude has confirmed, Unlisted (3.1); Sandip invite on ③ EN + HI. |
+| Thu 12 Nov | by midday | — | **Final listen to the Hindi dub fixes** (newest m4a; replace the dub track if a newer one came). Review the unlisted video on phone and TV, then **Schedule 12 Nov 11:00 ET / 21:45 NPT**. Review and schedule the Shorts. |
+| **Thu 12 Nov** | **21:45** | **11:00** | **Long video public.** Pin the comment at once. Share the link. Check dub, chapters, card, end screen; Test & compare running. Set the Shorts' Related video if it was not selectable. Point ep01's end screen to ep02. Replies till ~23:45. |
+| Fri 13 Nov | 19:45 | 09:00 | Short ③ **Hindi** live (19:30 IST) → Hindi pinned comment. **YouTube only.** |
+| Fri 13 Nov | 20:45 | 10:00 | Short ③ English live → pinned comment → Related video. **YouTube only.** |
+| Fri 13 Nov | 21:45 | 11:00 | Community poll (2.4). Replies. |
+| Sat 14 Nov | 19:45 / 20:45 | 09:00 / 10:00 | Short ① Hindi, then English → pinned comments → English on FB, IG, TikTok. Last day to upload/schedule ⑤ and any remaining Hindi Shorts. |
+| Sun 15 Nov | 19:45 / 20:45 | 09:00 / 10:00 | Short ② Hindi, then English → pinned comments → English on FB, IG, TikTok. |
+| Mon 16 Nov | 19:45 / 20:45 | 09:00 / 10:00 | Short ④ Hindi, then English → pinned comments → English on FB, IG, TikTok. |
+| Tue 17 Nov | 19:45 / 20:45 | 09:00 / 10:00 | Short ⑤ Hindi, then English (Poll sticker "Go up / Wait" on both) → pinned comments. **YouTube only.** |
+| From launch, as checked | — | — | Add Hindi and Nepali subtitles (2.2) once a native speaker has checked each. |
+| Thu 19 Nov | — | — | Day 7: write down views, CTR, avg view duration, geographies, Hindi share, Shorts viewed-vs-swiped; send to Claude. |
+| ~Thu 26 Nov | — | — | Test & compare result. Then decide any title change. |
 
 ---
 
 ## 7. Notes on decisions this kit relies on
 - Title and description first line: `script.md` "Title (decided)". Category Entertainment: playbook §7. Launch date, Unlisted-then-Schedule, the 10 Shorts plan
-  (③ ① ② ④ ⑤, English + Hindi) and the deadlines: coordinator's final plan of 10 Nov. Test & Compare set A2, C2, D: `shorts/shorts.md` (Files).
+  (③ ① ② ④ ⑤, English + Hindi) and the deadlines: the creator's final plan of 10 Nov (launch Thu 12 Nov, weekly after episode 01). Test & Compare set A2, C2, D: `shorts/shorts.md` (Files).
 - Mid-rolls, chapters, end screen: `edit/edl.json` (v5): mid-rolls 336.874 s and 766.472 s, end screen 996.3–1016.3 s.
 - The Short ① credit line in `shorts/shorts.md` names Sunuwargr and Marc Grün, but the rendered Short ① uses neither
   (only AngeliSherpa's summit photo, the WEF talk and AI clips; `shorts/timelines/s1_saidno.json`): §8.6 is corrected.
