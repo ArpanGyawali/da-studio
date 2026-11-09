@@ -5,7 +5,7 @@ type Common = { start?: number; end?: number };
 
 export type Layer = Common &
   (
-    | { kind: "flow"; clip: string; focus: [number, number]; zoom?: [number, number]; rate?: number; trimBefore?: number }
+    | { kind: "flow"; clip: string; focus: [number, number]; zoom?: [number, number]; rate?: number; trimBefore?: number; dim?: number; lift?: number }
     | {
         kind: "media";
         src: string;
@@ -56,6 +56,6 @@ export type Ep02ShortTimeline = {
   silence?: [number, number][];
   ff: { at: number; dur: number; glimpse: number; hold: number } | null;
   pinned: { text: string; endText: string; endAt: number };
-  cover?: { visual: number; title: string; accent?: string };
+  cover?: { visual: number; title: string; accent?: string; pill?: string };
   context?: string;
 };

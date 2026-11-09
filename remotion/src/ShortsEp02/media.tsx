@@ -106,8 +106,9 @@ export const VFlow: React.FC<{ l: Extract<Layer, { kind: "flow" }>; boxH?: numbe
   return (
     <AbsoluteFill style={{ backgroundColor: C.ink, overflow: "hidden" }}>
       <AiLook>
-        <VideoWindow src={`episodes/02/flow/AI_CLIP_${l.clip}.mp4`} sw={1920} sh={1080} focus={l.focus} z={z} rate={l.rate} trimBefore={l.trimBefore} fps={fps} boxH={boxH} />
+        <VideoWindow src={`episodes/02/flow/AI_CLIP_${l.clip}.mp4`} sw={1920} sh={1080} focus={l.focus} z={z} rate={l.rate} trimBefore={l.trimBefore} fps={fps} boxH={boxH} filter={l.lift ? `brightness(${l.lift}) contrast(1.06)` : undefined} />
       </AiLook>
+      {l.dim ? <AbsoluteFill style={{ backgroundColor: `rgba(8,17,28,${l.dim})` }} /> : null}
     </AbsoluteFill>
   );
 };

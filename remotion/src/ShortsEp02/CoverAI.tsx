@@ -5,6 +5,19 @@ import { Pill, RIDGE_SRC } from "../Thumbs/ThumbsEp02";
 import { stroke } from "./cards";
 import { C, V } from "./layout";
 
+// The hook-question pill (same style as thumbnail D's "WHAT CHANGED?").
+export const QPill: React.FC<{ text: string; style: React.CSSProperties }> = ({ text, style }) => (
+  <div style={{ position: "absolute", padding: "9px 24px 11px", borderRadius: 999, background: C.orange, boxShadow: "0 4px 14px rgba(0,0,0,0.5)", fontFamily: DATA_FONT, fontWeight: 900, fontSize: 40, letterSpacing: 2, color: C.ink, whiteSpace: "nowrap", ...style }}>
+    {text}
+  </div>
+);
+
+const Label: React.FC<{ text: string; accent?: boolean; style: React.CSSProperties }> = ({ text, accent, style }) => (
+  <div style={{ position: "absolute", padding: "7px 18px 9px", borderRadius: 12, background: "rgba(8,17,28,0.88)", border: `2px solid ${accent ? C.orange : "rgba(255,255,255,0.55)"}`, fontFamily: DATA_FONT, fontWeight: 800, fontSize: 36, color: accent ? C.orange : C.white, whiteSpace: "nowrap", ...style }}>
+    {text}
+  </div>
+);
+
 // Short covers v2 from the creator's Gemini images (9 Nov 2026; anonymous, no faces, no logos; the uploads tick
 // "altered or synthetic content"). Safe areas: text between y 200 and 1520, left of x 918 below y 860.
 
@@ -52,8 +65,15 @@ export const CoverS2: React.FC = () => {
         <circle cx={tip.x} cy={tip.y - 12} r={24} fill={C.orange} opacity={0.35} />
         <circle cx={tip.x} cy={tip.y - 12} r={12} fill={C.orange} stroke="rgba(4,6,10,0.9)" strokeWidth={4} />
       </svg>
+      <svg width={V.W} height={V.H} style={{ position: "absolute", left: 0, top: 0 }}>
+        <polyline points={`${bump.x + 10},${bump.y - 62} ${bump.x + 40},${bump.y - 150} ${bump.x + 40},${bump.y - 170}`} fill="none" stroke="rgba(255,255,255,0.9)" strokeWidth={3} />
+        <polyline points={`${tip.x - 20},${tip.y - 30} ${tip.x - 70},${tip.y - 90} ${tip.x - 110},${tip.y - 90}`} fill="none" stroke={C.orange} strokeWidth={3} />
+      </svg>
+      <Label text="where most stopped" style={{ left: 64, top: bump.y - 236 }} />
+      <Label text="the real top" accent style={{ right: V.W - (tip.x - 108), top: tip.y - 122 }} />
       <PillV />
-      <Big lines={[["6 METRES?", C.white]]} top={1250} size={160} />
+      <Big lines={[["6 METRES", C.white]]} top={1230} size={168} />
+      <QPill text="WORTH THE RISK?" style={{ left: 64, top: 1420 }} />
     </AbsoluteFill>
   );
 };

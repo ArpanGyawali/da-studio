@@ -17,8 +17,8 @@ is a silent placeholder of its estimated length, its caption outlined.
 | --- | --- | --- | --- | --- |
 | 0.1–4.1 | media `WEF_C00_V` | title: SHE SAID / NO.; chip: Hilaree Nelson, 2018 | WEF c00 (0:00.6–0:04.6): "Failure in my line of work can often mean life or death." — her own voice, frame 1 | WEF talk, 1 Mar 2018 (CC BY) |
 | 4.2–5.2 | media `WEF_C00_V` |  | (no voice) — flash-forward: glimpse of the split, then rewind |  |
-| 5.5–8.3 | media `RM_BC_RAIN` | phone: Yesterday we ended our summit bid when we decided it was too dangerous to move from C3 to C4. | **NEW** (recorded): "Four days before the summit, she turned back." (REUSE alternative: c03 "And she turned back.") | S2, S12, S33 |
-| 8.7–15.3 | media `RM_BC_RAIN` | phone: Yesterday we ended our summit bid when we decided it was too dangerous to move from C3 to C4. | REUSE d07 (4:09.5–4:16.1): ""Yesterday we ended our summit bid when we decided it was too dangerous to move from C three to C four."" | S12, S31, S33 |
+| 5.5–8.3 | AI `ROPE_BURIED` | phone: Yesterday we ended our summit bid when we decided it was too dangerous to move from C3 to C4. | **NEW** (recorded): "Four days before the summit, she turned back." (REUSE alternative: c03 "And she turned back.") | S2, S12, S33 |
+| 8.7–15.3 | AI `ROPE_BURIED` | phone: Yesterday we ended our summit bid when we decided it was too dangerous to move from C3 to C4. | REUSE d07 (4:09.5–4:16.1): ""Yesterday we ended our summit bid when we decided it was too dangerous to move from C three to C four."" | S12, S31, S33 |
 | 15.7–20.0 | AI `TURNBACK_FOG2` | calendar | **NEW** (recorded): "Then, day by day, she got more reasons to go back up." | S3, S11, S27, dossier DP1 |
 | 20.1–23.7 | photo `summit2025` | calendar | (no voice) — three checks land on sound hits: rope, another team, forecast |  |
 | 24.0–29.1 | AI `GOGGLE_RIDGE` | calendar; chip: 10:42 by Morrison · the operator said 11:30 | REUSE c06 (0:24.7–0:29.8): "At ten forty-two in the morning, by her partner's account, she stood on the true summit," — cut after "summit," (29.80 s, in the 0.3 s pause before "more") | S2, S24 |
@@ -29,11 +29,12 @@ is a silent placeholder of its estimated length, its caption outlined.
 
 **Fact flags**
 
-- Her post went up on 23 Sep about the 22 Sep turn-around (S59, factcheck): the phone card says "23 SEP 2022 · about 22 SEP"; the split and the calendar count from the turn-around (22 SEP), as the episode does.
+- Her post went up on 23 Sep about the 22 Sep turn-back (S59, factcheck): the phone card says "23 SEP 2022" and her own words ("Yesterday…") place the turn-back on the 22nd; the split and the calendar count from the turn-back (22 SEP), as the episode does.
 - "At 10:42 … by her partner's account" keeps the episode's hedge; the chip adds "the operator said 11:30" (S24).
 - Calendar checks: "A rope to the top." (fixers 15 Sep, S27), "Another team on top." (Harila 22 Sep, S11), "The forecast clears." (forecaster "finally drying out", d18 source): they are on screen only.
 - NEW n1b "Then, day by day, she got more reasons to go back up." (approved 9 Nov): the reasons are the on-screen checks (rope to the top, another team on top, the forecast), each sourced above.
 - Opening (creator, 9 Nov): her REAL WEF talk video, B&W with grain, lip-synced to her own line (c00). The talk films this line only in a wide stage shot, so the 9:16 frame is a 4x crop around her (face mid-frame, soft); the close shots in the talk carry other words, so they are not used here. Lower third "Hilaree Nelson, 2018" once.
+- Behind the post card (n1a-d07): AI_CLIP_ROPE_BURIED (Reconstruction), darkened, under slope wind (creator, 10 Nov).
 
 ## ② Six metres (`Ep02-Short-2-SixMetres`)
 

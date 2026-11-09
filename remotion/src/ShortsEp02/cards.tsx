@@ -201,7 +201,8 @@ const Phone: React.FC<{ c: Card }> = ({ c }) => {
           scale: String(zoom),
           borderRadius: 44,
           background: "linear-gradient(180deg, rgba(238,244,248,0.98), rgba(222,230,238,0.98))",
-          boxShadow: "0 30px 80px rgba(0,0,0,0.65), 0 0 0 3px rgba(255,255,255,0.15)",
+          // a soft dark halo under the card keeps it readable over a bright background (no full-frame darkening)
+          boxShadow: "0 30px 80px rgba(0,0,0,0.65), 0 0 120px 50px rgba(4,8,14,0.32), 0 0 0 3px rgba(255,255,255,0.15)",
           padding: "36px 44px 44px 44px",
           color: C.paperInk,
           fontFamily: DATA_FONT,
@@ -213,7 +214,6 @@ const Phone: React.FC<{ c: Card }> = ({ c }) => {
             <div style={{ fontWeight: 800, fontSize: 40 }}>{c.who}</div>
             <div style={{ fontWeight: 600, fontSize: 32, color: "#4A5A6B" }}>
               {c.date}
-              {c.about ? ` · ${c.about}` : ""}
             </div>
           </div>
         </div>

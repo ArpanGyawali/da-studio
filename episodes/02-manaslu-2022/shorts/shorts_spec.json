@@ -158,17 +158,20 @@
     },
     {
      "from": "n1a",
-     "kind": "media",
-     "src": "episodes/02/media/RM_BC_RAIN.mp4",
+     "kind": "flow",
+     "clip": "ROPE_BURIED",
      "focus": [
-      960,
-      520
+      1220,
+      560
      ],
      "zoom": [
       1.0,
-      1.05
+      1.1
      ],
-     "grade": "dim"
+     "rate": 0.8,
+     "dim": 0,
+     "note": "behind her post (creator, 10 Nov): hands digging a buried fixed rope out of deep snow (AI, Reconstruction), darkened for the card, slow push",
+     "lift": 1.42
     },
     {
      "from": "n1b",
@@ -276,7 +279,6 @@
      "to": "d07.e+0.25",
      "who": "Hilaree Nelson",
      "date": "23 SEP 2022",
-     "about": "about 22 SEP",
      "text": "Yesterday we ended our summit bid when we decided it was too dangerous to move from C3 to C4.",
      "typeTo": "d07.e-0.2",
      "typeFrom": "d07",
@@ -338,7 +340,6 @@
      "to": "beat",
      "who": "Hilaree Nelson",
      "date": "23 SEP 2022",
-     "about": "about 22 SEP",
      "text": "Yesterday we ended our summit bid when we decided it was too dangerous to move from C3 to C4.",
      "mode": "return",
      "hi": "too dangerous",
@@ -486,14 +487,24 @@
      "duck_db": 6,
      "fade_in": 0.8,
      "fade_out": 0.2
+    },
+    {
+     "file": "wind_slope_01.flac",
+     "from": "n1a",
+     "to": "n1b",
+     "gain": -17,
+     "duck_db": 4,
+     "fade_in": 0.3,
+     "fade_out": 0.4
     }
    ],
    "flags": [
-    "Her post went up on 23 Sep about the 22 Sep turn-around (S59, factcheck): the phone card says \"23 SEP 2022 · about 22 SEP\"; the split and the calendar count from the turn-around (22 SEP), as the episode does.",
+    "Her post went up on 23 Sep about the 22 Sep turn-back (S59, factcheck): the phone card says \"23 SEP 2022\" and her own words (\"Yesterday…\") place the turn-back on the 22nd; the split and the calendar count from the turn-back (22 SEP), as the episode does.",
     "\"At 10:42 … by her partner's account\" keeps the episode's hedge; the chip adds \"the operator said 11:30\" (S24).",
     "Calendar checks: \"A rope to the top.\" (fixers 15 Sep, S27), \"Another team on top.\" (Harila 22 Sep, S11), \"The forecast clears.\" (forecaster \"finally drying out\", d18 source): they are on screen only.",
     "NEW n1b \"Then, day by day, she got more reasons to go back up.\" (approved 9 Nov): the reasons are the on-screen checks (rope to the top, another team on top, the forecast), each sourced above.",
-    "Opening (creator, 9 Nov): her REAL WEF talk video, B&W with grain, lip-synced to her own line (c00). The talk films this line only in a wide stage shot, so the 9:16 frame is a 4x crop around her (face mid-frame, soft); the close shots in the talk carry other words, so they are not used here. Lower third \"Hilaree Nelson, 2018\" once."
+    "Opening (creator, 9 Nov): her REAL WEF talk video, B&W with grain, lip-synced to her own line (c00). The talk films this line only in a wide stage shot, so the 9:16 frame is a 4x crop around her (face mid-frame, soft); the close shots in the talk carry other words, so they are not used here. Lower third \"Hilaree Nelson, 2018\" once.",
+    "Behind the post card (n1a-d07): AI_CLIP_ROPE_BURIED (Reconstruction), darkened, under slope wind (creator, 10 Nov)."
    ]
   },
   {
@@ -927,7 +938,8 @@
    "cover": {
     "visual": 0,
     "title": "ONE HOUR.\nTWO NAMES.",
-    "accent": "TWO NAMES."
+    "accent": "TWO NAMES.",
+    "pill": "WHO WAS THE OTHER?"
    },
    "ff": {
     "at": "ff",

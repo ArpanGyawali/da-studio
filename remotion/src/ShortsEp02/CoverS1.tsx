@@ -22,15 +22,19 @@ export const CoverS1: React.FC = () => (
     <div style={{ position: "absolute", left: 64, top: 214, transform: "scale(1.25)", transformOrigin: "0 0" }}>
       <Pill style={{ left: 0, top: 0 }} />
     </div>
-    <div style={{ position: "absolute", left: 64, top: 885, width: 540, transform: "scale(1.5)", transformOrigin: "0 0" }}>
+    <div style={{ position: "absolute", left: 64, top: 860, width: 540, transform: "scale(1.5)", transformOrigin: "0 0" }}>
       <NoticeCard date="23 SEP" style={{ left: 0, top: 0 }} />
     </div>
-    <div style={{ position: "absolute", left: 56, top: 1240, width: 900 }}>
+    {/* the question (creator, 10 Nov): the thumbnail-D pill, ~2x, on its own line under "4 DAYS LATER?" */}
+    <div style={{ position: "absolute", left: 64, top: 1404, padding: "12px 30px 15px", borderRadius: 999, background: C.orange, boxShadow: "0 6px 18px rgba(0,0,0,0.5)", fontFamily: DATA_FONT, fontWeight: 900, fontSize: 60, letterSpacing: 2, color: C.ink, whiteSpace: "nowrap" }}>
+      WHAT CHANGED?
+    </div>
+    <div style={{ position: "absolute", left: 56, top: 1150, width: 900 }}>
       {[
         ["4 DAYS", C.orange],
         ["LATER?", C.white],
       ].map(([t, col]) => (
-        <div key={t} style={{ fontFamily: DATA_FONT, fontWeight: 900, fontSize: 132, lineHeight: 0.95, letterSpacing: -4, color: col, whiteSpace: "nowrap", ...stroke(132) }}>
+        <div key={t} style={{ fontFamily: DATA_FONT, fontWeight: 900, fontSize: 120, lineHeight: 0.95, letterSpacing: -4, color: col, whiteSpace: "nowrap", ...stroke(120) }}>
           {t}
         </div>
       ))}

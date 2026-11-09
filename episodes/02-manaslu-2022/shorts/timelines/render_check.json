@@ -13,10 +13,27 @@
    "stereo"
   ],
   "lufs_i": -14.09,
-  "true_peak_dbtp": -1.64,
+  "true_peak_dbtp": -1.65,
   "first_sound_s": 0.008
  },
  "Ep02-Short-1-SheSaidNo_v1": {
+  "seconds": 38.63,
+  "video": [
+   "h264",
+   "1080",
+   "1920",
+   "30"
+  ],
+  "audio": [
+   "aac",
+   "48000",
+   "stereo"
+  ],
+  "lufs_i": -14.09,
+  "true_peak_dbtp": -1.64,
+  "first_sound_s": 0.008
+ },
+ "Ep02-Short-1-SheSaidNo_v2": {
   "seconds": 38.63,
   "video": [
    "h264",

@@ -3,8 +3,8 @@
  "seconds": 38.633,
  "lufs_i": -14.08,
  "true_peak_dbtp": -1.73,
- "bed_minus_voice_lu": -17.1,
- "speech_over_bed_db_median": 18.8,
+ "bed_minus_voice_lu": -17.4,
+ "speech_over_bed_db_median": 18.7,
  "speech_over_bed_db_p5": 7.1,
  "joins": [
   {

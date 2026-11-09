@@ -251,7 +251,7 @@ const SafeGuides: React.FC = () => {
 
 // Cover (1080x1920 still): the Short's opening picture, the pinned question and <= 4 big words.
 export const Ep02ShortCover: React.FC<Ep02ShortProps> = ({ timeline: tl }) => {
-  const cv = tl.cover ?? { visual: 0, title: tl.pinned.text };
+  const cv: { visual: number; title: string; accent?: string; pill?: string } = tl.cover ?? { visual: 0, title: tl.pinned.text };
   const v = tl.visuals[cv.visual];
   const lines = cv.title.split("\n");
   const size = Math.min(200, fitSize(lines, 900, 960, 200, -4));
@@ -279,6 +279,11 @@ export const Ep02ShortCover: React.FC<Ep02ShortProps> = ({ timeline: tl }) => {
             )}
           </div>
         ))}
+        {cv.pill ? (
+          <div style={{ display: "inline-block", marginTop: 34, padding: "9px 24px 11px", borderRadius: 999, background: C.orange, boxShadow: "0 4px 14px rgba(0,0,0,0.5)", fontFamily: DATA_FONT, fontWeight: 900, fontSize: 40, letterSpacing: 2, color: C.ink, whiteSpace: "nowrap" }}>
+            {cv.pill}
+          </div>
+        ) : null}
       </div>
     </AbsoluteFill>
   );

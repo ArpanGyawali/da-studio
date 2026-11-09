@@ -92,17 +92,20 @@
    "end": 5.52
   },
   {
-   "kind": "media",
-   "src": "episodes/02/media/RM_BC_RAIN.mp4",
+   "kind": "flow",
+   "clip": "ROPE_BURIED",
    "focus": [
-    960,
-    520
+    1220,
+    560
    ],
    "zoom": [
     1.0,
-    1.05
+    1.1
    ],
-   "grade": "dim",
+   "rate": 0.8,
+   "dim": 0,
+   "note": "behind her post (creator, 10 Nov): hands digging a buried fixed rope out of deep snow (AI, Reconstruction), darkened for the card, slow push",
+   "lift": 1.42,
    "start": 5.52,
    "end": 15.684
   },
@@ -215,7 +218,6 @@
    "kind": "phone",
    "who": "Hilaree Nelson",
    "date": "23 SEP 2022",
-   "about": "about 22 SEP",
    "text": "Yesterday we ended our summit bid when we decided it was too dangerous to move from C3 to C4.",
    "typeTo": 9.564,
    "typeFrom": 3.158,
@@ -277,7 +279,6 @@
    "kind": "phone",
    "who": "Hilaree Nelson",
    "date": "23 SEP 2022",
-   "about": "about 22 SEP",
    "text": "Yesterday we ended our summit bid when we decided it was too dangerous to move from C3 to C4.",
    "mode": "return",
    "hi": "too dangerous",
@@ -889,6 +890,15 @@
    "fade_out": 0.2,
    "start": 33.729,
    "end": 38.61
+  },
+  {
+   "file": "wind_slope_01.flac",
+   "gain": -17,
+   "duck_db": 4,
+   "fade_in": 0.3,
+   "fade_out": 0.4,
+   "start": 5.52,
+   "end": 15.684
   }
  ],
  "loop": true,
