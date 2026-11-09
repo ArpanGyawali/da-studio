@@ -240,6 +240,7 @@ export const VStack: React.FC<{ l: Extract<Layer, { kind: "stack" }> }> = ({ l }
       <div style={{ position: "absolute", left: 0, top: V.H / 2 - 3, width: V.W * b, height: 6, background: C.orange, boxShadow: `0 0 18px ${C.orange}` }} />
       {label(l.aLabel, l.aSub, 600, a, C.white)}
       {label(l.bLabel, l.bSub, 1296, b, C.orange)}
+      {l.a.kind === "flow" ? <ReconChip top={Z.reconY} o={a} /> : null}
       {l.b.kind === "flow" ? <ReconChip top={V.H / 2 + 22} o={b} /> : null}
     </AbsoluteFill>
   );

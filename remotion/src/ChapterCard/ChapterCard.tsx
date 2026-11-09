@@ -29,6 +29,8 @@ export const chapterCardSchema = z.object({
   note: z.string().optional(),
   // Optional small line under the kicker rule (title variant), e.g. "Presents".
   presents: z.string().optional(),
+  // Optional: when the note fades in (s). Default 2.6 s (episode 01); a short title card starts it earlier.
+  noteAt: z.number().optional(),
   durationSeconds: z.number().min(2).max(15),
 });
 
@@ -160,7 +162,7 @@ const ChapterContent: React.FC<ChapterCardProps> = (p) => {
               color: COLORS.iceDim,
               opacity: interpolate(
                 frame,
-                [2.6 * fps, 3.3 * fps, 7.5 * fps, 8.3 * fps],
+                [(p.noteAt ?? 2.6) * fps, ((p.noteAt ?? 2.6) + 0.7) * fps, 7.5 * fps, 8.3 * fps],
                 [0, 0.85, 0.85, 0],
                 clamp,
               ),

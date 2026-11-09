@@ -111,14 +111,14 @@ is a silent placeholder of its estimated length, its caption outlined.
 
 | Time | Picture | On screen | Narration | Sources |
 | --- | --- | --- | --- | --- |
-| 0.1–1.7 | AI `ANCHOR_BOOTS` | title: TWO WAYS / DOWN.; chip: Hilaree Nelson, in her own voice (2018) | WEF k08 (8:49.8–8:51.4): "You can do it all by yourself." — her own voice; cut in at 529.80 s (the pause after "partner.") | WEF talk, 2018 (CC BY) |
-| 1.7–2.1 | AI `ANCHOR_BOOTS` | title: TWO WAYS / DOWN.; chip: Hilaree Nelson, in her own voice (2018) | (no voice) |  |
-| 2.1–3.1 | AI `ANCHOR_BOOTS` |  | (no voice) |  |
-| 3.4–7.7 | split RM_FIXERS / SKI_TIP_DROP | date: 26 SEP · 10:42 | **NEW** (recorded): "Two ways off the summit. One was the whole point of the trip." (REUSE alternative: k01 "There are only two ways off this peak." + k04 "Skiing from the very top is the whole point of this expedition.") | S2, S8 |
-| 8.1–10.9 | AI `ANCHOR_BOOTS` | chip: The fixers' ropes, re-laid that morning | REUSE k09 (8:53.0–8:55.7): "Today, those ropes are right at her boots." | S3 |
-| 11.2–11.9 | AI `ANCHOR_BOOTS` | chip: The fixers' ropes, re-laid that morning | REUSE k10 (8:56.4–8:57.2): "Freshly laid." | S3 |
-| 12.2–13.5 | AI `ANCHOR_BOOTS` | chip: The fixers' ropes, re-laid that morning | REUSE k11 (8:57.9–8:59.1): "Anchored in the snow." | S3 |
-| 13.9–20.1 | AI `SKI_BINDING` |  | REUSE k12 (8:59.8–9:05.9): "Unclipping from them means trading a lifeline for two metal edges, on that same knife-edge ridge." | S32, S2 |
+| 0.1–1.7 | AI `SKI_TIP_DROP` | title: TWO WAYS / DOWN.; chip: Hilaree Nelson, 2018 | WEF k08 (8:49.8–8:51.4): "You can do it all by yourself." — her own voice; cut in at 529.80 s (the pause after "partner.") | WEF talk, 2018 (CC BY) |
+| 1.7–2.1 | AI `SKI_TIP_DROP` | title: TWO WAYS / DOWN.; chip: Hilaree Nelson, 2018 | (no voice) |  |
+| 2.1–3.1 | AI `SKI_TIP_DROP` |  | (no voice) |  |
+| 3.4–7.7 | split ANCHOR_BOOTS / GOGGLE_RIDGE | date: 26 SEP · 10:42 | **NEW** (recorded): "Two ways off the summit. One was the whole point of the trip." (REUSE alternative: k01 "There are only two ways off this peak." + k04 "Skiing from the very top is the whole point of this expedition.") | S2, S8 |
+| 8.1–10.9 | media `BG_V01_JUMAR` | chip: Fixed ropes on Manaslu, 2016 | REUSE k09 (8:53.0–8:55.7): "Today, those ropes are right at her boots." | S3 |
+| 11.2–11.9 | media `BG_V01_JUMAR` | chip: Fixed ropes on Manaslu, 2016 | REUSE k10 (8:56.4–8:57.2): "Freshly laid." | S3 |
+| 12.2–13.5 | media `BG_V01_JUMAR` | chip: Fixed ropes on Manaslu, 2016 | REUSE k11 (8:57.9–8:59.1): "Anchored in the snow." | S3 |
+| 13.9–20.1 | AI `SKI_BINDING` | chip: Manaslu summit crest, 2022 · not them | REUSE k12 (8:59.8–9:05.9): "Unclipping from them means trading a lifeline for two metal edges, on that same knife-edge ridge." | S32, S2 |
 | 20.5–25.0 | AI `RIDGE_PAIR` |  | REUSE k12a (9:07.0–9:11.5): "Below her skis, the ridge drops away on both sides." | S32 |
 | 25.5–29.6 | AI `RIDGE_PAIR` | chip: Jim Morrison, her partner, later wrote | REUSE k15 (9:24.9–9:29.0): ""I skied first, and after a few turns Hilaree followed…"" — "He wrote:" cut (564.90 s); the attribution is on screen | S2 |
 | 29.7–33.7 | black | chip: Jim Morrison, her partner, later wrote; punch: What happened next / is still argued about. | (no voice) — hard cut to black, digital silence; the text lands 1.8 s in |  |
@@ -131,4 +131,5 @@ is a silent placeholder of its estimated length, its caption outlined.
 - "What happened next is still argued about.": the episode says only Morrison gave a full first-hand account and the first reports did not agree with him (f05, f06; S2, S24, S31). Creator to approve the wording (it must not read as blame).
 - "26 SEP · 10:42" = by Morrison's account (the operator said 11:30): the full hedge is in the long video; add "(by Morrison)" to the card if the creator wants it here too.
 - "fresh lines · Sherpa team": the fixers re-laid two-way ropes that morning (S3); her Sherpa team is in k02. The ROPES half is real fixed-rope footage from Manaslu 2016 (V01, CC BY), not that morning.
+- Each clip once (creator, 10 Nov): SKI_TIP_DROP opens (frame 1 matches the cover); ANCHOR_BOOTS only in the ROPES half; GOGGLE_RIDGE in the SKIS half; k09-k11 over real Manaslu fixed rope, climber's own view (V01 Zerain, 2016, CC BY, captioned); "two metal edges" over real 2022 summit-crest footage (PD_V37, Saila Mingma, permission requested, captioned "not them").
 

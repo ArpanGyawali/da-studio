@@ -86,34 +86,35 @@
  "visuals": [
   {
    "kind": "flow",
-   "clip": "ANCHOR_BOOTS",
+   "clip": "SKI_TIP_DROP",
    "focus": [
-    700,
-    560
+    880,
+    640
    ],
    "zoom": [
     1.0,
     1.08
    ],
+   "note": "frame 1 = the ski tips over the drop (matches the cover); AI, Reconstruction",
    "start": 0.0,
    "end": 3.401
   },
   {
    "kind": "stack",
    "a": {
-    "kind": "media",
-    "src": "episodes/02/media/RM_FIXERS.mp4",
+    "kind": "flow",
+    "clip": "ANCHOR_BOOTS",
     "focus": [
-     960,
-     540
+     700,
+     560
     ]
    },
    "b": {
     "kind": "flow",
-    "clip": "SKI_TIP_DROP",
+    "clip": "GOGGLE_RIDGE",
     "focus": [
-     900,
-     600
+     930,
+     520
     ]
    },
    "aLabel": "ROPES",
@@ -125,17 +126,17 @@
    "end": 8.108
   },
   {
-   "kind": "flow",
-   "clip": "ANCHOR_BOOTS",
+   "kind": "media",
+   "src": "episodes/02/media/BG_V01_JUMAR.mp4",
    "focus": [
-    600,
-    640
+    330,
+    560
    ],
    "zoom": [
-    1.08,
-    1.16
+    1.0,
+    1.06
    ],
-   "trimBefore": 3.0,
+   "grade": "none",
    "start": 8.108,
    "end": 13.923
   },
@@ -155,17 +156,18 @@
    "end": 16.922
   },
   {
-   "kind": "flow",
-   "clip": "SKI_TIP_DROP",
+   "kind": "media",
+   "src": "episodes/02/media/PD_V37.mp4",
    "focus": [
-    880,
-    640
+    960,
+    520
    ],
    "zoom": [
-    1.0,
-    1.08
+    1.13,
+    1.17
    ],
-   "trimBefore": 2.5,
+   "grade": "cold",
+   "note": "real 2022 summit-crest footage (Saila Mingma, permission requested; pending rule), the vertical inset of the 16:9 file filling the frame; captioned not them",
    "start": 16.922,
    "end": 20.526
   },
@@ -201,7 +203,7 @@
   },
   {
    "kind": "chip",
-   "text": "Hilaree Nelson, in her own voice (2018)",
+   "text": "Hilaree Nelson, 2018",
    "start": 0.2,
    "end": 2.101
   },
@@ -215,7 +217,7 @@
   },
   {
    "kind": "chip",
-   "text": "The fixers' ropes, re-laid that morning",
+   "text": "Fixed ropes on Manaslu, 2016",
    "start": 8.408,
    "end": 13.573
   },
@@ -233,6 +235,12 @@
    "plain": true,
    "start": 31.455,
    "end": 36.655
+  },
+  {
+   "kind": "chip",
+   "text": "Manaslu summit crest, 2022 · not them",
+   "start": 17.122,
+   "end": 20.526
   }
  ],
  "captions": [
@@ -694,13 +702,6 @@
    "fade_out": 0.06,
    "start": 0.0,
    "end": 2.101
-  },
-  {
-   "file": "rope_carabiner_01.flac",
-   "gain": -10,
-   "loop": false,
-   "start": 0.02,
-   "end": null
   },
   {
    "file": "tape_rewind_01.flac",
