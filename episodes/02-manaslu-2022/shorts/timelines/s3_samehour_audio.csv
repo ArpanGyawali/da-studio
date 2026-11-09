@@ -1,0 +1,9 @@
+seg,kind,line,at_s,src_in_s,src_out_s,dur_s,text
+n3a,NEW,,3.4,,,3.551,Two people died on this mountain the same day.
+n3b,NEW,,7.301,,,3.666,Many people think one avalanche killed them both. It didn't.
+h02,REUSE,h02,11.367,630.749,635.688,4.939,"At about the same time, more than a thousand metres below her, another slope breaks."
+h05,REUSE,h05,17.506,642.241,644.692,2.451,More than thirteen people are swept away.
+a01,REUSE,a01,20.407,674.246,677.38,3.134,One of the people under the snow is Anup Rai.
+n3c,NEW,,23.991,,,4.984,One was famous. The other earned about $345 a month.
+a11,REUSE,a11,30.775,715.636,717.128,1.492,"""Anup is unconscious."""
+a18,REUSE,a18,32.867,747.792,750.006,2.214,And one of them was nearly forgotten.

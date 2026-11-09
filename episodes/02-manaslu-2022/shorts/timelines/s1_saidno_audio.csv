@@ -1,0 +1,8 @@
+seg,kind,line,at_s,src_in_s,src_out_s,dur_s,text
+c00,REUSE,c00,0.12,0.6,4.58,3.98,Failure in my line of work can often mean life or death.
+n1a,NEW,,5.52,,,2.808,"Four days before the summit, she turned back."
+d07,REUSE,d07,8.678,249.453,256.059,6.606,"""Yesterday we ended our summit bid when we decided it was too dangerous to move from C three to C four."""
+n1b,NEW,,15.684,,,4.333,"Then, day by day, she got more reasons to go back up."
+c06,REUSE,c06,24.017,24.738,29.8,5.062,"At ten forty-two in the morning, by her partner's account, she stood on the true summit,"
+n1c,NEW,,29.479,,,3.2,"Four days earlier, she had called it too dangerous."
+c08,REUSE,c08,33.729,36.25,38.231,1.981,So what changed in four days?

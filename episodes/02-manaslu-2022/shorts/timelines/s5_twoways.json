@@ -1,0 +1,805 @@
+{
+ "id": "Ep02-Short-5-TwoWays",
+ "slug": "s5_twoways",
+ "fps": 30,
+ "duration": 36.655,
+ "audio": [
+  {
+   "seg": "k08",
+   "kind": "REUSE",
+   "line": "k08",
+   "wef": true,
+   "at": 0.15,
+   "srcIn": 529.8,
+   "srcOut": 531.351,
+   "text": "You can do it all by yourself."
+  },
+  {
+   "seg": "n5a",
+   "kind": "NEW",
+   "at": 3.401,
+   "dur": 4.257,
+   "text": "Two ways off the summit. One was the whole point of the trip.",
+   "file": "s5a.wav"
+  },
+  {
+   "seg": "k09",
+   "kind": "REUSE",
+   "line": "k09",
+   "wef": false,
+   "at": 8.108,
+   "srcIn": 532.951,
+   "srcOut": 535.698,
+   "text": "Today, those ropes are right at her boots."
+  },
+  {
+   "seg": "k10",
+   "kind": "REUSE",
+   "line": "k10",
+   "wef": false,
+   "at": 11.155,
+   "srcIn": 536.435,
+   "srcOut": 537.192,
+   "text": "Freshly laid."
+  },
+  {
+   "seg": "k11",
+   "kind": "REUSE",
+   "line": "k11",
+   "wef": false,
+   "at": 12.212,
+   "srcIn": 537.88,
+   "srcOut": 539.141,
+   "text": "Anchored in the snow."
+  },
+  {
+   "seg": "k12",
+   "kind": "REUSE",
+   "line": "k12",
+   "wef": false,
+   "at": 13.923,
+   "srcIn": 539.794,
+   "srcOut": 545.947,
+   "text": "Unclipping from them means trading a lifeline for two metal edges, on that same knife-edge ridge."
+  },
+  {
+   "seg": "k12a",
+   "kind": "REUSE",
+   "line": "k12a",
+   "wef": false,
+   "at": 20.526,
+   "srcIn": 547.047,
+   "srcOut": 551.482,
+   "text": "Below her skis, the ridge drops away on both sides."
+  },
+  {
+   "seg": "k15",
+   "kind": "REUSE",
+   "line": "k15",
+   "wef": false,
+   "at": 25.461,
+   "srcIn": 564.9,
+   "srcOut": 569.044,
+   "text": "\"I skied first, and after a few turns Hilaree followed…\""
+  }
+ ],
+ "visuals": [
+  {
+   "kind": "flow",
+   "clip": "ANCHOR_BOOTS",
+   "focus": [
+    700,
+    560
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "start": 0.0,
+   "end": 3.401
+  },
+  {
+   "kind": "stack",
+   "a": {
+    "kind": "media",
+    "src": "episodes/02/media/RM_FIXERS.mp4",
+    "focus": [
+     960,
+     540
+    ]
+   },
+   "b": {
+    "kind": "flow",
+    "clip": "SKI_TIP_DROP",
+    "focus": [
+     900,
+     600
+    ]
+   },
+   "aLabel": "ROPES",
+   "aSub": "fresh lines · Sherpa team",
+   "bLabel": "SKIS",
+   "bSub": "from the summit · the drop",
+   "bAt": 0.9,
+   "start": 3.401,
+   "end": 8.108
+  },
+  {
+   "kind": "flow",
+   "clip": "ANCHOR_BOOTS",
+   "focus": [
+    600,
+    640
+   ],
+   "zoom": [
+    1.08,
+    1.16
+   ],
+   "trimBefore": 3.0,
+   "start": 8.108,
+   "end": 13.923
+  },
+  {
+   "kind": "flow",
+   "clip": "SKI_BINDING",
+   "focus": [
+    1150,
+    560
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "rate": 0.6,
+   "start": 13.923,
+   "end": 16.922
+  },
+  {
+   "kind": "flow",
+   "clip": "SKI_TIP_DROP",
+   "focus": [
+    880,
+    640
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "trimBefore": 2.5,
+   "start": 16.922,
+   "end": 20.526
+  },
+  {
+   "kind": "flow",
+   "clip": "RIDGE_PAIR",
+   "focus": [
+    1240,
+    560
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "start": 20.526,
+   "end": 29.655
+  },
+  {
+   "kind": "black",
+   "start": 29.655,
+   "end": 36.655
+  }
+ ],
+ "cards": [
+  {
+   "kind": "title",
+   "text": "TWO WAYS\nDOWN.",
+   "accent": "DOWN.",
+   "y": 470,
+   "size": 170,
+   "start": 0.0,
+   "end": 2.101
+  },
+  {
+   "kind": "chip",
+   "text": "Hilaree Nelson, in her own voice (2018)",
+   "start": 0.2,
+   "end": 2.101
+  },
+  {
+   "kind": "date",
+   "text": "26 SEP · 10:42",
+   "sub": "The true summit · 8,163 m",
+   "y": 380,
+   "start": 3.401,
+   "end": 8.108
+  },
+  {
+   "kind": "chip",
+   "text": "The fixers' ropes, re-laid that morning",
+   "start": 8.408,
+   "end": 13.573
+  },
+  {
+   "kind": "chip",
+   "text": "Jim Morrison, her partner, later wrote",
+   "start": 25.461,
+   "end": 29.805
+  },
+  {
+   "kind": "punch",
+   "text": "What happened next\nis still argued about.",
+   "y": 860,
+   "size": 84,
+   "plain": true,
+   "start": 31.455,
+   "end": 36.655
+  }
+ ],
+ "captions": [
+  {
+   "s": 0.193,
+   "e": 0.673,
+   "new": false,
+   "words": [
+    {
+     "w": "You",
+     "s": 0.243
+    },
+    {
+     "w": "can",
+     "s": 0.363
+    },
+    {
+     "w": "do",
+     "s": 0.483
+    },
+    {
+     "w": "it",
+     "s": 0.603
+    }
+   ]
+  },
+  {
+   "s": 0.673,
+   "e": 1.613,
+   "new": false,
+   "words": [
+    {
+     "w": "all",
+     "s": 0.723
+    },
+    {
+     "w": "by",
+     "s": 0.843
+    },
+    {
+     "w": "yourself.",
+     "s": 1.003
+    }
+   ]
+  },
+  {
+   "s": 3.351,
+   "e": 4.571,
+   "new": false,
+   "words": [
+    {
+     "w": "Two",
+     "s": 3.401
+    },
+    {
+     "w": "ways",
+     "s": 3.721
+    },
+    {
+     "w": "off",
+     "s": 4.101
+    }
+   ]
+  },
+  {
+   "s": 4.571,
+   "e": 5.431,
+   "new": false,
+   "words": [
+    {
+     "w": "the",
+     "s": 4.621
+    },
+    {
+     "w": "summit.",
+     "s": 4.821
+    }
+   ]
+  },
+  {
+   "s": 5.791,
+   "e": 6.491,
+   "new": false,
+   "words": [
+    {
+     "w": "One",
+     "s": 5.841
+    },
+    {
+     "w": "was",
+     "s": 5.941
+    },
+    {
+     "w": "the",
+     "s": 6.161
+    },
+    {
+     "w": "whole",
+     "s": 6.341
+    }
+   ]
+  },
+  {
+   "s": 6.491,
+   "e": 7.711,
+   "new": false,
+   "words": [
+    {
+     "w": "point",
+     "s": 6.541
+    },
+    {
+     "w": "of",
+     "s": 6.941
+    },
+    {
+     "w": "the",
+     "s": 7.101
+    },
+    {
+     "w": "trip.",
+     "s": 7.201
+    }
+   ]
+  },
+  {
+   "s": 8.321,
+   "e": 8.381,
+   "new": false,
+   "words": [
+    {
+     "w": "Today,",
+     "s": 8.371
+    }
+   ]
+  },
+  {
+   "s": 8.381,
+   "e": 9.881,
+   "new": false,
+   "words": [
+    {
+     "w": "those",
+     "s": 8.431
+    },
+    {
+     "w": "ropes",
+     "s": 8.991
+    },
+    {
+     "w": "are",
+     "s": 9.331
+    },
+    {
+     "w": "right",
+     "s": 9.571
+    }
+   ]
+  },
+  {
+   "s": 9.881,
+   "e": 10.881,
+   "new": false,
+   "words": [
+    {
+     "w": "at",
+     "s": 9.931
+    },
+    {
+     "w": "her",
+     "s": 10.131
+    },
+    {
+     "w": "boots.",
+     "s": 10.251
+    }
+   ]
+  },
+  {
+   "s": 11.105,
+   "e": 12.123,
+   "new": false,
+   "words": [
+    {
+     "w": "Freshly",
+     "s": 11.155
+    },
+    {
+     "w": "laid.",
+     "s": 11.433
+    }
+   ]
+  },
+  {
+   "s": 12.295,
+   "e": 13.615,
+   "new": false,
+   "words": [
+    {
+     "w": "Anchored",
+     "s": 12.345
+    },
+    {
+     "w": "in",
+     "s": 12.585
+    },
+    {
+     "w": "the",
+     "s": 12.805
+    },
+    {
+     "w": "snow.",
+     "s": 12.945
+    }
+   ]
+  },
+  {
+   "s": 13.873,
+   "e": 14.972,
+   "new": false,
+   "words": [
+    {
+     "w": "Unclipping",
+     "s": 13.923
+    },
+    {
+     "w": "from",
+     "s": 14.442
+    },
+    {
+     "w": "them",
+     "s": 14.782
+    }
+   ]
+  },
+  {
+   "s": 14.972,
+   "e": 15.852,
+   "new": false,
+   "words": [
+    {
+     "w": "means",
+     "s": 15.022
+    },
+    {
+     "w": "trading",
+     "s": 15.262
+    },
+    {
+     "w": "a",
+     "s": 15.702
+    }
+   ]
+  },
+  {
+   "s": 15.852,
+   "e": 17.172,
+   "new": false,
+   "words": [
+    {
+     "w": "lifeline",
+     "s": 15.902
+    },
+    {
+     "w": "for",
+     "s": 16.462
+    },
+    {
+     "w": "two",
+     "s": 16.922
+    }
+   ]
+  },
+  {
+   "s": 17.172,
+   "e": 17.832,
+   "new": false,
+   "words": [
+    {
+     "w": "metal",
+     "s": 17.222
+    },
+    {
+     "w": "edges,",
+     "s": 17.502
+    }
+   ]
+  },
+  {
+   "s": 17.832,
+   "e": 18.872,
+   "new": false,
+   "words": [
+    {
+     "w": "on",
+     "s": 17.882
+    },
+    {
+     "w": "that",
+     "s": 18.302
+    },
+    {
+     "w": "same",
+     "s": 18.462
+    }
+   ]
+  },
+  {
+   "s": 18.872,
+   "e": 20.232,
+   "new": false,
+   "words": [
+    {
+     "w": "knife-edge",
+     "s": 18.922
+    },
+    {
+     "w": "ridge.",
+     "s": 19.542
+    }
+   ]
+  },
+  {
+   "s": 20.476,
+   "e": 21.956,
+   "new": false,
+   "words": [
+    {
+     "w": "Below",
+     "s": 20.526
+    },
+    {
+     "w": "her",
+     "s": 20.766
+    },
+    {
+     "w": "skis,",
+     "s": 20.986
+    }
+   ]
+  },
+  {
+   "s": 21.956,
+   "e": 23.556,
+   "new": false,
+   "words": [
+    {
+     "w": "the",
+     "s": 22.006
+    },
+    {
+     "w": "ridge",
+     "s": 22.546
+    },
+    {
+     "w": "drops",
+     "s": 22.826
+    },
+    {
+     "w": "away",
+     "s": 23.206
+    }
+   ]
+  },
+  {
+   "s": 23.556,
+   "e": 24.766,
+   "new": false,
+   "words": [
+    {
+     "w": "on",
+     "s": 23.606
+    },
+    {
+     "w": "both",
+     "s": 23.826
+    },
+    {
+     "w": "sides.",
+     "s": 24.126
+    }
+   ]
+  },
+  {
+   "s": 25.42,
+   "e": 27.08,
+   "new": false,
+   "words": [
+    {
+     "w": "\"I",
+     "s": 25.47
+    },
+    {
+     "w": "skied",
+     "s": 25.79
+    },
+    {
+     "w": "first,",
+     "s": 26.23
+    }
+   ]
+  },
+  {
+   "s": 27.08,
+   "e": 27.86,
+   "new": false,
+   "words": [
+    {
+     "w": "and",
+     "s": 27.13
+    },
+    {
+     "w": "after",
+     "s": 27.51
+    },
+    {
+     "w": "a",
+     "s": 27.73
+    }
+   ]
+  },
+  {
+   "s": 27.86,
+   "e": 28.5,
+   "new": false,
+   "words": [
+    {
+     "w": "few",
+     "s": 27.91
+    },
+    {
+     "w": "turns,",
+     "s": 28.11
+    }
+   ]
+  },
+  {
+   "s": 28.5,
+   "e": 29.72,
+   "new": false,
+   "words": [
+    {
+     "w": "Hilaree",
+     "s": 28.55
+    },
+    {
+     "w": "followed…\"",
+     "s": 28.85
+    }
+   ]
+  }
+ ],
+ "bed": [
+  {
+   "file": "wind_summit_01.flac",
+   "gain": -24,
+   "duck_db": 5,
+   "fade_in": 0.005,
+   "fade_out": 0.06,
+   "start": 0.0,
+   "end": 2.101
+  },
+  {
+   "file": "rope_carabiner_01.flac",
+   "gain": -10,
+   "loop": false,
+   "start": 0.02,
+   "end": null
+  },
+  {
+   "file": "tape_rewind_01.flac",
+   "gain": -6,
+   "rate": 3.5,
+   "fade_in": 0.005,
+   "fade_out": 0.05,
+   "start": 2.101,
+   "end": 3.101
+  },
+  {
+   "file": "MUS7_tension.wav",
+   "offset": 8,
+   "gain": -8,
+   "duck_db": 7,
+   "fade_in": 0.5,
+   "fade_out": 0.005,
+   "ramp": [
+    [
+     3.401,
+     -2
+    ],
+    [
+     20.526,
+     1
+    ],
+    [
+     29.655,
+     3
+    ]
+   ],
+   "start": 3.401,
+   "end": 29.655
+  },
+  {
+   "file": "wind_summit_01.flac",
+   "gain": -18,
+   "duck_db": 4,
+   "fade_out": 0.005,
+   "ramp": [
+    [
+     3.401,
+     -2
+    ],
+    [
+     29.655,
+     3
+    ]
+   ],
+   "start": 3.401,
+   "end": 29.655
+  },
+  {
+   "file": "carabiner_click_03.flac",
+   "gain": -8,
+   "loop": false,
+   "start": 10.955,
+   "end": null
+  },
+  {
+   "file": "ski_binding_01.flac",
+   "gain": -6,
+   "loop": false,
+   "start": 16.672,
+   "end": null
+  },
+  {
+   "file": "MUS12_memorial.wav",
+   "offset": 3.0,
+   "gain": -9,
+   "fade_in": 0.6,
+   "fade_out": 0.1,
+   "start": 33.655,
+   "end": 36.655
+  }
+ ],
+ "loop": true,
+ "title": "Ropes or Skis? She Had to Choose at 8,163 m",
+ "silence": [
+  [
+   29.655,
+   33.655
+  ]
+ ],
+ "ff": {
+  "at": 2.101,
+  "dur": 1.0,
+  "glimpse": 35.555,
+  "hold": 0.38
+ },
+ "pinned": {
+  "text": "Ropes… or skis?",
+  "endText": "Full story ↗ (link in comments)",
+  "endAt": 31.855
+ },
+ "cover": {
+  "visual": 0,
+  "title": "ROPES…\nOR SKIS?",
+  "accent": "SKIS?"
+ },
+ "context": "MANASLU · SEPT 2022"
+}

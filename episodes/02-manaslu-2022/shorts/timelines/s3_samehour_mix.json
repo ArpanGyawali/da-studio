@@ -1,0 +1,59 @@
+{
+ "slug": "s3_samehour",
+ "seconds": 39.2,
+ "lufs_i": -14.08,
+ "true_peak_dbtp": -1.73,
+ "bed_minus_voice_lu": -13.0,
+ "speech_over_bed_db_median": 19.7,
+ "speech_over_bed_db_p5": 8.2,
+ "joins": [
+  {
+   "seg": "n3a",
+   "kind": "NEW",
+   "at": 3.4,
+   "end": 6.951
+  },
+  {
+   "seg": "n3b",
+   "kind": "NEW",
+   "at": 7.301,
+   "end": 10.967
+  },
+  {
+   "seg": "h02",
+   "kind": "REUSE",
+   "at": 11.367,
+   "end": 16.306
+  },
+  {
+   "seg": "h05",
+   "kind": "REUSE",
+   "at": 17.506,
+   "end": 19.957
+  },
+  {
+   "seg": "a01",
+   "kind": "REUSE",
+   "at": 20.407,
+   "end": 23.541
+  },
+  {
+   "seg": "n3c",
+   "kind": "NEW",
+   "at": 23.991,
+   "end": 28.975
+  },
+  {
+   "seg": "a11",
+   "kind": "REUSE",
+   "at": 30.775,
+   "end": 32.267
+  },
+  {
+   "seg": "a18",
+   "kind": "REUSE",
+   "at": 32.867,
+   "end": 35.081
+  }
+ ]
+}

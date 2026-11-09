@@ -1,0 +1,846 @@
+{
+ "id": "Ep02-Short-4-SmilingBuddha",
+ "slug": "s4_buddha",
+ "fps": 30,
+ "duration": 39.865,
+ "audio": [
+  {
+   "seg": "a04",
+   "kind": "REUSE",
+   "line": "a04",
+   "wef": false,
+   "at": 3.4,
+   "srcIn": 687.224,
+   "srcOut": 694.241,
+   "text": "A climber who knew him, Jost Kobusch, said: \"We called him 'the smiling Buddha'… because nothing could make him sad.\""
+  },
+  {
+   "seg": "n4a",
+   "kind": "NEW",
+   "at": 10.867,
+   "dur": 3.858,
+   "text": "Four times on top of Everest. Thirty-four years old.",
+   "file": "s4a.wav"
+  },
+  {
+   "seg": "n4b",
+   "kind": "NEW",
+   "at": 15.175,
+   "dur": 7.257,
+   "text": "On 26 September 2022, he was working high on Manaslu, helping others reach the summit.",
+   "file": "s4b.wav"
+  },
+  {
+   "seg": "a05",
+   "kind": "REUSE",
+   "line": "a05",
+   "wef": false,
+   "at": 22.932,
+   "srcIn": 695.341,
+   "srcOut": 696.671,
+   "text": "Helicopters are close."
+  },
+  {
+   "seg": "a07",
+   "kind": "REUSE",
+   "line": "a07",
+   "wef": false,
+   "at": 24.612,
+   "srcIn": 699.993,
+   "srcOut": 701.895,
+   "text": "But the weather will not clear."
+  },
+  {
+   "seg": "a13",
+   "kind": "REUSE",
+   "line": "a13",
+   "wef": false,
+   "at": 27.214,
+   "srcIn": 724.832,
+   "srcOut": 726.983,
+   "text": "Anup Rai dies on the mountain."
+  }
+ ],
+ "visuals": [
+  {
+   "kind": "photo",
+   "src": "episodes/02/media/PP_ANUP.jpg",
+   "focus": [
+    0.58,
+    0.32
+   ],
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "grade": "bw",
+   "size": [
+    835,
+    900
+   ],
+   "blur": [
+    [
+     0.29,
+     0.44,
+     0.13,
+     0.12
+    ],
+    [
+     0.64,
+     0.32,
+     0.1,
+     0.09
+    ]
+   ],
+   "start": 0.0,
+   "end": 3.4
+  },
+  {
+   "kind": "photo",
+   "src": "episodes/02/media/PP_ANUP.jpg",
+   "focus": [
+    0.58,
+    0.32
+   ],
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "grade": "bw2color",
+   "size": [
+    835,
+    900
+   ],
+   "blur": [
+    [
+     0.29,
+     0.44,
+     0.13,
+     0.12
+    ],
+    [
+     0.64,
+     0.32,
+     0.1,
+     0.09
+    ]
+   ],
+   "start": 3.4,
+   "end": 10.867
+  },
+  {
+   "kind": "photo",
+   "src": "episodes/02/media/PP_ANUP.jpg",
+   "focus": [
+    0.52,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "grade": "dim",
+   "size": [
+    835,
+    900
+   ],
+   "blur": [
+    [
+     0.29,
+     0.44,
+     0.13,
+     0.12
+    ],
+    [
+     0.64,
+     0.32,
+     0.1,
+     0.09
+    ]
+   ],
+   "start": 10.867,
+   "end": 15.175
+  },
+  {
+   "kind": "media",
+   "src": "episodes/02/media/PD_NGIMA.mp4",
+   "focus": [
+    960,
+    540
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "grade": "cold",
+   "start": 15.175,
+   "end": 22.932
+  },
+  {
+   "kind": "media",
+   "src": "episodes/02/shorts_media/HELI_V_A.mp4",
+   "native": [
+    1080,
+    1920
+   ],
+   "fit": "cover",
+   "focus": [
+    540,
+    960
+   ],
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "grade": "cold",
+   "start": 22.932,
+   "end": 24.612
+  },
+  {
+   "kind": "media",
+   "src": "episodes/02/shorts_media/HELI_V_B.mp4",
+   "native": [
+    1080,
+    1920
+   ],
+   "fit": "cover",
+   "focus": [
+    540,
+    960
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "grade": "cold",
+   "start": 24.612,
+   "end": 27.064
+  },
+  {
+   "kind": "black",
+   "start": 27.064,
+   "end": 30.365
+  },
+  {
+   "kind": "photo",
+   "src": "episodes/02/stills/samdo.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "grade": "night",
+   "start": 30.365,
+   "end": 33.465
+  },
+  {
+   "kind": "photo",
+   "src": "episodes/02/media/PP_ANUP.jpg",
+   "focus": [
+    0.58,
+    0.32
+   ],
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "grade": "bw",
+   "size": [
+    835,
+    900
+   ],
+   "blur": [
+    [
+     0.29,
+     0.44,
+     0.13,
+     0.12
+    ],
+    [
+     0.64,
+     0.32,
+     0.1,
+     0.09
+    ]
+   ],
+   "start": 33.465,
+   "end": 39.865
+  }
+ ],
+ "cards": [
+  {
+   "kind": "title",
+   "text": "THE SMILING\nBUDDHA",
+   "accent": "BUDDHA",
+   "y": 430,
+   "size": 150,
+   "start": 0.0,
+   "end": 2.1
+  },
+  {
+   "kind": "chip",
+   "text": "Anup Rai · Manaslu, 2022",
+   "start": 0.2,
+   "end": 2.1
+  },
+  {
+   "kind": "chip",
+   "text": "Jost Kobusch, climber",
+   "start": 3.7,
+   "end": 10.617
+  },
+  {
+   "kind": "facts",
+   "items": [
+    {
+     "at": 0.0,
+     "text": "4× EVEREST",
+     "sub": "summits"
+    },
+    {
+     "at": 2.54,
+     "text": "34",
+     "sub": "years old"
+    },
+    {
+     "at": 3.12,
+     "text": "SANKHUWASABHA",
+     "sub": "eastern Nepal"
+    }
+   ],
+   "start": 10.867,
+   "end": 15.175
+  },
+  {
+   "kind": "chip",
+   "text": "Manaslu, 2022 · not Anup Rai",
+   "start": 15.375,
+   "end": 22.432
+  },
+  {
+   "kind": "date",
+   "text": "26 SEP 2022",
+   "start": 15.175,
+   "end": 22.432
+  },
+  {
+   "kind": "chip",
+   "text": "Rescue helicopter, Manaslu, Sept 2022",
+   "pos": "upper",
+   "start": 23.032,
+   "end": 26.714
+  },
+  {
+   "kind": "quote",
+   "text": "\"…my life is broken.\"",
+   "attr": "Lalita Rai, his widow, 2023",
+   "start": 30.365,
+   "end": 33.365
+  },
+  {
+   "kind": "strike",
+   "a": "Lost in the press",
+   "attr": "Alan Arnette, 2022: \"Lost in the press is the death of 34-year-old Anup Rai.\"",
+   "b": "Remember his name.",
+   "typeTo": 0.9,
+   "strikeAt": 1.4,
+   "swapAt": 2.0,
+   "start": 33.465,
+   "end": 39.865
+  }
+ ],
+ "captions": [
+  {
+   "s": 3.35,
+   "e": 4.037,
+   "new": false,
+   "words": [
+    {
+     "w": "A",
+     "s": 3.4
+    },
+    {
+     "w": "climber",
+     "s": 3.527
+    },
+    {
+     "w": "who",
+     "s": 3.947
+    }
+   ]
+  },
+  {
+   "s": 4.037,
+   "e": 4.597,
+   "new": false,
+   "words": [
+    {
+     "w": "knew",
+     "s": 4.087
+    },
+    {
+     "w": "him,",
+     "s": 4.327
+    }
+   ]
+  },
+  {
+   "s": 4.597,
+   "e": 6.237,
+   "new": false,
+   "words": [
+    {
+     "w": "Jost",
+     "s": 4.647
+    },
+    {
+     "w": "Kobusch,",
+     "s": 5.127
+    },
+    {
+     "w": "said:",
+     "s": 5.607
+    }
+   ]
+  },
+  {
+   "s": 6.237,
+   "e": 6.957,
+   "new": false,
+   "words": [
+    {
+     "w": "\"We",
+     "s": 6.287
+    },
+    {
+     "w": "called",
+     "s": 6.447
+    },
+    {
+     "w": "him",
+     "s": 6.747
+    }
+   ]
+  },
+  {
+   "s": 6.957,
+   "e": 8.017,
+   "new": false,
+   "words": [
+    {
+     "w": "'the",
+     "s": 7.007
+    },
+    {
+     "w": "smiling",
+     "s": 7.207
+    },
+    {
+     "w": "Buddha'…",
+     "s": 7.687
+    }
+   ]
+  },
+  {
+   "s": 8.017,
+   "e": 9.437,
+   "new": false,
+   "words": [
+    {
+     "w": "because",
+     "s": 8.067
+    },
+    {
+     "w": "nothing",
+     "s": 8.647
+    },
+    {
+     "w": "could",
+     "s": 9.087
+    }
+   ]
+  },
+  {
+   "s": 9.437,
+   "e": 10.577,
+   "new": false,
+   "words": [
+    {
+     "w": "make",
+     "s": 9.487
+    },
+    {
+     "w": "him",
+     "s": 9.707
+    },
+    {
+     "w": "sad.\"",
+     "s": 9.947
+    }
+   ]
+  },
+  {
+   "s": 10.817,
+   "e": 11.897,
+   "new": false,
+   "words": [
+    {
+     "w": "4",
+     "s": 10.867
+    },
+    {
+     "w": "times",
+     "s": 11.227
+    },
+    {
+     "w": "on",
+     "s": 11.647
+    }
+   ]
+  },
+  {
+   "s": 11.897,
+   "e": 13.357,
+   "new": false,
+   "words": [
+    {
+     "w": "top",
+     "s": 11.947
+    },
+    {
+     "w": "of",
+     "s": 12.147
+    },
+    {
+     "w": "Everest.",
+     "s": 12.387
+    }
+   ]
+  },
+  {
+   "s": 13.357,
+   "e": 14.757,
+   "new": false,
+   "words": [
+    {
+     "w": "34",
+     "s": 13.407
+    },
+    {
+     "w": "years",
+     "s": 13.727
+    },
+    {
+     "w": "old.",
+     "s": 14.087
+    }
+   ]
+  },
+  {
+   "s": 15.225,
+   "e": 15.778,
+   "new": false,
+   "words": [
+    {
+     "w": "On",
+     "s": 15.275
+    },
+    {
+     "w": "the",
+     "s": 15.275
+    },
+    {
+     "w": "26th",
+     "s": 15.552
+    }
+   ]
+  },
+  {
+   "s": 15.778,
+   "e": 17.301,
+   "new": false,
+   "words": [
+    {
+     "w": "of",
+     "s": 15.828
+    },
+    {
+     "w": "September",
+     "s": 16.59
+    },
+    {
+     "w": "2022,",
+     "s": 17.074
+    }
+   ]
+  },
+  {
+   "s": 17.301,
+   "e": 18.269,
+   "new": false,
+   "words": [
+    {
+     "w": "he",
+     "s": 17.351
+    },
+    {
+     "w": "was",
+     "s": 17.697
+    },
+    {
+     "w": "working",
+     "s": 18.319
+    }
+   ]
+  },
+  {
+   "s": 18.269,
+   "e": 19.653,
+   "new": false,
+   "words": [
+    {
+     "w": "high",
+     "s": 18.319
+    },
+    {
+     "w": "on",
+     "s": 18.734
+    },
+    {
+     "w": "Manaslu,",
+     "s": 19.011
+    }
+   ]
+  },
+  {
+   "s": 19.653,
+   "e": 21.313,
+   "new": false,
+   "words": [
+    {
+     "w": "helping",
+     "s": 19.703
+    },
+    {
+     "w": "others",
+     "s": 20.326
+    },
+    {
+     "w": "reach",
+     "s": 20.879
+    }
+   ]
+  },
+  {
+   "s": 21.313,
+   "e": 22.582,
+   "new": false,
+   "words": [
+    {
+     "w": "the",
+     "s": 21.363
+    },
+    {
+     "w": "summit.",
+     "s": 21.709
+    }
+   ]
+  },
+  {
+   "s": 22.882,
+   "e": 24.372,
+   "new": false,
+   "words": [
+    {
+     "w": "Helicopters",
+     "s": 22.932
+    },
+    {
+     "w": "are",
+     "s": 23.582
+    },
+    {
+     "w": "close.",
+     "s": 23.742
+    }
+   ]
+  },
+  {
+   "s": 24.562,
+   "e": 25.52,
+   "new": false,
+   "words": [
+    {
+     "w": "But",
+     "s": 24.612
+    },
+    {
+     "w": "the",
+     "s": 24.87
+    },
+    {
+     "w": "weather",
+     "s": 25.23
+    }
+   ]
+  },
+  {
+   "s": 25.52,
+   "e": 26.68,
+   "new": false,
+   "words": [
+    {
+     "w": "will",
+     "s": 25.57
+    },
+    {
+     "w": "not",
+     "s": 25.79
+    },
+    {
+     "w": "clear.",
+     "s": 26.03
+    }
+   ]
+  },
+  {
+   "s": 27.164,
+   "e": 28.283,
+   "new": false,
+   "words": [
+    {
+     "w": "Anup",
+     "s": 27.214
+    },
+    {
+     "w": "Rai",
+     "s": 27.533
+    },
+    {
+     "w": "dies",
+     "s": 27.853
+    }
+   ]
+  },
+  {
+   "s": 28.283,
+   "e": 29.463,
+   "new": false,
+   "words": [
+    {
+     "w": "on",
+     "s": 28.333
+    },
+    {
+     "w": "the",
+     "s": 28.633
+    },
+    {
+     "w": "mountain.",
+     "s": 28.773
+    }
+   ]
+  }
+ ],
+ "bed": [
+  {
+   "file": "sting_title_01.flac",
+   "gain": -11,
+   "fade_in": 0.005,
+   "fade_out": 1.0,
+   "start": 0.0,
+   "end": 2.1
+  },
+  {
+   "file": "wind_bc_01.flac",
+   "gain": -19,
+   "fade_in": 0.01,
+   "fade_out": 0.06,
+   "start": 0.0,
+   "end": 2.1
+  },
+  {
+   "file": "tape_rewind_01.flac",
+   "gain": -6,
+   "rate": 3.5,
+   "fade_in": 0.005,
+   "fade_out": 0.05,
+   "start": 2.1,
+   "end": 3.1
+  },
+  {
+   "file": "MUS8_anup.wav",
+   "offset": 1.5,
+   "gain": -6,
+   "duck_db": 7,
+   "fade_in": 0.6,
+   "fade_out": 0.6,
+   "start": 3.2,
+   "end": 22.932
+  },
+  {
+   "file": "crampons_walk_group_01.flac",
+   "gain": -17,
+   "duck_db": 5,
+   "fade_in": 0.3,
+   "fade_out": 0.3,
+   "start": 15.175,
+   "end": 22.932
+  },
+  {
+   "file": "wind_high_01.flac",
+   "gain": -11,
+   "duck_db": 4,
+   "fade_in": 0.2,
+   "fade_out": 0.02,
+   "start": 22.932,
+   "end": 27.064
+  },
+  {
+   "file": "radio_transmission_distant_01.flac",
+   "offset": 1.0,
+   "gain": -20,
+   "duck_db": 6,
+   "fade_out": 0.02,
+   "start": 22.932,
+   "end": 27.064
+  },
+  {
+   "file": "MUS9_anup2.wav",
+   "offset": 2.0,
+   "gain": -7,
+   "fade_in": 0.8,
+   "fade_out": 0.3,
+   "start": 30.365,
+   "end": 39.865
+  }
+ ],
+ "loop": true,
+ "title": "The Nepali Climber the Headlines Forgot",
+ "silence": [
+  [
+   29.465,
+   30.365
+  ]
+ ],
+ "ff": {
+  "at": 2.1,
+  "dur": 1.0,
+  "glimpse": 38.765,
+  "hold": 0.38
+ },
+ "pinned": {
+  "text": "Who was Anup Rai?",
+  "endText": "Full story ↗ (link in comments)",
+  "endAt": 33.665
+ },
+ "cover": {
+  "visual": 0,
+  "title": "THE SMILING\nBUDDHA",
+  "accent": "BUDDHA"
+ },
+ "context": "MANASLU · SEPT 2022"
+}

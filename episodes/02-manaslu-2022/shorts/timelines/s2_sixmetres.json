@@ -1,0 +1,827 @@
+{
+ "id": "Ep02-Short-2-SixMetres",
+ "slug": "s2_sixmetres",
+ "fps": 30,
+ "duration": 36.833,
+ "audio": [
+  {
+   "seg": "n2a",
+   "kind": "NEW",
+   "at": 3.4,
+   "dur": 5.287,
+   "text": "For decades, almost everyone stopped here, a few metres below the real top.",
+   "file": "s2a.wav"
+  },
+  {
+   "seg": "r07",
+   "kind": "REUSE",
+   "line": "r07",
+   "wef": false,
+   "at": 9.037,
+   "srcIn": 173.41,
+   "srcOut": 176.627,
+   "text": "from twenty twenty-two, only the true summit would count."
+  },
+  {
+   "seg": "n2b",
+   "kind": "NEW",
+   "at": 12.654,
+   "dur": 4.551,
+   "text": "So in 2022, a record crowd came for those few metres.",
+   "file": "s2b.wav"
+  },
+  {
+   "seg": "r09",
+   "kind": "REUSE",
+   "line": "r09",
+   "wef": false,
+   "at": 17.805,
+   "srcIn": 185.501,
+   "srcOut": 189.139,
+   "text": "But four hundred people cannot climb a knife-edge without a rope."
+  },
+  {
+   "seg": "r11",
+   "kind": "REUSE",
+   "line": "r11",
+   "wef": false,
+   "at": 21.793,
+   "srcIn": 200.153,
+   "srcOut": 208.057,
+   "text": "On the fifteenth of September, at eight twenty-eight at night, his team reached the true summit in \"terrible weather and waist-deep snow.\""
+  },
+  {
+   "seg": "r12",
+   "kind": "REUSE",
+   "line": "r12",
+   "wef": false,
+   "at": 30.047,
+   "srcIn": 208.754,
+   "srcOut": 211.44,
+   "text": "Now a rope ran all the way to the top."
+  }
+ ],
+ "visuals": [
+  {
+   "kind": "photo",
+   "src": "episodes/02/stills/hellmuth.jpg",
+   "focus": [
+    0.42,
+    0.45
+   ],
+   "zoom": [
+    1.06,
+    1.0
+   ],
+   "grade": "bright",
+   "start": 0.0,
+   "end": 3.4
+  },
+  {
+   "kind": "ink",
+   "start": 3.4,
+   "end": 12.654
+  },
+  {
+   "kind": "media",
+   "src": "episodes/02/media/RM_BC2022.mp4",
+   "focus": [
+    960,
+    600
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "grade": "dim",
+   "start": 12.654,
+   "end": 17.805
+  },
+  {
+   "kind": "photo",
+   "src": "episodes/02/stills/hellmuth.jpg",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.18
+   ],
+   "grade": "cold",
+   "start": 17.805,
+   "end": 21.793
+  },
+  {
+   "kind": "flow",
+   "clip": "FIXERS_NIGHT",
+   "focus": [
+    960,
+    520
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "rate": 0.95,
+   "start": 21.793,
+   "end": 30.047
+  },
+  {
+   "kind": "photo",
+   "src": "episodes/02/stills/summit2025.jpg",
+   "size": [
+    2880,
+    1920
+   ],
+   "focus": [
+    0.74,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "grade": "bright",
+   "rope": {
+    "pts": [
+     [
+      0.6,
+      1.0
+     ],
+     [
+      0.66,
+      0.82
+     ],
+     [
+      0.7,
+      0.66
+     ],
+     [
+      0.75,
+      0.52
+     ],
+     [
+      0.79,
+      0.41
+     ],
+     [
+      0.815,
+      0.335
+     ]
+    ],
+    "drawAt": 0.05,
+    "drawDur": 1.6
+   },
+   "start": 30.047,
+   "end": 32.833
+  },
+  {
+   "kind": "ink",
+   "start": 32.833,
+   "end": 36.833
+  }
+ ],
+ "cards": [
+  {
+   "kind": "title",
+   "text": "Most people\nwho 'climbed'\nthis mountain\nnever reached\nthe top.",
+   "accent": [
+    "never reached",
+    "the top."
+   ],
+   "y": 410,
+   "size": 104,
+   "start": 0.0,
+   "end": 2.1
+  },
+  {
+   "kind": "chip",
+   "text": "Manaslu summit ridge, 2011",
+   "start": 0.3,
+   "end": 2.1
+  },
+  {
+   "kind": "ridge",
+   "mode": "stop",
+   "drawAt": 2.48,
+   "markAt": 3.3,
+   "dotAt": 6.146,
+   "start": 3.4,
+   "end": 12.654
+  },
+  {
+   "kind": "stamp",
+   "text": "2022: ONLY THE\nTRUE SUMMIT COUNTS",
+   "start": 9.446,
+   "end": 12.654
+  },
+  {
+   "kind": "counter",
+   "a": 171,
+   "b": 404,
+   "aLabel": "AUTUMN 2021",
+   "bLabel": "AUTUMN 2022",
+   "label": "Manaslu permits",
+   "hitAt": 1.76,
+   "start": 12.654,
+   "end": 18.105
+  },
+  {
+   "kind": "chip",
+   "text": "Manaslu base camp, 2023",
+   "start": 12.954,
+   "end": 17.805
+  },
+  {
+   "kind": "chip",
+   "text": "Manaslu summit ridge, 2011",
+   "start": 18.005,
+   "end": 21.543
+  },
+  {
+   "kind": "date",
+   "text": "15 SEP · 8:28 PM",
+   "sub": "The rope fixers reach the top",
+   "start": 21.793,
+   "end": 29.797
+  },
+  {
+   "kind": "punch",
+   "text": "\"waist-deep snow\"",
+   "y": 1060,
+   "start": 26.74,
+   "end": 29.797
+  },
+  {
+   "kind": "ridge",
+   "mode": "dot",
+   "instant": true,
+   "dotAt": 0.0,
+   "start": 32.833,
+   "end": 36.833
+  },
+  {
+   "kind": "end",
+   "text": "Would you climb 8,000 m\nfor 6 more?",
+   "sub": "Tell us below.",
+   "y": 1300,
+   "start": 33.633,
+   "end": 36.833
+  }
+ ],
+ "captions": [
+  {
+   "s": 3.35,
+   "e": 4.41,
+   "new": false,
+   "words": [
+    {
+     "w": "For",
+     "s": 3.4
+    },
+    {
+     "w": "decades,",
+     "s": 3.6
+    }
+   ]
+  },
+  {
+   "s": 4.65,
+   "e": 5.45,
+   "new": false,
+   "words": [
+    {
+     "w": "almost",
+     "s": 4.7
+    },
+    {
+     "w": "everyone",
+     "s": 4.9
+    }
+   ]
+  },
+  {
+   "s": 5.45,
+   "e": 6.55,
+   "new": false,
+   "words": [
+    {
+     "w": "stopped",
+     "s": 5.5
+    },
+    {
+     "w": "here,",
+     "s": 5.88
+    }
+   ]
+  },
+  {
+   "s": 6.55,
+   "e": 7.61,
+   "new": false,
+   "words": [
+    {
+     "w": "a",
+     "s": 6.6
+    },
+    {
+     "w": "few",
+     "s": 6.7
+    },
+    {
+     "w": "metres",
+     "s": 6.96
+    },
+    {
+     "w": "below",
+     "s": 7.28
+    }
+   ]
+  },
+  {
+   "s": 7.61,
+   "e": 8.73,
+   "new": false,
+   "words": [
+    {
+     "w": "the",
+     "s": 7.66
+    },
+    {
+     "w": "real",
+     "s": 7.88
+    },
+    {
+     "w": "top.",
+     "s": 8.14
+    }
+   ]
+  },
+  {
+   "s": 8.987,
+   "e": 9.496,
+   "new": false,
+   "words": [
+    {
+     "w": "From",
+     "s": 9.037
+    },
+    {
+     "w": "2022,",
+     "s": 9.186
+    }
+   ]
+  },
+  {
+   "s": 9.496,
+   "e": 10.896,
+   "new": false,
+   "words": [
+    {
+     "w": "only",
+     "s": 9.546
+    },
+    {
+     "w": "the",
+     "s": 9.906
+    },
+    {
+     "w": "true",
+     "s": 10.666
+    }
+   ]
+  },
+  {
+   "s": 10.896,
+   "e": 12.476,
+   "new": false,
+   "words": [
+    {
+     "w": "summit",
+     "s": 10.946
+    },
+    {
+     "w": "would",
+     "s": 11.246
+    },
+    {
+     "w": "count.",
+     "s": 11.586
+    }
+   ]
+  },
+  {
+   "s": 12.604,
+   "e": 13.984,
+   "new": false,
+   "words": [
+    {
+     "w": "So",
+     "s": 12.654
+    },
+    {
+     "w": "in",
+     "s": 12.914
+    },
+    {
+     "w": "2022,",
+     "s": 13.034
+    }
+   ]
+  },
+  {
+   "s": 14.124,
+   "e": 15.544,
+   "new": false,
+   "words": [
+    {
+     "w": "a",
+     "s": 14.174
+    },
+    {
+     "w": "record",
+     "s": 14.414
+    },
+    {
+     "w": "crowd",
+     "s": 14.754
+    },
+    {
+     "w": "came",
+     "s": 15.174
+    }
+   ]
+  },
+  {
+   "s": 15.544,
+   "e": 16.984,
+   "new": false,
+   "words": [
+    {
+     "w": "for",
+     "s": 15.594
+    },
+    {
+     "w": "those",
+     "s": 15.854
+    },
+    {
+     "w": "few",
+     "s": 16.074
+    },
+    {
+     "w": "metres.",
+     "s": 16.374
+    }
+   ]
+  },
+  {
+   "s": 17.755,
+   "e": 18.814,
+   "new": false,
+   "words": [
+    {
+     "w": "But",
+     "s": 17.805
+    },
+    {
+     "w": "400",
+     "s": 17.884
+    },
+    {
+     "w": "people",
+     "s": 18.134
+    },
+    {
+     "w": "cannot",
+     "s": 18.384
+    }
+   ]
+  },
+  {
+   "s": 18.814,
+   "e": 19.814,
+   "new": false,
+   "words": [
+    {
+     "w": "climb",
+     "s": 18.864
+    },
+    {
+     "w": "a",
+     "s": 19.224
+    },
+    {
+     "w": "knife-edge",
+     "s": 19.644
+    }
+   ]
+  },
+  {
+   "s": 19.814,
+   "e": 21.574,
+   "new": false,
+   "words": [
+    {
+     "w": "without",
+     "s": 19.864
+    },
+    {
+     "w": "a",
+     "s": 20.444
+    },
+    {
+     "w": "rope.",
+     "s": 20.824
+    }
+   ]
+  },
+  {
+   "s": 21.743,
+   "e": 22.53,
+   "new": false,
+   "words": [
+    {
+     "w": "On",
+     "s": 21.793
+    },
+    {
+     "w": "the",
+     "s": 21.92
+    },
+    {
+     "w": "15th",
+     "s": 22.04
+    }
+   ]
+  },
+  {
+   "s": 22.53,
+   "e": 23.31,
+   "new": false,
+   "words": [
+    {
+     "w": "of",
+     "s": 22.58
+    },
+    {
+     "w": "September,",
+     "s": 22.64
+    }
+   ]
+  },
+  {
+   "s": 23.31,
+   "e": 24.39,
+   "new": false,
+   "words": [
+    {
+     "w": "at",
+     "s": 23.36
+    },
+    {
+     "w": "8:28",
+     "s": 23.54
+    },
+    {
+     "w": "at",
+     "s": 23.9
+    },
+    {
+     "w": "night,",
+     "s": 24.26
+    }
+   ]
+  },
+  {
+   "s": 24.39,
+   "e": 25.45,
+   "new": false,
+   "words": [
+    {
+     "w": "his",
+     "s": 24.44
+    },
+    {
+     "w": "team",
+     "s": 25.02
+    },
+    {
+     "w": "reached",
+     "s": 25.22
+    }
+   ]
+  },
+  {
+   "s": 25.45,
+   "e": 26.29,
+   "new": false,
+   "words": [
+    {
+     "w": "the",
+     "s": 25.5
+    },
+    {
+     "w": "true",
+     "s": 25.78
+    },
+    {
+     "w": "summit",
+     "s": 26.04
+    }
+   ]
+  },
+  {
+   "s": 26.29,
+   "e": 27.53,
+   "new": false,
+   "words": [
+    {
+     "w": "in",
+     "s": 26.34
+    },
+    {
+     "w": "\"terrible",
+     "s": 26.74
+    },
+    {
+     "w": "weather",
+     "s": 27.16
+    }
+   ]
+  },
+  {
+   "s": 30.463,
+   "e": 31.283,
+   "new": false,
+   "words": [
+    {
+     "w": "Now",
+     "s": 30.513
+    },
+    {
+     "w": "a",
+     "s": 30.513
+    },
+    {
+     "w": "rope",
+     "s": 30.553
+    },
+    {
+     "w": "ran",
+     "s": 30.993
+    }
+   ]
+  },
+  {
+   "s": 31.283,
+   "e": 32.083,
+   "new": false,
+   "words": [
+    {
+     "w": "all",
+     "s": 31.333
+    },
+    {
+     "w": "the",
+     "s": 31.773
+    },
+    {
+     "w": "way",
+     "s": 31.953
+    }
+   ]
+  },
+  {
+   "s": 32.083,
+   "e": 32.983,
+   "new": false,
+   "words": [
+    {
+     "w": "to",
+     "s": 32.133
+    },
+    {
+     "w": "the",
+     "s": 32.273
+    },
+    {
+     "w": "top.",
+     "s": 32.413
+    }
+   ]
+  }
+ ],
+ "bed": [
+  {
+   "file": "sting_title_01.flac",
+   "gain": -9,
+   "fade_in": 0.005,
+   "fade_out": 1.0,
+   "start": 0.0,
+   "end": 2.1
+  },
+  {
+   "file": "wind_summit_01.flac",
+   "gain": -13,
+   "fade_in": 0.01,
+   "fade_out": 0.06,
+   "start": 0.0,
+   "end": 2.1
+  },
+  {
+   "file": "tape_rewind_01.flac",
+   "gain": -6,
+   "rate": 3.5,
+   "fade_in": 0.005,
+   "fade_out": 0.05,
+   "start": 2.1,
+   "end": 3.1
+  },
+  {
+   "file": "MUS2_setup.wav",
+   "offset": 10,
+   "gain": -5,
+   "duck_db": 7,
+   "fade_in": 0.5,
+   "fade_out": 0.5,
+   "start": 3.4,
+   "end": 21.793
+  },
+  {
+   "file": "sting_split_01.flac",
+   "gain": -12,
+   "fade_in": 0.003,
+   "fade_out": 1.0,
+   "start": 9.446,
+   "end": 12.654
+  },
+  {
+   "file": "wind_bc_01.flac",
+   "gain": -21,
+   "duck_db": 3,
+   "start": 12.654,
+   "end": 21.793
+  },
+  {
+   "file": "MUS3_fixers.wav",
+   "offset": 1.5,
+   "gain": -6,
+   "duck_db": 7,
+   "fade_in": 0.3,
+   "fade_out": 0.01,
+   "start": 21.493,
+   "end": 32.833
+  },
+  {
+   "file": "wind_high_01.flac",
+   "gain": -17,
+   "duck_db": 4,
+   "fade_out": 0.01,
+   "start": 21.793,
+   "end": 32.833
+  },
+  {
+   "file": "crampons_walk_slow_01.flac",
+   "gain": -15,
+   "duck_db": 5,
+   "start": 21.793,
+   "end": 30.047
+  },
+  {
+   "file": "MUS6_summit.wav",
+   "offset": 30,
+   "gain": -8,
+   "fade_in": 0.6,
+   "fade_out": 0.2,
+   "start": 33.633,
+   "end": 36.833
+  }
+ ],
+ "loop": true,
+ "title": "Most People Who 'Climbed' This Mountain Never Reached the Top",
+ "silence": [
+  [
+   32.833,
+   33.633
+  ]
+ ],
+ "ff": {
+  "at": 2.1,
+  "dur": 1.0,
+  "glimpse": 35.733,
+  "hold": 0.38
+ },
+ "pinned": {
+  "text": "Why did 404 come for 6 metres?",
+  "endText": "Full story ↗ (link in comments)",
+  "endAt": 33.633
+ },
+ "cover": {
+  "visual": 0,
+  "title": "6 METRES\nSHORT.",
+  "accent": "6 METRES"
+ },
+ "context": "MANASLU · SEPT 2022"
+}

@@ -1,0 +1,87 @@
+{
+ "Ep02-Short-1-SheSaidNo": {
+  "seconds": 38.63,
+  "video": [
+   "h264",
+   "1080",
+   "1920",
+   "30"
+  ],
+  "audio": [
+   "aac",
+   "48000",
+   "stereo"
+  ],
+  "lufs_i": -14.09,
+  "true_peak_dbtp": -1.64,
+  "first_sound_s": 0.008
+ },
+ "Ep02-Short-2-SixMetres": {
+  "seconds": 36.83,
+  "video": [
+   "h264",
+   "1080",
+   "1920",
+   "30"
+  ],
+  "audio": [
+   "aac",
+   "48000",
+   "stereo"
+  ],
+  "lufs_i": -14.06,
+  "true_peak_dbtp": -1.71,
+  "first_sound_s": 0.002
+ },
+ "Ep02-Short-3-SameHour": {
+  "seconds": 39.2,
+  "video": [
+   "h264",
+   "1080",
+   "1920",
+   "30"
+  ],
+  "audio": [
+   "aac",
+   "48000",
+   "stereo"
+  ],
+  "lufs_i": -14.1,
+  "true_peak_dbtp": -1.64,
+  "first_sound_s": 0.0
+ },
+ "Ep02-Short-4-SmilingBuddha": {
+  "seconds": 39.87,
+  "video": [
+   "h264",
+   "1080",
+   "1920",
+   "30"
+  ],
+  "audio": [
+   "aac",
+   "48000",
+   "stereo"
+  ],
+  "lufs_i": -14.05,
+  "true_peak_dbtp": -1.59,
+  "first_sound_s": 0.005
+ },
+ "Ep02-Short-5-TwoWays": {
+  "seconds": 36.67,
+  "video": [
+   "h264",
+   "1080",
+   "1920",
+   "30"
+  ],
+  "audio": [
+   "aac",
+   "48000",
+   "stereo"
+  ],
+  "lufs_i": -14.04,
+  "true_peak_dbtp": -1.7,
+  "first_sound_s": 0.008
+ }
+}

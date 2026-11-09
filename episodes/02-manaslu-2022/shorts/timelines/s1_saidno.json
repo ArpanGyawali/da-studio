@@ -1,0 +1,913 @@
+{
+ "id": "Ep02-Short-1-SheSaidNo",
+ "slug": "s1_saidno",
+ "fps": 30,
+ "duration": 38.61,
+ "audio": [
+  {
+   "seg": "c00",
+   "kind": "REUSE",
+   "line": "c00",
+   "wef": true,
+   "at": 0.12,
+   "srcIn": 0.6,
+   "srcOut": 4.58,
+   "text": "Failure in my line of work can often mean life or death."
+  },
+  {
+   "seg": "n1a",
+   "kind": "NEW",
+   "at": 5.52,
+   "dur": 2.808,
+   "text": "Four days before the summit, she turned back.",
+   "file": "s1a.wav"
+  },
+  {
+   "seg": "d07",
+   "kind": "REUSE",
+   "line": "d07",
+   "wef": false,
+   "at": 8.678,
+   "srcIn": 249.453,
+   "srcOut": 256.059,
+   "text": "\"Yesterday we ended our summit bid when we decided it was too dangerous to move from C three to C four.\""
+  },
+  {
+   "seg": "n1b",
+   "kind": "NEW",
+   "at": 15.684,
+   "dur": 4.333,
+   "text": "Then, day by day, she got more reasons to go back up.",
+   "file": "s1b.wav"
+  },
+  {
+   "seg": "c06",
+   "kind": "REUSE",
+   "line": "c06",
+   "wef": false,
+   "at": 24.017,
+   "srcIn": 24.738,
+   "srcOut": 29.8,
+   "text": "At ten forty-two in the morning, by her partner's account, she stood on the true summit,"
+  },
+  {
+   "seg": "n1c",
+   "kind": "NEW",
+   "at": 29.479,
+   "dur": 3.2,
+   "text": "Four days earlier, she had called it too dangerous.",
+   "file": "s1c.wav"
+  },
+  {
+   "seg": "c08",
+   "kind": "REUSE",
+   "line": "c08",
+   "wef": false,
+   "at": 33.729,
+   "srcIn": 36.25,
+   "srcOut": 38.231,
+   "text": "So what changed in four days?"
+  }
+ ],
+ "visuals": [
+  {
+   "kind": "photo",
+   "src": "episodes/02/thumbs/summit_sunuwargr.jpg",
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "grade": "bright",
+   "start": 0.0,
+   "end": 5.52
+  },
+  {
+   "kind": "media",
+   "src": "episodes/02/media/RM_BC_RAIN.mp4",
+   "focus": [
+    960,
+    520
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "grade": "dim",
+   "start": 5.52,
+   "end": 15.684
+  },
+  {
+   "kind": "flow",
+   "clip": "TURNBACK_FOG2",
+   "focus": [
+    1100,
+    560
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "rate": 0.8,
+   "start": 15.684,
+   "end": 20.117
+  },
+  {
+   "kind": "photo",
+   "src": "episodes/02/stills/summit2025.jpg",
+   "size": [
+    2880,
+    1920
+   ],
+   "focus": [
+    0.74,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "grade": "bright",
+   "rope": {
+    "pts": [
+     [
+      0.6,
+      1.0
+     ],
+     [
+      0.66,
+      0.82
+     ],
+     [
+      0.7,
+      0.66
+     ],
+     [
+      0.75,
+      0.52
+     ],
+     [
+      0.79,
+      0.41
+     ],
+     [
+      0.815,
+      0.335
+     ]
+    ],
+    "drawAt": 0.15,
+    "drawDur": 1.2
+   },
+   "start": 20.117,
+   "end": 24.017
+  },
+  {
+   "kind": "flow",
+   "clip": "GOGGLE_RIDGE",
+   "focus": [
+    930,
+    520
+   ],
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "start": 24.017,
+   "end": 29.479
+  },
+  {
+   "kind": "ink",
+   "start": 29.479,
+   "end": 32.679
+  },
+  {
+   "kind": "black",
+   "start": 32.679,
+   "end": 38.61
+  }
+ ],
+ "cards": [
+  {
+   "kind": "title",
+   "text": "SHE SAID\nNO.",
+   "accent": "NO.",
+   "y": 470,
+   "size": 190,
+   "start": 0.0,
+   "end": 4.15
+  },
+  {
+   "kind": "chip",
+   "text": "Hilaree Nelson, in her own voice (2018)",
+   "start": 0.3,
+   "end": 4.15
+  },
+  {
+   "kind": "phone",
+   "who": "Hilaree Nelson",
+   "date": "23 SEP 2022",
+   "about": "about 22 SEP",
+   "text": "Yesterday we ended our summit bid when we decided it was too dangerous to move from C3 to C4.",
+   "typeTo": 9.564,
+   "typeFrom": 3.158,
+   "hi": "too dangerous",
+   "hiAt": 6.805,
+   "start": 5.52,
+   "end": 15.534
+  },
+  {
+   "kind": "calendar",
+   "dates": [
+    {
+     "at": 0.0,
+     "text": "22 SEP"
+    },
+    {
+     "at": 0.96,
+     "text": "23 SEP"
+    },
+    {
+     "at": 1.52,
+     "text": "24 SEP"
+    },
+    {
+     "at": 2.86,
+     "text": "25 SEP"
+    },
+    {
+     "at": 8.283,
+     "text": "26 SEP",
+     "accent": true
+    }
+   ],
+   "items": [
+    {
+     "at": 4.533,
+     "text": "A rope to the top."
+    },
+    {
+     "at": 5.683,
+     "text": "Another team on top."
+    },
+    {
+     "at": 6.833,
+     "text": "The forecast clears."
+    }
+   ],
+   "itemsUntil": 8.333,
+   "start": 15.684,
+   "end": 29.179
+  },
+  {
+   "kind": "chip",
+   "text": "10:42 by Morrison · the operator said 11:30",
+   "start": 24.417,
+   "end": 29.179
+  },
+  {
+   "kind": "phone",
+   "who": "Hilaree Nelson",
+   "date": "23 SEP 2022",
+   "about": "about 22 SEP",
+   "text": "Yesterday we ended our summit bid when we decided it was too dangerous to move from C3 to C4.",
+   "mode": "return",
+   "hi": "too dangerous",
+   "hiAt": 1.76,
+   "start": 29.479,
+   "end": 32.679
+  },
+  {
+   "kind": "split2",
+   "a": "22 SEP",
+   "aSub": "NO",
+   "b": "26 SEP",
+   "bSub": "?",
+   "hitAt": 0.0,
+   "start": 33.579,
+   "end": 38.61
+  },
+  {
+   "kind": "endprompt",
+   "text": "What changed? Tell us below.",
+   "start": 36.01,
+   "end": 38.61
+  }
+ ],
+ "captions": [
+  {
+   "s": 0.07,
+   "e": 1.67,
+   "new": false,
+   "words": [
+    {
+     "w": "Failure",
+     "s": 0.12
+    },
+    {
+     "w": "in",
+     "s": 0.62
+    },
+    {
+     "w": "my",
+     "s": 1.38
+    },
+    {
+     "w": "line",
+     "s": 1.56
+    }
+   ]
+  },
+  {
+   "s": 1.67,
+   "e": 2.39,
+   "new": false,
+   "words": [
+    {
+     "w": "of",
+     "s": 1.72
+    },
+    {
+     "w": "work",
+     "s": 1.82
+    },
+    {
+     "w": "can",
+     "s": 2.02
+    },
+    {
+     "w": "often",
+     "s": 2.16
+    }
+   ]
+  },
+  {
+   "s": 2.39,
+   "e": 4.27,
+   "new": false,
+   "words": [
+    {
+     "w": "mean",
+     "s": 2.44
+    },
+    {
+     "w": "life",
+     "s": 2.74
+    },
+    {
+     "w": "or",
+     "s": 3.14
+    },
+    {
+     "w": "death.",
+     "s": 3.66
+    }
+   ]
+  },
+  {
+   "s": 5.47,
+   "e": 6.61,
+   "new": false,
+   "words": [
+    {
+     "w": "Four",
+     "s": 5.52
+    },
+    {
+     "w": "days",
+     "s": 5.96
+    },
+    {
+     "w": "before",
+     "s": 6.24
+    }
+   ]
+  },
+  {
+   "s": 6.61,
+   "e": 7.31,
+   "new": false,
+   "words": [
+    {
+     "w": "the",
+     "s": 6.66
+    },
+    {
+     "w": "summit,",
+     "s": 6.8
+    }
+   ]
+  },
+  {
+   "s": 7.31,
+   "e": 8.35,
+   "new": false,
+   "words": [
+    {
+     "w": "she",
+     "s": 7.36
+    },
+    {
+     "w": "turned",
+     "s": 7.42
+    },
+    {
+     "w": "back.",
+     "s": 7.74
+    }
+   ]
+  },
+  {
+   "s": 8.715,
+   "e": 9.955,
+   "new": false,
+   "words": [
+    {
+     "w": "\"Yesterday",
+     "s": 8.765
+    },
+    {
+     "w": "we",
+     "s": 9.245
+    },
+    {
+     "w": "ended",
+     "s": 9.425
+    },
+    {
+     "w": "our",
+     "s": 9.765
+    }
+   ]
+  },
+  {
+   "s": 9.955,
+   "e": 10.855,
+   "new": false,
+   "words": [
+    {
+     "w": "summit",
+     "s": 10.005
+    },
+    {
+     "w": "bid",
+     "s": 10.285
+    },
+    {
+     "w": "when",
+     "s": 10.585
+    },
+    {
+     "w": "we",
+     "s": 10.785
+    }
+   ]
+  },
+  {
+   "s": 10.855,
+   "e": 12.275,
+   "new": false,
+   "words": [
+    {
+     "w": "decided",
+     "s": 10.905
+    },
+    {
+     "w": "it",
+     "s": 11.265
+    },
+    {
+     "w": "was",
+     "s": 11.565
+    },
+    {
+     "w": "too",
+     "s": 11.825
+    }
+   ]
+  },
+  {
+   "s": 12.275,
+   "e": 13.605,
+   "new": false,
+   "words": [
+    {
+     "w": "dangerous",
+     "s": 12.325
+    },
+    {
+     "w": "to",
+     "s": 12.785
+    },
+    {
+     "w": "move",
+     "s": 13.045
+    },
+    {
+     "w": "from",
+     "s": 13.345
+    }
+   ]
+  },
+  {
+   "s": 13.605,
+   "e": 15.255,
+   "new": false,
+   "words": [
+    {
+     "w": "C3",
+     "s": 13.655
+    },
+    {
+     "w": "to",
+     "s": 13.965
+    },
+    {
+     "w": "C4.\"",
+     "s": 14.405
+    }
+   ]
+  },
+  {
+   "s": 15.634,
+   "e": 17.794,
+   "new": false,
+   "words": [
+    {
+     "w": "Then,",
+     "s": 15.684
+    },
+    {
+     "w": "day",
+     "s": 16.644
+    },
+    {
+     "w": "by",
+     "s": 16.744
+    },
+    {
+     "w": "day,",
+     "s": 17.204
+    }
+   ]
+  },
+  {
+   "s": 17.794,
+   "e": 18.894,
+   "new": false,
+   "words": [
+    {
+     "w": "she",
+     "s": 17.844
+    },
+    {
+     "w": "got",
+     "s": 18.024
+    },
+    {
+     "w": "more",
+     "s": 18.224
+    },
+    {
+     "w": "reasons",
+     "s": 18.544
+    }
+   ]
+  },
+  {
+   "s": 18.894,
+   "e": 20.134,
+   "new": false,
+   "words": [
+    {
+     "w": "to",
+     "s": 18.944
+    },
+    {
+     "w": "go",
+     "s": 19.244
+    },
+    {
+     "w": "back",
+     "s": 19.404
+    },
+    {
+     "w": "up.",
+     "s": 19.584
+    }
+   ]
+  },
+  {
+   "s": 24.169,
+   "e": 24.949,
+   "new": false,
+   "words": [
+    {
+     "w": "At",
+     "s": 24.219
+    },
+    {
+     "w": "10:42",
+     "s": 24.479
+    },
+    {
+     "w": "in",
+     "s": 24.739
+    }
+   ]
+  },
+  {
+   "s": 24.949,
+   "e": 25.289,
+   "new": false,
+   "words": [
+    {
+     "w": "the",
+     "s": 24.999
+    },
+    {
+     "w": "morning,",
+     "s": 25.199
+    }
+   ]
+  },
+  {
+   "s": 25.289,
+   "e": 25.949,
+   "new": false,
+   "words": [
+    {
+     "w": "by",
+     "s": 25.339
+    },
+    {
+     "w": "her",
+     "s": 25.839
+    }
+   ]
+  },
+  {
+   "s": 25.949,
+   "e": 26.709,
+   "new": false,
+   "words": [
+    {
+     "w": "partner's",
+     "s": 25.999
+    },
+    {
+     "w": "account,",
+     "s": 26.219
+    }
+   ]
+  },
+  {
+   "s": 26.709,
+   "e": 27.729,
+   "new": false,
+   "words": [
+    {
+     "w": "she",
+     "s": 26.759
+    },
+    {
+     "w": "stood",
+     "s": 27.459
+    },
+    {
+     "w": "on",
+     "s": 27.539
+    }
+   ]
+  },
+  {
+   "s": 27.729,
+   "e": 29.129,
+   "new": false,
+   "words": [
+    {
+     "w": "the",
+     "s": 27.779
+    },
+    {
+     "w": "true",
+     "s": 27.959
+    },
+    {
+     "w": "summit.",
+     "s": 28.159
+    }
+   ]
+  },
+  {
+   "s": 29.429,
+   "e": 30.469,
+   "new": false,
+   "words": [
+    {
+     "w": "Four",
+     "s": 29.479
+    },
+    {
+     "w": "days",
+     "s": 29.759
+    },
+    {
+     "w": "earlier,",
+     "s": 29.979
+    }
+   ]
+  },
+  {
+   "s": 30.469,
+   "e": 30.989,
+   "new": false,
+   "words": [
+    {
+     "w": "she",
+     "s": 30.519
+    },
+    {
+     "w": "had",
+     "s": 30.639
+    },
+    {
+     "w": "called",
+     "s": 30.739
+    }
+   ]
+  },
+  {
+   "s": 30.989,
+   "e": 32.589,
+   "new": false,
+   "words": [
+    {
+     "w": "it",
+     "s": 31.039
+    },
+    {
+     "w": "too",
+     "s": 31.239
+    },
+    {
+     "w": "dangerous.",
+     "s": 31.579
+    }
+   ]
+  }
+ ],
+ "bed": [
+  {
+   "file": "sting_title_01.flac",
+   "gain": -20,
+   "fade_in": 0.005,
+   "fade_out": 1.0,
+   "start": 0.0,
+   "end": 4.1
+  },
+  {
+   "file": "wind_summit_01.flac",
+   "gain": -24,
+   "duck_db": 4,
+   "fade_in": 0.01,
+   "fade_out": 0.08,
+   "start": 0.0,
+   "end": 4.22
+  },
+  {
+   "file": "tape_rewind_01.flac",
+   "gain": -6,
+   "rate": 3.5,
+   "fade_in": 0.005,
+   "fade_out": 0.05,
+   "start": 4.22,
+   "end": 5.22
+  },
+  {
+   "file": "MUS1_coldopen.wav",
+   "offset": 2.0,
+   "gain": -8,
+   "duck_db": 7,
+   "fade_in": 0.4,
+   "fade_out": 0.6,
+   "start": 5.52,
+   "end": 24.017
+  },
+  {
+   "file": "radio_crackle_hard_01.flac",
+   "gain": -14,
+   "loop": false,
+   "start": 5.47,
+   "end": null
+  },
+  {
+   "file": "pulse_build_01.flac",
+   "offset": 60,
+   "gain": -15,
+   "duck_db": 6,
+   "fade_in": 0.3,
+   "fade_out": 0.01,
+   "ramp": [
+    [
+     15.684,
+     -4
+    ],
+    [
+     24.017,
+     0
+    ],
+    [
+     32.679,
+     3
+    ]
+   ],
+   "start": 15.684,
+   "end": 32.679
+  },
+  {
+   "file": "carabiner_click_01.flac",
+   "gain": -6,
+   "loop": false,
+   "start": 20.217,
+   "end": null
+  },
+  {
+   "file": "carabiner_click_02.flac",
+   "gain": -6,
+   "loop": false,
+   "start": 21.367,
+   "end": null
+  },
+  {
+   "file": "radio_crackle_hard_01.flac",
+   "gain": -12,
+   "loop": false,
+   "start": 22.517,
+   "end": null
+  },
+  {
+   "file": "MUS6_summit.wav",
+   "offset": 20,
+   "gain": -7,
+   "duck_db": 7,
+   "fade_in": 0.3,
+   "fade_out": 0.01,
+   "start": 24.017,
+   "end": 32.679
+  },
+  {
+   "file": "wind_summit_01.flac",
+   "gain": -21,
+   "duck_db": 4,
+   "fade_out": 0.01,
+   "start": 24.017,
+   "end": 32.679
+  },
+  {
+   "file": "sting_split_01.flac",
+   "gain": -8,
+   "fade_in": 0.003,
+   "fade_out": 1.5,
+   "start": 33.579,
+   "end": null
+  },
+  {
+   "file": "MUS1_coldopen.wav",
+   "offset": 4.0,
+   "gain": -9,
+   "duck_db": 6,
+   "fade_in": 0.8,
+   "fade_out": 0.2,
+   "start": 33.729,
+   "end": 38.61
+  }
+ ],
+ "loop": true,
+ "title": "She Said \"Too Dangerous.\" 4 Days Later She Went Back.",
+ "silence": [
+  [
+   32.679,
+   33.579
+  ]
+ ],
+ "ff": {
+  "at": 4.22,
+  "dur": 1.0,
+  "glimpse": 36.31,
+  "hold": 0.38
+ },
+ "pinned": {
+  "text": "What changed in 4 days?",
+  "endText": "Full story ↗ (link in comments)",
+  "endAt": 35.91
+ },
+ "cover": {
+  "visual": 0,
+  "title": "SHE SAID\nNO.",
+  "accent": "NO."
+ },
+ "context": "MANASLU · SEPT 2022"
+}

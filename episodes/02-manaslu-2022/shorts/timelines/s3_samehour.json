@@ -1,0 +1,890 @@
+{
+ "id": "Ep02-Short-3-SameHour",
+ "slug": "s3_samehour",
+ "fps": 30,
+ "duration": 39.181,
+ "audio": [
+  {
+   "seg": "n3a",
+   "kind": "NEW",
+   "at": 3.4,
+   "dur": 3.551,
+   "text": "Two people died on this mountain the same day.",
+   "file": "s3a2.wav"
+  },
+  {
+   "seg": "n3b",
+   "kind": "NEW",
+   "at": 7.301,
+   "dur": 3.666,
+   "text": "Many people think one avalanche killed them both. It didn't.",
+   "file": "s3b.wav"
+  },
+  {
+   "seg": "h02",
+   "kind": "REUSE",
+   "line": "h02",
+   "wef": false,
+   "at": 11.367,
+   "srcIn": 630.749,
+   "srcOut": 635.688,
+   "text": "At about the same time, more than a thousand metres below her, another slope breaks."
+  },
+  {
+   "seg": "h05",
+   "kind": "REUSE",
+   "line": "h05",
+   "wef": false,
+   "at": 17.506,
+   "srcIn": 642.241,
+   "srcOut": 644.692,
+   "text": "More than thirteen people are swept away."
+  },
+  {
+   "seg": "a01",
+   "kind": "REUSE",
+   "line": "a01",
+   "wef": false,
+   "at": 20.407,
+   "srcIn": 674.246,
+   "srcOut": 677.38,
+   "text": "One of the people under the snow is Anup Rai."
+  },
+  {
+   "seg": "n3c",
+   "kind": "NEW",
+   "at": 23.991,
+   "dur": 4.984,
+   "text": "One was famous. The other earned about $345 a month.",
+   "file": "s3c.wav"
+  },
+  {
+   "seg": "a11",
+   "kind": "REUSE",
+   "line": "a11",
+   "wef": false,
+   "at": 30.775,
+   "srcIn": 715.636,
+   "srcOut": 717.128,
+   "text": "\"Anup is unconscious.\""
+  },
+  {
+   "seg": "a18",
+   "kind": "REUSE",
+   "line": "a18",
+   "wef": false,
+   "at": 32.867,
+   "srcIn": 747.792,
+   "srcOut": 750.006,
+   "text": "And one of them was nearly forgotten."
+  }
+ ],
+ "visuals": [
+  {
+   "kind": "media",
+   "src": "episodes/02/shorts_media/SANDIP_V.mp4",
+   "native": [
+    1080,
+    1226
+   ],
+   "fit": "contain",
+   "y": 330,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "start": 0.0,
+   "end": 7.301
+  },
+  {
+   "kind": "ink",
+   "start": 7.301,
+   "end": 17.506
+  },
+  {
+   "kind": "media",
+   "src": "episodes/02/media/PM_YLU_SLOPE.mp4",
+   "focus": [
+    960,
+    540
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "grade": "cold",
+   "start": 17.506,
+   "end": 20.407
+  },
+  {
+   "kind": "photo",
+   "src": "episodes/02/media/PP_ANUP.jpg",
+   "focus": [
+    0.58,
+    0.3
+   ],
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "grade": "bw",
+   "size": [
+    835,
+    900
+   ],
+   "blur": [
+    [
+     0.29,
+     0.44,
+     0.13,
+     0.12
+    ],
+    [
+     0.64,
+     0.32,
+     0.1,
+     0.09
+    ]
+   ],
+   "start": 20.407,
+   "end": 23.991
+  },
+  {
+   "kind": "ink",
+   "start": 23.991,
+   "end": 29.275
+  },
+  {
+   "kind": "media",
+   "src": "episodes/02/shorts_media/HELI_V_A.mp4",
+   "native": [
+    1080,
+    1920
+   ],
+   "fit": "cover",
+   "focus": [
+    540,
+    960
+   ],
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "grade": "cold",
+   "start": 29.275,
+   "end": 32.867
+  },
+  {
+   "kind": "photo",
+   "src": "episodes/02/media/PP_ANUP.jpg",
+   "focus": [
+    0.58,
+    0.3
+   ],
+   "zoom": [
+    1.05,
+    1.12
+   ],
+   "grade": "bw",
+   "size": [
+    835,
+    900
+   ],
+   "blur": [
+    [
+     0.29,
+     0.44,
+     0.13,
+     0.12
+    ],
+    [
+     0.64,
+     0.32,
+     0.1,
+     0.09
+    ]
+   ],
+   "start": 32.867,
+   "end": 39.181
+  }
+ ],
+ "cards": [
+  {
+   "kind": "title",
+   "text": "Two people died\non Manaslu\nthat day.",
+   "accent": "that day.",
+   "y": 400,
+   "size": 120,
+   "start": 0.0,
+   "end": 2.1
+  },
+  {
+   "kind": "chip",
+   "text": "Manaslu, 26 September 2022",
+   "start": 0.2,
+   "end": 7.301
+  },
+  {
+   "kind": "xmark",
+   "text": "One avalanche\nkilled them both?",
+   "markAt": 3.04,
+   "start": 7.301,
+   "end": 11.367
+  },
+  {
+   "kind": "splitmap",
+   "plate": "episodes/02/terrain/persp_preview.jpg",
+   "size": [
+    2304,
+    1296
+   ],
+   "summit": [
+    1152,
+    388.8
+   ],
+   "avalanche": [
+    1256.4,
+    538.1
+   ],
+   "upper": {
+    "label": "HILAREE NELSON",
+    "alt": "8,163 m",
+    "time": "10:42",
+    "timeNote": "summit, by Morrison"
+   },
+   "lower": {
+    "label": "AVALANCHE",
+    "alt": "~7,000 m",
+    "time": "~11:30",
+    "timeNote": "C3–C4"
+   },
+   "stickAt": 0.444,
+   "secondAt": 2.984,
+   "gapAt": 2.264,
+   "gapText": "1,100+ m",
+   "start": 11.367,
+   "end": 17.306
+  },
+  {
+   "kind": "chip",
+   "text": "Manaslu, 26 Sep 2022 · after the slide",
+   "start": 17.606,
+   "end": 20.157
+  },
+  {
+   "kind": "name",
+   "name": "Anup Rai",
+   "role": "34 · Sankhuwasabha, Nepal",
+   "start": 22.153,
+   "end": 23.841
+  },
+  {
+   "kind": "duo",
+   "bAt": 1.64,
+   "a": {
+    "name": "Hilaree Nelson",
+    "role": "world-famous ski mountaineer",
+    "line": "headlines everywhere"
+   },
+   "b": {
+    "name": "Anup Rai",
+    "role": "high-altitude worker",
+    "line": "~$345 a month"
+   },
+   "start": 23.991,
+   "end": 29.275
+  },
+  {
+   "kind": "news",
+   "ne": "अनुप बेहोस छन्",
+   "en": "\"Anup is unconscious.\"",
+   "src": "Kantipur · 26 Sep 2022 · 4:32 pm",
+   "start": 29.475,
+   "end": 32.667
+  },
+  {
+   "kind": "chip",
+   "text": "Rescue helicopter, Manaslu, Sept 2022",
+   "pos": "upper",
+   "start": 29.375,
+   "end": 32.667
+  },
+  {
+   "kind": "end",
+   "text": "Why did the world only\nhear about one?",
+   "sub": "Tell us below.",
+   "start": 35.981,
+   "end": 39.181
+  }
+ ],
+ "captions": [
+  {
+   "s": 3.35,
+   "e": 4.41,
+   "new": false,
+   "words": [
+    {
+     "w": "Two",
+     "s": 3.4
+    },
+    {
+     "w": "people",
+     "s": 3.72
+    },
+    {
+     "w": "died",
+     "s": 4.1
+    }
+   ]
+  },
+  {
+   "s": 4.41,
+   "e": 5.35,
+   "new": false,
+   "words": [
+    {
+     "w": "on",
+     "s": 4.46
+    },
+    {
+     "w": "this",
+     "s": 4.7
+    },
+    {
+     "w": "mountain",
+     "s": 4.9
+    }
+   ]
+  },
+  {
+   "s": 5.35,
+   "e": 6.93,
+   "new": false,
+   "words": [
+    {
+     "w": "the",
+     "s": 5.4
+    },
+    {
+     "w": "same",
+     "s": 5.62
+    },
+    {
+     "w": "day.",
+     "s": 6.16
+    }
+   ]
+  },
+  {
+   "s": 7.251,
+   "e": 8.291,
+   "new": false,
+   "words": [
+    {
+     "w": "Many",
+     "s": 7.301
+    },
+    {
+     "w": "people",
+     "s": 7.641
+    },
+    {
+     "w": "think",
+     "s": 8.061
+    }
+   ]
+  },
+  {
+   "s": 8.291,
+   "e": 9.511,
+   "new": false,
+   "words": [
+    {
+     "w": "one",
+     "s": 8.341
+    },
+    {
+     "w": "avalanche",
+     "s": 8.741
+    },
+    {
+     "w": "killed",
+     "s": 9.181
+    }
+   ]
+  },
+  {
+   "s": 9.511,
+   "e": 10.291,
+   "new": false,
+   "words": [
+    {
+     "w": "them",
+     "s": 9.561
+    },
+    {
+     "w": "both.",
+     "s": 9.781
+    }
+   ]
+  },
+  {
+   "s": 10.291,
+   "e": 11.031,
+   "new": false,
+   "words": [
+    {
+     "w": "It",
+     "s": 10.341
+    },
+    {
+     "w": "didn't.",
+     "s": 10.461
+    }
+   ]
+  },
+  {
+   "s": 11.317,
+   "e": 11.761,
+   "new": false,
+   "words": [
+    {
+     "w": "At",
+     "s": 11.367
+    },
+    {
+     "w": "about",
+     "s": 11.451
+    },
+    {
+     "w": "the",
+     "s": 11.631
+    }
+   ]
+  },
+  {
+   "s": 11.761,
+   "e": 12.841,
+   "new": false,
+   "words": [
+    {
+     "w": "same",
+     "s": 11.811
+    },
+    {
+     "w": "time,",
+     "s": 12.071
+    }
+   ]
+  },
+  {
+   "s": 12.841,
+   "e": 13.241,
+   "new": false,
+   "words": [
+    {
+     "w": "more",
+     "s": 12.891
+    },
+    {
+     "w": "than",
+     "s": 12.991
+    },
+    {
+     "w": "1,000",
+     "s": 13.151
+    }
+   ]
+  },
+  {
+   "s": 13.241,
+   "e": 14.301,
+   "new": false,
+   "words": [
+    {
+     "w": "metres",
+     "s": 13.291
+    },
+    {
+     "w": "below",
+     "s": 13.631
+    },
+    {
+     "w": "her,",
+     "s": 13.931
+    }
+   ]
+  },
+  {
+   "s": 14.301,
+   "e": 16.361,
+   "new": false,
+   "words": [
+    {
+     "w": "another",
+     "s": 14.351
+    },
+    {
+     "w": "slope",
+     "s": 15.111
+    },
+    {
+     "w": "breaks.",
+     "s": 15.331
+    }
+   ]
+  },
+  {
+   "s": 17.507,
+   "e": 18.967,
+   "new": false,
+   "words": [
+    {
+     "w": "More",
+     "s": 17.557
+    },
+    {
+     "w": "than",
+     "s": 17.697
+    },
+    {
+     "w": "13",
+     "s": 17.917
+    },
+    {
+     "w": "people",
+     "s": 18.537
+    }
+   ]
+  },
+  {
+   "s": 18.967,
+   "e": 20.087,
+   "new": false,
+   "words": [
+    {
+     "w": "are",
+     "s": 19.017
+    },
+    {
+     "w": "swept",
+     "s": 19.157
+    },
+    {
+     "w": "away.",
+     "s": 19.397
+    }
+   ]
+  },
+  {
+   "s": 20.357,
+   "e": 21.103,
+   "new": false,
+   "words": [
+    {
+     "w": "One",
+     "s": 20.407
+    },
+    {
+     "w": "of",
+     "s": 20.653
+    },
+    {
+     "w": "the",
+     "s": 20.813
+    },
+    {
+     "w": "people",
+     "s": 20.893
+    }
+   ]
+  },
+  {
+   "s": 21.103,
+   "e": 21.843,
+   "new": false,
+   "words": [
+    {
+     "w": "under",
+     "s": 21.153
+    },
+    {
+     "w": "the",
+     "s": 21.393
+    },
+    {
+     "w": "snow",
+     "s": 21.593
+    }
+   ]
+  },
+  {
+   "s": 21.843,
+   "e": 23.543,
+   "new": false,
+   "words": [
+    {
+     "w": "is",
+     "s": 21.893
+    },
+    {
+     "w": "Anup",
+     "s": 22.153
+    },
+    {
+     "w": "Rai.",
+     "s": 22.673
+    }
+   ]
+  },
+  {
+   "s": 23.941,
+   "e": 25.161,
+   "new": false,
+   "words": [
+    {
+     "w": "One",
+     "s": 23.991
+    },
+    {
+     "w": "was",
+     "s": 24.391
+    },
+    {
+     "w": "famous.",
+     "s": 24.591
+    }
+   ]
+  },
+  {
+   "s": 25.461,
+   "e": 26.401,
+   "new": false,
+   "words": [
+    {
+     "w": "The",
+     "s": 25.511
+    },
+    {
+     "w": "other",
+     "s": 25.631
+    },
+    {
+     "w": "earned",
+     "s": 25.871
+    },
+    {
+     "w": "about",
+     "s": 26.171
+    }
+   ]
+  },
+  {
+   "s": 26.401,
+   "e": 28.861,
+   "new": false,
+   "words": [
+    {
+     "w": "$345",
+     "s": 26.451
+    },
+    {
+     "w": "a",
+     "s": 27.431
+    },
+    {
+     "w": "month.",
+     "s": 28.311
+    }
+   ]
+  },
+  {
+   "s": 30.78,
+   "e": 32.12,
+   "new": false,
+   "words": [
+    {
+     "w": "\"Anup",
+     "s": 30.83
+    },
+    {
+     "w": "is",
+     "s": 31.27
+    },
+    {
+     "w": "unconscious.\"",
+     "s": 31.41
+    }
+   ]
+  },
+  {
+   "s": 32.817,
+   "e": 33.459,
+   "new": false,
+   "words": [
+    {
+     "w": "And",
+     "s": 32.867
+    },
+    {
+     "w": "one",
+     "s": 33.049
+    },
+    {
+     "w": "of",
+     "s": 33.249
+    },
+    {
+     "w": "them",
+     "s": 33.369
+    }
+   ]
+  },
+  {
+   "s": 33.459,
+   "e": 35.159,
+   "new": false,
+   "words": [
+    {
+     "w": "was",
+     "s": 33.509
+    },
+    {
+     "w": "nearly",
+     "s": 33.769
+    },
+    {
+     "w": "forgotten.",
+     "s": 34.229
+    }
+   ]
+  }
+ ],
+ "bed": [
+  {
+   "file": "avalanche_rumble_distant_01.flac",
+   "offset": 1.6,
+   "gain": -4,
+   "duck_db": 6,
+   "fade_in": 0.005,
+   "fade_out": 0.3,
+   "ramp": [
+    [
+     3.2,
+     0
+    ],
+    [
+     3.6,
+     -8
+    ]
+   ],
+   "start": 0.0,
+   "end": 7.301
+  },
+  {
+   "file": "tape_rewind_01.flac",
+   "gain": -6,
+   "rate": 3.5,
+   "fade_in": 0.005,
+   "fade_out": 0.05,
+   "start": 2.1,
+   "end": 3.1
+  },
+  {
+   "file": "MUS7_tension.wav",
+   "offset": 4,
+   "gain": -8,
+   "duck_db": 7,
+   "fade_in": 0.4,
+   "fade_out": 0.6,
+   "start": 3.4,
+   "end": 20.407
+  },
+  {
+   "file": "sting_split_01.flac",
+   "gain": -9,
+   "fade_in": 0.003,
+   "fade_out": 1.2,
+   "start": 7.301,
+   "end": 11.367
+  },
+  {
+   "file": "avalanche_rumble_distant_01.flac",
+   "offset": 0.8,
+   "gain": -14,
+   "duck_db": 6,
+   "fade_out": 0.6,
+   "start": 14.351,
+   "end": 19.957
+  },
+  {
+   "file": "MUS8_anup.wav",
+   "offset": 2.0,
+   "gain": -7,
+   "duck_db": 7,
+   "fade_in": 0.6,
+   "fade_out": 0.01,
+   "start": 20.107,
+   "end": 35.181
+  },
+  {
+   "file": "wind_bc_01.flac",
+   "gain": -12,
+   "duck_db": 4,
+   "fade_in": 0.2,
+   "fade_out": 0.4,
+   "start": 29.275,
+   "end": 32.867
+  },
+  {
+   "file": "radio_transmission_distant_01.flac",
+   "offset": 10.5,
+   "gain": -12,
+   "fade_in": 0.05,
+   "fade_out": 0.2,
+   "start": 29.275,
+   "end": 30.775
+  },
+  {
+   "file": "radio_crackle_hard_01.flac",
+   "gain": -10,
+   "loop": false,
+   "start": 30.525,
+   "end": null
+  },
+  {
+   "file": "MUS11_sorrow.wav",
+   "offset": 3.0,
+   "gain": -7,
+   "fade_in": 0.5,
+   "fade_out": 0.2,
+   "start": 35.981,
+   "end": 39.181
+  }
+ ],
+ "loop": true,
+ "title": "Two Deaths. One Hour. The World Only Heard of One.",
+ "silence": [
+  [
+   35.181,
+   35.981
+  ]
+ ],
+ "ff": {
+  "at": 2.1,
+  "dur": 1.0,
+  "glimpse": 38.081,
+  "hold": 0.38
+ },
+ "pinned": {
+  "text": "Why did the world only hear about one?",
+  "endText": "Full story ↗ (link in comments)",
+  "endAt": 35.981
+ },
+ "cover": {
+  "visual": 0,
+  "title": "TWO DEATHS.\nSAME DAY.",
+  "accent": "SAME DAY."
+ },
+ "context": "MANASLU · SEPT 2022"
+}

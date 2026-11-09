@@ -1,0 +1,338 @@
+{
+ "s1_saidno": [
+  {
+   "seg": "c00",
+   "kind": "REUSE",
+   "line": "c00",
+   "ok": true,
+   "heard": "Failure in my line of work can often mean life or death.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "n1a",
+   "kind": "NEW",
+   "line": null,
+   "ok": true,
+   "heard": "Four days before the summit, she turned back.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "d07",
+   "kind": "REUSE",
+   "line": "d07",
+   "ok": false,
+   "heard": "Yesterday we ended our summit bid when we decided it was too dangerous to move from C3 to C4.",
+   "diff": [
+    "c three -> cthree",
+    "c four -> cfour"
+   ],
+   "first_last_ok": false
+  },
+  {
+   "seg": "n1b",
+   "kind": "NEW",
+   "line": null,
+   "ok": true,
+   "heard": "Then, day by day, she got more reasons to go back up.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "c06",
+   "kind": "REUSE",
+   "line": "c06",
+   "ok": true,
+   "heard": "At 10.42 in the morning, by her partner's account, she stood on the true summit.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "n1c",
+   "kind": "NEW",
+   "line": null,
+   "ok": true,
+   "heard": "Four days earlier, she had called it too dangerous.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "c08",
+   "kind": "REUSE",
+   "line": "c08",
+   "ok": true,
+   "heard": "So, what changed in four days?",
+   "diff": [],
+   "first_last_ok": true
+  }
+ ],
+ "s2_sixmetres": [
+  {
+   "seg": "n2a",
+   "kind": "NEW",
+   "line": null,
+   "ok": true,
+   "heard": "For decades, almost everyone stopped here, a few meters below the real top.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "r07",
+   "kind": "REUSE",
+   "line": "r07",
+   "ok": true,
+   "heard": "From 2022, only the true summit would count.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "n2b",
+   "kind": "NEW",
+   "line": null,
+   "ok": true,
+   "heard": "So in 2022, a record crowd came for those few meters.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "r09",
+   "kind": "REUSE",
+   "line": "r09",
+   "ok": true,
+   "heard": "But 400 people cannot climb a knife edge without a rope.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "r11",
+   "kind": "REUSE",
+   "line": "r11",
+   "ok": false,
+   "heard": "On the 15th of September, at 8.28 at night, his team reached the true summit in terrible weather and waist-deep snow.",
+   "diff": [
+    "fifteenth -> fifteen"
+   ],
+   "first_last_ok": true
+  },
+  {
+   "seg": "r12",
+   "kind": "REUSE",
+   "line": "r12",
+   "ok": true,
+   "heard": "Now a rope ran all the way to the top.",
+   "diff": [],
+   "first_last_ok": true
+  }
+ ],
+ "s3_samehour": [
+  {
+   "seg": "n3a",
+   "kind": "NEW",
+   "line": null,
+   "ok": true,
+   "heard": "Two people died on this mountain the same day.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "n3b",
+   "kind": "NEW",
+   "line": null,
+   "ok": true,
+   "heard": "Many people think one avalanche killed them both. It didn't.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "h02",
+   "kind": "REUSE",
+   "line": "h02",
+   "ok": true,
+   "heard": "At about the same time, more than a thousand meters below her, another slope breaks.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "h05",
+   "kind": "REUSE",
+   "line": "h05",
+   "ok": true,
+   "heard": "More than 13 people are swept away.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "a01",
+   "kind": "REUSE",
+   "line": "a01",
+   "ok": true,
+   "heard": "One of the people under the snow is Anup Rai.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "n3c",
+   "kind": "NEW",
+   "line": null,
+   "ok": true,
+   "heard": "One was famous, the other earned about $345 a month.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "a11",
+   "kind": "REUSE",
+   "line": "a11",
+   "ok": true,
+   "heard": "Anup is unconscious.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "a18",
+   "kind": "REUSE",
+   "line": "a18",
+   "ok": true,
+   "heard": "And one of them was nearly forgotten.",
+   "diff": [],
+   "first_last_ok": true
+  }
+ ],
+ "s4_buddha": [
+  {
+   "seg": "a04",
+   "kind": "REUSE",
+   "line": "a04",
+   "ok": false,
+   "heard": "A climber who knew him, Jost Kobusch said, we called him the Smiling Buddha because nothing could make him sad.",
+   "diff": [
+    "'the -> the",
+    "buddha' -> buddha"
+   ],
+   "first_last_ok": true
+  },
+  {
+   "seg": "n4a",
+   "kind": "NEW",
+   "line": null,
+   "ok": true,
+   "heard": "Four times on top of Everest, 34 years old.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "n4b",
+   "kind": "NEW",
+   "line": null,
+   "ok": false,
+   "heard": "On the 26th of September, 2022, he was working high on Manaslu, helping others reach the summit.",
+   "diff": [
+    "- -> the",
+    "- -> of"
+   ],
+   "first_last_ok": true
+  },
+  {
+   "seg": "a05",
+   "kind": "REUSE",
+   "line": "a05",
+   "ok": true,
+   "heard": "Helicopters are close.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "a07",
+   "kind": "REUSE",
+   "line": "a07",
+   "ok": true,
+   "heard": "But the weather will not clear.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "a13",
+   "kind": "REUSE",
+   "line": "a13",
+   "ok": true,
+   "heard": "Anup Rai dies on the mountain.",
+   "diff": [],
+   "first_last_ok": true
+  }
+ ],
+ "s5_twoways": [
+  {
+   "seg": "k08",
+   "kind": "REUSE",
+   "line": "k08",
+   "ok": true,
+   "heard": "You can do it all by yourself.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "n5a",
+   "kind": "NEW",
+   "line": null,
+   "ok": true,
+   "heard": "Two ways off the summit. One was the whole point of the trip.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "k09",
+   "kind": "REUSE",
+   "line": "k09",
+   "ok": true,
+   "heard": "Today, those ropes are right at her boots.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "k10",
+   "kind": "REUSE",
+   "line": "k10",
+   "ok": true,
+   "heard": "Freshly laid.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "k11",
+   "kind": "REUSE",
+   "line": "k11",
+   "ok": true,
+   "heard": "Anchored in the snow.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "k12",
+   "kind": "REUSE",
+   "line": "k12",
+   "ok": true,
+   "heard": "Unclipping from them means trading a lifeline for two metal edges on that same knife edge ridge.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "k12a",
+   "kind": "REUSE",
+   "line": "k12a",
+   "ok": true,
+   "heard": "Below her skis, the ridge drops away on both sides.",
+   "diff": [],
+   "first_last_ok": true
+  },
+  {
+   "seg": "k15",
+   "kind": "REUSE",
+   "line": "k15",
+   "ok": true,
+   "heard": "I skied first, and after a few turns, Hilaree followed.",
+   "diff": [],
+   "first_last_ok": true
+  }
+ ]
+}

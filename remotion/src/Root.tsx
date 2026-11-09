@@ -81,6 +81,7 @@ import { TwoAccounts, twoAccountsSchema } from "./TwoAccounts/TwoAccounts";
 import { durationInSeconds, HEIGHT, WIDTH } from "./TurnaroundTimeline/layout";
 import { TurnaroundTimeline } from "./TurnaroundTimeline/TurnaroundTimeline";
 import { ShortsCompositions } from "./Shorts";
+import { ShortsEp02Compositions } from "./ShortsEp02";
 import { Ep02Compositions } from "./Ep02/compositions";
 import { Episode02, episode02Metadata, Episode02Review, episode02ReviewMetadata, episode02Schema } from "./Ep02Edit/Episode02";
 import {
@@ -99,6 +100,7 @@ import {
   ShortCoverV3,
   shortCoverV3Schema,
 } from "./Thumbs/ThumbsV3";
+import { Ep02Thumb, ep02ThumbDefaults, ep02ThumbMetadata, ep02ThumbSchema } from "./Thumbs/ThumbsEp02";
 
 // Length grows with the number of arrivals.
 const timelineMetadata: CalculateMetadataFunction<TurnaroundTimelineProps> = ({
@@ -2424,7 +2426,22 @@ export const RemotionRoot: React.FC = () => {
           />
         ))}
       </Folder>
+      <Folder name="Thumbnails-Ep02">
+        {([["A1", "fourdays"], ["A2", "fourdays_climber"], ["B", "samehour"], ["C", "sixmetres"]] as const).map(([slot, v]) => (
+          <Still
+            key={v}
+            id={`ThumbEp02-${slot}-${v.replace("_", "-")}`}
+            component={Ep02Thumb}
+            schema={ep02ThumbSchema}
+            calculateMetadata={ep02ThumbMetadata}
+            width={1280}
+            height={720}
+            defaultProps={{ variant: v, ...ep02ThumbDefaults }}
+          />
+        ))}
+      </Folder>
       <ShortsCompositions />
+      <ShortsEp02Compositions />
       <Ep02Compositions />
     </>
   );

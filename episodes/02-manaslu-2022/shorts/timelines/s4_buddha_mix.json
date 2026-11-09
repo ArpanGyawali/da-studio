@@ -1,0 +1,47 @@
+{
+ "slug": "s4_buddha",
+ "seconds": 39.867,
+ "lufs_i": -14.04,
+ "true_peak_dbtp": -1.73,
+ "bed_minus_voice_lu": -16.9,
+ "speech_over_bed_db_median": 21.9,
+ "speech_over_bed_db_p5": 13.0,
+ "joins": [
+  {
+   "seg": "a04",
+   "kind": "REUSE",
+   "at": 3.4,
+   "end": 10.417
+  },
+  {
+   "seg": "n4a",
+   "kind": "NEW",
+   "at": 10.867,
+   "end": 14.725
+  },
+  {
+   "seg": "n4b",
+   "kind": "NEW",
+   "at": 15.175,
+   "end": 22.432
+  },
+  {
+   "seg": "a05",
+   "kind": "REUSE",
+   "at": 22.932,
+   "end": 24.262
+  },
+  {
+   "seg": "a07",
+   "kind": "REUSE",
+   "at": 24.612,
+   "end": 26.514
+  },
+  {
+   "seg": "a13",
+   "kind": "REUSE",
+   "at": 27.214,
+   "end": 29.365
+  }
+ ]
+}

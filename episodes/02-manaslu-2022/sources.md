@@ -160,3 +160,19 @@ Sources:
 - Onlinekhabar / Nepal Department of Tourism figures (1 Nov 2022)
 - Thomson Reuters Foundation (9 Feb 2023)
 - Images: NASA Earth Science and Remote Sensing Unit (public domain); Wikimedia Commons contributors as credited
+
+## Shorts (episode 02): new spoken lines (approved 9 Nov 2026)
+
+| Short | Line | Sources |
+| --- | --- | --- |
+| ① | "Four days before the summit, she turned back." | S2, S12, S33 (22 Sep turn-back; summit 26 Sep) |
+| ① | "Then, day by day, she got more reasons to go back up." | S27 (rope to the true summit, 15 Sep), S11 (Harila on top, 22 Sep), forecaster "finally drying out" (d18 source) |
+| ① | "Four days earlier, she had called it too dangerous." | S12, S31, S33 (her post: "too dangerous to move from C3 to C4") |
+| ② | "For decades, almost everyone stopped here, a few metres below the real top." | S1, S2 (as r03/r04) |
+| ② | "So in 2022, a record crowd came for those few metres." | S5 (404 permits vs 171), S1/S2 (2022 true-summit rule) |
+| ③ | "Two people died on this mountain the same day." | S1, S2, S12, S23 |
+| ③ | "Many people think one avalanche killed them both. It didn't." | dossier.md "two disasters" (YouTube-comment scan); S1, S2, S23 (two separate accidents) |
+| ③ | "One was famous. The other earned about $345 a month." | S38 (average monthly earnings) |
+| ④ | "Four times on top of Everest. Thirty-four years old." | S67 (HDB EVER22126), S23, S1 |
+| ④ | "On 26 September 2022, he was working high on Manaslu, helping others reach the summit." | S1, S23, S61 (loads ferried C3 → C4) |
+| ⑤ | "Two ways off the summit. One was the whole point of the trip." | S2, S8 (as k01–k04) |
