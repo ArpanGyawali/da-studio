@@ -5,11 +5,11 @@ Voice B as episode 01 (Chatterbox Multilingual `hi`, voice reference = the synth
 ## Measured
 
 - Lines dubbed: 194 (+ 4 WEF clips in her own voice). Inside their window: 194; OVER: none.
-- Phrases: 238. Stretch (atempo, pitch kept): 1.00 (natural): 202, 1.00-1.03: 29, 1.03-1.05: 7. Nothing slowed down.
+- Phrases: 238. Stretch (atempo, pitch kept): 1.00 (natural): 200, 1.00-1.03: 31, 1.03-1.05: 7. Nothing slowed down.
 - Start vs English: 190 lines start exactly on the English start, 4 start early (max -0.25 s), none late.
-- Room left after the line: median 0.22 s; pauses squeezed toward their minimum in 43 lines.
-- Whisper small (hi) on each assembled line: mean word accuracy 0.74 (median 0.75), mean char error 0.15 (median 0.13). Episode 01: 0.74 / 0.16. Whisper small is weak on Hindi and on names: a low score flags a line to listen to, it is not proof of an error.
-- Mix: -14.05 LUFS integrated, true peak -1.44 dBTP (ffmpeg: -14.1 LUFS, -1.4 dBFS); 48783648 samples = 1016.326 s, same as the English v5 mix: True. Hindi speech over the M&E: median 21.1 dB (p5 9.6). The speck silence and the signal drop stay digital silence: [0.0, 0.0].
+- Room left after the line: median 0.21 s; pauses squeezed toward their minimum in 45 lines.
+- Whisper small (hi) on each assembled line: mean word accuracy 0.74 (median 0.76), mean char error 0.15 (median 0.13). Episode 01: 0.74 / 0.16. Whisper small is weak on Hindi and on names: a low score flags a line to listen to, it is not proof of an error.
+- Mix: -14.01 LUFS integrated, true peak -1.44 dBTP (ffmpeg: -14.0 LUFS, -1.4 dBFS); 48783648 samples = 1016.326 s, same as the English v5 mix: True. Hindi speech over the M&E: median 21.1 dB (p5 9.6). The speck silence and the signal drop stay digital silence: [0.0, 0.0].
 
 ## 1. Wording to approve (every line is new Hindi)
 
@@ -20,7 +20,7 @@ Compact: id · Hindi · English. Lines marked ★ are judgement calls explained 
 | c01 | बाईस सितंबर, दो हज़ार बाईस। मनास्लु की ऊँचाई पर, हिलारी नेल्सन ने एक कड़ा फ़ैसला लिया। | On the twenty-second of September, twenty twenty-two, high on Manaslu, Hilaree Nelson made the hard call. |
 | c02 | वो रुक गईं। | She stopped. |
 | c03 | और वापस मुड़ गईं। | And she turned back. |
-| c04 ★ | उन्होंने लिखा, ढलान 'बहुत ख़तरनाक' थी। | The slope above her, she wrote, was "too dangerous." |
+| c04 ★ | उन्होंने लिखा, ढलान 'बहुत ही ख़तरनाक' थी। | The slope above her, she wrote, was "too dangerous." |
 | c05 | चार दिन बाद, वो उसी ढलान पर फिर चढ़ीं। | Four days later, she climbed that same slope again. |
 | c06 ★ | सुबह दस बजकर बयालीस पर, पार्टनर के मुताबिक़, वो असली चोटी पर खड़ी थीं। आठ हज़ार मीटर से ऊपर। | At ten forty-two in the morning, by her partner's account, she stood on the true summit, more than eight thousand metres up. |
 | c07 | और फिर, उन्होंने स्की पहन लीं। | And then, she clicked into her skis. |
@@ -214,7 +214,7 @@ Compact: id · Hindi · English. Lines marked ★ are judgement calls explained 
 
 ## 2. Judgement calls
 
-- **c04** 'The slope above her' said as ढलान (the cold open's picture is the slope); 'too dangerous' last, under the kinetic card.
+- **c04** (changed 10 Nov: 'बहुत ही ख़तरनाक', see 3b) 'The slope above her' said as ढलान (the cold open's picture is the slope); 'too dangerous' last, under the kinetic card.
 - **c06, t16** 'the true summit' = असली चोटी everywhere; **r04** introduces it once as 'असली चोटी, यानी ट्रू समिट' so viewers who know the English term connect them.
 - **p01b** 'a life the global headlines barely mentioned' = 'जिसकी ख़बर, दुनिया में मुश्किल से छपी' (whose news was barely printed anywhere).
 - **s03** 'first ski descent of Lhotse, the world's fourth-highest mountain' = 'चौथे सबसे ऊँचे पहाड़, ल्होत्से से, पहली बार स्की करके उतरे' ('the world's' is implied; with it the line needed 5 % stretch).
@@ -262,11 +262,21 @@ Compact: id · Hindi · English. Lines marked ★ are judgement calls explained 
 - **e02** (NORMAL) 0.03 s spare, stretch 1.00, pauses at 0% of nominal: सब्सक्राइब कीजिए, ताकि अगले फ़ैसले पर आप साथ हों।
 - **d12** (NORMAL) 0.03 s spare, stretch 1.02 / 1.02, pauses at 0% of nominal: निचली ढलानों पर स्की करते हुए, उन्होंने शेर्पा टीम से रेस लगाई: पाल्देन नाम्ग्ये, युल्हा नुर्बु, और पेम्बा शर्वा।
 - **l03** (NORMAL) 0.04 s spare, stretch 1.02 / 1.02, pauses at 0% of nominal: उन्होंने देखा, बर्फ़ खिसकने से ठीक पहले, आसपास क्या था। दो बातें बार-बार दिखीं।
-- **d25** (NORMAL) 0.04 s spare, stretch 1.01, pauses at 0% of nominal: और जब वो आसपास देखती हैं, तो उनके साथ कौन-कौन है?
+- **x07** (CLOSE) 0.04 s spare, stretch 1.02, pauses at 0% of nominal: चार दिन पहले, आपके मन ने कहा था, ये ढलान बहुत ख़तरनाक है।
 
 Phrases stretched more than 3 %: s01 'उनचास साल की हिलारी नेल्सन, टेलुराइड, कोलोराडो में रहती थीं।' x1.04; t20 'एक अनुभवी गाइड ने इसे कहा,' x1.04; t20 ''छज्जेदार, चाकू जैसी धार, नीचे आठ हज़ार फ़ुट हवा'।' x1.04; n06 'रिसर्चर्स का अंदाज़ा है:' x1.04; n06 'सीखकर, क्लाइंबर शायद मुश्किल लक्ष्य चुनते हैं।' x1.04; w09 'जुलाई दो हज़ार छब्बीस में, पाकिस्तान के ब्रॉड पीक पर, एवलांच में मारे गए, निर्मल पुर्जा और आठ और के संग।' x1.05; w12 'सितंबर दो हज़ार छब्बीस में, कैंप थ्री पर एवलांच में, दो क्लाइंबर्स मारे गए।' x1.04
 
 Takes with a QC flag (no clean take among the renders): t19: 'ठंड। हवा।': no clean take (cer 0.75); k10: 'ताज़ा बँधी।': no clean take (cer 0.50)
+
+## 3b. Fix of 10 Nov 2026: 'ख़तरनाक' (creator heard c04 as 'ढलान बहुत ऊँची थी')
+
+- The voice blurred the word: with the nukta (ख़) Whisper mostly heard कतरनात / खटरनात. The voice is now given plain ख (खतरनाक, as most people say it), every line with the word got 8-12 new takes, and the take is picked by a key-word check (`full/kw_check.py`): Hindi Whisper must hear the word itself (closest spelling to खतरनाक, word by word) and an English pass of the same take must contain 'danger'. c04 now says 'बहुत **ही** ख़तरनाक' for emphasis (the creator's suggestion). Lines: c04, d07, d24, l01, t03, x07. Whisper is a proxy: please listen to these six again.
+- c04: key word: 676cc992f267_s2007.wav heard 'खतरनाक' end -2.9 dB, 676cc992f267_s4007.wav heard 'खतरनाक' end -1.6 dB, 676cc992f267_s8007.wav heard 'खतरनाक' end -3.0 dB (of 20 takes, 5 heard right); heard: 'उनो ने लिखा दलान बहुती खतरनाक थी'
+- d07: key word: af87931b4209_s6007.wav heard 'खतरनाख' end -2.0 dB, af87931b4209_s7.wav heard 'खतरनाख' end -1.8 dB, af87931b4209_s9007.wav heard 'खतरनाख' end -2.7 dB (of 9 takes, 3 heard right); heard: 'कल हम ने समिट की कोशीष रोग दी, जब लगा की सी त्री से सी फोर जाना बहुत खतरनाक है'
+- d24: key word: efd94b76e359_s1007.wav heard 'खतरना' end +0.0 dB, efd94b76e359_s2007.wav heard 'खतरना' end -0.5 dB, efd94b76e359_s6007.wav heard 'खतरनाक' end -0.0 dB, efd94b76e359_s7007.wav heard 'खतरना' end -0.3 dB, 8309187fc9ea_s2007.wav heard 'खतरनाक' end +0.2 dB (of 9 takes, 6 heard right); heard: 'जिस दलान को चार दिन पहले बहुत खतरना कहा ता उसी पर वो फिर चड रही है'
+- l01: key word: 277d7ba73bf8_s1007.wav heard 'खतरनाग' end -2.4 dB, 277d7ba73bf8_s6007.wav heard 'खतरनाख' end -2.5 dB, 277d7ba73bf8_s7.wav heard 'खतरना' end -3.4 dB, 277d7ba73bf8_s7007.wav heard 'खतरना' end -3.3 dB, 277d7ba73bf8_s8007.wav heard 'खतरनाग' end -2.4 dB, 277d7ba73bf8_s9007.wav heard 'खतरना' end -2.3 dB (of 9 takes, 6 heard right); heard: 'तो एक सावदान एकसपर्ट उस दलान पर वापस क्यों जाएगी जिसे उसने खुद बहुत खतरनाक कहा था'
+- t03: key word: 7de2f42a2dae_s1007.wav heard 'खतरनाग' end -1.3 dB, 7de2f42a2dae_s3007.wav heard 'खतरनाद' end -0.3 dB, 7de2f42a2dae_s6007.wav heard 'खतरनार' end -0.4 dB, 7de2f42a2dae_s7007.wav heard 'खतरनाद' end -0.6 dB, 7de2f42a2dae_s8007.wav heard 'खतरनाद' end -0.1 dB, b71ddfe87427_s2007.wav heard 'खतरनाग' end -0.4 dB (of 9 takes, 7 heard right); heard: 'उनकी कमपनी एलिट एक्सपेट साव कहती है, बर्फ ने रस्सी दबाकर खतरनाग बना दी थी.'
+- x07: key word: fa0e59d2bda5_s2007.wav heard 'खटरनाक' end +1.0 dB, fa0e59d2bda5_s3007.wav heard 'खतरनाख' end +0.2 dB, fa0e59d2bda5_s4007.wav heard 'खतरनाक' end -0.1 dB, fa0e59d2bda5_s6007.wav heard 'खतरनाक' end +0.2 dB, fa0e59d2bda5_s7007.wav heard 'खतरनाक' end -0.1 dB, fa0e59d2bda5_s8007.wav heard 'खतरनाक' end +1.3 dB, fa0e59d2bda5_s9007.wav heard 'खतरनाख' end -0.1 dB (of 11 takes, 11 heard right); heard: 'चार दिन पहले आपके मन ने कहा था, ये दलान बहुत खतरनाक है'
 
 ## 4. Names and terms to check by ear (Whisper cannot judge these)
 
@@ -340,25 +350,25 @@ Nepali ङ (गुरुङ, पासाङ, छिरिङ) stays in the scri
 | id | char err | heard (hi) | heard (en, rough back-translation) |
 |---|---|---|---|
 | t19 | 0.75 | तन्द हवा | Tundhawa. |
-| r06 | 0.64 | सितमबर 2021 तक | September 2021. |
+| r06 | 0.71 | सितमबर 2021 ता | September 2021. |
 | w10 | 0.62 | वो 37 साल के तहें | He was 37 years old. |
-| l02 | 0.55 | अमेरिका में साथ सो पंद्रा एवलाँच हजसो को परखा | America's avalanche researcher Ian McKamon studied 715 avalanche threats in the US |
 | k10 | 0.50 | ताजा बन्ती | Taza Banti |
-| s05 | 0.47 | 2013 में पाप्सुरा, 2014 में काकाखाबो राजी और 2020 में मांद ताईरी, 3 बार चोटी तक नहीं पहुची. | In 2013, Paap Surah, in 2014, Kaka Boraji and in 2020, Mount Tyree. They didn't reach Chhoti 3 times. |
-| r07 | 0.43 | अक्तूबर 2021 में नेपाल की च़़ाईों के मुख्ध्या रिकोड रेखार्द रेदाबेस ने नियम बड़ल दिया. 2022 से सर्फ आस्ली चोटी गिनी जाएगी. | In October 2021, the Himalayan database changed the rules of Nepal's main record. Only real harvest will be counted from 2022. |
-| n08 | 0.40 | उचाई पर मज्दूरी करने वाले वरकर्स जिन में कईश्यर्पा है | and there is not a single group in that study. Workers who work hard for higher education in which there are many cities. |
-| e02 | 0.40 | ताकी अगले फैसले पर आप साथ हूँ | Subscribe ki jie, ta ki agli faisal par aap saath hoon. |
-| w12 | 0.39 | और मनास्लु, सितमबर 2016 में, काम्प 3 पर एब लांच में, दोग क्लामबर्स मारे गय. | And Manaslu, in September 2026, two climbers were killed in the camp 3 at Evlanche. |
-| t01 | 0.38 | चब बिस सिटमबर | 26th September |
-| s10 | 0.36 | 2020 में, वो अवरेष्ट की नोर्ट फेष्टेस की करना चाते ते और पहले मना स्लूँ | In 2013, he wanted to do the North Faces of Everest and first Manaslu. |
-| z02 | 0.35 | कोई experts आसी दलान पर सकी करेगा ही क्यों | What will an expert do on such a mess? |
-| o02 | 0.33 | 2020 के पतज़ में, इस पहार पर तीन लोगोने जान गवाई | In the fall of 2022, three people died on this mountain. |
-| r01 | 0.32 | उस पजज़ कुछ साभिद करने मनास्यो आने वाली वो अकेली नहीं तुछ | But she was not the only one who refused to prove it. |
-| c01 | 0.32 | 22 सितमबर 2020 मनासलो की उचाई पर हिलारी नेलसन ने एक करा फैस्ला लिया | On 22nd September 2022, at the height of Manasloh, Hillary Nielsen made a big decision. |
-| t20 | 0.31 | एक अनुबवी गाईदने इसे कहा चजजेदार, चाकूजेसी दार, निचे 8,000 फुत हवा | An experienced guide said to him, Chhajjedar, Chaku-jaisidhar, below 8000 feet high. |
-| h03 | 0.30 | कम 3 और 4 के भीच शेर्पा और क्लामबर्स, सामा लेकर चवड रहे है | Camp 3 and 4 are climbing with Sherpa and Climbers. |
-| x06 | 0.30 | खुद को रखिए चब्विस सिटमबर, काम्प त्रीपर | Kodko rakhiye 26th September, Camp 3 par. |
-| s03 | 0.29 | 2018 में, वो और पातनर जिम मौरिसन, चोथे सब से उचे पहार्ड, लोजसे से पहली भार सकी करके उत्रे. | In 2018, the partner Jim Morrison, the fourth-largest mountain climber from Lhotsa, skied for the first time. |
+| s05 | 0.45 | 2013 में पाप्सुरा, 2014 में काकाखाबो राजी और 2020 में माँंटाईरी 3 बार चोटी तक नहीं पहुची | In 2013, Paap Surah, in 2014, Kakaburajee and in 2020, Mount Tyree didn't reach Chhoti 3 times. |
+| r07 | 0.43 | अक्तूबर 2021 में नेपाल की च़़ाईों के मुख्ध्या रिकोर्ट रेदाबेस ने नियम बड़ल दिया. 2022 से सर्फ आस्ली चोटी गिनी जाएगी. | In October 2021, the Himalayan database changed the rules of Nepal's main record. Only real harvest will be counted from 2022. |
+| o01 | 0.43 | मनास्लु चोडने से पहले एक अक्फरी बात याद रख हिआद रख हिए | Before leaving Manaslu, remember one last thing. |
+| w12 | 0.41 | और मनास्लु, सितंटमबर 2016 में, कैंप 3 पर एब लान्च में, दोग ख्लामबर्स मारे गय. | and Manaslu, in September 2026, two climbers were killed in the camp 3 at Evlanche. |
+| e02 | 0.40 | ताकी अगले फैसले पर आप साथ हूँ | Subscribe ki jaye, ta ki agli faisal par aap saath hoon. |
+| n08 | 0.38 | उचाई पर मज्दूरी करने वाले वरकर्स जिन में कैई शेर्पा है. | and there is not a single group in that study. There are many workers who work hard for higher education. |
+| t01 | 0.38 | चब भी से तंबर | 26th September |
+| a19 | 0.33 | त्लाईिमभिंबपत्रकार ऐलन आ रनेत ने लिखा प्रेस में को गगते है जोंधिष्शाल के अनुपराई की मोद | Climbing journalist Alan Arnett has written that the press has lost the death of the 34-year-old Anuprayi. |
+| s10 | 0.33 | 2013 में, वो आवरेष्ट की नोर्थ फेष्टेस की करना चाथे ते और पहले मना स्लु | In 2013, he wanted to do the North Faces of Everest and first Manaslu. |
+| o02 | 0.33 | 2020 के पतज़ में, इस पहर पर तीन लोगोने जानगवाई | On the path of 2022, three people died on this mountain. |
+| h03 | 0.33 | कैम 3 और 4 के भीछ शेर्पा और क्लामबर्स, सामा लेकर चवर रहे है | Camp 3 and 4 are climbing with Sherpa and Climbers. |
+| n07 | 0.32 | 2019 में, नेर्सन ने कुछ एसा ही कहा, दर्पल काबू करना सीक कर, मैं कुछ को रोमाच में और गारे और मुष्किल लक्षों की और दھकेल पाई. | In 2019, Nilsson said something like this By learning to control fear I was able to push myself towards the goal of romance, home and difficult goals |
+| c01 | 0.32 | 22 सितमबर 2020 मनासलो की उचाई पर, हिलारी नेलसन ने एक करा फैसला लिया. | On 22nd September 2022, at Manaslu's height, Hilary Nelsen made a big decision. |
+| r05 | 0.31 | बदज़ में, उन्निस्व्ष्व्ष्टर के बाद, पैटालिस साल तक उस्पर कोई ख़ा ही नहीं हुए | After 1976, no one stood on it for 45 years. |
+| a16 | 0.29 | इस काम के लिए, उने महीने के करीब 345 डलर मिलते ते | for this work, they would get around $345 per month. |
+| a17 | 0.29 | तो उस्दिन मनास्लू पर तो जाने गएं। तो गलग हाँच्सों में शाएद खन्ते बरके अंदर। | So on that day, two went to Manaslu. In two different places, maybe within an hour. |
 
 ## 6. Per line
 
@@ -367,134 +377,134 @@ Nepali ङ (गुरुङ, पासाङ, छिरिङ) stays in the scri
 | c01 | NORMAL | 6.18 | +0.00 | 6.92 | 0.04 | 1.00 / 1.00 | 0.32 |
 | c02 | NORMAL | 13.39 | +0.00 | 0.87 | 0.29 | 1.00 | 0.20 |
 | c03 | NORMAL | 14.79 | +0.00 | 1.21 | 0.47 | 1.00 | 0.00 |
-| c04 | NORMAL | 16.72 | +0.00 | 3.01 | 0.27 | 1.00 | 0.11 |
+| c04 | NORMAL | 16.72 | +0.00 | 2.71 | 0.57 | 1.00 | 0.21 |
 | c05 | NORMAL | 21.00 | +0.00 | 2.93 | 0.56 | 1.00 | 0.11 |
-| c06 | NORMAL | 24.74 | +0.00 | 7.28 | 0.04 | 1.00 / 1.00 | 0.19 |
+| c06 | NORMAL | 24.74 | +0.00 | 7.28 | 0.04 | 1.00 / 1.00 | 0.23 |
 | c07 | NORMAL | 32.30 | +0.00 | 2.68 | 0.36 | 1.00 / 1.00 | 0.00 |
 | c08 | NORMAL | 36.25 | +0.00 | 2.21 | 0.37 | 1.00 | 0.07 |
-| p01a | NORMAL | 39.33 | +0.00 | 4.75 | 1.53 | 1.00 | 0.15 |
-| p01b | NORMAL | 45.86 | +0.00 | 4.32 | 0.17 | 1.00 | 0.14 |
+| p01a | NORMAL | 39.33 | +0.00 | 4.75 | 1.53 | 1.00 | 0.12 |
+| p01b | NORMAL | 45.86 | +0.00 | 4.32 | 0.17 | 1.00 | 0.07 |
 | p02 | NORMAL | 50.60 | +0.00 | 10.10 | 0.23 | 1.00 / 1.00 | 0.13 |
-| s01 | NORMAL | 61.83 | +0.00 | 4.09 | 0.03 | 1.04 | 0.07 |
+| s01 | NORMAL | 61.83 | +0.00 | 4.09 | 0.03 | 1.04 | 0.18 |
 | s02 | NORMAL | 66.20 | +0.00 | 5.99 | 0.12 | 1.00 | 0.13 |
-| s03 | NORMAL | 72.56 | +0.00 | 8.39 | 0.04 | 1.03 / 1.03 | 0.29 |
+| s03 | NORMAL | 72.56 | +0.00 | 8.39 | 0.04 | 1.03 / 1.03 | 0.26 |
 | s04 | NORMAL | 81.48 | +0.00 | 5.30 | 0.14 | 1.00 / 1.00 | 0.12 |
-| s05 | NORMAL | 87.18 | +0.00 | 8.40 | 0.05 | 1.00 / 1.00 | 0.47 |
-| s06 | NORMAL | 95.88 | +0.00 | 4.60 | 1.02 | 1.00 | 0.20 |
+| s05 | NORMAL | 87.18 | +0.00 | 8.40 | 0.05 | 1.00 / 1.00 | 0.45 |
+| s06 | NORMAL | 95.88 | +0.00 | 4.60 | 1.02 | 1.00 | 0.17 |
 | s07 | NORMAL | 101.75 | +0.00 | 4.46 | 0.24 | 1.00 | 0.10 |
-| s09 | NORMAL | 116.41 | +0.00 | 6.42 | 0.04 | 1.01 | 0.19 |
-| s10 | NORMAL | 123.12 | +0.00 | 6.64 | 0.04 | 1.02 / 1.02 | 0.36 |
-| r01 | NORMAL | 130.31 | +0.00 | 5.34 | 1.23 | 1.00 | 0.32 |
-| r02 | NORMAL | 137.13 | +0.00 | 6.76 | 0.05 | 1.00 / 1.00 / 1.00 | 0.10 |
+| s09 | NORMAL | 116.41 | +0.00 | 6.42 | 0.04 | 1.01 | 0.21 |
+| s10 | NORMAL | 123.12 | +0.00 | 6.64 | 0.04 | 1.02 / 1.02 | 0.33 |
+| r01 | NORMAL | 130.31 | +0.00 | 5.34 | 1.23 | 1.00 | 0.26 |
+| r02 | NORMAL | 137.13 | +0.00 | 6.76 | 0.05 | 1.00 / 1.00 / 1.00 | 0.13 |
 | r03 | NORMAL | 144.19 | +0.00 | 6.53 | 0.04 | 1.00 / 1.00 | 0.17 |
-| r04 | NORMAL | 151.01 | +0.00 | 6.41 | 0.04 | 1.00 / 1.00 | 0.19 |
-| r05 | NORMAL | 157.71 | +0.00 | 5.95 | 0.28 | 1.00 | 0.28 |
-| r06 | NORMAL | 164.19 | +0.00 | 1.98 | 0.22 | 1.00 | 0.64 |
+| r04 | NORMAL | 151.01 | +0.00 | 6.41 | 0.04 | 1.00 / 1.00 | 0.14 |
+| r05 | NORMAL | 157.71 | +0.00 | 5.95 | 0.28 | 1.00 | 0.31 |
+| r06 | NORMAL | 164.19 | +0.00 | 1.98 | 0.22 | 1.00 | 0.71 |
 | r07 | NORMAL | 166.64 | +0.00 | 10.44 | 0.04 | 1.00 / 1.00 | 0.43 |
-| r08 | NORMAL | 177.37 | +0.00 | 7.46 | 0.18 | 1.00 / 1.00 | 0.22 |
+| r08 | NORMAL | 177.37 | +0.00 | 7.46 | 0.18 | 1.00 / 1.00 | 0.27 |
 | r09 | NORMAL | 185.50 | +0.00 | 3.95 | 0.06 | 1.00 | 0.09 |
-| r10 | NORMAL | 189.76 | +0.00 | 9.38 | 0.76 | 1.00 / 1.00 | 0.17 |
-| r11 | NORMAL | 200.15 | +0.00 | 8.31 | 0.05 | 1.01 / 1.01 | 0.16 |
-| r12 | NORMAL | 208.75 | +0.00 | 2.64 | 0.05 | 1.00 | 0.06 |
+| r10 | NORMAL | 189.76 | +0.00 | 9.38 | 0.76 | 1.00 / 1.00 | 0.15 |
+| r11 | NORMAL | 200.15 | +0.00 | 8.31 | 0.05 | 1.01 / 1.01 | 0.14 |
+| r12 | NORMAL | 208.75 | +0.00 | 2.64 | 0.05 | 1.00 | 0.12 |
 | r13 | NORMAL | 213.44 | +0.00 | 1.29 | 1.21 | 1.00 | 0.00 |
-| d01 | NORMAL | 216.84 | +0.00 | 5.55 | 0.52 | 1.00 | 0.22 |
-| d02 | NORMAL | 223.16 | +0.00 | 4.39 | 1.73 | 1.00 | 0.25 |
+| d01 | NORMAL | 216.84 | +0.00 | 5.55 | 0.52 | 1.00 | 0.25 |
+| d02 | NORMAL | 223.16 | +0.00 | 4.39 | 1.73 | 1.00 | 0.22 |
 | d03 | NORMAL | 229.53 | +0.00 | 5.66 | 0.23 | 1.00 | 0.19 |
 | d04 | NORMAL | 235.67 | +0.00 | 6.14 | 0.37 | 1.00 | 0.10 |
 | d05 | NORMAL | 242.43 | +0.00 | 0.99 | 0.64 | 1.00 | 0.14 |
 | d06 | NORMAL | 244.96 | +0.00 | 4.27 | 0.03 | 1.03 | 0.10 |
-| d07 | NORMAL | 249.45 | +0.00 | 5.79 | 1.40 | 1.00 | 0.10 |
-| d08 | NORMAL | 256.89 | +0.00 | 4.62 | 0.05 | 1.00 / 1.00 | 0.04 |
+| d07 | NORMAL | 249.45 | +0.00 | 6.62 | 0.57 | 1.00 | 0.24 |
+| d08 | NORMAL | 256.89 | +0.00 | 4.62 | 0.05 | 1.00 / 1.00 | 0.11 |
 | d09 | NORMAL | 261.81 | +0.00 | 3.05 | 0.23 | 1.00 | 0.10 |
 | d10 | NORMAL | 265.33 | +0.00 | 8.19 | 0.27 | 1.00 / 1.00 | 0.04 |
-| d11 | NORMAL | 274.04 | +0.00 | 2.15 | 0.45 | 1.00 | 0.17 |
-| d12 | NORMAL | 276.89 | +0.00 | 7.60 | 0.03 | 1.02 / 1.02 | 0.12 |
-| d13 | NORMAL | 284.77 | +0.00 | 2.59 | 0.05 | 1.00 | 0.07 |
+| d11 | NORMAL | 274.04 | +0.00 | 2.15 | 0.45 | 1.00 | 0.08 |
+| d12 | NORMAL | 276.89 | +0.00 | 7.60 | 0.03 | 1.02 / 1.02 | 0.10 |
+| d13 | NORMAL | 284.77 | +0.00 | 2.59 | 0.05 | 1.00 | 0.14 |
 | d14 | NORMAL | 287.67 | +0.00 | 3.67 | 0.08 | 1.00 / 1.00 | 0.00 |
 | d15 | NORMAL | 292.31 | +0.00 | 2.72 | 0.51 | 1.00 | 0.18 |
 | d16 | NORMAL | 295.80 | +0.00 | 3.29 | 0.10 | 1.00 | 0.22 |
 | d17 | NORMAL | 299.44 | +0.00 | 2.86 | 0.15 | 1.00 | 0.16 |
-| d18 | NORMAL | 302.70 | +0.00 | 4.91 | 0.03 | 1.02 | 0.18 |
+| d18 | NORMAL | 302.70 | +0.00 | 4.91 | 0.03 | 1.02 | 0.15 |
 | d19 | NORMAL | 307.89 | +0.00 | 3.70 | 0.63 | 1.00 | 0.20 |
-| d20 | NORMAL | 312.47 | +0.00 | 3.26 | 0.90 | 1.00 | 0.16 |
+| d20 | NORMAL | 312.47 | +0.00 | 3.26 | 0.90 | 1.00 | 0.21 |
 | d21 | NORMAL | 316.88 | +0.00 | 2.32 | 0.09 | 1.00 | 0.21 |
 | d22 | NORMAL | 321.29 | +0.00 | 1.87 | 0.26 | 1.00 | 0.21 |
 | d23 | NORMAL | 323.67 | +0.00 | 2.70 | 0.31 | 1.00 | 0.06 |
-| d24 | NORMAL | 327.18 | +0.00 | 5.06 | 0.38 | 1.00 | 0.14 |
+| d24 | NORMAL | 327.18 | +0.00 | 5.28 | 0.16 | 1.00 | 0.11 |
 | d25 | NORMAL | 332.87 | +0.00 | 3.47 | 0.04 | 1.01 | 0.04 |
 | m01 | NORMAL | 338.37 | +0.00 | 0.89 | 0.70 | 1.00 | 0.17 |
 | m02 | NORMAL | 340.21 | +0.00 | 6.75 | 0.15 | 1.00 | 0.22 |
-| l01 | NORMAL | 347.62 | +0.00 | 6.01 | 0.12 | 1.00 | 0.17 |
-| l02 | NORMAL | 353.99 | +0.00 | 6.27 | 0.66 | 1.00 | 0.55 |
+| l01 | NORMAL | 347.62 | +0.00 | 6.08 | 0.04 | 1.01 | 0.07 |
+| l02 | NORMAL | 353.99 | +0.00 | 6.27 | 0.66 | 1.00 | 0.23 |
 | l03 | NORMAL | 361.17 | +0.00 | 6.33 | 0.04 | 1.02 / 1.02 | 0.11 |
 | l04 | NORMAL | 367.79 | +0.00 | 1.68 | 0.07 | 1.00 | 0.11 |
 | l05 | NORMAL | 369.78 | +0.00 | 1.66 | 0.21 | 1.00 | 0.09 |
 | l06 | NORMAL | 371.90 | +0.00 | 6.10 | 0.24 | 1.00 | 0.10 |
-| l07 | NORMAL | 378.49 | +0.00 | 6.58 | 0.07 | 1.00 | 0.14 |
+| l07 | NORMAL | 378.49 | +0.00 | 6.58 | 0.07 | 1.00 | 0.21 |
 | l09 | NORMAL | 385.39 | +0.00 | 1.94 | 0.43 | 1.00 | 0.00 |
 | l10 | NORMAL | 388.01 | +0.00 | 2.65 | 0.44 | 1.00 | 0.07 |
 | l11 | NORMAL | 391.34 | +0.00 | 8.25 | 0.04 | 1.00 / 1.00 | 0.14 |
 | u01 | NORMAL | 400.14 | +0.00 | 4.66 | 0.02 | 1.00 | 0.12 |
-| u02 | NORMAL | 405.07 | +0.00 | 2.26 | 0.04 | 1.02 | 0.12 |
-| u03 | NORMAL | 408.37 | +0.00 | 1.86 | 0.41 | 1.00 | 0.17 |
+| u02 | NORMAL | 405.07 | +0.00 | 2.26 | 0.04 | 1.02 | 0.06 |
+| u03 | NORMAL | 408.37 | +0.00 | 1.86 | 0.41 | 1.00 | 0.08 |
 | t01 | NORMAL | 411.54 | +0.00 | 1.30 | 0.82 | 1.00 | 0.38 |
 | t02 | NORMAL | 414.16 | +0.00 | 2.93 | 0.49 | 1.00 | 0.20 |
-| t03 | NORMAL | 417.82 | +0.00 | 6.00 | 0.15 | 1.00 | 0.12 |
-| t04 | NORMAL | 424.23 | +0.00 | 1.84 | 0.10 | 1.00 | 0.09 |
-| t05a | NORMAL | 426.42 | +0.00 | 3.89 | 0.80 | 1.00 | 0.15 |
+| t03 | NORMAL | 417.82 | +0.00 | 5.93 | 0.22 | 1.00 | 0.10 |
+| t04 | NORMAL | 424.23 | +0.00 | 1.84 | 0.10 | 1.00 | 0.27 |
+| t05a | NORMAL | 426.42 | +0.00 | 3.89 | 0.80 | 1.00 | 0.10 |
 | t09 | NORMAL | 431.61 | +0.00 | 1.96 | 0.38 | 1.00 | 0.09 |
-| t10 | NORMAL | 434.20 | +0.00 | 1.67 | 0.12 | 1.00 | 0.20 |
+| t10 | NORMAL | 434.20 | +0.00 | 1.67 | 0.12 | 1.00 | 0.10 |
 | t11 | NORMAL | 436.24 | +0.00 | 1.83 | 0.32 | 1.00 | 0.18 |
 | t12 | NORMAL | 438.63 | +0.00 | 1.88 | 0.11 | 1.00 | 0.20 |
-| t13 | NORMAL | 440.87 | +0.00 | 4.41 | 0.22 | 1.00 | 0.04 |
+| t13 | NORMAL | 440.87 | +0.00 | 4.41 | 0.22 | 1.00 | 0.08 |
 | t14 | LEAN | 447.50 | +0.00 | 5.38 | 0.92 | 1.00 | 0.14 |
 | t15 | LEAN | 454.30 | -0.25 | 4.46 | 0.04 | 1.02 | 0.17 |
 | t16 | LEAN | 458.80 | +0.00 | 5.39 | 0.10 | 1.00 | 0.06 |
 | t17 | LEAN | 464.54 | +0.00 | 2.87 | 0.21 | 1.00 | 0.14 |
 | t18 | LEAN | 467.87 | +0.00 | 2.36 | 0.12 | 1.00 | 0.00 |
 | t19 | LEAN | 470.60 | +0.00 | 1.14 | 0.74 | 1.00 | 0.75 |
-| t20 | LEAN | 472.73 | +0.00 | 6.35 | 0.03 | 1.04 / 1.04 | 0.31 |
+| t20 | LEAN | 472.73 | +0.00 | 6.35 | 0.03 | 1.04 / 1.04 | 0.28 |
 | t21 | LEAN | 479.61 | +0.00 | 3.42 | 0.05 | 1.01 | 0.00 |
 | t22 | LEAN | 483.33 | +0.00 | 1.66 | 0.38 | 1.00 | 0.08 |
 | t23 | LEAN | 485.62 | +0.00 | 0.75 | 0.51 | 1.00 | 0.00 |
 | k01 | LEAN | 487.38 | -0.25 | 2.79 | 0.14 | 1.00 | 0.00 |
-| k02 | LEAN | 490.31 | +0.00 | 6.91 | 0.62 | 1.00 | 0.12 |
+| k02 | LEAN | 490.31 | +0.00 | 6.91 | 0.62 | 1.00 | 0.15 |
 | k03 | LEAN | 498.10 | +0.00 | 4.14 | 0.80 | 1.00 | 0.04 |
 | k04 | LEAN | 503.29 | +0.00 | 4.18 | 0.14 | 1.00 | 0.11 |
 | k05 | LEAN | 507.86 | +0.00 | 2.41 | 0.07 | 1.00 | 0.00 |
 | k06 | LEAN | 510.59 | +0.00 | 7.44 | 0.04 | 1.00 / 1.00 | 0.15 |
-| k07 | LEAN | 518.32 | +0.00 | 5.47 | 0.04 | 1.03 | 0.20 |
+| k07 | LEAN | 518.32 | +0.00 | 5.47 | 0.04 | 1.03 | 0.18 |
 | k09 | LEAN | 532.95 | +0.00 | 3.18 | 0.05 | 1.00 | 0.00 |
 | k10 | LEAN | 536.43 | +0.00 | 1.01 | 0.18 | 1.00 | 0.50 |
 | k11 | LEAN | 537.88 | +0.00 | 1.11 | 0.55 | 1.00 | 0.00 |
-| k12 | LEAN | 539.79 | +0.00 | 6.39 | 0.36 | 1.00 | 0.20 |
+| k12 | LEAN | 539.79 | +0.00 | 6.39 | 0.36 | 1.00 | 0.18 |
 | k12a | LEAN | 547.05 | +0.00 | 3.87 | 0.92 | 1.00 | 0.09 |
 | k13 | FALL | 552.08 | +0.00 | 2.43 | 0.18 | 1.00 | 0.06 |
 | k14 | FALL | 554.89 | +0.00 | 8.54 | 0.04 | 1.00 / 1.00 | 0.12 |
-| k15 | FALL | 563.72 | +0.00 | 5.29 | 0.04 | 1.00 / 1.00 | 0.07 |
-| f01 | FALL | 573.04 | +0.00 | 5.37 | 0.47 | 1.00 | 0.14 |
-| f02 | FALL | 579.13 | +0.00 | 10.61 | 0.04 | 1.00 / 1.00 / 1.00 / 1.00 | 0.18 |
+| k15 | FALL | 563.72 | +0.00 | 5.29 | 0.04 | 1.00 / 1.00 | 0.03 |
+| f01 | FALL | 573.04 | +0.00 | 5.37 | 0.47 | 1.00 | 0.08 |
+| f02 | FALL | 579.13 | +0.00 | 10.61 | 0.04 | 1.00 / 1.00 / 1.00 / 1.00 | 0.16 |
 | f03 | FALL | 590.68 | +0.00 | 4.05 | 0.60 | 1.00 | 0.04 |
 | q02 | FALL | 596.23 | +0.00 | 8.24 | 0.04 | 1.00 / 1.00 | 0.18 |
-| f03b | FALL | 604.76 | +0.00 | 4.37 | 0.09 | 1.00 | 0.23 |
+| f03b | FALL | 604.76 | +0.00 | 4.37 | 0.09 | 1.00 | 0.16 |
 | f04 | FALL | 611.22 | +0.00 | 3.29 | 0.04 | 1.00 / 1.00 | 0.00 |
 | f05 | FALL | 617.55 | +0.00 | 3.81 | 0.14 | 1.00 | 0.05 |
 | f06 | FALL | 621.75 | +0.00 | 2.89 | 1.25 | 1.00 | 0.00 |
 | h01 | NORMAL | 626.79 | +0.00 | 3.40 | 0.31 | 1.00 | 0.13 |
-| h02 | NORMAL | 630.75 | +0.00 | 5.32 | 0.21 | 1.00 | 0.11 |
-| h03 | NORMAL | 636.53 | +0.00 | 5.14 | 0.32 | 1.00 | 0.30 |
+| h02 | NORMAL | 630.75 | +0.00 | 5.32 | 0.21 | 1.00 | 0.14 |
+| h03 | NORMAL | 636.53 | +0.00 | 5.14 | 0.32 | 1.00 | 0.33 |
 | h05 | NORMAL | 642.24 | +0.00 | 2.36 | 0.59 | 1.00 | 0.14 |
-| h06 | NORMAL | 645.44 | +0.00 | 2.20 | 0.16 | 1.00 | 0.19 |
+| h06 | NORMAL | 645.44 | +0.00 | 2.20 | 0.16 | 1.00 | 0.12 |
 | h07 | NORMAL | 648.06 | -0.25 | 3.88 | 0.04 | 1.02 | 0.12 |
 | h08 | NORMAL | 652.23 | +0.00 | 5.31 | 0.05 | 1.01 | 0.22 |
 | h09 | NORMAL | 657.84 | +0.00 | 2.12 | 0.57 | 1.00 | 0.00 |
 | h10 | NORMAL | 660.77 | +0.00 | 1.67 | 0.23 | 1.00 | 0.00 |
-| h11 | NORMAL | 662.93 | +0.00 | 3.43 | 0.26 | 1.00 | 0.13 |
+| h11 | NORMAL | 662.93 | +0.00 | 3.43 | 0.26 | 1.00 | 0.17 |
 | h12 | NORMAL | 666.81 | +0.00 | 6.34 | 0.59 | 1.00 / 1.00 | 0.18 |
 | a01 | WEIGHT | 674.25 | +0.00 | 3.38 | 0.14 | 1.00 | 0.05 |
 | a02 | WEIGHT | 678.02 | +0.00 | 3.69 | 0.53 | 1.00 | 0.26 |
 | a03 | WEIGHT | 682.49 | +0.00 | 4.38 | 0.11 | 1.00 | 0.18 |
-| a04 | WEIGHT | 687.22 | +0.00 | 7.44 | 0.17 | 1.00 / 1.00 | 0.14 |
+| a04 | WEIGHT | 687.22 | +0.00 | 7.44 | 0.17 | 1.00 / 1.00 | 0.16 |
 | a05 | WEIGHT | 695.34 | +0.00 | 1.42 | 0.36 | 1.00 | 0.11 |
 | a06 | WEIGHT | 697.37 | +0.00 | 1.90 | 0.48 | 1.00 | 0.00 |
 | a07 | WEIGHT | 699.99 | +0.00 | 1.82 | 0.57 | 1.00 | 0.00 |
@@ -504,57 +514,57 @@ Nepali ङ (गुरुङ, पासाङ, छिरिङ) stays in the scri
 | a11 | WEIGHT | 715.64 | +0.00 | 1.12 | 0.37 | 1.00 | 0.00 |
 | a12 | WEIGHT | 719.13 | +0.00 | 3.75 | 1.05 | 1.00 | 0.09 |
 | a13 | WEIGHT | 724.83 | +0.00 | 2.59 | 0.06 | 1.00 | 0.18 |
-| a14 | WEIGHT | 727.73 | +0.00 | 8.14 | 0.07 | 1.00 / 1.00 | 0.10 |
-| a16 | WEIGHT | 736.19 | +0.00 | 4.61 | 0.22 | 1.00 | 0.26 |
+| a14 | WEIGHT | 727.73 | +0.00 | 8.14 | 0.07 | 1.00 / 1.00 | 0.14 |
+| a16 | WEIGHT | 736.19 | +0.00 | 4.61 | 0.22 | 1.00 | 0.29 |
 | a17 | WEIGHT | 741.52 | +0.00 | 5.98 | 0.04 | 1.01 / 1.01 | 0.29 |
-| a18 | WEIGHT | 747.79 | +0.00 | 2.73 | 0.07 | 1.00 | 0.11 |
-| a19 | WEIGHT | 750.84 | +0.00 | 6.69 | 0.04 | 1.00 / 1.00 | 0.29 |
-| z01 | NORMAL | 758.07 | -0.25 | 4.01 | 0.03 | 1.02 | 0.04 |
-| z02 | NORMAL | 762.11 | +0.00 | 3.51 | 0.26 | 1.00 | 0.35 |
+| a18 | WEIGHT | 747.79 | +0.00 | 2.73 | 0.07 | 1.00 | 0.17 |
+| a19 | WEIGHT | 750.84 | +0.00 | 6.69 | 0.04 | 1.00 / 1.00 | 0.33 |
+| z01 | NORMAL | 758.07 | -0.25 | 4.01 | 0.03 | 1.02 | 0.00 |
+| z02 | NORMAL | 762.11 | +0.00 | 3.51 | 0.26 | 1.00 | 0.09 |
 | n02 | NORMAL | 767.87 | +0.00 | 2.12 | 0.29 | 1.00 | 0.00 |
-| n03 | NORMAL | 770.54 | +0.00 | 7.42 | 0.19 | 1.00 / 1.00 | 0.15 |
-| n05 | NORMAL | 778.40 | +0.00 | 6.94 | 1.03 | 1.00 | 0.12 |
+| n03 | NORMAL | 770.54 | +0.00 | 7.42 | 0.19 | 1.00 / 1.00 | 0.13 |
+| n05 | NORMAL | 778.40 | +0.00 | 6.94 | 1.03 | 1.00 | 0.07 |
 | n06 | NORMAL | 786.62 | +0.00 | 5.27 | 0.02 | 1.04 / 1.04 | 0.17 |
-| n07 | NORMAL | 792.17 | +0.00 | 10.40 | 0.04 | 1.00 / 1.00 / 1.00 | 0.29 |
-| n08 | NORMAL | 802.86 | +0.00 | 6.88 | 0.10 | 1.00 / 1.00 | 0.40 |
+| n07 | NORMAL | 792.17 | +0.00 | 10.40 | 0.04 | 1.00 / 1.00 / 1.00 | 0.32 |
+| n08 | NORMAL | 802.86 | +0.00 | 6.88 | 0.10 | 1.00 / 1.00 | 0.38 |
 | n10 | NORMAL | 810.09 | +0.00 | 3.34 | 0.04 | 1.01 | 0.08 |
 | n11 | NORMAL | 813.71 | +0.00 | 2.85 | 0.50 | 1.00 | 0.00 |
-| q03a | NORMAL | 817.96 | +0.00 | 2.23 | 0.03 | 1.02 | 0.13 |
+| q03a | NORMAL | 817.96 | +0.00 | 2.23 | 0.03 | 1.02 | 0.20 |
 | q03b | NORMAL | 820.47 | +0.00 | 5.58 | 0.58 | 1.00 | 0.14 |
-| q04 | NORMAL | 826.88 | +0.00 | 2.82 | 0.12 | 1.00 | 0.13 |
+| q04 | NORMAL | 826.88 | +0.00 | 2.82 | 0.12 | 1.00 | 0.07 |
 | q08 | NORMAL | 830.07 | +0.00 | 5.80 | 0.28 | 1.00 | 0.21 |
 | q09 | NORMAL | 836.40 | +0.00 | 0.79 | 0.92 | 1.00 | 0.00 |
-| q10 | NORMAL | 839.01 | +0.00 | 4.00 | 0.04 | 1.03 | 0.26 |
+| q10 | NORMAL | 839.01 | +0.00 | 4.00 | 0.04 | 1.03 | 0.22 |
 | w01 | NORMAL | 843.95 | +0.00 | 8.99 | 0.04 | 1.00 / 1.00 | 0.23 |
-| w03 | WEIGHT | 853.22 | +0.00 | 5.05 | 0.21 | 1.00 | 0.11 |
+| w03 | WEIGHT | 853.22 | +0.00 | 5.05 | 0.21 | 1.00 | 0.14 |
 | w04 | WEIGHT | 858.68 | +0.00 | 2.93 | 0.63 | 1.00 | 0.06 |
-| w08b | NORMAL | 863.14 | +0.00 | 3.37 | 0.38 | 1.00 | 0.19 |
-| w09 | NORMAL | 867.13 | +0.00 | 6.96 | 0.04 | 1.05 | 0.26 |
+| w08b | NORMAL | 863.14 | +0.00 | 3.37 | 0.38 | 1.00 | 0.14 |
+| w09 | NORMAL | 867.13 | +0.00 | 6.96 | 0.04 | 1.05 | 0.28 |
 | w10 | NORMAL | 874.39 | +0.00 | 1.42 | 0.25 | 1.00 | 0.62 |
-| w12 | NORMAL | 876.56 | +0.00 | 6.04 | 0.04 | 1.03 / 1.04 | 0.39 |
+| w12 | NORMAL | 876.56 | +0.00 | 6.04 | 0.04 | 1.03 / 1.04 | 0.41 |
 | w13 | NORMAL | 882.89 | +0.00 | 6.04 | 0.06 | 1.02 | 0.17 |
 | w14 | NORMAL | 889.24 | +0.00 | 2.81 | 0.46 | 1.00 | 0.00 |
 | x01 | CLOSE | 893.40 | +0.00 | 3.65 | 0.22 | 1.00 | 0.13 |
 | x02 | CLOSE | 897.52 | +0.00 | 1.85 | 0.30 | 1.00 | 0.08 |
-| x03 | CLOSE | 899.92 | +0.00 | 3.50 | 0.25 | 1.00 | 0.21 |
+| x03 | CLOSE | 899.92 | +0.00 | 3.50 | 0.25 | 1.00 | 0.26 |
 | x04 | CLOSE | 903.92 | +0.00 | 5.55 | 0.12 | 1.00 / 1.00 | 0.10 |
 | x05 | CLOSE | 910.49 | +0.00 | 3.20 | 0.07 | 1.00 | 0.21 |
-| x06 | CLOSE | 914.00 | +0.00 | 3.53 | 0.09 | 1.00 | 0.30 |
-| x07 | CLOSE | 917.88 | +0.00 | 4.17 | 0.41 | 1.00 | 0.14 |
+| x06 | CLOSE | 914.00 | +0.00 | 3.53 | 0.09 | 1.00 | 0.20 |
+| x07 | CLOSE | 917.88 | +0.00 | 4.54 | 0.04 | 1.02 | 0.07 |
 | x08 | CLOSE | 922.71 | +0.00 | 2.30 | 0.05 | 1.00 | 0.00 |
-| x09 | CLOSE | 925.30 | +0.00 | 2.06 | 0.24 | 1.00 | 0.15 |
-| x10 | CLOSE | 927.85 | +0.00 | 2.36 | 0.10 | 1.00 | 0.20 |
+| x09 | CLOSE | 925.30 | +0.00 | 2.06 | 0.24 | 1.00 | 0.23 |
+| x10 | CLOSE | 927.85 | +0.00 | 2.36 | 0.10 | 1.00 | 0.13 |
 | x11 | CLOSE | 930.57 | +0.00 | 2.30 | 0.27 | 1.00 | 0.25 |
-| x12 | CLOSE | 933.39 | +0.00 | 1.14 | 0.48 | 1.00 | 0.12 |
+| x12 | CLOSE | 933.39 | +0.00 | 1.14 | 0.48 | 1.00 | 0.00 |
 | x13 | CLOSE | 935.26 | +0.00 | 1.56 | 0.30 | 1.00 | 0.09 |
 | x14 | CLOSE | 939.12 | +0.00 | 1.04 | 1.30 | 1.00 | 0.00 |
 | e01 | NORMAL | 945.46 | +0.00 | 4.35 | 0.04 | 1.02 | 0.04 |
 | e02 | NORMAL | 950.10 | +0.00 | 3.50 | 0.03 | 1.00 | 0.40 |
-| o01 | CLOSE | 954.13 | +0.00 | 3.82 | 0.21 | 1.00 | 0.09 |
+| o01 | CLOSE | 954.13 | +0.00 | 3.82 | 0.21 | 1.00 | 0.43 |
 | o02 | CLOSE | 958.41 | +0.00 | 4.72 | 0.31 | 1.00 | 0.33 |
 | o03 | CLOSE | 963.94 | +0.00 | 1.06 | 0.28 | 1.00 | 0.00 |
 | o04 | CLOSE | 965.88 | +0.00 | 0.85 | 0.41 | 1.00 | 0.00 |
 | o05 | CLOSE | 967.74 | +0.00 | 1.45 | 0.97 | 1.00 | 0.14 |
-| o06 | CLOSE | 970.66 | +0.00 | 5.85 | 0.36 | 1.00 | 0.14 |
+| o06 | CLOSE | 970.66 | +0.00 | 5.85 | 0.36 | 1.00 | 0.16 |
 | o07 | CLOSE | 977.07 | +0.00 | 2.70 | 0.26 | 1.00 | 0.20 |
 | o08 | CLOSE | 980.23 | +0.00 | 3.16 | 0.70 | 1.00 | 0.12 |

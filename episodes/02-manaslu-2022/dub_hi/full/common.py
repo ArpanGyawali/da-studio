@@ -56,7 +56,7 @@ MANUAL = {
     "c06": [("सुबह दस बजकर बयालीस पर, पार्टनर के मुताबिक़, वो असली चोटी पर खड़ी थीं।", "NUM", "s"), ("आठ हज़ार मीटर से ऊपर।", "NUM", None)],
     "c07": [("और फिर,", "HOOK", "k"), ("उन्होंने स्की पहन लीं।", "HOOK", None)],
     "s04": [("पर चोटियाँ, उनकी बस आधी कहानी हैं।", "NARR", "s"), ("बाक़ी आधी है, नाकामी।", "HOOK", None)],
-    "c04": [("उन्होंने लिखा, ढलान 'बहुत ख़तरनाक' थी।", "HOOK", None)],
+    "c04": [("उन्होंने लिखा, ढलान 'बहुत ही ख़तरनाक' थी।", "HOOK", None)],
     "t18": [("मॉरिसन ने कहा, 'मुश्किल हालात'।", "NARR", None)],
     "w04": [("'कोई कमाई नहीं है, मेरी ज़िंदगी टूट गई है।'", "QUOTE", None)],
     "r13": [("पर बर्फ़ नहीं रुकी।", "HOOK", None)],
@@ -228,6 +228,7 @@ def gap_plan(lid, ph, mood="NORMAL"):
 def tts_text(p):
     """text sent to Chatterbox: quotes removed, '…' read as a comma (suspended), channel name in Devanagari."""
     t = p.replace("'", "").replace("…", ",").strip()
+    t = t.replace("ख़तरनाक", "खतरनाक")   # 10 Nov: with the nukta the voice blurred it (heard as 'ऊँची' / कतरनात); plain ख as people say it
     t = t.replace("ङ", "ंग")       # the voice reads Nepali ङ as n (Whisper: गुरुन/पासान); ंग gives the velar ending
     t = t.replace("Decision Altitude", "डिसिज़न ऑल्टिट्यूड")
     t = re.sub(r",\s*$", ",", t)

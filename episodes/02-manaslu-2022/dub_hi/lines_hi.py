@@ -6,7 +6,7 @@ HI = [
     ("c01", "बाईस सितंबर, दो हज़ार बाईस। मनास्लु की ऊँचाई पर, हिलारी नेल्सन ने एक कड़ा फ़ैसला लिया।", "'made the hard call' = कड़ा फ़ैसला लिया"),
     ("c02", "वो रुक गईं।", ""),
     ("c03", "और वापस मुड़ गईं।", ""),
-    ("c04", "उन्होंने लिखा, ढलान 'बहुत ख़तरनाक' थी।", "'too dangerous' last, under the kinetic card"),
+    ("c04", "उन्होंने लिखा, ढलान 'बहुत ही ख़तरनाक' थी।", "'too dangerous' last, under the kinetic card; 10 Nov: 'ही' added and the take chosen by a key-word check after the creator heard ख़तरनाक as 'ऊँची'"),
     ("c05", "चार दिन बाद, वो उसी ढलान पर फिर चढ़ीं।", ""),
     ("c06", "सुबह दस बजकर बयालीस पर, पार्टनर के मुताबिक़, वो असली चोटी पर खड़ी थीं। आठ हज़ार मीटर से ऊपर।", "'true summit' = असली चोटी throughout; the hedge 'by her partner's account' kept"),
     ("c07", "और फिर, उन्होंने स्की पहन लीं।", "'clicked into her skis'"),

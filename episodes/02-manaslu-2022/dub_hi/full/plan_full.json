@@ -18,7 +18,7 @@
   "slack": 0.04,
   "over_english_end": 0.552,
   "status": "ok",
-  "prosody_cost": 0.221,
+  "prosody_cost": 0.195,
   "notes": [],
   "phrases": [
    {
@@ -74,7 +74,7 @@
   "slack": 0.289,
   "over_english_end": 0.208,
   "status": "ok",
-  "prosody_cost": 0.051,
+  "prosody_cost": 0.028,
   "notes": [],
   "phrases": [
    {
@@ -114,7 +114,7 @@
   "slack": 0.469,
   "over_english_end": -0.018,
   "status": "ok",
-  "prosody_cost": 0.178,
+  "prosody_cost": 0.154,
   "notes": [],
   "phrases": [
    {
@@ -140,38 +140,40 @@
   "n": 4,
   "mood": "NORMAL",
   "section": "Cold open (Option A)",
-  "text": "उन्होंने लिखा, ढलान 'बहुत ख़तरनाक' थी।",
+  "text": "उन्होंने लिखा, ढलान 'बहुत ही ख़तरनाक' थी।",
   "english": "The slope above her, she wrote, was \"too dangerous.\"",
   "eng_start": 16.724,
   "eng_end": 20.002,
   "win_end": 20.002,
   "why": "BEAT 1: the scripted silence is kept (ends with the English)",
   "start": 16.724,
-  "end": 19.734,
+  "end": 19.434,
   "start_offset": 0.0,
   "stretch": 1.0,
   "gap_scale": 1.0,
-  "slack": 0.268,
-  "over_english_end": -0.268,
+  "slack": 0.568,
+  "over_english_end": -0.568,
   "status": "ok",
-  "prosody_cost": 0.016,
-  "notes": [],
+  "prosody_cost": 0.128,
+  "notes": [
+   "key word: 676cc992f267_s2007.wav heard 'खतरनाक' end -2.9 dB, 676cc992f267_s4007.wav heard 'खतरनाक' end -1.6 dB, 676cc992f267_s8007.wav heard 'खतरनाक' end -3.0 dB (of 20 takes, 5 heard right)"
+  ],
   "phrases": [
    {
     "i": 0,
-    "text": "उन्होंने लिखा, ढलान 'बहुत ख़तरनाक' थी।",
+    "text": "उन्होंने लिखा, ढलान 'बहुत ही ख़तरनाक' थी।",
     "tag": "HOOK",
-    "take": "5a9a60a6f0f7_s7.wav",
-    "seed": 7,
-    "cer": 0.056,
-    "hyp": "उन्होने लिखा दलान बहुत खतरनाक थी",
+    "take": "676cc992f267_s2007.wav",
+    "seed": 2007,
+    "cer": 0.158,
+    "hyp": "उनो ने लिखा दलान बहुती खतरनाक थी",
     "stretch": 1.0,
     "start": 16.724,
-    "dur": 3.01,
+    "dur": 2.71,
     "gap_after": 0.0,
-    "rate": 4.32,
-    "f0_med": 3.83,
-    "f0_range": 10.48
+    "rate": 5.17,
+    "f0_med": 4.91,
+    "f0_range": 10.91
    }
   ]
  },
@@ -194,7 +196,7 @@
   "slack": 0.556,
   "over_english_end": -0.16,
   "status": "ok",
-  "prosody_cost": 0.039,
+  "prosody_cost": 0.061,
   "notes": [],
   "phrases": [
    {
@@ -234,7 +236,7 @@
   "slack": 0.04,
   "over_english_end": 0.335,
   "status": "ok",
-  "prosody_cost": 0.126,
+  "prosody_cost": 0.1,
   "notes": [],
   "phrases": [
    {
@@ -290,7 +292,7 @@
   "slack": 0.365,
   "over_english_end": 0.335,
   "status": "ok",
-  "prosody_cost": 0.139,
+  "prosody_cost": 0.141,
   "notes": [],
   "phrases": [
    {
@@ -346,7 +348,7 @@
   "slack": 0.371,
   "over_english_end": 0.229,
   "status": "ok",
-  "prosody_cost": 0.022,
+  "prosody_cost": 0.021,
   "notes": [],
   "phrases": [
    {
@@ -386,7 +388,7 @@
   "slack": 1.53,
   "over_english_end": -0.972,
   "status": "ok",
-  "prosody_cost": 0.011,
+  "prosody_cost": 0.012,
   "notes": [],
   "phrases": [
    {
@@ -426,7 +428,7 @@
   "slack": 0.17,
   "over_english_end": 0.248,
   "status": "ok",
-  "prosody_cost": 0.055,
+  "prosody_cost": 0.032,
   "notes": [],
   "phrases": [
    {
@@ -466,7 +468,7 @@
   "slack": 0.228,
   "over_english_end": 0.372,
   "status": "ok",
-  "prosody_cost": 0.109,
+  "prosody_cost": 0.085,
   "notes": [],
   "phrases": [
    {
@@ -522,7 +524,7 @@
   "slack": 0.03,
   "over_english_end": 0.524,
   "status": "ok",
-  "prosody_cost": 0.133,
+  "prosody_cost": 0.131,
   "notes": [],
   "phrases": [
    {
@@ -562,7 +564,7 @@
   "slack": 0.118,
   "over_english_end": 0.248,
   "status": "ok",
-  "prosody_cost": 0.127,
+  "prosody_cost": 0.125,
   "notes": [],
   "phrases": [
    {
@@ -602,7 +604,7 @@
   "slack": 0.039,
   "over_english_end": 0.561,
   "status": "ok",
-  "prosody_cost": 0.167,
+  "prosody_cost": 0.172,
   "notes": [],
   "phrases": [
    {
@@ -658,7 +660,7 @@
   "slack": 0.144,
   "over_english_end": 0.311,
   "status": "ok",
-  "prosody_cost": 0.377,
+  "prosody_cost": 0.276,
   "notes": [],
   "phrases": [
    {
@@ -714,7 +716,7 @@
   "slack": 0.052,
   "over_english_end": 0.451,
   "status": "ok",
-  "prosody_cost": 0.189,
+  "prosody_cost": 0.185,
   "notes": [],
   "phrases": [
    {
@@ -770,7 +772,7 @@
   "slack": 1.02,
   "over_english_end": -0.586,
   "status": "ok",
-  "prosody_cost": 0.103,
+  "prosody_cost": 0.1,
   "notes": [],
   "phrases": [
    {
@@ -810,7 +812,7 @@
   "slack": 0.245,
   "over_english_end": -0.084,
   "status": "ok",
-  "prosody_cost": 0.042,
+  "prosody_cost": 0.04,
   "notes": [],
   "phrases": [
    {
@@ -850,7 +852,7 @@
   "slack": 0.042,
   "over_english_end": 0.523,
   "status": "ok",
-  "prosody_cost": 0.044,
+  "prosody_cost": 0.043,
   "notes": [],
   "phrases": [
    {
@@ -890,7 +892,7 @@
   "slack": 0.044,
   "over_english_end": 0.556,
   "status": "ok",
-  "prosody_cost": 0.272,
+  "prosody_cost": 0.27,
   "notes": [],
   "phrases": [
    {
@@ -946,7 +948,7 @@
   "slack": 1.232,
   "over_english_end": -0.665,
   "status": "ok",
-  "prosody_cost": 0.018,
+  "prosody_cost": 0.012,
   "notes": [],
   "phrases": [
    {
@@ -986,7 +988,7 @@
   "slack": 0.054,
   "over_english_end": 0.481,
   "status": "ok",
-  "prosody_cost": 0.159,
+  "prosody_cost": 0.092,
   "notes": [],
   "phrases": [
    {
@@ -1058,7 +1060,7 @@
   "slack": 0.04,
   "over_english_end": 0.452,
   "status": "ok",
-  "prosody_cost": 0.068,
+  "prosody_cost": 0.08,
   "notes": [],
   "phrases": [
    {
@@ -1114,7 +1116,7 @@
   "slack": 0.04,
   "over_english_end": 0.414,
   "status": "ok",
-  "prosody_cost": 0.163,
+  "prosody_cost": 0.162,
   "notes": [],
   "phrases": [
    {
@@ -1170,7 +1172,7 @@
   "slack": 0.276,
   "over_english_end": 0.193,
   "status": "ok",
-  "prosody_cost": 0.141,
+  "prosody_cost": 0.15,
   "notes": [],
   "phrases": [
    {
@@ -1210,7 +1212,7 @@
   "slack": 0.218,
   "over_english_end": 0.369,
   "status": "ok",
-  "prosody_cost": 0.094,
+  "prosody_cost": 0.116,
   "notes": [],
   "phrases": [
    {
@@ -1250,7 +1252,7 @@
   "slack": 0.04,
   "over_english_end": 0.448,
   "status": "ok",
-  "prosody_cost": 0.104,
+  "prosody_cost": 0.088,
   "notes": [],
   "phrases": [
    {
@@ -1306,7 +1308,7 @@
   "slack": 0.176,
   "over_english_end": 0.424,
   "status": "ok",
-  "prosody_cost": 0.205,
+  "prosody_cost": 0.204,
   "notes": [],
   "phrases": [
    {
@@ -1362,7 +1364,7 @@
   "slack": 0.059,
   "over_english_end": 0.312,
   "status": "ok",
-  "prosody_cost": 0.015,
+  "prosody_cost": 0.03,
   "notes": [],
   "phrases": [
    {
@@ -1402,7 +1404,7 @@
   "slack": 0.763,
   "over_english_end": -0.299,
   "status": "ok",
-  "prosody_cost": 0.102,
+  "prosody_cost": 0.094,
   "notes": [],
   "phrases": [
    {
@@ -1458,7 +1460,7 @@
   "slack": 0.046,
   "over_english_end": 0.401,
   "status": "ok",
-  "prosody_cost": 0.052,
+  "prosody_cost": 0.096,
   "notes": [],
   "phrases": [
    {
@@ -1514,7 +1516,7 @@
   "slack": 0.046,
   "over_english_end": -0.046,
   "status": "ok",
-  "prosody_cost": 0.024,
+  "prosody_cost": 0.01,
   "notes": [],
   "phrases": [
    {
@@ -1554,7 +1556,7 @@
   "slack": 1.205,
   "over_english_end": -0.605,
   "status": "ok",
-  "prosody_cost": 0.066,
+  "prosody_cost": 0.065,
   "notes": [],
   "phrases": [
    {
@@ -1594,7 +1596,7 @@
   "slack": 0.52,
   "over_english_end": 0.027,
   "status": "ok",
-  "prosody_cost": 0.031,
+  "prosody_cost": 0.053,
   "notes": [],
   "phrases": [
    {
@@ -1634,7 +1636,7 @@
   "slack": 1.733,
   "over_english_end": -1.252,
   "status": "ok",
-  "prosody_cost": 0.032,
+  "prosody_cost": 0.03,
   "notes": [],
   "phrases": [
    {
@@ -1674,7 +1676,7 @@
   "slack": 0.228,
   "over_english_end": 0.356,
   "status": "ok",
-  "prosody_cost": 0.028,
+  "prosody_cost": 0.027,
   "notes": [],
   "phrases": [
    {
@@ -1754,7 +1756,7 @@
   "slack": 0.64,
   "over_english_end": 0.06,
   "status": "ok",
-  "prosody_cost": 0.084,
+  "prosody_cost": 0.082,
   "notes": [],
   "phrases": [
    {
@@ -1794,7 +1796,7 @@
   "slack": 0.026,
   "over_english_end": 0.122,
   "status": "ok",
-  "prosody_cost": 0.154,
+  "prosody_cost": 0.24,
   "notes": [],
   "phrases": [
    {
@@ -1827,31 +1829,33 @@
   "win_end": 256.639,
   "why": "next line - 0.25 s (-)",
   "start": 249.453,
-  "end": 255.243,
+  "end": 256.073,
   "start_offset": 0.0,
   "stretch": 1.0,
   "gap_scale": 1.0,
-  "slack": 1.396,
-  "over_english_end": -0.816,
+  "slack": 0.566,
+  "over_english_end": 0.014,
   "status": "ok",
-  "prosody_cost": 0.117,
-  "notes": [],
+  "prosody_cost": 0.17,
+  "notes": [
+   "key word: af87931b4209_s6007.wav heard 'खतरनाख' end -2.0 dB, af87931b4209_s7.wav heard 'खतरनाख' end -1.8 dB, af87931b4209_s9007.wav heard 'खतरनाख' end -2.7 dB (of 9 takes, 3 heard right)"
+  ],
   "phrases": [
    {
     "i": 0,
     "text": "'कल हमने समिट की कोशिश रोक दी, जब लगा कि सी थ्री से सी फ़ोर जाना, बहुत ख़तरनाक है।'",
     "tag": "QUOTE",
-    "take": "a283d6c502c5_s7.wav",
+    "take": "af87931b4209_s7.wav",
     "seed": 7,
-    "cer": 0.132,
-    "hyp": "कल हम ने समिट की कोशिश रोग दी जब लगा की सी तरी से सी फोल जाना बहुत कतरनाख है",
+    "cer": 0.079,
+    "hyp": "कल हम ने समिट की कोशीष रोग दी, जब लगा की सी त्री से सी फोर जाना बहुत खतरनाक है",
     "stretch": 1.0,
     "start": 249.453,
-    "dur": 5.79,
+    "dur": 6.62,
     "gap_after": 0.0,
-    "rate": 4.66,
-    "f0_med": 5.16,
-    "f0_range": 11.5
+    "rate": 4.08,
+    "f0_med": 5.92,
+    "f0_range": 9.72
    }
   ]
  },
@@ -1874,7 +1878,7 @@
   "slack": 0.047,
   "over_english_end": 0.328,
   "status": "ok",
-  "prosody_cost": 0.151,
+  "prosody_cost": 0.148,
   "notes": [],
   "phrases": [
    {
@@ -1930,7 +1934,7 @@
   "slack": 0.227,
   "over_english_end": 0.285,
   "status": "ok",
-  "prosody_cost": 0.063,
+  "prosody_cost": 0.04,
   "notes": [],
   "phrases": [
    {
@@ -1970,7 +1974,7 @@
   "slack": 0.267,
   "over_english_end": 0.127,
   "status": "ok",
-  "prosody_cost": 0.22,
+  "prosody_cost": 0.171,
   "notes": [],
   "phrases": [
    {
@@ -2026,7 +2030,7 @@
   "slack": 0.452,
   "over_english_end": -0.059,
   "status": "ok",
-  "prosody_cost": 0.105,
+  "prosody_cost": 0.127,
   "notes": [],
   "phrases": [
    {
@@ -2066,7 +2070,7 @@
   "slack": 0.033,
   "over_english_end": 0.342,
   "status": "ok",
-  "prosody_cost": 0.388,
+  "prosody_cost": 0.384,
   "notes": [],
   "phrases": [
    {
@@ -2122,7 +2126,7 @@
   "slack": 0.053,
   "over_english_end": 0.485,
   "status": "ok",
-  "prosody_cost": 0.07,
+  "prosody_cost": 0.047,
   "notes": [],
   "phrases": [
    {
@@ -2162,7 +2166,7 @@
   "slack": 0.079,
   "over_english_end": 0.621,
   "status": "ok",
-  "prosody_cost": 0.268,
+  "prosody_cost": 0.22,
   "notes": [],
   "phrases": [
    {
@@ -2218,7 +2222,7 @@
   "slack": 0.513,
   "over_english_end": -0.016,
   "status": "ok",
-  "prosody_cost": 0.146,
+  "prosody_cost": 0.122,
   "notes": [],
   "phrases": [
    {
@@ -2258,7 +2262,7 @@
   "slack": 0.1,
   "over_english_end": 0.269,
   "status": "ok",
-  "prosody_cost": 0.006,
+  "prosody_cost": 0.016,
   "notes": [],
   "phrases": [
    {
@@ -2298,7 +2302,7 @@
   "slack": 0.155,
   "over_english_end": 0.26,
   "status": "ok",
-  "prosody_cost": 0.018,
+  "prosody_cost": 0.04,
   "notes": [],
   "phrases": [
    {
@@ -2338,7 +2342,7 @@
   "slack": 0.028,
   "over_english_end": 0.358,
   "status": "ok",
-  "prosody_cost": 0.028,
+  "prosody_cost": 0.027,
   "notes": [],
   "phrases": [
    {
@@ -2378,7 +2382,7 @@
   "slack": 0.631,
   "over_english_end": -0.078,
   "status": "ok",
-  "prosody_cost": 0.051,
+  "prosody_cost": 0.065,
   "notes": [],
   "phrases": [
    {
@@ -2418,7 +2422,7 @@
   "slack": 0.904,
   "over_english_end": -0.53,
   "status": "ok",
-  "prosody_cost": 0.024,
+  "prosody_cost": 0.041,
   "notes": [],
   "phrases": [
    {
@@ -2458,7 +2462,7 @@
   "slack": 0.088,
   "over_english_end": -0.088,
   "status": "ok",
-  "prosody_cost": 0.064,
+  "prosody_cost": 0.063,
   "notes": [],
   "phrases": [
    {
@@ -2498,7 +2502,7 @@
   "slack": 0.256,
   "over_english_end": 0.242,
   "status": "ok",
-  "prosody_cost": 0.104,
+  "prosody_cost": 0.08,
   "notes": [],
   "phrases": [
    {
@@ -2538,7 +2542,7 @@
   "slack": 0.314,
   "over_english_end": 0.286,
   "status": "ok",
-  "prosody_cost": 0.07,
+  "prosody_cost": 0.045,
   "notes": [],
   "phrases": [
    {
@@ -2571,31 +2575,33 @@
   "win_end": 332.62,
   "why": "next line - 0.25 s (-)",
   "start": 327.183,
-  "end": 332.243,
+  "end": 332.463,
   "start_offset": 0.0,
   "stretch": 1.0,
   "gap_scale": 1.0,
-  "slack": 0.377,
-  "over_english_end": 0.085,
+  "slack": 0.157,
+  "over_english_end": 0.305,
   "status": "ok",
-  "prosody_cost": 0.111,
-  "notes": [],
+  "prosody_cost": 0.054,
+  "notes": [
+   "key word: efd94b76e359_s1007.wav heard 'खतरना' end +0.0 dB, efd94b76e359_s2007.wav heard 'खतरना' end -0.5 dB, efd94b76e359_s6007.wav heard 'खतरनाक' end -0.0 dB, efd94b76e359_s7007.wav heard 'खतरना' end -0.3 dB, 8309187fc9ea_s2007.wav heard 'खतरनाक' end +0.2 dB (of 9 takes, 6 heard right)"
+  ],
   "phrases": [
    {
     "i": 0,
     "text": "जिस ढलान को चार दिन पहले बहुत ख़तरनाक कहा था, उसी पर वो फिर चढ़ रही हैं।",
     "tag": "NUM",
-    "take": "8309187fc9ea_s2007.wav",
+    "take": "efd94b76e359_s2007.wav",
     "seed": 2007,
-    "cer": 0.139,
-    "hyp": "जिस दलान को चार दिन पहले बहुत खतरनाग कहा ता, उसी पर वो फिल चडर ही है.",
+    "cer": 0.111,
+    "hyp": "जिस दलान को चार दिन पहले बहुत खतरना कहा ता उसी पर वो फिर चड रही है",
     "stretch": 1.0,
     "start": 327.183,
-    "dur": 5.06,
+    "dur": 5.28,
     "gap_after": 0.0,
-    "rate": 4.94,
-    "f0_med": 4.79,
-    "f0_range": 9.87
+    "rate": 4.73,
+    "f0_med": 4.08,
+    "f0_range": 10.29
    }
   ]
  },
@@ -2618,7 +2624,7 @@
   "slack": 0.038,
   "over_english_end": -0.038,
   "status": "ok",
-  "prosody_cost": 0.073,
+  "prosody_cost": 0.092,
   "notes": [],
   "phrases": [
    {
@@ -2658,7 +2664,7 @@
   "slack": 0.698,
   "over_english_end": -0.193,
   "status": "ok",
-  "prosody_cost": 0.065,
+  "prosody_cost": 0.085,
   "notes": [],
   "phrases": [
    {
@@ -2698,7 +2704,7 @@
   "slack": 0.153,
   "over_english_end": 0.447,
   "status": "ok",
-  "prosody_cost": 0.063,
+  "prosody_cost": 0.062,
   "notes": [],
   "phrases": [
    {
@@ -2731,31 +2737,33 @@
   "win_end": 353.74,
   "why": "next line - 0.25 s (-)",
   "start": 347.615,
-  "end": 353.625,
+  "end": 353.696,
   "start_offset": 0.0,
-  "stretch": 1.0,
-  "gap_scale": 1.0,
-  "slack": 0.115,
-  "over_english_end": 0.298,
+  "stretch": 1.012,
+  "gap_scale": 0.0,
+  "slack": 0.044,
+  "over_english_end": 0.369,
   "status": "ok",
-  "prosody_cost": 0.07,
-  "notes": [],
+  "prosody_cost": 0.055,
+  "notes": [
+   "key word: 277d7ba73bf8_s1007.wav heard 'खतरनाग' end -2.4 dB, 277d7ba73bf8_s6007.wav heard 'खतरनाख' end -2.5 dB, 277d7ba73bf8_s7.wav heard 'खतरना' end -3.4 dB, 277d7ba73bf8_s7007.wav heard 'खतरना' end -3.3 dB, 277d7ba73bf8_s8007.wav heard 'खतरनाग' end -2.4 dB, 277d7ba73bf8_s9007.wav heard 'खतरना' end -2.3 dB (of 9 takes, 6 heard right)"
+  ],
   "phrases": [
    {
     "i": 0,
     "text": "तो एक सावधान एक्सपर्ट, उस ढलान पर वापस क्यों जाएगी, जिसे उसने ख़ुद बहुत ख़तरनाक कहा था?",
     "tag": "Q",
-    "take": "306804633d28_s2007.wav",
-    "seed": 2007,
-    "cer": 0.109,
-    "hyp": "तो एक साव्दान ऐस्पर्ट उस दलान पर बापस क्यों जाएगी? जिसे उसने खुद बहुत खतरनाक कहा था",
-    "stretch": 1.0,
+    "take": "277d7ba73bf8_s6007.wav",
+    "seed": 6007,
+    "cer": 0.043,
+    "hyp": "तो एक सावदान एकसपर्ट उस दलान पर वापस क्यों जाएगी जिसे उसने खुद बहुत खतरनाक कहा था",
+    "stretch": 1.012,
     "start": 347.615,
-    "dur": 6.01,
+    "dur": 6.081,
     "gap_after": 0.0,
-    "rate": 4.99,
-    "f0_med": 4.07,
-    "f0_range": 11.75
+    "rate": 4.87,
+    "f0_med": 2.91,
+    "f0_range": 11.27
    }
   ]
  },
@@ -2778,7 +2786,7 @@
   "slack": 0.662,
   "over_english_end": -0.254,
   "status": "ok",
-  "prosody_cost": 0.045,
+  "prosody_cost": 0.043,
   "notes": [],
   "phrases": [
    {
@@ -2818,7 +2826,7 @@
   "slack": 0.036,
   "over_english_end": 0.334,
   "status": "ok",
-  "prosody_cost": 0.061,
+  "prosody_cost": 0.078,
   "notes": [],
   "phrases": [
    {
@@ -2874,7 +2882,7 @@
   "slack": 0.066,
   "over_english_end": 0.374,
   "status": "ok",
-  "prosody_cost": 0.033,
+  "prosody_cost": 0.055,
   "notes": [],
   "phrases": [
    {
@@ -2914,7 +2922,7 @@
   "slack": 0.211,
   "over_english_end": 0.364,
   "status": "ok",
-  "prosody_cost": 0.137,
+  "prosody_cost": 0.136,
   "notes": [],
   "phrases": [
    {
@@ -2954,7 +2962,7 @@
   "slack": 0.24,
   "over_english_end": 0.262,
   "status": "ok",
-  "prosody_cost": 0.049,
+  "prosody_cost": 0.047,
   "notes": [],
   "phrases": [
    {
@@ -2994,7 +3002,7 @@
   "slack": 0.067,
   "over_english_end": 0.323,
   "status": "ok",
-  "prosody_cost": 0.066,
+  "prosody_cost": 0.065,
   "notes": [],
   "phrases": [
    {
@@ -3034,7 +3042,7 @@
   "slack": 0.427,
   "over_english_end": 0.032,
   "status": "ok",
-  "prosody_cost": 0.114,
+  "prosody_cost": 0.11,
   "notes": [],
   "phrases": [
    {
@@ -3074,7 +3082,7 @@
   "slack": 0.436,
   "over_english_end": 0.126,
   "status": "ok",
-  "prosody_cost": 0.042,
+  "prosody_cost": 0.019,
   "notes": [],
   "phrases": [
    {
@@ -3114,7 +3122,7 @@
   "slack": 0.04,
   "over_english_end": 0.56,
   "status": "ok",
-  "prosody_cost": 0.13,
+  "prosody_cost": 0.116,
   "notes": [],
   "phrases": [
    {
@@ -3170,7 +3178,7 @@
   "slack": 0.022,
   "over_english_end": 0.519,
   "status": "ok",
-  "prosody_cost": 0.071,
+  "prosody_cost": 0.07,
   "notes": [],
   "phrases": [
    {
@@ -3210,7 +3218,7 @@
   "slack": 0.039,
   "over_english_end": -0.039,
   "status": "ok",
-  "prosody_cost": 0.073,
+  "prosody_cost": 0.049,
   "notes": [],
   "phrases": [
    {
@@ -3250,7 +3258,7 @@
   "slack": 0.405,
   "over_english_end": 0.195,
   "status": "ok",
-  "prosody_cost": 0.038,
+  "prosody_cost": 0.032,
   "notes": [],
   "phrases": [
    {
@@ -3290,7 +3298,7 @@
   "slack": 0.821,
   "over_english_end": -0.221,
   "status": "ok",
-  "prosody_cost": 0.244,
+  "prosody_cost": 0.219,
   "notes": [],
   "phrases": [
    {
@@ -3330,7 +3338,7 @@
   "slack": 0.487,
   "over_english_end": 0.083,
   "status": "ok",
-  "prosody_cost": 0.056,
+  "prosody_cost": 0.054,
   "notes": [],
   "phrases": [
    {
@@ -3363,31 +3371,33 @@
   "win_end": 423.978,
   "why": "next line - 0.25 s (-)",
   "start": 417.825,
-  "end": 423.825,
+  "end": 423.755,
   "start_offset": 0.0,
   "stretch": 1.0,
   "gap_scale": 1.0,
-  "slack": 0.153,
-  "over_english_end": 0.218,
+  "slack": 0.223,
+  "over_english_end": 0.148,
   "status": "ok",
-  "prosody_cost": 0.074,
-  "notes": [],
+  "prosody_cost": 0.018,
+  "notes": [
+   "key word: 7de2f42a2dae_s1007.wav heard 'खतरनाग' end -1.3 dB, 7de2f42a2dae_s3007.wav heard 'खतरनाद' end -0.3 dB, 7de2f42a2dae_s6007.wav heard 'खतरनार' end -0.4 dB, 7de2f42a2dae_s7007.wav heard 'खतरनाद' end -0.6 dB, 7de2f42a2dae_s8007.wav heard 'खतरनाद' end -0.1 dB, b71ddfe87427_s2007.wav heard 'खतरनाग' end -0.4 dB (of 9 takes, 7 heard right)"
+  ],
   "phrases": [
    {
     "i": 0,
     "text": "उनकी कंपनी एलीट एक्सपेड साफ़ कहती है, बर्फ़ ने 'रस्सी दबाकर, ख़तरनाक बना दी थी'।",
     "tag": "NARR",
-    "take": "b71ddfe87427_s2007.wav",
-    "seed": 2007,
-    "cer": 0.125,
-    "hyp": "उनकी कमपनी एलिट एक्सपेट साव कहती है बरफने रसी दबाकर खतरनाग बना दी थी",
+    "take": "7de2f42a2dae_s1007.wav",
+    "seed": 1007,
+    "cer": 0.1,
+    "hyp": "उनकी कमपनी एलिट एक्सपेट साव कहती है, बर्फ ने रस्सी दबाकर खतरनाग बना दी थी.",
     "stretch": 1.0,
     "start": 417.825,
-    "dur": 6.0,
+    "dur": 5.93,
     "gap_after": 0.0,
-    "rate": 4.5,
-    "f0_med": 2.64,
-    "f0_range": 12.74
+    "rate": 4.55,
+    "f0_med": 3.23,
+    "f0_range": 9.59
    }
   ]
  },
@@ -3410,7 +3420,7 @@
   "slack": 0.099,
   "over_english_end": 0.281,
   "status": "ok",
-  "prosody_cost": 0.082,
+  "prosody_cost": 0.071,
   "notes": [],
   "phrases": [
    {
@@ -3450,7 +3460,7 @@
   "slack": 0.802,
   "over_english_end": -0.202,
   "status": "ok",
-  "prosody_cost": 0.104,
+  "prosody_cost": 0.126,
   "notes": [],
   "phrases": [
    {
@@ -3530,7 +3540,7 @@
   "slack": 0.122,
   "over_english_end": 0.396,
   "status": "ok",
-  "prosody_cost": 0.093,
+  "prosody_cost": 0.069,
   "notes": [],
   "phrases": [
    {
@@ -3570,7 +3580,7 @@
   "slack": 0.315,
   "over_english_end": 0.251,
   "status": "ok",
-  "prosody_cost": 0.063,
+  "prosody_cost": 0.062,
   "notes": [],
   "phrases": [
    {
@@ -3610,7 +3620,7 @@
   "slack": 0.11,
   "over_english_end": 0.254,
   "status": "ok",
-  "prosody_cost": 0.056,
+  "prosody_cost": 0.077,
   "notes": [],
   "phrases": [
    {
@@ -3690,7 +3700,7 @@
   "slack": 0.921,
   "over_english_end": -0.321,
   "status": "ok",
-  "prosody_cost": 0.064,
+  "prosody_cost": 0.056,
   "notes": [],
   "phrases": [
    {
@@ -3730,7 +3740,7 @@
   "slack": 0.042,
   "over_english_end": 0.39,
   "status": "ok",
-  "prosody_cost": 0.02,
+  "prosody_cost": 0.034,
   "notes": [],
   "phrases": [
    {
@@ -3770,7 +3780,7 @@
   "slack": 0.098,
   "over_english_end": 0.302,
   "status": "ok",
-  "prosody_cost": -0.027,
+  "prosody_cost": -0.026,
   "notes": [],
   "phrases": [
    {
@@ -3810,7 +3820,7 @@
   "slack": 0.211,
   "over_english_end": 0.35,
   "status": "ok",
-  "prosody_cost": 0.048,
+  "prosody_cost": 0.025,
   "notes": [],
   "phrases": [
    {
@@ -3850,7 +3860,7 @@
   "slack": 0.12,
   "over_english_end": 0.465,
   "status": "ok",
-  "prosody_cost": -0.055,
+  "prosody_cost": -0.062,
   "notes": [],
   "phrases": [
    {
@@ -3890,7 +3900,7 @@
   "slack": 0.736,
   "over_english_end": -0.183,
   "status": "ok",
-  "prosody_cost": -0.114,
+  "prosody_cost": -0.124,
   "notes": [
    "'ठंड। हवा।': no clean take (cer 0.75)"
   ],
@@ -3932,7 +3942,7 @@
   "slack": 0.03,
   "over_english_end": 0.57,
   "status": "ok",
-  "prosody_cost": 0.02,
+  "prosody_cost": -0.005,
   "notes": [],
   "phrases": [
    {
@@ -4028,7 +4038,7 @@
   "slack": 0.378,
   "over_english_end": 0.019,
   "status": "ok",
-  "prosody_cost": 0.194,
+  "prosody_cost": 0.171,
   "notes": [],
   "phrases": [
    {
@@ -4068,7 +4078,7 @@
   "slack": 0.507,
   "over_english_end": 0.093,
   "status": "ok",
-  "prosody_cost": -0.113,
+  "prosody_cost": -0.121,
   "notes": [],
   "phrases": [
    {
@@ -4108,7 +4118,7 @@
   "slack": 0.145,
   "over_english_end": 0.216,
   "status": "ok",
-  "prosody_cost": 0.006,
+  "prosody_cost": -0.016,
   "notes": [],
   "phrases": [
    {
@@ -4148,7 +4158,7 @@
   "slack": 0.625,
   "over_english_end": -0.04,
   "status": "ok",
-  "prosody_cost": 0.103,
+  "prosody_cost": 0.081,
   "notes": [],
   "phrases": [
    {
@@ -4188,7 +4198,7 @@
   "slack": 0.8,
   "over_english_end": -0.423,
   "status": "ok",
-  "prosody_cost": -0.037,
+  "prosody_cost": -0.024,
   "notes": [],
   "phrases": [
    {
@@ -4228,7 +4238,7 @@
   "slack": 0.143,
   "over_english_end": 0.386,
   "status": "ok",
-  "prosody_cost": -0.047,
+  "prosody_cost": -0.048,
   "notes": [],
   "phrases": [
    {
@@ -4268,7 +4278,7 @@
   "slack": 0.067,
   "over_english_end": 0.318,
   "status": "ok",
-  "prosody_cost": -0.2,
+  "prosody_cost": -0.208,
   "notes": [],
   "phrases": [
    {
@@ -4308,7 +4318,7 @@
   "slack": 0.04,
   "over_english_end": 0.525,
   "status": "ok",
-  "prosody_cost": 0.172,
+  "prosody_cost": 0.163,
   "notes": [],
   "phrases": [
    {
@@ -4404,7 +4414,7 @@
   "slack": 0.054,
   "over_english_end": 0.433,
   "status": "ok",
-  "prosody_cost": -0.023,
+  "prosody_cost": -0.031,
   "notes": [],
   "phrases": [
    {
@@ -4444,7 +4454,7 @@
   "slack": 0.185,
   "over_english_end": 0.253,
   "status": "ok",
-  "prosody_cost": -0.06,
+  "prosody_cost": -0.068,
   "notes": [
    "'ताज़ा बँधी।': no clean take (cer 0.50)"
   ],
@@ -4486,7 +4496,7 @@
   "slack": 0.554,
   "over_english_end": -0.151,
   "status": "ok",
-  "prosody_cost": 0.117,
+  "prosody_cost": 0.13,
   "notes": [],
   "phrases": [
    {
@@ -4566,7 +4576,7 @@
   "slack": 0.916,
   "over_english_end": -0.565,
   "status": "ok",
-  "prosody_cost": 0.041,
+  "prosody_cost": 0.033,
   "notes": [],
   "phrases": [
    {
@@ -4606,7 +4616,7 @@
   "slack": 0.178,
   "over_english_end": -0.098,
   "status": "ok",
-  "prosody_cost": 0.057,
+  "prosody_cost": 0.038,
   "notes": [],
   "phrases": [
    {
@@ -4646,7 +4656,7 @@
   "slack": 0.04,
   "over_english_end": 0.399,
   "status": "ok",
-  "prosody_cost": 0.054,
+  "prosody_cost": 0.022,
   "notes": [],
   "phrases": [
    {
@@ -4702,7 +4712,7 @@
   "slack": 0.04,
   "over_english_end": -0.04,
   "status": "ok",
-  "prosody_cost": 0.228,
+  "prosody_cost": 0.2,
   "notes": [],
   "phrases": [
    {
@@ -4758,7 +4768,7 @@
   "slack": 0.47,
   "over_english_end": -0.036,
   "status": "ok",
-  "prosody_cost": 0.124,
+  "prosody_cost": 0.112,
   "notes": [],
   "phrases": [
    {
@@ -4798,7 +4808,7 @@
   "slack": 0.04,
   "over_english_end": 0.66,
   "status": "ok",
-  "prosody_cost": 0.028,
+  "prosody_cost": -0.021,
   "notes": [],
   "phrases": [
    {
@@ -4886,7 +4896,7 @@
   "slack": 0.599,
   "over_english_end": 0.101,
   "status": "ok",
-  "prosody_cost": 0.059,
+  "prosody_cost": 0.051,
   "notes": [],
   "phrases": [
    {
@@ -4926,7 +4936,7 @@
   "slack": 0.04,
   "over_english_end": 0.485,
   "status": "ok",
-  "prosody_cost": 0.181,
+  "prosody_cost": 0.141,
   "notes": [],
   "phrases": [
    {
@@ -4982,7 +4992,7 @@
   "slack": 0.085,
   "over_english_end": -0.085,
   "status": "ok",
-  "prosody_cost": 0.048,
+  "prosody_cost": 0.039,
   "notes": [],
   "phrases": [
    {
@@ -5022,7 +5032,7 @@
   "slack": 0.043,
   "over_english_end": -0.043,
   "status": "ok",
-  "prosody_cost": 0.037,
+  "prosody_cost": 0.003,
   "notes": [],
   "phrases": [
    {
@@ -5078,7 +5088,7 @@
   "slack": 0.14,
   "over_english_end": 0.251,
   "status": "ok",
-  "prosody_cost": -0.004,
+  "prosody_cost": -0.02,
   "notes": [],
   "phrases": [
    {
@@ -5118,7 +5128,7 @@
   "slack": 1.247,
   "over_english_end": -0.647,
   "status": "ok",
-  "prosody_cost": 0.021,
+  "prosody_cost": 0.004,
   "notes": [],
   "phrases": [
    {
@@ -5158,7 +5168,7 @@
   "slack": 0.31,
   "over_english_end": 0.189,
   "status": "ok",
-  "prosody_cost": 0.057,
+  "prosody_cost": 0.061,
   "notes": [],
   "phrases": [
    {
@@ -5198,7 +5208,7 @@
   "slack": 0.214,
   "over_english_end": 0.381,
   "status": "ok",
-  "prosody_cost": 0.051,
+  "prosody_cost": 0.05,
   "notes": [],
   "phrases": [
    {
@@ -5238,7 +5248,7 @@
   "slack": 0.318,
   "over_english_end": 0.087,
   "status": "ok",
-  "prosody_cost": 0.041,
+  "prosody_cost": 0.062,
   "notes": [],
   "phrases": [
    {
@@ -5278,7 +5288,7 @@
   "slack": 0.593,
   "over_english_end": -0.091,
   "status": "ok",
-  "prosody_cost": 0.027,
+  "prosody_cost": 0.049,
   "notes": [],
   "phrases": [
    {
@@ -5358,7 +5368,7 @@
   "slack": 0.039,
   "over_english_end": 0.561,
   "status": "ok",
-  "prosody_cost": 0.052,
+  "prosody_cost": 0.048,
   "notes": [],
   "phrases": [
    {
@@ -5398,7 +5408,7 @@
   "slack": 0.048,
   "over_english_end": 0.441,
   "status": "ok",
-  "prosody_cost": 0.092,
+  "prosody_cost": 0.111,
   "notes": [],
   "phrases": [
    {
@@ -5438,7 +5448,7 @@
   "slack": 0.567,
   "over_english_end": -0.101,
   "status": "ok",
-  "prosody_cost": 0.063,
+  "prosody_cost": 0.061,
   "notes": [],
   "phrases": [
    {
@@ -5478,7 +5488,7 @@
   "slack": 0.234,
   "over_english_end": 0.248,
   "status": "ok",
-  "prosody_cost": 0.05,
+  "prosody_cost": 0.026,
   "notes": [],
   "phrases": [
    {
@@ -5518,7 +5528,7 @@
   "slack": 0.255,
   "over_english_end": -0.174,
   "status": "ok",
-  "prosody_cost": 0.042,
+  "prosody_cost": 0.028,
   "notes": [],
   "phrases": [
    {
@@ -5558,7 +5568,7 @@
   "slack": 0.592,
   "over_english_end": 0.008,
   "status": "ok",
-  "prosody_cost": 0.104,
+  "prosody_cost": 0.125,
   "notes": [],
   "phrases": [
    {
@@ -5614,7 +5624,7 @@
   "slack": 0.144,
   "over_english_end": 0.246,
   "status": "ok",
-  "prosody_cost": 0.017,
+  "prosody_cost": 0.009,
   "notes": [],
   "phrases": [
    {
@@ -5654,7 +5664,7 @@
   "slack": 0.527,
   "over_english_end": -0.035,
   "status": "ok",
-  "prosody_cost": -0.037,
+  "prosody_cost": -0.048,
   "notes": [],
   "phrases": [
    {
@@ -5694,7 +5704,7 @@
   "slack": 0.107,
   "over_english_end": 0.259,
   "status": "ok",
-  "prosody_cost": 0.062,
+  "prosody_cost": 0.054,
   "notes": [],
   "phrases": [
    {
@@ -5734,7 +5744,7 @@
   "slack": 0.175,
   "over_english_end": 0.425,
   "status": "ok",
-  "prosody_cost": 0.164,
+  "prosody_cost": 0.128,
   "notes": [],
   "phrases": [
    {
@@ -5790,7 +5800,7 @@
   "slack": 0.356,
   "over_english_end": 0.09,
   "status": "ok",
-  "prosody_cost": -0.002,
+  "prosody_cost": -0.018,
   "notes": [],
   "phrases": [
    {
@@ -5830,7 +5840,7 @@
   "slack": 0.476,
   "over_english_end": 0.005,
   "status": "ok",
-  "prosody_cost": -0.09,
+  "prosody_cost": -0.102,
   "notes": [],
   "phrases": [
    {
@@ -5870,7 +5880,7 @@
   "slack": 0.567,
   "over_english_end": -0.082,
   "status": "ok",
-  "prosody_cost": -0.033,
+  "prosody_cost": -0.048,
   "notes": [],
   "phrases": [
    {
@@ -5910,7 +5920,7 @@
   "slack": 0.14,
   "over_english_end": 0.245,
   "status": "ok",
-  "prosody_cost": 0.072,
+  "prosody_cost": 0.064,
   "notes": [],
   "phrases": [
    {
@@ -5950,7 +5960,7 @@
   "slack": 0.277,
   "over_english_end": 0.323,
   "status": "ok",
-  "prosody_cost": 0.099,
+  "prosody_cost": 0.079,
   "notes": [],
   "phrases": [
    {
@@ -5990,7 +6000,7 @@
   "slack": 1.089,
   "over_english_end": -0.662,
   "status": "ok",
-  "prosody_cost": 0.023,
+  "prosody_cost": 0.015,
   "notes": [],
   "phrases": [
    {
@@ -6030,7 +6040,7 @@
   "slack": 0.372,
   "over_english_end": -0.372,
   "status": "ok",
-  "prosody_cost": 0.033,
+  "prosody_cost": 0.026,
   "notes": [],
   "phrases": [
    {
@@ -6070,7 +6080,7 @@
   "slack": 1.054,
   "over_english_end": -0.354,
   "status": "ok",
-  "prosody_cost": 0.046,
+  "prosody_cost": 0.027,
   "notes": [],
   "phrases": [
    {
@@ -6110,7 +6120,7 @@
   "slack": 0.061,
   "over_english_end": 0.439,
   "status": "ok",
-  "prosody_cost": 0.049,
+  "prosody_cost": 0.041,
   "notes": [],
   "phrases": [
    {
@@ -6150,7 +6160,7 @@
   "slack": 0.073,
   "over_english_end": 0.407,
   "status": "ok",
-  "prosody_cost": 0.184,
+  "prosody_cost": 0.157,
   "notes": [],
   "phrases": [
    {
@@ -6206,7 +6216,7 @@
   "slack": 0.219,
   "over_english_end": 0.381,
   "status": "ok",
-  "prosody_cost": 0.116,
+  "prosody_cost": 0.107,
   "notes": [],
   "phrases": [
    {
@@ -6246,7 +6256,7 @@
   "slack": 0.04,
   "over_english_end": 0.391,
   "status": "ok",
-  "prosody_cost": 0.073,
+  "prosody_cost": 0.046,
   "notes": [],
   "phrases": [
    {
@@ -6302,7 +6312,7 @@
   "slack": 0.066,
   "over_english_end": 0.516,
   "status": "ok",
-  "prosody_cost": 0.052,
+  "prosody_cost": 0.043,
   "notes": [],
   "phrases": [
    {
@@ -6342,7 +6352,7 @@
   "slack": 0.04,
   "over_english_end": 0.56,
   "status": "ok",
-  "prosody_cost": 0.148,
+  "prosody_cost": 0.132,
   "notes": [],
   "phrases": [
    {
@@ -6398,7 +6408,7 @@
   "slack": 0.03,
   "over_english_end": 0.478,
   "status": "ok",
-  "prosody_cost": 0.033,
+  "prosody_cost": 0.039,
   "notes": [],
   "phrases": [
    {
@@ -6438,7 +6448,7 @@
   "slack": 0.255,
   "over_english_end": -0.255,
   "status": "ok",
-  "prosody_cost": 0.13,
+  "prosody_cost": 0.128,
   "notes": [],
   "phrases": [
    {
@@ -6478,7 +6488,7 @@
   "slack": 0.294,
   "over_english_end": 0.108,
   "status": "ok",
-  "prosody_cost": 0.048,
+  "prosody_cost": 0.025,
   "notes": [],
   "phrases": [
    {
@@ -6518,7 +6528,7 @@
   "slack": 0.193,
   "over_english_end": 0.29,
   "status": "ok",
-  "prosody_cost": 0.239,
+  "prosody_cost": 0.215,
   "notes": [],
   "phrases": [
    {
@@ -6574,7 +6584,7 @@
   "slack": 1.032,
   "over_english_end": -0.494,
   "status": "ok",
-  "prosody_cost": 0.05,
+  "prosody_cost": 0.027,
   "notes": [],
   "phrases": [
    {
@@ -6614,7 +6624,7 @@
   "slack": 0.023,
   "over_english_end": 0.552,
   "status": "ok",
-  "prosody_cost": 0.166,
+  "prosody_cost": 0.164,
   "notes": [],
   "phrases": [
    {
@@ -6670,7 +6680,7 @@
   "slack": 0.04,
   "over_english_end": 0.514,
   "status": "ok",
-  "prosody_cost": 0.124,
+  "prosody_cost": 0.096,
   "notes": [],
   "phrases": [
    {
@@ -6742,7 +6752,7 @@
   "slack": 0.1,
   "over_english_end": 0.287,
   "status": "ok",
-  "prosody_cost": 0.157,
+  "prosody_cost": 0.13,
   "notes": [],
   "phrases": [
    {
@@ -6798,7 +6808,7 @@
   "slack": 0.041,
   "over_english_end": 0.492,
   "status": "ok",
-  "prosody_cost": 0.035,
+  "prosody_cost": 0.023,
   "notes": [],
   "phrases": [
    {
@@ -6838,7 +6848,7 @@
   "slack": 0.5,
   "over_english_end": 0.1,
   "status": "ok",
-  "prosody_cost": 0.05,
+  "prosody_cost": 0.027,
   "notes": [],
   "phrases": [
    {
@@ -6878,7 +6888,7 @@
   "slack": 0.032,
   "over_english_end": 0.324,
   "status": "ok",
-  "prosody_cost": 0.082,
+  "prosody_cost": 0.064,
   "notes": [],
   "phrases": [
    {
@@ -6918,7 +6928,7 @@
   "slack": 0.578,
   "over_english_end": 0.007,
   "status": "ok",
-  "prosody_cost": 0.035,
+  "prosody_cost": 0.034,
   "notes": [],
   "phrases": [
    {
@@ -7038,7 +7048,7 @@
   "slack": 0.924,
   "over_english_end": -0.224,
   "status": "ok",
-  "prosody_cost": 0.086,
+  "prosody_cost": 0.061,
   "notes": [],
   "phrases": [
    {
@@ -7078,7 +7088,7 @@
   "slack": 0.039,
   "over_english_end": 0.561,
   "status": "ok",
-  "prosody_cost": 0.132,
+  "prosody_cost": 0.139,
   "notes": [],
   "phrases": [
    {
@@ -7118,7 +7128,7 @@
   "slack": 0.04,
   "over_english_end": 0.457,
   "status": "ok",
-  "prosody_cost": 0.118,
+  "prosody_cost": 0.115,
   "notes": [],
   "phrases": [
    {
@@ -7174,7 +7184,7 @@
   "slack": 0.208,
   "over_english_end": -0.06,
   "status": "ok",
-  "prosody_cost": 0.065,
+  "prosody_cost": 0.056,
   "notes": [],
   "phrases": [
    {
@@ -7214,7 +7224,7 @@
   "slack": 0.627,
   "over_english_end": 0.073,
   "status": "ok",
-  "prosody_cost": 0.115,
+  "prosody_cost": 0.103,
   "notes": [],
   "phrases": [
    {
@@ -7254,7 +7264,7 @@
   "slack": 0.375,
   "over_english_end": 0.02,
   "status": "ok",
-  "prosody_cost": 0.017,
+  "prosody_cost": 0.006,
   "notes": [],
   "phrases": [
    {
@@ -7294,7 +7304,7 @@
   "slack": 0.042,
   "over_english_end": 0.431,
   "status": "ok",
-  "prosody_cost": 0.013,
+  "prosody_cost": 0.019,
   "notes": [],
   "phrases": [
    {
@@ -7374,7 +7384,7 @@
   "slack": 0.038,
   "over_english_end": 0.316,
   "status": "ok",
-  "prosody_cost": 0.102,
+  "prosody_cost": 0.124,
   "notes": [],
   "phrases": [
    {
@@ -7430,7 +7440,7 @@
   "slack": 0.058,
   "over_english_end": 0.398,
   "status": "ok",
-  "prosody_cost": 0.028,
+  "prosody_cost": 0.037,
   "notes": [],
   "phrases": [
    {
@@ -7470,7 +7480,7 @@
   "slack": 0.46,
   "over_english_end": 0.14,
   "status": "ok",
-  "prosody_cost": 0.084,
+  "prosody_cost": 0.105,
   "notes": [],
   "phrases": [
    {
@@ -7510,7 +7520,7 @@
   "slack": 0.218,
   "over_english_end": 0.176,
   "status": "ok",
-  "prosody_cost": 0.065,
+  "prosody_cost": 0.053,
   "notes": [],
   "phrases": [
    {
@@ -7550,7 +7560,7 @@
   "slack": 0.296,
   "over_english_end": 0.218,
   "status": "ok",
-  "prosody_cost": 0.071,
+  "prosody_cost": 0.054,
   "notes": [],
   "phrases": [
    {
@@ -7590,7 +7600,7 @@
   "slack": 0.254,
   "over_english_end": 0.337,
   "status": "ok",
-  "prosody_cost": 0.027,
+  "prosody_cost": 0.021,
   "notes": [],
   "phrases": [
    {
@@ -7630,7 +7640,7 @@
   "slack": 0.117,
   "over_english_end": 0.583,
   "status": "ok",
-  "prosody_cost": 0.299,
+  "prosody_cost": 0.27,
   "notes": [],
   "phrases": [
    {
@@ -7686,7 +7696,7 @@
   "slack": 0.065,
   "over_english_end": 0.519,
   "status": "ok",
-  "prosody_cost": 0.156,
+  "prosody_cost": 0.149,
   "notes": [],
   "phrases": [
    {
@@ -7726,7 +7736,7 @@
   "slack": 0.094,
   "over_english_end": 0.492,
   "status": "ok",
-  "prosody_cost": -0.013,
+  "prosody_cost": -0.017,
   "notes": [],
   "phrases": [
    {
@@ -7759,31 +7769,33 @@
   "win_end": 922.455,
   "why": "next line - 0.25 s (-)",
   "start": 917.879,
-  "end": 922.049,
+  "end": 922.418,
   "start_offset": 0.0,
-  "stretch": 1.0,
-  "gap_scale": 1.0,
-  "slack": 0.406,
-  "over_english_end": 0.146,
+  "stretch": 1.016,
+  "gap_scale": 0.0,
+  "slack": 0.037,
+  "over_english_end": 0.515,
   "status": "ok",
-  "prosody_cost": 0.083,
-  "notes": [],
+  "prosody_cost": 0.006,
+  "notes": [
+   "key word: fa0e59d2bda5_s2007.wav heard 'खटरनाक' end +1.0 dB, fa0e59d2bda5_s3007.wav heard 'खतरनाख' end +0.2 dB, fa0e59d2bda5_s4007.wav heard 'खतरनाक' end -0.1 dB, fa0e59d2bda5_s6007.wav heard 'खतरनाक' end +0.2 dB, fa0e59d2bda5_s7007.wav heard 'खतरनाक' end -0.1 dB, fa0e59d2bda5_s8007.wav heard 'खतरनाक' end +1.3 dB, fa0e59d2bda5_s9007.wav heard 'खतरनाख' end -0.1 dB (of 11 takes, 11 heard right)"
+  ],
   "phrases": [
    {
     "i": 0,
     "text": "चार दिन पहले, आपके मन ने कहा था, ये ढलान बहुत ख़तरनाक है।",
     "tag": "NUM",
-    "take": "20deaf861405_s5007.wav",
-    "seed": 5007,
-    "cer": 0.103,
-    "hyp": "चार दिन पहले आपके मनने कहाता, येद हलान बहुत खतरनाक है",
-    "stretch": 1.0,
+    "take": "fa0e59d2bda5_s7007.wav",
+    "seed": 7007,
+    "cer": 0.034,
+    "hyp": "चार दिन पहले आपके मन ने कहा था, ये दलान बहुत खतरनाक है",
+    "stretch": 1.016,
     "start": 917.879,
-    "dur": 4.17,
+    "dur": 4.539,
     "gap_after": 0.0,
-    "rate": 4.8,
-    "f0_med": 3.63,
-    "f0_range": 9.15
+    "rate": 4.34,
+    "f0_med": 3.7,
+    "f0_range": 10.68
    }
   ]
  },
@@ -7806,7 +7818,7 @@
   "slack": 0.047,
   "over_english_end": 0.407,
   "status": "ok",
-  "prosody_cost": 0.001,
+  "prosody_cost": -0.013,
   "notes": [],
   "phrases": [
    {
@@ -7846,7 +7858,7 @@
   "slack": 0.238,
   "over_english_end": 0.186,
   "status": "ok",
-  "prosody_cost": 0.081,
+  "prosody_cost": 0.07,
   "notes": [],
   "phrases": [
    {
@@ -7886,7 +7898,7 @@
   "slack": 0.105,
   "over_english_end": 0.454,
   "status": "ok",
-  "prosody_cost": 0.001,
+  "prosody_cost": -0.011,
   "notes": [],
   "phrases": [
    {
@@ -7926,7 +7938,7 @@
   "slack": 0.271,
   "over_english_end": 0.152,
   "status": "ok",
-  "prosody_cost": 0.1,
+  "prosody_cost": 0.093,
   "notes": [],
   "phrases": [
    {
@@ -7966,7 +7978,7 @@
   "slack": 0.481,
   "over_english_end": -0.13,
   "status": "ok",
-  "prosody_cost": 0.112,
+  "prosody_cost": 0.103,
   "notes": [],
   "phrases": [
    {
@@ -8006,7 +8018,7 @@
   "slack": 0.303,
   "over_english_end": -0.303,
   "status": "ok",
-  "prosody_cost": 0.073,
+  "prosody_cost": 0.062,
   "notes": [],
   "phrases": [
    {
@@ -8046,7 +8058,7 @@
   "slack": 1.3,
   "over_english_end": -1.3,
   "status": "ok",
-  "prosody_cost": 0.042,
+  "prosody_cost": 0.036,
   "notes": [],
   "phrases": [
    {
@@ -8086,7 +8098,7 @@
   "slack": 0.039,
   "over_english_end": 0.371,
   "status": "ok",
-  "prosody_cost": 0.07,
+  "prosody_cost": 0.079,
   "notes": [],
   "phrases": [
    {
@@ -8126,7 +8138,7 @@
   "slack": 0.032,
   "over_english_end": 0.568,
   "status": "ok",
-  "prosody_cost": 0.052,
+  "prosody_cost": 0.029,
   "notes": [],
   "phrases": [
    {
@@ -8166,7 +8178,7 @@
   "slack": 0.206,
   "over_english_end": 0.219,
   "status": "ok",
-  "prosody_cost": 0.022,
+  "prosody_cost": 0.02,
   "notes": [],
   "phrases": [
    {
@@ -8206,7 +8218,7 @@
   "slack": 0.307,
   "over_english_end": 0.293,
   "status": "ok",
-  "prosody_cost": 0.013,
+  "prosody_cost": 0.004,
   "notes": [],
   "phrases": [
    {
@@ -8246,7 +8258,7 @@
   "slack": 0.284,
   "over_english_end": 0.116,
   "status": "ok",
-  "prosody_cost": 0.071,
+  "prosody_cost": 0.061,
   "notes": [],
   "phrases": [
    {
@@ -8286,7 +8298,7 @@
   "slack": 0.41,
   "over_english_end": -0.01,
   "status": "ok",
-  "prosody_cost": 0.043,
+  "prosody_cost": 0.027,
   "notes": [],
   "phrases": [
    {
@@ -8326,7 +8338,7 @@
   "slack": 0.971,
   "over_english_end": -0.371,
   "status": "ok",
-  "prosody_cost": 0.066,
+  "prosody_cost": 0.057,
   "notes": [],
   "phrases": [
    {
@@ -8366,7 +8378,7 @@
   "slack": 0.36,
   "over_english_end": -0.276,
   "status": "ok",
-  "prosody_cost": 0.032,
+  "prosody_cost": 0.025,
   "notes": [],
   "phrases": [
    {
@@ -8406,7 +8418,7 @@
   "slack": 0.257,
   "over_english_end": -0.148,
   "status": "ok",
-  "prosody_cost": 0.163,
+  "prosody_cost": 0.155,
   "notes": [],
   "phrases": [
    {
@@ -8446,7 +8458,7 @@
   "slack": 0.705,
   "over_english_end": -0.005,
   "status": "ok",
-  "prosody_cost": 0.067,
+  "prosody_cost": 0.061,
   "notes": [],
   "phrases": [
    {

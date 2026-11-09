@@ -27,9 +27,9 @@ Style: everyday spoken Hindustani as a Hindi documentary narrator on YouTube wou
 <small>direction: और वापस मुड़ गईं। [HOOK]</small>  
 <small>EN: And she turned back.</small>
 
-**c04** `0:16.7` · Hindi 3.01 s, 0.27 s spare  
-उन्होंने लिखा, ढलान 'बहुत ख़तरनाक' थी।  
-<small>direction: उन्होंने लिखा, ढलान 'बहुत ख़तरनाक' थी। [HOOK]</small>  
+**c04** `0:16.7` · Hindi 2.71 s, 0.57 s spare  
+उन्होंने लिखा, ढलान 'बहुत ही ख़तरनाक' थी।  
+<small>direction: उन्होंने लिखा, ढलान 'बहुत ही ख़तरनाक' थी। [HOOK]</small>  
 <small>EN: The slope above her, she wrote, was "too dangerous."</small>
 
 **c05** `0:21.0` · Hindi 2.93 s, 0.56 s spare  
@@ -222,7 +222,7 @@ Style: everyday spoken Hindustani as a Hindi documentary narrator on YouTube wou
 <small>direction: अगले दिन, बेस कैंप पर सुरक्षित, उन्होंने बताया कि वो क्यों लौटे: [NARR]</small>  
 <small>EN: The next day, safe at base camp, she explained why they quit:</small>
 
-**d07** `4:09.5` · Hindi 5.79 s, 1.40 s spare  
+**d07** `4:09.5` · Hindi 6.62 s, 0.57 s spare  
 'कल हमने समिट की कोशिश रोक दी, जब लगा कि सी थ्री से सी फ़ोर जाना, बहुत ख़तरनाक है।'  
 <small>direction: 'कल हमने समिट की कोशिश रोक दी, जब लगा कि सी थ्री से सी फ़ोर जाना, बहुत ख़तरनाक है।' [QUOTE]</small>  
 <small>EN: "Yesterday we ended our summit bid when we decided it was too dangerous to move from C three to C four."</small>
@@ -307,7 +307,7 @@ Style: everyday spoken Hindustani as a Hindi documentary narrator on YouTube wou
 <small>direction: क्यों, ये उन्होंने कभी खुलकर नहीं बताया। [NARR]</small>  
 <small>EN: She left no public words about why.</small>
 
-**d24** `5:27.2` · Hindi 5.06 s, 0.38 s spare  
+**d24** `5:27.2` · Hindi 5.28 s, 0.16 s spare  
 जिस ढलान को चार दिन पहले बहुत ख़तरनाक कहा था, उसी पर वो फिर चढ़ रही हैं।  
 <small>direction: जिस ढलान को चार दिन पहले बहुत ख़तरनाक कहा था, उसी पर वो फिर चढ़ रही हैं। [NUM]</small>  
 <small>EN: Four days after she called that slope too dangerous, she is climbing it again.</small>
@@ -330,7 +330,7 @@ Style: everyday spoken Hindustani as a Hindi documentary narrator on YouTube wou
 
 ## Lens break 1
 
-**l01** `5:47.6` · Hindi 6.01 s, 0.12 s spare  
+**l01** `5:47.6` · Hindi 6.08 s, 0.04 s spare, stretch 1.01  
 तो एक सावधान एक्सपर्ट, उस ढलान पर वापस क्यों जाएगी, जिसे उसने ख़ुद बहुत ख़तरनाक कहा था?  
 <small>direction: तो एक सावधान एक्सपर्ट, उस ढलान पर वापस क्यों जाएगी, जिसे उसने ख़ुद बहुत ख़तरनाक कहा था? [Q]</small>  
 <small>EN: So why would a careful expert go back to a slope she had called too dangerous?</small>
@@ -408,7 +408,7 @@ Style: everyday spoken Hindustani as a Hindi documentary narrator on YouTube wou
 <small>direction: रस्सी बाँधने वाली टीम, फिर ऊपर चढ़ रही है। [NARR]</small>  
 <small>EN: The rope-fixing team is climbing to the top again.</small>
 
-**t03** `6:57.8` · Hindi 6.00 s, 0.15 s spare  
+**t03** `6:57.8` · Hindi 5.93 s, 0.22 s spare  
 उनकी कंपनी एलीट एक्सपेड साफ़ कहती है, बर्फ़ ने 'रस्सी दबाकर, ख़तरनाक बना दी थी'।  
 <small>direction: उनकी कंपनी एलीट एक्सपेड साफ़ कहती है, बर्फ़ ने 'रस्सी दबाकर, ख़तरनाक बना दी थी'। [NARR]</small>  
 <small>EN: Their company, Elite Exped, says it plainly: the snow "had buried the rope and made it dangerous."</small>
@@ -940,7 +940,7 @@ Style: everyday spoken Hindustani as a Hindi documentary narrator on YouTube wou
 <small>direction: ख़ुद को रखिए, छब्बीस सितंबर, कैंप थ्री पर। [NUM]</small>  
 <small>EN: Put yourself at Camp Three on the twenty-sixth of September.</small>
 
-**x07** `15:17.9` (CLOSE: close, quiet (the close)) · Hindi 4.17 s, 0.41 s spare  
+**x07** `15:17.9` (CLOSE: close, quiet (the close)) · Hindi 4.54 s, 0.04 s spare, stretch 1.02  
 चार दिन पहले, आपके मन ने कहा था, ये ढलान बहुत ख़तरनाक है।  
 <small>direction: चार दिन पहले, आपके मन ने कहा था, ये ढलान बहुत ख़तरनाक है। [NUM]</small>  
 <small>EN: Four days ago, your instincts told you this slope was too dangerous.</small>

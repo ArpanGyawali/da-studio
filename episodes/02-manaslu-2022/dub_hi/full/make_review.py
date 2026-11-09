@@ -55,7 +55,7 @@ STAR = {"r03", "t13", "n06", "t10", "k02", "x09", "x11", "o01", "o06", "e01", "s
 for i, t, _ in lines_hi():
     out.append(f"| {i}{' ★' if i in STAR else ''} | {t} | {ENG[i]} |")
 out += ["\n## 2. Judgement calls\n",
-        "- **c04** 'The slope above her' said as ढलान (the cold open's picture is the slope); 'too dangerous' last, under the kinetic card.",
+        "- **c04** (changed 10 Nov: 'बहुत ही ख़तरनाक', see 3b) 'The slope above her' said as ढलान (the cold open's picture is the slope); 'too dangerous' last, under the kinetic card.",
         "- **c06, t16** 'the true summit' = असली चोटी everywhere; **r04** introduces it once as 'असली चोटी, यानी ट्रू समिट' so viewers who know the English term connect them.",
         "- **p01b** 'a life the global headlines barely mentioned' = 'जिसकी ख़बर, दुनिया में मुश्किल से छपी' (whose news was barely printed anywhere).",
         "- **s03** 'first ski descent of Lhotse, the world's fourth-highest mountain' = 'चौथे सबसे ऊँचे पहाड़, ल्होत्से से, पहली बार स्की करके उतरे' ('the world's' is implied; with it the line needed 5 % stretch).",
@@ -94,8 +94,16 @@ tight = sorted(L, key=lambda p: p["slack"])[:12]
 out += [f"- **{p['id']}** ({p['mood']}) {p['slack']:.2f} s spare, stretch {' / '.join('%.2f' % r['stretch'] for r in p['phrases'])}, pauses at {p['gap_scale']:.0%} of nominal: {p['text']}" for p in tight]
 s5 = [(p["id"], r["text"], r["stretch"]) for p in L for r in p["phrases"] if r["stretch"] > 1.03]
 out.append("\nPhrases stretched more than 3 %: " + ("; ".join(f"{i} '{t}' x{s:.2f}" for i, t, s in s5) if s5 else "none"))
-fl = [(p["id"], x) for p in L for x in p.get("notes", [])]
+fl = [(p["id"], x) for p in L for x in p.get("notes", []) if not x.startswith("key word")]
+kwn = [(p["id"], x) for p in L for x in p.get("notes", []) if x.startswith("key word")]
 out.append("\nTakes with a QC flag (no clean take among the renders): " + ("; ".join(f"{i}: {x}" for i, x in fl) if fl else "none"))
+out.append("\n## 3b. Fix of 10 Nov 2026: 'ख़तरनाक' (creator heard c04 as 'ढलान बहुत ऊँची थी')\n")
+out += ["- The voice blurred the word: with the nukta (ख़) Whisper mostly heard कतरनात / खटरनात. The voice is now given plain ख "
+        "(खतरनाक, as most people say it), every line with the word got 8-12 new takes, and the take is picked by a key-word check "
+        "(`full/kw_check.py`): Hindi Whisper must hear the word itself (closest spelling to खतरनाक, word by word) and an English "
+        "pass of the same take must contain 'danger'. c04 now says 'बहुत **ही** ख़तरनाक' for emphasis (the creator's suggestion). "
+        "Lines: c04, d07, d24, l01, t03, x07. Whisper is a proxy: please listen to these six again.",
+        *[f"- {i}: {x}; heard: '{next((r['hyp'] for r in plan[i]['phrases'] if 'ख़तरनाक' in r['text']), '')}'" for i, x in kwn]]
 out.append("\n## 4. Names and terms to check by ear (Whisper cannot judge these)\n")
 for p in L:
     hits = [f"{k} ({v})" for k, v in NAMES.items() if k in p["text"]]

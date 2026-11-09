@@ -137,6 +137,7 @@ def main():
     report_only = "--report-only" in sys.argv
     cache = json.load(open(DATA / "asr/cache.json"))
     P = json.load(open(DATA / "asr/prosody.json")) if (DATA / "asr/prosody.json").exists() else {}
+    KWC = json.load(open(DATA / "asr/keyword.json")) if (DATA / "asr/keyword.json").exists() else {}
     idx = {}
     for p in (DATA / "takes").glob("index_*.json"):
         idx.update(json.load(open(p)))
@@ -163,6 +164,24 @@ def main():
             t = tts_text(p); k = key(t)
             takes = [take_qc(f, t, cache[f]) for f in sorted(idx) if idx[f]["key"] == k and f in cache]
             good = [x for x in takes if not x["flags"]]
+            if "ख़तरनाक" in p:
+                # 10 Nov key-word rule (the creator heard c04's ख़तरनाक as 'ऊँची'): takes of the plain-ख and the nukta spelling
+                # both count; Whisper must hear the word in the right shape (sim >= 0.83: खतरनाक / खतरनाग / खटरनाक ...), and
+                # among those the take whose end (where the word sits) is loudest relative to its start wins.
+                alt = key(t.replace("खतरनाक", "ख़तरनाक"))
+                takes += [take_qc(f, t, cache[f]) for f in sorted(idx) if idx[f]["key"] == alt and f in cache and alt != k]
+                good = [x for x in takes if not x["flags"]]
+                def tail_rel(x):
+                    y = trim(sf.read(DATA / "takes" / x["file"], dtype="float32")[0], SR); c = int(len(y) * 0.55)
+                    from alib import active_rms_db
+                    return active_rms_db(y[c:], SR) - active_rms_db(y[:c], SR)
+                pool = [x for x in (good or takes) if KWC.get(x["file"], {}).get("sim", 0) >= 0.83]
+                if pool:
+                    tr = {x["file"]: tail_rel(x) for x in pool}
+                    mx = max(tr.values())
+                    good = [x for x in pool if tr[x["file"]] >= mx - 1.5]
+                    notes.append("key word: " + ", ".join(f"{x['file']} heard '{KWC[x['file']]['heard']}' end {tr[x['file']]:+.1f} dB" for x in good)
+                                 + f" (of {len(takes)} takes, {len(pool)} heard right)")
             if not good:
                 good = sorted(takes, key=lambda x: (len(x["flags"]), x["cer"]))[:1]
                 notes.append(f"'{p}': no clean take ({'; '.join(good[0]['flags']) if good else 'no takes'})")

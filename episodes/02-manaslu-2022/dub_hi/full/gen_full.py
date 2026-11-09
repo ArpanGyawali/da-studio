@@ -26,7 +26,7 @@ TESTS = os.environ.get("TESTS")          # name-variant tests: file with one phr
 if TESTS:
     for l in open(TESTS, encoding="utf-8"):
         if l.strip():
-            seen.setdefault(l.strip(), [7, 1007, 2007])
+            seen.setdefault(l.strip(), [int(x) for x in os.environ.get("TEST_SEEDS", "7 1007 2007").split()])
 jobs = sorted(seen.items())
 if os.environ.get("SHARD"):
     i, n = map(int, os.environ["SHARD"].split("/"))
