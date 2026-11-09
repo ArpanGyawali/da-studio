@@ -50,6 +50,13 @@ Attach ref2 ("use this summit ridge").
 > Ultra-realistic first-person photograph from the eyes of a ski mountaineer standing on the very top of a Himalayan summit at 8,000 metres, looking straight down the mountain. At the bottom of the frame, the tips of two skis and the end of a ski pole stick out over a sharp snow edge. Below them, a very steep, smooth white slope falls away for thousands of metres into a sea of clouds. On one side, the narrow corniced summit ridge runs away from the skis, with a thin fixed rope anchored in fresh snow along it. Late-morning sun, wind lifting fine snow off the edge, crisp detail, huge sense of height and exposure, slight wide-angle lens, natural colours, vertical 9:16, no people visible, no text, no logos.
 Make it more interesting: a faint ski track already curving away down the slope (someone went first); spindrift blowing across the ski tips.
 
+
+### S5 — POV, most gripping version (main session, 9 Nov)
+Attach ref2 ("use this summit ridge").
+> Ultra-realistic first-person photograph through the frosted edge of ski goggles, from the eyes of a ski mountaineer balanced on the very top of a Himalayan summit at 8,000 metres, the moment before dropping in. At the bottom of the frame, two ski tips and a gloved hand gripping a ski pole hang just over a sharp, wind-carved snow edge, a few loose snow crystals falling away from the tips. Below, an impossibly steep white slope falls away and rolls over a rounded edge, so whatever lies beyond simply disappears into a sea of clouds thousands of metres down. A single fresh ski track already curves away down the slope and vanishes over that edge. On the left, the narrow corniced summit ridge runs away, a thin fixed rope anchored in fresh snow along it, safe and slow. The skier's own shadow falls long across the snow ahead. Faint breath vapour at the bottom of the frame, frost crystals on the goggle rim, harsh late-morning sun, wind tearing a plume of spindrift off the edge. Wide-angle lens, extreme sense of height and exposure, crisp detail, natural colours, vertical 9:16, no faces, no other people visible, no text, no logos.
+Why it grips: the viewer IS the skier; the rope (left) vs the open drop (front) is the choice; the track that vanishes over the edge says "someone went first" and asks "what is over there?" without showing anything.
+If the result looks too staged: remove "impossibly"; add "looks like a GoPro photo taken by a climber".
+
 ## B and S3 (no Gemini)
 Built from the real 26 Sep avalanche frame (Sandip, permitted) plus our graphics: a thin orange split line, two small clocks (10:42 · ~11:30), "SAME HOUR" / "SAME DAY".
 
