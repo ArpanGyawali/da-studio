@@ -417,6 +417,10 @@ REAL.update({
     # FACE_EMPTY1 -> SPECK2 plate (no dot) -> RIDGE_PAIR -> P02 (near the top) -> FIXERS_NIGHT, reversed at 2.4-4x,
     # with faint scan lines, a 3 px chroma split and grain. AI content 3.0 s (second use of each of those four clips).
     "RW_REWIND": ("REWIND", 3.57, "", 0.0),
+    # 10 Nov fix: 'Where most climbers stopped, 2016' had been sitting on P11 (Hendrikz's 2019 photo from Samdo). The 2016
+    # 360° summit video (2x14x8000, CC BY, V04) is back under it: reel 41-49 s, the fore-summit pinnacle and the cloud sea,
+    # cropped from the flattened 360 (x 660-1860, y 180-855: the camera operator in red is outside the crop).
+    "RM_V04_FORESUMMIT": ("V04", 8.0, "Where most climbers stopped, 2016", 0.0),
     "PRS_CAMP_SNOW": ("PRS-CAMP_SNOW", 6.0, "A high camp on Manaslu, September 2022", 0.0),
     "PRS_CAMP1": ("PRS-CAMP1", None, "Camp 1, Manaslu", 0.0),
     "PRS_BC_NIGHT": ("PRS-BC_NIGHT", None, "Manaslu base camp at night", 0.0),
@@ -616,7 +620,7 @@ TITLE = T("p02", "e", -0.9)
 # v4 (creator, 8 Nov): "DECISION ALTITUDE / PRESENTS" as on episode 01's title card (ChapterCard `presents`, same amber
 # rule colour the ep02 card already uses). "Audio also in Hindi (हिंदी)" stays off until the Hindi track is uploaded.
 hard(comp(TITLE, "Ep02-Title", "11", "Title + STING ('Decision Altitude' / 'Presents' / Manaslu 2022); holds into the first setup line",
-          over={"presents": "Presents"}), "title sting")
+          over={"presents": "Presents", "note": "Audio also in Hindi (हिंदी)", "noteAt": 1.2}), "title sting")  # 10 Nov: Hindi dub built (playbook §5); the card is 4.1 s, so the line fades in at 1.2 s (ep01: 2.6)
 leak(TITLE + 0.2, 2.4, "ice", "left", 0.5, "title sting")
 
 # ---- 2. Setup ---------------------------------------------------------------
@@ -679,8 +683,8 @@ comp(EA, "Ep02-Timeline-EmptyAutumns", "24", "45 empty autumns; 'Until September
            "events": [{"pos": 0.86, "lane": -1, "text": "someone stands on it again", "at": r(W("r06", "Until"), EA), "accent": False}],
            "stamp": {"text": "Oct 2021: only the true summit counts", "at": 99}})
 EA_OUT = W("r07", "Himalayan Database", off=-0.2)
-real(EA_OUT, "RM_360_2016", "23", "'the Himalayan Database... changed its rule': the 2016 summit video (fore-summit)",
-     "2016 summit video, flattened 360 (CC BY): the fore-summit with prayer flags", label="Where most climbers stopped, 2016")
+real(EA_OUT, "RM_V04_FORESUMMIT", "23", "'the Himalayan Database... changed its rule': the 2016 summit video, the fore-summit (V04, 2x14x8000, CC BY)",
+     "", grade="ice")
 EA2 = W("r07", "only the true summit", off=-1.6)
 EA2_OFF = 8.0
 comp(EA2, "Ep02-Timeline-EmptyAutumns", "24b", "The rule stamps in on 'only the true summit would count' (timeline returns built)",

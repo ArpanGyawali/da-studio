@@ -93,6 +93,18 @@ key is the placeholder's tag (e.g. `RM_HELI`, `F3`); stills get a default slow p
 
 ## Change log
 
+### Final master, 10 Nov 2026 (same filenames as v5)
+
+- Title card: "Audio also in Hindi (हिंदी)" under the subtitle (episode 01's ChapterCard `note`; new optional `noteAt`, 1.2 s
+  here because the card is only 4.1 s long; episode 01 keeps its 2.6 s default).
+- 2:48 fix: the caption "Where most climbers stopped, 2016" had been sitting on P11 (Hendrikz's 2019 photo from Samdo).
+  The 2016 360° summit video (V04, 2x14x8000, CC BY) is back under it (reel 41–49 s, fore-summit pinnacle and cloud sea,
+  cropped clear of the camera operator). P11 is no longer used.
+- Only chunks 0 and 1 (0:00–4:14) were re-rendered; joined losslessly with the old master's video from frame 7624 (a chunk
+  boundary keyframe), frame count and timestamps verified, mix v5 re-muxed, 540p re-cut. No sound change.
+- v4 deleted (renders, `ep02_mix_v4.*`, `stems/ep02_*_v4.flac`): only `remotion/scripts/finish-ep02-v4.sh` and
+  `sound/measure_v4.json` still name them (an old script and a measurement record; nothing live).
+
 ### Edit v5, 8 Nov 2026: narration v5.5, the Lens notebook, the Rewind, a larger helicopter
 
 Programme **16:56.3** (1016.33 s: narration 16:31.8 + 4.5 s hold + 20 s end screen; the narration master is 993.3 s).

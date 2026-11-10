@@ -97,11 +97,11 @@ owners have been asked (remove the marker once the reply is in; if refused, blur
 
 ```
 Photos and video (cropped, graded and animated for this video). Commons items via Wikimedia Commons.
-Manaslu photos: Sunuwargr; Yuwantikatensi (Camp 2, 19 Sep 2022); AngeliSherpa (summit, Camp 3, shadow of Manaslu); 8848hehe; Martin (camptocamp.org, CC BY-SA 3.0); Samdesherpa; Hendrikz; Shivagautam1; Sangyam adventurer; Sonam Lama; Nirojsedhai; Solundir (CC BY-SA 3.0); Gregw66 / Rupert Pupkin (CC BY-SA 2.0): CC BY-SA 4.0 unless noted
+Manaslu photos: Sunuwargr; Yuwantikatensi (Camp 2, 19 Sep 2022); AngeliSherpa (summit, Camp 3, shadow of Manaslu); 8848hehe; Martin (camptocamp.org, CC BY-SA 3.0); Samdesherpa; Shivagautam1; Sangyam adventurer; Sonam Lama; Nirojsedhai; Solundir (CC BY-SA 3.0); Gregw66 / Rupert Pupkin (CC BY-SA 2.0): CC BY-SA 4.0 unless noted
 Laprak: Suzalgurungz, CC BY-SA 4.0 · Porters near Lobuche: Niklassletteland, CC BY-SA 3.0 · Kathmandu: Juan Antonio Segal, CC BY 2.0 · Near Swayambhunath: Immanuelle, CC BY 4.0
 Lhotse: AceNotorious, CC BY-SA 3.0; Mark Horrell, CC BY-SA 3.0 · Everest North Face: Luca Galuzzi, CC BY-SA 2.5
 Astronaut photographs ISS010-E-10635, ISS064-E-12602: NASA Johnson Space Center, public domain
-Video (CC BY, YouTube): World Economic Forum ("Hilaree O'Neill: Failure Frees Us from Perfection", 2018; Davos panel, 2018) · 2x14x8000 / Alberto Zerain · Marc Grün Extrembergsteiger · Danilo Callegari · etkRJMQ5Oj0 (road west of Kathmandu; channel as in real_media.md V08)
+Video (CC BY, YouTube): World Economic Forum ("Hilaree O'Neill: Failure Frees Us from Perfection", 2018; Davos panel, 2018) · 2x14x8000 / Alberto Zerain (incl. the 2016 360° summit video, youtube.com/watch?v=e8oQdj1oAGs) · Marc Grün Extrembergsteiger · Danilo Callegari · etkRJMQ5Oj0 (road west of Kathmandu; channel as in real_media.md V08)
 Video (Pexels): Kassandre Pedro; Alex Moliski; Chandra Man Dongol; Nepal in Frame; and the Pexels authors of videos 29632693, 31677824, 17437720
 Video, with permission: Mountaineer Sandip (26 Sep 2022 avalanche, youtube.com/watch?v=NGwfFxpbKUY) · Mount Everest 8848.86M (youtube.com/watch?v=ylu2MmB7BWc) · Pasang Rinzee Sherpa (rescue flight, Instagram @pasang_rinzee)
 Video (pending): Ngima Sherpa · Saila Mingma Sherpa · Bruno Serraz · Gabriel Tarso · Pasang Rinzee Sherpa (high camp, Sept 2022)
@@ -112,5 +112,4 @@ Some scenes are AI reconstructions (labelled on screen). Licences: creativecommo
 ```
 
 Before posting: open the three Pexels pages marked "creator not opened" in real_media.md (X05, X07, X10) and put the
-author names in; confirm the V08 channel name. ISS010 is now used once (2:19 no longer; 11:18 "15 days"). The 2016
-360° summit video line is no longer needed (row 23 now shows P11). Pasang Rinzee Sherpa is credited as "Video/Photo: Pasang Rinzee Sherpa".
+author names in; confirm the V08 channel name. ISS010 is now used once (2:19 no longer; 11:18 "15 days"). Final master (10 Nov): the 2016 360° summit video is back at 2:48 (row 23); Hendrikz's P11 is no longer used. Pasang Rinzee Sherpa is credited as "Video/Photo: Pasang Rinzee Sherpa".

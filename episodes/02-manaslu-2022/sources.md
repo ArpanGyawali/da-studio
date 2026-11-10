@@ -176,3 +176,7 @@ Sources:
 | ④ | "Four times on top of Everest. Thirty-four years old." | S67 (HDB EVER22126), S23, S1 |
 | ④ | "On 26 September 2022, he was working high on Manaslu, helping others reach the summit." | S1, S23, S61 (loads ferried C3 → C4) |
 | ⑤ | "Two ways off the summit. One was the whole point of the trip." | S2, S8 (as k01–k04) |
+| ⑤ | "It has snowed for fifteen days." | S14 (Kathmandu Post: Yukta Gurung, "It had snowed unceasingly for fifteen days") |
+| ③ HI | "इस पहाड़ पर, एक ही दिन, दो लोगों की जान गई।" / "बहुत लोग सोचते हैं कि दोनों एक ही एवलांच में मारे गए। ऐसा नहीं है।" / "एक दुनिया भर में मशहूर थीं। दूसरे को महीने के क़रीब तीन सौ पैंतालीस डॉलर मिलते थे।" | as ③ n3a–n3c (S1, S2, S12, S23, S38) |
+| ⑤ (rope fixer) | "You are a rope fixer on Manaslu." / "Days of snow have buried your ropes." / "Below you, the slopes are heavy with new snow." / "Today, climbers from almost every team will need them." / "Eleven days ago, your team opened the way to the true summit, at night, in waist-deep snow." / "Do you go back up, or wait?" | S3 (Elite Exped: snow "had buried the rope and made it dangerous"; four re-summit, two-way lines), S27 (15 Sep 8:28 pm, waist-deep snow), S8/S14 (new snow), S31 (most teams climbing), S23/S12 (C3–C4 release ~11:30, on-screen chip) |
+| Hindi ①②④⑤ | the Hindi lines in shorts/shorts.md (approved 10 Nov) | as their English lines |

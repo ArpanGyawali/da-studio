@@ -393,7 +393,9 @@
     "title": "Manaslu 2022",
     "subtitle": "She said no, then went back",
     "durationSeconds": 4.1,
-    "presents": "Presents"
+    "presents": "Presents",
+    "note": "Audio also in Hindi (हिंदी)",
+    "noteAt": 1.2
    }
   },
   {
@@ -856,33 +858,22 @@
   {
    "id": "s029",
    "row": "23",
-   "note": "'the Himalayan Database... changed its rule': the 2016 summit video (fore-summit)",
+   "note": "'the Himalayan Database... changed its rule': the 2016 summit video, the fore-summit (V04, 2x14x8000, CC BY)",
    "start": 168.279,
    "end": 172.68,
    "kind": "media",
    "source": "real",
-   "key": "RM_360_2016",
-   "desc": "2016 summit video, flattened 360 (CC BY): the fore-summit with prayer flags",
+   "key": "RM_V04_FORESUMMIT",
+   "desc": "",
+   "file": "episodes/02/media/RM_V04_FORESUMMIT.mp4",
+   "isVideo": true,
+   "realId": "V04",
    "label": "Where most climbers stopped, 2016",
-   "file": "episodes/02/media/RM_360_2016.jpg",
-   "isVideo": false,
-   "realId": "P11",
    "trim": 0.0,
-   "kb": {
-    "from": [
-     1.05,
-     0,
-     1
-    ],
-    "to": [
-     1.12,
-     0,
-     -1
-    ]
-   },
    "grade": "ice",
    "seconds": 4.401,
-   "xfade": 0.5
+   "xfade": 0.5,
+   "rate": 1.0
   },
   {
    "id": "s030",
