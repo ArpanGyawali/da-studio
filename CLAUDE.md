@@ -77,5 +77,8 @@ Production work happens on Spartan (University of Melbourne HPC). Use the conda 
 ## Workflow (per episode)
 topic-scout → story-dossier → lens-finder → script-writer → (creator rewrite) → fact-check → record → visuals → edit → shorts-cutter
 
+## Token budget (decided 10 Nov 2026)
+The creator is on a capped plan. Follow the orchestrate skill §3 (/data/gpfs/projects/punim0401/Arpan/.claude/skills/orchestrate): fresh agents with a short handover for each new phase; resume an agent only when absolutely necessary (tiny fix to its own in-flight work, at most 2–3 times); batch fixes; narrow reads; results to files with capped summaries; spot-check verification; few images; re-render/re-record only what changed; state the cost before big multi-agent jobs. A fresh Claude session per episode phase, with memory as the handover.
+
 ## Secrets
 API keys live in `.env` (gitignored). Never print or commit them.
