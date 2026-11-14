@@ -74,7 +74,7 @@ production craft. Episode 01 is the worked example: `episodes/01-everest-1996/ed
   the line only, no settings instructions.
 - Publish kit adds a Hindi title + description (Studio → Languages) and a "हिंदी में देखें" line at the top of the
   description and in the pinned comment.
-- Shorts may not support dub tracks; Hindi Shorts would be separate uploads (decide after the long-video Hindi data).
+- **No Hindi Shorts** (creator, 15 Nov 2026): Shorts are English only; Hindi lives only as the dub track on the long video.
 - **Nepali:** no local TTS speaks Nepali; the preferred route is the creator narrating the Nepali track in their own
   voice (allowed: recording, not cloning). Not yet decided.
 - Subtitles: English + Nepali + Hindi SRTs; new lines in NE/HI are flagged in the review sheets for a native speaker.
