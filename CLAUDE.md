@@ -12,14 +12,14 @@ Real people, impossible situations, and the decision that decided everything. Ev
 - **The creator is the only recurring character** (narrator from Kathmandu; on-camera or on-location moments welcome). No invented or AI-generated recurring host or character.
 
 ## The lens
-Every episode stops 2–3 times to explain the human behaviour behind a decision (summit fever, sunk cost, plan continuation bias, hypoxia and judgement, availability heuristic, normalisation of risk). Each lens point must cite real research: a peer-reviewed paper, an official safety report, or a book by a recognised researcher on their own work (e.g. Kahneman, Reason). No pop-psychology without a source.
+Every episode stops 1–2 times (decided 26 Nov 2026: story first; one strong lens is enough) to explain the human behaviour behind a decision (summit fever, sunk cost, plan continuation bias, hypoxia and judgement, availability heuristic, normalisation of risk). Each lens point must cite real research: a peer-reviewed paper, an official safety report, or a book by a recognised researcher on their own work (e.g. Kahneman, Reason). No pop-psychology without a source.
 
 ## Episode structure (7 beats)
 1. Cold open on the decision (≤30 s, no logo, no "welcome back")
 2. Setup: who, where, why (2–3 min)
-3. Decision point 1 + lens break
+3. Decision point 1 + lens break (the lens can sit at either decision point)
 4. The turn: weather, mechanics or the body fails
-5. Decision point 2 + lens break
+5. Decision point 2 (+ a second lens break only if it truly fits)
 6. Aftermath: who lived, who didn't, what changed
 7. Close: "what would you have done?" + one short reflection, never a lecture
 
@@ -55,7 +55,7 @@ Explainer and data episodes (`death-zone`, `deadliest-peak`) do not fit the 7 be
 
 ## Production playbook (decided on episode 01)
 Standing production decisions live in `docs/production_playbook.md`: read it before scripting, editing, dubbing or cutting Shorts. In short:
-- Promise line after the cold open; mid-video subscribe line at the end of the first lens break; closing next-episode + subscribe line after "What would you have done?" and before any memorial; comment prompt under the question. "Every episode", never "every week".
+- Promise line after the cold open; mid-video subscribe line right after a big story payoff, between chapters (not in the first ~3 min, never in a tense scene; 26 Nov 2026); closing next-episode + subscribe line after "What would you have done?" and before any memorial; comment prompt under the question. "Every episode", never "every week".
 - Clean frame: no on-screen source lines or photo credits (credits go in the pinned comment); keep "Reconstruction", disputed-fact tags, attributions and one short research label per lens. Quotes as 2–5 word verbatim punchlines.
 - Graphics hold ≥ build + 2.5 s; stills ≤2 uses, ≥90 s apart; never a visible person under a name card; honest captions.
 - Hindi dub on the same video (Studio → Languages → Add dub) with the title-card line "Audio also in Hindi (हिंदी)" once the track is uploaded.

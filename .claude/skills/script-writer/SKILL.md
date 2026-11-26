@@ -24,7 +24,7 @@ description: Draft a gripping episode script (length set by the story, ~15–17 
 7. Fill `shots.md`: one visual per 10–20 seconds of script, mixing Remotion charts/maps, archive photos, own footage and about 15 Flow/Veo clips (each used at most twice; prompts per `docs/production_playbook.md` §4).
 8. Build in the channel's engagement beats (`docs/production_playbook.md` §1–2), marked `<!-- CREATOR APPROVES WORDING -->`:
    - a spoken **promise line** after the cold open and before the title (what this video is, why stay; sourced facts only);
-   - the **mid-video subscribe line** at the end of the first lens break, before the turn chapter ("Every episode, we stop at one decision like this. Subscribe, and you'll be there for the next one. Now, back to the …");
+   - the **mid-video subscribe line** right after a big story payoff, between chapters (not in the first ~3 min, never inside a tense scene; creator, 26 Nov 2026), worded fresh each episode, e.g. ("Every episode, we stop at one decision like this. Subscribe, and you'll be there for the next one. Now, back to the …");
    - the **closing next-episode + subscribe line** right after "What would you have done?" and before any memorial;
    - quotes written so a 2–5 word verbatim punchline can carry them on screen.
 
