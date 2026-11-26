@@ -1,0 +1,144 @@
+# Episode config read by scripts/pipeline (run.py) and nothing else; one file instead of hard-coded ep02 paths.
+# Repo-relative paths are relative to this episode folder unless marked (repo).
+slug: 04-koepcke-lansa-508
+number: 4
+title: "LANSA 508 (Juliane Koepcke)"   # working title; the script's title options decide
+fps: 30
+width: 1920
+height: 1080
+composition: Ep04-Episode        # remotion/src/Root.tsx; graphics registry remotion/src/Ep04/registry.ts
+end_screen_seconds: 20.0         # channel end screen after the narration (no next-episode teaser by default)
+
+narration:
+  recording_copy: voice/recording_copy.md   # table rows "| id | cue | text | after |" under "## N Title · mood: x" (see README)
+  voice:
+    engine: chatterbox
+    source: kokoro                 # CLAUDE.md: Chatterbox voice transfer from the synthetic Kokoro voice; never a real clone
+    kokoro_voice: am_onyx
+    ref: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
+    exaggeration: 0.66
+    cfg_weight: 0.25
+    temperature: 0.75
+    tempo: 0.92
+    seeds: [3007, 3011, 3019, 3023]
+  gaps:                            # seconds of silence after a line (the copy's "after" column picks one)
+    default: 0.7
+    PAUSE: 1.6
+    MIDROLL: 2.0
+    HOLD_pad: 1.0                  # HOLD n = n + HOLD_pad
+  respell:                         # TTS input only; text/ASR compare use the script spelling (same: maps whisper back)
+    Koepcke: Kepka
+    Juliane: Julianne
+    Maria: Mareea
+    Hans-Wilhelm: Hans Vilhelm
+    Pucallpa: Pookalpa
+    Panguana: Pangwahna
+    Shebonya: Shebohnya
+    LANSA: Lahnsa
+    Cusco: Koosko
+    Hoatzin: Wahtseen
+    hoatzin: wahtseen
+    SAS: Ess Ay Ess
+    "Dr ": "Doctor "
+  same:                            # whisper spelling -> script spelling (lower case), for the word check
+    kepka: koepcke
+    julianne: juliane
+    juliana: juliane
+    lansa: lansa
+    doctor: dr
+    watsin: hoatzin
+    watsins: hoatzins
+    hoatsin: hoatzin
+    hoatsins: hoatzins
+    kusco: cusco
+    cuzco: cusco
+    pucalpa: pucallpa
+    pangwana: panguana
+    pangwanna: panguana
+  glossary: "Juliane Koepcke, Juliane Diller, Maria Koepcke, Hans-Wilhelm Koepcke, LANSA, Lockheed Electra, Pucallpa, Lima, Cusco, Panguana, Shebonya, hoatzin, John Leach, SAS, Peru, Amazon"
+  words_model: medium.en           # faster-whisper model for word timings
+
+hindi:
+  enabled: true
+  voice: hm_psi                    # Kokoro hi voice, clean render used as the Chatterbox Multilingual reference
+  engine: chatterbox-multilingual
+  language: hi
+  lines: dub_hi/lines_hi.csv       # id,hindi : the creator-approved Hindi adaptation, one row per timeline id (stage dub_hi stub writes it)
+  ref: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/dub_hi/pilot/psi_ref.wav  # clean hm_psi render
+  ckpt: /data/gpfs/projects/punim0406/hf_cache_da/hub/models--ResembleAI--chatterbox/snapshots/5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18
+  gen: {exaggeration: 0.55, cfg_weight: 0.5, temperature: 0.75}   # pilot B, creator-approved
+  seeds: [7, 1007, 2007, 3007]
+  whisper_model: small
+  max_stretch: 1.12                # a Hindi line longer than its window is sped up at most this much, else reported
+  me_stem: sound/ep04_ME.flac  # music + effects (+ any real English clips), mixed under the Hindi dialogue if present
+  shorts: false                    # stub only; no Hindi work yet
+
+captions:
+  languages: [en, ne, hi]          # en built from words; ne/hi are translation stubs for the creator/translator
+  max_chars_per_line: 42
+  max_lines: 2
+  max_cue_seconds: 6.0
+
+paths:
+  voice: voice                     # voice/full/ep04_narration.mp3 + timeline.csv land here
+  edit: edit                       # edl.json, edl_table.md, chapters.txt, words.json, captions_*.srt
+  flow: flow                       # AI clips AI_CLIP_<ID>.mp4 (checked for broken uploads)
+  script: script.md
+  bulk: /data/gpfs/projects/punim0406/da_render/ep04     # takes, render chunks, mix, candidate masters
+  media: /data/gpfs/projects/punim0406/da_media/ep04     # large real media
+  public: remotion/public/episodes/04   # (repo) staged assets the composition reads via staticFile
+  sound: sound                     # sound/mix.py (episode's own, ep02-style) if the sound team uses one
+
+envs:                              # absolute interpreters / binaries (Spartan)
+  node_path: /data/gpfs/projects/punim0406/anaconda3/envs/node22/bin
+  chatterbox_python: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/scripts/pipeline/cvpy.sh   # wap-std envs gone; cartoon env tarball
+  whisper_python: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/scripts/pipeline/cvpy.sh
+  ffmpeg: /data/gpfs/projects/punim0406/anaconda3/envs/node22/lib/python3.11/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v7.0.2
+  wap_studio_tools: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/scripts/pipeline/wap_shim   # tts.py shim (wap-studio gone)
+  hf_home: /data/gpfs/projects/punim0406/cartoon_voice/hf_cache
+
+public_links:                      # remotion/public/episodes/04/<name> -> target (render stage creates the symlinks)
+  flow: "(episode)/flow"           # (episode) = this folder, (bulk) / (media) = paths above
+  voice: "(episode)/voice/full"
+  media: "(media)/media_edit"
+  stills: "(media)/stills_2880"
+  sound: "(bulk)/mix"
+  footage: "(media)/footage"
+audio:                             # what the render muxes: the mix if it exists, else the narration
+  mix: sound/ep04_mix.wav          # under public/episodes/04/
+  narration: voice/ep04_narration.mp3
+
+slurm:
+  account: punim0401
+  gpu_partition: gpu-a100-short
+  cpu_partition: sapphire
+
+render:
+  chunk_seconds: 90                # fixed-length chunks so a late change does not move earlier boundaries
+  crf: 17
+  cpus: 4                          # v3: chunk 2 crashed Chrome at 16 tabs / 64G (frames 7038-7053); fewer tabs, more memory
+  mem: 128G
+  keep_chunks: false               # delete chunks after a verified join (playbook section 8)
+
+audit:                             # thresholds for the edl audits (playbook sections 3 and 4)
+  hold_after_build_s: 2.5
+  still_max_uses: 2
+  still_min_gap_s: 90
+  ai_max_uses: 2
+  ai_total_guide_s: 120            # ~2 min of AI on screen is a guide, reported as a warning above 1.25x
+  ai_clip_guide: 15
+  chapter_min_gap_s: 10
+  min_shot_s: 2.5
+  ai_clip_source_s: 20.05         # v3: Veo delivered 10 s takes and one 20 s combined file; build_edl.py fit_ai_rates checks each clip against its real length
+
+brand:                             # cues the graphics read; same palette as remotion/src/brand/theme.ts
+  night: "#060A12"
+  navy: "#0B1424"
+  ice: "#EAF1F7"
+  amber: "#F2A33A"
+  red: "#E5534B"
+  cold: "#7FB7E6"
+  display_font: "see remotion/src/brand/theme.ts"
+  lens_label: "one short research label per lens point (playbook section 3)"
+
+chapters: []                       # placeholder: filled by build_edl.py chapter(T(...), "title"); first must start at 0:00
