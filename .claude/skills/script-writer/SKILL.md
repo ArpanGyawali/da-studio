@@ -20,7 +20,7 @@ description: Draft a gripping episode script (length set by the story, ~15–17 
 3. Draft the full script in `script.md` following the 7 beats in CLAUDE.md. Length is whatever the story needs: about 15–17 min (~2,000–2,600 words) is a guide, under 15 is fine; never pad (creator, 5 Nov 2026). Spoken English: short sentences, one idea each, no filler like "in this video".
 4. End every factual sentence with its source ID, e.g. (S3) or (R1).
 5. Insert `[MID-ROLL]` after a reveal roughly every 3–4 minutes and a re-hook between minutes 1 and 3.
-6. Propose 3 titles (under 60 characters, specific, curiosity gap, no clickbait lies) and 3 thumbnail concepts (one big object or place, ≤4 words of text, no real victims' faces).
+6. Propose 3 titles (≤55 characters, plain English, specific, curiosity gap, no clickbait lies, never the ending) and 3 genuinely different thumbnail concepts for Test & Compare, following docs/production_playbook.md "Thumbnails and titles" (29 Nov 2026): real photo of the person taken in life and/or a known mountain, map or diagram, never AI scenes; 0–3 words; bright; one focal point; never tell the ending; title complements, never repeats.
 7. Fill `shots.md`: one visual per 10–20 seconds of script, mixing Remotion charts/maps, archive photos, own footage and about 15 Flow/Veo clips (each used at most twice; prompts per `docs/production_playbook.md` §4).
 8. Build in the channel's engagement beats (`docs/production_playbook.md` §1–2), marked `<!-- CREATOR APPROVES WORDING -->`:
    - a spoken **promise line** after the cold open and before the title (what this video is, why stay; sourced facts only);

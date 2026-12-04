@@ -106,3 +106,17 @@ Four Shorts per episode, one decision each, each a different emotion; the long v
 - Model weights for new tools go in `/data/gpfs/projects/punim0406/hf_cache_da`, never in wap-std.
 - Work in parallel agents, but give each its own files; integrate and verify centrally (stills of every change,
   frame counts, lint).
+
+
+## Thumbnails and titles (decided 29 Nov 2026, after ep03 CTR 1.2%)
+Why: ep01-03 thumbnails (dark AI scenes, 8-11 words, title repeating the thumbnail and giving away the ending) got 1-3% CTR. All top K2/mountain-disaster thumbnails are real, bright photos with 1-4 words. Research: `episodes/03-k2-winter-2021/research/ctr_thumbnail_research.md`. Reference design: ep03 `Ep03-Thumb2-V1.jpg` (real face left, real bright mountain right, red circle, "ONE RADIO").
+1. **Real, not AI.** Main image = a real photo (free licence or permitted), a map or a diagram. AI scenes stay inside the video, never the thumbnail.
+2. **A recognisable anchor:** the story's real person (one respectful photo taken in life; never a victim, injury or AI-altered image) and/or a mountain people know on sight, plus the name in the title where it helps.
+3. **0-3 words**, big bold sans, readable at 168x94 px; badges count toward the limit (usually drop them).
+4. **Never tell the ending.** No "he survived / he didn't". Show the object or moment of the decision (e.g. "ONE RADIO"), not the outcome.
+5. **Title and thumbnail split the job:** thumbnail = person/place/object, title = the question or the moment. Never the same words in both.
+6. **Daylight and high contrast:** white snow, blue sky, one red or orange accent. No all-dark night scenes.
+7. **One focal point.** A red circle or arrow only on a real photo, pointing at the real place, and never around unrelated real people.
+8. **Titles <= 55 characters**, plain English, clear subject and verb, facts checked (e.g. "day" vs "night").
+9. **Every upload: Test & Compare with 3 genuinely different versions**, left alone ~2 weeks; judge on watch time share and CTR per traffic source, not the first days. Log the winner in the episode's publish/README.md.
+10. Credit every photo used in the thumbnail in the description and pinned comment.
