@@ -112,7 +112,7 @@ description opened with it and its search snippet was wasted.) Category: Enterta
    Text: **"3 KM DOWN"**. A diagram is allowed by the 4 Dec thumbnail rules (playbook rule 1).
 3. **The water line.** The 1951 US Army topo sheet (M3/M4, public domain), dark grade; one blue line thickening from a
    tiny "x" to a big river. Text: "FOLLOW THE WATER" or none. No AI label (map).
-Never: any 1971–72 photo of her (child rule; wire images), the LANSA Electra GFDL photo (M15), Herzog film frames, an AI frame.
+Never: a 1971–72 press/agency photo of her (*Life*, *Stern*, AP; a free-licence or family-permitted one is allowed since 7 Dec 2026), the LANSA Electra GFDL photo (M15), Herzog film frames, an AI frame.
 
 ## The paradox line (said once, at ~0:37; R1)
 > The forest below her is the one forest on Earth she was ready for. (p02)

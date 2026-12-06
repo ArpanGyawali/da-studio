@@ -5,6 +5,10 @@ or FlickreviewR template where relevant) on 26 Nov 2026. Rules: no photos of Jul
 AP/Life/Stern anyway); no wreck images with remains; stock never labelled as the real place unless verified.
 Credits go in the pinned comment and `sources.md`.
 
+**Downloaded 7 Dec 2026:** M1–M20 plus the alternatives in `stock_shortlist.md` section B, 47 files in `footage/stills/`
+(gitignored), logged with credit lines in `sources.md` ("Real-media stills"). Real names differ from this table for
+M6 Lupuna (`Panguana-Lupuna-2004-1.JPG`) and M7 Lupuna (`Panguana-Lupuna-2008-1/-2.jpg`). M21 not downloaded (choice open).
+
 | id | what | url | licence | verified y/n | use idea |
 | --- | --- | --- | --- | --- | --- |
 | M1 | Door of the Flight 508 Electra, reused in a local building, Carretera Marginal ~km 60 (photo 1) | https://commons.wikimedia.org/wiki/File:LANSA-Flight_508-door-1.jpg | CC BY-SA 3.0 (also GFDL), Schoenitzer, 21 Sep 2004 | y (licence); description is the uploader's, [VERIFY] it is from 508 | Aftermath beat: "the forest kept pieces of it". Slow push-in, B&W optional |
@@ -29,13 +33,27 @@ Credits go in the pinned comment and `sources.md`.
 | M20 | Route map of Flight 508 (SVG) | https://commons.wikimedia.org/wiki/File:LANSA-Flug_508.svg | CC BY-SA 3.0 | y (first pass) | Reference only; redraw in Remotion on M3/M4 |
 | M21 | Landsat / Sentinel-2 scene of Pachitea–Shebonya–Puerto Inca | USGS EarthExplorer / Copernicus Browser [lead] | PD (Landsat) / free with "contains modified Copernicus Sentinel data" | n | Satellite fly-in for the cold open map |
 
+## Search for a free photo of Juliane at 17 (7 Dec 2026, after the rule was loosened)
+- Wikimedia Commons (files + categories "Juliane Koepcke", "LANSA Flight 508"), Openverse (all CC sources, 17 hits),
+  Wikidata Q95273: only the 2019 Cancillería set. Openverse lists two more frames of that set on Flickr that are not on
+  Commons (46616983035, 46808728544; CC BY-SA 2.0). One Commons upload "Juliane-koepcke-jungle" (CC BY-SA 4.0 claimed)
+  has been deleted (likely a copyright violation): do not use copies of it.
+- Nationaal Archief (Dutch, CC0 ANEFO press photos): not searched, site not approved in the browser. Worth a manual
+  look: https://www.nationaalarchief.nl/onderzoeken/fotocollectie (search "Koepcke").
+- **Result: no free photo of her from 1971–72 found.** Best route: the Panguana request (family photo).
+- **Lead found:** FAA Aviation News, Dec 1972 pp. 4–5 (S3), photo of Bob Weninger beside his Cessna lettered "Nashville
+  Alas de Esperanza": https://archive.wingsofhope.ngo/wp-content/uploads/1972/02/1972-02-FAA-Aviation-News.png (625×408;
+  full PDF linked on the S3 page). US government magazine, but the photographer is not named, so not safely PD: use only
+  with the Wings of Hope reply (already asked).
+
 ## Rejected / not usable
 - All ~60 Creative-Commons-tagged YouTube videos about her: fan retellings or re-uploads (other creators' footage).
 - Official-channel interviews (RPP, El Comercio, CNN, Stifterverband, BBC *Outlook*): standard licence; listen and
   quote briefly with attribution only.
 - airhistory.net / abpic photos of LANSA Electras (OB-R-945 etc.): copyright; ask the photographer if wanted.
 - La República / El Comercio photos (Nancy Chappell, Archivo El Comercio front page 5 Jan 1972): press copyright.
-- Any 1972 photo of Juliane (Life, Stern, AP): child rule.
+- Any 1972 press photo of Juliane (Life, Stern, AP): press copyright. (Child rule loosened 7 Dec 2026: a free-licence
+  or family-permitted photo of her at 17 is allowed; see CLAUDE.md.)
 
 ## People-media set (exception rule, max ~8): none taken yet
 Candidates if needed: her own Panguana foundation posts (adult-era). Ask the foundation first; log in

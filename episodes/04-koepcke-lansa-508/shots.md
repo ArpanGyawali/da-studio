@@ -43,7 +43,8 @@ the first sight of the boat (#77b), the voices (#85). Geography is always wide a
 mini-map is hidden.
 
 **Rules applied (CLAUDE.md, playbook §3–4, craft upgrade R5, R11):**
-- **No photo of Juliane at 17** (child rule; all are wire images anyway). Her only image is the adult 2019 set (M12),
+- **Photos of Juliane at 17** (rule loosened 7 Dec 2026, CLAUDE.md): allowed only from a free licence or the family's
+  written permission (Panguana request pending); never the *Life*/*Stern*/AP press photos. Until one arrives: Her only image is the adult 2019 set (M12),
   B&W optional, ≤2 uses, ≥90 s apart. **No AI figure that is her**: she is seen only as POV or as one foot and one
   sandal at ankle height (AI_SANDAL_STEP), never a face, never her whole body, never a resting shape.
 - Never: the wreck with remains, the seat rows the vultures led her to, any recovery image, figures lying still,
@@ -67,17 +68,35 @@ mini-map is hidden.
 | RG_REMEMBRANCE | White on black, silent | "In memory of the 91 people who died on LANSA Flight 508 · 24 December 1971" (wording: creator) |
 | RG_COMMENT | Comment prompt card | "What would you have done? Take the boat, or leave it? Tell us in the comments." |
 
+**Graphics from `GRAPHICS_PROPOSAL.md` (built 7 Dec 2026, `remotion/src/Ep04/`, folder `Ep04-Koepcke1971` in Studio).**
+Each replaces a weaker planned shot; times in each composition are seconds from its own start, set from the recorded
+narration. Trial extras are separate overlays/swaps: switch one off and the planned shot underneath stays.
+
+| G | Row | Composition | Type | On screen (≤3 labels) |
+| --- | --- | --- | --- | --- |
+| G4 | #1 (c02) | `Ep04-OneOf92` | overlay (alpha) | `92 ON BOARD` → `1 CAME HOME` (amber 1), word by word with the voice |
+| G1 | #34 (f02) | `Ep04-AltitudeDrop` | overlay (alpha) | right-edge scale: `~3,000 m` · `CANOPY` · small `estimates vary`; amber marker drops, never reaches the canopy |
+| G2 | #49 (d08–d11) | `Ep04-CanopySection` | full frame | side slice of forest: `WRECK` (grey block) → water line → `SEARCH PLANE` + `CANOPY`, the roof closes |
+| G3a | #66b (t15 HOLD) | `Ep04-MapBeat-Alone` | full frame (RG_MAP_TREK) | her amber marker on the creek; `crash area (approx.)` |
+| G3b | #76 (h12 HOLD) | `Ep04-MapBeat-SearchOff` | full frame (RG_MAP_TREK) | marker on the river; `SEARCH AREA` zone fades on "called off" |
+| T1 (trial) | #71 (h06) | `Ep04-Trial-TwoLessons` | overlay (alpha) | `FATHER · follow the water` / `MOTHER · the hoatzin's call` |
+| T2 (trial) | #102 (e02–e04) | `Ep04-Trial-JourneyStrip` (5 stops) or `-3` (3 stops) | overlay (alpha) | `CRASH → CREEK → RIVER → HUT → FOUND`; the 5-stop version breaks the ≤3-label rule: judge in the cut |
+| T3 (trial) | #8 (p02–p03) | `Ep04-Trial-TerrainFlyIn` | full frame | tilted push to `crash area (approx.)` + `Panguana`; swap for the planned fly-in only if that looks flat |
+
+Map base: until M3/M4 are converted, RG_MAP_TREK draws a schematic placeholder tagged "placeholder map" (positions not
+surveyed); swap `MAP_SRC` in `remotion/src/Ep04/compositions.tsx` and re-pin the positions before any final render.
+
 ## Shots
 
 | # | Time | Line | Mode | What is on screen | Source / ID | Label |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 0:00 | c01–c02 "wakes up in the air… still belted" | R | Black → POV straight down into a storm-dark canopy from high, cloud tearing past, slow spin. No seat, no figure | AI_CANOPY_FALL (1/2) | Reconstruction · tag "her account, 1972" |
+| 1 | 0:00 | c01–c02 "wakes up in the air… still belted" | R+G | Black → POV straight down into a storm-dark canopy from high, cloud tearing past, slow spin. No seat, no figure. On c02's second sentence: G4 overlay `92 ON BOARD` → `1 CAME HOME` (amber 1), centred, word by word with the voice, fades before c03 | AI_CANOPY_FALL (1/2) + `Ep04-OneOf92` (G4) | Reconstruction · tag "her account, 1972" |
 | 3 | 0:10 | c03 "graduation ball" | G | Darkened frame, one small line: "Lima · 22 December 1971" (no picture of her, no dancers) | RG_CARD over dark texture | No |
 | 5 | 0:14 | c05 "I saw trees below me…" | R+G | "I thought I was dreaming" · Juliane Koepcke, January 1972, over the canopy clip slowed | RG_QUOTE + AI_CANOPY_FALL (same placement) | Reconstruction |
 | 6 | 0:21 | c06 "She was not dreaming." | — | Hard cut to black; wind stops | — | No |
 | 6b | 0:23 | c07–c08 "Her parents taught her… what to trust" | H | Black → the 1951 topo sheet fades up, dark; one tiny "x" (crash area, approx.), a thin blue thread beside it; nothing moves | M3/M4 | No |
 | 7 | 0:31 | p01 "Her name is Juliane Koepcke…" | H | Juliane Koepcke, 2019, B&W, slow push; caption "Juliane Koepcke, 2019" | M12 (1/2) | No |
-| 8 | 0:40 | p02–p03 the paradox; "She will have to choose, again and again, with no one to ask" | G | Relief fly-in to the Pachitea–Yuyapichis area; two soft zones: "crash area (approx.)" and "Panguana", a line between them | RG_MAP_TREK on M3/M4 | No |
+| 8 | 0:40 | p02–p03 the paradox; "She will have to choose, again and again, with no one to ask" | G | Relief fly-in to the Pachitea–Yuyapichis area; two soft zones: "crash area (approx.)" and "Panguana", a line between them. *Trial T3:* `Ep04-Trial-TerrainFlyIn` (tilted push) replaces this only if the planned fly-in looks flat | RG_MAP_TREK on M3/M4 | No |
 | 10 | 0:50 | p04 + title | G | DECISION ALTITUDE · LANSA 508, 1971 | RG | No |
 | 11 | 0:58 | s01 "German zoologists… Peru" | H | Río Pachitea, c. 1912, slow pan; caption "Río Pachitea, c. 1912" | M10 (1/2) | No |
 | 12 | 1:03 | s02 "Maria… birds" | H | Koepcke's hermit; caption "Koepcke's hermit, named after Maria Koepcke" | M16 (1/2) | No |
@@ -99,7 +118,7 @@ mini-map is hidden.
 | 30 | 2:54 | s21–s22 presents fall; "a bright light on the wing" | R | Same cabin, later section: parcels slide from the racks, lightning; ends on the oval window, a white flash on the wing (v3: replaces AI_WING_FLASH) | AI_CABIN_STORM (2/2) | Reconstruction |
 | 32 | 3:04 | s23 "Now it's all over." | G | Black; "Now it's all over" · Maria Koepcke, as Juliane recalls · tag "remembered in several ways" | RG_QUOTE | No |
 | 33 | 3:09 | f01 "breaks apart in the air" | — | No picture of a break-up. Black, a deep low sound, then wind | — | No |
-| 34 | 3:12 | f02 "falling, in her row of three seats" | R | The canopy POV again, faster spin, then whiteness | AI_CANOPY_FALL (2/2) | Reconstruction · tag "about 3 km up · estimates vary" |
+| 34 | 3:12 | f02 "falling, in her row of three seats" | R+G | The canopy POV again, faster spin, then whiteness. G1 overlay: thin altitude scale on the right edge, amber marker drops from `~3,000 m` toward a green `CANOPY` line (small `estimates vary`); cut to white before it arrives | AI_CANOPY_FALL (2/2) + `Ep04-AltitudeDrop` (G1, replaces the tag) | Reconstruction |
 | 35 | 3:16 | f04–f05 "My eyes were streaming…" | G | White → black; "my eyes were streaming" · Juliane, 1972 | RG_QUOTE | No |
 | 36 | 3:25 | f05 HOLD 4 + f06 "on the forest floor" | S | Soft-eyes: black, then a defocused rainforest floor fades up, right side dark and narrowed, rain drops on leaves; sound first (frogs, insects, rain) | free stock (illustrative), defocused in the edit | No |
 | 37 | 3:36 | f07–f08 "upside down beneath the triple seat"; "It is still light." | R | F1: an empty row of three old airliner seats upside down in dense undergrowth under lianas, rain; the only object is the seat row | AI_SEAT_ROW_FOREST (1/2) | Reconstruction · punchline "still tied in by my seat belt" · tag "how long she lay there: her accounts differ" |
@@ -111,7 +130,7 @@ mini-map is hidden.
 | 46 | 4:31 | d04–d05 "about fifty kilometres away… nobody lives here" | G | Line crash zone → Panguana, "~50 km" + tag "~30 miles / ~50 km" | RG_MAP_TREK | No |
 | 47 | 4:37 | d06 "the night beside the seats" | R | F1: the empty seat row at night, rain | AI_SEAT_ROW_FOREST (2/2) | Reconstruction |
 | 48 | 4:41 | d07 "Christmas Day. The rain stops." | S | First light in a rainforest canopy, drops falling, mist | stock (free licence), no place caption | No |
-| 49 | 4:46 | d08–d11 "Stay with the wreck… Or follow the water" / "this forest is a roof" | G | Top-down canopy texture; a search-plane icon passes; the map below is hidden by the canopy layer | RG (+ M21 if licensed) | No |
+| 49 | 4:46 | d08–d11 "Stay with the wreck… Or follow the water" / "this forest is a roof" | G | G2 canopy cross-section (side slice, navy): on "Stay with the wreck" a plain grey seat-row block + `WRECK`; on "Or follow the water" a blue line runs away along the floor; on "this forest is a roof" a search plane crosses (`SEARCH PLANE`), its dotted view line stops at the treetops, the canopy gaps close (`CANOPY`) and everything below dims. No figure; generic forest, not the site | `Ep04-CanopySection` (G2) | No |
 | 50 | 5:06 | d12–d13 "probably would have stayed" | G | Over darkened forest; "probably would have stayed" · Juliane, 2010 | RG_QUOTE | No |
 | 51 | 5:16 | d14–d15 "a trickle of water"; "not the only one alive" | R | F1→F2: macro, a trickle of clear water over roots and leaves; hold, music out | AI_TRICKLE (1/2) | Reconstruction · WATERLINE on: "A TRICKLE" |
 | 53 | 5:29 | l02–l04 Leach | G | Lens paper card, label "Research: John Leach, survival psychology (2004–2005)" | RG_LENS | No |
@@ -126,16 +145,17 @@ mini-map is hidden.
 | 63 | 6:53 | t10–t10b king vultures; "Her mother could be here." | H | King vulture (zoo photo; caption "a king vulture"); nothing else | M19 (1/1) | No |
 | 64 | 7:06 | t11 HOLD 4 | H | Empty forest, white sky through a gap (no seat row) | M8 crop or stock (illustrative) | No |
 | 65 | 7:17 | t13 "she cannot hear them at all" | R | F3: same canopy gap, now empty sky; engine sound fades to nothing | AI_PLANE_CANOPY (2/2) | Reconstruction |
-| 66 | 7:23 | t14–t15 "abandonment"; "already dead" | G | Over the empty sky; "a boundless feeling of abandonment" · Juliane, 2021; slow fade to black (chapter pause) | RG_QUOTE | No |
+| 66 | 7:23 | t14–t15 "abandonment"; "already dead" | G | Over the empty sky; "a boundless feeling of abandonment" · Juliane, 2021; then cut to #66b for the t15 HOLD (replaces the slow fade) | RG_QUOTE | No |
+| 66b | 7:30 | t15 HOLD 3 (chapter pause) | G | G3a map beat: the route map, her small amber marker alone on the thin creek, the soft `crash area (approx.)` zone behind her; nothing else moves (slow drift only) | `Ep04-MapBeat-Alone` (G3a, RG_MAP_TREK) | No |
 | 68 | 7:37 | h01–h01b "Only the creek… the right way" | R | F2: low along the creek again, slower, darker water (the second use is changed in grade: later in the day) | AI_CREEK_WALK (2/2) | Reconstruction |
 | 69 | 7:48 | h01b HOLD 4 → h02 "She stops." → HOLD 3 | R+S | Soft-eyes: the sandal stops in the water and stays still; the call comes from off-screen left; a small sound-ring pulses at the frame edge, unexplained | AI_SANDAL_STEP (2/2) | Reconstruction |
 | 70 | 7:58 | h03–h04 "Hoatzins… her mother had taught her" | H | Hoatzin above the Río Napo; caption "a hoatzin" | M18 (1/1) | No |
-| 71 | 8:06 | h05–h07 "not from her creek… felt completely wrong" | G | Mini-map large: the creek line, the sound ring off to one side; on h06 the line stops and a dashed line hesitates toward the ring | RG_WATERLINE | No |
+| 71 | 8:06 | h05–h07 "not from her creek… felt completely wrong" | G | Mini-map large: the creek line, the sound ring off to one side; on h06 the line stops and a dashed line hesitates toward the ring. *Trial T1 (removable):* on h06 a split overlay `FATHER · follow the water` / `MOTHER · the hoatzin's call`, then back to the mini-map | RG_WATERLINE (+ `Ep04-Trial-TwoLessons`) | No |
 | 72 | 8:30 | h08 + HOLD 3 "pushes through the thicket" | R | F4: POV pushing through dense thicket toward light; leaves brush the lens; no water visible | AI_THICKET (1/1) | Reconstruction · WATERLINE "A SOUND" (dashed) |
 | 73 | 8:38 | h09 "She comes out at a river." HOLD 3 | R | F5: the thicket opens onto a wide brown river and open sky; wide, sharp, clear | AI_RIVER_OPEN (2/2) | Reconstruction · WATERLINE "THE RIVER" |
 | 74 | 8:44 | h10 "Her father gave her the water…" | H | Hoatzin (M17 second use, ~7 min after #17) | M17 (2/2) | No |
 | 75 | 8:49 | h11 "she swims, and lets the current carry her" | R | F5: eye level on the surface of a broad brown river, banks passing | AI_RIVER_DRIFT (1/2) | Reconstruction |
-| 76 | 8:54 | h12 "the first air search is called off" | G | Empty sky card; small text "First air search: called off" | RG (S15) | No |
+| 76 | 8:54 | h12 "the first air search is called off" + HOLD 2 | G | G3b map beat: her marker now on the river; a pale `SEARCH AREA` zone over the crash zone fades out as "called off" is spoken (replaces the text card) | `Ep04-MapBeat-SearchOff` (G3b, RG_MAP_TREK; S15) | No |
 | 76b | 9:01 | u01 subscribe | G | SubscribeTag card ("One real decision. Every episode." + Subscribe) over a slow canopy still | RG + M7 Panguana-Camp-2008-2 (1/2) | No |
 | 77 | 9:10 | b01 "Late one afternoon, the river grows wider." | R | F5: the river from the water, wider now, the light lower; banks further apart | AI_RIVER_DRIFT (2/2) | Reconstruction · tag "her tenth day… the eleventh, in a 2024 interview" |
 | 77b | 9:13 | b02–b03 "Something is on the bank." BEAT → "A boat." HOLD | R | F6, soft-eyes: a dark shape on a small sand beach, out of focus; on "A boat." the focus pulls slowly in: a long wooden boat with an outboard motor, a shelter on posts above | AI_BOAT_BANK (1/2) | Reconstruction |
@@ -169,7 +189,7 @@ mini-map is hidden.
 | 96b | 14:13 | a24 "Juliane had called for her mother" → a16 | G | The d01 map returns, very dark: only the soft "crash area (approx.)" zone, fading slowly; no wreck, no figure | RG_MAP_TREK | No |
 | 97 | 14:28 | a17 "She was found on the twelfth of January." HOLD 5 | H | Koepcke's hermit (M16 second use, ~13 min after #12); silence, no music | M16 (2/2) | No |
 | 101 | 14:37 | e01 Rewind cue | — | [REWIND → the riverbank, the boat] key shots backwards in ~3 s: #87 → #79 → #73 → #61 → #51 → #37 → #77b, over the water-rewind sound | (placements above, not new uses) | Reconstruction |
-| 102 | 14:49 | e02–e04 "You are seventeen… There is a boat in front of you." | R | F6: the boat on the beach in rain, slow push | AI_BOAT_BANK (2/2) | Reconstruction |
+| 102 | 14:49 | e02–e04 "You are seventeen… There is a boat in front of you." | R | F6: the boat on the beach in rain, slow push. *Trial T2 (removable):* bottom journey strip lights `CRASH → CREEK → RIVER → HUT → FOUND` in 4 s (or the 3-stop `-3` version); no days, no dates | AI_BOAT_BANK (2/2) (+ `Ep04-Trial-JourneyStrip`) | Reconstruction |
 | 102b | 15:01 | e05–e06 "But it belongs to someone else. Would you take it?" | R+G | Close on the motor and the wet stern, frozen; then the comment card | AI_BOAT_CLOSE (2/2) + RG_COMMENT | Reconstruction |
 | 105 | 15:18 | m01 memorial | G | White on black, silent, HOLD 5 | RG_REMEMBRANCE | No |
 | 106 | 15:27 | z01 "she stayed away from Peru. Then she came back." | H | Panguana 2004 (station), slow push | M6 Panguana-2004-1 (1/1) | No |

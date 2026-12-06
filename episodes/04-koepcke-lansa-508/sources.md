@@ -47,6 +47,7 @@ report (S18) and nothing else before 1992. All "official cause" wording for 1971
 | S35 | Official-channel interviews on YouTube (standard licence; leads, NOT WATCHED): RPP "Entrevista a Juliane Koepcke…" 25 Sep 2014 (a9z7wYOJvnA); SomosElComercio "La selva no es un infierno verde" 31 Oct 2014 (r6Bv96tQZS4); CNN "Plane crash survivor tells her story" 23 Mar 2014 (5q5zGwvVG90); Stifterverband "Durchfechter – Folge 13: Juliane Diller" 20 Jan 2023 (rpXNbtEvqyY); Maxim Mankevich two-part interview Apr 2023 (4M62K5MOn-Q, a0QyC356qJM); PNUD Perú "Carlos Vásquez – Administrador de la ACP Panguana" 26 Jan 2021 (LjhhPxnMnlQ) | https://www.youtube.com/watch?v=a9z7wYOJvnA (pattern for all) | Primary (her own voice), not yet heard | Her voice in Spanish and German; Moro on camera. Licence census: YouTube Data API, 10 queries, 26 Nov 2026: no CC video from an official channel (gap sweep) |
 | S36 | US Army Map Service / Defense Mapping Agency, 1:100,000 sheets "Puerto Inca" (1952) and "Yuyapichis" (1951), Perry-Castañeda Library, UT Austin; on Commons | https://maps.lib.utexas.edu/maps/topo/peru/ | Primary (map), public domain | Rivers and place names of the trek area (gap sweep) |
 | S37 | Birds of the World (Cornell Lab of Ornithology), "Koepcke's Hermit (Phaethornis koepckeae)", Neotropical Birds account, Systematics (read 27 Nov 2026), citing J. S. Weske & J. W. Terborgh, "Phaethornis koepckeae, a new species of hummingbird from Peru", *Condor* 79(2): 143–147 (1977) | https://birdsoftheworld.org/bow/historic/nb/koeher1/1.0/systematics (original description: https://digitalcommons.usf.edu/condor/vol79/iss2/1/) | Secondary (reference) citing the primary description | "The name koepckeae honors Maria Koepcke", who "devoted nearly 20 years to studying the birdlife of Peru"; type locality Cerros del Sira, Huánuco, Peru (fact-check 27 Nov 2026; the original PDF returned 403) |
+| S38 | German Wikipedia, "LANSA-Flug 508", infobox coordinates (read 7 Dec 2026) | https://de.wikipedia.org/wiki/LANSA-Flug_508 | Map-only (Wikipedia, uncited value); used by creator decision 7 Dec 2026 as no sourced coordinate was found | Crash site ~9°40′31″S 75°27′01″W, used ONLY to place the "crash area (approx.)" zone on G3/T3, never as a stated fact. No source is attached to the value; the article itself says the exact position is not reliably known. Wikidata (Q1797867) and English Wikipedia give no coordinates; ASN blocked the fetch. Conflict: LA Times distances quoted by de.wiki ("5 miles from Puerto Inca", "10 miles from the Río Pachitea", "20 miles south of Tournavista") would put the site far nearer Puerto Inca than this point (~55 km west of it) [VERIFY in LA Times 6/14 Jan 1972 or B1] |
 
 ### Books and films (leads; quotes must be checked word-for-word, page numbers needed)
 | ID | Work | Status |
@@ -82,8 +83,9 @@ en.wikipedia.org/wiki/LANSA_Flight_508 · /Juliane_Koepcke · /LANSA_(Peru) · /
 Not used (lens-finder, 26 Nov 2026): Leach 2012 "dysexecutive survivor syndrome" (*ASEM* 83:1152, doi:10.3357/asem.3199.2012) abstract read: survivors commonly show loss of initiative, stereotypy and perseveration after impact; kept out so the script does not imply the 12–14 who survived the impact "froze" (they were injured; no source on their behaviour). Leach's "10–80–10" split (*Survival Psychology*, 1994) found only in pop articles with conflicting numbers (75% vs 80%); book not opened, so not used. Klein's recognition-primed decision research: not opened; Juliane at 17 is not an expert in Klein's sense. Ep01–03 papers not reused.
 
 ## Images and footage (licence + credit line)
-Rule reminders: Juliane was 17 in 1971–72, so **no photos of her from that time** (child rule, and most are AP/Life/Bettmann
-wire images anyway). Only adult-era photos of her are usable. No photos of victims or the wreck with remains.
+Rule reminders: Juliane was 17 in 1971–72. Since 7 Dec 2026 (creator, CLAUDE.md) a photo of her from that time is
+allowed if it has a free licence or the family's written permission; the AP/Life/Stern/Bettmann press photos stay out
+(copyright). No photos of victims or the wreck with remains.
 
 | File | Source URL | Licence | Credit line to show |
 | --- | --- | --- | --- |
@@ -95,6 +97,51 @@ wire images anyway). Only adult-era photos of her are usable. No photos of victi
 | Koepcke's hermit (hummingbird named for Maria) | https://commons.wikimedia.org/wiki/File:Koepcke%27s_Hermit.jpg | CC BY-SA 3.0 | Jay Warburton, CC BY-SA 3.0 |
 | Lockheed Electra (generic), used by aeroTELEGRAPH | Flickr, Robert Sullivan (URL not yet found) | CC BY-SA 2.0 per aeroTELEGRAPH [VERIFY on Flickr] | Robert Sullivan, CC BY-SA 2.0 |
 | Satellite view of Pachitea / Shebonya / Yuyapichis / Puerto Inca | Landsat (USGS/NASA) [lead] | Public domain (US gov) [VERIFY scene] | NASA/USGS Landsat |
+
+### Free stock video (downloaded 7 Dec 2026, creator-approved; illustrative only, never captioned as Peru or the real place)
+Files in `footage/stock/` (gitignored, 4K originals). Shortlist and alternatives: `visuals/stock_shortlist.md`.
+
+| File | Shot | Source URL | Licence | Credit line to show |
+| --- | --- | --- | --- | --- |
+| ep04_s47_rain_bw_leaves_pexels7936001.mp4 (3840×2160, 16 s) | #47 night rain on leaves | https://www.pexels.com/video/black-and-white-video-of-tree-under-rain-7936001/ | Pexels License | Cesar A. Ramirez Vallejo / Pexels |
+| ep04_s65_canopy_grey_sky_pexels4405573.mp4 (3840×2160, 24 s) | #65 canopy gap, grey sky | https://www.pexels.com/video/rain-clouds-over-the-forest-4405573/ | Pexels License | K / Pexels |
+| ep04_s68_jungle_creek_pexels7366409.mp4 (3840×2160, 37 s) | #68 low jungle-creek track | https://www.pexels.com/video/flowing-water-in-a-creek-7366409/ | Pexels License | Tom Fisk / Pexels |
+| ep04_s77_river_sunset_pexels26202145.mp4 (3840×2160, 38 s) | #77 wide river in late light (Río Orteguaza, Colombia) | https://www.pexels.com/video/rio-orteguaza-caqueta-26202145/ | Pexels License | Julián Armando Santos / Pexels |
+
+### Real-media stills (downloaded 7 Dec 2026 from Wikimedia Commons, creator-approved; licences re-read via the API that day)
+Files in `footage/stills/` (gitignored), named by `visuals/real_media.md` id. Source page for each =
+`https://commons.wikimedia.org/wiki/File:<original name>`. **FLAG** = bends a soft house rule; the creator decides
+per use (creator, 7 Dec 2026: don't drop good media over a rule that can be loosened).
+
+| File (footage/stills/) | Original Commons file | Licence | Credit line to show |
+| --- | --- | --- | --- |
+| M01_, M02_LANSA-Flight_508-door-1/-2.jpg | LANSA-Flight_508-door-1.jpg, -door-2.jpg | CC BY-SA 3.0 | Schoenitzer, CC BY-SA 3.0, via Wikimedia Commons. **FLAG**: 508 identification is the uploader's only [VERIFY] |
+| M03_Puerto_Inca_1952_100k_DMA.pdf, M04_Yuyapichis_1951_100k_DMA.pdf | Puerto Inca 1952 / Yuyapichis 1951 sheets (PCL Map Collection) | Public domain | US Army Map Service / Defense Mapping Agency (public domain), via PCL Map Collection, UT Austin |
+| M05_Panguana-1971.jpg | Panguana-1971.jpg | CC BY-SA 3.0 (VRT 2012080910005558) | Maria or Hans-Wilhelm Koepcke, CC BY-SA 3.0, via Wikimedia Commons |
+| M06a–f_Panguana-2004-1/-3/-4/-5/-6/-7.JPG, M06g–h_Panguana-Lupuna-2004-1/-2.JPG | same names | CC BY-SA 3.0 | Klaus Schönitzer, CC BY-SA 3.0, via Wikimedia Commons |
+| M07a–b_Panguana-Camp-2008-2/-1.jpg, M07c–d_Panguana-Lupuna-2008-1/-2.jpg | same names | CC BY-SA 3.0 | Klaus Schönitzer, CC BY-SA 3.0, via Wikimedia Commons |
+| M07e_Panguana_night.jpg | Panguana night.jpg | CC BY-SA 4.0 | Armino87, CC BY-SA 4.0, via Wikimedia Commons |
+| M08_Rio_Llullapichis_bei_Panguana_Hochwasser.jpg | same | CC BY-SA 3.0 | Schönitzer, CC BY-SA 3.0, via Wikimedia Commons |
+| M09a_Rio_Pachitea.jpg | Rio_Pachitea.jpg | CC BY-SA 4.0 | Jharison, CC BY-SA 4.0, via Wikimedia Commons |
+| M09b_View_of_Pachitea_river.jpg (preferred, 4608 px) | View of Pachitea river.jpg | CC BY-SA 4.0 | Arkanaperu, CC BY-SA 4.0, via Wikimedia Commons |
+| M09c_Rio_Pachitea_Nueva_Honoria.JPG | Rio Pachitea, Nueva Honoria, region de Ucayali, Peru.JPG | CC BY-SA 3.0 | Petses, CC BY-SA 3.0, via Wikimedia Commons (shows boats: keep away from the boat chapter) |
+| M10_Pachitea_river_circa_1912.jpg | Photograph of the Pachitea river, circa 1912.jpg | CC BY-SA 4.0 | Lira y Gil collection (PUCP), CC BY-SA 4.0, via Wikimedia Commons |
+| M11_PLAZA_DE_PUERTO_INCA.jpg | PLAZA_DE_PUERTO_INCA.jpg | CC BY-SA 4.0 | GORDILLODELPERU, CC BY-SA 4.0, via Wikimedia Commons |
+| M12a–g_Koepcke_2019_*.jpg (7 frames incl. the cropped portrait) | Ceremonia de condecoración a la doctora Juliane Koepcke - <id>.jpg | CC BY-SA 2.0 | Cancillería del Perú, CC BY-SA 2.0, via Wikimedia Commons (people-photo set) |
+| M13_Electra_Eastern_in_flight_SDASM.jpg (550 px) | Lockheed L-188A Electra, Eastern Air Lines, in flight.jpg | Public domain | San Diego Air and Space Museum Archive |
+| M14a_Electra_Lockheed_hangar_SDASM.jpg, M14d_Electra_factory_SDASM.jpg | Lockheed L-188 Electra at Lockheed hangar SDASM.jpg; Bilstein 00386 … factory (mfr AP 2897).jpg | No known restrictions | San Diego Air and Space Museum Archive |
+| M14b_FAA_Electra_N111_63-0774D.jpg (preferred, 2806 px) | FAA Lockheed L-188 Electra N111 63-0774D.jpg | Public domain (US FAA photo) | US Federal Aviation Administration (public domain) |
+| M14c_Electra_Eastern_Desportes.jpg | Lockheed L-188 Electra Eastern Air Lines.jpg | CC BY 2.0 | Hunter Desportes, CC BY 2.0, via Wikimedia Commons |
+| M15_FLAG_GFDL_LANSA_Electra_Groves.png | LANSA Lockheed L-188A Electra.png | GFDL 1.2 | Clint Groves, GFDL 1.2, via Wikimedia Commons. **FLAG**: GFDL is not on the allowed list; if used, credit + licence link in the description; caption "a LANSA Electra, 1968" (not OB-R-941) |
+| M16_Koepckes_Hermit.jpg | Koepcke's Hermit.jpg | CC BY-SA 3.0 | Jay Warburton, CC BY-SA 3.0, via Wikimedia Commons |
+| M17a_Hoatzin_Manu_PattyHo.jpg | Opisthocomus hoazin -Manu National Park, Peru-8.jpg | CC BY 2.0 | Patty Ho, CC BY 2.0, via Wikimedia Commons |
+| M17b_Hoatzin_in_Peru_Sandoval.jpg (preferred, 3454 px) | Hoatzin in Peru.jpg | CC BY-SA 2.0 | Kate from UK, CC BY-SA 2.0, via Wikimedia Commons |
+| M17c_Hoatzin_Manu_Veronesi.jpg | Hoatzin - Manu NP - Perù 9203 (15525812066).jpg | CC BY-SA 2.0 | Francesco Veronesi, CC BY-SA 2.0, via Wikimedia Commons |
+| M18_Hoatzin_Rio_Napo_Sharp.jpg | Hoatzin (Opisthocomus hoazin) Rio Napo.jpg | CC BY-SA 4.0 | Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons |
+| M19a_King_vulture_Curitiba_zoo.jpg | Sarcoramphus papa in Jardim Zoológico de Curitiba 2.jpg (renamed from …Curitiba 003.jpg) | CC0 | Wilfredo Rodríguez (Wilfredor), CC0 |
+| M19b_King_vulture_Tambopata_VanHoutan.jpg (preferred, wild, Peru) | Cóndor de la selva o cóndor real (Sarcoramphus papa) en Bahuaja-Sonene, Tambopata, Madre de Dios, Perú.jpg | CC BY 4.0 | Kyle Van Houtan, CC BY 4.0, via Wikimedia Commons / iNaturalist |
+| M19c–d_King_vulture_Manu_Veronesi_a/b.jpg | King Vulture - Manu NP - Perù 9235 (15434639592) / (17132346248).jpg | CC BY-SA 2.0 | Francesco Veronesi, CC BY-SA 2.0, via Wikimedia Commons |
+| M20_LANSA-Flug_508_route_ref.svg (reference only, not shown) | LANSA-Flug 508.svg | CC BY-SA 3.0 | NNW / Urutseg, CC BY-SA 3.0 (only if shown) |
 
 Gap sweep (26 Nov 2026): the full candidate log, with new finds (the 508 door photos, 1951–52 DMA topo sheets, SDASM
 public-domain Electra photos, Panguana 2004–2012, hoatzin and king vulture), is in `visuals/real_media.md` (M1–M21).
