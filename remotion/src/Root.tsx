@@ -83,6 +83,7 @@ import { TurnaroundTimeline } from "./TurnaroundTimeline/TurnaroundTimeline";
 import { ShortsCompositions } from "./Shorts";
 import { ShortsEp02Compositions } from "./ShortsEp02";
 import { Ep02Compositions } from "./Ep02/compositions";
+import { Ep04Compositions } from "./Ep04/compositions";
 import { Episode02, episode02Metadata, Episode02Review, episode02ReviewMetadata, episode02Schema } from "./Ep02Edit/Episode02";
 import {
   turnaroundTimelineSchema,
@@ -2443,6 +2444,7 @@ export const RemotionRoot: React.FC = () => {
       <ShortsCompositions />
       <ShortsEp02Compositions />
       <Ep02Compositions />
+      <Ep04Compositions />
     </>
   );
 };
