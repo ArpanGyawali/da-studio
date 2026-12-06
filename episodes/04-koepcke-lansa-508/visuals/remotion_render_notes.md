@@ -43,6 +43,31 @@ OVERLAY_FORMAT=prores node scripts/render-ep04.mjs clips OneOf92   # ProRes 4444
 
 About 65 s of graphics in all: a few minutes on 4 CPUs. Outputs to punim0406 (`OUT=` to change).
 
+## 2b. Rendered locally to the VoxCPM narration (7 Dec 2026)
+
+The clips are timed to `ep04_en_v2.wav` (VoxCPM2, 14:09) and its `timeline.csv`. No new recording is needed.
+
+- Line starts come from timeline.csv.
+- Cues inside a line come from the pauses in each picked line clip (±0.2 s). faster-whisper is not installed on the
+  laptop; for word-exact cues, run `pick_takes.py`'s whisper on Spartan.
+- The Hindi dub `ep04_hi_fit2` keeps the same line starts, so the clips sit at the same places. The text in them is
+  English, though, and the in-line cues follow the English word order.
+
+Local render command: `OUT=…/footage/graphics OVERLAY_FORMAT=prores node scripts/render-ep04.mjs clips`.
+The output goes to `episodes/04-koepcke-lansa-508/footage/graphics/` (not committed). Overlays are ProRes 4444 with
+alpha; full-frame graphics are H.264.
+
+| Clip | Place at (narration time) | Length | Covers |
+| --- | --- | --- | --- |
+| Ep04-OneOf92.mov (G4) | 0:10.4 | 6.0 s | c02 "Of the ninety-two…" to 0.8 s into c03 |
+| Ep04-Trial-TerrainFlyIn.mp4 (T3) | 0:37.8 | 12.3 s | p02–p03 + pause, to s01 |
+| Ep04-AltitudeDrop.mov (G1) | 2:55.4 | 4.0 s | f02; cut to white at its end |
+| Ep04-CanopySection.mp4 (G2) | 4:26.6 | 20 s | d08–d11, into d12 |
+| Ep04-MapBeat-Alone.mp4 (G3a) | 6:50.3 | 4.5 s | end of t15 + HOLD, to h01 |
+| Ep04-Trial-TwoLessons.mov (T1) | 7:23.6 | 6.6 s | h06 |
+| Ep04-MapBeat-SearchOff.mp4 (G3b) | 8:03.5 | 7.0 s | h12 + HOLD; the zone fades on "called off" |
+| Ep04-Trial-JourneyStrip(-3).mov (T2) | 13:26.1 | 10.3 s | e02–e04 |
+
 ## 3. The map base (done 7 Dec 2026)
 
 G3a, G3b and T3 now sit on the real US DMA/NIMA J632 1:100,000 sheets, seven of them joined by
