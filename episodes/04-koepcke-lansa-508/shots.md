@@ -21,7 +21,7 @@ and never sees two AI shots of the same forest stage back to back.
 | Mode | Tag | What it is | Rules |
 | --- | --- | --- | --- |
 | Historical evidence | **H** | Real photos of real places and things (Commons stills M5–M19), the 1951–52 US Army topo sheets (M3/M4), the adult Juliane (M12, 2019), documents | Honest captions with place and year. Never captioned as the event unless it is |
-| Reconstruction | **R** | Veo clips (AI_*) | "Reconstruction" label on every placement. Never graded, captioned or cut to look like archive (no film scratches, no 4:3 crop, no date stamps). No figure that is her; no faces; nothing that reads as a body |
+| Reconstruction | **R** | Veo clips (AI_*) | "Reconstruction" label on the first AI shot of every run (any AI shot that follows a non-AI shot), held ≥3 s; also on any AI shot that could be mistaken for a real photo of the event (the wreck reveal #96). Never graded, captioned or cut to look like archive (no film scratches, no 4:3 crop, no date stamps). No figure that is her; no faces; nothing that reads as a body |
 | Information graphics | **G** | Remotion maps, the water line, quote cards, tags, the lens card, the remembrance card | Hold ≥ build + 2.5 s (+0.3 s per map label). Every location that is not exact is a soft zone with "approx." |
 | Sensory inserts | **S** | Short sound-led details: macro rain, leaves, water, texture; free stock (Pexels/Pixabay/Mixkit) or the creator's own (OWN) | Illustrative only: never captioned as Peru or as the real place. Used for holds where sound replaces narration |
 
@@ -49,8 +49,8 @@ mini-map is hidden.
 - Never: the wreck with remains, the seat rows the vultures led her to, any recovery image, figures lying still,
   any 1972 press photo, Herzog film frames, the LANSA Electra GFDL photo (M15). The Electra is always a generic SDASM
   photo captioned "a Lockheed Electra" (M13, M14), never "OB-R-941" or "LANSA".
-- Clean frame: no credits or source lines on screen (credits → pinned comment). Kept: "Reconstruction" on every AI
-  placement, disputed-fact tags, attributions, one research label for the one lens.
+- Clean frame: no credits or source lines on screen (credits → pinned comment). Kept: "Reconstruction" on the first AI
+  shot of every run (edit 9, 4 Dec), disputed-fact tags, attributions, one research label for the one lens.
 - Stills ≤2 uses, ≥90 s apart (ledger at the end). No day counter (ep03 used one).
 - Disclosure: tick YouTube "altered or synthetic content" (AI narrator + realistic Veo clips).
 
@@ -170,12 +170,12 @@ mini-map is hidden.
 | 97 | 14:28 | a17 "She was found on the twelfth of January." HOLD 5 | H | Koepcke's hermit (M16 second use, ~13 min after #12); silence, no music | M16 (2/2) | No |
 | 101 | 14:37 | e01 Rewind cue | — | [REWIND → the riverbank, the boat] key shots backwards in ~3 s: #87 → #79 → #73 → #61 → #51 → #37 → #77b, over the water-rewind sound | (placements above, not new uses) | Reconstruction |
 | 102 | 14:49 | e02–e04 "You are seventeen… There is a boat in front of you." | R | F6: the boat on the beach in rain, slow push | AI_BOAT_BANK (2/2) | Reconstruction |
-| 102b | 15:01 | e05–e06 "But it belongs to someone else. Would you take it?" | R+G | Close on the motor and the wet stern (the thumbnail-2 frame), frozen; then the comment card | AI_BOAT_CLOSE (2/2) + RG_COMMENT | Reconstruction |
+| 102b | 15:01 | e05–e06 "But it belongs to someone else. Would you take it?" | R+G | Close on the motor and the wet stern, frozen; then the comment card | AI_BOAT_CLOSE (2/2) + RG_COMMENT | Reconstruction |
 | 105 | 15:18 | m01 memorial | G | White on black, silent, HOLD 5 | RG_REMEMBRANCE | No |
 | 106 | 15:27 | z01 "she stayed away from Peru. Then she came back." | H | Panguana 2004 (station), slow push | M6 Panguana-2004-1 (1/1) | No |
 | 107 | 15:33 | z02 "Dr Juliane Diller" | H | Juliane at her decoration, 2019 (second frame of the set), colour | M12 46808728024 (2/2; ~15 min after #7) | No |
 | 108 | 15:38 | z03 "more than 2,400 hectares" | G | Panguana zone grows "186 ha → 2,400+ ha" · small "today" (source date in the edit notes: S23, read 26 Nov 2026) | RG_MAP_TREK (S23) | No |
-| 109 | 15:44 | z04 streams drying | R | F2 returns: the trickle, thinner; WATERLINE returns as a fading trickle | AI_TRICKLE (2/2) | Reconstruction |
+| 109 | 15:44 | z05 "I survived because I knew it" (v6: z04 cut; this shot now runs under z05) | R | F2 returns: the trickle, thinner; WATERLINE returns as a fading trickle | AI_TRICKLE (2/2) | Reconstruction |
 | 110 | 15:48 | z05 last line | G | "I survived because I knew it" · Juliane Koepcke, 2013 (translated), over black; the trickle sound, then silence | RG_QUOTE | No |
 | 104 | 15:58 | n01 brief next-episode teaser + subscribe (swappable take; v5 order: after memorial + coda) | H+G | 3–4 s quick visual preview of ep05 (TBD, free licence) + subtle SubscribeTag animation → end screen | TBD | No |
 
@@ -197,7 +197,7 @@ appears. FilmLook grade on all (modern, not archive).
 | --- | --- | --- | --- |
 | AI_CANOPY_FALL | sky | Looking straight down from high above a storm-dark Amazon rainforest canopy, grey cloud tearing past the lens, slow rotation, rain streaks; only cloud and trees | #1–5, #34 |
 | AI_CABIN_STORM | cabin | Interior of a 1970s propeller airliner cabin from behind two seat backs at a window; open overhead racks; wrapped Christmas parcels slide and fall; lightning; the shot ends on the oval window: a propeller engine on the wing in black cloud, a sudden white flash; no faces or heads | #28, #30 |
-| AI_SEAT_ROW_FOREST | F1 | A deserted row of three old airliner seats lying upside down in dense rainforest undergrowth under hanging lianas, rain, green-black light; the only object is the empty seat row | #37, #47 |
+| AI_SEAT_ROW_FOREST | F1 | A deserted row of three old airliner seats lying upside down in dense rainforest undergrowth under hanging lianas, rain, green-black light; the only object is the empty seat row. Camera low enough to see clearly under and around the seats: open ground and leaves beneath, seat belts hanging open and loose, no clothing, no shapes, nothing beneath or beside the row. Reject any take where a dark shape under the seats could be read as a person | #37, #47 |
 | AI_TRICKLE | F1/F2 | Macro: a thin trickle of clear water running over roots and fallen leaves on a rainforest floor | #51, #109 |
 | AI_CREEK_WALK | F2 | Low tracking shot just above a shallow forest creek, water at ankle height, roots and thorny banks, thin light; deserted | #54, #68 |
 | AI_SANDAL_STEP | F2 | Ankle height, side view: a single white sandal on one foot taps the creek bed, steps into shallow brown water, then stops and stays still; only the foot and sandal in frame | #57, #69 |
@@ -205,8 +205,8 @@ appears. FilmLook grade on all (modern, not archive).
 | AI_THICKET | F4 | Point of view pushing slowly through dense rainforest thicket toward brighter light, leaves brushing the lens, no hands, no water | #72 |
 | AI_RIVER_OPEN | F5 | Wide and sharp: dense forest opens onto a wide brown Amazon river under open grey sky, seen from a high bank | #19, #73 |
 | AI_RIVER_DRIFT | F5 | Eye level just above the surface of a broad brown river, banks of forest passing slowly; deserted | #75, #77 |
-| AI_BOAT_BANK | F6 | A long wooden boat with an old outboard motor clearly visible at the stern, pulled up on a small sand beach of a fast brown forest river at dusk, the river running away into dense forest; a palm-roofed shelter on posts above; light rain; deserted; no figure and no personal objects. Generate a version that starts out of focus and pulls focus (#77b). Thumbnail 1 frame | #77b/#80b, #102 |
-| AI_BOAT_CLOSE | F6 | Close: the wet wooden stern of a long river boat and an old outboard motor, fast brown water just behind, forest edge soft; rain; deserted. Thumbnail 2 frame | #20, #102b |
+| AI_BOAT_BANK | F6 | A long wooden boat with an old outboard motor clearly visible at the stern, pulled up on a small sand beach of a fast brown forest river at dusk, the river running away into dense forest; a palm-roofed shelter on posts above; light rain; deserted; no figure and no personal objects. Generate a version that starts out of focus and pulls focus (#77b). | #77b/#80b, #102 |
+| AI_BOAT_CLOSE | F6 | Close: the wet wooden stern of a long river boat and an old outboard motor, fast brown water just behind, forest edge soft; rain; deserted. | #20, #102b |
 | AI_SHELTER | F6/F7 | A simple open shelter with a palm-leaf roof by a forest river. (a) Inside at dusk, rain on the roof; on the plank floor the only objects are an outboard motor and a metal fuel can. (b) The same shelter at night seen from the riverbank, a low warm glow under the roof, no figure visible | #79, #88b |
 | AI_MEN_ARRIVE | F7 | Point of view from inside a dark shelter through heavy rain: three dark silhouetted men at the edge of a forest clearing, deeply out of focus, faces never visible; long lens | #85, #87 |
 | AI_MEN_BOARD | air | From behind and low: two men in work clothes climb into a small high-wing single-engine plane on a grass strip beside a river, morning; the wing edge and strut frame the top of the shot (to match the shelter's roof edge in #88b); faces not visible | #93a |

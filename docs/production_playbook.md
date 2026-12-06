@@ -21,6 +21,7 @@ production craft. Episode 01 is the worked example: `episodes/01-everest-1996/ed
 ## 2. Subscribe and engagement (creator-approved pattern)
 - **Brand signature: "the Rewind" (decided 8 Nov 2026, first used in ep02).** Just before "What would you have done?", the film rewinds: the episode's key shots run backwards in ~3 s over a tape-rewind sound in that episode's audio motif, landing on the moment of the decision (place + time), then POV/close shots put the viewer in the protagonist's position. One per episode, always at the decision question; vary the shots and the landing image, keep the device. Narration cue: a line like "So forget how you know this ends." (wording varies per episode, creator approves).
 
+- **Test (4 Dec 2026):** on one episode, drop the mid-video ask and compare the retention curve at that point with an episode that kept it (post-mortem). The fastest-growing channels in the study have no spoken ask.
 - **Mid-video spoken ask**, once, right after a big story payoff, between chapters (updated 26 Nov 2026; was: end of the first lens break):
   "Every episode, we stop at one decision like this. Subscribe, and you'll be there for the next one. Now, back to the
   mountain." The last sentence turns the tone back to tension. The `SubscribeTag` card ("One real decision. Every
@@ -35,7 +36,8 @@ production craft. Episode 01 is the worked example: `episodes/01-everest-1996/ed
 
 ## 3. Picture
 
-- **Clean frame:** no source lines, footnotes, "schematic" labels or photo credits on screen. KEEP: the
+- **Clean frame:** no source lines, footnotes, "schematic" labels or photo credits on screen (full credits go in the
+  description as well as the pinned comment, because pinned comments can disappear; 4 Dec 2026). KEEP: the
   "Reconstruction" tag on AI clips, disputed-fact tags, attributions ("according to Krakauer"), and one short research
   label per lens point ("MIT Lincoln Lab study, 1999").
 - **Quotes become punchlines:** 2–5 verbatim words over footage, attribution in small type. Paraphrase never gets
@@ -87,8 +89,9 @@ Four Shorts per episode, one decision each, each a different emotion; the long v
 ## 7. Publishing
 - **Category: Entertainment** (creator, 5 Nov 2026; episode 01 went out as Education and can be switched in Studio at any time). Language English; altered content: Yes.
 
-- Photo credits live in the **pinned comment** (post and pin immediately after publishing; re-post if it disappears);
-  the description points to it. Description < 5,000 characters.
+- Photo credits live in the **description** ("Sources & credits", author / source / licence for every item) and are
+  repeated in the **pinned comment** (post and pin immediately; re-post if it disappears). If the description would pass
+  5,000 characters, keep the photo credits there and move the reading list to a linked page.
 - Chapters, mid-roll times and the end-screen time come from the final build (`edit/chapters.txt`, `edl_table.md`) and
   must be re-synced after any narration change.
 - Upload the master named in `publish/README.md`; rename superseded masters ("…OLD-do-not-upload") rather than leave
@@ -110,13 +113,13 @@ Four Shorts per episode, one decision each, each a different emotion; the long v
 
 ## Thumbnails and titles (decided 29 Nov 2026, after ep03 CTR 1.2%)
 Why: ep01-03 thumbnails (dark AI scenes, 8-11 words, title repeating the thumbnail and giving away the ending) got 1-3% CTR. All top K2/mountain-disaster thumbnails are real, bright photos with 1-4 words. Research: `episodes/03-k2-winter-2021/research/ctr_thumbnail_research.md`. Reference design: ep03 `Ep03-Thumb2-V1.jpg` (real face left, real bright mountain right, red circle, "ONE RADIO").
-1. **Real, not AI.** Main image = a real photo (free licence or permitted), a map or a diagram. AI scenes stay inside the video, never the thumbnail.
+1. **Real or clearly illustrative.** Main image = a real photo (free licence or permitted), a map, a diagram or cutaway, or an AI image of a place or object. Never an AI person; never an AI image made to look like a real photo of the event. Breakouts in the study: an aerial island + arrow, an illustrated wreck, a route map, an aircraft cutaway with one seat circled (craft_watch_study §6).
 2. **A recognisable anchor:** the story's real person (one respectful photo taken in life; never a victim, injury or AI-altered image) and/or a mountain people know on sight, plus the name in the title where it helps.
-3. **0-3 words**, big bold sans, readable at 168x94 px; badges count toward the limit (usually drop them).
-4. **Never tell the ending.** No "he survived / he didn't". Show the object or moment of the decision (e.g. "ONE RADIO"), not the outcome.
+3. **0-4 words, with the number when there is one** ("LEFT ALONE 18 YEARS", "1 SURVIVOR"), big bold sans, readable at 168x94 px; badges count toward the limit (usually drop them). Never an insider phrase the viewer cannot understand before watching.
+4. **Never tell the cost or the how.** Survival may be stated when it is the famous premise of the story (a known sole survivor); never reveal who else lived or died, or how they got out. Show the object or moment of the decision (e.g. "ONE RADIO").
 5. **Title and thumbnail split the job:** thumbnail = person/place/object, title = the question or the moment. Never the same words in both.
 6. **Daylight and high contrast:** white snow, blue sky, one red or orange accent. No all-dark night scenes.
 7. **One focal point.** A red circle or arrow only on a real photo, pointing at the real place, and never around unrelated real people.
-8. **Titles <= 55 characters**, plain English, clear subject and verb, facts checked (e.g. "day" vs "night").
+8. **Titles: number or extreme fact + situation + held-back consequence**, plus the searched name or event where it helps (in the title or after a colon). Up to ~70 characters if the first 40 carry the hook. Plain English, clear subject and verb, facts checked. Do not avoid a phrase because competitors use it; it is often the search demand.
 9. **Every upload: Test & Compare with 3 genuinely different versions**, left alone ~2 weeks; judge on watch time share and CTR per traffic source, not the first days. Log the winner in the episode's publish/README.md.
 10. Credit every photo used in the thumbnail in the description and pinned comment.

@@ -1,6 +1,6 @@
 # Script: LANSA 508, Christmas Eve 1971: the girl who woke up in the air
 
-Status: **draft v5** (v4 writing-voice pass + 27 Nov edits from the creator's pasted notes: lens 1 ~25–30 s, wreck reveal, a17b hummingbird line, z04 narrowed, teaser after memorial + coda; v5 lines marked <!-- v5 -->), 26 Nov 2026. Line-level only: same structure, facts, order and sources as
+Status: **v6** (6 Dec 2026: EP04_EDITS 1–9 applied with the pause values from PAUSE_REVIEW.md; narration recorded with VoxCPM2 from this text) · was **draft v5** (v4 writing-voice pass + 27 Nov edits from the creator's pasted notes: lens 1 ~25–30 s, wreck reveal, a17b hummingbird line, z04 narrowed, teaser after memorial + coda; v5 lines marked <!-- v5 -->), 26 Nov 2026. Line-level only: same structure, facts, order and sources as
 v3 (snapshot `research/script_v3.md`). Not creator-rewritten. Not fact-checked. Earlier: `research/script_v2.md`, `research/script_v1.md`.
 Length: **~1,970 spoken words** (v3: 1,933; +2%) → about 16:10 of programme at a flat 150 wpm + 0.4 s between lines +
 written beats/holds + title card + memorial; the 20 s end screen comes on top. Line times below are still v3's: re-time
@@ -96,24 +96,23 @@ no narration) `[DROP MUSIC]` `[NO MUSIC]` `[ROOM]` `[QUESTION]`. Strip all cues 
 
 ---
 
-## Titles (3) (under 60 characters; avoid the saturated "fell 10,000 ft / two miles / girl who fell from the sky")
-1. **She Survived the Fall. Then She Refused the Boat.** (49) — the "and then" twist. **Recommended.** The script makes
-   the real circumstances clear, so the title is honest: she says why (b14–b15: someone else's; not sure she could handle
-   it), the rain keeps her in the hut (b16), and the men's return is luck (b17, w14b). Proven at r03 (~2:00), paid at b14.
-2. **She Could Have Taken the Boat. She Didn't.** (42) — the withhold (R7); same proof points.
-3. **The Only Forest on Earth She Was Ready For** (42) — the paradox (R1); proven at p02. Strong after watching, weak in browse.
-First line of the description, for search: "LANSA 508 · Juliane Koepcke".
+## Titles (v6, audit 4 Dec: search words + what is new; her name in the title or the first description line)
+1. **She Fell 3 km Into the Amazon. The Hard Part Came Next** (54) — the fall is the search hook; the promise is the
+   walk, which is what the film is about. **Recommended.**
+2. **[N] Days Alone After Falling From a Plane: The Juliane Koepcke Story** (≤62; N from sources.md) — name search.
+3. Kept for later or a Short: "She Survived the Fall. Then She Refused the Boat." (v5's title 1; works once viewers know her.)
+First line of the description, for search: "LANSA 508 · Juliane Koepcke". (Not the Hindi audio line: ep01's
+description opened with it and its search snippet was wasted.) Category: Entertainment (ep03 was set to Film & Animation by mistake).
 
-## Thumbnail concepts (3) (≤4 words; no photo of her at 17; no wreck with remains; nothing that reads as a body)
-1. **The boat (wide).** An empty long wooden boat pulled up on a small beach of a dark brown river, an old outboard motor
-   clearly visible at the stern; the river runs away into dense forest; light rain, dusk; deserted, no figure, no
-   personal objects. Text: **"NOT HER BOAT"**. AI still (from AI_BOAT_BANK, thumbnail variant): disclose.
-   **Recommended** with title 1 or 2.
-2. **The boat (close).** Closer view: the motor and the wet wooden stern, the fast river just behind, forest edge
-   soft; little or no text (if any: "NOT HERS"). Same clip family, disclose. A/B test against 1.
-3. **The water line.** The 1951 US Army topo sheet (M3/M4, public domain), dark grade; one thin blue line that thickens
-   from a tiny "x" to a big river. Text: "TWO LESSONS". No AI label (map). Pairs with title 3.
-Never: any 1971–72 photo of her (child rule; wire images), the LANSA Electra GFDL photo (M15), Herzog film frames.
+## Thumbnails (v6, for YouTube Test & Compare; 0–4 words; no photo of her at 17; no wreck; nothing that reads as a body)
+1. **The river from above.** A free-licence aerial photo of a brown Amazon river through unbroken forest; one yellow
+   arrow at a bend. Text: **"[N] DAYS ALONE"** (or "ALONE" if N is unsettled). Real photo, no AI label needed.
+   **Recommended.**
+2. **3 KM DOWN.** A simple cutaway of a three-seat row high over the canopy (graphic, not a photo of the event).
+   Text: **"3 KM DOWN"**. A diagram is allowed by the 4 Dec thumbnail rules (playbook rule 1).
+3. **The water line.** The 1951 US Army topo sheet (M3/M4, public domain), dark grade; one blue line thickening from a
+   tiny "x" to a big river. Text: "FOLLOW THE WATER" or none. No AI label (map).
+Never: any 1971–72 photo of her (child rule; wire images), the LANSA Electra GFDL photo (M15), Herzog film frames, an AI frame.
 
 ## The paradox line (said once, at ~0:37; R1)
 > The forest below her is the one forest on Earth she was ready for. (p02)
@@ -170,7 +169,7 @@ New small loop roughly every 60–90 s; none answered within 60 s except the pla
 [BLACK] [ROOM: high wind only, no music] [SIGNATURE SOUND: none yet; water enters only at d14]
 > **c01** `0:00` Christmas Eve, 1971. High over the Amazon, a girl wakes up in the air. (S1) <!-- v4 -->
 [On-screen tag: "her account, 1972"]
-> **c02** `0:05` She is seventeen, still belted to her row of seats. (S1, S5)
+> **c02** `0:05` She is seventeen, still belted to her row of seats. Of the ninety-two people on board, she is the only one who will come home. (S1, S5, S20) <!-- v6: stakes moved up from p01 (audit 4 Dec) -->
 > **c03** `0:10` Two nights ago, she danced at her graduation ball. (S6)
 > **c05** `0:14` She later said: "I saw trees below me, and I thought I was dreaming." (S1) <!-- v4: delivery tags only -->
 [On-screen punchline: "I thought I was dreaming" · Juliane Koepcke, January 1972] [BEAT 0.5]
@@ -206,10 +205,9 @@ on-screen tag "her account, 1972" on c01.
 
 ### Promise line (before the title)
 <!-- CREATOR APPROVES WORDING: promise line (new wording; not "This is the story of…"); p03 reworded in v3 -->
-> **p01** `0:31` Her name is Juliane Koepcke. Of the ninety-two people on board, she is the only one who will come home. (S20)
+> **p01** `0:31` Her name is Juliane Koepcke. <!-- v6: the 92 moved to c02 -->
 > **p02** `0:40` And the forest below her is the one forest on Earth she was ready for. (S6, S7, S16)
 > **p03** `0:46` She will have to choose, again and again, with no one to ask. (S1, S6, S10) <!-- v4 -->
-> **p04** `0:50` Before the end, you will choose with her. <!-- v4: delivery tags only -->
 [TITLE CARD: DECISION ALTITUDE · LANSA 508, 1971] [HOLD 4]
 (Add "Audio also in Hindi (हिंदी)" on the title card only once the Hindi track is uploaded.)
 
@@ -282,7 +280,7 @@ on-screen tag "her account, 1972" on c01.
 > **f11** `3:55` Nobody can fully explain how she lived. (S1, S9)
 > **f11b** `3:58` In 1972, she thought her seat had hit "a bendy part of a tree", and fallen down through the vines. (S1)
 > **f12** `4:06` Years later, she put it another way: "I hadn't left the plane. The plane had left me." (S9)
-[On-screen punchline: "The plane had left me" · Juliane, 2021] [HOLD 2]
+[On-screen punchline: "The plane had left me" · Juliane, 2021] [HOLD 3: slow push; the punchline fades out, then forest]
 
 ---
 
@@ -319,7 +317,7 @@ on-screen tag "her account, 1972" on c01.
 ### Lens 1, part B (over her first steps)
 > **l05** `5:45` His conclusion: a survival plan has to be made before the danger, so it is ready when the danger comes. (R3: SAS as a "temporal buffer, enabling a survival response to be prepared prior to facing a life-threatening event") <!-- v5 -->
 > **l07** `5:58` Juliane did not have to invent a plan, hurt and half-blind. Her father had given her one, years before. It could not keep her safe. But it gave her a direction. (S6, S7, R3)
-[HOLD 1.5]
+[HOLD 2: the diagram's arrow travels downstream]
 
 ---
 
@@ -352,7 +350,7 @@ on-screen tag "her account, 1972" on c01.
 > **t14** `7:23` She later said that what she felt was "not fear, but a boundless feeling of abandonment". (S9)
 [On-screen punchline: "a boundless feeling of abandonment" · Juliane, 2021]
 > **t15** `7:30` She understood that, to the world, she was already dead. (S30) <!-- v4: delivery tags only -->
-[HOLD 2] [Natural chapter pause (no ad); ads can be added later here]
+[HOLD 3: G3 map beat: her marker alone on the creek] [Natural chapter pause (no ad); ads can be added later here]
 
 ---
 
@@ -383,13 +381,7 @@ exists; otherwise a far rough call from a CC0 library, never captioned as a hoat
 > **h10** `8:44` Her father gave her the water. Her mother gave her the river. (S6, S7)
 > **h11** `8:49` Where the water is deep, she swims, and lets the current carry her. (S1)
 > **h12** `8:54` Around this time, without her knowing, the first air search is called off. (S15) <!-- v4 -->
-[HOLD 2: empty sky over the river] [Natural chapter pause]
-
-### Mid-video subscribe (right after the river payoff h09–h10 and the chapter end, between scenes)
-<!-- CREATOR APPROVES WORDING: mid-video subscribe (wording unchanged from v1; position as v2). Creator decision §D-2 (26 Nov):
-one ask straight after a big payoff, not in the first 3 min, never inside a tense scene. -->
-> **u01** `9:01` Every episode, this channel follows one real decision, from the inside. If that is the kind of story you want, subscribe. (SubscribeTag card rides these words)
-[PAUSE]
+[HOLD 2: G3 map beat: the search area fades while her marker is on the river (GRAPHICS_PROPOSAL.md)] [Natural chapter pause]
 
 ---
 
@@ -461,6 +453,12 @@ question, with no study. The freed time goes to silence below.)
 [On-screen punchline: "it would not have been possible" · Juliane, 2018 (translated)]
 > **w14b** `12:09` Their lessons brought her to the river. But the men coming back? Nobody could plan that. (S6, S2) <!-- v4 -->
 [HOLD 2]
+
+### Mid-video subscribe (v6: moved from 9:01, after the main loop is paid and before the aftermath; audit 4 Dec)
+<!-- CREATOR APPROVES WORDING: mid-video subscribe (wording unchanged). Still follows §D-2: straight after a big payoff
+(w14–w14b), not in the first 3 min, not inside a tense scene. No longer sits in front of the boat reveal. -->
+> **u01** `12:12` Every episode, this channel follows one real decision, from the inside. If that is the kind of story you want, subscribe. (SubscribeTag card rides these words)
+[PAUSE]
 
 ---
 
@@ -547,12 +545,10 @@ question is the review's sharper version. Creator may append "What would you hav
 
 ### Coda: what the forest became for her (R14)
 [MUSIC IN: air] [Picture: Panguana 2004–2008 (M6, M7), Juliane 2019 (M12, B&W optional)]
-> **z01** `15:27` For years after the crash, she stayed away from Peru. Then she came back. (S7)
+<!-- v6: z01 cut (→ Short, with z03 and z04). Audit 4 Dec: fewer moves after the question. -->
 <!-- Panguana figure: S23 (panguana.de home page, read 26 Nov 2026) ">2,400 ha". Re-check the page before upload. --> <!-- factcheck: S23 re-read 27 Nov 2026: "von ursprünglich 186 auf über 2.400 Hektar (24 km²)" (also "ca. 2.400 Hektar" elsewhere on the page) -->
 > **z02** `15:33` Today she runs Panguana, the station her parents built, as Dr Juliane Diller. (S6, S23)
-> **z03** `15:38` It protects more than 2,400 hectares of the forest that kept her alive. (S23)
-<!-- CREATOR APPROVES WORDING: z04 narrowed (v5): her own account, Panguana area only, not the whole Amazon -->
-> **z04** `15:44` Around Panguana, she has said, small streams like the ones that led her out are drying up. The forest can no longer hold the water. (S16) <!-- factcheck fix, creator accepted 27 Nov -->
+<!-- v6: z03 and z04 cut (→ Short). The water line's last return moves to z05. -->
 [WATER LINE returns for the last time: a thin trickle on the map, fading]
 > **z05** `15:48` "I owe my life to that forest," she has said. "I survived because I knew it." (S31) <!-- v4: delivery tags only -->
 [On-screen punchline: "I survived because I knew it" · Juliane Koepcke, 2013 (translated)]
@@ -560,8 +556,8 @@ question is the review's sharper version. Creator may append "What would you hav
 
 ### Next episode teaser + subscribe (v5 order, creator 27 Nov: after the memorial and coda; brief, not a narration segment)
 <!-- CREATOR APPROVES WORDING: teaser line. Record as a SEPARATE TAKE, swappable once ep05 (an aviation story) is chosen. -->
-> **n01** `15:58` Next time: another flight, and [HOOK SLOT: ep05, ≤10 words; default "a decision nobody could have predicted"]. Subscribe, so you are there for it. <!-- v5 -->
-[Picture: 3–4 s quick visual preview of ep05; subtle SubscribeTag animation] → end screen (20 s, on top of the runtime)
+<!-- v6: n01 is no longer narrated (audit 4 Dec). Its words move to the end screen as text: -->
+[END SCREEN (20 s): z05's trickle sound fades under it. Text: "NEXT: [ep05, ≤6 words]" on the video element; subscribe button element. No narration.]
 (v3: z01 Herzog line cut with its verify mark; the near-miss can go to a Short.)
 
 ## Viewer questions answered (landscape §3)
@@ -591,7 +587,7 @@ Not answered on purpose: what she ate beyond the sweets (t02 is enough); the raf
   the curiosity line; ~0:38 the paradox and the main loop; re-hook inside 1:00–3:00 (~1:41, the boat); a new loop every
   ~60–90 s; three hopes go one by one (planes ~6:09, mother ~6:26, creek ~7:11); the boat is a slow reveal with the
   shortest lines of the film; the aftermath ends on Maria in silence, the strongest note into the Rewind.
-- **Subscribe placement:** mid-video u01 after h12 (as v2). Closing n01 after the question and comment card, before the memorial (playbook §2).
+- **Subscribe placement (v6):** mid-video u01 after w14b (~12:12), moved off the boat reveal. Closing ask on the end screen only (edit 4); no narrated n01.
 - **Numbers before DP1 (R6):** 17, 92, "about ten" (days, r01), fifteen minutes, ~50 km (+ "about 3 km" on screen).
   v2's "four in the afternoon" is gone.
 - **"No source says" lines:** one (a23). R10 allows two.
@@ -603,7 +599,7 @@ Not answered on purpose: what she ate beyond the sweets (t02 is enough); the raf
 - **The boat is honest:** no line says she chose to wait for rescue (b13 she wants to push on; b16 the rain keeps her;
   b17 she cannot know anyone will come); no line says the boat would have saved her (r02, b09 only list what is there);
   no study is used to judge her choice; the viewer judges it (e06).
-- **If the narration runs long, cut in this order:** a02b, d03, w06b, z01 (s03, t03, u02, t05b already cut in v3 to hold the length). Keep h10 and b09–b10.
+- **If the narration runs long, cut in this order:** a02b, d03, w06b (s03, t03, u02, t05b cut in v3; z01, z03, z04, p04, n01 cut in v6). Keep h10 and b09–b10.
 - **Cut from this draft (can come back, or go to Shorts):** lens 2 in both versions (R5 penalty kicks, R6 protected values); the raft/cake myths; Herzog
   (z01 v2); "two more men" (S1); her father's 2010 letter and the "Panguana candle" (S6); the father's belief that Maria
   lived "nearly two weeks" (S6: it would read as blame on the search); the 1970 crash's lone survivor's name (S18);

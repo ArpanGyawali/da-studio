@@ -23,7 +23,8 @@ Goal: a ranked backlog so every episode is a story people already search for and
 
 ## Rules
 - Never copy titles from other channels verbatim; learn the pattern.
-- Keep the first 10–15 episodes in the Himalaya unless the user says otherwise.
+- Himalaya first, but a story with a strong outlier signal elsewhere (aviation, sea, jungle, cold) may outrank it (4 Dec 2026).
+- Also run the YouTube search with relevanceLanguage=hi and a Hindi query; record Hindi outliers (the Hindi aviation niche is proven: REVEALING EYES, 6M subs).
 
 ## Timing and current events (creator, 5 Nov 2026)
 - Before ranking, research what is in the news now and over the next 60 days (fresh disasters, rescues, investigation reports, film/series releases, round anniversaries), and pull the last 3–6 months of Wikipedia pageviews for each candidate: a rising curve beats a high flat one.

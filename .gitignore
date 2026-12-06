@@ -53,3 +53,6 @@ episodes/*/dub_hi/**/*.wav
 episodes/*/dub_hi/**/*.flac
 episodes/*/dub_hi/*.m4a
 episodes/*/visuals/gemini_refs/
+
+# VoxCPM2 render output when run from scripts/voxcpm (takes are bulk files: punim0406)
+scripts/voxcpm/out/

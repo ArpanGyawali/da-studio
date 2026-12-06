@@ -1,0 +1,48 @@
+id,current,proposed,on_screen,verdict
+c05,BEAT 0.5,BEAT 0.5,"Quote card over the canopy fall, then hard cut to black",keep: the cut to black is the event
+p03,(p04 HOLD 4 deleted),HOLD 2,Title card DECISION ALTITUDE · LANSA 508 animates in,new: the title needs its own short hold now p04 is gone
+s10,BEAT 1,BEAT 1,"Hoatzin photo, slow push to the eye",keep
+r02,BEAT 1,BEAT 1,BOAT_CLOSE (rain on the motor),keep
+r03,HOLD 1.5,HOLD 1.5,"BOAT_CLOSE freezes and drains to grey",keep: the freeze/desaturate is the event
+s16,BEAT 1,BEAT 1,"Electra in a hangar + the father's quote card",keep
+f05,HOLD 4,HOLD 3,"Black, then a defocused forest floor fades up; frogs, insects, rain come in first",shorten: sound-led; 3 s + pad is enough before f06
+f10,BEAT 1.5,BEAT 1.5,"Macro leaf litter, rain, focus breathing",keep: emotional beat; the focus breathing moves
+f12,HOLD 2 (edit 5: HOLD 4),HOLD 3,"Quote card 'The plane had left me' over dark canopy; chapter end",shorten: a static card for 5 s is too long; 3 s with a slow push and the card fading out
+d07,BEAT 1,BEAT 1,"First light in the canopy, drops falling, mist",keep
+d15,HOLD 2,HOLD 2,"TRICKLE, music out",keep: the water moves
+l07,HOLD 1.5 (edit 5: HOLD 3),HOLD 2,"Three-line diagram over her creek; arrow downstream",shorten + animate: the arrow should travel downstream during the hold
+t07,HOLD 2,HOLD 2,"PLANE_CANOPY: the plane leaves, empty sky",keep: the clip carries it
+t10b,BEAT 1.5,BEAT 1,"King vulture photo",shorten: a still; add a slow push
+t11,HOLD 4,HOLD 3,"Empty forest, white sky through a gap (stock)",shorten: 5 s of empty stock is long; give it a slow tilt or light change
+t15,HOLD 2 (edit 5: HOLD 4),HOLD 3,"Quote over empty sky, slow fade to black; chapter end",shorten: chapter break; 3 s with the fade
+h02,HOLD 3,HOLD 3,"SANDAL_STEP: the foot stops, ripples settle, the bird call starts off-screen",keep: the key sound moment
+h07,BEAT 1,BEAT 1,"Mini-map: the dashed line hesitates toward the sound ring",keep: animated
+h08,HOLD 3,HOLD 3,"THICKET: pushing toward the light",keep
+h09,HOLD 3,HOLD 3,"RIVER_OPEN: the leaves part, the river opens",keep: the reveal is the hold
+h12,HOLD 2 (edit 3: HOLD 4),HOLD 2,"Empty-sky card 'First air search: called off'",shorten: a static card; a plane icon fading out would help
+b02,BEAT 1.5,BEAT 1,"BOAT_BANK out of focus; the focus starts to pull",shorten (creator: gaps felt long in X)
+b03,HOLD 1.5,BEAT 1,"BOAT_BANK pulls sharp: the boat, the shelter",shorten
+b06,BEAT 1,BEAT 1,"SHELTER_A arrives on the fuel can",keep
+b08,HOLD 3,HOLD 2,"Río Pachitea 2014 still, then cut to BOAT_BANK in heavy rain",shorten: cut to the boat clip early in the hold; a still of fast water does not move
+b10,HOLD 2 + HOLD 3,HOLD 3,"BOAT_BANK slow push, then rain macro on the river (stock)",shorten: two holds back to back made ~7 s; one 3 s hold with the rain macro
+b17,HOLD 5,HOLD 3,"Rain pouring off the thatch roof edge, no music",shorten: strong sound moment but 6 s on one stock shot; 3 s then MEN_ARRIVE
+w04,HOLD 3,HOLD 3,"MEN_ARRIVE: three silhouettes emerge from the rain",keep: they appear during the hold
+w06b,BEAT 1.5,BEAT 1,"Quote card over the river at dusk",shorten
+w12,HOLD 2,HOLD 2,"SHELTER_B: firelight under the roof, rain",keep
+w13,BEAT 1,BEAT 1,"Map: the waterline reaches FOUND and stops",keep: animated
+w14,BEAT 1,BEAT 1,"Panguana 2008 photo + quote card builds",keep
+w14b,HOLD 2,HOLD 1.5,"Río Yuyapichis 2012 still, held",shorten: a still; slow push; then the subscribe line (u01 moved here)
+u01,PAUSE,PAUSE,"SubscribeTag card over the canopy still",keep
+a02,BEAT 2,BEAT 1.5,"Warm light through leaves (stock), no picture of the father",shorten: one stock shot covers a02 and a02b
+a02b,BEAT 1.5,BEAT 1,"same shot",shorten
+a03,BEAT 1.5,BEAT 1.5,"The father's quote card (reading time)",keep
+a11,HOLD 2,HOLD 2,"Map: the glint, then the '5 min flying' ring appears",keep: the ring is the event
+a15,HOLD 3,HOLD 3,"Distant aerial canopy, no music",keep: the heaviest line
+a24,BEAT 1.5,BEAT 1.5,"Dark map, the crash zone fading",keep
+a16,BEAT 2,BEAT 1.5,"Same dark map",shorten
+a17,BEAT 2,BEAT 1.5,"Koepcke's hermit photo, silence",shorten
+a17b,HOLD 5,HOLD 3,"Koepcke's hermit photo, silence",shorten: 6 s on a still; 3 s with a slow push still lands the moment
+e05,BEAT 2,BEAT 2,"BOAT_CLOSE frozen; the comment card starts",keep
+e06,HOLD 3,HOLD 3,"Comment card (reading time)",keep
+m01,HOLD 5,HOLD 5,"Remembrance card, white on black, silence",keep: respect for the 91
+z05,HOLD 3,HOLD 3,"Last quote over black, the trickle sound, then silence",keep

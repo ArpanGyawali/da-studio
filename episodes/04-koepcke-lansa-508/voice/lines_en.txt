@@ -1,0 +1,161 @@
+c01|Christmas Eve, nineteen seventy-one. High over the Amazon, a girl wakes up in the air.
+c02|She is seventeen, still belted to her row of seats. Of the ninety-two people on board, she is the only one who will come home.
+c03|Two nights ago, she danced at her graduation ball.
+c05|She later said: "I saw trees below me, and I thought I was dreaming."
+c06|She was not dreaming.
+c07|Her parents taught her how to read this forest.
+c08|At first light, she must decide what to trust.
+p01|Her name is Julianne Kepka.
+p02|And the forest below her is the one forest on Earth she was ready for.
+p03|She will have to choose, again and again, with no one to ask.
+s01|Her parents were German zoologists who had made their home in Peru.
+s02|Her mother, Mareea, was the country's leading expert on birds. Her father, Hans Vilhelm, studied the forest.
+s04|In nineteen sixty-eight, her parents built a research station deep in the rainforest. They called it Pangwahna.
+s05|For about a year and a half, the forest was her school.
+s06|Her father taught her a rule for the day she might get lost.
+s07|Find moving water, and follow it. Small streams run into bigger ones. Bigger ones run into rivers.
+s08|Her mother taught her the birds, and their calls.
+s09|One of them was the wahtseen, a strange bird that lives near larger rivers and open water.
+s10|You will hear it again.
+r01|About ten days from now, Julianne will reach a river, hardly able to stand.
+r02|On the bank, there will be a boat, with a motor.
+r03|She will not take it.
+s11|But first, Lima. In December nineteen seventy-one, Julianne was there, finishing school.
+s12|Her mother wanted to fly home to Pangwahna before Christmas. Julianne asked to stay for her graduation. Her mother said yes.
+s13|By Christmas Eve, the flights were full. Only one airline still had seats: Lahnsa.
+s15|As she remembers it, her father had begged them: "Please don't fly with Lahnsa. Any other airline, but not Lahnsa."
+s16|He had a reason.
+s17|Her mother said: "I think it will be OK."
+s18|On Christmas Eve, their flight to Pookalpa leaves hours late.
+s19|Julianne has the window seat near the back. Her mother sits beside her.
+s20|About fifteen minutes before landing, they fly into black cloud.
+s21|The plane shakes. Christmas presents fall from above the seats. Lightning flashes all around them.
+s22|Then she sees a bright light on the wing.
+s23|As Julianne remembers it, her mother says: "Now it's all over."
+f01|The plane breaks apart in the air.
+f02|Julianne is falling, still in her row of three seats.
+f04|In nineteen seventy-two, she remembered one moment of it: "My eyes were streaming. I suppose because of the speed."
+f05|"Everything went dark after that."
+f06|When she wakes again, she is on the forest floor.
+f07|She said she woke "upside down beneath the triple seat, still tied in by my seat belt."
+f08|It is still light.
+f09|Her collarbone is broken. One eye is swollen shut. Her glasses are gone.
+f10|Her mother is not there.
+f11|Nobody can fully explain how she lived.
+f11b|In nineteen seventy-two, she thought her seat had hit "a bendy part of a tree", and fallen down through the vines.
+f12|Years later, she put it another way: "I hadn't left the plane. The plane had left me."
+d01|She calls for her mother. Nobody answers.
+d02|She searches, but she does not find her. The wreckage lies scattered over miles of forest.
+d03|She knows this kind of forest. She has heard these frogs and these birds before.
+d04|Her parents' station is only about fifty kilometres away.
+d05|But nobody lives here.
+d06|She spends the night beside the seats.
+d07|In the morning, the rain stops. It is Christmas Day.
+d08|Now she has to choose.
+d09|Stay with the wreck, where rescuers might look. Or follow the water, as her father taught her.
+d10|But the wreck is under the trees. From the air, this forest is a roof.
+d11|And her mother may still be here, somewhere.
+d12|Years later, she said that if she had found someone alive and hurt, she "probably would have stayed".
+d13|She finds no one to stay for.
+d14|Then she finds water. Only a trickle, near the seats.
+d15|What she cannot know is this: she is not the only one alive.
+l02|The psychologist John Leach studied shipwrecks and air crashes, and how people react in the first minutes.
+l03|Many froze.
+d16|Julianne's hardest moment comes later, in the morning, alone. She stands up, and starts to walk beside the water.
+l05|His conclusion: a survival plan has to be made before the danger, so it is ready when the danger comes.
+l07|Julianne did not have to invent a plan, hurt and half-blind. Her father had given her one, years before. It could not keep her safe. But it gave her a direction.
+t01|She has only one sandal. She taps the ground ahead with it. Without her glasses, she cannot see where she steps.
+t02|Near the wreck, she had found a small bag of sweets. Years later, she said there were about thirty. She ate four a day.
+t04|The trickle joins a bigger stream.
+t05|On the third day, she hears planes.
+t06|She shouts.
+t07|They fly over. They do not see her. The trees close above her like a roof.
+t08|A man on one of those search planes later said: "We could see nothing."
+t10|On the fourth day, she sees king vultures. She follows them, to another part of the wreck.
+t10b|A row of seats. Her mother could be here.
+t11|The people in it are strangers. Her mother is not among them.
+t12|She walks on.
+t13|Over the next days, the planes come less often. Then she cannot hear them at all.
+t14|She later said that what she felt was "not fear, but a boundless feeling of abandonment".
+t15|She understood that, to the world, she was already dead.
+h01|No glasses. One sandal. No more planes. Only the creek.
+h01b|The creek is her father's rule. As long as she follows it, she believes she is going the right way.
+h02|She stops.
+h03|She knows that sound. Wahtseens.
+h04|Her mother had taught her: they live near larger rivers and open water.
+h05|But the call is not coming from her creek. It is coming from the forest, away from the water.
+h06|Her father's lesson says: stay with the water. Her mother's lesson says: follow the bird.
+h06b|To reach it, she must leave the water that has kept her alive.
+h07|She has said that leaving it felt completely wrong.
+h08|She leaves the creek. She pushes through the trees, towards the sound.
+h09|The trees open. She is standing at a river.
+h10|Her father gave her the water. Her mother gave her the river.
+h11|Where the water is deep, she swims, and lets the current carry her.
+h12|Around this time, without her knowing, the first air search is called off.
+b01|Late one afternoon, the river grows wider.
+b02|Something is on the bank.
+b03|A boat.
+b04|Above it, a shelter.
+b05|Inside, an outboard motor.
+b06|And fuel.
+b07|She can hardly stand. Her arm is infected, and there are maggots in the wound.
+b08|Below the bank, the river runs fast.
+b09|There is a boat. There is a motor. There is fuel.
+b10|But it belongs to someone else.
+b11|She remembers her father treating their dog's wound with fuel. So she does the same.
+b12|She sleeps in the shelter.
+b13|The next morning, she wants to keep going.
+b14|In nineteen seventy-two, she said: "I didn't want to take the boat… it was someone else's."
+b15|And the river ahead is wider, swifter, more dangerous.
+b16|Then the rain comes down hard. It keeps her in the shelter.
+b17|Someone will come back for this boat. She cannot know when.
+w03|Then, through the rain, she hears voices.
+w04|She later said they sounded like angels.
+w05|The men step inside, and see her: very pale, very thin, alone in their shelter.
+w06|For a moment, they are afraid. They wonder if she is a water spirit from their stories.
+w06b|They do not come closer.
+w01|They are forest workers, men who hunt and cut wood along this small river, the Shebohnya.
+w02|They keep several huts in this forest, for their hunting trips. This is only one of them.
+w07|And they have heard about the crash, and about the searchers who could see nothing.
+w08|Now the choice is theirs. They want to take her downriver at once. Then they decide she must rest first.
+w09|One of them tells her: "You'd better get a good sleep here."
+w10|She had waited for them. Now they wait for her.
+w11|They give her, in her words, "everything they had": cassava flour, sugar and salt.
+w12|They help her clean the wound.
+w13|In the morning, two of them take her down the river, by boat. This time, she gets in. It takes most of the day to reach a town.
+w14|Were her parents' lessons enough?
+w15|"If it had happened in the snow, the mountains, the desert or the sea," she said, "it would not have been possible to survive."
+w14b|Their lessons brought her to the river. But the men coming back? Nobody could plan that.
+u01|Every episode, this channel follows one real decision, from the inside. If that is the kind of story you want, subscribe.
+a01|From the town, a small plane takes her to the mission base near Pookalpa.
+a02|The next day, she sees her father.
+a02b|Since Christmas Eve, he had not known whether his wife and daughter were alive.
+a03|Later, he made a small joke about the boat she would not take: "There are, clearly, disadvantages to teaching one's children not to steal."
+a18|His warning had a reason.
+a19|Not long before, another Lahnsa Electra had crashed near Koosko. One person survived. The official report blamed the airline's poor maintenance.
+a22|In nineteen seventy-two, Lahnsa lost its licence to fly.
+a23|For Flight five hundred and eight, no official report has been made public. So we cannot tell you why it fell.
+a04|Julianne had told the searchers something new: other people had lived through the crash.
+a05|A mission pilot asked the men who had found her to fly with him and show him the way.
+a06|They had, in the words of an aviation magazine of the time, a "great fear of airplanes".
+a07|They went anyway.
+a08|They showed him their camp. From there, he followed her route back, low over the trees.
+a09|Day after day, planes had searched this forest and found nothing.
+a10|On the fifth of January, he saw a flash of metal.
+a11|The wreck was "just five minutes' flying time" from where the men had met her.
+a13|The pilot reported "no sign of life".
+a14|Searchers estimated that at least twelve, perhaps fourteen people had survived the impact.
+a15|They died before anyone reached them.
+a24|On that first day in the forest, Julianne had called for her mother.
+a16|Mareea Kepka had survived the crash too. Julianne has said she died several days later.
+a17|She was found on the twelfth of January.
+a17b|She was a scientist of birds. Today, a small hummingbird of Peru carries her name.
+e01|Now forget that she lived. Down there, she did not know it yet.
+e02|You are seventeen. You have been alone in this forest for days.
+e03|You are exhausted. You have almost nothing left.
+e04|There is a boat in front of you.
+e05|But it belongs to someone else.
+e06|Would you take it?
+m01|Ninety-one people did not reach home that Christmas.
+z02|Today she runs Pangwahna, the station her parents built, as Doctor Julianne Diller.
+z05|"I owe my life to that forest," she has said. "I survived because I knew it."

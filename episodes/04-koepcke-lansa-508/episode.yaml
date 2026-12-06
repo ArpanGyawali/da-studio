@@ -11,21 +11,23 @@ end_screen_seconds: 20.0         # channel end screen after the narration (no ne
 
 narration:
   recording_copy: voice/recording_copy.md   # table rows "| id | cue | text | after |" under "## N Title · mood: x" (see README)
+  # v6 (4–6 Dec 2026): recorded with VoxCPM2 outside run.py's voice stage (scripts/voxcpm/, README there).
+  # Lines: voice/lines_en.txt (respellings applied). Takes picked by word check; assembled with pauses.csv (column
+  # "proposed", PAUSE_REVIEW.md). Result on the laptop: ep04_en_v2.wav, 14:09 + timeline.csv. run.py: start after the voice stage.
   voice:
-    engine: chatterbox
-    source: kokoro                 # CLAUDE.md: Chatterbox voice transfer from the synthetic Kokoro voice; never a real clone
-    kokoro_voice: am_onyx
-    ref: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/voice_test/refs/ref_am_onyx.wav
-    exaggeration: 0.66
-    cfg_weight: 0.25
-    temperature: 0.75
-    tempo: 0.92
-    seeds: [3007, 3011, 3019, 3023]
-  gaps:                            # seconds of silence after a line (the copy's "after" column picks one)
-    default: 0.7
+    engine: voxcpm2
+    source: kokoro                 # CLAUDE.md: synthetic Kokoro voice as the reference; never a real clone
+    kokoro_voice: bm_daniel
+    ref: (repo) scripts/voxcpm/refs/ref_bm_daniel.wav
+    steps: 20
+    cfg: 2.0
+    seeds: [3007, 3011]            # best take per line (scripts/voxcpm/pick_takes.py)
+    trim_max_pause: 0.35           # clean_lines.py: lead/tail silence removed, pauses inside a line capped
+  gaps:                            # seconds of silence after a line (pauses.csv "proposed" column)
+    default: 0.6
     PAUSE: 1.6
     MIDROLL: 2.0
-    HOLD_pad: 1.0                  # HOLD n = n + HOLD_pad
+    HOLD_pad: 0.6                  # HOLD n = n + HOLD_pad (was 1.0; creator: long gaps felt slow)
   respell:                         # TTS input only; text/ASR compare use the script spelling (same: maps whisper back)
     Koepcke: Kepka
     Juliane: Julianne
@@ -60,16 +62,17 @@ narration:
 
 hindi:
   enabled: true
-  voice: hm_psi                    # Kokoro hi voice, clean render used as the Chatterbox Multilingual reference
-  engine: chatterbox-multilingual
+  # v6 (4–6 Dec 2026): VoxCPM2 + designed voice hi_expr_6, rendered on Spartan H100 (scripts/voxcpm/spartan/),
+  # fitted to the English timeline with scripts/voxcpm/fit_dub.py: ep04_hi_fit2.wav, same 14:09 as the English.
+  voice: hi_expr_6                 # synthetic, designed from a text description (no reference person)
+  engine: voxcpm2
   language: hi
-  lines: dub_hi/lines_hi.csv       # id,hindi : the creator-approved Hindi adaptation, one row per timeline id (stage dub_hi stub writes it)
-  ref: /data/gpfs/projects/punim0401/Arpan/da-std/decision_altitude/episodes/01-everest-1996/dub_hi/pilot/psi_ref.wav  # clean hm_psi render
-  ckpt: /data/gpfs/projects/punim0406/hf_cache_da/hub/models--ResembleAI--chatterbox/snapshots/5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18
-  gen: {exaggeration: 0.55, cfg_weight: 0.5, temperature: 0.75}   # pilot B, creator-approved
-  seeds: [7, 1007, 2007, 3007]
-  whisper_model: small
-  max_stretch: 1.12                # a Hindi line longer than its window is sped up at most this much, else reported
+  lines: voice/lines_hi.txt        # id|hindi; 20 lines shortened 4 Dec to fit the English timing (creator-approved)
+  ref: (repo) scripts/voxcpm/refs/hi_expr_6.wav
+  gen: {steps: 20, cfg: 2.0}
+  seeds: [3007, 3011]
+  whisper_model: medium            # pick_takes.py LANG_PICK=hi (character error rate)
+  max_stretch: 1.10                # fit_dub.py: sped up at most this much (pitch kept), else the line is shortened
   me_stem: sound/ep04_ME.flac  # music + effects (+ any real English clips), mixed under the Hindi dialogue if present
   shorts: false                    # stub only; no Hindi work yet
 

@@ -15,12 +15,15 @@ description: Draft a gripping episode script (length set by the story, ~15–17 
    - aftermath first ("Nobody expected him to walk out.")
    - insider reveal ("Every guide in Khumbu knew about this icefall.")
    - single-number constraint ("One runway. One attempt. No go-around.")
-   Avoid the hook type used in the previous episode.
+   - rule-out ("No storm. No engine failure. No hijack. One number, misread.") then a reframed question by 0:50: best for human-error aviation
+   - ambiguous ordinary photo ("It looks like a holiday photo. Look at the left edge.")
+   - known record → the hidden one ("Everyone knows X. Fewer know Y, which was worse.")
+   Avoid the hook type used in the previous episode. Check the chosen open against the hook checklist in docs/craft_watch_study.md §2 (wrong image or number first; cost named by 0:15; one person by 0:30; the decision as a question; one thing withheld; 2-3 s silence, then the card).
 2. Tell the story through the protagonist named in the dossier, and give the dossier's second perspective real airtime (not a single line).
 3. Draft the full script in `script.md` following the 7 beats in CLAUDE.md. Length is whatever the story needs: about 15–17 min (~2,000–2,600 words) is a guide, under 15 is fine; never pad (creator, 5 Nov 2026). Spoken English: short sentences, one idea each, no filler like "in this video".
 4. End every factual sentence with its source ID, e.g. (S3) or (R1).
 5. Insert `[MID-ROLL]` after a reveal roughly every 3–4 minutes and a re-hook between minutes 1 and 3.
-6. Propose 3 titles (≤55 characters, plain English, specific, curiosity gap, no clickbait lies, never the ending) and 3 genuinely different thumbnail concepts for Test & Compare, following docs/production_playbook.md "Thumbnails and titles" (29 Nov 2026): real photo of the person taken in life and/or a known mountain, map or diagram, never AI scenes; 0–3 words; bright; one focal point; never tell the ending; title complements, never repeats.
+6. Propose 3 titles (number or extreme fact + situation + held-back consequence; searched name/event where it helps; ≤~70 characters with the hook in the first 40; plain English; no clickbait lies; never the cost or the how) and 3 genuinely different thumbnail concepts for Test & Compare, following docs/production_playbook.md "Thumbnails and titles" (29 Nov 2026): real photo of the person taken in life and/or a known mountain, map or diagram, never AI scenes; 0–3 words; bright; one focal point; never tell the ending; title complements, never repeats.
 7. Fill `shots.md`: one visual per 10–20 seconds of script, mixing Remotion charts/maps, archive photos, own footage and about 15 Flow/Veo clips (each used at most twice; prompts per `docs/production_playbook.md` §4).
 8. Build in the channel's engagement beats (`docs/production_playbook.md` §1–2), marked `<!-- CREATOR APPROVES WORDING -->`:
    - a spoken **promise line** after the cold open and before the title (what this video is, why stay; sourced facts only);
@@ -49,3 +52,4 @@ The script decides engagement: intense, expressive, hooking, never a report. Rea
 - Tension from the decision and the clock, never from injury.
 - After the draft, do a second "script doctor" pass against `docs/script_craft.md` before it goes to the creator.
 - Brand signature "the Rewind" (playbook §2): write the close so a ~3 s rewind of the episode's key shots can land on the decision moment before "What would you have done?"; mark it [REWIND → place/time] in the script and shots.md.
+- One ending: Rewind → question → silence → one memorial card → stop. The next-episode tease lives on the end screen; any coda or "one last thing" must earn its place in the post-mortem data. Prefer a bookend: return to the opening image.
