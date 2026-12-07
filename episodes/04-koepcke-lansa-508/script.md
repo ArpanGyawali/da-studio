@@ -269,6 +269,8 @@ on-screen tag "her account, 1972" on c01.
 > **f05** `3:25` "Everything went dark after that." (S1) <!-- v4: delivery tags only -->
 [HOLD 4: black, then the forest fades in: frogs, insects, rain on leaves. Soft-eyes POV]
 > **f06** `3:31` When she wakes again, she is on the forest floor. (S1)
+<!-- CREATOR WORDING (7 Dec 2026, notes on preview v2): viewer-address line; asks the viewer to imagine, claims nothing about her feelings -->
+> **f06b** Imagine opening your eyes under a row of empty seats, with no one around you.
 > **f07** `3:36` She said she woke "upside down beneath the triple seat, still tied in by my seat belt." (S1)
 [On-screen punchline: "still tied in by my seat belt" · Juliane, 1972]
 > **f08** `3:43` It is still light. (S2)
@@ -350,6 +352,9 @@ on-screen tag "her account, 1972" on c01.
 > **t14** `7:23` She later said that what she felt was "not fear, but a boundless feeling of abandonment". (S9)
 [On-screen punchline: "a boundless feeling of abandonment" · Juliane, 2021]
 > **t15** `7:30` She understood that, to the world, she was already dead. (S30) <!-- v4: delivery tags only -->
+[BEAT 1]
+<!-- CREATOR WORDING (7 Dec 2026): viewer-address line; the chapter-end hold moves after it -->
+> **t15b** Ask yourself: if the whole world believed you were dead, how long would you keep walking?
 [HOLD 3: G3 map beat: her marker alone on the creek] [Natural chapter pause (no ad); ads can be added later here]
 
 ---
@@ -425,6 +430,9 @@ question, with no study. The freed time goes to silence below.)
 ## 8. Second perspective · chapter "Everything they had"
 [ROOM: heavy rain] [Soft-eyes POV from inside the shelter]
 > **w03** `10:32` Then, through the rain, she hears voices. (S2, S5)
+<!-- CREATOR WORDING (7 Dec 2026): viewer-address line -->
+> **w03b** After so many days alone, how would you have felt, hearing a human voice?
+[BEAT 1]
 > **w04** `10:35` She later said they sounded like angels. (S5)
 [HOLD 3: rain; voices off-screen, the words not clear; footsteps on wet ground; shapes in the doorway]
 > **w05** `10:41` The men step inside, and see her: very pale, very thin, alone in their shelter. (S2, S5, S7, S32) <!-- v4 -->

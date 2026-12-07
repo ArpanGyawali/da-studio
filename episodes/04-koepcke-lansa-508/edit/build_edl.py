@@ -245,6 +245,10 @@ chapter(0.0, "Christmas Eve, 1971")
 flow(0.0, "CANOPY_FALL", "1", "Cold open: POV down into the storm canopy (use 1/2; callback at #34); the whole clip, slowed (dreamlike)", rate=0.9)
 dip(0.0, "fade up from black", out=0.0, hold=0.0, inn=0.8)
 tag("1", T("c01", "s", 1.0), T("c02", "s", -0.2), "her account, 1972")
+# Hook (creator 7 Dec): typed date stamp + an altitude counter that freezes at the cut; G1 at the fall resumes from it.
+_hook_end = T("c03", "s", -0.1)
+ovl(0.0, _hook_end, "Ep04-ColdOpenHook", "Cold-open hook: date stamp + altitude counter, freezes at the cut",
+    over={"freezeAt": round(_hook_end - 0.3, 2), "durationSeconds": round(_hook_end, 2)})
 ovl(W("c02", "Of the ninety-two", off=-0.15), W("c02", "Of the ninety-two", off=4.25), "Ep04-OneOf92",
     "G4: 92 ON BOARD -> 1 CAME HOME, word by word (holds 4.4 s: build + 2.5 s rule)")
 comp(T("c03", "s", -0.1), "Ep04-Card-3", "3", "'Two nights ago… graduation ball': Lima · 22 December 1971, no picture of her")
@@ -309,7 +313,15 @@ quote("35", W("f04", "My eyes were streaming", off=-0.3), T("f05", "s", -0.1), "
 stock(T("f05", "s", 0.2), "STOCK_36", "36", "Soft-eyes wake: a defocused rainforest floor fades up, rain on leaves; sound first", grade="night", xfade=1.5)
 flow(T("f07", "s", -0.1), "SEAT_ROW_FOREST", "37", "'upside down beneath the triple seat' F1: the empty seat row under lianas")
 tag("37", T("f07", "s", 1.0), T("f09", "s", -0.2), "how long she lay there: her accounts differ")
-stock(T("f09", "s", -0.1), "STOCK_39", "39", "Collarbone, eye, glasses: macro rain on leaf litter (nothing of her body)", grade="night")
+# Creator 7 Dec: the macro leaf here was weak. Now her POV from the forest floor (blur, swollen left eye, heartbeat,
+# double vision) with three stamps timed to the words of f09; they fade before f10.
+_ip0 = T("f09", "s", -0.6)
+comp(_ip0, "Ep04-InjuryPOV", "39", "Collarbone, eye, glasses: her POV from the forest floor + three stamps (nothing of her body)",
+     over={"stamps": [{"key": "Collarbone", "value": "Broken", "at": round(W("f09", "collarbone is broken") - _ip0 + 0.4, 2)},
+                      {"key": "One eye", "value": "Swollen shut", "at": round(W("f09", "One eye is swollen") - _ip0 + 0.3, 2)},
+                      {"key": "Glasses", "value": "Gone", "at": round(W("f09", "Her glasses are gone") - _ip0 + 0.4, 2)}],
+           "stampsOut": round(T("f10", "s", -0.6) - _ip0, 2),
+           "durationSeconds": round(T("f11", "s", -0.1) - _ip0 + 0.6, 2)})
 still(T("f11", "s", -0.1), "M06b", "40", "'a bendy part of a tree': lianas, Panguana forest 2004, slow tilt down",
       kb=((1.1, 0, -4), (1.1, 0, 4)), label="Panguana forest, 2004")
 stock(T("f12", "s", -0.1), "STOCK_64", "41", "Darkened canopy texture for 'The plane had left me' (canopy-gap clip, late part; #64 uses its start ~3 min later)", trim=18.0, grade="night")

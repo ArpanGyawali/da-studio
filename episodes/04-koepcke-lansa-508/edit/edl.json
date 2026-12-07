@@ -358,8 +358,10 @@
     "kicker": "Decision Altitude",
     "title": "LANSA 508",
     "subtitle": "1971",
+    "line": "This is the story of how she walked out.",
+    "lineAt": 1,
     "note": "Audio also in Hindi (हिंदी)",
-    "noteAt": 2,
+    "noteAt": 2.5,
     "durationSeconds": 6.98
    }
   },
@@ -1143,7 +1145,7 @@
    "row": "37",
    "note": "'upside down beneath the triple seat' F1: the empty seat row under lianas",
    "start": 196.69,
-   "end": 204.98,
+   "end": 204.48,
    "kind": "flow",
    "clip": "SEAT_ROW_FOREST",
    "desc": "An empty row of three seats upside down under lianas, rain",
@@ -1151,7 +1153,7 @@
    "trim": 0.0,
    "rate": 1.0,
    "float": 2.0,
-   "seconds": 8.29,
+   "seconds": 7.79,
    "xfade": 0.6,
    "ramp": [
     {
@@ -1159,26 +1161,55 @@
      "rate": 1.0
     }
    ],
-   "sourceSeconds": 8.89,
+   "sourceSeconds": 8.29,
    "recon": true
   },
   {
    "id": "s033",
    "row": "39",
-   "note": "Collarbone, eye, glasses: macro rain on leaf litter (nothing of her body)",
-   "start": 204.98,
+   "note": "Collarbone, eye, glasses: her POV from the forest floor + three stamps (nothing of her body)",
+   "start": 204.48,
    "end": 214.58,
-   "kind": "media",
-   "source": "real",
-   "key": "STOCK_39",
-   "desc": "STOCK_39",
-   "file": "episodes/04/media/ep04_s39_rain_leaves_bw_pexels28352561_1080.mp4",
-   "isVideo": true,
-   "trim": 0.0,
-   "grade": "night",
-   "seconds": 9.6,
-   "xfade": 0.6,
-   "rate": 1.0
+   "kind": "comp",
+   "composition": "Ep04-InjuryPOV",
+   "component": "InjuryPOV",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 10.1,
+   "xfade": 0.5,
+   "compSeconds": 10.1,
+   "props": {
+    "src": "episodes/04/media/ep04_s64_canopy_gap_sky_pexels29721494_1080.mp4",
+    "startFrom": 2,
+    "rate": 0.6,
+    "blur": [
+     9,
+     22
+    ],
+    "breathSecs": 4.2,
+    "heartBpm": 52,
+    "doubleVision": 0.3,
+    "swell": 0.85,
+    "stamps": [
+     {
+      "key": "Collarbone",
+      "value": "Broken",
+      "at": 1.29
+     },
+     {
+      "key": "One eye",
+      "value": "Swollen shut",
+      "at": 2.76
+     },
+     {
+      "key": "Glasses",
+      "value": "Gone",
+      "at": 4.66
+     }
+    ],
+    "stampsOut": 5.76,
+    "durationSeconds": 10.1
+   }
   },
   {
    "id": "s034",
@@ -1207,7 +1238,7 @@
    "grade": "dusk",
    "label": "Panguana forest, 2004",
    "seconds": 11.09,
-   "xfade": 0.6
+   "xfade": 0.5
   },
   {
    "id": "s035",
@@ -4178,6 +4209,33 @@
   {
    "kind": "comp",
    "id": "o001",
+   "start": 0.0,
+   "end": 15.47,
+   "composition": "Ep04-ColdOpenHook",
+   "component": "ColdOpenHook",
+   "offset": 0.0,
+   "note": "Cold-open hook: date stamp + altitude counter, freezes at the cut",
+   "props": {
+    "stamp": "24 DECEMBER 1971 · ABOVE THE PERUVIAN AMAZON",
+    "stampAt": 0.8,
+    "typeRate": 24,
+    "stampOut": 6.4,
+    "counterLabel": "Altitude · approx.",
+    "counterAt": 0.5,
+    "fromM": 3000,
+    "toM": 2250,
+    "freezeAt": 15.17,
+    "glitchAt": [
+     3.4,
+     7.9,
+     11.7
+    ],
+    "durationSeconds": 15.47
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o002",
    "start": 1.0,
    "end": 6.05,
    "composition": "Ep04-Tag-1",
@@ -4192,7 +4250,7 @@
   },
   {
    "kind": "comp",
-   "id": "o002",
+   "id": "o003",
    "start": 9.699,
    "end": 14.099,
    "composition": "Ep04-OneOf92",
@@ -4219,7 +4277,7 @@
   },
   {
    "kind": "comp",
-   "id": "o003",
+   "id": "o004",
    "start": 19.73,
    "end": 24.96,
    "composition": "Ep04-Quote-5",
@@ -4242,7 +4300,7 @@
   },
   {
    "kind": "comp",
-   "id": "o004",
+   "id": "o005",
    "start": 98.48,
    "end": 103.41,
    "composition": "Ep04-Tag-19",
@@ -4257,7 +4315,7 @@
   },
   {
    "kind": "comp",
-   "id": "o005",
+   "id": "o006",
    "start": 134.25,
    "end": 140.52,
    "composition": "Ep04-Quote-24",
@@ -4280,7 +4338,7 @@
   },
   {
    "kind": "comp",
-   "id": "o006",
+   "id": "o007",
    "start": 142.02,
    "end": 144.72,
    "composition": "Ep04-Quote-26",
@@ -4303,7 +4361,7 @@
   },
   {
    "kind": "comp",
-   "id": "o007",
+   "id": "o008",
    "start": 168.85,
    "end": 172.77,
    "composition": "Ep04-Quote-32",
@@ -4329,7 +4387,7 @@
   },
   {
    "kind": "comp",
-   "id": "o008",
+   "id": "o009",
    "start": 169.35,
    "end": 172.77,
    "composition": "Ep04-Tag-32",
@@ -4344,7 +4402,7 @@
   },
   {
    "kind": "comp",
-   "id": "o009",
+   "id": "o010",
    "start": 175.48,
    "end": 179.48,
    "composition": "Ep04-AltitudeDrop",
@@ -4360,12 +4418,14 @@
     "dropTo": 3.9,
     "reach": 0.85,
     "fadeOut": false,
+    "counterFrom": 2250,
+    "counterTop": 3000,
     "durationSeconds": 4.0
    }
   },
   {
    "kind": "comp",
-   "id": "o010",
+   "id": "o011",
    "start": 183.622,
    "end": 188.43,
    "composition": "Ep04-Quote-35",
@@ -4388,7 +4448,7 @@
   },
   {
    "kind": "comp",
-   "id": "o011",
+   "id": "o012",
    "start": 197.79,
    "end": 204.88,
    "composition": "Ep04-Tag-37",
@@ -4403,7 +4463,7 @@
   },
   {
    "kind": "comp",
-   "id": "o012",
+   "id": "o013",
    "start": 228.417,
    "end": 235.94,
    "composition": "Ep04-Quote-41",
@@ -4426,7 +4486,7 @@
   },
   {
    "kind": "comp",
-   "id": "o013",
+   "id": "o014",
    "start": 253.89,
    "end": 258.16,
    "composition": "Ep04-Tag-46",
@@ -4441,7 +4501,7 @@
   },
   {
    "kind": "comp",
-   "id": "o014",
+   "id": "o015",
    "start": 287.32,
    "end": 292.86,
    "composition": "Ep04-Quote-50",
@@ -4464,7 +4524,7 @@
   },
   {
    "kind": "comp",
-   "id": "o015",
+   "id": "o016",
    "start": 296.56,
    "end": 304.19,
    "composition": "Ep04-Waterline",
@@ -4483,7 +4543,7 @@
   },
   {
    "kind": "comp",
-   "id": "o016",
+   "id": "o017",
    "start": 350.7,
    "end": 357.06,
    "composition": "Ep04-Tag-58",
@@ -4498,7 +4558,7 @@
   },
   {
    "kind": "comp",
-   "id": "o017",
+   "id": "o018",
    "start": 357.46,
    "end": 359.61,
    "composition": "Ep04-Waterline",
@@ -4517,7 +4577,7 @@
   },
   {
    "kind": "comp",
-   "id": "o018",
+   "id": "o019",
    "start": 372.6,
    "end": 376.78,
    "composition": "Ep04-Quote-62",
@@ -4540,7 +4600,7 @@
   },
   {
    "kind": "comp",
-   "id": "o019",
+   "id": "o020",
    "start": 403.632,
    "end": 407.46,
    "composition": "Ep04-Quote-66",
@@ -4563,7 +4623,7 @@
   },
   {
    "kind": "comp",
-   "id": "o020",
+   "id": "o021",
    "start": 443.75,
    "end": 450.08,
    "composition": "Ep04-Trial-TwoLessons",
@@ -4587,7 +4647,7 @@
   },
   {
    "kind": "comp",
-   "id": "o021",
+   "id": "o022",
    "start": 462.76,
    "end": 467.77,
    "composition": "Ep04-Waterline",
@@ -4606,7 +4666,7 @@
   },
   {
    "kind": "comp",
-   "id": "o022",
+   "id": "o023",
    "start": 468.27,
    "end": 474.25,
    "composition": "Ep04-Waterline",
@@ -4625,7 +4685,7 @@
   },
   {
    "kind": "comp",
-   "id": "o023",
+   "id": "o024",
    "start": 490.94,
    "end": 493.73,
    "composition": "Ep04-Tag-77",
@@ -4640,7 +4700,7 @@
   },
   {
    "kind": "comp",
-   "id": "o024",
+   "id": "o025",
    "start": 541.769,
    "end": 550.35,
    "composition": "Ep04-Quote-82",
@@ -4663,7 +4723,7 @@
   },
   {
    "kind": "comp",
-   "id": "o025",
+   "id": "o026",
    "start": 572.73,
    "end": 577.94,
    "composition": "Ep04-Tag-86",
@@ -4678,7 +4738,7 @@
   },
   {
    "kind": "comp",
-   "id": "o026",
+   "id": "o027",
    "start": 580.638,
    "end": 586.77,
    "composition": "Ep04-Quote-86",
@@ -4704,7 +4764,7 @@
   },
   {
    "kind": "comp",
-   "id": "o027",
+   "id": "o028",
    "start": 617.77,
    "end": 624.34,
    "composition": "Ep04-Quote-88",
@@ -4735,7 +4795,7 @@
   },
   {
    "kind": "comp",
-   "id": "o028",
+   "id": "o029",
    "start": 631.022,
    "end": 632.752,
    "composition": "Ep04-Waterline",
@@ -4754,7 +4814,7 @@
   },
   {
    "kind": "comp",
-   "id": "o029",
+   "id": "o030",
    "start": 632.752,
    "end": 638.49,
    "composition": "Ep04-Waterline",
@@ -4773,7 +4833,7 @@
   },
   {
    "kind": "comp",
-   "id": "o030",
+   "id": "o031",
    "start": 646.888,
    "end": 650.29,
    "composition": "Ep04-Quote-90",
@@ -4796,7 +4856,7 @@
   },
   {
    "kind": "comp",
-   "id": "o031",
+   "id": "o032",
    "start": 657.45,
    "end": 666.27,
    "composition": "Ep04-Subscribe",
@@ -4811,7 +4871,7 @@
   },
   {
    "kind": "comp",
-   "id": "o032",
+   "id": "o033",
    "start": 686.793,
    "end": 694.1,
    "composition": "Ep04-Quote-92",
@@ -4834,7 +4894,7 @@
   },
   {
    "kind": "comp",
-   "id": "o033",
+   "id": "o034",
    "start": 732.804,
    "end": 736.82,
    "composition": "Ep04-Quote-93",
@@ -4857,7 +4917,7 @@
   },
   {
    "kind": "comp",
-   "id": "o034",
+   "id": "o035",
    "start": 752.216,
    "end": 758.36,
    "composition": "Ep04-Quote-95",
@@ -4880,7 +4940,7 @@
   },
   {
    "kind": "comp",
-   "id": "o035",
+   "id": "o036",
    "start": 762.38,
    "end": 768.52,
    "composition": "Ep04-Tag-96",
@@ -4895,7 +4955,7 @@
   },
   {
    "kind": "comp",
-   "id": "o036",
+   "id": "o037",
    "start": 806.3,
    "end": 816.99,
    "composition": "Ep04-Trial-JourneyStrip-3",
@@ -4915,7 +4975,7 @@
   },
   {
    "kind": "comp",
-   "id": "o037",
+   "id": "o038",
    "start": 822.78,
    "end": 825.58,
    "composition": "Ep04-Comment",
@@ -4946,7 +5006,7 @@
   },
   {
    "kind": "comp",
-   "id": "o038",
+   "id": "o039",
    "start": 844.2,
    "end": 845.7,
    "composition": "Ep04-Waterline",
@@ -4965,7 +5025,7 @@
   },
   {
    "kind": "comp",
-   "id": "o039",
+   "id": "o040",
    "start": 845.8,
    "end": 849.6,
    "composition": "Ep04-Quote-110",
