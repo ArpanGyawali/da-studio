@@ -8,10 +8,16 @@
 # 7 Dec 2026; if a sheet is re-downloaded at another size, re-measure its frame.
 # Output: trek_base.jpg (the crop window, 16:9) and mosaic_overview.jpg (whole mosaic, seam check).
 # The crop maps lon/lat linearly to the frame: x = (lon - lonW) / (lonE - lonW), y = (latN - lat) / (latN - latS).
+#
+# Clearings: on these sheets green tint = forest, WHITE = no forest (clearings, farmland, river flats
+# as mapped in the 1990s editions, and "datos insuficientes" areas). For a 1971 story, and because the
+# white blocks read as seams on screen, near-white ground is filled with the average forest tint;
+# line work (contours, rivers, grid, text) is kept. -keepClearings turns this off.
 param(
   [string]$outDir = "$PSScriptRoot\..\public\episodes\04\map",
-  [double]$lonW = -75.72, [double]$lonE = -74.53, [double]$latN = -9.09, [double]$latS = -9.75,
-  [int]$outW = 3840
+  [double]$lonW = -75.72, [double]$lonE = -74.53, [double]$latN = -9.11, [double]$latS = -9.77,
+  [int]$outW = 3840,
+  [switch]$keepClearings
 )
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Drawing
@@ -58,6 +64,28 @@ public static class Tint {
 }
 "@
 }
+if (-not ('Clearing' -as [type])) {
+Add-Type -ReferencedAssemblies System.Drawing -TypeDefinition @"
+using System; using System.Drawing; using System.Drawing.Imaging; using System.Runtime.InteropServices;
+public static class Clearing {
+  // Blend near-white, unsaturated pixels toward the forest tint (soft ramp, so edges don't band).
+  public static long Fill(Bitmap bmp, double r, double g, double b) {
+    var d = bmp.LockBits(new Rectangle(0, 0, bmp.Width, bmp.Height), ImageLockMode.ReadWrite, PixelFormat.Format32bppArgb);
+    int s = d.Stride, h = bmp.Height, w = bmp.Width; var p = new byte[s * h]; Marshal.Copy(d.Scan0, p, 0, p.Length);
+    long n = 0;
+    for (int y = 0; y < h; y++) for (int x = 0; x < w; x++) {
+      int i = y * s + x * 4; int B = p[i], G = p[i + 1], R = p[i + 2];
+      int mn = Math.Min(R, Math.Min(G, B)), mx = Math.Max(R, Math.Max(G, B));
+      // the forest tint itself (~200,225,190: min ~190, spread ~35) stays untouched
+      double k = Math.Max(0, Math.Min(1, (mn - 196) / 16.0)) * Math.Max(0, Math.Min(1, (40 - (mx - mn)) / 14.0));
+      if (k <= 0) continue;
+      p[i] = (byte)(B + (b - B) * k); p[i + 1] = (byte)(G + (g - G) * k); p[i + 2] = (byte)(R + (r - R) * k); n++;
+    }
+    Marshal.Copy(p, 0, d.Scan0, p.Length); bmp.UnlockBits(d); return n;
+  }
+}
+"@
+}
 foreach ($s in $sheets) { $fr = $s.fr; $s.tint = [Tint]::Mean((Join-Path $st $s.f), $fr[0], $fr[1], $fr[2], $fr[3]) }
 $avg = 0..2 | ForEach-Object { $c = $_; ($sheets | ForEach-Object { $_.tint[$c] } | Measure-Object -Average).Average }
 foreach ($s in $sheets) {
@@ -74,6 +102,10 @@ foreach ($s in $sheets) {
   $ia.Dispose(); $img.Dispose()
 }
 $g.Dispose()
+if (-not $keepClearings) {
+  $filled = [Clearing]::Fill($mos, $avg[0], $avg[1], $avg[2])
+  "clearings filled with the forest tint: {0:N1} % of the mosaic" -f (100.0 * $filled / ($mw * $mh))
+}
 $codec = [System.Drawing.Imaging.ImageCodecInfo]::GetImageEncoders() | Where-Object { $_.MimeType -eq 'image/jpeg' }
 $ep = New-Object System.Drawing.Imaging.EncoderParameters 1
 $ep.Param[0] = New-Object System.Drawing.Imaging.EncoderParameter ([System.Drawing.Imaging.Encoder]::Quality), 90L

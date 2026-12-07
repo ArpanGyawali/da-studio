@@ -81,6 +81,12 @@ code (`TrekMap.tsx`).
   about 9°37′S 74°56′W. The G3b marker sits on the sheet's own drawn Río Shebonya.
 - **The crash coordinate comes from de.wikipedia, which gives no source for it.** It needs a real source in sources.md
   before publishing. It is drawn as a wide "approx." zone, about 9 km across.
+- **Clearings filled (8 Dec 2026):** on these sheets green tint = forest and white = no forest (clearings, farmland and
+  river flats as mapped in the 1990s editions, plus "datos insuficientes" areas). The white blocks read as seams on
+  screen and show 1990s land use in a 1971 story, so the script fills near-white ground with the average forest tint and
+  keeps all line work. `-keepClearings` turns this off.
+- **Shaded relief (T3):** `trek_relief.jpg`, same grid as trek_base, from AWS Open Data Terrain Tiles z12 (~38 m),
+  heights ×2 (`scripts/ep04-relief-tiles.ps1`, then `scripts/ep04-relief.ps1 -exag 2 -gain 200`).
 - No creek or route line is highlighted: her route is not known. The G3a marker (a little north-east of the zone) is
   illustrative only.
 - Large source files: the sheet JPEGs are in `footage/stills` (M03*, M04*). Copy `trek_base.jpg` to Spartan along with
