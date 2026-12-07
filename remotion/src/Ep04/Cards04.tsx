@@ -56,6 +56,7 @@ export const TagLine: React.FC<{ text: string; o: number }> = ({ text, o }) => (
       letterSpacing: 0.3,
       color: E4.iceDim,
       textAlign: "right",
+      textWrap: "balance",
       textShadow: "0 1px 3px rgba(0,0,0,0.9)",
       ...reveal(o, 8, 4),
     }}
@@ -403,7 +404,7 @@ export const LensCard04: React.FC<LensCard04Props> = (p) => {
         {p.kicker ? <div style={{ fontFamily: DATA_FONT, fontWeight: 600, fontSize: TYPE.kicker, letterSpacing: 8, textTransform: "uppercase", color: LENS.inkDim }}>{p.kicker}</div> : null}
         <div style={{ marginTop: 22, width: 220 * rule, height: 3, backgroundColor: E4.amber }} />
         {p.title ? (
-          <div style={{ marginTop: 48, fontFamily: DISPLAY_ITALIC, fontSize: TYPE.display, lineHeight: 1.15, color: LENS.ink, maxWidth: 1350, ...reveal(ramp(frame, fps, 0.6, 0.8), 10, 6) }}>
+          <div style={{ marginTop: 48, fontFamily: DISPLAY_ITALIC, fontSize: TYPE.display, lineHeight: 1.15, color: LENS.ink, maxWidth: 1350, textWrap: "balance", ...reveal(ramp(frame, fps, 0.6, 0.8), 10, 6) }}>
             {p.title}
           </div>
         ) : null}

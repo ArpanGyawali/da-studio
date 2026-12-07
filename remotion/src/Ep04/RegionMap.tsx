@@ -100,9 +100,9 @@ export const RegionMap: React.FC<RegionMapProps> = (p) => {
               <stop offset="100%" stopColor="#060B12" />
             </radialGradient>
             <linearGradient id="rm-land" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0%" stopColor="#2A3542" />
-              <stop offset="55%" stopColor="#223241" />
-              <stop offset="100%" stopColor="#1C3226" />
+              <stop offset="0%" stopColor="#3A3C38" />
+              <stop offset="45%" stopColor="#2D3830" />
+              <stop offset="100%" stopColor="#1F3A27" />
             </linearGradient>
             <radialGradient id="rm-storm">
               <stop offset="0%" stopColor="#C9D6E3" stopOpacity={0.55} />

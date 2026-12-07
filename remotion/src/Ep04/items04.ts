@@ -365,7 +365,7 @@ const REGION: Record<string, Item04> = {
     type: "full",
     seconds: 9.0,
     props: {
-      view: { lonW: -82, lonE: -70, latN: -5.6 },
+      view: { lonW: -82, lonE: -70, latN: -6.6 },
       drift: 1.05,
       route: { from: lima, to: pucallpa, bend: 0, in: 0.6, secs: 4.0, stopAt: 0.64, label: "" },
       storm: { at: crash, in: 2.4, radiusKm: 45 },
@@ -385,7 +385,7 @@ const REGION: Record<string, Item04> = {
     props: {
       view: { lonW: -75.45, lonE: -73.85, latN: -8.25 },
       drift: 1.04,
-      route: { from: tournavista, to: pucallpa, bend: 0.12, in: 0.8, secs: 4.2, stopAt: 1, label: "pilot: Jerrie Cobb" },
+      route: { from: tournavista, to: pucallpa, bend: 0.12, in: 0.8, secs: 4.2, stopAt: 0.94, label: "pilot: Jerrie Cobb" },
       storm: null,
       points: [
         { at: tournavista, label: "Tournavista", in: 0.3, side: "left" },
@@ -509,12 +509,12 @@ const TREK: Record<string, Item04> = {
     ],
   }),
   // #89 Shebonya -> Río Pachitea -> Tournavista (labels only); WATERLINE sits on top
-  "Ep04-Map-89": beat(8.0, [-74.99, -9.16], {
-    zoom: [1.7, 1.8],
+  "Ep04-Map-89": beat(8.0, [-75.02, -9.2], {
+    zoom: [2.7, 2.8], // the shelter sits at the sheet's top edge: zoom in so it lands mid-frame
     lines: [line([...SHEB_DOWN, ...RIVERS.pachiteaNorth.slice(1)], { in: 0.5, draw: 3.5, width: 6 })],
     labels: [
       { text: "Río Shebonya", at: [-75.05, -9.165], in: 0.8, out: null, style: "river" },
-      { text: "Río Pachitea", at: [-74.92, -9.14], in: 2.6, out: null, style: "river" },
+      { text: "Río Pachitea", at: [-74.925, -9.19], in: 2.6, out: null, style: "river" },
     ],
     edges: [{ text: "Tournavista", toward: tournavista, in: 4.0 }],
   }),
@@ -522,7 +522,7 @@ const TREK: Record<string, Item04> = {
   "Ep04-Map-93": beat(8.0, [-75.25, -9.43], {
     zoom: [1.0, 1.05],
     zones: [zone({ in: 0.2 })],
-    planes: [{ path: [shelter, ...[...SHEB_UP].reverse(), [-75.3, -9.45], [-75.42, -9.62]], in: 0.6, secs: 6.5, label: "Bob Weninger, Wings of Hope", trail: true, out: null }],
+    planes: [{ path: [shelter, ...[...SHEB_UP].reverse(), [-75.3, -9.45], [-75.37, -9.57]], in: 0.6, secs: 6.5, label: "Bob Weninger, Wings of Hope", trail: true, out: null }],
   }),
   // #94 canopy from above; three search planes cross and find nothing; no number
   "Ep04-Map-94": beat(7.0, [-75.12, -9.44], {

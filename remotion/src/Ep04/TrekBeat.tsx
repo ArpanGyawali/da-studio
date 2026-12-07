@@ -113,10 +113,10 @@ const Hut: React.FC<{ x: number; y: number; o: number }> = ({ x, y, o }) => (
 const Canopy: React.FC = () => {
   const crowns = useMemo(
     () =>
-      new Array(420).fill(0).map((_, i) => ({
+      new Array(1100).fill(0).map((_, i) => ({
         x: random(`cx${i}`) * W,
         y: random(`cy${i}`) * H,
-        r: 34 + random(`cr${i}`) * 70,
+        r: 16 + random(`cr${i}`) * random(`cq${i}`) * 52,
         g: random(`cg${i}`),
       })),
     [],
@@ -125,21 +125,25 @@ const Canopy: React.FC = () => {
     <AbsoluteFill style={{ backgroundColor: "#0B1A12" }}>
       <svg width={W} height={H}>
         <defs>
-          <radialGradient id="crown-l">
-            <stop offset="0%" stopColor="#3F6E4A" />
-            <stop offset="70%" stopColor="#24452E" />
-            <stop offset="100%" stopColor="#14281B" />
+          {/* light from the upper left: each crown lit off-centre, fading into shadow */}
+          <radialGradient id="crown-l" cx="38%" cy="35%" r="65%">
+            <stop offset="0%" stopColor="#3B5E3F" />
+            <stop offset="65%" stopColor="#23402A" />
+            <stop offset="100%" stopColor="#14281B" stopOpacity={0.2} />
           </radialGradient>
-          <radialGradient id="crown-d">
-            <stop offset="0%" stopColor="#2F5739" />
-            <stop offset="75%" stopColor="#1A3322" />
-            <stop offset="100%" stopColor="#0E1D14" />
+          <radialGradient id="crown-d" cx="38%" cy="35%" r="65%">
+            <stop offset="0%" stopColor="#2C4A31" />
+            <stop offset="70%" stopColor="#192F1F" />
+            <stop offset="100%" stopColor="#0E1D14" stopOpacity={0.2} />
           </radialGradient>
         </defs>
-        {crowns.map((c, i) => (
-          <circle key={i} cx={c.x} cy={c.y} r={c.r} fill={c.g > 0.5 ? "url(#crown-l)" : "url(#crown-d)"} />
-        ))}
+        <g style={{ filter: "blur(1.4px)" }}>
+          {crowns.map((c, i) => (
+            <circle key={i} cx={c.x} cy={c.y} r={c.r} fill={c.g > 0.45 ? "url(#crown-l)" : "url(#crown-d)"} />
+          ))}
+        </g>
       </svg>
+      <AbsoluteFill style={{ backgroundColor: "#0A1410", opacity: 0.25 }} />
     </AbsoluteFill>
   );
 };
@@ -246,9 +250,9 @@ export const TrekBeat: React.FC<TrekBeatProps> = (p) => {
                   ry={ry * (area ? 1 : 0.82)}
                   fill="none"
                   stroke={area ? E4.canopyLine : E4.iceDim}
-                  strokeOpacity={zn.kind === "faint" ? 0.35 : 0.7}
+                  strokeOpacity={zn.kind === "faint" ? 0.55 : 0.7}
                   strokeWidth={area ? 2.5 : 2.5}
-                  strokeDasharray={area ? undefined : "1 11"}
+                  strokeDasharray={area ? undefined : zn.kind === "faint" ? "10 12" : "1 11"}
                   strokeLinecap="round"
                 />
               </g>
@@ -378,7 +382,7 @@ export const TrekBeat: React.FC<TrekBeatProps> = (p) => {
         {p.planes.map((pl, i) => {
           if (!pl.label) return null;
           const part = partial(pl.path.map(P), span(frame, fps, pl.in, pl.in + pl.secs));
-          return <Label key={i} text={pl.label} x={part.end[0]} y={part.end[1] + 64} o={ramp(frame, fps, pl.in + 0.5, 0.6) * outF(pl.out)} style="name" />;
+          return <Label key={i} text={pl.label} x={part.end[0]} y={part.end[1] - 74} o={ramp(frame, fps, pl.in + 0.5, 0.6) * outF(pl.out)} style="name" />;
         })}
         {p.labels.map((l, i) => {
           const [x, y] = P(l.at);
