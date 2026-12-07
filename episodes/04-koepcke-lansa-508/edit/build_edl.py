@@ -29,14 +29,14 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 EP = HERE.parent
-TIMELINE = EP / "voice/timeline_en_v2.csv"
+TIMELINE = EP / "voice/timeline_en_v3.csv"
 LINES = EP / "voice/lines_en.txt"
-WORDS = HERE / "words_en_v2.json"
+WORDS = HERE / "words_en_v3.json"
 PROPS_FILE = EP / "visuals/ep04_props.json"
 MEDIA_FILE = HERE / "media_index.json"
 FPS = 30
 END_SCREEN = 20.0
-AUDIO = "episodes/04/voice/ep04_en_v2.wav"
+AUDIO = "episodes/04/voice/ep04_en_v3.wav"
 
 # ---------------------------------------------------------------------------
 # Narration anchors
@@ -312,7 +312,7 @@ hard(black(T("f02", "s", 3.9), "cut to black on G1's end; 'My eyes were streamin
 quote("35", W("f04", "My eyes were streaming", off=-0.3), T("f05", "s", -0.1), "'my eyes were streaming' · Juliane, 1972")
 black(T("f05", "s", -0.1), "BLACK: 'Everything went dark after that.' said on black; 1.25 s digital silence (sound gate G01)", row="35b")
 stock(T("f05", "e", 1.33), "STOCK_36", "36", "Soft-eyes wake: a defocused rainforest floor fades up, rain on leaves; sound first", grade="night", xfade=1.5)
-flow(T("f07", "s", -0.1), "SEAT_ROW_FOREST", "37", "'upside down beneath the triple seat' F1: the empty seat row under lianas")
+flow(W("f06b", "empty seats", off=-0.1), "SEAT_ROW_FOREST", "37", "f06b 'Imagine opening your eyes under a row of empty seats' -> 'upside down beneath the triple seat' F1: the empty seat row under lianas")
 tag("37", T("f07", "s", 1.0), T("f09", "s", -0.2), "how long she lay there: her accounts differ")
 # Creator 7 Dec: the macro leaf here was weak. Now her POV from the forest floor (blur, swollen left eye, heartbeat,
 # double vision) with three stamps timed to the words of f09; they fade before f10.
@@ -404,6 +404,7 @@ stock(T("b16", "s", -0.1), "STOCK_84", "84", "'the rain comes down hard… She c
 
 # ---- The men ----------------------------------------------------------------
 chapter(T("w03", "s", -0.2), "Voices in the rain")
+black(T("w03b", "s", -0.1), "BLACK: w03b 'how would you have felt, hearing a human voice?' on black, rain + far voices only (slot for SHELTER_WAIT)", row="84b")
 flow(T("w04", "s", -0.3), "MEN_ARRIVE", "85", "'like angels': three silhouettes appear in the rain (clip starts on w04, figures at ~2 s)", trim=0.5)
 stock(T("w05", "s", -0.1), "STOCK_86", "86", "'they see her… a water spirit': the river at dusk (illustrative)", grade="dusk")
 tag("86", T("w05", "s", 0.8), T("w06", "s", -0.2), "three men (1973) · five (2024)")

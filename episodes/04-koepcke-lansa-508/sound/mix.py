@@ -264,6 +264,16 @@ def main(argv):
     print(f"foley guard {guard:.1f} dB, music guard {mguard:.1f} dB")
 
     mix = np.stack([narr, narr], 1) + stems["ambience"] + stems["sfx"] + stems["music"]
+    if span and "--premaster" in argv:
+        # Small-machine full mix: write this window un-mastered; master_parts.py joins the windows and masters once.
+        # Cut windows in narration pauses / gates so stateful processing (limiters, ducking) meets no sound at the seam.
+        parts = BULK / "mix" / "parts"
+        parts.mkdir(parents=True, exist_ok=True)
+        stem_id = f"{tag}_{a0:08.2f}"
+        sf.write(str(parts / f"mix_{stem_id}.wav"), mix, SR, subtype="FLOAT")
+        sf.write(str(parts / f"me_{stem_id}.wav"), stems["music"] + stems["sfx"] + stems["ambience"], SR, subtype="FLOAT")
+        print(f"pre-master part {a0:.2f}-{a1:.2f} s -> {parts}")
+        return
     L0 = m1.integrated(m1.block_ms(mix))
     gain = 10 ** ((TARGET_LUFS - L0) / 20)
     mix *= np.float32(gain)

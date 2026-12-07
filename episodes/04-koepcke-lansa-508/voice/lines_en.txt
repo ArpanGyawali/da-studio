@@ -37,6 +37,7 @@ f02|Julianne is falling, still in her row of three seats.
 f04|In nineteen seventy-two, she remembered one moment of it: "My eyes were streaming. I suppose because of the speed."
 f05|"Everything went dark after that."
 f06|When she wakes again, she is on the forest floor.
+f06b|Imagine opening your eyes under a row of empty seats, with no one around you.
 f07|She said she woke "upside down beneath the triple seat, still tied in by my seat belt."
 f08|It is still light.
 f09|Her collarbone is broken. One eye is swollen shut. Her glasses are gone.
@@ -78,6 +79,7 @@ t12|She walks on.
 t13|Over the next days, the planes come less often. Then she cannot hear them at all.
 t14|She later said that what she felt was "not fear, but a boundless feeling of abandonment".
 t15|She understood that, to the world, she was already dead.
+t15b|Ask yourself: if the whole world believed you were dead, how long would you keep walking?
 h01|No glasses. One sandal. No more planes. Only the creek.
 h01b|The creek is her father's rule. As long as she follows it, she believes she is going the right way.
 h02|She stops.
@@ -110,6 +112,7 @@ b15|And the river ahead is wider, swifter, more dangerous.
 b16|Then the rain comes down hard. It keeps her in the shelter.
 b17|Someone will come back for this boat. She cannot know when.
 w03|Then, through the rain, she hears voices.
+w03b|After so many days alone, how would you have felt, hearing a human voice?
 w04|She later said they sounded like angels.
 w05|The men step inside, and see her: very pale, very thin, alone in their shelter.
 w06|For a moment, they are afraid. They wonder if she is a water spirit from their stories.

@@ -14,8 +14,8 @@ import { TimeRemap } from "../Episode/shots";
 
 // Episode 04 (LANSA 508, Juliane Koepcke): the whole cut as one composition, "Ep04-Episode".
 // Reads episodes/04-koepcke-lansa-508/edit/edl.json (build_edl.py; same schema as episode 02's EDL, so the shot views
-// are episode 02's). Audio = the English narration (VoxCPM2 ep04_en_v2) until the sound mix exists; the Hindi track
-// (ep04_hi_fit2) keeps the same line starts and is muxed as YouTube's second audio track, not rendered here.
+// are episode 02's). Audio = the full English mix (sound/mix.py: narration ep04_en_v3 + score + SFX); the Hindi track
+// (ep04_hi_fit3 over the M&E) keeps the same line starts and is muxed as YouTube's second audio track, not rendered here.
 type Shot04 = Shot & { recon?: boolean };
 const EDL = edlJson as unknown as Edl & { shots: Shot04[] };
 

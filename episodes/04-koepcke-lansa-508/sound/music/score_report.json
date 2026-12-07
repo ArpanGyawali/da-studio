@@ -1,7 +1,7 @@
 {
  "_about": {
-  "narration": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\voice\\timeline_en_v2.csv",
-  "wav": "E:\\Arpan_yt_extra\\da-studio\\remotion\\public\\episodes\\04\\voice\\ep04_en_v2.wav",
+  "narration": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\voice\\timeline_en_v3.csv",
+  "wav": "E:\\Arpan_yt_extra\\da-studio\\remotion\\public\\episodes\\04\\voice\\ep04_en_v3.wav",
   "renderer": "numpy",
   "soundfont": null,
   "seed": 1971,
@@ -11,7 +11,7 @@
  "MUS7": {
   "file": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\bulk\\score\\MUS7_walk.wav",
   "renderer": "numpy",
-  "slot_start_s": 341.15,
+  "slot_start_s": 346.33,
   "seconds": 18.61,
   "samples": 893280,
   "lufs_i": -24.0,
@@ -396,7 +396,7 @@
  "MUS5": {
   "file": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\bulk\\score\\MUS5_christmas.wav",
   "renderer": "numpy",
-  "slot_start_s": 235.24,
+  "slot_start_s": 240.67,
   "seconds": 67.05,
   "samples": 3218400,
   "lufs_i": -25.5,
@@ -454,19 +454,19 @@
  "MUS6": {
   "file": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\bulk\\score\\MUS6_lens.wav",
   "renderer": "numpy",
-  "slot_start_s": 303.89,
-  "seconds": 37.51,
-  "samples": 1800480,
+  "slot_start_s": 309.32,
+  "seconds": 37.26,
+  "samples": 1788480,
   "lufs_i": -25.0,
-  "true_peak_dbtp": -12.19,
-  "compressor_max_gr_db": -1.8,
+  "true_peak_dbtp": -12.24,
+  "compressor_max_gr_db": -1.9,
   "octave_band_energy_pct": {
    "31.5": 0.01,
-   "63": 8.54,
-   "125": 23.98,
-   "250": 21.34,
-   "500": 43.27,
-   "1000": 2.56,
+   "63": 8.5,
+   "125": 23.87,
+   "250": 21.28,
+   "500": 43.47,
+   "1000": 2.57,
    "2000": 0.27,
    "4000": 0.02,
    "8000": 0.0,
@@ -480,12 +480,12 @@
    },
    "strings": {
     "notes": 14,
-    "raw_lufs": -27.7,
+    "raw_lufs": -27.8,
     "gain_db": -5
    },
    "pizz": {
     "notes": 28,
-    "raw_lufs": -31.8,
+    "raw_lufs": -31.7,
     "gain_db": -5
    }
   },
@@ -507,19 +507,19 @@
     "chord Eb/G"
    ],
    [
-    24.64,
+    24.56,
     "chord Abmaj7"
    ],
    [
-    25.04,
+    24.96,
     "lessons theme (piano, 7 notes)"
    ],
    [
-    29.64,
+    29.56,
     "chord Bbsus2"
    ],
    [
-    33.51,
+    33.26,
     "chord Eb"
    ]
   ]
@@ -527,33 +527,33 @@
  "MUS8": {
   "file": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\bulk\\score\\MUS8_abandoned.wav",
   "renderer": "numpy",
-  "slot_start_s": 394.3,
-  "seconds": 20.25,
-  "samples": 972000,
+  "slot_start_s": 399.48,
+  "seconds": 26.73,
+  "samples": 1283040,
   "lufs_i": -25.5,
-  "true_peak_dbtp": -10.72,
-  "compressor_max_gr_db": -1.2,
+  "true_peak_dbtp": -10.99,
+  "compressor_max_gr_db": -1.1,
   "octave_band_energy_pct": {
-   "31.5": 36.08,
-   "63": 29.06,
-   "125": 5.96,
-   "250": 2.44,
-   "500": 5.44,
-   "1000": 19.21,
-   "2000": 1.54,
-   "4000": 0.25,
+   "31.5": 43.35,
+   "63": 27.9,
+   "125": 6.12,
+   "250": 2.58,
+   "500": 6.42,
+   "1000": 12.4,
+   "2000": 1.06,
+   "4000": 0.16,
    "8000": 0.01,
    "16000": 0.0
   },
   "parts": {
    "strings": {
     "notes": 6,
-    "raw_lufs": -32.1,
+    "raw_lufs": -31.9,
     "gain_db": -3
    },
    "cello": {
     "notes": 1,
-    "raw_lufs": -28.2,
+    "raw_lufs": -27.2,
     "gain_db": -4
    },
    "bass": {
@@ -563,7 +563,7 @@
    },
    "sub": {
     "notes": 0,
-    "raw_lufs": -17.6,
+    "raw_lufs": -16.8,
     "gain_db": -6
    }
   },
@@ -572,7 +572,7 @@
  "MUS9": {
   "file": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\bulk\\score\\MUS9_lessons.wav",
   "renderer": "numpy",
-  "slot_start_s": 429.99,
+  "slot_start_s": 441.65,
   "seconds": 34.33,
   "samples": 1647840,
   "lufs_i": -24.5,
@@ -663,7 +663,7 @@
  "MUS10": {
   "file": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\bulk\\score\\MUS10_river.wav",
   "renderer": "numpy",
-  "slot_start_s": 473.95,
+  "slot_start_s": 485.61,
   "seconds": 16.29,
   "samples": 781920,
   "lufs_i": -23.5,
@@ -671,10 +671,10 @@
   "compressor_max_gr_db": -0.9,
   "octave_band_energy_pct": {
    "31.5": 3.67,
-   "63": 27.48,
+   "63": 27.49,
    "125": 18.78,
    "250": 18.72,
-   "500": 28.43,
+   "500": 28.42,
    "1000": 2.63,
    "2000": 0.27,
    "4000": 0.02,
@@ -745,7 +745,7 @@
  "MUS11": {
   "file": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\bulk\\score\\MUS11_warm.wav",
   "renderer": "numpy",
-  "slot_start_s": 603.08,
+  "slot_start_s": 620.66,
   "seconds": 63.99,
   "samples": 3071520,
   "lufs_i": -23.5,
@@ -848,7 +848,7 @@
  "MUS12": {
   "file": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\bulk\\score\\MUS12_father.wav",
   "renderer": "numpy",
-  "slot_start_s": 666.87,
+  "slot_start_s": 684.45,
   "seconds": 50.05,
   "samples": 2402400,
   "lufs_i": -24.5,
@@ -939,7 +939,7 @@
  "MUS13": {
   "file": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\bulk\\score\\MUS13_search.wav",
   "renderer": "numpy",
-  "slot_start_s": 716.72,
+  "slot_start_s": 734.3,
   "seconds": 39.19,
   "samples": 1881120,
   "lufs_i": -23.0,
@@ -1032,7 +1032,7 @@
  "MUS14": {
   "file": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\bulk\\score\\MUS14_coda.wav",
   "renderer": "numpy",
-  "slot_start_s": 834.35,
+  "slot_start_s": 851.93,
   "seconds": 13.85,
   "samples": 664800,
   "lufs_i": -24.0,

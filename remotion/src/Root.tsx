@@ -197,7 +197,7 @@ export const RemotionRoot: React.FC = () => {
           width={1920}
           height={1080}
           defaultProps={{
-            audioSrc: "episodes/04/voice/ep04_en_v2.wav",
+            audioSrc: "episodes/04/sound/ep04_mix_v3b.wav",
           }}
         />
         {/* PRIVATE REVIEW CUT, never published: edit/edl_review.json (build_edl.py --review), watermarked. */}
