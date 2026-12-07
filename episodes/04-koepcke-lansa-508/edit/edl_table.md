@@ -2,10 +2,12 @@
 
 ## Audit
 - Programme 14:29.8 (narration 14:05.2 + 20 s end screen), 104 shots, 39 overlays, AI on screen 198 s (3.3 min)
-- Placeholders / missing (15): 5: STOCK_95 (stock clip STOCK_95); 36: STOCK_36 (stock clip STOCK_36); 39: STOCK_39 (stock clip STOCK_39); 41: STOCK_39 (stock clip STOCK_39); 45: STOCK_45 (stock clip STOCK_45); 48: STOCK_48 (stock clip STOCK_48); 50: STOCK_36 (stock clip STOCK_36); 64: STOCK_64 (stock clip STOCK_64); 69: AI_SANDAL_STOP (v3 to come: the sandal wades, then stops dead; the other foot bare); 80c: STOCK_80c (stock clip STOCK_80c); 84: STOCK_84 (stock clip STOCK_84); 86: STOCK_86 (stock clip STOCK_86); 91b: STOCK_91b (stock clip STOCK_91b); 96: STOCK_95 (stock clip STOCK_95); 101: RW_REWIND (Rewind montage to make (ffmpeg, as ep02's RW_REWIND))
+- Placeholders / missing (2): 69: AI_SANDAL_STOP (v3 to come: the sandal wades, then stops dead; the other foot bare); 101: RW_REWIND (Rewind montage to make (ffmpeg, as ep02's RW_REWIND))
 - Phrase anchors placed by character position (no word times yet): 19
-- Problems (5):
+- Problems (7):
   - s001 #1 AI CANOPY_FALL: slowed to 0.626x to fill the slot
+  - s003 #5 STOCK_95: slowed to 0.5 (-1.2 s for 5.7 s)
+  - s034 #41 STOCK_39: slowed to 0.5 (4.9 s for 10.2 s)
   - s050 #61 AI PLANE_CANOPY: slowed to 0.601x to fill the slot
   - s060 #72 AI THICKET: slowed to 0.644x to fill the slot
   - s069 #80b AI BOAT_BANK2: slowed to 0.726x to fill the slot
@@ -16,7 +18,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | s001 | 0:00.0 | 15.5 | 1 | flow | CANOPY_FALL | Cold open: POV down into the storm canopy (use 1/2; callback at #34); the whole clip, slowed (dreamlike) |
 | s002 | 0:15.5 | 3.9 | 3 | comp | Ep04-Card-3 | 'Two nights ago… graduation ball': Lima · 22 December 1971, no picture of her |
-| s003 | 0:19.3 | 5.7 | 5 | media | STOCK_95 | PLACEHOLDER: 'I saw trees below me…': canopy from above, drained and slow (stock, illustrative; CANOPY_FALL is kept whole for #1 and #34) |
+| s003 | 0:19.3 | 5.7 | 5 | media | STOCK_95 | 'I saw trees below me…': canopy from above, drained and slow (stock, illustrative; CANOPY_FALL is kept whole for #1 and #34) |
 | s004 | 0:25.1 | 2.6 | 6 | black | black | 'She was not dreaming.' Hard cut to black, wind stops |
 | s005 | 0:27.7 | 7.2 | 6b | comp | Ep04-Map-6b | 'Her parents taught her…' the 1951 topo sheet fades up dark; tiny x + blue thread |
 | s006 | 0:34.8 | 2.7 | 7 | media | M12a | 'Her name is Juliane Koepcke': the adult photo, 2019, B&W (use 1/2) |
@@ -43,18 +45,18 @@
 | s027 | 2:52.9 | 2.6 | 33 | black | black | 'breaks apart in the air': no picture of a break-up; black, low sound, wind |
 | s028 | 2:55.5 | 4.0 | 34 | flow | CANOPY_FALL | The canopy POV again, faster (callback 2/2: 'we are back where we started') |
 | s029 | 2:59.5 | 9.2 | 35 | black | black | cut to black on G1's end; 'My eyes were streaming…' |
-| s030 | 3:08.7 | 8.0 | 36 | media | STOCK_36 | PLACEHOLDER: Soft-eyes wake: a defocused rainforest floor fades up, rain on leaves; sound first |
+| s030 | 3:08.7 | 8.0 | 36 | media | STOCK_36 | Soft-eyes wake: a defocused rainforest floor fades up, rain on leaves; sound first |
 | s031 | 3:16.7 | 8.3 | 37 | flow | SEAT_ROW_FOREST | 'upside down beneath the triple seat' F1: the empty seat row under lianas |
-| s032 | 3:25.0 | 9.6 | 39 | media | STOCK_39 | PLACEHOLDER: Collarbone, eye, glasses: macro rain on leaf litter (nothing of her body) |
+| s032 | 3:25.0 | 9.6 | 39 | media | STOCK_39 | Collarbone, eye, glasses: macro rain on leaf litter (nothing of her body) |
 | s033 | 3:34.6 | 11.1 | 40 | media | M06b | 'a bendy part of a tree': lianas, Panguana forest 2004, slow tilt down |
-| s034 | 3:45.7 | 10.2 | 41 | media | STOCK_39 | PLACEHOLDER: Dark ground for 'The plane had left me' (the same macro, later part, darker) |
+| s034 | 3:45.7 | 10.2 | 41 | media | STOCK_39 | Dark ground for 'The plane had left me' (the same macro, later part, darker) |
 | s035 | 3:55.8 | 10.9 | 44 | comp | Ep04-Map-44 | Searching for her mother: crash area (approx.), a faint ellipse on 'miles of forest' |
-| s036 | 4:06.7 | 6.1 | 45 | media | STOCK_45 | PLACEHOLDER: 'these frogs and these birds': a frog on a leaf, macro (no caption) |
+| s036 | 4:06.7 | 6.1 | 45 | media | STOCK_45 | 'these frogs and these birds': a frog on a leaf, macro (no caption) |
 | s037 | 4:12.8 | 5.5 | 46 | comp | Ep04-Map-46 | 'about fifty kilometres away… nobody lives here': line crash zone -> Panguana |
 | s038 | 4:18.3 | 3.0 | 47 | media | STOCK_47 | 'the night beside the seats': banana leaves in heavy rain, B&W, darkened to night |
-| s039 | 4:21.3 | 5.2 | 48 | media | STOCK_48 | PLACEHOLDER: 'Christmas Day. The rain stops.': first light, mist over the canopy |
+| s039 | 4:21.3 | 5.2 | 48 | media | STOCK_48 | 'Christmas Day. The rain stops.': first light, mist over the canopy |
 | s040 | 4:26.5 | 16.7 | 49 | comp | Ep04-CanopySection | G2 canopy section: WRECK -> water line -> SEARCH PLANE + CANOPY, the roof closes |
-| s041 | 4:43.2 | 9.6 | 50 | media | STOCK_36 | PLACEHOLDER: Darkened forest under 'probably would have stayed' (2nd placement, ~100 s after #36) |
+| s041 | 4:43.2 | 9.6 | 50 | media | STOCK_36 | Darkened forest under 'probably would have stayed' (2nd placement, ~100 s after #36) |
 | s042 | 4:52.9 | 11.3 | 51 | flow | TRICKLE | 'Only a trickle': macro water over roots (use 1/2; callback under the last line) |
 | s043 | 5:04.2 | 8.5 | 53 | comp | Ep04-Lens-53 | Lens card: Research: John Leach, survival psychology (2004-2005) |
 | s044 | 5:12.7 | 9.0 | 54 | flow | CREEK_WALK | 'starts to walk beside the water': low tracking above the creek |
@@ -66,7 +68,7 @@
 | s050 | 5:59.6 | 12.6 | 61 | flow | PLANE_CANOPY | 'she hears planes… like a roof': a twin-engine passes far above the gap, gone |
 | s051 | 6:12.2 | 4.6 | 62 | media | M07c | 'We could see nothing' over a dark canopy still (Lupuna 2008) |
 | s052 | 6:16.8 | 10.6 | 63 | media | M19b | King vultures: a wild king vulture, Peru; nothing else |
-| s053 | 6:27.4 | 8.9 | 64 | media | STOCK_64 | PLACEHOLDER: t11 HOLD: empty forest, white sky through a gap (strangers, not her mother) |
+| s053 | 6:27.4 | 8.9 | 64 | media | STOCK_64 | t11 HOLD: empty forest, white sky through a gap (strangers, not her mother) |
 | s054 | 6:36.3 | 14.3 | 65 | media | STOCK_65 | 'she cannot hear them at all': tree tops under a flat grey sky, engine sound fades |
 | s055 | 6:50.6 | 4.0 | 66b | comp | Ep04-MapBeat-Alone | G3a chapter pause: her amber marker alone on the creek, crash area (approx.) behind |
 | s056 | 6:54.6 | 10.4 | 68 | media | STOCK_68 | 'Only the creek': low along the creek again, later part, darker |
@@ -83,15 +85,15 @@
 | s067 | 8:19.2 | 7.3 | 79 | flow | SHELTER_A | 'a shelter… an outboard motor… And fuel.': the pan lands on the fuel can |
 | s068 | 8:26.6 | 9.9 | 80 | media | M09b | 'She can hardly stand… the river runs fast': Río Pachitea, 2014, darkened |
 | s069 | 8:36.5 | 9.0 | 80b | flow | BOAT_BANK2 | b08 HOLD -> 'There is a boat… But it belongs to someone else.' (same placement as #77b, later part) |
-| s070 | 8:45.4 | 2.9 | 80c | media | STOCK_80c | PLACEHOLDER: HOLD: rain on a brown river surface, macro |
+| s070 | 8:45.4 | 2.9 | 80c | media | STOCK_80c | HOLD: rain on a brown river surface, macro |
 | s071 | 8:48.3 | 5.5 | 83 | media | M08 | Fuel on the wound, the dog: Río Yuyapichis in flood, 2012, darkened (no wound shown) |
 | s072 | 8:53.9 | 5.7 | 83b | comp | Ep04-Map-83b | Mini-map: her shelter on the Shebonya, fast-flow arrows on the river below |
 | s073 | 8:59.6 | 10.8 | 82 | media | M10 | 'it was someone else's' over the Pachitea c. 1912, darkened (use 2/2, ~9 min after #11) |
-| s074 | 9:10.4 | 14.6 | 84 | media | STOCK_84 | PLACEHOLDER: 'the rain comes down hard… She cannot know when.' + HOLD: rain off a thatch roof edge, no music |
+| s074 | 9:10.4 | 14.6 | 84 | media | STOCK_84 | 'the rain comes down hard… She cannot know when.' + HOLD: rain off a thatch roof edge, no music |
 | s075 | 9:24.9 | 6.9 | 85 | flow | MEN_ARRIVE | 'like angels': three silhouettes appear in the rain (clip starts on w04, figures at ~2 s) |
-| s076 | 9:31.8 | 14.9 | 86 | media | STOCK_86 | PLACEHOLDER: 'they see her… a water spirit': the river at dusk (illustrative) |
+| s076 | 9:31.8 | 14.9 | 86 | media | STOCK_86 | 'they see her… a water spirit': the river at dusk (illustrative) |
 | s077 | 9:46.8 | 12.0 | 86b | comp | Ep04-Map-86b | Map: the Shebonya labelled, the forest workers' camp; Río Pachitea below |
-| s078 | 9:58.7 | 18.7 | 87 | flow | MEN_UNDER_ROOF | 'the choice is theirs… they wait for her': the men under the roof edge, heavily blurred |
+| s078 | 9:58.7 | 18.7 | 87 | flow | MEN_UNDER_ROOF | 'the choice is theirs… they wait for her': the men under the roof edge, warm glow (no blur: creator, 7 Dec, the AI faces are not real people) |
 | s079 | 10:17.5 | 6.9 | 88 | media | M07e | Dark night ground for 'everything they had' |
 | s080 | 10:24.3 | 4.4 | 88b | flow | SHELTER_B | 'They help her clean the wound.': the shelter at night, a low glow; no figure |
 | s081 | 10:28.7 | 9.9 | 89 | comp | Ep04-Map-89 | Shebonya -> Río Pachitea -> Tournavista |
@@ -99,7 +101,7 @@
 | s083 | 10:50.3 | 6.8 | 90b | media | M08 | 'Nobody could plan that.' Río Yuyapichis, a different crop, held still (use 2/2) |
 | s084 | 10:57.0 | 10.2 | 76b | media | M07a | Subscribe line over a slow canopy still (Panguana camp 2008) |
 | s085 | 11:07.3 | 5.0 | 91 | comp | Ep04-Map-91 | Small plane Tournavista -> Pucallpa; pilot: Jerrie Cobb |
-| s086 | 11:12.3 | 21.8 | 91b | media | STOCK_91b | PLACEHOLDER: 'she sees her father' BEAT: slow warm light through leaves; no picture of him |
+| s086 | 11:12.3 | 21.8 | 91b | media | STOCK_91b | 'she sees her father' BEAT: slow warm light through leaves; no picture of him |
 | s087 | 11:34.1 | 16.7 | 98 | comp | Ep04-Card-98 | Typed card: LANSA Electra · Cusco · 1970 · 1 survived · poor maintenance -> 1972: licence lost |
 | s088 | 11:50.8 | 6.2 | 100 | comp | Ep04-Card-100 | Official report on Flight 508: not public |
 | s089 | 11:57.0 | 7.5 | 44r | comp | Ep04-Map-44 | 'other people had lived through the crash': the crash zone map returns (comp reuse, not a still) |
@@ -107,7 +109,7 @@
 | s091 | 12:08.5 | 14.8 | 93 | comp | Ep04-Map-93 | Plane backtracks her route low over the map; Bob Weninger, Wings of Hope |
 | s092 | 12:23.3 | 4.7 | 94 | comp | Ep04-Map-94 | Day after day: three search-plane icons cross the canopy, find nothing |
 | s093 | 12:28.0 | 10.4 | 95 | comp | Ep04-Map-95 | Shelter -> flight path -> a glint -> HOLD -> '5 min flying' ring with the crash zone inside |
-| s094 | 12:38.4 | 16.1 | 96 | media | STOCK_95 | PLACEHOLDER: 'no sign of life': distant aerial canopy, illustrative (never the site); no music |
+| s094 | 12:38.4 | 16.1 | 96 | media | STOCK_95 | 'no sign of life': distant aerial canopy, illustrative (never the site); no music |
 | s095 | 12:54.5 | 12.7 | 96b | comp | Ep04-Map-96b | 'called for her mother': the crash zone alone, very dark, fading |
 | s096 | 13:07.2 | 14.2 | 97 | media | M16 | 'found on the twelfth of January… a hummingbird carries her name' (use 2/2, ~13 min after #12); silence |
 | s097 | 13:21.4 | 4.6 | 101 | media | RW_REWIND | PLACEHOLDER: The Rewind: key shots backwards in ~3 s (#87 -> #79 -> #73 -> #61 -> #51 -> #37 -> #77b) |

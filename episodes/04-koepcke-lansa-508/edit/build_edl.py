@@ -389,7 +389,7 @@ stock(T("w05", "s", -0.1), "STOCK_86", "86", "'they see her… a water spirit': 
 tag("86", T("w05", "s", 0.8), T("w06", "s", -0.2), "three men (1973) · five (2024)")
 quote("86", W("w06", "water spirit", off=-0.6), T("w01", "s", -0.1), "'they thought she was the water goddess' · La República, 2012 (translated)")
 comp(T("w01", "s", -0.1), "Ep04-Map-86b", "86b", "Map: the Shebonya labelled, the forest workers' camp; Río Pachitea below")
-flow(T("w07", "s", -0.1), "MEN_UNDER_ROOF", "87", "'the choice is theirs… they wait for her': the men under the roof edge, heavily blurred")
+flow(T("w07", "s", -0.1), "MEN_UNDER_ROOF", "87", "'the choice is theirs… they wait for her': the men under the roof edge, warm glow (no blur: creator, 7 Dec, the AI faces are not real people)")
 still(T("w11", "s", -0.1), "M07e", "88", "Dark night ground for 'everything they had'", grade="night", nolabel=True)
 quote("88", T("w11", "s", 0.2), T("w12", "s", -0.1), "'everything they had' · Juliane, 1972; cassava flour · sugar · salt")
 flow(T("w12", "s", -0.1), "SHELTER_B", "88b", "'They help her clean the wound.': the shelter at night, a low glow; no figure")

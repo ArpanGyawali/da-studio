@@ -63,15 +63,20 @@
   {
    "id": "s003",
    "row": "5",
-   "note": "PLACEHOLDER: 'I saw trees below me…': canopy from above, drained and slow (stock, illustrative; CANOPY_FALL is kept whole for #1 and #34)",
+   "note": "'I saw trees below me…': canopy from above, drained and slow (stock, illustrative; CANOPY_FALL is kept whole for #1 and #34)",
    "start": 19.33,
    "end": 25.06,
    "kind": "media",
    "source": "real",
    "key": "STOCK_95",
-   "desc": "stock clip STOCK_95",
+   "desc": "STOCK_95",
+   "file": "episodes/04/media/ep04_s95_aerial_canopy_pexels35771035_1080.mp4",
+   "isVideo": true,
+   "trim": 20.0,
+   "grade": "mono",
    "seconds": 5.73,
-   "xfade": 0.5
+   "xfade": 0.5,
+   "rate": 0.5
   },
   {
    "id": "s004",
@@ -1089,14 +1094,20 @@
   {
    "id": "s030",
    "row": "36",
-   "note": "PLACEHOLDER: Soft-eyes wake: a defocused rainforest floor fades up, rain on leaves; sound first",
+   "note": "Soft-eyes wake: a defocused rainforest floor fades up, rain on leaves; sound first",
    "start": 188.73,
    "end": 196.69,
    "kind": "media",
    "source": "real",
    "key": "STOCK_36",
-   "desc": "stock clip STOCK_36",
-   "seconds": 7.96
+   "desc": "STOCK_36",
+   "file": "episodes/04/media/ep04_s36_rainforest_rain_pexels36955678_1080.mp4",
+   "isVideo": true,
+   "trim": 0.0,
+   "grade": "night",
+   "xfade": 1.5,
+   "seconds": 7.96,
+   "rate": 1.0
   },
   {
    "id": "s031",
@@ -1125,15 +1136,20 @@
   {
    "id": "s032",
    "row": "39",
-   "note": "PLACEHOLDER: Collarbone, eye, glasses: macro rain on leaf litter (nothing of her body)",
+   "note": "Collarbone, eye, glasses: macro rain on leaf litter (nothing of her body)",
    "start": 204.98,
    "end": 214.58,
    "kind": "media",
    "source": "real",
    "key": "STOCK_39",
-   "desc": "stock clip STOCK_39",
+   "desc": "STOCK_39",
+   "file": "episodes/04/media/ep04_s39_rain_leaves_bw_pexels28352561_1080.mp4",
+   "isVideo": true,
+   "trim": 0.0,
+   "grade": "night",
    "seconds": 9.6,
-   "xfade": 0.6
+   "xfade": 0.6,
+   "rate": 1.0
   },
   {
    "id": "s033",
@@ -1167,15 +1183,20 @@
   {
    "id": "s034",
    "row": "41",
-   "note": "PLACEHOLDER: Dark ground for 'The plane had left me' (the same macro, later part, darker)",
+   "note": "Dark ground for 'The plane had left me' (the same macro, later part, darker)",
    "start": 225.67,
    "end": 235.84,
    "kind": "media",
    "source": "real",
    "key": "STOCK_39",
-   "desc": "stock clip STOCK_39",
+   "desc": "STOCK_39",
+   "file": "episodes/04/media/ep04_s39_rain_leaves_bw_pexels28352561_1080.mp4",
+   "isVideo": true,
+   "trim": 6.0,
+   "grade": "night",
    "seconds": 10.17,
-   "xfade": 0.6
+   "xfade": 0.6,
+   "rate": 0.5
   },
   {
    "id": "s035",
@@ -1248,15 +1269,20 @@
   {
    "id": "s036",
    "row": "45",
-   "note": "PLACEHOLDER: 'these frogs and these birds': a frog on a leaf, macro (no caption)",
+   "note": "'these frogs and these birds': a frog on a leaf, macro (no caption)",
    "start": 246.72,
    "end": 252.79,
    "kind": "media",
    "source": "real",
    "key": "STOCK_45",
-   "desc": "stock clip STOCK_45",
+   "desc": "STOCK_45",
+   "file": "episodes/04/media/ep04_s45_frog_on_leaf_pexels8521554_1080.mp4",
+   "isVideo": true,
+   "trim": 0.0,
+   "grade": "dusk",
    "seconds": 6.07,
-   "xfade": 0.5
+   "xfade": 0.5,
+   "rate": 1.0
   },
   {
    "id": "s037",
@@ -1380,15 +1406,20 @@
   {
    "id": "s039",
    "row": "48",
-   "note": "PLACEHOLDER: 'Christmas Day. The rain stops.': first light, mist over the canopy",
+   "note": "'Christmas Day. The rain stops.': first light, mist over the canopy",
    "start": 261.28,
    "end": 266.52,
    "kind": "media",
    "source": "real",
    "key": "STOCK_48",
-   "desc": "stock clip STOCK_48",
+   "desc": "STOCK_48",
+   "file": "episodes/04/media/ep04_s48_misty_sunrise_canopy_pexels40983417_1080.mp4",
+   "isVideo": true,
+   "trim": 0.0,
+   "grade": "warm",
+   "xfade": 1.2,
    "seconds": 5.24,
-   "xfade": 0.6
+   "rate": 1.0
   },
   {
    "id": "s040",
@@ -1420,15 +1451,20 @@
   {
    "id": "s041",
    "row": "50",
-   "note": "PLACEHOLDER: Darkened forest under 'probably would have stayed' (2nd placement, ~100 s after #36)",
+   "note": "Darkened forest under 'probably would have stayed' (2nd placement, ~100 s after #36)",
    "start": 283.22,
    "end": 292.86,
    "kind": "media",
    "source": "real",
    "key": "STOCK_36",
-   "desc": "stock clip STOCK_36",
+   "desc": "STOCK_36",
+   "file": "episodes/04/media/ep04_s36_rainforest_rain_pexels36955678_1080.mp4",
+   "isVideo": true,
+   "trim": 20.0,
+   "grade": "night",
    "seconds": 9.64,
-   "xfade": 0.5
+   "xfade": 0.5,
+   "rate": 1.0
   },
   {
    "id": "s042",
@@ -1820,15 +1856,20 @@
   {
    "id": "s053",
    "row": "64",
-   "note": "PLACEHOLDER: t11 HOLD: empty forest, white sky through a gap (strangers, not her mother)",
+   "note": "t11 HOLD: empty forest, white sky through a gap (strangers, not her mother)",
    "start": 387.4,
    "end": 396.26,
    "kind": "media",
    "source": "real",
    "key": "STOCK_64",
-   "desc": "stock clip STOCK_64",
+   "desc": "STOCK_64",
+   "file": "episodes/04/media/ep04_s64_canopy_gap_sky_pexels29721494_1080.mp4",
+   "isVideo": true,
+   "trim": 0.0,
+   "grade": "mono",
    "seconds": 8.86,
-   "xfade": 0.6
+   "xfade": 0.6,
+   "rate": 1.0
   },
   {
    "id": "s054",
@@ -2500,15 +2541,20 @@
   {
    "id": "s070",
    "row": "80c",
-   "note": "PLACEHOLDER: HOLD: rain on a brown river surface, macro",
+   "note": "HOLD: rain on a brown river surface, macro",
    "start": 525.44,
    "end": 528.34,
    "kind": "media",
    "source": "real",
    "key": "STOCK_80c",
-   "desc": "stock clip STOCK_80c",
+   "desc": "STOCK_80c",
+   "file": "episodes/04/media/ep04_s80c_rain_on_water_pexels32990047_1080.mp4",
+   "isVideo": true,
+   "trim": 0.0,
+   "grade": "dusk",
    "seconds": 2.9,
-   "xfade": 0.6
+   "xfade": 0.6,
+   "rate": 1.0
   },
   {
    "id": "s071",
@@ -2685,15 +2731,20 @@
   {
    "id": "s074",
    "row": "84",
-   "note": "PLACEHOLDER: 'the rain comes down hard… She cannot know when.' + HOLD: rain off a thatch roof edge, no music",
+   "note": "'the rain comes down hard… She cannot know when.' + HOLD: rain off a thatch roof edge, no music",
    "start": 550.35,
    "end": 564.93,
    "kind": "media",
    "source": "real",
    "key": "STOCK_84",
-   "desc": "stock clip STOCK_84",
+   "desc": "STOCK_84",
+   "file": "episodes/04/media/ep04_s84_rain_thatch_hut_pexels6700093_1080.mp4",
+   "isVideo": true,
+   "trim": 0.0,
+   "grade": "dusk",
    "seconds": 14.58,
-   "xfade": 0.6
+   "xfade": 0.6,
+   "rate": 1.0
   },
   {
    "id": "s075",
@@ -2722,15 +2773,20 @@
   {
    "id": "s076",
    "row": "86",
-   "note": "PLACEHOLDER: 'they see her… a water spirit': the river at dusk (illustrative)",
+   "note": "'they see her… a water spirit': the river at dusk (illustrative)",
    "start": 571.83,
    "end": 586.77,
    "kind": "media",
    "source": "real",
    "key": "STOCK_86",
-   "desc": "stock clip STOCK_86",
+   "desc": "STOCK_86",
+   "file": "episodes/04/media/ep04_s86_jungle_river_low_sun_pexels26965181_1080.mp4",
+   "isVideo": true,
+   "trim": 0.0,
+   "grade": "dusk",
    "seconds": 14.94,
-   "xfade": 0.6
+   "xfade": 0.6,
+   "rate": 0.839
   },
   {
    "id": "s077",
@@ -2872,7 +2928,7 @@
   {
    "id": "s078",
    "row": "87",
-   "note": "'the choice is theirs… they wait for her': the men under the roof edge, heavily blurred",
+   "note": "'the choice is theirs… they wait for her': the men under the roof edge, warm glow (no blur: creator, 7 Dec, the AI faces are not real people)",
    "start": 598.74,
    "end": 617.47,
    "kind": "flow",
@@ -3207,15 +3263,20 @@
   {
    "id": "s086",
    "row": "91b",
-   "note": "PLACEHOLDER: 'she sees her father' BEAT: slow warm light through leaves; no picture of him",
+   "note": "'she sees her father' BEAT: slow warm light through leaves; no picture of him",
    "start": 672.29,
    "end": 694.1,
    "kind": "media",
    "source": "real",
    "key": "STOCK_91b",
-   "desc": "stock clip STOCK_91b",
+   "desc": "STOCK_91b",
+   "file": "episodes/04/media/ep04_s91b_sun_through_canopy_pexels37218119_1080.mp4",
+   "isVideo": true,
+   "trim": 0.0,
+   "grade": "warm",
+   "xfade": 1.0,
    "seconds": 21.81,
-   "xfade": 0.5
+   "rate": 1.0
   },
   {
    "id": "s087",
@@ -3573,7 +3634,7 @@
     "fadeFromBlack": 0,
     "zoom": [
      1,
-     1.04
+     1.06
     ],
     "zones": [
      {
@@ -3658,24 +3719,13 @@
       "out": 3.9
      }
     ],
-    "rings": [
-     {
-      "at": [
-       -75.085,
-       -9.184
-      ],
-      "radiusKm": 16,
-      "in": 6.3,
-      "grow": 1.2,
-      "label": "5 min flying"
-     }
-    ],
+    "rings": [],
     "labels": [],
     "edges": [],
     "tag": null,
     "focus": [
-     -75.25,
-     -9.43
+     -75.3,
+     -9.45
     ],
     "durationSeconds": 10.38
    }
@@ -3683,15 +3733,20 @@
   {
    "id": "s094",
    "row": "96",
-   "note": "PLACEHOLDER: 'no sign of life': distant aerial canopy, illustrative (never the site); no music",
+   "note": "'no sign of life': distant aerial canopy, illustrative (never the site); no music",
    "start": 758.36,
    "end": 774.47,
    "kind": "media",
    "source": "real",
    "key": "STOCK_95",
-   "desc": "stock clip STOCK_95",
+   "desc": "STOCK_95",
+   "file": "episodes/04/media/ep04_s95_aerial_canopy_pexels35771035_1080.mp4",
+   "isVideo": true,
+   "trim": 0.0,
+   "grade": "mono",
    "seconds": 16.11,
-   "xfade": 0.5
+   "xfade": 0.5,
+   "rate": 1.0
   },
   {
    "id": "s095",

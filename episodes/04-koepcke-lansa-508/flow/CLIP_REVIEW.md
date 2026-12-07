@@ -25,7 +25,7 @@ except SANDAL_STEP (1280x720, not upscaled). Every file has audio: ignore it, as
 | SHELTER_B | 7.9 | **Use** | firelight, rain, boat, no figure |
 | MEN_ARRIVE | 12.0 | **Use** | three silhouettes, no faces; they appear at ~2 s, so start the clip on w04, not w03 |
 | MEN_BOARD | 7.9 | **Use 0–3.5 s only** | after that the plane turns and the pilot's face shows in the window (the pilot is a real person) |
-| MEN_UNDER_ROOF (optional) | 12.0 | **Blur heavily, or regenerate, or drop** | the three men are sharp and two faces are readable in the firelight (real people). The prompt wanted "deeply out of focus": a strong blur in the edit gets there |
+| MEN_UNDER_ROOF (optional) | 12.0 | **Use as is** (creator, 7 Dec: the AI faces are not recognisable real people, no blur). Was: blur heavily, or regenerate, or drop | the three men are sharp and two faces are readable in the firelight (real people). The prompt wanted "deeply out of focus": a strong blur in the edit gets there |
 
 ## Prompts for the regenerations
 
