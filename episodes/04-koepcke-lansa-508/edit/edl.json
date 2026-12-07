@@ -366,29 +366,30 @@
   {
    "id": "s009",
    "row": "11",
-   "note": "'German zoologists… Peru': Río Pachitea c. 1912, slow pan (use 1/2)",
+   "note": "'German zoologists… Peru': Maria and Hans-Wilhelm Koepcke at work in the Lima museum, c. 1955 (PERMISSION PENDING; M10 kept for #82)",
    "start": 49.94,
    "end": 54.7,
    "kind": "media",
    "source": "real",
-   "key": "M10",
-   "desc": "M10",
-   "file": "episodes/04/stills/M10_Pachitea_river_circa_1912.jpg",
+   "key": "M21",
+   "desc": "M21",
+   "file": "episodes/04/stills/M21_Panguana_Koepckes-Lima-museum-c1955.jpg",
    "isVideo": false,
    "kb": {
     "from": [
-     1.08,
-     2,
+     1.0,
+     0,
      0
     ],
     "to": [
-     1.08,
-     -2,
+     1.04,
+     0,
      0
     ]
    },
-   "grade": "warm",
-   "label": "Río Pachitea, c. 1912",
+   "grade": "bw",
+   "label": "Maria and Hans-Wilhelm Koepcke, Lima, c. 1955",
+   "portrait": "center",
    "seconds": 4.76,
    "xfade": 0.5
   },
@@ -2243,29 +2244,29 @@
   {
    "id": "s062",
    "row": "74",
-   "note": "'Her mother gave her the river': a second hoatzin (another photo of the bird)",
+   "note": "'Her mother gave her the river': Juliane and her mother in a dugout on the Yuyapichis, 1969 (PERMISSION PENDING; was M17c)",
    "start": 474.25,
    "end": 478.54,
    "kind": "media",
    "source": "real",
-   "key": "M17c",
-   "desc": "M17c",
-   "file": "episodes/04/stills/M17c_Hoatzin_Manu_Veronesi.jpg",
+   "key": "M20",
+   "desc": "M20",
+   "file": "episodes/04/stills/M20_Panguana_Maria-Juliane-canoe-Yuyapichis-1969.jpg",
    "isVideo": false,
    "kb": {
     "from": [
-     1.04,
+     1.03,
      0,
-     1
+     0
     ],
     "to": [
-     1.11,
+     1.09,
      0,
-     -1
+     0
     ]
    },
-   "grade": "dusk",
-   "label": "A hoatzin",
+   "grade": "bw",
+   "label": "Juliane and her mother, Río Yuyapichis, 1969",
    "seconds": 4.29,
    "xfade": 0.6
   },
@@ -3123,14 +3124,14 @@
   {
    "id": "s082",
    "row": "90",
-   "note": "'Were her parents' lessons enough?' over Panguana (a 2004 spare; Camp-2008-2 is kept for u01)",
+   "note": "'Were her parents' lessons enough?' over Panguana station today, 2019 (PERMISSION PENDING; was the M06c 2004 spare)",
    "start": 638.59,
    "end": 650.29,
    "kind": "media",
    "source": "real",
-   "key": "M06c",
-   "desc": "M06c",
-   "file": "episodes/04/stills/M06c_Panguana-2004-4.jpg",
+   "key": "M23",
+   "desc": "M23",
+   "file": "episodes/04/stills/M23_Panguana_station-2019_Baumgart.jpg",
    "isVideo": false,
    "kb": {
     "from": [
@@ -3145,6 +3146,7 @@
     ]
    },
    "grade": "dusk",
+   "label": "Panguana, 2019",
    "seconds": 11.7,
    "xfade": 0.5
   },
@@ -3361,15 +3363,15 @@
    "row": "44r",
    "note": "'other people had lived through the crash': the crash zone map returns (comp reuse, not a still)",
    "start": 717.02,
-   "end": 724.54,
+   "end": 722.27,
    "kind": "comp",
    "composition": "Ep04-Map-44",
    "component": "TrekBeat",
    "offset": 0.0,
    "rate": 1.0,
-   "seconds": 7.52,
+   "seconds": 5.25,
    "xfade": 0.5,
-   "compSeconds": 7.52,
+   "compSeconds": 5.25,
    "props": {
     "base": "map",
     "dim": 0,
@@ -3421,14 +3423,44 @@
      -75.45,
      -9.675
     ],
-    "durationSeconds": 7.52
+    "durationSeconds": 5.25
    }
   },
   {
    "id": "s090",
+   "row": "93w",
+   "note": "'A mission pilot…': Bob Weninger by a wing (Wings of Hope archive, small: framed; PERMISSION PENDING)",
+   "start": 722.27,
+   "end": 725.14,
+   "kind": "media",
+   "source": "real",
+   "key": "M24",
+   "desc": "M24",
+   "file": "episodes/04/stills/M24_WingsOfHope_Bob-Weninger.png",
+   "isVideo": false,
+   "kb": {
+    "from": [
+     2.6,
+     0,
+     0
+    ],
+    "to": [
+     2.75,
+     0,
+     0
+    ]
+   },
+   "grade": "bw",
+   "label": "Bob Weninger, Wings of Hope",
+   "portrait": "center",
+   "seconds": 2.87,
+   "xfade": 0.5
+  },
+  {
+   "id": "s091",
    "row": "93a",
    "note": "'asked the men… to fly with him': two men climb into the high-wing plane (0-3.5 s only, slowed)",
-   "start": 724.54,
+   "start": 725.14,
    "end": 728.53,
    "kind": "flow",
    "clip": "MEN_BOARD",
@@ -3437,19 +3469,19 @@
    "trim": 0.0,
    "rate": 0.7,
    "float": 2.0,
-   "seconds": 3.99,
-   "xfade": 0.5,
+   "seconds": 3.39,
+   "xfade": 0.6,
    "ramp": [
     {
      "at": 0,
      "rate": 0.7
     }
    ],
-   "sourceSeconds": 3.14,
+   "sourceSeconds": 2.72,
    "recon": true
   },
   {
-   "id": "s091",
+   "id": "s092",
    "row": "93",
    "note": "Plane backtracks her route low over the map; Bob Weninger, Wings of Hope",
    "start": 728.53,
@@ -3536,7 +3568,7 @@
    }
   },
   {
-   "id": "s092",
+   "id": "s093",
    "row": "94",
    "note": "Day after day: three search-plane icons cross the canopy, find nothing",
    "start": 743.33,
@@ -3625,7 +3657,7 @@
    }
   },
   {
-   "id": "s093",
+   "id": "s094",
    "row": "95",
    "note": "Shelter -> flight path -> a glint -> HOLD -> '5 min flying' ring with the crash zone inside",
    "start": 747.98,
@@ -3741,7 +3773,7 @@
    }
   },
   {
-   "id": "s094",
+   "id": "s095",
    "row": "96a",
    "note": "'no sign of life': a door said to be from Flight 508, reused in a wall (photo 2004); push onto the door only",
    "start": 758.36,
@@ -3770,11 +3802,11 @@
    "xfade": 0.5
   },
   {
-   "id": "s095",
+   "id": "s096",
    "row": "96",
    "note": "'at least twelve… died before anyone reached them': distant aerial canopy, illustrative (never the site); no music (from 8 s: #5 used its start)",
    "start": 762.08,
-   "end": 774.47,
+   "end": 768.62,
    "kind": "media",
    "source": "real",
    "key": "STOCK_95",
@@ -3783,12 +3815,42 @@
    "isVideo": true,
    "trim": 8.0,
    "grade": "mono",
-   "seconds": 12.39,
+   "seconds": 6.54,
    "xfade": 0.6,
-   "rate": 0.84
+   "rate": 1.0
   },
   {
-   "id": "s096",
+   "id": "s097",
+   "row": "96m",
+   "note": "'They died before anyone reached them.' + HOLD 3: the Alas de Esperanza memorial Pucallpa built for the victims, 1972 (small: framed; PERMISSION PENDING)",
+   "start": 768.62,
+   "end": 774.47,
+   "kind": "media",
+   "source": "real",
+   "key": "M25",
+   "desc": "M25",
+   "file": "episodes/04/stills/M25_WingsOfHope_Alas-de-Esperanza-Pucallpa-1972.png",
+   "isVideo": false,
+   "kb": {
+    "from": [
+     2.05,
+     0,
+     0
+    ],
+    "to": [
+     2.15,
+     0,
+     0
+    ]
+   },
+   "grade": "bw",
+   "label": "Alas de Esperanza memorial, Pucallpa, 1972",
+   "portrait": "center",
+   "seconds": 5.85,
+   "xfade": 0.6
+  },
+  {
+   "id": "s098",
    "row": "96b",
    "note": "'called for her mother': the crash zone alone, very dark, fading",
    "start": 774.47,
@@ -3841,7 +3903,7 @@
    }
   },
   {
-   "id": "s097",
+   "id": "s099",
    "row": "97",
    "note": "'found on the twelfth of January… a hummingbird carries her name' (use 2/2, ~13 min after #12); silence",
    "start": 787.2,
@@ -3870,7 +3932,7 @@
    "xfade": 0.5
   },
   {
-   "id": "s098",
+   "id": "s100",
    "row": "101",
    "note": "The Rewind (make_rewind.ps1): #87 -> #79 -> #73 -> #61 -> #51 -> #37 backwards, landing on the boat (#77b)",
    "start": 801.39,
@@ -3888,7 +3950,7 @@
    "recon": true
   },
   {
-   "id": "s099",
+   "id": "s101",
    "row": "102",
    "note": "'You are seventeen… There is a boat in front of you.' The same boat, the other take (no repeated footage), slow push",
    "start": 806.0,
@@ -3911,7 +3973,7 @@
    "sourceSeconds": 11.49
   },
   {
-   "id": "s100",
+   "id": "s102",
    "row": "102b",
    "note": "'But it belongs to someone else. Would you take it?' the motor and stern, frozen (bookend of #20)",
    "start": 816.89,
@@ -3934,7 +3996,7 @@
    "sourceSeconds": 5.08
   },
   {
-   "id": "s101",
+   "id": "s103",
    "row": "105",
    "note": "Memorial: white on black, silent, HOLD 5",
    "start": 825.88,
@@ -3964,37 +4026,36 @@
    }
   },
   {
-   "id": "s102",
+   "id": "s104",
    "row": "107",
-   "note": "'Doctor Juliane Diller': at her decoration, 2019, colour (use 2/2, ~13 min after #7)",
+   "note": "'Doctor Juliane Diller': with her husband Erich at Panguana, 2023, colour (PERMISSION PENDING; was M12b)",
    "start": 834.85,
    "end": 840.59,
    "kind": "media",
    "source": "real",
-   "key": "M12b",
-   "desc": "M12b",
-   "file": "episodes/04/stills/M12b_Koepcke_2019_46616983225_cropped.jpg",
+   "key": "M22",
+   "desc": "M22",
+   "file": "episodes/04/stills/M22_Panguana_Juliane-Erich-Diller-2023_Herbold.jpg",
    "isVideo": false,
    "kb": {
     "from": [
-     1.0,
+     1.03,
      0,
      0
     ],
     "to": [
-     1.05,
+     1.08,
      0,
-     0
+     -1
     ]
    },
    "grade": "warm",
-   "label": "Juliane Koepcke, 2019",
-   "portrait": "center",
+   "label": "Juliane and Erich Diller, Panguana, 2023",
    "seconds": 5.74,
    "xfade": 0.5
   },
   {
-   "id": "s103",
+   "id": "s105",
    "row": "109",
    "note": "'I survived because I knew it': the trickle returns (callback 2/2)",
    "start": 840.59,
@@ -4018,7 +4079,7 @@
    "recon": true
   },
   {
-   "id": "s104",
+   "id": "s106",
    "row": "110",
    "note": "After the last line: black, then the quote card; the trickle sound, then silence",
    "start": 845.7,
@@ -4028,7 +4089,7 @@
    "seconds": 4.1
   },
   {
-   "id": "s105",
+   "id": "s107",
    "row": "—",
    "note": "End screen, neutral channel layout (no next-episode teaser)",
    "start": 849.8,
@@ -4756,7 +4817,7 @@
    "kind": "comp",
    "id": "o035",
    "start": 762.38,
-   "end": 771.27,
+   "end": 768.52,
    "composition": "Ep04-Tag-96",
    "component": "Tag04",
    "offset": 0.0,
@@ -4764,7 +4825,7 @@
    "props": {
     "text": "a searcher's estimate, in her 1973 account",
     "at": 0.3,
-    "durationSeconds": 8.89
+    "durationSeconds": 6.14
    }
   },
   {

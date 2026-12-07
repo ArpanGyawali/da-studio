@@ -1,7 +1,7 @@
 # Ep04 edit v1: the cut (written by build_edl.py; do not edit by hand)
 
 ## Audit
-- Programme 14:29.8 (narration 14:05.2 + 20 s end screen), 105 shots, 39 overlays, AI on screen 204 s (3.4 min)
+- Programme 14:29.8 (narration 14:05.2 + 20 s end screen), 107 shots, 39 overlays, AI on screen 203 s (3.4 min)
 - Placeholders / missing (0): none
 - Phrase anchors placed by character position (no word times yet): 19
 - Problems (5):
@@ -22,7 +22,7 @@
 | s006 | 0:34.8 | 2.7 | 7 | media | M12a | 'Her name is Juliane Koepcke': the adult photo, 2019, B&W (use 1/2) |
 | s007 | 0:37.6 | 10.3 | 8 | comp | Ep04-Trial-TerrainFlyIn | T3 tilted push to crash area (approx.) + Panguana (replaces the planned fly-in) |
 | s008 | 0:47.8 | 2.1 | 10 | comp | Ep04-Title | Title: DECISION ALTITUDE · LANSA 508, 1971 (+ Hindi audio note) |
-| s009 | 0:49.9 | 4.8 | 11 | media | M10 | 'German zoologists… Peru': Río Pachitea c. 1912, slow pan (use 1/2) |
+| s009 | 0:49.9 | 4.8 | 11 | media | M21 | 'German zoologists… Peru': Maria and Hans-Wilhelm Koepcke at work in the Lima museum, c. 1955 (PERMISSION PENDING; M10 kept for #82) |
 | s010 | 0:54.7 | 10.1 | 12 | media | M16 | 'Maria… birds': Koepcke's hermit (use 1/2) |
 | s011 | 1:04.8 | 6.0 | 13 | media | M05 | 'a research station': Panguana, 1971 (framed, small file) |
 | s012 | 1:10.8 | 3.7 | 14 | media | M06g | 'the forest was her school': Lupuna tree, Panguana 2004 |
@@ -75,7 +75,7 @@
 | s059 | 7:18.3 | 20.8 | 71 | comp | Ep04-Map-71 | Mini-map large: the creek, the sound ring; on h06 a dashed line hesitates toward the ring |
 | s060 | 7:39.1 | 8.7 | 72 | flow | THICKET | 'pushes through the trees, towards the sound': POV through the thicket (0-6 s only) |
 | s061 | 7:47.8 | 6.5 | 73 | flow | RIVER_OPEN | 'She is standing at a river.' The promise kept: the same picture as r01 (callback 2/2) |
-| s062 | 7:54.2 | 4.3 | 74 | media | M17c | 'Her mother gave her the river': a second hoatzin (another photo of the bird) |
+| s062 | 7:54.2 | 4.3 | 74 | media | M20 | 'Her mother gave her the river': Juliane and her mother in a dugout on the Yuyapichis, 1969 (PERMISSION PENDING; was M17c) |
 | s063 | 7:58.5 | 4.8 | 75 | flow | RIVER_DRIFT | 'she swims, and lets the current carry her': eye level on the river |
 | s064 | 8:03.4 | 6.9 | 76 | comp | Ep04-MapBeat-SearchOff | G3b: her marker on the river; SEARCH AREA fades on 'called off' |
 | s065 | 8:10.2 | 3.5 | 77 | media | STOCK_77 | 'the river grows wider': a wide river at sunset (Colombia; illustrative, no caption) |
@@ -95,30 +95,32 @@
 | s079 | 10:17.5 | 6.9 | 88 | media | M07e | Dark night ground for 'everything they had' |
 | s080 | 10:24.3 | 4.4 | 88b | flow | SHELTER_B | 'They help her clean the wound.': the shelter at night, a low glow; no figure |
 | s081 | 10:28.7 | 9.9 | 89 | comp | Ep04-Map-89 | Shebonya -> Río Pachitea -> Tournavista |
-| s082 | 10:38.6 | 11.7 | 90 | media | M06c | 'Were her parents' lessons enough?' over Panguana (a 2004 spare; Camp-2008-2 is kept for u01) |
+| s082 | 10:38.6 | 11.7 | 90 | media | M23 | 'Were her parents' lessons enough?' over Panguana station today, 2019 (PERMISSION PENDING; was the M06c 2004 spare) |
 | s083 | 10:50.3 | 6.8 | 90b | media | M08 | 'Nobody could plan that.' Río Yuyapichis, a different crop, held still (use 2/2) |
 | s084 | 10:57.0 | 10.2 | 76b | media | M07a | Subscribe line over a slow canopy still (Panguana camp 2008) |
 | s085 | 11:07.3 | 5.0 | 91 | comp | Ep04-Map-91 | Small plane Tournavista -> Pucallpa; pilot: Jerrie Cobb |
 | s086 | 11:12.3 | 21.8 | 91b | media | STOCK_91b | 'she sees her father' BEAT: slow warm light through leaves; no picture of him |
 | s087 | 11:34.1 | 16.7 | 98 | comp | Ep04-Card-98 | Typed card: LANSA Electra · Cusco · 1970 · 1 survived · poor maintenance -> 1972: licence lost |
 | s088 | 11:50.8 | 6.2 | 100 | comp | Ep04-Card-100 | Official report on Flight 508: not public |
-| s089 | 11:57.0 | 7.5 | 44r | comp | Ep04-Map-44 | 'other people had lived through the crash': the crash zone map returns (comp reuse, not a still) |
-| s090 | 12:04.5 | 4.0 | 93a | flow | MEN_BOARD | 'asked the men… to fly with him': two men climb into the high-wing plane (0-3.5 s only, slowed) |
-| s091 | 12:08.5 | 14.8 | 93 | comp | Ep04-Map-93 | Plane backtracks her route low over the map; Bob Weninger, Wings of Hope |
-| s092 | 12:23.3 | 4.7 | 94 | comp | Ep04-Map-94 | Day after day: three search-plane icons cross the canopy, find nothing |
-| s093 | 12:28.0 | 10.4 | 95 | comp | Ep04-Map-95 | Shelter -> flight path -> a glint -> HOLD -> '5 min flying' ring with the crash zone inside |
-| s094 | 12:38.4 | 3.7 | 96a | media | M01 | 'no sign of life': a door said to be from Flight 508, reused in a wall (photo 2004); push onto the door only |
-| s095 | 12:42.1 | 12.4 | 96 | media | STOCK_95 | 'at least twelve… died before anyone reached them': distant aerial canopy, illustrative (never the site); no music (from 8 s: #5 used its start) |
-| s096 | 12:54.5 | 12.7 | 96b | comp | Ep04-Map-96b | 'called for her mother': the crash zone alone, very dark, fading |
-| s097 | 13:07.2 | 14.2 | 97 | media | M16 | 'found on the twelfth of January… a hummingbird carries her name' (use 2/2, ~13 min after #12); silence |
-| s098 | 13:21.4 | 4.6 | 101 | media | RW_REWIND | The Rewind (make_rewind.ps1): #87 -> #79 -> #73 -> #61 -> #51 -> #37 backwards, landing on the boat (#77b) |
-| s099 | 13:26.0 | 10.9 | 102 | flow | BOAT_BANK1 | 'You are seventeen… There is a boat in front of you.' The same boat, the other take (no repeated footage), slow push |
-| s100 | 13:36.9 | 9.0 | 102b | flow | BOAT_CLOSE | 'But it belongs to someone else. Would you take it?' the motor and stern, frozen (bookend of #20) |
-| s101 | 13:45.9 | 9.0 | 105 | comp | Ep04-Remembrance | Memorial: white on black, silent, HOLD 5 |
-| s102 | 13:54.9 | 5.7 | 107 | media | M12b | 'Doctor Juliane Diller': at her decoration, 2019, colour (use 2/2, ~13 min after #7) |
-| s103 | 14:00.6 | 5.1 | 109 | flow | TRICKLE | 'I survived because I knew it': the trickle returns (callback 2/2) |
-| s104 | 14:05.7 | 4.1 | 110 | black | black | After the last line: black, then the quote card; the trickle sound, then silence |
-| s105 | 14:09.8 | 20.0 | — | endscreen |  | End screen, neutral channel layout (no next-episode teaser) |
+| s089 | 11:57.0 | 5.2 | 44r | comp | Ep04-Map-44 | 'other people had lived through the crash': the crash zone map returns (comp reuse, not a still) |
+| s090 | 12:02.3 | 2.9 | 93w | media | M24 | 'A mission pilot…': Bob Weninger by a wing (Wings of Hope archive, small: framed; PERMISSION PENDING) |
+| s091 | 12:05.1 | 3.4 | 93a | flow | MEN_BOARD | 'asked the men… to fly with him': two men climb into the high-wing plane (0-3.5 s only, slowed) |
+| s092 | 12:08.5 | 14.8 | 93 | comp | Ep04-Map-93 | Plane backtracks her route low over the map; Bob Weninger, Wings of Hope |
+| s093 | 12:23.3 | 4.7 | 94 | comp | Ep04-Map-94 | Day after day: three search-plane icons cross the canopy, find nothing |
+| s094 | 12:28.0 | 10.4 | 95 | comp | Ep04-Map-95 | Shelter -> flight path -> a glint -> HOLD -> '5 min flying' ring with the crash zone inside |
+| s095 | 12:38.4 | 3.7 | 96a | media | M01 | 'no sign of life': a door said to be from Flight 508, reused in a wall (photo 2004); push onto the door only |
+| s096 | 12:42.1 | 6.5 | 96 | media | STOCK_95 | 'at least twelve… died before anyone reached them': distant aerial canopy, illustrative (never the site); no music (from 8 s: #5 used its start) |
+| s097 | 12:48.6 | 5.8 | 96m | media | M25 | 'They died before anyone reached them.' + HOLD 3: the Alas de Esperanza memorial Pucallpa built for the victims, 1972 (small: framed; PERMISSION PENDING) |
+| s098 | 12:54.5 | 12.7 | 96b | comp | Ep04-Map-96b | 'called for her mother': the crash zone alone, very dark, fading |
+| s099 | 13:07.2 | 14.2 | 97 | media | M16 | 'found on the twelfth of January… a hummingbird carries her name' (use 2/2, ~13 min after #12); silence |
+| s100 | 13:21.4 | 4.6 | 101 | media | RW_REWIND | The Rewind (make_rewind.ps1): #87 -> #79 -> #73 -> #61 -> #51 -> #37 backwards, landing on the boat (#77b) |
+| s101 | 13:26.0 | 10.9 | 102 | flow | BOAT_BANK1 | 'You are seventeen… There is a boat in front of you.' The same boat, the other take (no repeated footage), slow push |
+| s102 | 13:36.9 | 9.0 | 102b | flow | BOAT_CLOSE | 'But it belongs to someone else. Would you take it?' the motor and stern, frozen (bookend of #20) |
+| s103 | 13:45.9 | 9.0 | 105 | comp | Ep04-Remembrance | Memorial: white on black, silent, HOLD 5 |
+| s104 | 13:54.9 | 5.7 | 107 | media | M22 | 'Doctor Juliane Diller': with her husband Erich at Panguana, 2023, colour (PERMISSION PENDING; was M12b) |
+| s105 | 14:00.6 | 5.1 | 109 | flow | TRICKLE | 'I survived because I knew it': the trickle returns (callback 2/2) |
+| s106 | 14:05.7 | 4.1 | 110 | black | black | After the last line: black, then the quote card; the trickle sound, then silence |
+| s107 | 14:09.8 | 20.0 | — | endscreen |  | End screen, neutral channel layout (no next-episode teaser) |
 
 ## Overlays
 | id | start | end | composition | note |
@@ -157,7 +159,7 @@
 | o032 | 11:26.8 | 11:34.1 | Ep04-Quote-92 | Hans-Wilhelm Koepcke, 1972 (a longer card, held >= 4 s) |
 | o033 | 12:12.8 | 12:16.8 | Ep04-Quote-93 | 'great fear of airplanes' · FAA Aviation News, 1972 |
 | o034 | 12:32.2 | 12:38.4 | Ep04-Quote-95 | 'just five minutes' flying time' · ICAO Bulletin, 1972 |
-| o035 | 12:42.4 | 12:51.3 | Ep04-Tag-96 | a searcher's estimate, in her 1973 account |
+| o035 | 12:42.4 | 12:48.5 | Ep04-Tag-96 | a searcher's estimate, in her 1973 account |
 | o036 | 13:26.3 | 13:37.0 | Ep04-Trial-JourneyStrip-3 | T2 (trial, 3 stops): CRASH -> RIVER -> FOUND |
 | o037 | 13:42.8 | 13:45.6 | Ep04-Comment | What would you have done? Take the boat, or leave it? |
 | o038 | 14:04.2 | 14:05.7 | Ep04-Waterline | water line: FADING · one last fading trickle (waits for the Reconstruction tag) |

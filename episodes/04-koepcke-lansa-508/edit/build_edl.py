@@ -259,8 +259,9 @@ comp(T("p03", "e", 0.3), "Ep04-Title", "10", "Title: DECISION ALTITUDE · LANSA 
 
 # ---- Taught by the forest --------------------------------------------------
 chapter(T("s01", "s", -0.2), "Taught by the forest")
-still(T("s01", "s", -0.2), "M10", "11", "'German zoologists… Peru': Río Pachitea c. 1912, slow pan (use 1/2)",
-      kb=((1.08, 2, 0), (1.08, -2, 0)), grade="warm", label="Río Pachitea, c. 1912", portrait=None)
+# Permission-pending photos (M20-M25, Panguana and Wings of Hope, asked Dec 2026): in the swap list, edit/README.md.
+still(T("s01", "s", -0.2), "M21", "11", "'German zoologists… Peru': Maria and Hans-Wilhelm Koepcke at work in the Lima museum, c. 1955 (PERMISSION PENDING; M10 kept for #82)",
+      kb=((1.0, 0, 0), (1.04, 0, 0)), grade="bw", portrait="center")  # near-square: shown whole, framed, so both faces stay in
 still(T("s02", "s", -0.1), "M16", "12", "'Maria… birds': Koepcke's hermit (use 1/2)", grade="warm",
       label="Koepcke's hermit, named after Maria Koepcke")
 still(W("s04", "built a research station", off=-0.3), "M05", "13", "'a research station': Panguana, 1971 (framed, small file)",
@@ -361,7 +362,8 @@ flow(T("h08", "s", -0.1), "THICKET", "72", "'pushes through the trees, towards t
 water("A SOUND", T("h08", "s", 0.2), T("h09", "s", -0.1), "dashed, off the water")
 flow(T("h09", "s", -0.1), "RIVER_OPEN", "73", "'She is standing at a river.' The promise kept: the same picture as r01 (callback 2/2)", trim=0.5)
 water("THE RIVER", T("h09", "s", 0.4), T("h10", "s", -0.1), "the river")
-still(T("h10", "s", -0.1), "M17c", "74", "'Her mother gave her the river': a second hoatzin (another photo of the bird)", label="A hoatzin")
+still(T("h10", "s", -0.1), "M20", "74", "'Her mother gave her the river': Juliane and her mother in a dugout on the Yuyapichis, 1969 (PERMISSION PENDING; was M17c)",
+      kb=((1.03, 0, 0), (1.09, 0, 0)), grade="bw")
 flow(T("h11", "s", -0.1), "RIVER_DRIFT", "75", "'she swims, and lets the current carry her': eye level on the river")
 comp(T("h12", "s", -0.1), "Ep04-MapBeat-SearchOff", "76", "G3b: her marker on the river; SEARCH AREA fades on 'called off'")
 
@@ -397,8 +399,8 @@ flow(T("w12", "s", -0.1), "SHELTER_B", "88b", "'They help her clean the wound.':
 comp(T("w13", "s", -0.1), "Ep04-Map-89", "89", "Shebonya -> Río Pachitea -> Tournavista")
 water("THE PACHITEA", W("w13", "down the river", off=-0.2), W("w13", "This time", off=-0.1), "the big river")
 water("FOUND", W("w13", "This time", off=-0.1), T("w14", "s", -0.2), "the line stops, then fades")
-still(T("w14", "s", -0.1), "M06c", "90", "'Were her parents' lessons enough?' over Panguana (a 2004 spare; Camp-2008-2 is kept for u01)",
-      kb=((1.04, 0, 0), (1.1, 0, -1)), grade="dusk", nolabel=True)
+still(T("w14", "s", -0.1), "M23", "90", "'Were her parents' lessons enough?' over Panguana station today, 2019 (PERMISSION PENDING; was the M06c 2004 spare)",
+      kb=((1.04, 0, 0), (1.1, 0, -1)), grade="dusk")
 quote("90", W("w15", "it would not have been possible", off=-0.3), T("w14b", "s", -0.1), "Juliane, 2018 (translated)")
 still(T("w14b", "s", -0.1), "M08", "90b", "'Nobody could plan that.' Río Yuyapichis, a different crop, held still (use 2/2)",
       kb=((1.35, -8, 4), (1.37, -8, 4)), grade="dusk", label="Río Yuyapichis, 2012")
@@ -413,7 +415,9 @@ quote("92", W("a03", "There are, clearly", off=-0.3), T("a18", "s", -0.1), "Hans
 comp(T("a18", "s", -0.1), "Ep04-Card-98", "98", "Typed card: LANSA Electra · Cusco · 1970 · 1 survived · poor maintenance -> 1972: licence lost")
 comp(T("a23", "s", -0.1), "Ep04-Card-100", "100", "Official report on Flight 508: not public")
 comp(T("a04", "s", -0.1), "Ep04-Map-44", "44r", "'other people had lived through the crash': the crash zone map returns (comp reuse, not a still)")
-flow(W("a05", "to fly with him", off=-1.2), "MEN_BOARD", "93a", "'asked the men… to fly with him': two men climb into the high-wing plane (0-3.5 s only, slowed)", rate=0.7)
+still(T("a04", "e", 0.1), "M24", "93w", "'A mission pilot…': Bob Weninger by a wing (Wings of Hope archive, small: framed; PERMISSION PENDING)",
+      kb=((2.6, 0, 0), (2.75, 0, 0)), grade="bw", portrait="center")  # 225 px original: scaled up inside the frame
+flow(W("a05", "to fly with him", off=-0.6), "MEN_BOARD", "93a", "'asked the men… to fly with him': two men climb into the high-wing plane (0-3.5 s only, slowed)", rate=0.7)
 comp(T("a06", "s", -0.1), "Ep04-Map-93", "93", "Plane backtracks her route low over the map; Bob Weninger, Wings of Hope")
 quote("93", W("a06", "great fear of airplanes", off=-0.3), T("a07", "e", 0.2), "'great fear of airplanes' · FAA Aviation News, 1972")
 comp(T("a09", "s", -0.1), "Ep04-Map-94", "94", "Day after day: three search-plane icons cross the canopy, find nothing")
@@ -424,7 +428,9 @@ quote("95", W("a11", "just five minutes", off=-0.3), T("a13", "s", -0.1), "'just
 still(T("a13", "s", -0.1), "M01", "96a", "'no sign of life': a door said to be from Flight 508, reused in a wall (photo 2004); push onto the door only",
       kb=((1.8, 23.0, 5.8), (2.0, 25.6, 6.5)), grade="bw", label="Said to be a door of Flight 508 · photo, 2004")
 stock(T("a14", "s", -0.1), "STOCK_95", "96", "'at least twelve… died before anyone reached them': distant aerial canopy, illustrative (never the site); no music (from 8 s: #5 used its start)", trim=8.0, grade="mono")
-tag("96", T("a14", "s", 0.2), T("a15", "e", 0.3), "a searcher's estimate, in her 1973 account")
+tag("96", T("a14", "s", 0.2), T("a14", "e", 0.4), "a searcher's estimate, in her 1973 account")
+still(T("a15", "s", -0.1), "M25", "96m", "'They died before anyone reached them.' + HOLD 3: the Alas de Esperanza memorial Pucallpa built for the victims, 1972 (small: framed; PERMISSION PENDING)",
+      kb=((2.05, 0, 0), (2.15, 0, 0)), grade="bw", portrait="center")
 comp(T("a24", "s", -0.1), "Ep04-Map-96b", "96b", "'called for her mother': the crash zone alone, very dark, fading")
 still(T("a17", "s", -0.1), "M16", "97", "'found on the twelfth of January… a hummingbird carries her name' (use 2/2, ~13 min after #12); silence",
       kb=((1.04, 0, 0), (1.1, 0, -1)), grade="dusk", label="Koepcke's hermit")
@@ -439,8 +445,8 @@ flow(T("e05", "s", -0.1), "BOAT_CLOSE", "102b", "'But it belongs to someone else
      trim=4.0, rate=0.12)
 ovl(T("e06", "e", 0.2), T("m01", "s", -0.6), "Ep04-Comment", "What would you have done? Take the boat, or leave it?")
 hard(comp(T("m01", "s", -0.3), "Ep04-Remembrance", "105", "Memorial: white on black, silent, HOLD 5"), "memorial")
-still(T("z02", "s", -0.1), "M12b", "107", "'Doctor Juliane Diller': at her decoration, 2019, colour (use 2/2, ~13 min after #7)",
-      kb=((1.0, 0, 0), (1.05, 0, 0)), grade="warm", label="Juliane Koepcke, 2019", portrait="center")
+still(T("z02", "s", -0.1), "M22", "107", "'Doctor Juliane Diller': with her husband Erich at Panguana, 2023, colour (PERMISSION PENDING; was M12b)",
+      kb=((1.03, 0, 0), (1.08, 0, -1)), grade="warm", label="Juliane and Erich Diller, Panguana, 2023")
 flow(T("z05", "s", -0.1), "TRICKLE", "109", "'I survived because I knew it': the trickle returns (callback 2/2)", trim=5.0, rate=0.8)
 water("FADING", T("z05", "s", 0.3), T("z05", "e", 0.5), "one last fading trickle")
 black(T("z05", "e", 0.5), "After the last line: black, then the quote card; the trickle sound, then silence", row="110")

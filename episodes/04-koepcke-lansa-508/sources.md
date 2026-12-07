@@ -170,6 +170,21 @@ Gap sweep (26 Nov 2026): the full candidate log, with new finds (the 508 door ph
 public-domain Electra photos, Panguana 2004–2012, hoatzin and king vulture), is in `visuals/real_media.md` (M1–M21).
 The Robert Sullivan Flickr Electra was not found; use the SDASM photos instead (M13, M14).
 
+### Permission requested, reply pending (8 Nov 2026 rule; swap list in `edit/README.md`)
+Permission emails (drafts: `visuals/permission_emails.md`) sent to Panguana and Wings of Hope; replies pending. Log
+each reply here with its date. Downloaded 7 Dec 2026 (creator's yes) from the owners' own sites:
+
+| File | Source URL | Credit (as the owner wishes; confirm in the reply) |
+| --- | --- | --- |
+| M20_Panguana_Maria-Juliane-canoe-Yuyapichis-1969.jpg | https://panguana.de/wp-content/uploads/2023/10/9.3.-mother-and-Juliane-on-river-Yuyapichis-1969.jpg | Diller family archive / Panguana |
+| M21_Panguana_Koepckes-Lima-museum-c1955.jpg | https://panguana.de/wp-content/uploads/2023/06/18SCI-SKYFALL5-superJumbo_bearbeitet_SW.jpg | "Foto: Archiv Diller" (Panguana caption) |
+| M22_Panguana_Juliane-Erich-Diller-2023_Herbold.jpg | https://panguana.de/wp-content/uploads/2023/11/02_20231006_083513-scaled.jpg | "Foto: Joachim Herbold" (Panguana caption) |
+| M23_Panguana_station-2019_Baumgart.jpg | https://panguana.de/wp-content/uploads/2023/06/2.-Forschungsstation-Panguana-2019.1-Foto-Andreas-Baumgart-scaled.jpg | Andreas Baumgart / Panguana |
+| M24_WingsOfHope_Bob-Weninger.png | https://archive.wingsofhope.ngo/wp-content/uploads/2023/02/timeline_bob_weninger.png | Wings of Hope archive |
+| M25_WingsOfHope_Alas-de-Esperanza-Pucallpa-1972.png | https://archive.wingsofhope.ngo/wp-content/uploads/2023/03/timeline_alas_de_esparanza.png | Wings of Hope archive ("Alas de Esparanza memorial site, Pucallpa, Peru, Aug '72") |
+
+Not used: Panguana's "first photo after the rescue" (credited Life Magazine: press photo, excluded by the rules).
+
 ## Description block (paste into YouTube description)
 Sources: (to be built from the IDs actually used in the final script)
 -

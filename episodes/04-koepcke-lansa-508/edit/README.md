@@ -43,6 +43,25 @@ Anything not built yet is a labelled placeholder card in the render and is liste
   within 90 s; #74 is a second hoatzin photo rather than the #17 photo again.
 - **Quotes on black** only where the script asks for silence (#26, #32, #35, #110); the rest sit on darkened footage.
 - Slowed AI clips (0.6–0.75×): #1 cold open, #61 plane, #72 thicket, #80b boat, #87 men under the roof.
+- **M15** (GFDL LANSA Electra, creator approved) at #27; **M01** (the 508 door, creator's pick) at #96a on "no sign of
+  life", so STOCK_95 starts on a14 and is no longer slowed.
+
+## Swap list: permission pending (CLAUDE.md, 8 Nov 2026 rule)
+
+Downloaded 7 Dec 2026 with the creator's yes, from the owners' own websites, after the permission emails
+(`visuals/permission_emails.md`) were sent. If an owner says no: blur the shot in YouTube Studio (Editor → Blur) at
+once, then put the "was" line back in `build_edl.py` for the next upload. Originals in `footage/stills_pending/`.
+
+| Key | Photo | Owner asked | Row · time | Was |
+| --- | --- | --- | --- | --- |
+| M21 | Maria and Hans-Wilhelm Koepcke, Lima museum, c. 1955 (Diller family archive) | Panguana | #11 · 0:50 | M10 Río Pachitea c. 1912 |
+| M20 | Juliane and her mother in a dugout, Río Yuyapichis, 1969 (Juliane ~15: 7 Dec minor-protagonist rule) | Panguana | #74 · 7:54 | M17c second hoatzin |
+| M23 | Panguana station, 2019 (photo Andreas Baumgart) | Panguana | #90 · 10:39 | M06c Panguana 2004 |
+| M24 | Bob Weninger by a wing | Wings of Hope | #93w · 12:02 | (new shot; #44r map ran to #93a) |
+| M25 | Alas de Esperanza memorial, Pucallpa, 1972 | Wings of Hope | #96m · 12:49 | (new shot; STOCK_95 ran on) |
+| M22 | Juliane and Erich Diller at Panguana, 2023 (photo Joachim Herbold) | Panguana | #107 · 13:55 | M12b Juliane, 2019 |
+
+People photos in the cut: M12a, M20, M21, M22, M24 = 5 (limit ~8). Credits go in the description and pinned comment.
 
 ## Rebuild and render
 

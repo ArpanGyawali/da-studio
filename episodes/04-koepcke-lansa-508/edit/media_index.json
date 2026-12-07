@@ -839,5 +839,65 @@
   "h": 1080,
   "credit": "(our edit of the AI clips above)",
   "caption": ""
+ },
+ "M20": {
+  "file": "episodes/04/stills/M20_Panguana_Maria-Juliane-canoe-Yuyapichis-1969.jpg",
+  "kind": "photo",
+  "seconds": null,
+  "w": 2089,
+  "h": 1605,
+  "credit": "Diller family archive, via Panguana (panguana.de); permission requested",
+  "caption": "Juliane and her mother, Río Yuyapichis, 1969",
+  "note": "PERMISSION PENDING (asked Dec 2026; 8 Nov house rule): in the swap list (edit/README.md); blur at once if refused"
+ },
+ "M21": {
+  "file": "episodes/04/stills/M21_Panguana_Koepckes-Lima-museum-c1955.jpg",
+  "kind": "photo",
+  "seconds": null,
+  "w": 2048,
+  "h": 1707,
+  "credit": "Diller family archive, via Panguana (panguana.de); permission requested",
+  "caption": "Maria and Hans-Wilhelm Koepcke, Lima, c. 1955",
+  "note": "PERMISSION PENDING (asked Dec 2026; 8 Nov house rule): in the swap list (edit/README.md); blur at once if refused"
+ },
+ "M22": {
+  "file": "episodes/04/stills/M22_Panguana_Juliane-Erich-Diller-2023_Herbold.jpg",
+  "kind": "photo",
+  "seconds": null,
+  "w": 2560,
+  "h": 1920,
+  "credit": "Joachim Herbold, via Panguana (panguana.de); permission requested",
+  "caption": "Juliane Diller at Panguana, 2023",
+  "note": "PERMISSION PENDING (asked Dec 2026; 8 Nov house rule): in the swap list (edit/README.md); blur at once if refused"
+ },
+ "M23": {
+  "file": "episodes/04/stills/M23_Panguana_station-2019_Baumgart.jpg",
+  "kind": "photo",
+  "seconds": null,
+  "w": 2560,
+  "h": 1709,
+  "credit": "Andreas Baumgart, via Panguana (panguana.de); permission requested",
+  "caption": "Panguana, 2019",
+  "note": "PERMISSION PENDING (asked Dec 2026; 8 Nov house rule): in the swap list (edit/README.md); blur at once if refused"
+ },
+ "M24": {
+  "file": "episodes/04/stills/M24_WingsOfHope_Bob-Weninger.png",
+  "kind": "photo",
+  "seconds": null,
+  "w": 225,
+  "h": 250,
+  "credit": "Wings of Hope archive (archive.wingsofhope.ngo); permission requested",
+  "caption": "Bob Weninger, Wings of Hope",
+  "note": "PERMISSION PENDING (asked Dec 2026; 8 Nov house rule): in the swap list (edit/README.md); blur at once if refused"
+ },
+ "M25": {
+  "file": "episodes/04/stills/M25_WingsOfHope_Alas-de-Esperanza-Pucallpa-1972.png",
+  "kind": "photo",
+  "seconds": null,
+  "w": 515,
+  "h": 330,
+  "credit": "Wings of Hope archive (archive.wingsofhope.ngo); permission requested",
+  "caption": "Alas de Esperanza memorial, Pucallpa, 1972",
+  "note": "PERMISSION PENDING (asked Dec 2026; 8 Nov house rule): in the swap list (edit/README.md); blur at once if refused"
  }
 }
