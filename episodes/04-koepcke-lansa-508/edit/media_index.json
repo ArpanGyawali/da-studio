@@ -6,7 +6,8 @@
   "w": 2608,
   "h": 1952,
   "credit": "Schoenitzer, CC BY-SA 3.0, via Wikimedia Commons",
-  "caption": ""
+  "caption": "",
+  "note": "creator's pick for the door (7 Dec 2026); caption carefully: 508 identification is the uploader's"
  },
  "M02": {
   "file": "episodes/04/stills/M02_LANSA-Flight_508-door-2.jpg",
@@ -15,7 +16,8 @@
   "w": 2608,
   "h": 1952,
   "credit": "Schoenitzer, CC BY-SA 3.0, via Wikimedia Commons",
-  "caption": ""
+  "caption": "",
+  "note": "not used (creator prefers M01, 7 Dec 2026)"
  },
  "M03": {
   "file": "episodes/04/stills/M03_Puerto-Inca-1952-100k_3840.jpg",
@@ -375,7 +377,8 @@
   "w": 1002,
   "h": 350,
   "credit": "Clint Groves, GFDL 1.2, via Wikimedia Commons (FLAG: GFDL not on the allowed list)",
-  "caption": "a LANSA Electra, 1968"
+  "caption": "a LANSA Electra, 1968",
+  "note": "GFDL; creator approved use 7 Dec 2026; credit + licence link in the description"
  },
  "M16": {
   "file": "episodes/04/stills/M16_Koepckes_Hermit.jpg",

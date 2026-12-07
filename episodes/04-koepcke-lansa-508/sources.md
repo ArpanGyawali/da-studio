@@ -138,7 +138,7 @@ per use (creator, 7 Dec 2026: don't drop good media over a rule that can be loos
 
 | File (footage/stills/) | Original Commons file | Licence | Credit line to show |
 | --- | --- | --- | --- |
-| M01_, M02_LANSA-Flight_508-door-1/-2.jpg | LANSA-Flight_508-door-1.jpg, -door-2.jpg | CC BY-SA 3.0 | Schoenitzer, CC BY-SA 3.0, via Wikimedia Commons. **FLAG**: 508 identification is the uploader's only [VERIFY] |
+| M01_, M02_LANSA-Flight_508-door-1/-2.jpg | LANSA-Flight_508-door-1.jpg, -door-2.jpg | CC BY-SA 3.0 | Schoenitzer, CC BY-SA 3.0, via Wikimedia Commons. **FLAG**: 508 identification is the uploader's only [VERIFY]. Creator 7 Dec 2026: use M01 only, M02 not used |
 | M03_Puerto_Inca_1952_100k_DMA.pdf, M04_Yuyapichis_1951_100k_DMA.pdf | Puerto Inca 1952 / Yuyapichis 1951 sheets (PCL Map Collection) | Public domain | US Army Map Service / Defense Mapping Agency (public domain), via PCL Map Collection, UT Austin |
 | M05_Panguana-1971.jpg | Panguana-1971.jpg | CC BY-SA 3.0 (VRT 2012080910005558) | Maria or Hans-Wilhelm Koepcke, CC BY-SA 3.0, via Wikimedia Commons |
 | M06a–f_Panguana-2004-1/-3/-4/-5/-6/-7.JPG, M06g–h_Panguana-Lupuna-2004-1/-2.JPG | same names | CC BY-SA 3.0 | Klaus Schönitzer, CC BY-SA 3.0, via Wikimedia Commons |
@@ -155,7 +155,7 @@ per use (creator, 7 Dec 2026: don't drop good media over a rule that can be loos
 | M14a_Electra_Lockheed_hangar_SDASM.jpg, M14d_Electra_factory_SDASM.jpg | Lockheed L-188 Electra at Lockheed hangar SDASM.jpg; Bilstein 00386 … factory (mfr AP 2897).jpg | No known restrictions | San Diego Air and Space Museum Archive |
 | M14b_FAA_Electra_N111_63-0774D.jpg (preferred, 2806 px) | FAA Lockheed L-188 Electra N111 63-0774D.jpg | Public domain (US FAA photo) | US Federal Aviation Administration (public domain) |
 | M14c_Electra_Eastern_Desportes.jpg | Lockheed L-188 Electra Eastern Air Lines.jpg | CC BY 2.0 | Hunter Desportes, CC BY 2.0, via Wikimedia Commons |
-| M15_FLAG_GFDL_LANSA_Electra_Groves.png | LANSA Lockheed L-188A Electra.png | GFDL 1.2 | Clint Groves, GFDL 1.2, via Wikimedia Commons. **FLAG**: GFDL is not on the allowed list; if used, credit + licence link in the description; caption "a LANSA Electra, 1968" (not OB-R-941) |
+| M15_FLAG_GFDL_LANSA_Electra_Groves.png | LANSA Lockheed L-188A Electra.png | GFDL 1.2 | Clint Groves, GFDL 1.2, via Wikimedia Commons. **FLAG**: GFDL is not on the allowed list; creator approved its use 7 Dec 2026; credit + licence link in the description; caption "a LANSA Electra, 1968" (not OB-R-941) |
 | M16_Koepckes_Hermit.jpg | Koepcke's Hermit.jpg | CC BY-SA 3.0 | Jay Warburton, CC BY-SA 3.0, via Wikimedia Commons |
 | M17a_Hoatzin_Manu_PattyHo.jpg | Opisthocomus hoazin -Manu National Park, Peru-8.jpg | CC BY 2.0 | Patty Ho, CC BY 2.0, via Wikimedia Commons |
 | M17b_Hoatzin_in_Peru_Sandoval.jpg (preferred, 3454 px) | Hoatzin in Peru.jpg | CC BY-SA 2.0 | Kate from UK, CC BY-SA 2.0, via Wikimedia Commons |

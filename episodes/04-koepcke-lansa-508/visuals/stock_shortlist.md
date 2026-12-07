@@ -128,6 +128,8 @@ Not searched: Freesound (download needs an account: the creator's to make), Pixa
   A3 26.2 / 5.2 MB · B1 72.5 / 17.1 MB · C2 101.7 / 26.2 MB · D1 324.9 / 78.0 MB.
 - Real media: download all "Needed" rows? Swap to the better alternatives for M9, M14, M17, M19? Add Panguana night?
   Skip M1/M2, M11?
+- **Flagged stills, creator 7 Dec 2026 ("They look good"):** M15 (GFDL LANSA Electra) approved for use, with the
+  credit + licence link in the description. Door: use **M01 (door-1) only**; M02 (door-2) not used.
 - M21: **stock aerial only** (#96 uses the Pexels 35771035 canopy aerial; no satellite scene).
 - **Sections C and D picked and downloaded 7 Dec 2026 (creator: "Yeah do it"):** #36 36955678 · #39 **28352561**
   (B&W rain on a leaf; first pick 4171515 turned out to be wet brick pavement, moved to `footage/stock/rejected/`)
