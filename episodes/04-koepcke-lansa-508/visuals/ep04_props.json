@@ -336,7 +336,8 @@
  "Ep04-Trial-TerrainFlyIn": {
   "component": "TerrainFlyIn",
   "props": {
-   "reliefSrc": "",
+   "reliefSrc": "episodes/04/map/trek_relief.jpg",
+   "reliefMix": 0.9,
    "mapSrc": "episodes/04/map/trek_base.jpg",
    "placeholderRivers": [
     {

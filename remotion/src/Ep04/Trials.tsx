@@ -243,6 +243,7 @@ export const JourneyStrip: React.FC<JourneyStripProps> = (p) => {
 // ---------------------------------------------------------------------------
 export const terrainFlyInSchema = z.object({
   reliefSrc: z.string(),
+  reliefMix: z.number().min(0).max(1), // strength of the relief blend over the sheets
   mapSrc: trekMapSchema.shape.mapSrc,
   placeholderRivers: trekMapSchema.shape.placeholderRivers,
   zones: z
@@ -292,11 +293,14 @@ export const TerrainFlyIn: React.FC<TerrainFlyInProps> = (p) => {
             transformOrigin: "50% 50%",
           }}
         >
+          <MapBase mapSrc={p.mapSrc} rivers={p.placeholderRivers} />
+          {/* Shaded relief on the same grid as the sheets, blended over them (flat = mid-grey = no change). */}
           {p.reliefSrc ? (
-            <Img src={staticFile(p.reliefSrc)} style={{ width: "100%", height: "100%", objectFit: "cover", filter: "brightness(0.7)" }} />
-          ) : (
-            <MapBase mapSrc={p.mapSrc} rivers={p.placeholderRivers} />
-          )}
+            <Img
+              src={staticFile(p.reliefSrc)}
+              style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", mixBlendMode: "overlay", opacity: p.reliefMix }}
+            />
+          ) : null}
           {/* The plane's own edges melt into the surround (same size as the plane: see note above). */}
           <AbsoluteFill
             style={{

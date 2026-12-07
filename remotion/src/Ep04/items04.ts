@@ -123,7 +123,9 @@ const GT: Record<string, Item04> = {
     seconds: 12.3,
     folder: "Ep04-Trials",
     props: {
-      reliefSrc: "",
+      // Shaded relief: AWS Terrain Tiles z12 (~38 m), heights x2: scripts/ep04-relief-tiles.ps1 + ep04-relief.ps1 -exag 2 -gain 200
+      reliefSrc: "episodes/04/map/trek_relief.jpg",
+      reliefMix: 0.9,
       mapSrc: TREK_SRC,
       placeholderRivers: PLACEHOLDER_RIVERS,
       zones: [
