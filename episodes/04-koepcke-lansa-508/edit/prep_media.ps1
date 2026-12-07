@@ -7,7 +7,7 @@
 #                  foot (right edge from ~1 s) out of frame.
 #   MEN_UNDER_ROOF used as is from flow/ (creator, 7 Dec 2026: the AI faces are not recognisable people, no blur).
 #   THICKET        first 6 s only.   MEN_BOARD  first 3.5 s only.
-#   STOCK_*        4K Pexels picks transcoded to 1080p.
+#   STOCK_*        Pexels picks transcoded to 1080p (s48 starts at 7 s to skip a boat).
 param([switch]$Force)
 $ErrorActionPreference = 'Stop'
 $ff   = 'E:\Arpan_yt_std\tools\third_party\voice_env\Lib\site-packages\imageio_ffmpeg\binaries\ffmpeg-win-x86_64-v9.0.2.exe'
@@ -26,8 +26,11 @@ $jobs = @(
   @{ src = "$flow\AI_CLIP_THICKET.mp4";        dst = 'AI_THICKET_0-6s.mp4';        vf = $fit; t = '6' }
   @{ src = "$flow\AI_CLIP_MEN_BOARD.mp4";      dst = 'AI_MEN_BOARD_0-3.5s.mp4';    vf = $fit; t = '3.5' }
 )
+# start offsets for stock clips whose opening shows something we must not use
+$stockStart = @{ 's48' = '7' }   # s48: a moored boat at the riverbank in the first ~6 s
 Get-ChildItem $stk -Filter 'ep04_s*.mp4' | ForEach-Object {
-  $jobs += @{ src = $_.FullName; dst = ($_.BaseName + '_1080.mp4'); vf = $fit; t = $null }
+  $shot = ($_.Name -split '_')[1]
+  $jobs += @{ src = $_.FullName; dst = ($_.BaseName + '_1080.mp4'); vf = $fit; t = $null; ss = $stockStart[$shot] }
 }
 
 foreach ($j in $jobs) {
@@ -36,7 +39,9 @@ foreach ($j in $jobs) {
   if (-not $Force -and (Test-Path $dst) -and ((Get-Item $dst).LastWriteTime -ge (Get-Item $j.src).LastWriteTime)) {
     Write-Host "up to date: $($j.dst)"; continue
   }
-  $a = @('-hide_banner','-loglevel','error','-y','-i',$j.src)
+  $a = @('-hide_banner','-loglevel','error','-y')
+  if ($j.ss) { $a += @('-ss',$j.ss) }
+  $a += @('-i',$j.src)
   if ($j.t) { $a += @('-t',$j.t) }
   $a += @('-vf',$j.vf) + $enc + @($dst)
   & $ff @a

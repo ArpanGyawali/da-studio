@@ -107,6 +107,29 @@ Files in `footage/stock/` (gitignored, 4K originals). Shortlist and alternatives
 | ep04_s65_canopy_grey_sky_pexels4405573.mp4 (3840×2160, 24 s) | #65 canopy gap, grey sky | https://www.pexels.com/video/rain-clouds-over-the-forest-4405573/ | Pexels License | K / Pexels |
 | ep04_s68_jungle_creek_pexels7366409.mp4 (3840×2160, 37 s) | #68 low jungle-creek track | https://www.pexels.com/video/flowing-water-in-a-creek-7366409/ | Pexels License | Tom Fisk / Pexels |
 | ep04_s77_river_sunset_pexels26202145.mp4 (3840×2160, 38 s) | #77 wide river in late light (Río Orteguaza, Colombia) | https://www.pexels.com/video/rio-orteguaza-caqueta-26202145/ | Pexels License | Julián Armando Santos / Pexels |
+| ep04_s36_rainforest_rain_pexels36955678.mp4 (1920×1080, 38 s) | #36 rainforest foliage in rain | https://www.pexels.com/video/tropical-rainforest-lush-foliage-in-rain-36955678/ | Pexels License | Ankittt Bhattacharjee / Pexels |
+| ep04_s39_rain_leaves_bw_pexels28352561.mp4 (3840×2160, 11 s) | #39 B&W rain on a leaf | https://www.pexels.com/video/a-black-and-white-photo-of-leaves-in-the-rain-28352561/ | Pexels License | Yusuf Çelik / Pexels |
+| rejected/ep04_s39_rain_leaf_litter_pexels4171515.mp4 | not used (wet brick pavement) | https://www.pexels.com/video/rain-pouring-down-the-ground-4171515/ | Pexels License | (not used) |
+| ep04_s45_frog_on_leaf_pexels8521554.mp4 (3840×2160, 21 s) | #45 frog on a leaf | https://www.pexels.com/video/a-tiny-frog-on-a-leaf-8521554/ | Pexels License | Brixiv / Pexels |
+| ep04_s48_misty_sunrise_canopy_pexels40983417.mp4 (3840×2160, 85 s) | #48 misty first light over canopy (use from 7 s: boat before) | https://www.pexels.com/video/misty-sunrise-over-lush-rainforest-landscape-40983417/ | Pexels License | Suarez Media / Pexels |
+| ep04_s64_canopy_gap_sky_pexels29721494.mp4 (3840×2160, 30 s) | #64 sky through tree crowns (grade grey) | https://www.pexels.com/video/serene-sky-and-tree-canopy-view-29721494/ | Pexels License | Ricardo Audiovisuais / Pexels |
+| ep04_s80c_rain_on_water_pexels32990047.mp4 (2048×1080, 60 s) | #80c rain on water | https://www.pexels.com/video/calming-rainfall-on-rippling-water-surface-32990047/ | Pexels License | Engin Akyurt / Pexels |
+| ep04_s84_rain_thatch_hut_pexels6700093.mp4 (1280×720, 16 s) | #84 rain on a thatch roof | https://www.pexels.com/video/raining-in-a-hut-6700093/ | Pexels License | fachreyya balqis / Pexels |
+| ep04_s84b_rain_roof_edge_pexels17843344.mp4 (3840×2160, 22 s) | #84 alternative: drip off a roof edge | https://www.pexels.com/video/raindrops-17843344/ | Pexels License | Sai zainalin ZN / Pexels |
+| ep04_s86_jungle_river_low_sun_pexels26965181.mp4 (3840×2160, 13 s) | #86 jungle river at dusk | https://www.pexels.com/video/amanecer-en-la-selva-26965181/ | Pexels License | Julián Armando Santos / Pexels |
+| ep04_s91b_sun_through_canopy_pexels37218119.mp4 (3840×2160, 24 s) | #91b light through canopy | https://www.pexels.com/video/sunlight-filtering-through-lush-green-jungle-canopy-37218119/ | Pexels License | Saulo Nulo / Pexels |
+| ep04_s95_aerial_canopy_pexels35771035.mp4 (3840×2160, 19 s) | #95/#96 low aerial over canopy at sunrise (illustrative, never the site) | https://www.pexels.com/video/aerial-view-of-lush-amazon-rainforest-canopy-35771035/ | Pexels License | Florian Delée / Pexels |
+
+### Sound (downloaded 7 Dec 2026, creator-approved; files in `footage/sfx/`, gitignored)
+
+| File | Use | Source URL | Licence | Credit line |
+| --- | --- | --- | --- | --- |
+| ep04_hoatzin_XC1198671.wav (1:35) | hoatzin call, h01b–h02 | https://xeno-canto.org/1198671 | CC0 | Ksawery Wodzyński, xeno-canto XC1198671 (CC0) |
+| mixkit_2414.wav (1:24) | night forest with insects | https://mixkit.co/free-sound-effects/jungle/ | Mixkit Sound Effects Free License | Mixkit |
+| mixkit_1247.wav (5:35) | long rain ambience | https://mixkit.co/free-sound-effects/rain/ | Mixkit Sound Effects Free License | Mixkit |
+| mixkit_2415.wav (0:49) | calm thunderstorm in the jungle | https://mixkit.co/free-sound-effects/rain/ | Mixkit Sound Effects Free License | Mixkit |
+| mixkit_2434.wav (1:01) | birds in the jungle (day / creek) | https://mixkit.co/free-sound-effects/jungle/ | Mixkit Sound Effects Free License | Mixkit |
+| mixkit_2456.wav (2:02) | wildlife environment in a river (boat chapter) | https://mixkit.co/free-sound-effects/river/ | Mixkit Sound Effects Free License | Mixkit |
 
 ### Real-media stills (downloaded 7 Dec 2026 from Wikimedia Commons, creator-approved; licences re-read via the API that day)
 Files in `footage/stills/` (gitignored), named by `visuals/real_media.md` id. Source page for each =

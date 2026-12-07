@@ -7,7 +7,7 @@ Credits go in the pinned comment and `sources.md`.
 
 **Downloaded 7 Dec 2026:** M1–M20 plus the alternatives in `stock_shortlist.md` section B, 47 files in `footage/stills/`
 (gitignored), logged with credit lines in `sources.md` ("Real-media stills"). Real names differ from this table for
-M6 Lupuna (`Panguana-Lupuna-2004-1.JPG`) and M7 Lupuna (`Panguana-Lupuna-2008-1/-2.jpg`). M21 not downloaded (choice open).
+M6 Lupuna (`Panguana-Lupuna-2004-1.JPG`) and M7 Lupuna (`Panguana-Lupuna-2008-1/-2.jpg`). M21: stock aerial only (Pexels 35771035, see `stock_shortlist.md`).
 
 | id | what | url | licence | verified y/n | use idea |
 | --- | --- | --- | --- | --- | --- |

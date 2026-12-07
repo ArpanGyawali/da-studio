@@ -128,4 +128,10 @@ Not searched: Freesound (download needs an account: the creator's to make), Pixa
   A3 26.2 / 5.2 MB · B1 72.5 / 17.1 MB · C2 101.7 / 26.2 MB · D1 324.9 / 78.0 MB.
 - Real media: download all "Needed" rows? Swap to the better alternatives for M9, M14, M17, M19? Add Panguana night?
   Skip M1/M2, M11?
-- M21: which option (a / b / c / stock aerial only)?
+- M21: **stock aerial only** (#96 uses the Pexels 35771035 canopy aerial; no satellite scene).
+- **Sections C and D picked and downloaded 7 Dec 2026 (creator: "Yeah do it"):** #36 36955678 · #39 **28352561**
+  (B&W rain on a leaf; first pick 4171515 turned out to be wet brick pavement, moved to `footage/stock/rejected/`)
+  · #45 8521554 · #48 40983417 (use from 7 s) · #64 B2 29721494 · #80c 32990047 · #84 6700093 + 17843344 as
+  alternative · #86 D3 26965181 · #91b 37218119 · #95/#96 35771035. Sound: XC1198671 hoatzin (CC0); Mixkit 2414,
+  1247, 2415, 2434, 2456. Checked end to end: no people, logos or watermarks; per-clip notes in
+  `edit/media_index.json`.

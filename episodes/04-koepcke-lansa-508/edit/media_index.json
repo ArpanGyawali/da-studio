@@ -630,6 +630,36 @@
     "credit": "AI-generated reconstruction (Veo), Decision Altitude",
     "caption": ""
   },
+  "STOCK_36": {
+    "file": "episodes/04/media/ep04_s36_rainforest_rain_pexels36955678_1080.mp4",
+    "kind": "stock_video",
+    "seconds": 38.54,
+    "w": 1920,
+    "h": 1080,
+    "credit": "Ankittt Bhattacharjee / Pexels",
+    "caption": "",
+    "note": "thin vertical wire at top centre: defocus or crop it out"
+  },
+  "STOCK_39": {
+    "file": "episodes/04/media/ep04_s39_rain_leaves_bw_pexels28352561_1080.mp4",
+    "kind": "stock_video",
+    "seconds": 10.88,
+    "w": 1920,
+    "h": 1080,
+    "credit": "Yusuf Çelik / Pexels",
+    "caption": "",
+    "note": "B&W rain drops on a leaf, shallow focus (replaces 4171515, which showed brick pavement)"
+  },
+  "STOCK_45": {
+    "file": "episodes/04/media/ep04_s45_frog_on_leaf_pexels8521554_1080.mp4",
+    "kind": "stock_video",
+    "seconds": 20.67,
+    "w": 1920,
+    "h": 1080,
+    "credit": "Brixiv / Pexels",
+    "caption": "",
+    "note": "background has soft blue/red shapes (garden objects): keep defocused"
+  },
   "STOCK_47": {
     "file": "episodes/04/media/ep04_s47_rain_bw_leaves_pexels7936001_1080.mp4",
     "kind": "stock_video",
@@ -638,6 +668,26 @@
     "h": 1080,
     "credit": "Cesar A. Ramirez Vallejo / Pexels",
     "caption": ""
+  },
+  "STOCK_48": {
+    "file": "episodes/04/media/ep04_s48_misty_sunrise_canopy_pexels40983417_1080.mp4",
+    "kind": "stock_video",
+    "seconds": 78.42,
+    "w": 1920,
+    "h": 1080,
+    "credit": "Suarez Media / Pexels",
+    "caption": "",
+    "note": "starts at 7 s of the original (moored boat before that)"
+  },
+  "STOCK_64": {
+    "file": "episodes/04/media/ep04_s64_canopy_gap_sky_pexels29721494_1080.mp4",
+    "kind": "stock_video",
+    "seconds": 30.08,
+    "w": 1920,
+    "h": 1080,
+    "credit": "Ricardo Audiovisuais / Pexels",
+    "caption": "",
+    "note": "blue sky and eucalyptus crowns: grade grey for a rainforest sky"
   },
   "STOCK_65": {
     "file": "episodes/04/media/ep04_s65_canopy_grey_sky_pexels4405573_1080.mp4",
@@ -664,6 +714,118 @@
     "w": 1920,
     "h": 1080,
     "credit": "Julián Armando Santos / Pexels",
+    "caption": ""
+  },
+  "STOCK_80c": {
+    "file": "episodes/04/media/ep04_s80c_rain_on_water_pexels32990047_1080.mp4",
+    "kind": "stock_video",
+    "seconds": 59.79,
+    "w": 1920,
+    "h": 1080,
+    "credit": "Engin Akyurt / Pexels",
+    "caption": "",
+    "note": "grey water: warm/brown grade for a river"
+  },
+  "STOCK_84": {
+    "file": "episodes/04/media/ep04_s84_rain_thatch_hut_pexels6700093_1080.mp4",
+    "kind": "stock_video",
+    "seconds": 16.33,
+    "w": 1920,
+    "h": 1080,
+    "credit": "fachreyya balqis / Pexels",
+    "caption": "",
+    "note": "720p source; concrete wall bottom-left and a small white object in the leaves right: crop in"
+  },
+  "STOCK_84b": {
+    "file": "episodes/04/media/ep04_s84b_rain_roof_edge_pexels17843344_1080.mp4",
+    "kind": "stock_video",
+    "seconds": 21.71,
+    "w": 1920,
+    "h": 1080,
+    "credit": "Sai zainalin ZN / Pexels",
+    "caption": "",
+    "note": "alternative for #84: light drip off a rusty sheet roof edge"
+  },
+  "STOCK_86": {
+    "file": "episodes/04/media/ep04_s86_jungle_river_low_sun_pexels26965181_1080.mp4",
+    "kind": "stock_video",
+    "seconds": 12.96,
+    "w": 1920,
+    "h": 1080,
+    "credit": "Julián Armando Santos / Pexels",
+    "caption": ""
+  },
+  "STOCK_91b": {
+    "file": "episodes/04/media/ep04_s91b_sun_through_canopy_pexels37218119_1080.mp4",
+    "kind": "stock_video",
+    "seconds": 24.42,
+    "w": 1920,
+    "h": 1080,
+    "credit": "Saulo Nulo / Pexels",
+    "caption": ""
+  },
+  "STOCK_95": {
+    "file": "episodes/04/media/ep04_s95_aerial_canopy_pexels35771035_1080.mp4",
+    "kind": "stock_video",
+    "seconds": 18.83,
+    "w": 1920,
+    "h": 1080,
+    "credit": "Florian Delée / Pexels",
+    "caption": "",
+    "note": "low over the canopy at sunrise; works for #95/#96 (stock aerial, illustrative)"
+  },
+  "SFX_hoatzin": {
+    "file": "episodes/04/sfx/ep04_hoatzin_XC1198671.wav",
+    "kind": "sfx",
+    "seconds": 94.99,
+    "w": null,
+    "h": null,
+    "credit": "Ksawery Wodzyński, xeno-canto XC1198671, CC0",
+    "caption": ""
+  },
+  "SFX_long_rain": {
+    "file": "episodes/04/sfx/mixkit_1247.wav",
+    "kind": "sfx",
+    "seconds": 335.2,
+    "w": null,
+    "h": null,
+    "credit": "Mixkit",
+    "caption": ""
+  },
+  "SFX_night_forest_insects": {
+    "file": "episodes/04/sfx/mixkit_2414.wav",
+    "kind": "sfx",
+    "seconds": 84.0,
+    "w": null,
+    "h": null,
+    "credit": "Mixkit",
+    "caption": ""
+  },
+  "SFX_jungle_thunderstorm": {
+    "file": "episodes/04/sfx/mixkit_2415.wav",
+    "kind": "sfx",
+    "seconds": 49.0,
+    "w": null,
+    "h": null,
+    "credit": "Mixkit",
+    "caption": ""
+  },
+  "SFX_jungle_birds_day": {
+    "file": "episodes/04/sfx/mixkit_2434.wav",
+    "kind": "sfx",
+    "seconds": 60.83,
+    "w": null,
+    "h": null,
+    "credit": "Mixkit",
+    "caption": ""
+  },
+  "SFX_river_wildlife": {
+    "file": "episodes/04/sfx/mixkit_2456.wav",
+    "kind": "sfx",
+    "seconds": 121.73,
+    "w": null,
+    "h": null,
+    "credit": "Mixkit",
     "caption": ""
   }
 }
