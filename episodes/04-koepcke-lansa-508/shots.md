@@ -45,8 +45,12 @@ mini-map is hidden.
 **Rules applied (CLAUDE.md, playbook §3–4, craft upgrade R5, R11):**
 - **Photos of Juliane at 17** (rule loosened 7 Dec 2026, CLAUDE.md): allowed only from a free licence or the family's
   written permission (Panguana request pending); never the *Life*/*Stern*/AP press photos. Until one arrives: Her only image is the adult 2019 set (M12),
-  B&W optional, ≤2 uses, ≥90 s apart. **No AI figure that is her**: she is seen only as POV or as one foot and one
-  sandal at ankle height (AI_SANDAL_STEP), never a face, never her whole body, never a resting shape.
+  B&W optional, ≤2 uses, ≥90 s apart. **AI figure of her (creator, 7 Dec 2026, loosened so viewers can connect with
+  her):** allowed as a faceless figure (from behind, far away, in silhouette, or hands/feet/arm close-ups), labelled
+  "Reconstruction", never a recognisable face, never a name card over the figure, never sexualised (covered, filthy
+  documentary look), never a resting/lifeless shape. Injuries are implied (shadow, a fly, a flinch, sound), never shown
+  in graphic detail: no visible maggots or open wound (respect for a living person; YouTube's graphic-injury limits).
+  Still in use: POV and the one-sandal shots (AI_SANDAL_STEP/STOP).
 - Never: the wreck with remains, the seat rows the vultures led her to, any recovery image, figures lying still,
   any 1972 press photo, Herzog film frames, the LANSA Electra GFDL photo (M15). The Electra is always a generic SDASM
   photo captioned "a Lockheed Electra" (M13, M14), never "OB-R-941" or "LANSA".
