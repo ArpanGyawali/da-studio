@@ -8,6 +8,7 @@
 // Wording: verbatim from shots.md (rows in the comments). House rules: clean frame, at most
 // three labels on screen, every hold >= build + 2.5 s, places that are not exact are soft
 // "approx." zones, her route is never drawn as known.
+import { ALT_FROZEN_M, ALT_START_M } from "./altitude";
 import { lonLat, PLACES, RIVERS, CREEK_DIAGRAM, TREK_SRC, type LonLat } from "./geo";
 
 export type Item04 = {
@@ -67,7 +68,52 @@ const GT: Record<string, Item04> = {
     component: "AltitudeDrop",
     type: "overlay",
     seconds: 4,
-    props: { topText: "~3,000 m", canopyText: "Canopy", note: "estimates vary", labelsAt: 0.2, dropFrom: 0.3, dropTo: 3.9, reach: 0.85, fadeOut: false, durationSeconds: 4 },
+    // counterFrom = the hook's frozen number: G1 opens on it (amber), then resumes counting (~450 m at the cut)
+    props: { topText: "~3,000 m", canopyText: "Canopy", note: "estimates vary", labelsAt: 0.2, dropFrom: 0.3, dropTo: 3.9, reach: 0.85, fadeOut: false, counterFrom: ALT_FROZEN_M, counterTop: ALT_START_M, durationSeconds: 4 },
+  },
+  // Cold open @ 0:00 over CANOPY_FALL: typed date stamp (top-left) + approx. altitude counter
+  // (top-right) that freezes at the cut (freezeAt). Clear of G4 (centre) and the bottom-right tag.
+  "Ep04-ColdOpenHook": {
+    component: "ColdOpenHook",
+    type: "overlay",
+    seconds: 15,
+    props: {
+      stamp: "24 DECEMBER 1971 · ABOVE THE PERUVIAN AMAZON",
+      stampAt: 0.8,
+      typeRate: 24,
+      stampOut: 6.4,
+      counterLabel: "Altitude · approx.",
+      counterAt: 0.5,
+      fromM: ALT_START_M,
+      toM: ALT_FROZEN_M,
+      freezeAt: 14.8,
+      glitchAt: [3.4, 7.9, 11.7],
+      durationSeconds: 15,
+    },
+  },
+  // #39 @ ~3:25 (replaces it): her POV from the forest floor, f09 -> f10. Never her body.
+  // Stamps on the three sentences of f09 (line starts ~0.6 s); all gone before f10.
+  "Ep04-InjuryPOV": {
+    component: "InjuryPOV",
+    type: "full",
+    seconds: 11,
+    props: {
+      src: "episodes/04/media/ep04_s64_canopy_gap_sky_pexels29721494_1080.mp4",
+      startFrom: 2,
+      rate: 0.6,
+      blur: [9, 22],
+      breathSecs: 4.2,
+      heartBpm: 52,
+      doubleVision: 0.3,
+      swell: 0.85,
+      stamps: [
+        { key: "Collarbone", value: "Broken", at: 1.2 },
+        { key: "One eye", value: "Swollen shut", at: 3.3 },
+        { key: "Glasses", value: "Gone", at: 5.4 },
+      ],
+      stampsOut: 7.6,
+      durationSeconds: 11,
+    },
   },
   // G2 #49 @ 4:26.6
   "Ep04-CanopySection": {
@@ -226,8 +272,8 @@ const CARDS: Record<string, Item04> = {
   "Ep04-Title": {
     component: "TitleCard04",
     type: "full",
-    seconds: 5.5,
-    props: { kicker: "Decision Altitude", title: "LANSA 508", subtitle: "1971", note: "Audio also in Hindi (हिंदी)", noteAt: 2.0, durationSeconds: 5.5 },
+    seconds: 7.0,
+    props: { kicker: "Decision Altitude", title: "LANSA 508", subtitle: "1971", line: "This is the story of how she walked out.", lineAt: 1.0, note: "Audio also in Hindi (हिंदी)", noteAt: 2.5, durationSeconds: 7.0 },
   },
   // #3 one small line over the dark texture
   "Ep04-Card-3": {

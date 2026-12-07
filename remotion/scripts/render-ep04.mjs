@@ -48,6 +48,7 @@ const PREVIEW_AT = {
   "Ep04-Map-71": 5.0,
   "Ep04-Map-95": 6.5,
   "Ep04-Map-96b": 1.8,
+  "Ep04-InjuryPOV": 6.2,
 };
 const previewAt = (id) => PREVIEW_AT[id] ?? Math.max(0, Math.min(ITEMS04[id].seconds * 0.8, ITEMS04[id].seconds - 0.8));
 const ids = Object.keys(ITEMS04).filter((i) => i.includes(filter));

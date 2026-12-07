@@ -3,6 +3,7 @@ import { AbsoluteFill, interpolate, interpolateColors, random, useCurrentFrame, 
 import { z } from "zod";
 import { Grain } from "../brand/Atmosphere";
 import { clamp, DATA_FONT, DISPLAY_FONT, HEIGHT, WIDTH } from "../brand/theme";
+import { AltReadout } from "./Hook";
 import { E4, ease, easeIn, PREVIEW_BACKING, ramp, reveal, span, tail, TEXT_SHADOW, TYPE } from "./style";
 
 // Ep04 graphics G1, G2, G4 (GRAPHICS_PROPOSAL.md). G3 is the TrekMap (TrekMap.tsx).
@@ -22,9 +23,11 @@ const CAPS: React.CSSProperties = {
 // ---------------------------------------------------------------------------
 // G1 · Altitude drop (#34, f02). Transparent overlay over AI_CANOPY_FALL (2/2).
 // A thin vertical scale on the right edge; one amber marker drops from "~3,000 m"
-// toward a green CANOPY line, then the edit cuts to white. Only the marker moves;
-// no numbers count down, no speed or time is claimed, and the marker never reaches
-// the canopy (nothing of the landing is shown).
+// toward a green CANOPY line, then the edit cuts to white. No speed or time is claimed,
+// and the marker never reaches the canopy (nothing of the landing is shown).
+// Optional counter (`counterFrom`): the cold-open hook froze an approximate altitude at
+// its cut; G1 starts with that same number (amber, frozen), glitches, and resumes
+// counting down beside the marker, which starts at the matching height on the scale.
 // ---------------------------------------------------------------------------
 export const altitudeDropSchema = z.object({
   topText: z.string(),
@@ -36,6 +39,10 @@ export const altitudeDropSchema = z.object({
   // How far toward the canopy line the marker gets by `dropTo` (0..1). < 1 on purpose.
   reach: z.number().min(0).max(0.97),
   fadeOut: z.boolean(),
+  // Metres the counter resumes from (= ALT_FROZEN_M); omit for no counter, marker from the top.
+  counterFrom: z.number().min(0).optional(),
+  // Metres the top tick stands for (the "~3,000 m" label).
+  counterTop: z.number().min(1).optional(),
   durationSeconds: z.number().min(1).max(20),
   // Preview only: a bright cloud-like backing to judge legibility. Never ship with it on.
   previewBacking: z.boolean().optional(),
@@ -52,9 +59,15 @@ export const AltitudeDrop: React.FC<AltitudeDropProps> = (p) => {
   const outO = p.fadeOut ? tail(frame, fps, durationInFrames, 0.4) : 1;
   const labels = ramp(frame, fps, p.labelsAt, 0.6);
   const lineT = ramp(frame, fps, 0, 0.7);
-  const pos = (f: number) =>
-    TOP + (CANOPY - TOP) * p.reach * interpolate(f, [p.dropFrom * fps, p.dropTo * fps], [0, 1], { ...clamp, easing: easeIn });
+  const topM = p.counterTop ?? 3000;
+  const hasCounter = p.counterFrom !== undefined;
+  const frac0 = hasCounter ? Math.min(p.reach, Math.max(0, 1 - (p.counterFrom as number) / topM)) : 0;
+  const fracAt = (f: number) =>
+    frac0 + (p.reach - frac0) * interpolate(f, [p.dropFrom * fps, p.dropTo * fps], [0, 1], { ...clamp, easing: easeIn });
+  const pos = (f: number) => TOP + (CANOPY - TOP) * fracAt(f);
   const my = pos(frame);
+  const counterFrozen = frame < p.dropFrom * fps;
+  const resumeGlitch = interpolate(frame, [p.dropFrom * fps, (p.dropFrom + 0.14) * fps], [1, 0], clamp) * (counterFrozen ? 0 : 1);
   // Streak behind the marker grows with its speed: motion without any number.
   const v = Math.max(0, my - pos(frame - 1));
   const streak = Math.min(150, v * 9);
@@ -149,6 +162,11 @@ export const AltitudeDrop: React.FC<AltitudeDropProps> = (p) => {
         >
           {p.canopyText}
         </div>
+        {hasCounter ? (
+          <div style={{ position: "absolute", right: WIDTH - X + 38, top: my - 30, opacity: inO }}>
+            <AltReadout metres={topM * (1 - fracAt(frame))} glitch={resumeGlitch} seed={`g1-${frame}`} frozen={counterFrozen} />
+          </div>
+        ) : null}
       </AbsoluteFill>
     </AbsoluteFill>
   );

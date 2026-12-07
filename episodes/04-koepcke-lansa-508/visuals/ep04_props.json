@@ -32,10 +32,71 @@
    "dropTo": 3.9,
    "reach": 0.85,
    "fadeOut": false,
+   "counterFrom": 2250,
+   "counterTop": 3000,
    "durationSeconds": 4
   },
   "seconds": 4,
   "type": "overlay"
+ },
+ "Ep04-ColdOpenHook": {
+  "component": "ColdOpenHook",
+  "props": {
+   "stamp": "24 DECEMBER 1971 · ABOVE THE PERUVIAN AMAZON",
+   "stampAt": 0.8,
+   "typeRate": 24,
+   "stampOut": 6.4,
+   "counterLabel": "Altitude · approx.",
+   "counterAt": 0.5,
+   "fromM": 3000,
+   "toM": 2250,
+   "freezeAt": 14.8,
+   "glitchAt": [
+    3.4,
+    7.9,
+    11.7
+   ],
+   "durationSeconds": 15
+  },
+  "seconds": 15,
+  "type": "overlay"
+ },
+ "Ep04-InjuryPOV": {
+  "component": "InjuryPOV",
+  "props": {
+   "src": "episodes/04/media/ep04_s64_canopy_gap_sky_pexels29721494_1080.mp4",
+   "startFrom": 2,
+   "rate": 0.6,
+   "blur": [
+    9,
+    22
+   ],
+   "breathSecs": 4.2,
+   "heartBpm": 52,
+   "doubleVision": 0.3,
+   "swell": 0.85,
+   "stamps": [
+    {
+     "key": "Collarbone",
+     "value": "Broken",
+     "at": 1.2
+    },
+    {
+     "key": "One eye",
+     "value": "Swollen shut",
+     "at": 3.3
+    },
+    {
+     "key": "Glasses",
+     "value": "Gone",
+     "at": 5.4
+    }
+   ],
+   "stampsOut": 7.6,
+   "durationSeconds": 11
+  },
+  "seconds": 11,
+  "type": "full"
  },
  "Ep04-CanopySection": {
   "component": "CanopySection",
@@ -878,11 +939,13 @@
    "kicker": "Decision Altitude",
    "title": "LANSA 508",
    "subtitle": "1971",
+   "line": "This is the story of how she walked out.",
+   "lineAt": 1,
    "note": "Audio also in Hindi (हिंदी)",
-   "noteAt": 2,
-   "durationSeconds": 5.5
+   "noteAt": 2.5,
+   "durationSeconds": 7
   },
-  "seconds": 5.5,
+  "seconds": 7,
   "type": "full"
  },
  "Ep04-Card-3": {

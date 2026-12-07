@@ -2,6 +2,8 @@ import type React from "react";
 import { SubscribeTag } from "../Extras/Extras";
 import { Calendar04, Card04, Comment04, DepartureBoard, LensCard04, LensSteps04, Quote04, Remembrance04, SweetsDots, Tag04, TitleCard04 } from "./Cards04";
 import { AltitudeDrop, CanopySection, OneOf92 } from "./Graphics";
+import { ColdOpenHook } from "./Hook";
+import { InjuryPOV } from "./InjuryPOV";
 import { RegionMap } from "./RegionMap";
 import { TrekBeat } from "./TrekBeat";
 import { TrekMap } from "./TrekMap";
@@ -20,6 +22,8 @@ export const COMPONENTS04: Record<string, React.FC<any>> = {
   TwoLessons,
   JourneyStrip,
   TerrainFlyIn,
+  ColdOpenHook,
+  InjuryPOV,
   // cards and tags
   Quote04,
   Tag04,

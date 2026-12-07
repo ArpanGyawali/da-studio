@@ -189,6 +189,8 @@ export type TitleCard04Props = {
   kicker: string;
   title: string;
   subtitle: string;
+  line?: string; // one sentence under the subtitle
+  lineAt?: number;
   note: string;
   noteAt: number;
   durationSeconds: number;
@@ -220,8 +222,13 @@ export const TitleCard04: React.FC<TitleCard04Props> = (p) => {
             })}
           </div>
           {p.subtitle ? (
-            <div style={{ marginTop: 30, fontFamily: DATA_FONT, fontSize: 40, letterSpacing: 10, textTransform: "uppercase", color: E4.iceDim, opacity: ramp(frame, fps, 1.3, 0.8) }}>
+            <div style={{ marginTop: 30, fontFamily: DATA_FONT, fontSize: 40, letterSpacing: 10, textTransform: "uppercase", color: E4.iceDim, opacity: ramp(frame, fps, p.line ? Math.min(1.3, (p.lineAt ?? 1) - 0.3) : 1.3, 0.8) }}>
               {p.subtitle}
+            </div>
+          ) : null}
+          {p.line ? (
+            <div style={{ marginTop: 28, fontFamily: DISPLAY_ITALIC, fontStyle: "italic", fontSize: 46, color: E4.ice, textWrap: "balance", maxWidth: 1300, ...reveal(ramp(frame, fps, p.lineAt ?? 1, 0.9), 12, 6) }}>
+              {p.line}
             </div>
           ) : null}
           {p.note ? (
