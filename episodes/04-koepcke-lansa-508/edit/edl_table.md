@@ -1,16 +1,15 @@
 # Ep04 edit v1: the cut (written by build_edl.py; do not edit by hand)
 
 ## Audit
-- Programme 14:29.8 (narration 14:05.2 + 20 s end screen), 104 shots, 39 overlays, AI on screen 204 s (3.4 min)
+- Programme 14:29.8 (narration 14:05.2 + 20 s end screen), 105 shots, 39 overlays, AI on screen 204 s (3.4 min)
 - Placeholders / missing (0): none
 - Phrase anchors placed by character position (no word times yet): 19
-- Problems (6):
+- Problems (5):
   - s001 #1 AI CANOPY_FALL: slowed to 0.626x to fill the slot
   - s050 #61 AI PLANE_CANOPY: slowed to 0.601x to fill the slot
   - s060 #72 AI THICKET: slowed to 0.644x to fill the slot
   - s069 #80b AI BOAT_BANK2: slowed to 0.726x to fill the slot
   - s078 #87 AI MEN_UNDER_ROOF: slowed to 0.619x to fill the slot
-  - s094 #96 STOCK_95: slowed to 0.652 (10.8 s for 16.1 s)
 
 ## Shots
 | id | start | len | row | kind | source | note |
@@ -36,7 +35,7 @@
 | s019 | 2:05.5 | 5.8 | 23 | comp | Ep04-Board | Departure board: four FULL, one LANSA · PUCALLPA (no logo) |
 | s020 | 2:11.3 | 10.4 | 24 | media | M14b | The father's warning over a parked Electra, B&W; caption 'a Lockheed Electra' |
 | s021 | 2:21.7 | 3.0 | 26 | black | black | 'I think it will be OK.' dark ground for the quote |
-| s022 | 2:24.7 | 4.8 | 27 | media | M13 | 'leaves hours late': an Electra in flight (tiny PD photo, framed) |
+| s022 | 2:24.7 | 4.8 | 27 | media | M15 | 'leaves hours late': a real LANSA Electra in the airline's colours (GFDL, creator approved 7 Dec; replaces the generic M13), framed |
 | s023 | 2:29.5 | 4.8 | 28 | flow | CABIN_STORM | Window seat, her mother beside her: cabin from behind the seats (0-3.5 s of the clip) |
 | s024 | 2:34.3 | 4.3 | 29 | comp | Ep04-MapFlight | Lima -> Pucallpa (approximate route), storm cell, ~15 MIN FROM LANDING |
 | s025 | 2:38.6 | 9.9 | 30 | flow | CABIN_STORM | Presents fall, lightning, the flash on the wing (rest of the clip, one placement split by the map) |
@@ -108,17 +107,18 @@
 | s091 | 12:08.5 | 14.8 | 93 | comp | Ep04-Map-93 | Plane backtracks her route low over the map; Bob Weninger, Wings of Hope |
 | s092 | 12:23.3 | 4.7 | 94 | comp | Ep04-Map-94 | Day after day: three search-plane icons cross the canopy, find nothing |
 | s093 | 12:28.0 | 10.4 | 95 | comp | Ep04-Map-95 | Shelter -> flight path -> a glint -> HOLD -> '5 min flying' ring with the crash zone inside |
-| s094 | 12:38.4 | 16.1 | 96 | media | STOCK_95 | 'no sign of life': distant aerial canopy, illustrative (never the site); no music (from 8 s: #5 used its start) |
-| s095 | 12:54.5 | 12.7 | 96b | comp | Ep04-Map-96b | 'called for her mother': the crash zone alone, very dark, fading |
-| s096 | 13:07.2 | 14.2 | 97 | media | M16 | 'found on the twelfth of January… a hummingbird carries her name' (use 2/2, ~13 min after #12); silence |
-| s097 | 13:21.4 | 4.6 | 101 | media | RW_REWIND | The Rewind (make_rewind.ps1): #87 -> #79 -> #73 -> #61 -> #51 -> #37 backwards, landing on the boat (#77b) |
-| s098 | 13:26.0 | 10.9 | 102 | flow | BOAT_BANK1 | 'You are seventeen… There is a boat in front of you.' The same boat, the other take (no repeated footage), slow push |
-| s099 | 13:36.9 | 9.0 | 102b | flow | BOAT_CLOSE | 'But it belongs to someone else. Would you take it?' the motor and stern, frozen (bookend of #20) |
-| s100 | 13:45.9 | 9.0 | 105 | comp | Ep04-Remembrance | Memorial: white on black, silent, HOLD 5 |
-| s101 | 13:54.9 | 5.7 | 107 | media | M12b | 'Doctor Juliane Diller': at her decoration, 2019, colour (use 2/2, ~13 min after #7) |
-| s102 | 14:00.6 | 5.1 | 109 | flow | TRICKLE | 'I survived because I knew it': the trickle returns (callback 2/2) |
-| s103 | 14:05.7 | 4.1 | 110 | black | black | After the last line: black, then the quote card; the trickle sound, then silence |
-| s104 | 14:09.8 | 20.0 | — | endscreen |  | End screen, neutral channel layout (no next-episode teaser) |
+| s094 | 12:38.4 | 3.7 | 96a | media | M01 | 'no sign of life': a door said to be from Flight 508, reused in a wall (photo 2004); push onto the door only |
+| s095 | 12:42.1 | 12.4 | 96 | media | STOCK_95 | 'at least twelve… died before anyone reached them': distant aerial canopy, illustrative (never the site); no music (from 8 s: #5 used its start) |
+| s096 | 12:54.5 | 12.7 | 96b | comp | Ep04-Map-96b | 'called for her mother': the crash zone alone, very dark, fading |
+| s097 | 13:07.2 | 14.2 | 97 | media | M16 | 'found on the twelfth of January… a hummingbird carries her name' (use 2/2, ~13 min after #12); silence |
+| s098 | 13:21.4 | 4.6 | 101 | media | RW_REWIND | The Rewind (make_rewind.ps1): #87 -> #79 -> #73 -> #61 -> #51 -> #37 backwards, landing on the boat (#77b) |
+| s099 | 13:26.0 | 10.9 | 102 | flow | BOAT_BANK1 | 'You are seventeen… There is a boat in front of you.' The same boat, the other take (no repeated footage), slow push |
+| s100 | 13:36.9 | 9.0 | 102b | flow | BOAT_CLOSE | 'But it belongs to someone else. Would you take it?' the motor and stern, frozen (bookend of #20) |
+| s101 | 13:45.9 | 9.0 | 105 | comp | Ep04-Remembrance | Memorial: white on black, silent, HOLD 5 |
+| s102 | 13:54.9 | 5.7 | 107 | media | M12b | 'Doctor Juliane Diller': at her decoration, 2019, colour (use 2/2, ~13 min after #7) |
+| s103 | 14:00.6 | 5.1 | 109 | flow | TRICKLE | 'I survived because I knew it': the trickle returns (callback 2/2) |
+| s104 | 14:05.7 | 4.1 | 110 | black | black | After the last line: black, then the quote card; the trickle sound, then silence |
+| s105 | 14:09.8 | 20.0 | — | endscreen |  | End screen, neutral channel layout (no next-episode teaser) |
 
 ## Overlays
 | id | start | end | composition | note |

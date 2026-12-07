@@ -284,8 +284,8 @@ still(T("s15", "s", -0.1), "M14b", "24", "The father's warning over a parked Ele
 quote("24", W("s15", "Please don't fly", off=-0.2), T("s16", "e", 0.3), "'Any other airline but not Lansa' · her recollection, 2012")
 black(T("s17", "s", -0.1), "'I think it will be OK.' dark ground for the quote", row="26")
 quote("26", T("s17", "s", 0.2), T("s18", "s", -0.1), "Maria Koepcke, as Juliane recalls")
-still(T("s18", "s", -0.1), "M13", "27", "'leaves hours late': an Electra in flight (tiny PD photo, framed)", kb=((1.0, 0, 0), (1.06, 0, 0)),
-      grade="bw", label="A Lockheed Electra", portrait="center")
+still(T("s18", "s", -0.1), "M15", "27", "'leaves hours late': a real LANSA Electra in the airline's colours (GFDL, creator approved 7 Dec; replaces the generic M13), framed",
+      kb=((1.32, 0, 0), (1.4, 0, 0)), grade="dusk", label="A LANSA Electra, 1968", portrait="center")  # wide strip: scaled up to fill the frame's width
 flow(T("s19", "s", -0.1), "CABIN_STORM", "28", "Window seat, her mother beside her: cabin from behind the seats (0-3.5 s of the clip)")
 comp(T("s20", "s", -0.1), "Ep04-MapFlight", "29", "Lima -> Pucallpa (approximate route), storm cell, ~15 MIN FROM LANDING")
 flow(T("s21", "s", -0.1), "CABIN_STORM", "30", "Presents fall, lightning, the flash on the wing (rest of the clip, one placement split by the map)", trim=3.5)
@@ -419,7 +419,11 @@ quote("93", W("a06", "great fear of airplanes", off=-0.3), T("a07", "e", 0.2), "
 comp(T("a09", "s", -0.1), "Ep04-Map-94", "94", "Day after day: three search-plane icons cross the canopy, find nothing")
 comp(T("a10", "s", -0.1), "Ep04-Map-95", "95", "Shelter -> flight path -> a glint -> HOLD -> '5 min flying' ring with the crash zone inside")
 quote("95", W("a11", "just five minutes", off=-0.3), T("a13", "s", -0.1), "'just five minutes' flying time' · ICAO Bulletin, 1972")
-stock(T("a13", "s", -0.1), "STOCK_95", "96", "'no sign of life': distant aerial canopy, illustrative (never the site); no music (from 8 s: #5 used its start)", trim=8.0, grade="mono")
+# 'no sign of life' lands on the one real piece of the plane we can show: a door said to be from 508, reused in a wall
+# near the Carretera Marginal (Commons, 2004; creator's pick M01, 7 Dec). Slow push onto the door only, B&W.
+still(T("a13", "s", -0.1), "M01", "96a", "'no sign of life': a door said to be from Flight 508, reused in a wall (photo 2004); push onto the door only",
+      kb=((1.8, 23.0, 5.8), (2.0, 25.6, 6.5)), grade="bw", label="Said to be a door of Flight 508 · photo, 2004")
+stock(T("a14", "s", -0.1), "STOCK_95", "96", "'at least twelve… died before anyone reached them': distant aerial canopy, illustrative (never the site); no music (from 8 s: #5 used its start)", trim=8.0, grade="mono")
 tag("96", T("a14", "s", 0.2), T("a15", "e", 0.3), "a searcher's estimate, in her 1973 account")
 comp(T("a24", "s", -0.1), "Ep04-Map-96b", "96b", "'called for her mother': the crash zone alone, very dark, fading")
 still(T("a17", "s", -0.1), "M16", "97", "'found on the twelfth of January… a hummingbird carries her name' (use 2/2, ~13 min after #12); silence",

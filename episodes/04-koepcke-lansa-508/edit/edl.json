@@ -882,29 +882,29 @@
   {
    "id": "s022",
    "row": "27",
-   "note": "'leaves hours late': an Electra in flight (tiny PD photo, framed)",
+   "note": "'leaves hours late': a real LANSA Electra in the airline's colours (GFDL, creator approved 7 Dec; replaces the generic M13), framed",
    "start": 144.72,
    "end": 149.51,
    "kind": "media",
    "source": "real",
-   "key": "M13",
-   "desc": "M13",
-   "file": "episodes/04/stills/M13_Electra_Eastern_in_flight_SDASM.jpg",
+   "key": "M15",
+   "desc": "M15",
+   "file": "episodes/04/stills/M15_FLAG_GFDL_LANSA_Electra_Groves.jpg",
    "isVideo": false,
    "kb": {
     "from": [
-     1.0,
+     1.32,
      0,
      0
     ],
     "to": [
-     1.06,
+     1.4,
      0,
      0
     ]
    },
-   "grade": "bw",
-   "label": "A Lockheed Electra",
+   "grade": "dusk",
+   "label": "A LANSA Electra, 1968",
    "portrait": "center",
    "seconds": 4.79
   },
@@ -3742,9 +3742,38 @@
   },
   {
    "id": "s094",
-   "row": "96",
-   "note": "'no sign of life': distant aerial canopy, illustrative (never the site); no music (from 8 s: #5 used its start)",
+   "row": "96a",
+   "note": "'no sign of life': a door said to be from Flight 508, reused in a wall (photo 2004); push onto the door only",
    "start": 758.36,
+   "end": 762.08,
+   "kind": "media",
+   "source": "real",
+   "key": "M01",
+   "desc": "M01",
+   "file": "episodes/04/stills/M01_LANSA-Flight_508-door-1.jpg",
+   "isVideo": false,
+   "kb": {
+    "from": [
+     1.8,
+     23.0,
+     5.8
+    ],
+    "to": [
+     2.0,
+     25.6,
+     6.5
+    ]
+   },
+   "grade": "bw",
+   "label": "Said to be a door of Flight 508 · photo, 2004",
+   "seconds": 3.72,
+   "xfade": 0.5
+  },
+  {
+   "id": "s095",
+   "row": "96",
+   "note": "'at least twelve… died before anyone reached them': distant aerial canopy, illustrative (never the site); no music (from 8 s: #5 used its start)",
+   "start": 762.08,
    "end": 774.47,
    "kind": "media",
    "source": "real",
@@ -3754,12 +3783,12 @@
    "isVideo": true,
    "trim": 8.0,
    "grade": "mono",
-   "seconds": 16.11,
-   "xfade": 0.5,
-   "rate": 0.652
+   "seconds": 12.39,
+   "xfade": 0.6,
+   "rate": 0.84
   },
   {
-   "id": "s095",
+   "id": "s096",
    "row": "96b",
    "note": "'called for her mother': the crash zone alone, very dark, fading",
    "start": 774.47,
@@ -3812,7 +3841,7 @@
    }
   },
   {
-   "id": "s096",
+   "id": "s097",
    "row": "97",
    "note": "'found on the twelfth of January… a hummingbird carries her name' (use 2/2, ~13 min after #12); silence",
    "start": 787.2,
@@ -3841,7 +3870,7 @@
    "xfade": 0.5
   },
   {
-   "id": "s097",
+   "id": "s098",
    "row": "101",
    "note": "The Rewind (make_rewind.ps1): #87 -> #79 -> #73 -> #61 -> #51 -> #37 backwards, landing on the boat (#77b)",
    "start": 801.39,
@@ -3859,7 +3888,7 @@
    "recon": true
   },
   {
-   "id": "s098",
+   "id": "s099",
    "row": "102",
    "note": "'You are seventeen… There is a boat in front of you.' The same boat, the other take (no repeated footage), slow push",
    "start": 806.0,
@@ -3882,7 +3911,7 @@
    "sourceSeconds": 11.49
   },
   {
-   "id": "s099",
+   "id": "s100",
    "row": "102b",
    "note": "'But it belongs to someone else. Would you take it?' the motor and stern, frozen (bookend of #20)",
    "start": 816.89,
@@ -3905,7 +3934,7 @@
    "sourceSeconds": 5.08
   },
   {
-   "id": "s100",
+   "id": "s101",
    "row": "105",
    "note": "Memorial: white on black, silent, HOLD 5",
    "start": 825.88,
@@ -3935,7 +3964,7 @@
    }
   },
   {
-   "id": "s101",
+   "id": "s102",
    "row": "107",
    "note": "'Doctor Juliane Diller': at her decoration, 2019, colour (use 2/2, ~13 min after #7)",
    "start": 834.85,
@@ -3965,7 +3994,7 @@
    "xfade": 0.5
   },
   {
-   "id": "s102",
+   "id": "s103",
    "row": "109",
    "note": "'I survived because I knew it': the trickle returns (callback 2/2)",
    "start": 840.59,
@@ -3989,7 +4018,7 @@
    "recon": true
   },
   {
-   "id": "s103",
+   "id": "s104",
    "row": "110",
    "note": "After the last line: black, then the quote card; the trickle sound, then silence",
    "start": 845.7,
@@ -3999,7 +4028,7 @@
    "seconds": 4.1
   },
   {
-   "id": "s104",
+   "id": "s105",
    "row": "—",
    "note": "End screen, neutral channel layout (no next-episode teaser)",
    "start": 849.8,
