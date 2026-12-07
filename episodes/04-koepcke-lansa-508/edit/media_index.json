@@ -525,9 +525,9 @@
   "caption": ""
  },
  "AI_MEN_BOARD": {
-  "file": "episodes/04/media/AI_MEN_BOARD_0-3.5s.mp4",
+  "file": "episodes/04/flow/AI_CLIP_MEN_BOARD.mp4",
   "kind": "ai_video",
-  "seconds": 3.5,
+  "seconds": 7.93,
   "w": 1920,
   "h": 1080,
   "credit": "AI-generated reconstruction (Veo), Decision Altitude",

@@ -657,7 +657,7 @@
    "at": 2.8,
    "attributionAt": 3.6999999999999997,
    "tag": {
-    "text": "three men (1973) · five (2024)",
+    "text": "how many men? 3 in her 1973 account · 5 in a 2024 interview",
     "at": 0.3
    },
    "labels": null,
@@ -855,7 +855,7 @@
  "Ep04-Tag-86": {
   "component": "Tag04",
   "props": {
-   "text": "three men (1973) · five (2024)",
+   "text": "how many men? 3 in her 1973 account · 5 in a 2024 interview",
    "at": 0.3,
    "durationSeconds": 5
   },

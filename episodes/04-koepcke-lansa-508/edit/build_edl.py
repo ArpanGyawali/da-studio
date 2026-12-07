@@ -255,15 +255,19 @@ comp(T("c07", "s", -0.2), "Ep04-Map-6b", "6b", "'Her parents taught her…' the 
 still(T("p01", "s", -0.1), "M12a", "7", "'Her name is Juliane Koepcke': the adult photo, 2019, B&W (use 1/2)",
       kb=((1.0, 0, 0), (1.05, 0, 0)), grade="bw", label="Juliane Koepcke, 2019", portrait="center")
 comp(T("p02", "s", -0.2), "Ep04-Trial-TerrainFlyIn", "8", "T3 tilted push to crash area (approx.) + Panguana (replaces the planned fly-in)")
-comp(T("p03", "e", 0.3), "Ep04-Title", "10", "Title: DECISION ALTITUDE · LANSA 508, 1971 (+ Hindi audio note)")
+# Title from the start of p03 (creator, 7 Dec: the title was too short to read and the Hindi note never showed): ~5.3 s,
+# the "Audio also in Hindi" note appears at 2.0 s. T3 gives up the time.
+comp(T("p03", "s", -0.1), "Ep04-Title", "10", "Title under 'She will have to choose…': DECISION ALTITUDE · LANSA 508, 1971 + 'Audio also in Hindi'")
 
 # ---- Taught by the forest --------------------------------------------------
 chapter(T("s01", "s", -0.2), "Taught by the forest")
 # Permission-pending photos (M20-M25, Panguana and Wings of Hope, asked Dec 2026): in the swap list, edit/README.md.
 still(T("s01", "s", -0.2), "M21", "11", "'German zoologists… Peru': Maria and Hans-Wilhelm Koepcke at work in the Lima museum, c. 1955 (PERMISSION PENDING; M10 kept for #82)",
       kb=((1.0, 0, 0), (1.04, 0, 0)), grade="bw", portrait="center")  # near-square: shown whole, framed, so both faces stay in
-still(T("s02", "s", -0.1), "M16", "12", "'Maria… birds': Koepcke's hermit (use 1/2)", grade="warm",
+still(T("s02", "s", -0.1), "M16", "12", "'Maria… birds': Koepcke's hermit (use 1/2; only the Maria half, creator 7 Dec: was 10 s)", grade="warm",
       label="Koepcke's hermit, named after Maria Koepcke")
+still(W("s02", "Her father", off=-0.3), "M06c", "12b", "'Her father, Hans-Wilhelm, studied the forest': Panguana forest, 2004",
+      kb=((1.04, 0, 0), (1.1, 0, -1)), grade="warm", nolabel=True)
 still(W("s04", "built a research station", off=-0.3), "M05", "13", "'a research station': Panguana, 1971 (framed, small file)",
       kb=((1.0, 0, 0), (1.04, 0, 0)), grade="warm", label="Panguana, 1971", portrait="center")
 still(T("s05", "s", -0.1), "M06g", "14", "'the forest was her school': Lupuna tree, Panguana 2004", kb=((1.04, 0, 2), (1.12, 0, -2)),
@@ -417,7 +421,7 @@ comp(T("a23", "s", -0.1), "Ep04-Card-100", "100", "Official report on Flight 508
 comp(T("a04", "s", -0.1), "Ep04-Map-44", "44r", "'other people had lived through the crash': the crash zone map returns (comp reuse, not a still)")
 still(T("a04", "e", 0.1), "M24", "93w", "'A mission pilot…': Bob Weninger by a wing (Wings of Hope archive, small: framed; PERMISSION PENDING)",
       kb=((2.6, 0, 0), (2.75, 0, 0)), grade="bw", portrait="center")  # 225 px original: scaled up inside the frame
-flow(W("a05", "to fly with him", off=-0.6), "MEN_BOARD", "93a", "'asked the men… to fly with him': two men climb into the high-wing plane (0-3.5 s only, slowed)", rate=0.7)
+flow(W("a05", "to fly with him", off=-0.6), "MEN_BOARD", "93a", "'asked the men… to fly with him': the plane's side, engine starting (4-7.9 s; creator 7 Dec: the opening's floating door looked wrong)", trim=4.0)
 comp(T("a06", "s", -0.1), "Ep04-Map-93", "93", "Plane backtracks her route low over the map; Bob Weninger, Wings of Hope")
 quote("93", W("a06", "great fear of airplanes", off=-0.3), T("a07", "e", 0.2), "'great fear of airplanes' · FAA Aviation News, 1972")
 comp(T("a09", "s", -0.1), "Ep04-Map-94", "94", "Day after day: three search-plane icons cross the canopy, find nothing")
@@ -432,8 +436,13 @@ tag("96", T("a14", "s", 0.2), T("a14", "e", 0.4), "a searcher's estimate, in her
 still(T("a15", "s", -0.1), "M25", "96m", "'They died before anyone reached them.' + HOLD 3: the Alas de Esperanza memorial Pucallpa built for the victims, 1972 (small: framed; PERMISSION PENDING)",
       kb=((2.05, 0, 0), (2.15, 0, 0)), grade="bw", portrait="center")
 comp(T("a24", "s", -0.1), "Ep04-Map-96b", "96b", "'called for her mother': the crash zone alone, very dark, fading")
-still(T("a17", "s", -0.1), "M16", "97", "'found on the twelfth of January… a hummingbird carries her name' (use 2/2, ~13 min after #12); silence",
+# Creator 7 Dec: the hummingbird held too long (14 s). Now: a17 on the night forest, the bird only on a17b, then the
+# rest of the HOLD on black (silence).
+still(T("a17", "s", -0.1), "M07e", "97a", "'She was found on the twelfth of January.' dark night forest (use 2/2, ~3 min after #88)",
+      kb=((1.04, 0, 0), (1.08, 0, 0)), grade="night", nolabel=True)
+still(T("a17b", "s", -0.1), "M16", "97", "'a hummingbird carries her name' (use 2/2, ~12 min after #12)",
       kb=((1.04, 0, 0), (1.1, 0, -1)), grade="dusk", label="Koepcke's hermit")
+black(T("a17b", "e", 2.0), "HOLD: silence on black before the question", row="97b")
 
 # ---- The question -----------------------------------------------------------
 chapter(T("e01", "s", -0.2), "Would you take it?")

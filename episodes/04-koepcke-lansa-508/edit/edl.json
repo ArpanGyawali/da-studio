@@ -206,15 +206,15 @@
    "row": "8",
    "note": "T3 tilted push to crash area (approx.) + Panguana (replaces the planned fly-in)",
    "start": 37.57,
-   "end": 47.84,
+   "end": 42.96,
    "kind": "comp",
    "composition": "Ep04-Trial-TerrainFlyIn",
    "component": "TerrainFlyIn",
    "offset": 0.0,
    "rate": 1.0,
-   "seconds": 10.27,
+   "seconds": 5.39,
    "xfade": 0.5,
-   "compSeconds": 10.27,
+   "compSeconds": 5.39,
    "props": {
     "reliefSrc": "episodes/04/map/trek_relief.jpg",
     "reliefMix": 0.9,
@@ -337,30 +337,30 @@
      1.35
     ],
     "moveSeconds": 7,
-    "durationSeconds": 10.27
+    "durationSeconds": 5.39
    }
   },
   {
    "id": "s008",
    "row": "10",
-   "note": "Title: DECISION ALTITUDE · LANSA 508, 1971 (+ Hindi audio note)",
-   "start": 47.84,
+   "note": "Title under 'She will have to choose…': DECISION ALTITUDE · LANSA 508, 1971 + 'Audio also in Hindi'",
+   "start": 42.96,
    "end": 49.94,
    "kind": "comp",
    "composition": "Ep04-Title",
    "component": "TitleCard04",
    "offset": 0.0,
    "rate": 1.0,
-   "seconds": 2.1,
+   "seconds": 6.98,
    "xfade": 0.5,
-   "compSeconds": 2.1,
+   "compSeconds": 6.98,
    "props": {
     "kicker": "Decision Altitude",
     "title": "LANSA 508",
     "subtitle": "1971",
     "note": "Audio also in Hindi (हिंदी)",
     "noteAt": 2,
-    "durationSeconds": 2.1
+    "durationSeconds": 6.98
    }
   },
   {
@@ -396,9 +396,9 @@
   {
    "id": "s010",
    "row": "12",
-   "note": "'Maria… birds': Koepcke's hermit (use 1/2)",
+   "note": "'Maria… birds': Koepcke's hermit (use 1/2; only the Maria half, creator 7 Dec: was 10 s)",
    "start": 54.7,
-   "end": 64.82,
+   "end": 58.659,
    "kind": "media",
    "source": "real",
    "key": "M16",
@@ -419,11 +419,39 @@
    },
    "grade": "warm",
    "label": "Koepcke's hermit, named after Maria Koepcke",
-   "seconds": 10.12,
+   "seconds": 3.959,
    "xfade": 0.6
   },
   {
    "id": "s011",
+   "row": "12b",
+   "note": "'Her father, Hans-Wilhelm, studied the forest': Panguana forest, 2004",
+   "start": 58.659,
+   "end": 64.82,
+   "kind": "media",
+   "source": "real",
+   "key": "M06c",
+   "desc": "M06c",
+   "file": "episodes/04/stills/M06c_Panguana-2004-4.jpg",
+   "isVideo": false,
+   "kb": {
+    "from": [
+     1.04,
+     0,
+     0
+    ],
+    "to": [
+     1.1,
+     0,
+     -1
+    ]
+   },
+   "grade": "warm",
+   "seconds": 6.161,
+   "xfade": 0.6
+  },
+  {
+   "id": "s012",
    "row": "13",
    "note": "'a research station': Panguana, 1971 (framed, small file)",
    "start": 64.82,
@@ -453,7 +481,7 @@
    "xfade": 0.6
   },
   {
-   "id": "s012",
+   "id": "s013",
    "row": "14",
    "note": "'the forest was her school': Lupuna tree, Panguana 2004",
    "start": 70.8,
@@ -482,7 +510,7 @@
    "xfade": 0.6
   },
   {
-   "id": "s013",
+   "id": "s014",
    "row": "15",
    "note": "The father's rule: stream -> bigger stream -> river on the topo sheet (a diagram, not her route)",
    "start": 74.49,
@@ -638,7 +666,7 @@
    }
   },
   {
-   "id": "s014",
+   "id": "s015",
    "row": "17-18",
    "note": "'the birds, and their calls' -> 'You will hear it again': hoatzin, push to the eye (use 1/2)",
    "start": 85.33,
@@ -667,7 +695,7 @@
    "xfade": 0.5
   },
   {
-   "id": "s015",
+   "id": "s016",
    "row": "19",
    "note": "Flash-forward: 'she will reach a river' (use 1/2; kept at #73)",
    "start": 97.58,
@@ -691,7 +719,7 @@
    "recon": true
   },
   {
-   "id": "s016",
+   "id": "s017",
    "row": "20",
    "note": "'a boat, with a motor' (use 1/2; bookend at #102b)",
    "start": 103.51,
@@ -714,7 +742,7 @@
    "sourceSeconds": 5.15
   },
   {
-   "id": "s017",
+   "id": "s018",
    "row": "20",
    "note": "'She will not take it.' freeze + drain",
    "start": 108.06,
@@ -738,7 +766,7 @@
    "sourceSeconds": 3.6
   },
   {
-   "id": "s018",
+   "id": "s019",
    "row": "22",
    "note": "Calendar strip 19-20 Dec plan -> 22 ball -> 23 graduation -> 24 flight",
    "start": 111.58,
@@ -795,7 +823,7 @@
    }
   },
   {
-   "id": "s019",
+   "id": "s020",
    "row": "23",
    "note": "Departure board: four FULL, one LANSA · PUCALLPA (no logo)",
    "start": 125.54,
@@ -842,7 +870,7 @@
    }
   },
   {
-   "id": "s020",
+   "id": "s021",
    "row": "24",
    "note": "The father's warning over a parked Electra, B&W; caption 'a Lockheed Electra'",
    "start": 131.32,
@@ -871,7 +899,7 @@
    "xfade": 0.5
   },
   {
-   "id": "s021",
+   "id": "s022",
    "row": "26",
    "note": "'I think it will be OK.' dark ground for the quote",
    "start": 141.72,
@@ -881,7 +909,7 @@
    "seconds": 3.0
   },
   {
-   "id": "s022",
+   "id": "s023",
    "row": "27",
    "note": "'leaves hours late': a real LANSA Electra in the airline's colours (GFDL, creator approved 7 Dec; replaces the generic M13), framed",
    "start": 144.72,
@@ -910,7 +938,7 @@
    "seconds": 4.79
   },
   {
-   "id": "s023",
+   "id": "s024",
    "row": "28",
    "note": "Window seat, her mother beside her: cabin from behind the seats (0-3.5 s of the clip)",
    "start": 149.51,
@@ -934,7 +962,7 @@
    "recon": true
   },
   {
-   "id": "s024",
+   "id": "s025",
    "row": "29",
    "note": "Lima -> Pucallpa (approximate route), storm cell, ~15 MIN FROM LANDING",
    "start": 154.31,
@@ -1013,7 +1041,7 @@
    }
   },
   {
-   "id": "s025",
+   "id": "s026",
    "row": "30",
    "note": "Presents fall, lightning, the flash on the wing (rest of the clip, one placement split by the map)",
    "start": 158.57,
@@ -1037,7 +1065,7 @@
    "recon": true
   },
   {
-   "id": "s026",
+   "id": "s027",
    "row": "32",
    "note": "'Now it's all over.'",
    "start": 168.45,
@@ -1047,7 +1075,7 @@
    "seconds": 4.42
   },
   {
-   "id": "s027",
+   "id": "s028",
    "row": "33",
    "note": "'breaks apart in the air': no picture of a break-up; black, low sound, wind",
    "start": 172.87,
@@ -1058,7 +1086,7 @@
    "seconds": 2.61
   },
   {
-   "id": "s028",
+   "id": "s029",
    "row": "34",
    "note": "The canopy POV again, faster (callback 2/2: 'we are back where we started')",
    "start": 175.48,
@@ -1082,7 +1110,7 @@
    "recon": true
   },
   {
-   "id": "s029",
+   "id": "s030",
    "row": "35",
    "note": "cut to black on G1's end; 'My eyes were streaming…'",
    "start": 179.48,
@@ -1093,7 +1121,7 @@
    "seconds": 9.25
   },
   {
-   "id": "s030",
+   "id": "s031",
    "row": "36",
    "note": "Soft-eyes wake: a defocused rainforest floor fades up, rain on leaves; sound first",
    "start": 188.73,
@@ -1111,7 +1139,7 @@
    "rate": 1.0
   },
   {
-   "id": "s031",
+   "id": "s032",
    "row": "37",
    "note": "'upside down beneath the triple seat' F1: the empty seat row under lianas",
    "start": 196.69,
@@ -1135,7 +1163,7 @@
    "recon": true
   },
   {
-   "id": "s032",
+   "id": "s033",
    "row": "39",
    "note": "Collarbone, eye, glasses: macro rain on leaf litter (nothing of her body)",
    "start": 204.98,
@@ -1153,7 +1181,7 @@
    "rate": 1.0
   },
   {
-   "id": "s033",
+   "id": "s034",
    "row": "40",
    "note": "'a bendy part of a tree': lianas, Panguana forest 2004, slow tilt down",
    "start": 214.58,
@@ -1182,7 +1210,7 @@
    "xfade": 0.6
   },
   {
-   "id": "s034",
+   "id": "s035",
    "row": "41",
    "note": "Darkened canopy texture for 'The plane had left me' (canopy-gap clip, late part; #64 uses its start ~3 min later)",
    "start": 225.67,
@@ -1200,7 +1228,7 @@
    "rate": 1.0
   },
   {
-   "id": "s035",
+   "id": "s036",
    "row": "44",
    "note": "Searching for her mother: crash area (approx.), a faint ellipse on 'miles of forest'",
    "start": 235.84,
@@ -1268,7 +1296,7 @@
    }
   },
   {
-   "id": "s036",
+   "id": "s037",
    "row": "45",
    "note": "'these frogs and these birds': a frog on a leaf, macro (no caption)",
    "start": 246.72,
@@ -1286,7 +1314,7 @@
    "rate": 1.0
   },
   {
-   "id": "s037",
+   "id": "s038",
    "row": "46",
    "note": "'about fifty kilometres away… nobody lives here': line crash zone -> Panguana",
    "start": 252.79,
@@ -1387,7 +1415,7 @@
    }
   },
   {
-   "id": "s038",
+   "id": "s039",
    "row": "47",
    "note": "'the night beside the seats': banana leaves in heavy rain, B&W, darkened to night",
    "start": 258.26,
@@ -1405,7 +1433,7 @@
    "rate": 1.0
   },
   {
-   "id": "s039",
+   "id": "s040",
    "row": "48",
    "note": "'Christmas Day. The rain stops.': first light, mist over the canopy",
    "start": 261.28,
@@ -1423,7 +1451,7 @@
    "rate": 1.0
   },
   {
-   "id": "s040",
+   "id": "s041",
    "row": "49",
    "note": "G2 canopy section: WRECK -> water line -> SEARCH PLANE + CANOPY, the roof closes",
    "start": 266.52,
@@ -1450,7 +1478,7 @@
    }
   },
   {
-   "id": "s041",
+   "id": "s042",
    "row": "50",
    "note": "Darkened forest under 'probably would have stayed' (2nd placement, ~100 s after #36)",
    "start": 283.22,
@@ -1468,7 +1496,7 @@
    "rate": 1.0
   },
   {
-   "id": "s042",
+   "id": "s043",
    "row": "51",
    "note": "'Only a trickle': macro water over roots (use 1/2; callback under the last line)",
    "start": 292.86,
@@ -1492,7 +1520,7 @@
    "recon": true
   },
   {
-   "id": "s043",
+   "id": "s044",
    "row": "53",
    "note": "Lens card: Research: John Leach, survival psychology (2004-2005)",
    "start": 304.19,
@@ -1514,7 +1542,7 @@
    }
   },
   {
-   "id": "s044",
+   "id": "s045",
    "row": "54",
    "note": "'starts to walk beside the water': low tracking above the creek",
    "start": 312.71,
@@ -1538,7 +1566,7 @@
    "recon": true
   },
   {
-   "id": "s045",
+   "id": "s046",
    "row": "55",
    "note": "Two-step card: PLAN MADE BEFORE -> USED IN THE CRISIS",
    "start": 321.75,
@@ -1569,7 +1597,7 @@
    }
   },
   {
-   "id": "s046",
+   "id": "s047",
    "row": "56",
    "note": "The three-line diagram returns over her creek; arrow downstream ('a direction')",
    "start": 328.73,
@@ -1702,7 +1730,7 @@
    }
   },
   {
-   "id": "s047",
+   "id": "s048",
    "row": "57",
    "note": "One sandal taps the ground ahead (v2, punch-in crop: one foot only)",
    "start": 341.55,
@@ -1726,7 +1754,7 @@
    "recon": true
   },
   {
-   "id": "s048",
+   "id": "s049",
    "row": "58",
    "note": "Thirty dots; four fade per beat for three beats",
    "start": 349.6,
@@ -1756,7 +1784,7 @@
    }
   },
   {
-   "id": "s049",
+   "id": "s050",
    "row": "60",
    "note": "'The trickle joins a bigger stream': the jungle creek, first part",
    "start": 357.16,
@@ -1774,7 +1802,7 @@
    "rate": 1.0
   },
   {
-   "id": "s050",
+   "id": "s051",
    "row": "61",
    "note": "'she hears planes… like a roof': a twin-engine passes far above the gap, gone",
    "start": 359.61,
@@ -1798,7 +1826,7 @@
    "recon": true
   },
   {
-   "id": "s051",
+   "id": "s052",
    "row": "62",
    "note": "'We could see nothing' over a dark canopy still (Lupuna 2008)",
    "start": 372.2,
@@ -1826,7 +1854,7 @@
    "xfade": 0.6
   },
   {
-   "id": "s052",
+   "id": "s053",
    "row": "63",
    "note": "King vultures: a wild king vulture, Peru; nothing else",
    "start": 376.78,
@@ -1855,7 +1883,7 @@
    "xfade": 0.6
   },
   {
-   "id": "s053",
+   "id": "s054",
    "row": "64",
    "note": "t11 HOLD: empty forest, white sky through a gap (strangers, not her mother)",
    "start": 387.4,
@@ -1873,7 +1901,7 @@
    "rate": 1.0
   },
   {
-   "id": "s054",
+   "id": "s055",
    "row": "65",
    "note": "'she cannot hear them at all': tree tops under a flat grey sky, engine sound fades",
    "start": 396.26,
@@ -1891,7 +1919,7 @@
    "rate": 1.0
   },
   {
-   "id": "s055",
+   "id": "s056",
    "row": "66b",
    "note": "G3a chapter pause: her amber marker alone on the creek, crash area (approx.) behind",
    "start": 410.55,
@@ -2019,7 +2047,7 @@
    }
   },
   {
-   "id": "s056",
+   "id": "s057",
    "row": "68",
    "note": "'Only the creek': low along the creek again, later part, darker",
    "start": 414.55,
@@ -2037,7 +2065,7 @@
    "rate": 1.0
   },
   {
-   "id": "s057",
+   "id": "s058",
    "row": "69",
    "note": "h01b HOLD -> 'She stops.' HOLD: the sandal stops dead; the call off-screen left",
    "start": 425.0,
@@ -2061,7 +2089,7 @@
    "recon": true
   },
   {
-   "id": "s058",
+   "id": "s059",
    "row": "70",
    "note": "'Hoatzins… her mother had taught her': hoatzin above the Río Napo",
    "start": 430.19,
@@ -2091,7 +2119,7 @@
    "xfade": 0.6
   },
   {
-   "id": "s059",
+   "id": "s060",
    "row": "71",
    "note": "Mini-map large: the creek, the sound ring; on h06 a dashed line hesitates toward the ring",
    "start": 438.3,
@@ -2195,7 +2223,7 @@
    }
   },
   {
-   "id": "s060",
+   "id": "s061",
    "row": "72",
    "note": "'pushes through the trees, towards the sound': POV through the thicket (0-6 s only)",
    "start": 459.06,
@@ -2219,7 +2247,7 @@
    "recon": true
   },
   {
-   "id": "s061",
+   "id": "s062",
    "row": "73",
    "note": "'She is standing at a river.' The promise kept: the same picture as r01 (callback 2/2)",
    "start": 467.77,
@@ -2242,7 +2270,7 @@
    "sourceSeconds": 7.58
   },
   {
-   "id": "s062",
+   "id": "s063",
    "row": "74",
    "note": "'Her mother gave her the river': Juliane and her mother in a dugout on the Yuyapichis, 1969 (PERMISSION PENDING; was M17c)",
    "start": 474.25,
@@ -2271,7 +2299,7 @@
    "xfade": 0.6
   },
   {
-   "id": "s063",
+   "id": "s064",
    "row": "75",
    "note": "'she swims, and lets the current carry her': eye level on the river",
    "start": 478.54,
@@ -2295,7 +2323,7 @@
    "recon": true
   },
   {
-   "id": "s064",
+   "id": "s065",
    "row": "76",
    "note": "G3b: her marker on the river; SEARCH AREA fades on 'called off'",
    "start": 483.38,
@@ -2432,7 +2460,7 @@
    }
   },
   {
-   "id": "s065",
+   "id": "s066",
    "row": "77",
    "note": "'the river grows wider': a wide river at sunset (Colombia; illustrative, no caption)",
    "start": 490.24,
@@ -2450,7 +2478,7 @@
    "rate": 1.0
   },
   {
-   "id": "s066",
+   "id": "s067",
    "row": "77b",
    "note": "'Something is on the bank.' -> 'A boat.' (the focus pull is in the clip's first seconds)",
    "start": 493.73,
@@ -2474,7 +2502,7 @@
    "recon": true
   },
   {
-   "id": "s067",
+   "id": "s068",
    "row": "79",
    "note": "'a shelter… an outboard motor… And fuel.': the pan lands on the fuel can",
    "start": 499.25,
@@ -2497,7 +2525,7 @@
    "sourceSeconds": 7.94
   },
   {
-   "id": "s068",
+   "id": "s069",
    "row": "80",
    "note": "'She can hardly stand… the river runs fast': Río Pachitea, 2014, darkened",
    "start": 506.59,
@@ -2526,7 +2554,7 @@
    "xfade": 0.6
   },
   {
-   "id": "s069",
+   "id": "s070",
    "row": "80b",
    "note": "b08 HOLD -> 'There is a boat… But it belongs to someone else.' (same placement as #77b, later part)",
    "start": 516.45,
@@ -2550,7 +2578,7 @@
    "recon": true
   },
   {
-   "id": "s070",
+   "id": "s071",
    "row": "80c",
    "note": "HOLD: rain on a brown river surface, macro",
    "start": 525.44,
@@ -2568,7 +2596,7 @@
    "rate": 1.0
   },
   {
-   "id": "s071",
+   "id": "s072",
    "row": "83",
    "note": "Fuel on the wound, the dog: Río Yuyapichis in flood, 2012, darkened (no wound shown)",
    "start": 528.34,
@@ -2597,7 +2625,7 @@
    "xfade": 0.6
   },
   {
-   "id": "s072",
+   "id": "s073",
    "row": "83b",
    "note": "Mini-map: her shelter on the Shebonya, fast-flow arrows on the river below",
    "start": 533.88,
@@ -2712,7 +2740,7 @@
    }
   },
   {
-   "id": "s073",
+   "id": "s074",
    "row": "82",
    "note": "'it was someone else's' over the Pachitea c. 1912, darkened (use 2/2, ~9 min after #11)",
    "start": 539.56,
@@ -2740,7 +2768,7 @@
    "xfade": 0.5
   },
   {
-   "id": "s074",
+   "id": "s075",
    "row": "84",
    "note": "'the rain comes down hard… She cannot know when.' + HOLD: rain off a thatch roof edge, no music",
    "start": 550.35,
@@ -2758,7 +2786,7 @@
    "rate": 1.0
   },
   {
-   "id": "s075",
+   "id": "s076",
    "row": "85",
    "note": "'like angels': three silhouettes appear in the rain (clip starts on w04, figures at ~2 s)",
    "start": 564.93,
@@ -2782,7 +2810,7 @@
    "recon": true
   },
   {
-   "id": "s076",
+   "id": "s077",
    "row": "86",
    "note": "'they see her… a water spirit': the river at dusk (illustrative)",
    "start": 571.83,
@@ -2800,7 +2828,7 @@
    "rate": 0.839
   },
   {
-   "id": "s077",
+   "id": "s078",
    "row": "86b",
    "note": "Map: the Shebonya labelled, the forest workers' camp; Río Pachitea below",
    "start": 586.77,
@@ -2937,7 +2965,7 @@
    }
   },
   {
-   "id": "s078",
+   "id": "s079",
    "row": "87",
    "note": "'the choice is theirs… they wait for her': the men under the roof edge, warm glow (no blur: creator, 7 Dec, the AI faces are not real people)",
    "start": 598.74,
@@ -2961,7 +2989,7 @@
    "recon": true
   },
   {
-   "id": "s079",
+   "id": "s080",
    "row": "88",
    "note": "Dark night ground for 'everything they had'",
    "start": 617.47,
@@ -2989,7 +3017,7 @@
    "xfade": 0.6
   },
   {
-   "id": "s080",
+   "id": "s081",
    "row": "88b",
    "note": "'They help her clean the wound.': the shelter at night, a low glow; no figure",
    "start": 624.34,
@@ -3013,7 +3041,7 @@
    "recon": true
   },
   {
-   "id": "s081",
+   "id": "s082",
    "row": "89",
    "note": "Shebonya -> Río Pachitea -> Tournavista",
    "start": 628.71,
@@ -3122,7 +3150,7 @@
    }
   },
   {
-   "id": "s082",
+   "id": "s083",
    "row": "90",
    "note": "'Were her parents' lessons enough?' over Panguana station today, 2019 (PERMISSION PENDING; was the M06c 2004 spare)",
    "start": 638.59,
@@ -3151,7 +3179,7 @@
    "xfade": 0.5
   },
   {
-   "id": "s083",
+   "id": "s084",
    "row": "90b",
    "note": "'Nobody could plan that.' Río Yuyapichis, a different crop, held still (use 2/2)",
    "start": 650.29,
@@ -3180,7 +3208,7 @@
    "xfade": 0.6
   },
   {
-   "id": "s084",
+   "id": "s085",
    "row": "76b",
    "note": "Subscribe line over a slow canopy still (Panguana camp 2008)",
    "start": 657.05,
@@ -3208,7 +3236,7 @@
    "xfade": 0.6
   },
   {
-   "id": "s085",
+   "id": "s086",
    "row": "91",
    "note": "Small plane Tournavista -> Pucallpa; pilot: Jerrie Cobb",
    "start": 667.27,
@@ -3273,7 +3301,7 @@
    }
   },
   {
-   "id": "s086",
+   "id": "s087",
    "row": "91b",
    "note": "'she sees her father' BEAT: slow warm light through leaves; no picture of him",
    "start": 672.29,
@@ -3291,7 +3319,7 @@
    "rate": 1.0
   },
   {
-   "id": "s087",
+   "id": "s088",
    "row": "98",
    "note": "Typed card: LANSA Electra · Cusco · 1970 · 1 survived · poor maintenance -> 1972: licence lost",
    "start": 694.1,
@@ -3328,7 +3356,7 @@
    }
   },
   {
-   "id": "s088",
+   "id": "s089",
    "row": "100",
    "note": "Official report on Flight 508: not public",
    "start": 710.79,
@@ -3359,7 +3387,7 @@
    }
   },
   {
-   "id": "s089",
+   "id": "s090",
    "row": "44r",
    "note": "'other people had lived through the crash': the crash zone map returns (comp reuse, not a still)",
    "start": 717.02,
@@ -3427,7 +3455,7 @@
    }
   },
   {
-   "id": "s090",
+   "id": "s091",
    "row": "93w",
    "note": "'A mission pilot…': Bob Weninger by a wing (Wings of Hope archive, small: framed; PERMISSION PENDING)",
    "start": 722.27,
@@ -3457,31 +3485,31 @@
    "xfade": 0.5
   },
   {
-   "id": "s091",
+   "id": "s092",
    "row": "93a",
-   "note": "'asked the men… to fly with him': two men climb into the high-wing plane (0-3.5 s only, slowed)",
+   "note": "'asked the men… to fly with him': the plane's side, engine starting (4-7.9 s; creator 7 Dec: the opening's floating door looked wrong)",
    "start": 725.14,
    "end": 728.53,
    "kind": "flow",
    "clip": "MEN_BOARD",
    "desc": "From behind: two men climb into a small high-wing plane by a river",
-   "file": "episodes/04/media/AI_MEN_BOARD_0-3.5s.mp4",
-   "trim": 0.0,
-   "rate": 0.7,
+   "file": "episodes/04/flow/AI_CLIP_MEN_BOARD.mp4",
+   "trim": 4.0,
+   "rate": 1.0,
    "float": 2.0,
    "seconds": 3.39,
    "xfade": 0.6,
    "ramp": [
     {
      "at": 0,
-     "rate": 0.7
+     "rate": 1.0
     }
    ],
-   "sourceSeconds": 2.72,
+   "sourceSeconds": 7.89,
    "recon": true
   },
   {
-   "id": "s092",
+   "id": "s093",
    "row": "93",
    "note": "Plane backtracks her route low over the map; Bob Weninger, Wings of Hope",
    "start": 728.53,
@@ -3568,7 +3596,7 @@
    }
   },
   {
-   "id": "s093",
+   "id": "s094",
    "row": "94",
    "note": "Day after day: three search-plane icons cross the canopy, find nothing",
    "start": 743.33,
@@ -3657,7 +3685,7 @@
    }
   },
   {
-   "id": "s094",
+   "id": "s095",
    "row": "95",
    "note": "Shelter -> flight path -> a glint -> HOLD -> '5 min flying' ring with the crash zone inside",
    "start": 747.98,
@@ -3773,7 +3801,7 @@
    }
   },
   {
-   "id": "s095",
+   "id": "s096",
    "row": "96a",
    "note": "'no sign of life': a door said to be from Flight 508, reused in a wall (photo 2004); push onto the door only",
    "start": 758.36,
@@ -3802,7 +3830,7 @@
    "xfade": 0.5
   },
   {
-   "id": "s096",
+   "id": "s097",
    "row": "96",
    "note": "'at least twelve… died before anyone reached them': distant aerial canopy, illustrative (never the site); no music (from 8 s: #5 used its start)",
    "start": 762.08,
@@ -3820,7 +3848,7 @@
    "rate": 1.0
   },
   {
-   "id": "s097",
+   "id": "s098",
    "row": "96m",
    "note": "'They died before anyone reached them.' + HOLD 3: the Alas de Esperanza memorial Pucallpa built for the victims, 1972 (small: framed; PERMISSION PENDING)",
    "start": 768.62,
@@ -3850,7 +3878,7 @@
    "xfade": 0.6
   },
   {
-   "id": "s098",
+   "id": "s099",
    "row": "96b",
    "note": "'called for her mother': the crash zone alone, very dark, fading",
    "start": 774.47,
@@ -3903,11 +3931,39 @@
    }
   },
   {
-   "id": "s099",
-   "row": "97",
-   "note": "'found on the twelfth of January… a hummingbird carries her name' (use 2/2, ~13 min after #12); silence",
+   "id": "s100",
+   "row": "97a",
+   "note": "'She was found on the twelfth of January.' dark night forest (use 2/2, ~3 min after #88)",
    "start": 787.2,
-   "end": 801.39,
+   "end": 791.73,
+   "kind": "media",
+   "source": "real",
+   "key": "M07e",
+   "desc": "M07e",
+   "file": "episodes/04/stills/M07e_Panguana_night.jpg",
+   "isVideo": false,
+   "kb": {
+    "from": [
+     1.04,
+     0,
+     0
+    ],
+    "to": [
+     1.08,
+     0,
+     0
+    ]
+   },
+   "grade": "night",
+   "seconds": 4.53,
+   "xfade": 0.5
+  },
+  {
+   "id": "s101",
+   "row": "97",
+   "note": "'a hummingbird carries her name' (use 2/2, ~12 min after #12)",
+   "start": 791.73,
+   "end": 799.89,
    "kind": "media",
    "source": "real",
    "key": "M16",
@@ -3928,11 +3984,21 @@
    },
    "grade": "dusk",
    "label": "Koepcke's hermit",
-   "seconds": 14.19,
-   "xfade": 0.5
+   "seconds": 8.16,
+   "xfade": 0.6
   },
   {
-   "id": "s100",
+   "id": "s102",
+   "row": "97b",
+   "note": "HOLD: silence on black before the question",
+   "start": 799.89,
+   "end": 801.39,
+   "kind": "black",
+   "variant": "black",
+   "seconds": 1.5
+  },
+  {
+   "id": "s103",
    "row": "101",
    "note": "The Rewind (make_rewind.ps1): #87 -> #79 -> #73 -> #61 -> #51 -> #37 backwards, landing on the boat (#77b)",
    "start": 801.39,
@@ -3945,12 +4011,11 @@
    "isVideo": true,
    "trim": 0.0,
    "seconds": 4.61,
-   "xfade": 0.6,
    "rate": 0.864,
    "recon": true
   },
   {
-   "id": "s101",
+   "id": "s104",
    "row": "102",
    "note": "'You are seventeen… There is a boat in front of you.' The same boat, the other take (no repeated footage), slow push",
    "start": 806.0,
@@ -3973,7 +4038,7 @@
    "sourceSeconds": 11.49
   },
   {
-   "id": "s102",
+   "id": "s105",
    "row": "102b",
    "note": "'But it belongs to someone else. Would you take it?' the motor and stern, frozen (bookend of #20)",
    "start": 816.89,
@@ -3996,7 +4061,7 @@
    "sourceSeconds": 5.08
   },
   {
-   "id": "s103",
+   "id": "s106",
    "row": "105",
    "note": "Memorial: white on black, silent, HOLD 5",
    "start": 825.88,
@@ -4026,7 +4091,7 @@
    }
   },
   {
-   "id": "s104",
+   "id": "s107",
    "row": "107",
    "note": "'Doctor Juliane Diller': with her husband Erich at Panguana, 2023, colour (PERMISSION PENDING; was M12b)",
    "start": 834.85,
@@ -4055,7 +4120,7 @@
    "xfade": 0.5
   },
   {
-   "id": "s105",
+   "id": "s108",
    "row": "109",
    "note": "'I survived because I knew it': the trickle returns (callback 2/2)",
    "start": 840.59,
@@ -4079,7 +4144,7 @@
    "recon": true
   },
   {
-   "id": "s106",
+   "id": "s109",
    "row": "110",
    "note": "After the last line: black, then the quote card; the trickle sound, then silence",
    "start": 845.7,
@@ -4089,7 +4154,7 @@
    "seconds": 4.1
   },
   {
-   "id": "s107",
+   "id": "s110",
    "row": "—",
    "note": "End screen, neutral channel layout (no next-episode teaser)",
    "start": 849.8,
@@ -4606,7 +4671,7 @@
    "offset": 0.0,
    "note": "three men (1973) · five (2024)",
    "props": {
-    "text": "three men (1973) · five (2024)",
+    "text": "how many men? 3 in her 1973 account · 5 in a 2024 interview",
     "at": 0.3,
     "durationSeconds": 5.21
    }
@@ -4630,7 +4695,7 @@
     "at": 2.8,
     "attributionAt": 3.6999999999999997,
     "tag": {
-     "text": "three men (1973) · five (2024)",
+     "text": "how many men? 3 in her 1973 account · 5 in a 2024 interview",
      "at": 0.3
     },
     "labels": null,

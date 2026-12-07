@@ -190,7 +190,7 @@ const QUOTES: Record<string, Item04> = {
     style: "long",
     at: 2.8,
     seconds: 7.5,
-    tag: { text: "three men (1973) · five (2024)", at: 0.3 },
+    tag: { text: "how many men? 3 in her 1973 account · 5 in a 2024 interview", at: 0.3 },
   }),
   "Ep04-Quote-88": quote({ text: "everything they had", by: "Juliane, 1972", seconds: 6.0, labels: ["cassava flour", "sugar", "salt"] }),
   "Ep04-Quote-90": quote({ text: "it would not have been possible", by: "Juliane, 2018 (translated)", style: "long" }),
@@ -214,7 +214,7 @@ const TAGS: Record<string, Item04> = {
   "Ep04-Tag-46": tag("~30 miles / ~50 km"),
   "Ep04-Tag-58": tag("her account, 2024"),
   "Ep04-Tag-77": tag(TENTH, 6),
-  "Ep04-Tag-86": tag("three men (1973) · five (2024)"),
+  "Ep04-Tag-86": tag("how many men? 3 in her 1973 account · 5 in a 2024 interview"),
   "Ep04-Tag-96": tag("a searcher's estimate, in her 1973 account", 5.5),
 };
 
