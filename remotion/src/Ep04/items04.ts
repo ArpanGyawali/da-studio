@@ -536,11 +536,12 @@ const TREK: Record<string, Item04> = {
       { path: [[-75.4, -9.82], [-74.9, -9.06]], in: 2.8, secs: 3.8, label: "", trail: false, out: null },
     ],
   }),
-  // #95 shelter -> the flight path -> a glint -> HOLD 2 -> the "5 min flying" ring.
-  // CHECK: with the uncited de.wiki crash point (~67 km from the shelter) a 5-minute ring
-  // (~16 km at light-plane speed) does NOT contain the crash zone. Creator to decide.
-  "Ep04-Map-95": beat(10.0, [-75.25, -9.43], {
-    zoom: [1.0, 1.04],
+  // #95 shelter -> the flight path draws -> a glint in the crash area -> HOLD. NO "5 min flying"
+  // ring (decided 8 Dec 2026): ICAO (S27) puts the wreck "near Puerto Inca", 5 min from where she
+  // met her rescuers, but the mapped crash point (de.wiki, uncited, S38) is ~67 km from the shelter,
+  // so any ring would state a distance we cannot back. Ep04-Quote-95 carries the line.
+  "Ep04-Map-95": beat(8.0, [-75.3, -9.45], {
+    zoom: [1.0, 1.06], // a gentle push toward the find; the shelter stays in frame
     markers: [
       { kind: "hut", at: shelter, in: 0.3, out: null, label: "her shelter", side: "above" },
       { kind: "glint", at: crash, in: 4.0, out: null, label: "", side: "below" },
@@ -548,7 +549,6 @@ const TREK: Record<string, Item04> = {
     lines: [line([shelter, crash], { in: 1.0, draw: 2.6, style: "dashed", color: "ice", width: 2.5 })],
     planes: [{ path: [shelter, crash], in: 1.0, secs: 2.6, label: "", trail: false, out: 3.9 }],
     zones: [zone({ in: 4.2 })],
-    rings: [{ at: shelter, radiusKm: 16, in: 6.3, grow: 1.2, label: "5 min flying" }],
   }),
   // #96b the d01 map returns, very dark: only the soft crash zone, fading slowly
   "Ep04-Map-96b": beat(7.0, crash, {

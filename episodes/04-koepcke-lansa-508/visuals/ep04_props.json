@@ -2257,7 +2257,7 @@
    "fadeFromBlack": 0,
    "zoom": [
     1,
-    1.04
+    1.06
    ],
    "zones": [
     {
@@ -2342,28 +2342,17 @@
      "out": 3.9
     }
    ],
-   "rings": [
-    {
-     "at": [
-      -75.085,
-      -9.184
-     ],
-     "radiusKm": 16,
-     "in": 6.3,
-     "grow": 1.2,
-     "label": "5 min flying"
-    }
-   ],
+   "rings": [],
    "labels": [],
    "edges": [],
    "tag": null,
    "focus": [
-    -75.25,
-    -9.43
+    -75.3,
+    -9.45
    ],
-   "durationSeconds": 10
+   "durationSeconds": 8
   },
-  "seconds": 10,
+  "seconds": 8,
   "type": "full"
  },
  "Ep04-Map-96b": {
