@@ -57,3 +57,13 @@ episodes/*/visuals/gemini_refs/
 # VoxCPM2 render output when run from scripts/voxcpm (takes are bulk files: punim0406)
 scripts/voxcpm/out/
 episodes/*/flow/**/*.mp4
+
+# Ep04 edit: Remotion views of local media (junctions + generated files; never committed)
+remotion/public/episodes/04/flow
+remotion/public/episodes/04/stock
+remotion/public/episodes/04/sfx
+remotion/public/episodes/04/voice
+remotion/public/episodes/04/stills/
+remotion/public/episodes/04/media/
+
+episodes/*/edit/stills/

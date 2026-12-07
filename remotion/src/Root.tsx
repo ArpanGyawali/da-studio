@@ -85,6 +85,7 @@ import { ShortsEp02Compositions } from "./ShortsEp02";
 import { Ep02Compositions } from "./Ep02/compositions";
 import { Ep04Compositions } from "./Ep04/compositions";
 import { Episode02, episode02Metadata, Episode02Review, episode02ReviewMetadata, episode02Schema } from "./Ep02Edit/Episode02";
+import { Episode04, episode04Metadata, episode04Schema } from "./Ep04Edit/Episode04";
 import {
   turnaroundTimelineSchema,
   type TurnaroundTimelineProps,
@@ -182,6 +183,21 @@ export const RemotionRoot: React.FC = () => {
           height={1080}
           defaultProps={{
             audioSrc: "episodes/02/voice/ep02_narration_AP.mp3",
+          }}
+        />
+        {/* Episode 04 (LANSA 508): episodes/04-koepcke-lansa-508/edit/edl.json (build_edl.py).
+            audioSrc = the English VoxCPM2 narration until the sound mix exists. */}
+        <Composition
+          id="Ep04-Episode"
+          component={Episode04}
+          schema={episode04Schema}
+          calculateMetadata={episode04Metadata}
+          durationInFrames={27000}
+          fps={30}
+          width={1920}
+          height={1080}
+          defaultProps={{
+            audioSrc: "episodes/04/voice/ep04_en_v2.wav",
           }}
         />
         {/* PRIVATE REVIEW CUT, never published: edit/edl_review.json (build_edl.py --review), watermarked. */}

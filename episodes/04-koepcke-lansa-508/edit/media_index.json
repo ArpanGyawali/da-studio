@@ -1,0 +1,669 @@
+{
+  "M01": {
+    "file": "episodes/04/stills/M01_LANSA-Flight_508-door-1.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 2608,
+    "h": 1952,
+    "credit": "Schoenitzer, CC BY-SA 3.0, via Wikimedia Commons",
+    "caption": ""
+  },
+  "M02": {
+    "file": "episodes/04/stills/M02_LANSA-Flight_508-door-2.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 2608,
+    "h": 1952,
+    "credit": "Schoenitzer, CC BY-SA 3.0, via Wikimedia Commons",
+    "caption": ""
+  },
+  "M03": {
+    "file": "episodes/04/stills/M03_Puerto-Inca-1952-100k_3840.jpg",
+    "kind": "map",
+    "seconds": null,
+    "w": 2587,
+    "h": 2880,
+    "credit": "US Army Map Service / Defense Mapping Agency (public domain), via PCL Map Collection, UT Austin",
+    "caption": ""
+  },
+  "M03b": {
+    "file": "episodes/04/stills/M03b_Sungaroyacu-1852-100k_1920.jpg",
+    "kind": "map",
+    "seconds": null,
+    "w": 1920,
+    "h": 2394,
+    "credit": "US Army Map Service / Defense Mapping Agency (public domain), via PCL Map Collection, UT Austin",
+    "caption": ""
+  },
+  "M03c": {
+    "file": "episodes/04/stills/M03c_Santa-Rosa-1953-100k_3840.jpg",
+    "kind": "map",
+    "seconds": null,
+    "w": 2589,
+    "h": 2880,
+    "credit": "US Army Map Service / Defense Mapping Agency (public domain), via PCL Map Collection, UT Austin",
+    "caption": ""
+  },
+  "M03d": {
+    "file": "episodes/04/stills/M03d_Aguaytia-1752-100k_3840.jpg",
+    "kind": "map",
+    "seconds": null,
+    "w": 2582,
+    "h": 2880,
+    "credit": "US Army Map Service / Defense Mapping Agency (public domain), via PCL Map Collection, UT Austin",
+    "caption": ""
+  },
+  "M04": {
+    "file": "episodes/04/stills/M04_Yuyapichis-1951-100k_1920.jpg",
+    "kind": "map",
+    "seconds": null,
+    "w": 1920,
+    "h": 2273,
+    "credit": "US Army Map Service / Defense Mapping Agency (public domain), via PCL Map Collection, UT Austin",
+    "caption": ""
+  },
+  "M04b": {
+    "file": "episodes/04/stills/M04b_Codo-del-Pozuzo-1851-100k_1920.jpg",
+    "kind": "map",
+    "seconds": null,
+    "w": 1920,
+    "h": 2444,
+    "credit": "US Army Map Service / Defense Mapping Agency (public domain), via PCL Map Collection, UT Austin",
+    "caption": ""
+  },
+  "M04c": {
+    "file": "episodes/04/stills/M04c_Panao-1751-100k_3840.jpg",
+    "kind": "map",
+    "seconds": null,
+    "w": 2496,
+    "h": 2880,
+    "credit": "US Army Map Service / Defense Mapping Agency (public domain), via PCL Map Collection, UT Austin",
+    "caption": ""
+  },
+  "M05": {
+    "file": "episodes/04/stills/M05_Panguana-1971.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 1024,
+    "h": 702,
+    "credit": "Maria or Hans-Wilhelm Koepcke, CC BY-SA 3.0, via Wikimedia Commons",
+    "caption": "Panguana, 1971"
+  },
+  "M06a": {
+    "file": "episodes/04/stills/M06a_Panguana-2004-1.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 2608,
+    "h": 1952,
+    "credit": "Klaus Schönitzer, CC BY-SA 3.0, via Wikimedia Commons",
+    "caption": ""
+  },
+  "M06b": {
+    "file": "episodes/04/stills/M06b_Panguana-2004-3.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 1952,
+    "h": 2608,
+    "credit": "Klaus Schönitzer, CC BY-SA 3.0, via Wikimedia Commons",
+    "caption": "Panguana forest, 2004"
+  },
+  "M06c": {
+    "file": "episodes/04/stills/M06c_Panguana-2004-4.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 2608,
+    "h": 1952,
+    "credit": "Klaus Schönitzer, CC BY-SA 3.0, via Wikimedia Commons",
+    "caption": ""
+  },
+  "M06d": {
+    "file": "episodes/04/stills/M06d_Panguana-2004-5.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 2608,
+    "h": 1952,
+    "credit": "Klaus Schönitzer, CC BY-SA 3.0, via Wikimedia Commons",
+    "caption": ""
+  },
+  "M06e": {
+    "file": "episodes/04/stills/M06e_Panguana-2004-6.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 2608,
+    "h": 1952,
+    "credit": "Klaus Schönitzer, CC BY-SA 3.0, via Wikimedia Commons",
+    "caption": ""
+  },
+  "M06f": {
+    "file": "episodes/04/stills/M06f_Panguana-2004-7.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 2608,
+    "h": 1952,
+    "credit": "Klaus Schönitzer, CC BY-SA 3.0, via Wikimedia Commons",
+    "caption": ""
+  },
+  "M06g": {
+    "file": "episodes/04/stills/M06g_Panguana-Lupuna-2004-1.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 1952,
+    "h": 2608,
+    "credit": "Klaus Schönitzer, CC BY-SA 3.0, via Wikimedia Commons",
+    "caption": ""
+  },
+  "M06h": {
+    "file": "episodes/04/stills/M06h_Panguana-Lupuna-2004-2.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 1952,
+    "h": 2608,
+    "credit": "Klaus Schönitzer, CC BY-SA 3.0, via Wikimedia Commons",
+    "caption": ""
+  },
+  "M07a": {
+    "file": "episodes/04/stills/M07a_Panguana-Camp-2008-2.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 2880,
+    "h": 2160,
+    "credit": "Klaus Schönitzer, CC BY-SA 3.0, via Wikimedia Commons",
+    "caption": ""
+  },
+  "M07b": {
+    "file": "episodes/04/stills/M07b_Panguana-Camp-2008-1.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 2880,
+    "h": 2160,
+    "credit": "Klaus Schönitzer, CC BY-SA 3.0, via Wikimedia Commons",
+    "caption": ""
+  },
+  "M07c": {
+    "file": "episodes/04/stills/M07c_Panguana-Lupuna-2008-1.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 2880,
+    "h": 2160,
+    "credit": "Klaus Schönitzer, CC BY-SA 3.0, via Wikimedia Commons",
+    "caption": ""
+  },
+  "M07d": {
+    "file": "episodes/04/stills/M07d_Panguana-Lupuna-2008-2.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 2880,
+    "h": 2160,
+    "credit": "Klaus Schönitzer, CC BY-SA 3.0, via Wikimedia Commons",
+    "caption": ""
+  },
+  "M07e": {
+    "file": "episodes/04/stills/M07e_Panguana_night.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 2880,
+    "h": 1915,
+    "credit": "Armino87, CC BY-SA 4.0, via Wikimedia Commons",
+    "caption": ""
+  },
+  "M08": {
+    "file": "episodes/04/stills/M08_Rio_Llullapichis_bei_Panguana_Hochwasser.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 2880,
+    "h": 2160,
+    "credit": "Schönitzer, CC BY-SA 3.0, via Wikimedia Commons",
+    "caption": "Río Yuyapichis, 2012"
+  },
+  "M09a": {
+    "file": "episodes/04/stills/M09a_Rio_Pachitea.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 1600,
+    "h": 1200,
+    "credit": "Jharison, CC BY-SA 4.0, via Wikimedia Commons",
+    "caption": "Río Pachitea, 2014"
+  },
+  "M09b": {
+    "file": "episodes/04/stills/M09b_View_of_Pachitea_river.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 2880,
+    "h": 2160,
+    "credit": "Arkanaperu, CC BY-SA 4.0, via Wikimedia Commons",
+    "caption": ""
+  },
+  "M09c": {
+    "file": "episodes/04/stills/M09c_Rio_Pachitea_Nueva_Honoria.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 2592,
+    "h": 1936,
+    "credit": "Petses, CC BY-SA 3.0, via Wikimedia Commons",
+    "caption": ""
+  },
+  "M10": {
+    "file": "episodes/04/stills/M10_Pachitea_river_circa_1912.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 1496,
+    "h": 956,
+    "credit": "Lira y Gil collection (PUCP), CC BY-SA 4.0, via Wikimedia Commons",
+    "caption": "Río Pachitea, c. 1912"
+  },
+  "M11": {
+    "file": "episodes/04/stills/M11_PLAZA_DE_PUERTO_INCA.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 2880,
+    "h": 2155,
+    "credit": "GORDILLODELPERU, CC BY-SA 4.0, via Wikimedia Commons",
+    "caption": ""
+  },
+  "M12a": {
+    "file": "episodes/04/stills/M12a_Koepcke_2019_46616983225.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 2880,
+    "h": 1920,
+    "credit": "Cancillería del Perú, CC BY-SA 2.0, via Wikimedia Commons",
+    "caption": "Juliane Koepcke, 2019"
+  },
+  "M12b": {
+    "file": "episodes/04/stills/M12b_Koepcke_2019_46616983225_cropped.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 1501,
+    "h": 2134,
+    "credit": "Cancillería del Perú, CC BY-SA 2.0, via Wikimedia Commons",
+    "caption": "Juliane Koepcke, 2019"
+  },
+  "M12c": {
+    "file": "episodes/04/stills/M12c_Koepcke_2019_46808728024.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 2880,
+    "h": 1983,
+    "credit": "Cancillería del Perú, CC BY-SA 2.0, via Wikimedia Commons",
+    "caption": ""
+  },
+  "M12d": {
+    "file": "episodes/04/stills/M12d_Koepcke_2019_46808727544.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 2880,
+    "h": 1920,
+    "credit": "Cancillería del Perú, CC BY-SA 2.0, via Wikimedia Commons",
+    "caption": ""
+  },
+  "M12e": {
+    "file": "episodes/04/stills/M12e_Koepcke_2019_46616983515.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 2880,
+    "h": 1872,
+    "credit": "Cancillería del Perú, CC BY-SA 2.0, via Wikimedia Commons",
+    "caption": ""
+  },
+  "M12f": {
+    "file": "episodes/04/stills/M12f_Koepcke_2019_46616983715.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 2880,
+    "h": 1993,
+    "credit": "Cancillería del Perú, CC BY-SA 2.0, via Wikimedia Commons",
+    "caption": ""
+  },
+  "M12g": {
+    "file": "episodes/04/stills/M12g_Koepcke_2019_46808728284.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 2712,
+    "h": 2393,
+    "credit": "Cancillería del Perú, CC BY-SA 2.0, via Wikimedia Commons",
+    "caption": ""
+  },
+  "M13": {
+    "file": "episodes/04/stills/M13_Electra_Eastern_in_flight_SDASM.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 550,
+    "h": 415,
+    "credit": "San Diego Air and Space Museum Archive",
+    "caption": "a Lockheed Electra"
+  },
+  "M14a": {
+    "file": "episodes/04/stills/M14a_Electra_Lockheed_hangar_SDASM.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 550,
+    "h": 363,
+    "credit": "San Diego Air and Space Museum Archive",
+    "caption": "a Lockheed Electra"
+  },
+  "M14b": {
+    "file": "episodes/04/stills/M14b_FAA_Electra_N111_63-0774D.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 2806,
+    "h": 2038,
+    "credit": "US Federal Aviation Administration (public domain)",
+    "caption": "a Lockheed Electra"
+  },
+  "M14c": {
+    "file": "episodes/04/stills/M14c_Electra_Eastern_Desportes.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 800,
+    "h": 614,
+    "credit": "Hunter Desportes, CC BY 2.0, via Wikimedia Commons",
+    "caption": "a Lockheed Electra"
+  },
+  "M14d": {
+    "file": "episodes/04/stills/M14d_Electra_factory_SDASM.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 950,
+    "h": 771,
+    "credit": "San Diego Air and Space Museum Archive",
+    "caption": "a Lockheed Electra"
+  },
+  "M15": {
+    "file": "episodes/04/stills/M15_FLAG_GFDL_LANSA_Electra_Groves.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 1002,
+    "h": 350,
+    "credit": "Clint Groves, GFDL 1.2, via Wikimedia Commons (FLAG: GFDL not on the allowed list)",
+    "caption": "a LANSA Electra, 1968"
+  },
+  "M16": {
+    "file": "episodes/04/stills/M16_Koepckes_Hermit.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 1808,
+    "h": 1251,
+    "credit": "Jay Warburton, CC BY-SA 3.0, via Wikimedia Commons",
+    "caption": "Koepcke's hermit, named after Maria Koepcke"
+  },
+  "M17a": {
+    "file": "episodes/04/stills/M17a_Hoatzin_Manu_PattyHo.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 1271,
+    "h": 887,
+    "credit": "Patty Ho, CC BY 2.0, via Wikimedia Commons",
+    "caption": ""
+  },
+  "M17b": {
+    "file": "episodes/04/stills/M17b_Hoatzin_in_Peru_Sandoval.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 2880,
+    "h": 1948,
+    "credit": "Kate from UK, CC BY-SA 2.0, via Wikimedia Commons",
+    "caption": ""
+  },
+  "M17c": {
+    "file": "episodes/04/stills/M17c_Hoatzin_Manu_Veronesi.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 1024,
+    "h": 683,
+    "credit": "Francesco Veronesi, CC BY-SA 2.0, via Wikimedia Commons",
+    "caption": ""
+  },
+  "M18": {
+    "file": "episodes/04/stills/M18_Hoatzin_Rio_Napo_Sharp.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 1920,
+    "h": 2880,
+    "credit": "Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons",
+    "caption": "a hoatzin"
+  },
+  "M19a": {
+    "file": "episodes/04/stills/M19a_King_vulture_Curitiba_zoo.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 2880,
+    "h": 1831,
+    "credit": "Wilfredo Rodríguez (Wilfredor), CC0",
+    "caption": "a king vulture"
+  },
+  "M19b": {
+    "file": "episodes/04/stills/M19b_King_vulture_Tambopata_VanHoutan.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 2048,
+    "h": 1471,
+    "credit": "Kyle Van Houtan, CC BY 4.0, via Wikimedia Commons / iNaturalist",
+    "caption": "a king vulture"
+  },
+  "M19c": {
+    "file": "episodes/04/stills/M19c_King_vulture_Manu_Veronesi_a.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 1140,
+    "h": 760,
+    "credit": "Francesco Veronesi, CC BY-SA 2.0, via Wikimedia Commons",
+    "caption": "a king vulture"
+  },
+  "M19d": {
+    "file": "episodes/04/stills/M19d_King_vulture_Manu_Veronesi_b.jpg",
+    "kind": "still",
+    "seconds": null,
+    "w": 760,
+    "h": 1140,
+    "credit": "Francesco Veronesi, CC BY-SA 2.0, via Wikimedia Commons",
+    "caption": "a king vulture"
+  },
+  "AI_BOAT_BANK1": {
+    "file": "episodes/04/flow/AI_CLIP_BOAT_BANK1.mp4",
+    "kind": "ai_video",
+    "seconds": 11.96,
+    "w": 1920,
+    "h": 1080,
+    "credit": "AI-generated reconstruction (Veo), Decision Altitude",
+    "caption": ""
+  },
+  "AI_BOAT_BANK2": {
+    "file": "episodes/04/flow/AI_CLIP_BOAT_BANK2.mp4",
+    "kind": "ai_video",
+    "seconds": 11.96,
+    "w": 1920,
+    "h": 1080,
+    "credit": "AI-generated reconstruction (Veo), Decision Altitude",
+    "caption": ""
+  },
+  "AI_BOAT_CLOSE": {
+    "file": "episodes/04/flow/AI_CLIP_BOAT_CLOSE.mp4",
+    "kind": "ai_video",
+    "seconds": 7.93,
+    "w": 1920,
+    "h": 1080,
+    "credit": "AI-generated reconstruction (Veo), Decision Altitude",
+    "caption": ""
+  },
+  "AI_CABIN_STORM": {
+    "file": "episodes/04/flow/AI_CLIP_CABIN_STORM.mp4",
+    "kind": "ai_video",
+    "seconds": 11.96,
+    "w": 1920,
+    "h": 1080,
+    "credit": "AI-generated reconstruction (Veo), Decision Altitude",
+    "caption": ""
+  },
+  "AI_CANOPY_FALL": {
+    "file": "episodes/04/flow/AI_CLIP_CANOPY_FALL.mp4",
+    "kind": "ai_video",
+    "seconds": 10.0,
+    "w": 1920,
+    "h": 1080,
+    "credit": "AI-generated reconstruction (Veo), Decision Altitude",
+    "caption": ""
+  },
+  "AI_CREEK_WALK": {
+    "file": "episodes/04/flow/AI_CLIP_CREEK_WALK.mp4",
+    "kind": "ai_video",
+    "seconds": 7.93,
+    "w": 1920,
+    "h": 1080,
+    "credit": "AI-generated reconstruction (Veo), Decision Altitude",
+    "caption": ""
+  },
+  "AI_MEN_ARRIVE": {
+    "file": "episodes/04/flow/AI_CLIP_MEN_ARRIVE.mp4",
+    "kind": "ai_video",
+    "seconds": 11.96,
+    "w": 1920,
+    "h": 1080,
+    "credit": "AI-generated reconstruction (Veo), Decision Altitude",
+    "caption": ""
+  },
+  "AI_MEN_BOARD": {
+    "file": "episodes/04/media/AI_MEN_BOARD_0-3.5s.mp4",
+    "kind": "ai_video",
+    "seconds": 3.5,
+    "w": 1920,
+    "h": 1080,
+    "credit": "AI-generated reconstruction (Veo), Decision Altitude",
+    "caption": ""
+  },
+  "AI_MEN_UNDER_ROOF": {
+    "file": "episodes/04/flow/AI_CLIP_MEN_UNDER_ROOF.mp4",
+    "kind": "ai_video",
+    "seconds": 11.96,
+    "w": 1920,
+    "h": 1080,
+    "credit": "AI-generated reconstruction (Veo), Decision Altitude",
+    "caption": ""
+  },
+  "AI_PLANE_CANOPY": {
+    "file": "episodes/04/flow/AI_CLIP_PLANE_CANOPY.mp4",
+    "kind": "ai_video",
+    "seconds": 7.93,
+    "w": 1920,
+    "h": 1080,
+    "credit": "AI-generated reconstruction (Veo), Decision Altitude",
+    "caption": ""
+  },
+  "AI_RIVER_DRIFT": {
+    "file": "episodes/04/flow/AI_CLIP_RIVER_DRIFT.mp4",
+    "kind": "ai_video",
+    "seconds": 7.93,
+    "w": 1920,
+    "h": 1080,
+    "credit": "AI-generated reconstruction (Veo), Decision Altitude",
+    "caption": ""
+  },
+  "AI_RIVER_OPEN": {
+    "file": "episodes/04/flow/AI_CLIP_RIVER_OPEN.mp4",
+    "kind": "ai_video",
+    "seconds": 7.93,
+    "w": 1920,
+    "h": 1080,
+    "credit": "AI-generated reconstruction (Veo), Decision Altitude",
+    "caption": ""
+  },
+  "AI_SANDAL_STEP": {
+    "file": "episodes/04/media/AI_SANDAL_STEP_crop.mp4",
+    "kind": "ai_video",
+    "seconds": 7.92,
+    "w": 1920,
+    "h": 1080,
+    "credit": "AI-generated reconstruction (Veo), Decision Altitude",
+    "caption": ""
+  },
+  "AI_SANDAL_STOP": {
+    "file": null,
+    "kind": "ai_video",
+    "seconds": null,
+    "w": null,
+    "h": null,
+    "credit": "AI-generated reconstruction (Veo), Decision Altitude",
+    "caption": "",
+    "note": "not usable; v3 pending (CLIP_REVIEW.md)"
+  },
+  "AI_SEAT_ROW_FOREST": {
+    "file": "episodes/04/flow/AI_CLIP_SEAT_ROW_FOREST.mp4",
+    "kind": "ai_video",
+    "seconds": 10.0,
+    "w": 1920,
+    "h": 1080,
+    "credit": "AI-generated reconstruction (Veo), Decision Altitude",
+    "caption": ""
+  },
+  "AI_SHELTER_A": {
+    "file": "episodes/04/flow/AI_CLIP_SHELTER_A.mp4",
+    "kind": "ai_video",
+    "seconds": 7.93,
+    "w": 1920,
+    "h": 1080,
+    "credit": "AI-generated reconstruction (Veo), Decision Altitude",
+    "caption": ""
+  },
+  "AI_SHELTER_B": {
+    "file": "episodes/04/flow/AI_CLIP_SHELTER_B.mp4",
+    "kind": "ai_video",
+    "seconds": 7.93,
+    "w": 1920,
+    "h": 1080,
+    "credit": "AI-generated reconstruction (Veo), Decision Altitude",
+    "caption": ""
+  },
+  "AI_THICKET": {
+    "file": "episodes/04/media/AI_THICKET_0-6s.mp4",
+    "kind": "ai_video",
+    "seconds": 6.0,
+    "w": 1920,
+    "h": 1080,
+    "credit": "AI-generated reconstruction (Veo), Decision Altitude",
+    "caption": ""
+  },
+  "AI_TRICKLE": {
+    "file": "episodes/04/flow/AI_CLIP_TRICKLE.mp4",
+    "kind": "ai_video",
+    "seconds": 11.96,
+    "w": 1920,
+    "h": 1080,
+    "credit": "AI-generated reconstruction (Veo), Decision Altitude",
+    "caption": ""
+  },
+  "STOCK_47": {
+    "file": "episodes/04/media/ep04_s47_rain_bw_leaves_pexels7936001_1080.mp4",
+    "kind": "stock_video",
+    "seconds": 15.88,
+    "w": 1920,
+    "h": 1080,
+    "credit": "Cesar A. Ramirez Vallejo / Pexels",
+    "caption": ""
+  },
+  "STOCK_65": {
+    "file": "episodes/04/media/ep04_s65_canopy_grey_sky_pexels4405573_1080.mp4",
+    "kind": "stock_video",
+    "seconds": 24.08,
+    "w": 1920,
+    "h": 1080,
+    "credit": "K / Pexels",
+    "caption": ""
+  },
+  "STOCK_68": {
+    "file": "episodes/04/media/ep04_s68_jungle_creek_pexels7366409_1080.mp4",
+    "kind": "stock_video",
+    "seconds": 37.5,
+    "w": 1920,
+    "h": 1080,
+    "credit": "Tom Fisk / Pexels",
+    "caption": ""
+  },
+  "STOCK_77": {
+    "file": "episodes/04/media/ep04_s77_river_sunset_pexels26202145_1080.mp4",
+    "kind": "stock_video",
+    "seconds": 39.0,
+    "w": 1920,
+    "h": 1080,
+    "credit": "Julián Armando Santos / Pexels",
+    "caption": ""
+  }
+}

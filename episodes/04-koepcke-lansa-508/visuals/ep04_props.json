@@ -1,0 +1,2519 @@
+{
+ "Ep04-OneOf92": {
+  "component": "OneOf92",
+  "props": {
+   "lines": [
+    {
+     "text": "92 ON BOARD",
+     "at": 0.25,
+     "accent": ""
+    },
+    {
+     "text": "1 CAME HOME",
+     "at": 2.7,
+     "accent": "1"
+    }
+   ],
+   "wordStagger": 0.12,
+   "size": 104,
+   "durationSeconds": 6
+  },
+  "seconds": 6,
+  "type": "overlay"
+ },
+ "Ep04-AltitudeDrop": {
+  "component": "AltitudeDrop",
+  "props": {
+   "topText": "~3,000 m",
+   "canopyText": "Canopy",
+   "note": "estimates vary",
+   "labelsAt": 0.2,
+   "dropFrom": 0.3,
+   "dropTo": 3.9,
+   "reach": 0.85,
+   "fadeOut": false,
+   "durationSeconds": 4
+  },
+  "seconds": 4,
+  "type": "overlay"
+ },
+ "Ep04-CanopySection": {
+  "component": "CanopySection",
+  "props": {
+   "wreckText": "Wreck",
+   "canopyText": "Canopy",
+   "planeText": "Search plane",
+   "scaleNote": "",
+   "wreckAt": 2.1,
+   "waterAt": 5.4,
+   "planeAt": 10.9,
+   "planeSeconds": 6.5,
+   "roofAt": 12.4,
+   "durationSeconds": 20
+  },
+  "seconds": 20,
+  "type": "full"
+ },
+ "Ep04-MapBeat-Alone": {
+  "component": "TrekMap",
+  "props": {
+   "mapSrc": "episodes/04/map/trek_base.jpg",
+   "placeholderRivers": [
+    {
+     "points": [
+      [
+       0.6,
+       1.02
+      ],
+      [
+       0.62,
+       0.86
+      ],
+      [
+       0.6,
+       0.72
+      ],
+      [
+       0.65,
+       0.55
+      ],
+      [
+       0.69,
+       0.38
+      ],
+      [
+       0.73,
+       0.2
+      ],
+      [
+       0.8,
+       -0.02
+      ]
+     ],
+     "width": 9
+    },
+    {
+     "points": [
+      [
+       0.34,
+       0.44
+      ],
+      [
+       0.42,
+       0.46
+      ],
+      [
+       0.5,
+       0.49
+      ],
+      [
+       0.58,
+       0.52
+      ],
+      [
+       0.65,
+       0.55
+      ]
+     ],
+     "width": 5
+    },
+    {
+     "points": [
+      [
+       0.18,
+       0.97
+      ],
+      [
+       0.3,
+       0.92
+      ],
+      [
+       0.42,
+       0.88
+      ],
+      [
+       0.52,
+       0.86
+      ],
+      [
+       0.62,
+       0.86
+      ]
+     ],
+     "width": 5
+    }
+   ],
+   "highlights": [],
+   "crashZone": {
+    "x": 0.2268907563025181,
+    "y": 0.8560606060606079,
+    "rx": 0.07,
+    "ry": 0.09,
+    "label": "crash area (approx.)",
+    "at": 0
+   },
+   "search": null,
+   "marker": {
+    "x": 0.32689075630251807,
+    "y": 0.7760606060606079,
+    "at": 0.3
+   },
+   "labels": [],
+   "zoom": [
+    1.12,
+    1.17
+   ],
+   "focus": [
+    0.2768907563025181,
+    0.7960606060606079
+   ],
+   "durationSeconds": 4.5
+  },
+  "seconds": 4.5,
+  "type": "full"
+ },
+ "Ep04-MapBeat-SearchOff": {
+  "component": "TrekMap",
+  "props": {
+   "mapSrc": "episodes/04/map/trek_base.jpg",
+   "placeholderRivers": [
+    {
+     "points": [
+      [
+       0.6,
+       1.02
+      ],
+      [
+       0.62,
+       0.86
+      ],
+      [
+       0.6,
+       0.72
+      ],
+      [
+       0.65,
+       0.55
+      ],
+      [
+       0.69,
+       0.38
+      ],
+      [
+       0.73,
+       0.2
+      ],
+      [
+       0.8,
+       -0.02
+      ]
+     ],
+     "width": 9
+    },
+    {
+     "points": [
+      [
+       0.34,
+       0.44
+      ],
+      [
+       0.42,
+       0.46
+      ],
+      [
+       0.5,
+       0.49
+      ],
+      [
+       0.58,
+       0.52
+      ],
+      [
+       0.65,
+       0.55
+      ]
+     ],
+     "width": 5
+    },
+    {
+     "points": [
+      [
+       0.18,
+       0.97
+      ],
+      [
+       0.3,
+       0.92
+      ],
+      [
+       0.42,
+       0.88
+      ],
+      [
+       0.52,
+       0.86
+      ],
+      [
+       0.62,
+       0.86
+      ]
+     ],
+     "width": 5
+    }
+   ],
+   "highlights": [],
+   "crashZone": {
+    "x": 0.2268907563025181,
+    "y": 0.8560606060606079,
+    "rx": 0.07,
+    "ry": 0.09,
+    "label": "crash area (approx.)",
+    "at": 0
+   },
+   "search": {
+    "x": 0.24689075630251808,
+    "y": 0.7960606060606079,
+    "rx": 0.16,
+    "ry": 0.2,
+    "label": "search area",
+    "at": 0,
+    "fadeAt": 3.5,
+    "fadeSeconds": 1.5
+   },
+   "marker": {
+    "x": 0.534,
+    "y": 0.112,
+    "at": 0.2
+   },
+   "labels": [],
+   "zoom": [
+    1,
+    1.04
+   ],
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "durationSeconds": 7
+  },
+  "seconds": 7,
+  "type": "full"
+ },
+ "Ep04-Trial-TwoLessons": {
+  "component": "TwoLessons",
+  "props": {
+   "left": {
+    "who": "Father",
+    "what": "follow the water",
+    "at": 0.25
+   },
+   "right": {
+    "who": "Mother",
+    "what": "the hoatzin's call",
+    "at": 3.45
+   },
+   "scrim": 0.5,
+   "durationSeconds": 6.6
+  },
+  "seconds": 6.6,
+  "type": "overlay"
+ },
+ "Ep04-Trial-JourneyStrip-3": {
+  "component": "JourneyStrip",
+  "props": {
+   "stops": [
+    "Crash",
+    "River",
+    "Found"
+   ],
+   "startAt": 0.5,
+   "buildSeconds": 4,
+   "durationSeconds": 10.3
+  },
+  "seconds": 10.3,
+  "type": "overlay"
+ },
+ "Ep04-Trial-TerrainFlyIn": {
+  "component": "TerrainFlyIn",
+  "props": {
+   "reliefSrc": "",
+   "mapSrc": "episodes/04/map/trek_base.jpg",
+   "placeholderRivers": [
+    {
+     "points": [
+      [
+       0.6,
+       1.02
+      ],
+      [
+       0.62,
+       0.86
+      ],
+      [
+       0.6,
+       0.72
+      ],
+      [
+       0.65,
+       0.55
+      ],
+      [
+       0.69,
+       0.38
+      ],
+      [
+       0.73,
+       0.2
+      ],
+      [
+       0.8,
+       -0.02
+      ]
+     ],
+     "width": 9
+    },
+    {
+     "points": [
+      [
+       0.34,
+       0.44
+      ],
+      [
+       0.42,
+       0.46
+      ],
+      [
+       0.5,
+       0.49
+      ],
+      [
+       0.58,
+       0.52
+      ],
+      [
+       0.65,
+       0.55
+      ]
+     ],
+     "width": 5
+    },
+    {
+     "points": [
+      [
+       0.18,
+       0.97
+      ],
+      [
+       0.3,
+       0.92
+      ],
+      [
+       0.42,
+       0.88
+      ],
+      [
+       0.52,
+       0.86
+      ],
+      [
+       0.62,
+       0.86
+      ]
+     ],
+     "width": 5
+    }
+   ],
+   "zones": [
+    {
+     "x": 0.2268907563025181,
+     "y": 0.8560606060606079,
+     "r": 0.05,
+     "label": "crash area (approx.)",
+     "at": 2.2
+    },
+    {
+     "x": 0.6638655462184819,
+     "y": 0.7727272727272723,
+     "r": 0.035,
+     "label": "Panguana",
+     "at": 3.7
+    }
+   ],
+   "focusFrom": [
+    0.5,
+    0.5
+   ],
+   "focusTo": [
+    0.44,
+    0.74
+   ],
+   "tilt": [
+    10,
+    48
+   ],
+   "scale": [
+    1,
+    1.35
+   ],
+   "moveSeconds": 7,
+   "durationSeconds": 12.3
+  },
+  "seconds": 12.3,
+  "type": "full"
+ },
+ "Ep04-Quote-5": {
+  "component": "Quote04",
+  "props": {
+   "text": "I thought I was dreaming",
+   "attribution": "Juliane Koepcke, January 1972",
+   "style": "punch",
+   "ground": "none",
+   "scrim": 0.45,
+   "quoted": true,
+   "at": 0.3,
+   "attributionAt": 1.2,
+   "tag": null,
+   "labels": null,
+   "durationSeconds": 4.2
+  },
+  "seconds": 4.2,
+  "type": "overlay"
+ },
+ "Ep04-Quote-24": {
+  "component": "Quote04",
+  "props": {
+   "text": "Any other airline but not Lansa",
+   "attribution": "her recollection, 2012",
+   "style": "punch",
+   "ground": "none",
+   "scrim": 0.45,
+   "quoted": true,
+   "at": 0.3,
+   "attributionAt": 1.2,
+   "tag": null,
+   "labels": null,
+   "durationSeconds": 4.2
+  },
+  "seconds": 4.2,
+  "type": "overlay"
+ },
+ "Ep04-Quote-26": {
+  "component": "Quote04",
+  "props": {
+   "text": "I think it will be OK",
+   "attribution": "Maria Koepcke, as Juliane recalls",
+   "style": "punch",
+   "ground": "none",
+   "scrim": 0.45,
+   "quoted": true,
+   "at": 0.3,
+   "attributionAt": 1.2,
+   "tag": null,
+   "labels": null,
+   "durationSeconds": 4.2
+  },
+  "seconds": 4.2,
+  "type": "overlay"
+ },
+ "Ep04-Quote-32": {
+  "component": "Quote04",
+  "props": {
+   "text": "Now it's all over",
+   "attribution": "Maria Koepcke, as Juliane recalls",
+   "style": "punch",
+   "ground": "none",
+   "scrim": 0,
+   "quoted": true,
+   "at": 0.3,
+   "attributionAt": 1.2,
+   "tag": {
+    "text": "remembered in several ways",
+    "at": 1.8
+   },
+   "labels": null,
+   "durationSeconds": 5.5
+  },
+  "seconds": 5.5,
+  "type": "overlay"
+ },
+ "Ep04-Quote-35": {
+  "component": "Quote04",
+  "props": {
+   "text": "my eyes were streaming",
+   "attribution": "Juliane, 1972",
+   "style": "punch",
+   "ground": "none",
+   "scrim": 0.45,
+   "quoted": true,
+   "at": 0.3,
+   "attributionAt": 1.2,
+   "tag": null,
+   "labels": null,
+   "durationSeconds": 4.2
+  },
+  "seconds": 4.2,
+  "type": "overlay"
+ },
+ "Ep04-Quote-41": {
+  "component": "Quote04",
+  "props": {
+   "text": "The plane had left me",
+   "attribution": "Juliane, 2021",
+   "style": "punch",
+   "ground": "none",
+   "scrim": 0.45,
+   "quoted": true,
+   "at": 0.3,
+   "attributionAt": 1.2,
+   "tag": null,
+   "labels": null,
+   "durationSeconds": 4.2
+  },
+  "seconds": 4.2,
+  "type": "overlay"
+ },
+ "Ep04-Quote-50": {
+  "component": "Quote04",
+  "props": {
+   "text": "probably would have stayed",
+   "attribution": "Juliane, 2010",
+   "style": "punch",
+   "ground": "none",
+   "scrim": 0.45,
+   "quoted": true,
+   "at": 0.3,
+   "attributionAt": 1.2,
+   "tag": null,
+   "labels": null,
+   "durationSeconds": 4.2
+  },
+  "seconds": 4.2,
+  "type": "overlay"
+ },
+ "Ep04-Quote-62": {
+  "component": "Quote04",
+  "props": {
+   "text": "We could see nothing",
+   "attribution": "a searcher, as she reported it, 1973",
+   "style": "punch",
+   "ground": "none",
+   "scrim": 0.45,
+   "quoted": true,
+   "at": 0.3,
+   "attributionAt": 1.2,
+   "tag": null,
+   "labels": null,
+   "durationSeconds": 4.2
+  },
+  "seconds": 4.2,
+  "type": "overlay"
+ },
+ "Ep04-Quote-66": {
+  "component": "Quote04",
+  "props": {
+   "text": "a boundless feeling of abandonment",
+   "attribution": "Juliane, 2021",
+   "style": "long",
+   "ground": "none",
+   "scrim": 0.45,
+   "quoted": true,
+   "at": 0.3,
+   "attributionAt": 1.2,
+   "tag": null,
+   "labels": null,
+   "durationSeconds": 5
+  },
+  "seconds": 5,
+  "type": "overlay"
+ },
+ "Ep04-Quote-82": {
+  "component": "Quote04",
+  "props": {
+   "text": "it was someone else's",
+   "attribution": "Juliane, 1972",
+   "style": "punch",
+   "ground": "none",
+   "scrim": 0.45,
+   "quoted": true,
+   "at": 0.3,
+   "attributionAt": 1.2,
+   "tag": null,
+   "labels": null,
+   "durationSeconds": 4.2
+  },
+  "seconds": 4.2,
+  "type": "overlay"
+ },
+ "Ep04-Quote-86": {
+  "component": "Quote04",
+  "props": {
+   "text": "they thought she was the water goddess",
+   "attribution": "La República, 2012 (translated)",
+   "style": "long",
+   "ground": "none",
+   "scrim": 0.45,
+   "quoted": true,
+   "at": 2.8,
+   "attributionAt": 3.6999999999999997,
+   "tag": {
+    "text": "three men (1973) · five (2024)",
+    "at": 0.3
+   },
+   "labels": null,
+   "durationSeconds": 7.5
+  },
+  "seconds": 7.5,
+  "type": "overlay"
+ },
+ "Ep04-Quote-88": {
+  "component": "Quote04",
+  "props": {
+   "text": "everything they had",
+   "attribution": "Juliane, 1972",
+   "style": "punch",
+   "ground": "none",
+   "scrim": 0.45,
+   "quoted": true,
+   "at": 0.3,
+   "attributionAt": 1.2,
+   "tag": null,
+   "labels": {
+    "items": [
+     "cassava flour",
+     "sugar",
+     "salt"
+    ],
+    "at": 1.9000000000000001,
+    "stagger": 0.45
+   },
+   "durationSeconds": 6
+  },
+  "seconds": 6,
+  "type": "overlay"
+ },
+ "Ep04-Quote-90": {
+  "component": "Quote04",
+  "props": {
+   "text": "it would not have been possible",
+   "attribution": "Juliane, 2018 (translated)",
+   "style": "long",
+   "ground": "none",
+   "scrim": 0.45,
+   "quoted": true,
+   "at": 0.3,
+   "attributionAt": 1.2,
+   "tag": null,
+   "labels": null,
+   "durationSeconds": 5
+  },
+  "seconds": 5,
+  "type": "overlay"
+ },
+ "Ep04-Quote-92": {
+  "component": "Quote04",
+  "props": {
+   "text": "disadvantages to teaching one's children not to steal",
+   "attribution": "Hans-Wilhelm Koepcke, 1972",
+   "style": "long",
+   "ground": "none",
+   "scrim": 0.45,
+   "quoted": true,
+   "at": 0.3,
+   "attributionAt": 1.2,
+   "tag": null,
+   "labels": null,
+   "durationSeconds": 6.5
+  },
+  "seconds": 6.5,
+  "type": "overlay"
+ },
+ "Ep04-Quote-93": {
+  "component": "Quote04",
+  "props": {
+   "text": "great fear of airplanes",
+   "attribution": "FAA Aviation News, 1972",
+   "style": "punch",
+   "ground": "none",
+   "scrim": 0.45,
+   "quoted": true,
+   "at": 0.3,
+   "attributionAt": 1.2,
+   "tag": null,
+   "labels": null,
+   "durationSeconds": 4.2
+  },
+  "seconds": 4.2,
+  "type": "overlay"
+ },
+ "Ep04-Quote-95": {
+  "component": "Quote04",
+  "props": {
+   "text": "just five minutes' flying time",
+   "attribution": "ICAO Bulletin, 1972",
+   "style": "punch",
+   "ground": "none",
+   "scrim": 0.45,
+   "quoted": true,
+   "at": 0.3,
+   "attributionAt": 1.2,
+   "tag": null,
+   "labels": null,
+   "durationSeconds": 4.2
+  },
+  "seconds": 4.2,
+  "type": "overlay"
+ },
+ "Ep04-Quote-110": {
+  "component": "Quote04",
+  "props": {
+   "text": "I survived because I knew it",
+   "attribution": "Juliane Koepcke, 2013 (translated)",
+   "style": "long",
+   "ground": "none",
+   "scrim": 0,
+   "quoted": true,
+   "at": 0.3,
+   "attributionAt": 1.2,
+   "tag": null,
+   "labels": null,
+   "durationSeconds": 5.5
+  },
+  "seconds": 5.5,
+  "type": "overlay"
+ },
+ "Ep04-Tag-1": {
+  "component": "Tag04",
+  "props": {
+   "text": "her account, 1972",
+   "at": 0.3,
+   "durationSeconds": 5
+  },
+  "seconds": 5,
+  "type": "overlay"
+ },
+ "Ep04-Tag-19": {
+  "component": "Tag04",
+  "props": {
+   "text": "her tenth day, as she later reconstructed it · the eleventh, in a 2024 interview",
+   "at": 0.3,
+   "durationSeconds": 6
+  },
+  "seconds": 6,
+  "type": "overlay"
+ },
+ "Ep04-Tag-32": {
+  "component": "Tag04",
+  "props": {
+   "text": "remembered in several ways",
+   "at": 0.3,
+   "durationSeconds": 5
+  },
+  "seconds": 5,
+  "type": "overlay"
+ },
+ "Ep04-Tag-37": {
+  "component": "Tag04",
+  "props": {
+   "text": "how long she lay there: her accounts differ",
+   "at": 0.3,
+   "durationSeconds": 5.5
+  },
+  "seconds": 5.5,
+  "type": "overlay"
+ },
+ "Ep04-Tag-46": {
+  "component": "Tag04",
+  "props": {
+   "text": "~30 miles / ~50 km",
+   "at": 0.3,
+   "durationSeconds": 5
+  },
+  "seconds": 5,
+  "type": "overlay"
+ },
+ "Ep04-Tag-58": {
+  "component": "Tag04",
+  "props": {
+   "text": "her account, 2024",
+   "at": 0.3,
+   "durationSeconds": 5
+  },
+  "seconds": 5,
+  "type": "overlay"
+ },
+ "Ep04-Tag-77": {
+  "component": "Tag04",
+  "props": {
+   "text": "her tenth day, as she later reconstructed it · the eleventh, in a 2024 interview",
+   "at": 0.3,
+   "durationSeconds": 6
+  },
+  "seconds": 6,
+  "type": "overlay"
+ },
+ "Ep04-Tag-86": {
+  "component": "Tag04",
+  "props": {
+   "text": "three men (1973) · five (2024)",
+   "at": 0.3,
+   "durationSeconds": 5
+  },
+  "seconds": 5,
+  "type": "overlay"
+ },
+ "Ep04-Tag-96": {
+  "component": "Tag04",
+  "props": {
+   "text": "a searcher's estimate, in her 1973 account",
+   "at": 0.3,
+   "durationSeconds": 5.5
+  },
+  "seconds": 5.5,
+  "type": "overlay"
+ },
+ "Ep04-Title": {
+  "component": "TitleCard04",
+  "props": {
+   "kicker": "Decision Altitude",
+   "title": "LANSA 508",
+   "subtitle": "1971",
+   "note": "Audio also in Hindi (हिंदी)",
+   "noteAt": 2,
+   "durationSeconds": 5.5
+  },
+  "seconds": 5.5,
+  "type": "full"
+ },
+ "Ep04-Card-3": {
+  "component": "Card04",
+  "props": {
+   "ground": "forest",
+   "scrim": 0,
+   "style": "plain",
+   "size": 56,
+   "lines": [
+    {
+     "text": "Lima · 22 December 1971",
+     "at": 0.3,
+     "outAt": null,
+     "accent": false
+    }
+   ],
+   "typeSeconds": 1,
+   "durationSeconds": 4
+  },
+  "seconds": 4,
+  "type": "full"
+ },
+ "Ep04-Card-98": {
+  "component": "Card04",
+  "props": {
+   "ground": "forest",
+   "scrim": 0,
+   "style": "typed",
+   "size": 50,
+   "lines": [
+    {
+     "text": "LANSA Electra · Cusco · 1970 · 1 survived · official report: poor maintenance",
+     "at": 0.3,
+     "outAt": 5.6,
+     "accent": false
+    },
+    {
+     "text": "1972: licence lost",
+     "at": 6,
+     "outAt": null,
+     "accent": true
+    }
+   ],
+   "typeSeconds": 2.6,
+   "durationSeconds": 9.5
+  },
+  "seconds": 9.5,
+  "type": "full"
+ },
+ "Ep04-Card-100": {
+  "component": "Card04",
+  "props": {
+   "ground": "forest",
+   "scrim": 0,
+   "style": "plain",
+   "size": 60,
+   "lines": [
+    {
+     "text": "Official report on Flight 508: not public",
+     "at": 0.3,
+     "outAt": null,
+     "accent": false
+    }
+   ],
+   "typeSeconds": 1,
+   "durationSeconds": 4.5
+  },
+  "seconds": 4.5,
+  "type": "full"
+ },
+ "Ep04-Calendar": {
+  "component": "Calendar04",
+  "props": {
+   "month": "December 1971",
+   "days": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ],
+   "events": [
+    {
+     "from": 19,
+     "to": 20,
+     "text": "Maria's plan",
+     "at": 0.8,
+     "accent": false
+    },
+    {
+     "from": 22,
+     "to": 22,
+     "text": "ball",
+     "at": 1.8,
+     "accent": false
+    },
+    {
+     "from": 23,
+     "to": 23,
+     "text": "graduation",
+     "at": 2.6,
+     "accent": false
+    },
+    {
+     "from": 24,
+     "to": 24,
+     "text": "flight",
+     "at": 3.4,
+     "accent": true
+    }
+   ],
+   "durationSeconds": 7
+  },
+  "seconds": 7,
+  "type": "full"
+ },
+ "Ep04-Board": {
+  "component": "DepartureBoard",
+  "props": {
+   "rows": [
+    {
+     "left": "PUCALLPA",
+     "right": "FULL",
+     "accent": false
+    },
+    {
+     "left": "PUCALLPA",
+     "right": "FULL",
+     "accent": false
+    },
+    {
+     "left": "PUCALLPA",
+     "right": "FULL",
+     "accent": false
+    },
+    {
+     "left": "PUCALLPA",
+     "right": "FULL",
+     "accent": false
+    },
+    {
+     "left": "LANSA · PUCALLPA",
+     "right": "",
+     "accent": true
+    }
+   ],
+   "at": 0.4,
+   "stagger": 0.45,
+   "durationSeconds": 6.5
+  },
+  "seconds": 6.5,
+  "type": "full"
+ },
+ "Ep04-Sweets": {
+  "component": "SweetsDots",
+  "props": {
+   "total": 30,
+   "perBeat": 4,
+   "fieldAt": 0.3,
+   "beats": [
+    2,
+    3.4,
+    4.8
+   ],
+   "tag": {
+    "text": "her account, 2024",
+    "at": 0.8
+   },
+   "durationSeconds": 7.5
+  },
+  "seconds": 7.5,
+  "type": "full"
+ },
+ "Ep04-Lens-53": {
+  "component": "LensCard04",
+  "props": {
+   "kicker": "Research",
+   "title": "John Leach, survival psychology (2004–2005)",
+   "research": "",
+   "researchAt": 0,
+   "durationSeconds": 6
+  },
+  "seconds": 6,
+  "type": "full"
+ },
+ "Ep04-Lens-55": {
+  "component": "LensSteps04",
+  "props": {
+   "steps": [
+    {
+     "text": "PLAN MADE BEFORE",
+     "at": 0.4
+    },
+    {
+     "text": "USED IN THE CRISIS",
+     "at": 2
+    }
+   ],
+   "arrowAt": 1.3,
+   "research": "",
+   "researchAt": 0,
+   "durationSeconds": 6
+  },
+  "seconds": 6,
+  "type": "full"
+ },
+ "Ep04-Subscribe": {
+  "component": "SubscribeTag",
+  "props": {
+   "line": "One real decision. Every episode.",
+   "cta": "Subscribe",
+   "durationSeconds": 5
+  },
+  "seconds": 5,
+  "type": "overlay"
+ },
+ "Ep04-Comment": {
+  "component": "Comment04",
+  "props": {
+   "scrim": 0.55,
+   "lines": [
+    {
+     "text": "What would you have done?",
+     "at": 0.3,
+     "small": false
+    },
+    {
+     "text": "Take the boat, or leave it?",
+     "at": 1.4,
+     "small": false
+    },
+    {
+     "text": "Tell us in the comments.",
+     "at": 2.6,
+     "small": true
+    }
+   ],
+   "durationSeconds": 6.5
+  },
+  "seconds": 6.5,
+  "type": "overlay"
+ },
+ "Ep04-Remembrance": {
+  "component": "Remembrance04",
+  "props": {
+   "lines": [
+    {
+     "text": "In memory of the 91 people who died on LANSA Flight 508",
+     "at": 0.5,
+     "small": false
+    },
+    {
+     "text": "24 December 1971",
+     "at": 1.8,
+     "small": true
+    }
+   ],
+   "durationSeconds": 8
+  },
+  "seconds": 8,
+  "type": "full"
+ },
+ "Ep04-MapFlight": {
+  "component": "RegionMap",
+  "props": {
+   "view": {
+    "lonW": -82,
+    "lonE": -70,
+    "latN": -5.6
+   },
+   "drift": 1.05,
+   "route": {
+    "from": [
+     -77.04,
+     -12.05
+    ],
+    "to": [
+     -74.55,
+     -8.38
+    ],
+    "bend": 0,
+    "in": 0.6,
+    "secs": 4,
+    "stopAt": 0.64,
+    "label": ""
+   },
+   "storm": {
+    "at": [
+     -75.45,
+     -9.675
+    ],
+    "in": 2.4,
+    "radiusKm": 45
+   },
+   "points": [
+    {
+     "at": [
+      -77.04,
+      -12.05
+     ],
+     "label": "Lima",
+     "in": 0.3,
+     "side": "left"
+    },
+    {
+     "at": [
+      -74.55,
+      -8.38
+     ],
+     "label": "Pucallpa",
+     "in": 0.8,
+     "side": "right"
+    }
+   ],
+   "callout": {
+    "text": "~15 MIN FROM LANDING",
+    "at": [
+     -75.45,
+     -9.675
+    ],
+    "in": 4.4
+   },
+   "note": {
+    "text": "approximate route",
+    "at": 1
+   },
+   "durationSeconds": 9
+  },
+  "seconds": 9,
+  "type": "full"
+ },
+ "Ep04-Map-91": {
+  "component": "RegionMap",
+  "props": {
+   "view": {
+    "lonW": -75.45,
+    "lonE": -73.85,
+    "latN": -8.25
+   },
+   "drift": 1.04,
+   "route": {
+    "from": [
+     -74.7,
+     -8.93
+    ],
+    "to": [
+     -74.55,
+     -8.38
+    ],
+    "bend": 0.12,
+    "in": 0.8,
+    "secs": 4.2,
+    "stopAt": 1,
+    "label": "pilot: Jerrie Cobb"
+   },
+   "storm": null,
+   "points": [
+    {
+     "at": [
+      -74.7,
+      -8.93
+     ],
+     "label": "Tournavista",
+     "in": 0.3,
+     "side": "left"
+    },
+    {
+     "at": [
+      -74.55,
+      -8.38
+     ],
+     "label": "Pucallpa",
+     "in": 0.5,
+     "side": "right"
+    }
+   ],
+   "callout": null,
+   "note": {
+    "text": "approximate route",
+    "at": 1.2
+   },
+   "durationSeconds": 7
+  },
+  "seconds": 7,
+  "type": "full"
+ },
+ "Ep04-Map-6b": {
+  "component": "TrekBeat",
+  "props": {
+   "base": "map",
+   "dim": 0.35,
+   "fadeFromBlack": 2,
+   "zoom": [
+    1.6,
+    1.6
+   ],
+   "zones": [],
+   "lines": [
+    {
+     "points": [
+      [
+       -75.43,
+       -9.655
+      ],
+      [
+       -75.405,
+       -9.63
+      ],
+      [
+       -75.375,
+       -9.612
+      ],
+      [
+       -75.345,
+       -9.585
+      ],
+      [
+       -75.315,
+       -9.56
+      ]
+     ],
+     "in": 2.2,
+     "draw": 0.01,
+     "style": "solid",
+     "color": "water",
+     "width": 2.5,
+     "arrow": false,
+     "hesitate": false,
+     "stopAt": 1,
+     "out": null
+    }
+   ],
+   "markers": [
+    {
+     "kind": "x",
+     "at": [
+      -75.45,
+      -9.675
+     ],
+     "in": 2,
+     "out": null,
+     "label": "crash area (approx.)",
+     "side": "below"
+    }
+   ],
+   "planes": [],
+   "rings": [],
+   "labels": [],
+   "edges": [],
+   "tag": null,
+   "focus": [
+    -75.45,
+    -9.675
+   ],
+   "durationSeconds": 6
+  },
+  "seconds": 6,
+  "type": "full"
+ },
+ "Ep04-Map-15": {
+  "component": "TrekBeat",
+  "props": {
+   "base": "map",
+   "dim": 0.3,
+   "fadeFromBlack": 0,
+   "zoom": [
+    1.35,
+    1.4
+   ],
+   "zones": [],
+   "lines": [
+    {
+     "points": [
+      [
+       -75.4,
+       -9.55
+      ],
+      [
+       -75.33,
+       -9.52
+      ],
+      [
+       -75.27,
+       -9.5
+      ],
+      [
+       -75.22,
+       -9.47
+      ]
+     ],
+     "in": 0.5,
+     "draw": 1,
+     "style": "solid",
+     "color": "water",
+     "width": 3,
+     "arrow": false,
+     "hesitate": false,
+     "stopAt": 1,
+     "out": null
+    },
+    {
+     "points": [
+      [
+       -75.22,
+       -9.47
+      ],
+      [
+       -75.15,
+       -9.45
+      ],
+      [
+       -75.08,
+       -9.41
+      ],
+      [
+       -75.02,
+       -9.4
+      ]
+     ],
+     "in": 1.7,
+     "draw": 1,
+     "style": "solid",
+     "color": "water",
+     "width": 6,
+     "arrow": false,
+     "hesitate": false,
+     "stopAt": 1,
+     "out": null
+    },
+    {
+     "points": [
+      [
+       -75.02,
+       -9.4
+      ],
+      [
+       -74.95,
+       -9.36
+      ],
+      [
+       -74.88,
+       -9.3
+      ],
+      [
+       -74.8,
+       -9.27
+      ]
+     ],
+     "in": 2.9,
+     "draw": 1,
+     "style": "solid",
+     "color": "water",
+     "width": 11,
+     "arrow": false,
+     "hesitate": false,
+     "stopAt": 1,
+     "out": null
+    }
+   ],
+   "markers": [],
+   "planes": [],
+   "rings": [],
+   "labels": [
+    {
+     "text": "stream",
+     "at": [
+      -75.31,
+      -9.555
+     ],
+     "in": 0.9,
+     "out": null,
+     "style": "river"
+    },
+    {
+     "text": "bigger stream",
+     "at": [
+      -75.12,
+      -9.475
+     ],
+     "in": 2.1,
+     "out": null,
+     "style": "river"
+    },
+    {
+     "text": "river",
+     "at": [
+      -74.9,
+      -9.355
+     ],
+     "in": 3.3,
+     "out": null,
+     "style": "river"
+    }
+   ],
+   "edges": [],
+   "tag": null,
+   "focus": [
+    -75.1,
+    -9.42
+   ],
+   "durationSeconds": 7
+  },
+  "seconds": 7,
+  "type": "full"
+ },
+ "Ep04-Map-44": {
+  "component": "TrekBeat",
+  "props": {
+   "base": "map",
+   "dim": 0,
+   "fadeFromBlack": 0,
+   "zoom": [
+    1.5,
+    1.58
+   ],
+   "zones": [
+    {
+     "at": [
+      -75.45,
+      -9.675
+     ],
+     "rxKm": 5,
+     "ryKm": 4.5,
+     "rotate": 0,
+     "kind": "approx",
+     "label": "crash area (approx.)",
+     "in": 0.3,
+     "out": null,
+     "outSecs": 0.6,
+     "grow": null
+    },
+    {
+     "at": [
+      -75.45,
+      -9.675
+     ],
+     "rxKm": 9,
+     "ryKm": 2.6,
+     "rotate": -35,
+     "kind": "faint",
+     "label": "",
+     "in": 2.2,
+     "out": null,
+     "outSecs": 0.6,
+     "grow": null
+    }
+   ],
+   "lines": [],
+   "markers": [],
+   "planes": [],
+   "rings": [],
+   "labels": [],
+   "edges": [],
+   "tag": null,
+   "focus": [
+    -75.45,
+    -9.675
+   ],
+   "durationSeconds": 6
+  },
+  "seconds": 6,
+  "type": "full"
+ },
+ "Ep04-Map-46": {
+  "component": "TrekBeat",
+  "props": {
+   "base": "map",
+   "dim": 0,
+   "fadeFromBlack": 0,
+   "zoom": [
+    1.3,
+    1.36
+   ],
+   "zones": [
+    {
+     "at": [
+      -75.45,
+      -9.675
+     ],
+     "rxKm": 5,
+     "ryKm": 4.5,
+     "rotate": 0,
+     "kind": "approx",
+     "label": "crash area (approx.)",
+     "in": 0.3,
+     "out": null,
+     "outSecs": 0.6,
+     "grow": null
+    }
+   ],
+   "lines": [
+    {
+     "points": [
+      [
+       -75.45,
+       -9.675
+      ],
+      [
+       -74.93,
+       -9.62
+      ]
+     ],
+     "in": 1.6,
+     "draw": 1.6,
+     "style": "dashed",
+     "color": "amber",
+     "width": 3,
+     "arrow": false,
+     "hesitate": false,
+     "stopAt": 1,
+     "out": null
+    }
+   ],
+   "markers": [
+    {
+     "kind": "dot",
+     "at": [
+      -74.93,
+      -9.62
+     ],
+     "in": 0.8,
+     "out": null,
+     "label": "Panguana",
+     "side": "below"
+    }
+   ],
+   "planes": [],
+   "rings": [],
+   "labels": [
+    {
+     "text": "~50 km",
+     "at": [
+      -75.19,
+      -9.617500000000001
+     ],
+     "in": 3,
+     "out": null,
+     "style": "caps"
+    }
+   ],
+   "edges": [],
+   "tag": {
+    "text": "~30 miles / ~50 km",
+    "at": 3.4
+   },
+   "focus": [
+    -75.19,
+    -9.66
+   ],
+   "durationSeconds": 7
+  },
+  "seconds": 7,
+  "type": "full"
+ },
+ "Ep04-Map-56": {
+  "component": "TrekBeat",
+  "props": {
+   "base": "map",
+   "dim": 0.15,
+   "fadeFromBlack": 0,
+   "zoom": [
+    2.2,
+    2.3
+   ],
+   "zones": [
+    {
+     "at": [
+      -75.45,
+      -9.675
+     ],
+     "rxKm": 5,
+     "ryKm": 4.5,
+     "rotate": 0,
+     "kind": "faint",
+     "label": "",
+     "in": 0.3,
+     "out": null,
+     "outSecs": 0.6,
+     "grow": null
+    }
+   ],
+   "lines": [
+    {
+     "points": [
+      [
+       -75.43,
+       -9.655
+      ],
+      [
+       -75.405,
+       -9.63
+      ],
+      [
+       -75.375,
+       -9.612
+      ]
+     ],
+     "in": 0.4,
+     "draw": 0.8,
+     "style": "solid",
+     "color": "water",
+     "width": 3,
+     "arrow": false,
+     "hesitate": false,
+     "stopAt": 1,
+     "out": null
+    },
+    {
+     "points": [
+      [
+       -75.375,
+       -9.612
+      ],
+      [
+       -75.345,
+       -9.585
+      ],
+      [
+       -75.315,
+       -9.56
+      ]
+     ],
+     "in": 1.2,
+     "draw": 0.8,
+     "style": "solid",
+     "color": "water",
+     "width": 6,
+     "arrow": false,
+     "hesitate": false,
+     "stopAt": 1,
+     "out": null
+    },
+    {
+     "points": [
+      [
+       -75.315,
+       -9.56
+      ],
+      [
+       -75.27,
+       -9.53
+      ],
+      [
+       -75.22,
+       -9.51
+      ],
+      [
+       -75.17,
+       -9.5
+      ]
+     ],
+     "in": 2,
+     "draw": 0.9,
+     "style": "solid",
+     "color": "water",
+     "width": 10,
+     "arrow": true,
+     "hesitate": false,
+     "stopAt": 1,
+     "out": null
+    }
+   ],
+   "markers": [],
+   "planes": [],
+   "rings": [],
+   "labels": [],
+   "edges": [],
+   "tag": null,
+   "focus": [
+    -75.33,
+    -9.58
+   ],
+   "durationSeconds": 6
+  },
+  "seconds": 6,
+  "type": "full"
+ },
+ "Ep04-Map-83b": {
+  "component": "TrekBeat",
+  "props": {
+   "base": "map",
+   "dim": 0,
+   "fadeFromBlack": 0,
+   "zoom": [
+    2,
+    2.08
+   ],
+   "zones": [],
+   "lines": [
+    {
+     "points": [
+      [
+       -75.17,
+       -9.274
+      ],
+      [
+       -75.114,
+       -9.213
+      ],
+      [
+       -75.096,
+       -9.189
+      ]
+     ],
+     "in": 0,
+     "draw": 0.01,
+     "style": "solid",
+     "color": "water",
+     "width": 4,
+     "arrow": false,
+     "hesitate": false,
+     "stopAt": 1,
+     "out": null
+    },
+    {
+     "points": [
+      [
+       -75.085,
+       -9.184
+      ],
+      [
+       -75.075,
+       -9.178
+      ],
+      [
+       -75.035,
+       -9.181
+      ],
+      [
+       -74.985,
+       -9.18
+      ]
+     ],
+     "in": 0.8,
+     "draw": 1.2,
+     "style": "flow",
+     "color": "water",
+     "width": 6,
+     "arrow": true,
+     "hesitate": false,
+     "stopAt": 1,
+     "out": null
+    }
+   ],
+   "markers": [
+    {
+     "kind": "hut",
+     "at": [
+      -75.085,
+      -9.184
+     ],
+     "in": 0.3,
+     "out": null,
+     "label": "shelter (approx.)",
+     "side": "above"
+    }
+   ],
+   "planes": [],
+   "rings": [],
+   "labels": [
+    {
+     "text": "Río Shebonya",
+     "at": [
+      -75.13,
+      -9.255
+     ],
+     "in": 1.2,
+     "out": null,
+     "style": "river"
+    }
+   ],
+   "edges": [],
+   "tag": null,
+   "focus": [
+    -75.085,
+    -9.184
+   ],
+   "durationSeconds": 6
+  },
+  "seconds": 6,
+  "type": "full"
+ },
+ "Ep04-Map-86b": {
+  "component": "TrekBeat",
+  "props": {
+   "base": "map",
+   "dim": 0,
+   "fadeFromBlack": 0,
+   "zoom": [
+    1.7,
+    1.78
+   ],
+   "zones": [],
+   "lines": [
+    {
+     "points": [
+      [
+       -75.17,
+       -9.274
+      ],
+      [
+       -75.114,
+       -9.213
+      ],
+      [
+       -75.096,
+       -9.189
+      ],
+      [
+       -75.075,
+       -9.178
+      ],
+      [
+       -75.035,
+       -9.181
+      ],
+      [
+       -74.985,
+       -9.18
+      ]
+     ],
+     "in": 0.3,
+     "draw": 1.2,
+     "style": "solid",
+     "color": "water",
+     "width": 4,
+     "arrow": false,
+     "hesitate": false,
+     "stopAt": 1,
+     "out": null
+    },
+    {
+     "points": [
+      [
+       -74.985,
+       -9.18
+      ],
+      [
+       -74.96,
+       -9.15
+      ],
+      [
+       -74.945,
+       -9.125
+      ],
+      [
+       -74.93,
+       -9.1
+      ]
+     ],
+     "in": 1,
+     "draw": 0.8,
+     "style": "solid",
+     "color": "water",
+     "width": 8,
+     "arrow": false,
+     "hesitate": false,
+     "stopAt": 1,
+     "out": null
+    }
+   ],
+   "markers": [
+    {
+     "kind": "hut",
+     "at": [
+      -75.085,
+      -9.184
+     ],
+     "in": 1.4,
+     "out": null,
+     "label": "forest workers' camp",
+     "side": "above"
+    }
+   ],
+   "planes": [],
+   "rings": [],
+   "labels": [
+    {
+     "text": "Río Shebonya",
+     "at": [
+      -75.15,
+      -9.215
+     ],
+     "in": 0.7,
+     "out": null,
+     "style": "river"
+    },
+    {
+     "text": "Río Pachitea",
+     "at": [
+      -74.9,
+      -9.16
+     ],
+     "in": 1.6,
+     "out": null,
+     "style": "river"
+    }
+   ],
+   "edges": [],
+   "tag": null,
+   "focus": [
+    -75.03,
+    -9.2
+   ],
+   "durationSeconds": 6.5
+  },
+  "seconds": 6.5,
+  "type": "full"
+ },
+ "Ep04-Map-89": {
+  "component": "TrekBeat",
+  "props": {
+   "base": "map",
+   "dim": 0,
+   "fadeFromBlack": 0,
+   "zoom": [
+    1.7,
+    1.8
+   ],
+   "zones": [],
+   "lines": [
+    {
+     "points": [
+      [
+       -75.085,
+       -9.184
+      ],
+      [
+       -75.075,
+       -9.178
+      ],
+      [
+       -75.035,
+       -9.181
+      ],
+      [
+       -74.985,
+       -9.18
+      ],
+      [
+       -74.96,
+       -9.15
+      ],
+      [
+       -74.945,
+       -9.125
+      ],
+      [
+       -74.93,
+       -9.1
+      ]
+     ],
+     "in": 0.5,
+     "draw": 3.5,
+     "style": "solid",
+     "color": "water",
+     "width": 6,
+     "arrow": false,
+     "hesitate": false,
+     "stopAt": 1,
+     "out": null
+    }
+   ],
+   "markers": [],
+   "planes": [],
+   "rings": [],
+   "labels": [
+    {
+     "text": "Río Shebonya",
+     "at": [
+      -75.05,
+      -9.165
+     ],
+     "in": 0.8,
+     "out": null,
+     "style": "river"
+    },
+    {
+     "text": "Río Pachitea",
+     "at": [
+      -74.92,
+      -9.14
+     ],
+     "in": 2.6,
+     "out": null,
+     "style": "river"
+    }
+   ],
+   "edges": [
+    {
+     "text": "Tournavista",
+     "toward": [
+      -74.7,
+      -8.93
+     ],
+     "in": 4
+    }
+   ],
+   "tag": null,
+   "focus": [
+    -74.99,
+    -9.16
+   ],
+   "durationSeconds": 8
+  },
+  "seconds": 8,
+  "type": "full"
+ },
+ "Ep04-Map-93": {
+  "component": "TrekBeat",
+  "props": {
+   "base": "map",
+   "dim": 0,
+   "fadeFromBlack": 0,
+   "zoom": [
+    1,
+    1.05
+   ],
+   "zones": [
+    {
+     "at": [
+      -75.45,
+      -9.675
+     ],
+     "rxKm": 5,
+     "ryKm": 4.5,
+     "rotate": 0,
+     "kind": "approx",
+     "label": "crash area (approx.)",
+     "in": 0.2,
+     "out": null,
+     "outSecs": 0.6,
+     "grow": null
+    }
+   ],
+   "lines": [],
+   "markers": [],
+   "planes": [
+    {
+     "path": [
+      [
+       -75.085,
+       -9.184
+      ],
+      [
+       -75.096,
+       -9.189
+      ],
+      [
+       -75.114,
+       -9.213
+      ],
+      [
+       -75.17,
+       -9.274
+      ],
+      [
+       -75.3,
+       -9.45
+      ],
+      [
+       -75.42,
+       -9.62
+      ]
+     ],
+     "in": 0.6,
+     "secs": 6.5,
+     "label": "Bob Weninger, Wings of Hope",
+     "trail": true,
+     "out": null
+    }
+   ],
+   "rings": [],
+   "labels": [],
+   "edges": [],
+   "tag": null,
+   "focus": [
+    -75.25,
+    -9.43
+   ],
+   "durationSeconds": 8
+  },
+  "seconds": 8,
+  "type": "full"
+ },
+ "Ep04-Map-94": {
+  "component": "TrekBeat",
+  "props": {
+   "base": "canopy",
+   "dim": 0,
+   "fadeFromBlack": 0,
+   "zoom": [
+    1,
+    1.04
+   ],
+   "zones": [],
+   "lines": [],
+   "markers": [],
+   "planes": [
+    {
+     "path": [
+      [
+       -75.78,
+       -9.25
+      ],
+      [
+       -74.48,
+       -9.4
+      ]
+     ],
+     "in": 0.2,
+     "secs": 4.5,
+     "label": "",
+     "trail": false,
+     "out": null
+    },
+    {
+     "path": [
+      [
+       -74.48,
+       -9.6
+      ],
+      [
+       -75.78,
+       -9.5
+      ]
+     ],
+     "in": 1.6,
+     "secs": 4.5,
+     "label": "",
+     "trail": false,
+     "out": null
+    },
+    {
+     "path": [
+      [
+       -75.4,
+       -9.82
+      ],
+      [
+       -74.9,
+       -9.06
+      ]
+     ],
+     "in": 2.8,
+     "secs": 3.8,
+     "label": "",
+     "trail": false,
+     "out": null
+    }
+   ],
+   "rings": [],
+   "labels": [],
+   "edges": [],
+   "tag": null,
+   "focus": [
+    -75.12,
+    -9.44
+   ],
+   "durationSeconds": 7
+  },
+  "seconds": 7,
+  "type": "full"
+ },
+ "Ep04-Map-95": {
+  "component": "TrekBeat",
+  "props": {
+   "base": "map",
+   "dim": 0,
+   "fadeFromBlack": 0,
+   "zoom": [
+    1,
+    1.04
+   ],
+   "zones": [
+    {
+     "at": [
+      -75.45,
+      -9.675
+     ],
+     "rxKm": 5,
+     "ryKm": 4.5,
+     "rotate": 0,
+     "kind": "approx",
+     "label": "crash area (approx.)",
+     "in": 4.2,
+     "out": null,
+     "outSecs": 0.6,
+     "grow": null
+    }
+   ],
+   "lines": [
+    {
+     "points": [
+      [
+       -75.085,
+       -9.184
+      ],
+      [
+       -75.45,
+       -9.675
+      ]
+     ],
+     "in": 1,
+     "draw": 2.6,
+     "style": "dashed",
+     "color": "ice",
+     "width": 2.5,
+     "arrow": false,
+     "hesitate": false,
+     "stopAt": 1,
+     "out": null
+    }
+   ],
+   "markers": [
+    {
+     "kind": "hut",
+     "at": [
+      -75.085,
+      -9.184
+     ],
+     "in": 0.3,
+     "out": null,
+     "label": "her shelter",
+     "side": "above"
+    },
+    {
+     "kind": "glint",
+     "at": [
+      -75.45,
+      -9.675
+     ],
+     "in": 4,
+     "out": null,
+     "label": "",
+     "side": "below"
+    }
+   ],
+   "planes": [
+    {
+     "path": [
+      [
+       -75.085,
+       -9.184
+      ],
+      [
+       -75.45,
+       -9.675
+      ]
+     ],
+     "in": 1,
+     "secs": 2.6,
+     "label": "",
+     "trail": false,
+     "out": 3.9
+    }
+   ],
+   "rings": [
+    {
+     "at": [
+      -75.085,
+      -9.184
+     ],
+     "radiusKm": 16,
+     "in": 6.3,
+     "grow": 1.2,
+     "label": "5 min flying"
+    }
+   ],
+   "labels": [],
+   "edges": [],
+   "tag": null,
+   "focus": [
+    -75.25,
+    -9.43
+   ],
+   "durationSeconds": 10
+  },
+  "seconds": 10,
+  "type": "full"
+ },
+ "Ep04-Map-96b": {
+  "component": "TrekBeat",
+  "props": {
+   "base": "map",
+   "dim": 0.55,
+   "fadeFromBlack": 0,
+   "zoom": [
+    1.5,
+    1.52
+   ],
+   "zones": [
+    {
+     "at": [
+      -75.45,
+      -9.675
+     ],
+     "rxKm": 5,
+     "ryKm": 4.5,
+     "rotate": 0,
+     "kind": "approx",
+     "label": "crash area (approx.)",
+     "in": 0.2,
+     "out": 2,
+     "outSecs": 4.5,
+     "grow": null
+    }
+   ],
+   "lines": [],
+   "markers": [],
+   "planes": [],
+   "rings": [],
+   "labels": [],
+   "edges": [],
+   "tag": null,
+   "focus": [
+    -75.45,
+    -9.675
+   ],
+   "durationSeconds": 7
+  },
+  "seconds": 7,
+  "type": "full"
+ },
+ "Ep04-Map-71": {
+  "component": "TrekBeat",
+  "props": {
+   "base": "map",
+   "dim": 0.1,
+   "fadeFromBlack": 0,
+   "zoom": [
+    2.3,
+    2.38
+   ],
+   "zones": [],
+   "lines": [
+    {
+     "points": [
+      [
+       -75.43,
+       -9.655
+      ],
+      [
+       -75.405,
+       -9.63
+      ],
+      [
+       -75.375,
+       -9.612
+      ],
+      [
+       -75.345,
+       -9.585
+      ],
+      [
+       -75.315,
+       -9.56
+      ]
+     ],
+     "in": 0,
+     "draw": 0.01,
+     "style": "solid",
+     "color": "water",
+     "width": 5,
+     "arrow": false,
+     "hesitate": false,
+     "stopAt": 1,
+     "out": null
+    },
+    {
+     "points": [
+      [
+       -75.345,
+       -9.585
+      ],
+      [
+       -75.385,
+       -9.54
+      ]
+     ],
+     "in": 3,
+     "draw": 2.6,
+     "style": "dashed",
+     "color": "ice",
+     "width": 3,
+     "arrow": false,
+     "hesitate": true,
+     "stopAt": 1,
+     "out": null
+    }
+   ],
+   "markers": [],
+   "planes": [],
+   "rings": [
+    {
+     "at": [
+      -75.385,
+      -9.54
+     ],
+     "radiusKm": 1.3,
+     "in": 0.4,
+     "grow": 0.01,
+     "label": "",
+     "pulse": true
+    }
+   ],
+   "labels": [],
+   "edges": [],
+   "tag": null,
+   "focus": [
+    -75.33,
+    -9.56
+   ],
+   "durationSeconds": 9
+  },
+  "seconds": 9,
+  "type": "full"
+ },
+ "Ep04-Waterline": {
+  "component": "Waterline",
+  "props": {
+   "state": "A TRICKLE",
+   "at": 0.3,
+   "thenState": null,
+   "thenAt": 0,
+   "mapLarge": false,
+   "soundRing": false,
+   "durationSeconds": 6
+  },
+  "seconds": 6,
+  "type": "overlay"
+ }
+}

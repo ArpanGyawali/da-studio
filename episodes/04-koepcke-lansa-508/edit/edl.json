@@ -1,0 +1,4833 @@
+{
+ "episode": "04-koepcke-lansa-508",
+ "fps": 30,
+ "narrationEnd": 845.2,
+ "endScreenSeconds": 20.0,
+ "programmeEnd": 869.8,
+ "audio": "episodes/04/voice/ep04_en_v2.wav",
+ "shots": [
+  {
+   "id": "s001",
+   "row": "1",
+   "note": "Cold open: POV down into the storm canopy (use 1/2; callback at #34); the whole clip, slowed (dreamlike)",
+   "start": 0.0,
+   "end": 15.47,
+   "kind": "flow",
+   "clip": "CANOPY_FALL",
+   "desc": "POV straight down into a storm-dark canopy, cloud tearing past",
+   "file": "episodes/04/flow/AI_CLIP_CANOPY_FALL.mp4",
+   "trim": 0.0,
+   "rate": 0.626,
+   "float": 2.0,
+   "seconds": 15.47,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 0.626
+    }
+   ],
+   "sourceSeconds": 10.0,
+   "recon": true
+  },
+  {
+   "id": "s002",
+   "row": "3",
+   "note": "'Two nights ago… graduation ball': Lima · 22 December 1971, no picture of her",
+   "start": 15.47,
+   "end": 19.33,
+   "kind": "comp",
+   "composition": "Ep04-Card-3",
+   "component": "Card04",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 3.86,
+   "xfade": 0.5,
+   "compSeconds": 3.86,
+   "props": {
+    "ground": "forest",
+    "scrim": 0,
+    "style": "plain",
+    "size": 56,
+    "lines": [
+     {
+      "text": "Lima · 22 December 1971",
+      "at": 0.3,
+      "outAt": null,
+      "accent": false
+     }
+    ],
+    "typeSeconds": 1,
+    "durationSeconds": 3.86
+   }
+  },
+  {
+   "id": "s003",
+   "row": "5",
+   "note": "PLACEHOLDER: 'I saw trees below me…': canopy from above, drained and slow (stock, illustrative; CANOPY_FALL is kept whole for #1 and #34)",
+   "start": 19.33,
+   "end": 25.06,
+   "kind": "media",
+   "source": "real",
+   "key": "STOCK_95",
+   "desc": "stock clip STOCK_95",
+   "seconds": 5.73,
+   "xfade": 0.5
+  },
+  {
+   "id": "s004",
+   "row": "6",
+   "note": "'She was not dreaming.' Hard cut to black, wind stops",
+   "start": 25.06,
+   "end": 27.67,
+   "kind": "black",
+   "variant": "black",
+   "cut": "into silence",
+   "seconds": 2.61
+  },
+  {
+   "id": "s005",
+   "row": "6b",
+   "note": "'Her parents taught her…' the 1951 topo sheet fades up dark; tiny x + blue thread",
+   "start": 27.67,
+   "end": 34.84,
+   "kind": "comp",
+   "composition": "Ep04-Map-6b",
+   "component": "TrekBeat",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 7.17,
+   "compSeconds": 7.17,
+   "props": {
+    "base": "map",
+    "dim": 0.35,
+    "fadeFromBlack": 2,
+    "zoom": [
+     1.6,
+     1.6
+    ],
+    "zones": [],
+    "lines": [
+     {
+      "points": [
+       [
+        -75.43,
+        -9.655
+       ],
+       [
+        -75.405,
+        -9.63
+       ],
+       [
+        -75.375,
+        -9.612
+       ],
+       [
+        -75.345,
+        -9.585
+       ],
+       [
+        -75.315,
+        -9.56
+       ]
+      ],
+      "in": 2.2,
+      "draw": 0.01,
+      "style": "solid",
+      "color": "water",
+      "width": 2.5,
+      "arrow": false,
+      "hesitate": false,
+      "stopAt": 1,
+      "out": null
+     }
+    ],
+    "markers": [
+     {
+      "kind": "x",
+      "at": [
+       -75.45,
+       -9.675
+      ],
+      "in": 2,
+      "out": null,
+      "label": "crash area (approx.)",
+      "side": "below"
+     }
+    ],
+    "planes": [],
+    "rings": [],
+    "labels": [],
+    "edges": [],
+    "tag": null,
+    "focus": [
+     -75.45,
+     -9.675
+    ],
+    "durationSeconds": 7.17
+   }
+  },
+  {
+   "id": "s006",
+   "row": "7",
+   "note": "'Her name is Juliane Koepcke': the adult photo, 2019, B&W (use 1/2)",
+   "start": 34.84,
+   "end": 37.57,
+   "kind": "media",
+   "source": "real",
+   "key": "M12a",
+   "desc": "M12a",
+   "file": "episodes/04/stills/M12a_Koepcke_2019_46616983225.jpg",
+   "isVideo": false,
+   "kb": {
+    "from": [
+     1.0,
+     0,
+     0
+    ],
+    "to": [
+     1.05,
+     0,
+     0
+    ]
+   },
+   "grade": "bw",
+   "label": "Juliane Koepcke, 2019",
+   "portrait": "center",
+   "seconds": 2.73,
+   "xfade": 0.5
+  },
+  {
+   "id": "s007",
+   "row": "8",
+   "note": "T3 tilted push to crash area (approx.) + Panguana (replaces the planned fly-in)",
+   "start": 37.57,
+   "end": 47.84,
+   "kind": "comp",
+   "composition": "Ep04-Trial-TerrainFlyIn",
+   "component": "TerrainFlyIn",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 10.27,
+   "xfade": 0.5,
+   "compSeconds": 10.27,
+   "props": {
+    "reliefSrc": "",
+    "mapSrc": "episodes/04/map/trek_base.jpg",
+    "placeholderRivers": [
+     {
+      "points": [
+       [
+        0.6,
+        1.02
+       ],
+       [
+        0.62,
+        0.86
+       ],
+       [
+        0.6,
+        0.72
+       ],
+       [
+        0.65,
+        0.55
+       ],
+       [
+        0.69,
+        0.38
+       ],
+       [
+        0.73,
+        0.2
+       ],
+       [
+        0.8,
+        -0.02
+       ]
+      ],
+      "width": 9
+     },
+     {
+      "points": [
+       [
+        0.34,
+        0.44
+       ],
+       [
+        0.42,
+        0.46
+       ],
+       [
+        0.5,
+        0.49
+       ],
+       [
+        0.58,
+        0.52
+       ],
+       [
+        0.65,
+        0.55
+       ]
+      ],
+      "width": 5
+     },
+     {
+      "points": [
+       [
+        0.18,
+        0.97
+       ],
+       [
+        0.3,
+        0.92
+       ],
+       [
+        0.42,
+        0.88
+       ],
+       [
+        0.52,
+        0.86
+       ],
+       [
+        0.62,
+        0.86
+       ]
+      ],
+      "width": 5
+     }
+    ],
+    "zones": [
+     {
+      "x": 0.2268907563025181,
+      "y": 0.8560606060606079,
+      "r": 0.05,
+      "label": "crash area (approx.)",
+      "at": 2.2
+     },
+     {
+      "x": 0.6638655462184819,
+      "y": 0.7727272727272723,
+      "r": 0.035,
+      "label": "Panguana",
+      "at": 3.7
+     }
+    ],
+    "focusFrom": [
+     0.5,
+     0.5
+    ],
+    "focusTo": [
+     0.44,
+     0.74
+    ],
+    "tilt": [
+     10,
+     48
+    ],
+    "scale": [
+     1,
+     1.35
+    ],
+    "moveSeconds": 7,
+    "durationSeconds": 10.27
+   }
+  },
+  {
+   "id": "s008",
+   "row": "10",
+   "note": "Title: DECISION ALTITUDE · LANSA 508, 1971 (+ Hindi audio note)",
+   "start": 47.84,
+   "end": 49.94,
+   "kind": "comp",
+   "composition": "Ep04-Title",
+   "component": "TitleCard04",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 2.1,
+   "xfade": 0.5,
+   "compSeconds": 2.1,
+   "props": {
+    "kicker": "Decision Altitude",
+    "title": "LANSA 508",
+    "subtitle": "1971",
+    "note": "Audio also in Hindi (हिंदी)",
+    "noteAt": 2,
+    "durationSeconds": 2.1
+   }
+  },
+  {
+   "id": "s009",
+   "row": "11",
+   "note": "'German zoologists… Peru': Río Pachitea c. 1912, slow pan (use 1/2)",
+   "start": 49.94,
+   "end": 54.7,
+   "kind": "media",
+   "source": "real",
+   "key": "M10",
+   "desc": "M10",
+   "file": "episodes/04/stills/M10_Pachitea_river_circa_1912.jpg",
+   "isVideo": false,
+   "kb": {
+    "from": [
+     1.08,
+     2,
+     0
+    ],
+    "to": [
+     1.08,
+     -2,
+     0
+    ]
+   },
+   "grade": "warm",
+   "label": "Río Pachitea, c. 1912",
+   "seconds": 4.76,
+   "xfade": 0.5
+  },
+  {
+   "id": "s010",
+   "row": "12",
+   "note": "'Maria… birds': Koepcke's hermit (use 1/2)",
+   "start": 54.7,
+   "end": 64.82,
+   "kind": "media",
+   "source": "real",
+   "key": "M16",
+   "desc": "M16",
+   "file": "episodes/04/stills/M16_Koepckes_Hermit.jpg",
+   "isVideo": false,
+   "kb": {
+    "from": [
+     1.04,
+     0,
+     1
+    ],
+    "to": [
+     1.11,
+     0,
+     -1
+    ]
+   },
+   "grade": "warm",
+   "label": "Koepcke's hermit, named after Maria Koepcke",
+   "seconds": 10.12,
+   "xfade": 0.6
+  },
+  {
+   "id": "s011",
+   "row": "13",
+   "note": "'a research station': Panguana, 1971 (framed, small file)",
+   "start": 64.82,
+   "end": 70.8,
+   "kind": "media",
+   "source": "real",
+   "key": "M05",
+   "desc": "M05",
+   "file": "episodes/04/stills/M05_Panguana-1971.jpg",
+   "isVideo": false,
+   "kb": {
+    "from": [
+     1.0,
+     0,
+     0
+    ],
+    "to": [
+     1.04,
+     0,
+     0
+    ]
+   },
+   "grade": "warm",
+   "label": "Panguana, 1971",
+   "portrait": "center",
+   "seconds": 5.98,
+   "xfade": 0.6
+  },
+  {
+   "id": "s012",
+   "row": "14",
+   "note": "'the forest was her school': Lupuna tree, Panguana 2004",
+   "start": 70.8,
+   "end": 74.49,
+   "kind": "media",
+   "source": "real",
+   "key": "M06g",
+   "desc": "M06g",
+   "file": "episodes/04/stills/M06g_Panguana-Lupuna-2004-1.jpg",
+   "isVideo": false,
+   "kb": {
+    "from": [
+     1.04,
+     0,
+     2
+    ],
+    "to": [
+     1.12,
+     0,
+     -2
+    ]
+   },
+   "grade": "dusk",
+   "label": "Panguana, 2004",
+   "seconds": 3.69,
+   "xfade": 0.6
+  },
+  {
+   "id": "s013",
+   "row": "15",
+   "note": "The father's rule: stream -> bigger stream -> river on the topo sheet (a diagram, not her route)",
+   "start": 74.49,
+   "end": 85.33,
+   "kind": "comp",
+   "composition": "Ep04-Map-15",
+   "component": "TrekBeat",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 10.84,
+   "xfade": 0.5,
+   "compSeconds": 10.84,
+   "props": {
+    "base": "map",
+    "dim": 0.3,
+    "fadeFromBlack": 0,
+    "zoom": [
+     1.35,
+     1.4
+    ],
+    "zones": [],
+    "lines": [
+     {
+      "points": [
+       [
+        -75.4,
+        -9.55
+       ],
+       [
+        -75.33,
+        -9.52
+       ],
+       [
+        -75.27,
+        -9.5
+       ],
+       [
+        -75.22,
+        -9.47
+       ]
+      ],
+      "in": 0.5,
+      "draw": 1,
+      "style": "solid",
+      "color": "water",
+      "width": 3,
+      "arrow": false,
+      "hesitate": false,
+      "stopAt": 1,
+      "out": null
+     },
+     {
+      "points": [
+       [
+        -75.22,
+        -9.47
+       ],
+       [
+        -75.15,
+        -9.45
+       ],
+       [
+        -75.08,
+        -9.41
+       ],
+       [
+        -75.02,
+        -9.4
+       ]
+      ],
+      "in": 1.7,
+      "draw": 1,
+      "style": "solid",
+      "color": "water",
+      "width": 6,
+      "arrow": false,
+      "hesitate": false,
+      "stopAt": 1,
+      "out": null
+     },
+     {
+      "points": [
+       [
+        -75.02,
+        -9.4
+       ],
+       [
+        -74.95,
+        -9.36
+       ],
+       [
+        -74.88,
+        -9.3
+       ],
+       [
+        -74.8,
+        -9.27
+       ]
+      ],
+      "in": 2.9,
+      "draw": 1,
+      "style": "solid",
+      "color": "water",
+      "width": 11,
+      "arrow": false,
+      "hesitate": false,
+      "stopAt": 1,
+      "out": null
+     }
+    ],
+    "markers": [],
+    "planes": [],
+    "rings": [],
+    "labels": [
+     {
+      "text": "stream",
+      "at": [
+       -75.31,
+       -9.555
+      ],
+      "in": 0.9,
+      "out": null,
+      "style": "river"
+     },
+     {
+      "text": "bigger stream",
+      "at": [
+       -75.12,
+       -9.475
+      ],
+      "in": 2.1,
+      "out": null,
+      "style": "river"
+     },
+     {
+      "text": "river",
+      "at": [
+       -74.9,
+       -9.355
+      ],
+      "in": 3.3,
+      "out": null,
+      "style": "river"
+     }
+    ],
+    "edges": [],
+    "tag": null,
+    "focus": [
+     -75.1,
+     -9.42
+    ],
+    "durationSeconds": 10.84
+   }
+  },
+  {
+   "id": "s014",
+   "row": "17-18",
+   "note": "'the birds, and their calls' -> 'You will hear it again': hoatzin, push to the eye (use 1/2)",
+   "start": 85.33,
+   "end": 97.58,
+   "kind": "media",
+   "source": "real",
+   "key": "M17b",
+   "desc": "M17b",
+   "file": "episodes/04/stills/M17b_Hoatzin_in_Peru_Sandoval.jpg",
+   "isVideo": false,
+   "kb": {
+    "from": [
+     1.04,
+     0,
+     0
+    ],
+    "to": [
+     1.5,
+     -4,
+     3
+    ]
+   },
+   "grade": "dusk",
+   "label": "Hoatzin, Peru",
+   "seconds": 12.25,
+   "xfade": 0.5
+  },
+  {
+   "id": "s015",
+   "row": "19",
+   "note": "Flash-forward: 'she will reach a river' (use 1/2; kept at #73)",
+   "start": 97.58,
+   "end": 103.51,
+   "kind": "flow",
+   "clip": "RIVER_OPEN",
+   "desc": "The forest opens onto a wide brown river, open grey sky",
+   "file": "episodes/04/flow/AI_CLIP_RIVER_OPEN.mp4",
+   "trim": 0.0,
+   "rate": 1.0,
+   "float": 2.0,
+   "seconds": 5.93,
+   "xfade": 0.6,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 1.0
+    }
+   ],
+   "sourceSeconds": 6.53,
+   "recon": true
+  },
+  {
+   "id": "s016",
+   "row": "20",
+   "note": "'a boat, with a motor' (use 1/2; bookend at #102b)",
+   "start": 103.51,
+   "end": 108.06,
+   "kind": "flow",
+   "clip": "BOAT_CLOSE",
+   "desc": "Close: wet wooden stern and an old outboard motor in rain",
+   "file": "episodes/04/flow/AI_CLIP_BOAT_CLOSE.mp4",
+   "trim": 0.0,
+   "rate": 1.0,
+   "float": 2.0,
+   "seconds": 4.55,
+   "xfade": 0.6,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 1.0
+    }
+   ],
+   "sourceSeconds": 5.15
+  },
+  {
+   "id": "s017",
+   "row": "20",
+   "note": "'She will not take it.' freeze + drain",
+   "start": 108.06,
+   "end": 111.58,
+   "kind": "flow",
+   "clip": "BOAT_CLOSE",
+   "desc": "Close: wet wooden stern and an old outboard motor in rain",
+   "file": "episodes/04/flow/AI_CLIP_BOAT_CLOSE.mp4",
+   "trim": 3.0,
+   "rate": 0.15,
+   "float": 2.0,
+   "grade": "mono",
+   "seconds": 3.52,
+   "xfade": 0.6,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 0.15
+    }
+   ],
+   "sourceSeconds": 3.6
+  },
+  {
+   "id": "s018",
+   "row": "22",
+   "note": "Calendar strip 19-20 Dec plan -> 22 ball -> 23 graduation -> 24 flight",
+   "start": 111.58,
+   "end": 125.54,
+   "kind": "comp",
+   "composition": "Ep04-Calendar",
+   "component": "Calendar04",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 13.96,
+   "xfade": 0.5,
+   "compSeconds": 13.96,
+   "props": {
+    "month": "December 1971",
+    "days": [
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "events": [
+     {
+      "from": 19,
+      "to": 20,
+      "text": "Maria's plan",
+      "at": 0.8,
+      "accent": false
+     },
+     {
+      "from": 22,
+      "to": 22,
+      "text": "ball",
+      "at": 1.8,
+      "accent": false
+     },
+     {
+      "from": 23,
+      "to": 23,
+      "text": "graduation",
+      "at": 2.6,
+      "accent": false
+     },
+     {
+      "from": 24,
+      "to": 24,
+      "text": "flight",
+      "at": 3.4,
+      "accent": true
+     }
+    ],
+    "durationSeconds": 13.96
+   }
+  },
+  {
+   "id": "s019",
+   "row": "23",
+   "note": "Departure board: four FULL, one LANSA · PUCALLPA (no logo)",
+   "start": 125.54,
+   "end": 131.32,
+   "kind": "comp",
+   "composition": "Ep04-Board",
+   "component": "DepartureBoard",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 5.78,
+   "xfade": 0.5,
+   "compSeconds": 5.78,
+   "props": {
+    "rows": [
+     {
+      "left": "PUCALLPA",
+      "right": "FULL",
+      "accent": false
+     },
+     {
+      "left": "PUCALLPA",
+      "right": "FULL",
+      "accent": false
+     },
+     {
+      "left": "PUCALLPA",
+      "right": "FULL",
+      "accent": false
+     },
+     {
+      "left": "PUCALLPA",
+      "right": "FULL",
+      "accent": false
+     },
+     {
+      "left": "LANSA · PUCALLPA",
+      "right": "",
+      "accent": true
+     }
+    ],
+    "at": 0.4,
+    "stagger": 0.45,
+    "durationSeconds": 5.78
+   }
+  },
+  {
+   "id": "s020",
+   "row": "24",
+   "note": "The father's warning over a parked Electra, B&W; caption 'a Lockheed Electra'",
+   "start": 131.32,
+   "end": 141.72,
+   "kind": "media",
+   "source": "real",
+   "key": "M14b",
+   "desc": "M14b",
+   "file": "episodes/04/stills/M14b_FAA_Electra_N111_63-0774D.jpg",
+   "isVideo": false,
+   "kb": {
+    "from": [
+     1.05,
+     0,
+     0
+    ],
+    "to": [
+     1.12,
+     1,
+     0
+    ]
+   },
+   "grade": "bw",
+   "label": "A Lockheed Electra",
+   "seconds": 10.4,
+   "xfade": 0.5
+  },
+  {
+   "id": "s021",
+   "row": "26",
+   "note": "'I think it will be OK.' dark ground for the quote",
+   "start": 141.72,
+   "end": 144.72,
+   "kind": "black",
+   "variant": "black",
+   "seconds": 3.0
+  },
+  {
+   "id": "s022",
+   "row": "27",
+   "note": "'leaves hours late': an Electra in flight (tiny PD photo, framed)",
+   "start": 144.72,
+   "end": 149.51,
+   "kind": "media",
+   "source": "real",
+   "key": "M13",
+   "desc": "M13",
+   "file": "episodes/04/stills/M13_Electra_Eastern_in_flight_SDASM.jpg",
+   "isVideo": false,
+   "kb": {
+    "from": [
+     1.0,
+     0,
+     0
+    ],
+    "to": [
+     1.06,
+     0,
+     0
+    ]
+   },
+   "grade": "bw",
+   "label": "A Lockheed Electra",
+   "portrait": "center",
+   "seconds": 4.79
+  },
+  {
+   "id": "s023",
+   "row": "28",
+   "note": "Window seat, her mother beside her: cabin from behind the seats (0-3.5 s of the clip)",
+   "start": 149.51,
+   "end": 154.31,
+   "kind": "flow",
+   "clip": "CABIN_STORM",
+   "desc": "1970s cabin from behind two seat backs; parcels fall; flash on the wing",
+   "file": "episodes/04/flow/AI_CLIP_CABIN_STORM.mp4",
+   "trim": 0.0,
+   "rate": 1.0,
+   "float": 2.0,
+   "seconds": 4.8,
+   "xfade": 0.6,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 1.0
+    }
+   ],
+   "sourceSeconds": 5.3,
+   "recon": true
+  },
+  {
+   "id": "s024",
+   "row": "29",
+   "note": "Lima -> Pucallpa (approximate route), storm cell, ~15 MIN FROM LANDING",
+   "start": 154.31,
+   "end": 158.57,
+   "kind": "comp",
+   "composition": "Ep04-MapFlight",
+   "component": "RegionMap",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 4.26,
+   "xfade": 0.5,
+   "compSeconds": 4.26,
+   "props": {
+    "view": {
+     "lonW": -82,
+     "lonE": -70,
+     "latN": -5.6
+    },
+    "drift": 1.05,
+    "route": {
+     "from": [
+      -77.04,
+      -12.05
+     ],
+     "to": [
+      -74.55,
+      -8.38
+     ],
+     "bend": 0,
+     "in": 0.6,
+     "secs": 4,
+     "stopAt": 0.64,
+     "label": ""
+    },
+    "storm": {
+     "at": [
+      -75.45,
+      -9.675
+     ],
+     "in": 2.4,
+     "radiusKm": 45
+    },
+    "points": [
+     {
+      "at": [
+       -77.04,
+       -12.05
+      ],
+      "label": "Lima",
+      "in": 0.3,
+      "side": "left"
+     },
+     {
+      "at": [
+       -74.55,
+       -8.38
+      ],
+      "label": "Pucallpa",
+      "in": 0.8,
+      "side": "right"
+     }
+    ],
+    "callout": {
+     "text": "~15 MIN FROM LANDING",
+     "at": [
+      -75.45,
+      -9.675
+     ],
+     "in": 4.4
+    },
+    "note": {
+     "text": "approximate route",
+     "at": 1
+    },
+    "durationSeconds": 4.26
+   }
+  },
+  {
+   "id": "s025",
+   "row": "30",
+   "note": "Presents fall, lightning, the flash on the wing (rest of the clip, one placement split by the map)",
+   "start": 158.57,
+   "end": 168.45,
+   "kind": "flow",
+   "clip": "CABIN_STORM",
+   "desc": "1970s cabin from behind two seat backs; parcels fall; flash on the wing",
+   "file": "episodes/04/flow/AI_CLIP_CABIN_STORM.mp4",
+   "trim": 3.5,
+   "rate": 0.856,
+   "float": 2.0,
+   "seconds": 9.88,
+   "xfade": 0.5,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 0.856
+    }
+   ],
+   "sourceSeconds": 11.96,
+   "recon": true
+  },
+  {
+   "id": "s026",
+   "row": "32",
+   "note": "'Now it's all over.'",
+   "start": 168.45,
+   "end": 172.87,
+   "kind": "black",
+   "variant": "black",
+   "seconds": 4.42
+  },
+  {
+   "id": "s027",
+   "row": "33",
+   "note": "'breaks apart in the air': no picture of a break-up; black, low sound, wind",
+   "start": 172.87,
+   "end": 175.48,
+   "kind": "black",
+   "variant": "black",
+   "cut": "black",
+   "seconds": 2.61
+  },
+  {
+   "id": "s028",
+   "row": "34",
+   "note": "The canopy POV again, faster (callback 2/2: 'we are back where we started')",
+   "start": 175.48,
+   "end": 179.48,
+   "kind": "flow",
+   "clip": "CANOPY_FALL",
+   "desc": "POV straight down into a storm-dark canopy, cloud tearing past",
+   "file": "episodes/04/flow/AI_CLIP_CANOPY_FALL.mp4",
+   "trim": 2.0,
+   "rate": 1.25,
+   "float": 2.0,
+   "cut": "the fall",
+   "seconds": 4.0,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 1.25
+    }
+   ],
+   "sourceSeconds": 7.0,
+   "recon": true
+  },
+  {
+   "id": "s029",
+   "row": "35",
+   "note": "cut to black on G1's end; 'My eyes were streaming…'",
+   "start": 179.48,
+   "end": 188.73,
+   "kind": "black",
+   "variant": "black",
+   "cut": "G1 cut",
+   "seconds": 9.25
+  },
+  {
+   "id": "s030",
+   "row": "36",
+   "note": "PLACEHOLDER: Soft-eyes wake: a defocused rainforest floor fades up, rain on leaves; sound first",
+   "start": 188.73,
+   "end": 196.69,
+   "kind": "media",
+   "source": "real",
+   "key": "STOCK_36",
+   "desc": "stock clip STOCK_36",
+   "seconds": 7.96
+  },
+  {
+   "id": "s031",
+   "row": "37",
+   "note": "'upside down beneath the triple seat' F1: the empty seat row under lianas",
+   "start": 196.69,
+   "end": 204.98,
+   "kind": "flow",
+   "clip": "SEAT_ROW_FOREST",
+   "desc": "An empty row of three seats upside down under lianas, rain",
+   "file": "episodes/04/flow/AI_CLIP_SEAT_ROW_FOREST.mp4",
+   "trim": 0.0,
+   "rate": 1.0,
+   "float": 2.0,
+   "seconds": 8.29,
+   "xfade": 0.6,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 1.0
+    }
+   ],
+   "sourceSeconds": 8.89,
+   "recon": true
+  },
+  {
+   "id": "s032",
+   "row": "39",
+   "note": "PLACEHOLDER: Collarbone, eye, glasses: macro rain on leaf litter (nothing of her body)",
+   "start": 204.98,
+   "end": 214.58,
+   "kind": "media",
+   "source": "real",
+   "key": "STOCK_39",
+   "desc": "stock clip STOCK_39",
+   "seconds": 9.6,
+   "xfade": 0.6
+  },
+  {
+   "id": "s033",
+   "row": "40",
+   "note": "'a bendy part of a tree': lianas, Panguana forest 2004, slow tilt down",
+   "start": 214.58,
+   "end": 225.67,
+   "kind": "media",
+   "source": "real",
+   "key": "M06b",
+   "desc": "M06b",
+   "file": "episodes/04/stills/M06b_Panguana-2004-3.jpg",
+   "isVideo": false,
+   "kb": {
+    "from": [
+     1.1,
+     0,
+     -4
+    ],
+    "to": [
+     1.1,
+     0,
+     4
+    ]
+   },
+   "grade": "dusk",
+   "label": "Panguana forest, 2004",
+   "seconds": 11.09,
+   "xfade": 0.6
+  },
+  {
+   "id": "s034",
+   "row": "41",
+   "note": "PLACEHOLDER: Dark ground for 'The plane had left me' (the same macro, later part, darker)",
+   "start": 225.67,
+   "end": 235.84,
+   "kind": "media",
+   "source": "real",
+   "key": "STOCK_39",
+   "desc": "stock clip STOCK_39",
+   "seconds": 10.17,
+   "xfade": 0.6
+  },
+  {
+   "id": "s035",
+   "row": "44",
+   "note": "Searching for her mother: crash area (approx.), a faint ellipse on 'miles of forest'",
+   "start": 235.84,
+   "end": 246.72,
+   "kind": "comp",
+   "composition": "Ep04-Map-44",
+   "component": "TrekBeat",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 10.88,
+   "xfade": 0.5,
+   "compSeconds": 10.88,
+   "props": {
+    "base": "map",
+    "dim": 0,
+    "fadeFromBlack": 0,
+    "zoom": [
+     1.5,
+     1.58
+    ],
+    "zones": [
+     {
+      "at": [
+       -75.45,
+       -9.675
+      ],
+      "rxKm": 5,
+      "ryKm": 4.5,
+      "rotate": 0,
+      "kind": "approx",
+      "label": "crash area (approx.)",
+      "in": 0.3,
+      "out": null,
+      "outSecs": 0.6,
+      "grow": null
+     },
+     {
+      "at": [
+       -75.45,
+       -9.675
+      ],
+      "rxKm": 9,
+      "ryKm": 2.6,
+      "rotate": -35,
+      "kind": "faint",
+      "label": "",
+      "in": 2.2,
+      "out": null,
+      "outSecs": 0.6,
+      "grow": null
+     }
+    ],
+    "lines": [],
+    "markers": [],
+    "planes": [],
+    "rings": [],
+    "labels": [],
+    "edges": [],
+    "tag": null,
+    "focus": [
+     -75.45,
+     -9.675
+    ],
+    "durationSeconds": 10.88
+   }
+  },
+  {
+   "id": "s036",
+   "row": "45",
+   "note": "PLACEHOLDER: 'these frogs and these birds': a frog on a leaf, macro (no caption)",
+   "start": 246.72,
+   "end": 252.79,
+   "kind": "media",
+   "source": "real",
+   "key": "STOCK_45",
+   "desc": "stock clip STOCK_45",
+   "seconds": 6.07,
+   "xfade": 0.5
+  },
+  {
+   "id": "s037",
+   "row": "46",
+   "note": "'about fifty kilometres away… nobody lives here': line crash zone -> Panguana",
+   "start": 252.79,
+   "end": 258.26,
+   "kind": "comp",
+   "composition": "Ep04-Map-46",
+   "component": "TrekBeat",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 5.47,
+   "xfade": 0.5,
+   "compSeconds": 5.47,
+   "props": {
+    "base": "map",
+    "dim": 0,
+    "fadeFromBlack": 0,
+    "zoom": [
+     1.3,
+     1.36
+    ],
+    "zones": [
+     {
+      "at": [
+       -75.45,
+       -9.675
+      ],
+      "rxKm": 5,
+      "ryKm": 4.5,
+      "rotate": 0,
+      "kind": "approx",
+      "label": "crash area (approx.)",
+      "in": 0.3,
+      "out": null,
+      "outSecs": 0.6,
+      "grow": null
+     }
+    ],
+    "lines": [
+     {
+      "points": [
+       [
+        -75.45,
+        -9.675
+       ],
+       [
+        -74.93,
+        -9.62
+       ]
+      ],
+      "in": 1.6,
+      "draw": 1.6,
+      "style": "dashed",
+      "color": "amber",
+      "width": 3,
+      "arrow": false,
+      "hesitate": false,
+      "stopAt": 1,
+      "out": null
+     }
+    ],
+    "markers": [
+     {
+      "kind": "dot",
+      "at": [
+       -74.93,
+       -9.62
+      ],
+      "in": 0.8,
+      "out": null,
+      "label": "Panguana",
+      "side": "below"
+     }
+    ],
+    "planes": [],
+    "rings": [],
+    "labels": [
+     {
+      "text": "~50 km",
+      "at": [
+       -75.19,
+       -9.617500000000001
+      ],
+      "in": 3,
+      "out": null,
+      "style": "caps"
+     }
+    ],
+    "edges": [],
+    "tag": {
+     "text": "~30 miles / ~50 km",
+     "at": 3.4
+    },
+    "focus": [
+     -75.19,
+     -9.66
+    ],
+    "durationSeconds": 5.47
+   }
+  },
+  {
+   "id": "s038",
+   "row": "47",
+   "note": "'the night beside the seats': banana leaves in heavy rain, B&W, darkened to night",
+   "start": 258.26,
+   "end": 261.28,
+   "kind": "media",
+   "source": "real",
+   "key": "STOCK_47",
+   "desc": "STOCK_47",
+   "file": "episodes/04/media/ep04_s47_rain_bw_leaves_pexels7936001_1080.mp4",
+   "isVideo": true,
+   "trim": 0.0,
+   "grade": "night",
+   "seconds": 3.02,
+   "xfade": 0.5,
+   "rate": 1.0
+  },
+  {
+   "id": "s039",
+   "row": "48",
+   "note": "PLACEHOLDER: 'Christmas Day. The rain stops.': first light, mist over the canopy",
+   "start": 261.28,
+   "end": 266.52,
+   "kind": "media",
+   "source": "real",
+   "key": "STOCK_48",
+   "desc": "stock clip STOCK_48",
+   "seconds": 5.24,
+   "xfade": 0.6
+  },
+  {
+   "id": "s040",
+   "row": "49",
+   "note": "G2 canopy section: WRECK -> water line -> SEARCH PLANE + CANOPY, the roof closes",
+   "start": 266.52,
+   "end": 283.22,
+   "kind": "comp",
+   "composition": "Ep04-CanopySection",
+   "component": "CanopySection",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 16.7,
+   "xfade": 0.5,
+   "compSeconds": 16.7,
+   "props": {
+    "wreckText": "Wreck",
+    "canopyText": "Canopy",
+    "planeText": "Search plane",
+    "scaleNote": "",
+    "wreckAt": 2.1,
+    "waterAt": 5.4,
+    "planeAt": 10.9,
+    "planeSeconds": 6.5,
+    "roofAt": 12.4,
+    "durationSeconds": 16.7
+   }
+  },
+  {
+   "id": "s041",
+   "row": "50",
+   "note": "PLACEHOLDER: Darkened forest under 'probably would have stayed' (2nd placement, ~100 s after #36)",
+   "start": 283.22,
+   "end": 292.86,
+   "kind": "media",
+   "source": "real",
+   "key": "STOCK_36",
+   "desc": "stock clip STOCK_36",
+   "seconds": 9.64,
+   "xfade": 0.5
+  },
+  {
+   "id": "s042",
+   "row": "51",
+   "note": "'Only a trickle': macro water over roots (use 1/2; callback under the last line)",
+   "start": 292.86,
+   "end": 304.19,
+   "kind": "flow",
+   "clip": "TRICKLE",
+   "desc": "Macro: a thin trickle of clear water over roots and leaves",
+   "file": "episodes/04/flow/AI_CLIP_TRICKLE.mp4",
+   "trim": 0.0,
+   "rate": 1.0,
+   "float": 2.0,
+   "seconds": 11.33,
+   "xfade": 0.6,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 1.0
+    }
+   ],
+   "sourceSeconds": 11.83,
+   "recon": true
+  },
+  {
+   "id": "s043",
+   "row": "53",
+   "note": "Lens card: Research: John Leach, survival psychology (2004-2005)",
+   "start": 304.19,
+   "end": 312.71,
+   "kind": "comp",
+   "composition": "Ep04-Lens-53",
+   "component": "LensCard04",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 8.52,
+   "xfade": 0.5,
+   "compSeconds": 8.52,
+   "props": {
+    "kicker": "Research",
+    "title": "John Leach, survival psychology (2004–2005)",
+    "research": "",
+    "researchAt": 0,
+    "durationSeconds": 8.52
+   }
+  },
+  {
+   "id": "s044",
+   "row": "54",
+   "note": "'starts to walk beside the water': low tracking above the creek",
+   "start": 312.71,
+   "end": 321.75,
+   "kind": "flow",
+   "clip": "CREEK_WALK",
+   "desc": "Low tracking just above a shallow forest creek",
+   "file": "episodes/04/flow/AI_CLIP_CREEK_WALK.mp4",
+   "trim": 0.0,
+   "rate": 0.831,
+   "float": 2.0,
+   "seconds": 9.04,
+   "xfade": 0.5,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 0.831
+    }
+   ],
+   "sourceSeconds": 7.93,
+   "recon": true
+  },
+  {
+   "id": "s045",
+   "row": "55",
+   "note": "Two-step card: PLAN MADE BEFORE -> USED IN THE CRISIS",
+   "start": 321.75,
+   "end": 328.73,
+   "kind": "comp",
+   "composition": "Ep04-Lens-55",
+   "component": "LensSteps04",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 6.98,
+   "xfade": 0.5,
+   "compSeconds": 6.98,
+   "props": {
+    "steps": [
+     {
+      "text": "PLAN MADE BEFORE",
+      "at": 0.4
+     },
+     {
+      "text": "USED IN THE CRISIS",
+      "at": 2
+     }
+    ],
+    "arrowAt": 1.3,
+    "research": "",
+    "researchAt": 0,
+    "durationSeconds": 6.98
+   }
+  },
+  {
+   "id": "s046",
+   "row": "56",
+   "note": "The three-line diagram returns over her creek; arrow downstream ('a direction')",
+   "start": 328.73,
+   "end": 341.55,
+   "kind": "comp",
+   "composition": "Ep04-Map-56",
+   "component": "TrekBeat",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 12.82,
+   "xfade": 0.5,
+   "compSeconds": 12.82,
+   "props": {
+    "base": "map",
+    "dim": 0.15,
+    "fadeFromBlack": 0,
+    "zoom": [
+     2.2,
+     2.3
+    ],
+    "zones": [
+     {
+      "at": [
+       -75.45,
+       -9.675
+      ],
+      "rxKm": 5,
+      "ryKm": 4.5,
+      "rotate": 0,
+      "kind": "faint",
+      "label": "",
+      "in": 0.3,
+      "out": null,
+      "outSecs": 0.6,
+      "grow": null
+     }
+    ],
+    "lines": [
+     {
+      "points": [
+       [
+        -75.43,
+        -9.655
+       ],
+       [
+        -75.405,
+        -9.63
+       ],
+       [
+        -75.375,
+        -9.612
+       ]
+      ],
+      "in": 0.4,
+      "draw": 0.8,
+      "style": "solid",
+      "color": "water",
+      "width": 3,
+      "arrow": false,
+      "hesitate": false,
+      "stopAt": 1,
+      "out": null
+     },
+     {
+      "points": [
+       [
+        -75.375,
+        -9.612
+       ],
+       [
+        -75.345,
+        -9.585
+       ],
+       [
+        -75.315,
+        -9.56
+       ]
+      ],
+      "in": 1.2,
+      "draw": 0.8,
+      "style": "solid",
+      "color": "water",
+      "width": 6,
+      "arrow": false,
+      "hesitate": false,
+      "stopAt": 1,
+      "out": null
+     },
+     {
+      "points": [
+       [
+        -75.315,
+        -9.56
+       ],
+       [
+        -75.27,
+        -9.53
+       ],
+       [
+        -75.22,
+        -9.51
+       ],
+       [
+        -75.17,
+        -9.5
+       ]
+      ],
+      "in": 2,
+      "draw": 0.9,
+      "style": "solid",
+      "color": "water",
+      "width": 10,
+      "arrow": true,
+      "hesitate": false,
+      "stopAt": 1,
+      "out": null
+     }
+    ],
+    "markers": [],
+    "planes": [],
+    "rings": [],
+    "labels": [],
+    "edges": [],
+    "tag": null,
+    "focus": [
+     -75.33,
+     -9.58
+    ],
+    "durationSeconds": 12.82
+   }
+  },
+  {
+   "id": "s047",
+   "row": "57",
+   "note": "One sandal taps the ground ahead (v2, punch-in crop: one foot only)",
+   "start": 341.55,
+   "end": 349.6,
+   "kind": "flow",
+   "clip": "SANDAL_STEP",
+   "desc": "One foot, one white sandal, taps then steps into brown water",
+   "file": "episodes/04/media/AI_SANDAL_STEP_crop.mp4",
+   "trim": 0.0,
+   "rate": 0.926,
+   "float": 2.0,
+   "seconds": 8.05,
+   "xfade": 0.5,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 0.926
+    }
+   ],
+   "sourceSeconds": 7.92,
+   "recon": true
+  },
+  {
+   "id": "s048",
+   "row": "58",
+   "note": "Thirty dots; four fade per beat for three beats",
+   "start": 349.6,
+   "end": 357.16,
+   "kind": "comp",
+   "composition": "Ep04-Sweets",
+   "component": "SweetsDots",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 7.56,
+   "xfade": 0.5,
+   "compSeconds": 7.56,
+   "props": {
+    "total": 30,
+    "perBeat": 4,
+    "fieldAt": 0.3,
+    "beats": [
+     2,
+     3.4,
+     4.8
+    ],
+    "tag": {
+     "text": "her account, 2024",
+     "at": 0.8
+    },
+    "durationSeconds": 7.56
+   }
+  },
+  {
+   "id": "s049",
+   "row": "60",
+   "note": "'The trickle joins a bigger stream': the jungle creek, first part",
+   "start": 357.16,
+   "end": 359.61,
+   "kind": "media",
+   "source": "real",
+   "key": "STOCK_68",
+   "desc": "STOCK_68",
+   "file": "episodes/04/media/ep04_s68_jungle_creek_pexels7366409_1080.mp4",
+   "isVideo": true,
+   "trim": 0.0,
+   "grade": "dusk",
+   "seconds": 2.45,
+   "xfade": 0.5,
+   "rate": 1.0
+  },
+  {
+   "id": "s050",
+   "row": "61",
+   "note": "'she hears planes… like a roof': a twin-engine passes far above the gap, gone",
+   "start": 359.61,
+   "end": 372.2,
+   "kind": "flow",
+   "clip": "PLANE_CANOPY",
+   "desc": "Up through a canopy gap: a twin-engine plane passes far above, gone",
+   "file": "episodes/04/flow/AI_CLIP_PLANE_CANOPY.mp4",
+   "trim": 0.0,
+   "rate": 0.601,
+   "float": 2.0,
+   "seconds": 12.59,
+   "xfade": 0.6,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 0.601
+    }
+   ],
+   "sourceSeconds": 7.93,
+   "recon": true
+  },
+  {
+   "id": "s051",
+   "row": "62",
+   "note": "'We could see nothing' over a dark canopy still (Lupuna 2008)",
+   "start": 372.2,
+   "end": 376.78,
+   "kind": "media",
+   "source": "real",
+   "key": "M07c",
+   "desc": "M07c",
+   "file": "episodes/04/stills/M07c_Panguana-Lupuna-2008-1.jpg",
+   "isVideo": false,
+   "kb": {
+    "from": [
+     1.06,
+     0,
+     2
+    ],
+    "to": [
+     1.12,
+     0,
+     -1
+    ]
+   },
+   "grade": "night",
+   "seconds": 4.58,
+   "xfade": 0.6
+  },
+  {
+   "id": "s052",
+   "row": "63",
+   "note": "King vultures: a wild king vulture, Peru; nothing else",
+   "start": 376.78,
+   "end": 387.4,
+   "kind": "media",
+   "source": "real",
+   "key": "M19b",
+   "desc": "M19b",
+   "file": "episodes/04/stills/M19b_King_vulture_Tambopata_VanHoutan.jpg",
+   "isVideo": false,
+   "kb": {
+    "from": [
+     1.04,
+     0,
+     1
+    ],
+    "to": [
+     1.11,
+     0,
+     -1
+    ]
+   },
+   "grade": "dusk",
+   "label": "A king vulture",
+   "seconds": 10.62,
+   "xfade": 0.6
+  },
+  {
+   "id": "s053",
+   "row": "64",
+   "note": "PLACEHOLDER: t11 HOLD: empty forest, white sky through a gap (strangers, not her mother)",
+   "start": 387.4,
+   "end": 396.26,
+   "kind": "media",
+   "source": "real",
+   "key": "STOCK_64",
+   "desc": "stock clip STOCK_64",
+   "seconds": 8.86,
+   "xfade": 0.6
+  },
+  {
+   "id": "s054",
+   "row": "65",
+   "note": "'she cannot hear them at all': tree tops under a flat grey sky, engine sound fades",
+   "start": 396.26,
+   "end": 410.55,
+   "kind": "media",
+   "source": "real",
+   "key": "STOCK_65",
+   "desc": "STOCK_65",
+   "file": "episodes/04/media/ep04_s65_canopy_grey_sky_pexels4405573_1080.mp4",
+   "isVideo": true,
+   "trim": 0.0,
+   "grade": "mono",
+   "seconds": 14.29,
+   "xfade": 0.6,
+   "rate": 1.0
+  },
+  {
+   "id": "s055",
+   "row": "66b",
+   "note": "G3a chapter pause: her amber marker alone on the creek, crash area (approx.) behind",
+   "start": 410.55,
+   "end": 414.55,
+   "kind": "comp",
+   "composition": "Ep04-MapBeat-Alone",
+   "component": "TrekMap",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 4.0,
+   "xfade": 0.5,
+   "compSeconds": 4.0,
+   "props": {
+    "mapSrc": "episodes/04/map/trek_base.jpg",
+    "placeholderRivers": [
+     {
+      "points": [
+       [
+        0.6,
+        1.02
+       ],
+       [
+        0.62,
+        0.86
+       ],
+       [
+        0.6,
+        0.72
+       ],
+       [
+        0.65,
+        0.55
+       ],
+       [
+        0.69,
+        0.38
+       ],
+       [
+        0.73,
+        0.2
+       ],
+       [
+        0.8,
+        -0.02
+       ]
+      ],
+      "width": 9
+     },
+     {
+      "points": [
+       [
+        0.34,
+        0.44
+       ],
+       [
+        0.42,
+        0.46
+       ],
+       [
+        0.5,
+        0.49
+       ],
+       [
+        0.58,
+        0.52
+       ],
+       [
+        0.65,
+        0.55
+       ]
+      ],
+      "width": 5
+     },
+     {
+      "points": [
+       [
+        0.18,
+        0.97
+       ],
+       [
+        0.3,
+        0.92
+       ],
+       [
+        0.42,
+        0.88
+       ],
+       [
+        0.52,
+        0.86
+       ],
+       [
+        0.62,
+        0.86
+       ]
+      ],
+      "width": 5
+     }
+    ],
+    "highlights": [],
+    "crashZone": {
+     "x": 0.2268907563025181,
+     "y": 0.8560606060606079,
+     "rx": 0.07,
+     "ry": 0.09,
+     "label": "crash area (approx.)",
+     "at": 0
+    },
+    "search": null,
+    "marker": {
+     "x": 0.32689075630251807,
+     "y": 0.7760606060606079,
+     "at": 0.3
+    },
+    "labels": [],
+    "zoom": [
+     1.12,
+     1.17
+    ],
+    "focus": [
+     0.2768907563025181,
+     0.7960606060606079
+    ],
+    "durationSeconds": 4.0
+   }
+  },
+  {
+   "id": "s056",
+   "row": "68",
+   "note": "'Only the creek': low along the creek again, later part, darker",
+   "start": 414.55,
+   "end": 425.0,
+   "kind": "media",
+   "source": "real",
+   "key": "STOCK_68",
+   "desc": "STOCK_68",
+   "file": "episodes/04/media/ep04_s68_jungle_creek_pexels7366409_1080.mp4",
+   "isVideo": true,
+   "trim": 14.0,
+   "grade": "night",
+   "seconds": 10.45,
+   "xfade": 0.5,
+   "rate": 1.0
+  },
+  {
+   "id": "s057",
+   "row": "69",
+   "note": "PLACEHOLDER: h01b HOLD -> 'She stops.' HOLD: the sandal stops dead; the call off-screen left",
+   "start": 425.0,
+   "end": 430.19,
+   "kind": "media",
+   "source": "real",
+   "key": "AI_SANDAL_STOP",
+   "desc": "v3 to come: the sandal wades, then stops dead; the other foot bare",
+   "seconds": 5.19,
+   "xfade": 0.6,
+   "recon": true
+  },
+  {
+   "id": "s058",
+   "row": "70",
+   "note": "'Hoatzins… her mother had taught her': hoatzin above the Río Napo",
+   "start": 430.19,
+   "end": 438.3,
+   "kind": "media",
+   "source": "real",
+   "key": "M18",
+   "desc": "M18",
+   "file": "episodes/04/stills/M18_Hoatzin_Rio_Napo_Sharp.jpg",
+   "isVideo": false,
+   "kb": {
+    "from": [
+     1.0,
+     0,
+     0
+    ],
+    "to": [
+     1.05,
+     0,
+     0
+    ]
+   },
+   "grade": "dusk",
+   "label": "A hoatzin",
+   "portrait": "center",
+   "seconds": 8.11,
+   "xfade": 0.6
+  },
+  {
+   "id": "s059",
+   "row": "71",
+   "note": "Mini-map large: the creek, the sound ring; on h06 a dashed line hesitates toward the ring",
+   "start": 438.3,
+   "end": 459.06,
+   "kind": "comp",
+   "composition": "Ep04-Map-71",
+   "component": "TrekBeat",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 20.76,
+   "xfade": 0.5,
+   "compSeconds": 20.76,
+   "props": {
+    "base": "map",
+    "dim": 0.1,
+    "fadeFromBlack": 0,
+    "zoom": [
+     2.3,
+     2.38
+    ],
+    "zones": [],
+    "lines": [
+     {
+      "points": [
+       [
+        -75.43,
+        -9.655
+       ],
+       [
+        -75.405,
+        -9.63
+       ],
+       [
+        -75.375,
+        -9.612
+       ],
+       [
+        -75.345,
+        -9.585
+       ],
+       [
+        -75.315,
+        -9.56
+       ]
+      ],
+      "in": 0,
+      "draw": 0.01,
+      "style": "solid",
+      "color": "water",
+      "width": 5,
+      "arrow": false,
+      "hesitate": false,
+      "stopAt": 1,
+      "out": null
+     },
+     {
+      "points": [
+       [
+        -75.345,
+        -9.585
+       ],
+       [
+        -75.385,
+        -9.54
+       ]
+      ],
+      "in": 3,
+      "draw": 2.6,
+      "style": "dashed",
+      "color": "ice",
+      "width": 3,
+      "arrow": false,
+      "hesitate": true,
+      "stopAt": 1,
+      "out": null
+     }
+    ],
+    "markers": [],
+    "planes": [],
+    "rings": [
+     {
+      "at": [
+       -75.385,
+       -9.54
+      ],
+      "radiusKm": 1.3,
+      "in": 0.4,
+      "grow": 0.01,
+      "label": "",
+      "pulse": true
+     }
+    ],
+    "labels": [],
+    "edges": [],
+    "tag": null,
+    "focus": [
+     -75.33,
+     -9.56
+    ],
+    "durationSeconds": 20.76
+   }
+  },
+  {
+   "id": "s060",
+   "row": "72",
+   "note": "'pushes through the trees, towards the sound': POV through the thicket (0-6 s only)",
+   "start": 459.06,
+   "end": 467.77,
+   "kind": "flow",
+   "clip": "THICKET",
+   "desc": "POV pushing through dense thicket toward light",
+   "file": "episodes/04/media/AI_THICKET_0-6s.mp4",
+   "trim": 0.0,
+   "rate": 0.644,
+   "float": 2.0,
+   "seconds": 8.71,
+   "xfade": 0.5,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 0.644
+    }
+   ],
+   "sourceSeconds": 6.0,
+   "recon": true
+  },
+  {
+   "id": "s061",
+   "row": "73",
+   "note": "'She is standing at a river.' The promise kept: the same picture as r01 (callback 2/2)",
+   "start": 467.77,
+   "end": 474.25,
+   "kind": "flow",
+   "clip": "RIVER_OPEN",
+   "desc": "The forest opens onto a wide brown river, open grey sky",
+   "file": "episodes/04/flow/AI_CLIP_RIVER_OPEN.mp4",
+   "trim": 0.5,
+   "rate": 1.0,
+   "float": 2.0,
+   "seconds": 6.48,
+   "xfade": 0.6,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 1.0
+    }
+   ],
+   "sourceSeconds": 7.58
+  },
+  {
+   "id": "s062",
+   "row": "74",
+   "note": "'Her mother gave her the river': a second hoatzin (another photo of the bird)",
+   "start": 474.25,
+   "end": 478.54,
+   "kind": "media",
+   "source": "real",
+   "key": "M17c",
+   "desc": "M17c",
+   "file": "episodes/04/stills/M17c_Hoatzin_Manu_Veronesi.jpg",
+   "isVideo": false,
+   "kb": {
+    "from": [
+     1.04,
+     0,
+     1
+    ],
+    "to": [
+     1.11,
+     0,
+     -1
+    ]
+   },
+   "grade": "dusk",
+   "label": "A hoatzin",
+   "seconds": 4.29,
+   "xfade": 0.6
+  },
+  {
+   "id": "s063",
+   "row": "75",
+   "note": "'she swims, and lets the current carry her': eye level on the river",
+   "start": 478.54,
+   "end": 483.38,
+   "kind": "flow",
+   "clip": "RIVER_DRIFT",
+   "desc": "Eye level on a broad brown river, banks passing",
+   "file": "episodes/04/flow/AI_CLIP_RIVER_DRIFT.mp4",
+   "trim": 0.0,
+   "rate": 1.0,
+   "float": 2.0,
+   "seconds": 4.84,
+   "xfade": 0.6,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 1.0
+    }
+   ],
+   "sourceSeconds": 5.34,
+   "recon": true
+  },
+  {
+   "id": "s064",
+   "row": "76",
+   "note": "G3b: her marker on the river; SEARCH AREA fades on 'called off'",
+   "start": 483.38,
+   "end": 490.24,
+   "kind": "comp",
+   "composition": "Ep04-MapBeat-SearchOff",
+   "component": "TrekMap",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 6.86,
+   "xfade": 0.5,
+   "compSeconds": 6.86,
+   "props": {
+    "mapSrc": "episodes/04/map/trek_base.jpg",
+    "placeholderRivers": [
+     {
+      "points": [
+       [
+        0.6,
+        1.02
+       ],
+       [
+        0.62,
+        0.86
+       ],
+       [
+        0.6,
+        0.72
+       ],
+       [
+        0.65,
+        0.55
+       ],
+       [
+        0.69,
+        0.38
+       ],
+       [
+        0.73,
+        0.2
+       ],
+       [
+        0.8,
+        -0.02
+       ]
+      ],
+      "width": 9
+     },
+     {
+      "points": [
+       [
+        0.34,
+        0.44
+       ],
+       [
+        0.42,
+        0.46
+       ],
+       [
+        0.5,
+        0.49
+       ],
+       [
+        0.58,
+        0.52
+       ],
+       [
+        0.65,
+        0.55
+       ]
+      ],
+      "width": 5
+     },
+     {
+      "points": [
+       [
+        0.18,
+        0.97
+       ],
+       [
+        0.3,
+        0.92
+       ],
+       [
+        0.42,
+        0.88
+       ],
+       [
+        0.52,
+        0.86
+       ],
+       [
+        0.62,
+        0.86
+       ]
+      ],
+      "width": 5
+     }
+    ],
+    "highlights": [],
+    "crashZone": {
+     "x": 0.2268907563025181,
+     "y": 0.8560606060606079,
+     "rx": 0.07,
+     "ry": 0.09,
+     "label": "crash area (approx.)",
+     "at": 0
+    },
+    "search": {
+     "x": 0.24689075630251808,
+     "y": 0.7960606060606079,
+     "rx": 0.16,
+     "ry": 0.2,
+     "label": "search area",
+     "at": 0,
+     "fadeAt": 3.5,
+     "fadeSeconds": 1.5
+    },
+    "marker": {
+     "x": 0.534,
+     "y": 0.112,
+     "at": 0.2
+    },
+    "labels": [],
+    "zoom": [
+     1,
+     1.04
+    ],
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "durationSeconds": 6.86
+   }
+  },
+  {
+   "id": "s065",
+   "row": "77",
+   "note": "'the river grows wider': a wide river at sunset (Colombia; illustrative, no caption)",
+   "start": 490.24,
+   "end": 493.73,
+   "kind": "media",
+   "source": "real",
+   "key": "STOCK_77",
+   "desc": "STOCK_77",
+   "file": "episodes/04/media/ep04_s77_river_sunset_pexels26202145_1080.mp4",
+   "isVideo": true,
+   "trim": 0.0,
+   "grade": "warm",
+   "seconds": 3.49,
+   "xfade": 0.5,
+   "rate": 1.0
+  },
+  {
+   "id": "s066",
+   "row": "77b",
+   "note": "'Something is on the bank.' -> 'A boat.' (the focus pull is in the clip's first seconds)",
+   "start": 493.73,
+   "end": 499.25,
+   "kind": "flow",
+   "clip": "BOAT_BANK2",
+   "desc": "A long wooden boat with an outboard on a sand beach at dusk, shelter above",
+   "file": "episodes/04/flow/AI_CLIP_BOAT_BANK2.mp4",
+   "trim": 0.0,
+   "rate": 1.0,
+   "float": 2.0,
+   "seconds": 5.52,
+   "xfade": 0.6,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 1.0
+    }
+   ],
+   "sourceSeconds": 6.12,
+   "recon": true
+  },
+  {
+   "id": "s067",
+   "row": "79",
+   "note": "'a shelter… an outboard motor… And fuel.': the pan lands on the fuel can",
+   "start": 499.25,
+   "end": 506.59,
+   "kind": "flow",
+   "clip": "SHELTER_A",
+   "desc": "Inside the palm-roofed shelter at dusk: an outboard motor, then a fuel can",
+   "file": "episodes/04/flow/AI_CLIP_SHELTER_A.mp4",
+   "trim": 0.0,
+   "rate": 1.0,
+   "float": 2.0,
+   "seconds": 7.34,
+   "xfade": 0.6,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 1.0
+    }
+   ],
+   "sourceSeconds": 7.94
+  },
+  {
+   "id": "s068",
+   "row": "80",
+   "note": "'She can hardly stand… the river runs fast': Río Pachitea, 2014, darkened",
+   "start": 506.59,
+   "end": 516.45,
+   "kind": "media",
+   "source": "real",
+   "key": "M09b",
+   "desc": "M09b",
+   "file": "episodes/04/stills/M09b_View_of_Pachitea_river.jpg",
+   "isVideo": false,
+   "kb": {
+    "from": [
+     1.04,
+     0,
+     0
+    ],
+    "to": [
+     1.12,
+     0,
+     1
+    ]
+   },
+   "grade": "night",
+   "label": "Río Pachitea, 2014",
+   "seconds": 9.86,
+   "xfade": 0.6
+  },
+  {
+   "id": "s069",
+   "row": "80b",
+   "note": "b08 HOLD -> 'There is a boat… But it belongs to someone else.' (same placement as #77b, later part)",
+   "start": 516.45,
+   "end": 525.44,
+   "kind": "flow",
+   "clip": "BOAT_BANK2",
+   "desc": "A long wooden boat with an outboard on a sand beach at dusk, shelter above",
+   "file": "episodes/04/flow/AI_CLIP_BOAT_BANK2.mp4",
+   "trim": 5.0,
+   "rate": 0.726,
+   "float": 2.0,
+   "seconds": 8.99,
+   "xfade": 0.6,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 0.726
+    }
+   ],
+   "sourceSeconds": 11.96,
+   "recon": true
+  },
+  {
+   "id": "s070",
+   "row": "80c",
+   "note": "PLACEHOLDER: HOLD: rain on a brown river surface, macro",
+   "start": 525.44,
+   "end": 528.34,
+   "kind": "media",
+   "source": "real",
+   "key": "STOCK_80c",
+   "desc": "stock clip STOCK_80c",
+   "seconds": 2.9,
+   "xfade": 0.6
+  },
+  {
+   "id": "s071",
+   "row": "83",
+   "note": "Fuel on the wound, the dog: Río Yuyapichis in flood, 2012, darkened (no wound shown)",
+   "start": 528.34,
+   "end": 533.88,
+   "kind": "media",
+   "source": "real",
+   "key": "M08",
+   "desc": "M08",
+   "file": "episodes/04/stills/M08_Rio_Llullapichis_bei_Panguana_Hochwasser.jpg",
+   "isVideo": false,
+   "kb": {
+    "from": [
+     1.04,
+     0,
+     1
+    ],
+    "to": [
+     1.11,
+     0,
+     -1
+    ]
+   },
+   "grade": "night",
+   "label": "Río Yuyapichis, 2012",
+   "seconds": 5.54,
+   "xfade": 0.6
+  },
+  {
+   "id": "s072",
+   "row": "83b",
+   "note": "Mini-map: her shelter on the Shebonya, fast-flow arrows on the river below",
+   "start": 533.88,
+   "end": 539.56,
+   "kind": "comp",
+   "composition": "Ep04-Map-83b",
+   "component": "TrekBeat",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 5.68,
+   "xfade": 0.5,
+   "compSeconds": 5.68,
+   "props": {
+    "base": "map",
+    "dim": 0,
+    "fadeFromBlack": 0,
+    "zoom": [
+     2,
+     2.08
+    ],
+    "zones": [],
+    "lines": [
+     {
+      "points": [
+       [
+        -75.17,
+        -9.274
+       ],
+       [
+        -75.114,
+        -9.213
+       ],
+       [
+        -75.096,
+        -9.189
+       ]
+      ],
+      "in": 0,
+      "draw": 0.01,
+      "style": "solid",
+      "color": "water",
+      "width": 4,
+      "arrow": false,
+      "hesitate": false,
+      "stopAt": 1,
+      "out": null
+     },
+     {
+      "points": [
+       [
+        -75.085,
+        -9.184
+       ],
+       [
+        -75.075,
+        -9.178
+       ],
+       [
+        -75.035,
+        -9.181
+       ],
+       [
+        -74.985,
+        -9.18
+       ]
+      ],
+      "in": 0.8,
+      "draw": 1.2,
+      "style": "flow",
+      "color": "water",
+      "width": 6,
+      "arrow": true,
+      "hesitate": false,
+      "stopAt": 1,
+      "out": null
+     }
+    ],
+    "markers": [
+     {
+      "kind": "hut",
+      "at": [
+       -75.085,
+       -9.184
+      ],
+      "in": 0.3,
+      "out": null,
+      "label": "shelter (approx.)",
+      "side": "above"
+     }
+    ],
+    "planes": [],
+    "rings": [],
+    "labels": [
+     {
+      "text": "Río Shebonya",
+      "at": [
+       -75.13,
+       -9.255
+      ],
+      "in": 1.2,
+      "out": null,
+      "style": "river"
+     }
+    ],
+    "edges": [],
+    "tag": null,
+    "focus": [
+     -75.085,
+     -9.184
+    ],
+    "durationSeconds": 5.68
+   }
+  },
+  {
+   "id": "s073",
+   "row": "82",
+   "note": "'it was someone else's' over the Pachitea c. 1912, darkened (use 2/2, ~9 min after #11)",
+   "start": 539.56,
+   "end": 550.35,
+   "kind": "media",
+   "source": "real",
+   "key": "M10",
+   "desc": "M10",
+   "file": "episodes/04/stills/M10_Pachitea_river_circa_1912.jpg",
+   "isVideo": false,
+   "kb": {
+    "from": [
+     1.1,
+     0,
+     0
+    ],
+    "to": [
+     1.16,
+     0,
+     0
+    ]
+   },
+   "grade": "night",
+   "seconds": 10.79,
+   "xfade": 0.5
+  },
+  {
+   "id": "s074",
+   "row": "84",
+   "note": "PLACEHOLDER: 'the rain comes down hard… She cannot know when.' + HOLD: rain off a thatch roof edge, no music",
+   "start": 550.35,
+   "end": 564.93,
+   "kind": "media",
+   "source": "real",
+   "key": "STOCK_84",
+   "desc": "stock clip STOCK_84",
+   "seconds": 14.58,
+   "xfade": 0.6
+  },
+  {
+   "id": "s075",
+   "row": "85",
+   "note": "'like angels': three silhouettes appear in the rain (clip starts on w04, figures at ~2 s)",
+   "start": 564.93,
+   "end": 571.83,
+   "kind": "flow",
+   "clip": "MEN_ARRIVE",
+   "desc": "Through heavy rain: three dark silhouettes at the clearing's edge",
+   "file": "episodes/04/flow/AI_CLIP_MEN_ARRIVE.mp4",
+   "trim": 0.5,
+   "rate": 1.0,
+   "float": 2.0,
+   "seconds": 6.9,
+   "xfade": 0.6,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 1.0
+    }
+   ],
+   "sourceSeconds": 8.0,
+   "recon": true
+  },
+  {
+   "id": "s076",
+   "row": "86",
+   "note": "PLACEHOLDER: 'they see her… a water spirit': the river at dusk (illustrative)",
+   "start": 571.83,
+   "end": 586.77,
+   "kind": "media",
+   "source": "real",
+   "key": "STOCK_86",
+   "desc": "stock clip STOCK_86",
+   "seconds": 14.94,
+   "xfade": 0.6
+  },
+  {
+   "id": "s077",
+   "row": "86b",
+   "note": "Map: the Shebonya labelled, the forest workers' camp; Río Pachitea below",
+   "start": 586.77,
+   "end": 598.74,
+   "kind": "comp",
+   "composition": "Ep04-Map-86b",
+   "component": "TrekBeat",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 11.97,
+   "xfade": 0.5,
+   "compSeconds": 11.97,
+   "props": {
+    "base": "map",
+    "dim": 0,
+    "fadeFromBlack": 0,
+    "zoom": [
+     1.7,
+     1.78
+    ],
+    "zones": [],
+    "lines": [
+     {
+      "points": [
+       [
+        -75.17,
+        -9.274
+       ],
+       [
+        -75.114,
+        -9.213
+       ],
+       [
+        -75.096,
+        -9.189
+       ],
+       [
+        -75.075,
+        -9.178
+       ],
+       [
+        -75.035,
+        -9.181
+       ],
+       [
+        -74.985,
+        -9.18
+       ]
+      ],
+      "in": 0.3,
+      "draw": 1.2,
+      "style": "solid",
+      "color": "water",
+      "width": 4,
+      "arrow": false,
+      "hesitate": false,
+      "stopAt": 1,
+      "out": null
+     },
+     {
+      "points": [
+       [
+        -74.985,
+        -9.18
+       ],
+       [
+        -74.96,
+        -9.15
+       ],
+       [
+        -74.945,
+        -9.125
+       ],
+       [
+        -74.93,
+        -9.1
+       ]
+      ],
+      "in": 1,
+      "draw": 0.8,
+      "style": "solid",
+      "color": "water",
+      "width": 8,
+      "arrow": false,
+      "hesitate": false,
+      "stopAt": 1,
+      "out": null
+     }
+    ],
+    "markers": [
+     {
+      "kind": "hut",
+      "at": [
+       -75.085,
+       -9.184
+      ],
+      "in": 1.4,
+      "out": null,
+      "label": "forest workers' camp",
+      "side": "above"
+     }
+    ],
+    "planes": [],
+    "rings": [],
+    "labels": [
+     {
+      "text": "Río Shebonya",
+      "at": [
+       -75.15,
+       -9.215
+      ],
+      "in": 0.7,
+      "out": null,
+      "style": "river"
+     },
+     {
+      "text": "Río Pachitea",
+      "at": [
+       -74.9,
+       -9.16
+      ],
+      "in": 1.6,
+      "out": null,
+      "style": "river"
+     }
+    ],
+    "edges": [],
+    "tag": null,
+    "focus": [
+     -75.03,
+     -9.2
+    ],
+    "durationSeconds": 11.97
+   }
+  },
+  {
+   "id": "s078",
+   "row": "87",
+   "note": "'the choice is theirs… they wait for her': the men under the roof edge, heavily blurred",
+   "start": 598.74,
+   "end": 617.47,
+   "kind": "flow",
+   "clip": "MEN_UNDER_ROOF",
+   "desc": "The men under the roof edge, deeply out of focus, warm glow",
+   "file": "episodes/04/flow/AI_CLIP_MEN_UNDER_ROOF.mp4",
+   "trim": 0.0,
+   "rate": 0.619,
+   "float": 2.0,
+   "seconds": 18.73,
+   "xfade": 0.5,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 0.619
+    }
+   ],
+   "sourceSeconds": 11.97,
+   "recon": true
+  },
+  {
+   "id": "s079",
+   "row": "88",
+   "note": "Dark night ground for 'everything they had'",
+   "start": 617.47,
+   "end": 624.34,
+   "kind": "media",
+   "source": "real",
+   "key": "M07e",
+   "desc": "M07e",
+   "file": "episodes/04/stills/M07e_Panguana_night.jpg",
+   "isVideo": false,
+   "kb": {
+    "from": [
+     1.04,
+     0,
+     1
+    ],
+    "to": [
+     1.11,
+     0,
+     -1
+    ]
+   },
+   "grade": "night",
+   "seconds": 6.87,
+   "xfade": 0.6
+  },
+  {
+   "id": "s080",
+   "row": "88b",
+   "note": "'They help her clean the wound.': the shelter at night, a low glow; no figure",
+   "start": 624.34,
+   "end": 628.71,
+   "kind": "flow",
+   "clip": "SHELTER_B",
+   "desc": "The shelter at night from the riverbank, a low warm glow",
+   "file": "episodes/04/flow/AI_CLIP_SHELTER_B.mp4",
+   "trim": 0.0,
+   "rate": 1.0,
+   "float": 2.0,
+   "seconds": 4.37,
+   "xfade": 0.6,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 1.0
+    }
+   ],
+   "sourceSeconds": 4.87,
+   "recon": true
+  },
+  {
+   "id": "s081",
+   "row": "89",
+   "note": "Shebonya -> Río Pachitea -> Tournavista",
+   "start": 628.71,
+   "end": 638.59,
+   "kind": "comp",
+   "composition": "Ep04-Map-89",
+   "component": "TrekBeat",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 9.88,
+   "xfade": 0.5,
+   "compSeconds": 9.88,
+   "props": {
+    "base": "map",
+    "dim": 0,
+    "fadeFromBlack": 0,
+    "zoom": [
+     1.7,
+     1.8
+    ],
+    "zones": [],
+    "lines": [
+     {
+      "points": [
+       [
+        -75.085,
+        -9.184
+       ],
+       [
+        -75.075,
+        -9.178
+       ],
+       [
+        -75.035,
+        -9.181
+       ],
+       [
+        -74.985,
+        -9.18
+       ],
+       [
+        -74.96,
+        -9.15
+       ],
+       [
+        -74.945,
+        -9.125
+       ],
+       [
+        -74.93,
+        -9.1
+       ]
+      ],
+      "in": 0.5,
+      "draw": 3.5,
+      "style": "solid",
+      "color": "water",
+      "width": 6,
+      "arrow": false,
+      "hesitate": false,
+      "stopAt": 1,
+      "out": null
+     }
+    ],
+    "markers": [],
+    "planes": [],
+    "rings": [],
+    "labels": [
+     {
+      "text": "Río Shebonya",
+      "at": [
+       -75.05,
+       -9.165
+      ],
+      "in": 0.8,
+      "out": null,
+      "style": "river"
+     },
+     {
+      "text": "Río Pachitea",
+      "at": [
+       -74.92,
+       -9.14
+      ],
+      "in": 2.6,
+      "out": null,
+      "style": "river"
+     }
+    ],
+    "edges": [
+     {
+      "text": "Tournavista",
+      "toward": [
+       -74.7,
+       -8.93
+      ],
+      "in": 4
+     }
+    ],
+    "tag": null,
+    "focus": [
+     -74.99,
+     -9.16
+    ],
+    "durationSeconds": 9.88
+   }
+  },
+  {
+   "id": "s082",
+   "row": "90",
+   "note": "'Were her parents' lessons enough?' over Panguana (a 2004 spare; Camp-2008-2 is kept for u01)",
+   "start": 638.59,
+   "end": 650.29,
+   "kind": "media",
+   "source": "real",
+   "key": "M06c",
+   "desc": "M06c",
+   "file": "episodes/04/stills/M06c_Panguana-2004-4.jpg",
+   "isVideo": false,
+   "kb": {
+    "from": [
+     1.04,
+     0,
+     0
+    ],
+    "to": [
+     1.1,
+     0,
+     -1
+    ]
+   },
+   "grade": "dusk",
+   "seconds": 11.7,
+   "xfade": 0.5
+  },
+  {
+   "id": "s083",
+   "row": "90b",
+   "note": "'Nobody could plan that.' Río Yuyapichis, a different crop, held still (use 2/2)",
+   "start": 650.29,
+   "end": 657.05,
+   "kind": "media",
+   "source": "real",
+   "key": "M08",
+   "desc": "M08",
+   "file": "episodes/04/stills/M08_Rio_Llullapichis_bei_Panguana_Hochwasser.jpg",
+   "isVideo": false,
+   "kb": {
+    "from": [
+     1.35,
+     -8,
+     4
+    ],
+    "to": [
+     1.37,
+     -8,
+     4
+    ]
+   },
+   "grade": "dusk",
+   "label": "Río Yuyapichis, 2012",
+   "seconds": 6.76,
+   "xfade": 0.6
+  },
+  {
+   "id": "s084",
+   "row": "76b",
+   "note": "Subscribe line over a slow canopy still (Panguana camp 2008)",
+   "start": 657.05,
+   "end": 667.27,
+   "kind": "media",
+   "source": "real",
+   "key": "M07a",
+   "desc": "M07a",
+   "file": "episodes/04/stills/M07a_Panguana-Camp-2008-2.jpg",
+   "isVideo": false,
+   "kb": {
+    "from": [
+     1.04,
+     0,
+     1
+    ],
+    "to": [
+     1.11,
+     0,
+     -1
+    ]
+   },
+   "grade": "dusk",
+   "seconds": 10.22,
+   "xfade": 0.6
+  },
+  {
+   "id": "s085",
+   "row": "91",
+   "note": "Small plane Tournavista -> Pucallpa; pilot: Jerrie Cobb",
+   "start": 667.27,
+   "end": 672.29,
+   "kind": "comp",
+   "composition": "Ep04-Map-91",
+   "component": "RegionMap",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 5.02,
+   "xfade": 0.5,
+   "compSeconds": 5.02,
+   "props": {
+    "view": {
+     "lonW": -75.45,
+     "lonE": -73.85,
+     "latN": -8.25
+    },
+    "drift": 1.04,
+    "route": {
+     "from": [
+      -74.7,
+      -8.93
+     ],
+     "to": [
+      -74.55,
+      -8.38
+     ],
+     "bend": 0.12,
+     "in": 0.8,
+     "secs": 4.2,
+     "stopAt": 1,
+     "label": "pilot: Jerrie Cobb"
+    },
+    "storm": null,
+    "points": [
+     {
+      "at": [
+       -74.7,
+       -8.93
+      ],
+      "label": "Tournavista",
+      "in": 0.3,
+      "side": "left"
+     },
+     {
+      "at": [
+       -74.55,
+       -8.38
+      ],
+      "label": "Pucallpa",
+      "in": 0.5,
+      "side": "right"
+     }
+    ],
+    "callout": null,
+    "note": {
+     "text": "approximate route",
+     "at": 1.2
+    },
+    "durationSeconds": 5.02
+   }
+  },
+  {
+   "id": "s086",
+   "row": "91b",
+   "note": "PLACEHOLDER: 'she sees her father' BEAT: slow warm light through leaves; no picture of him",
+   "start": 672.29,
+   "end": 694.1,
+   "kind": "media",
+   "source": "real",
+   "key": "STOCK_91b",
+   "desc": "stock clip STOCK_91b",
+   "seconds": 21.81,
+   "xfade": 0.5
+  },
+  {
+   "id": "s087",
+   "row": "98",
+   "note": "Typed card: LANSA Electra · Cusco · 1970 · 1 survived · poor maintenance -> 1972: licence lost",
+   "start": 694.1,
+   "end": 710.79,
+   "kind": "comp",
+   "composition": "Ep04-Card-98",
+   "component": "Card04",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 16.69,
+   "xfade": 0.5,
+   "compSeconds": 16.69,
+   "props": {
+    "ground": "forest",
+    "scrim": 0,
+    "style": "typed",
+    "size": 50,
+    "lines": [
+     {
+      "text": "LANSA Electra · Cusco · 1970 · 1 survived · official report: poor maintenance",
+      "at": 0.3,
+      "outAt": 5.6,
+      "accent": false
+     },
+     {
+      "text": "1972: licence lost",
+      "at": 6,
+      "outAt": null,
+      "accent": true
+     }
+    ],
+    "typeSeconds": 2.6,
+    "durationSeconds": 16.69
+   }
+  },
+  {
+   "id": "s088",
+   "row": "100",
+   "note": "Official report on Flight 508: not public",
+   "start": 710.79,
+   "end": 717.02,
+   "kind": "comp",
+   "composition": "Ep04-Card-100",
+   "component": "Card04",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 6.23,
+   "xfade": 0.5,
+   "compSeconds": 6.23,
+   "props": {
+    "ground": "forest",
+    "scrim": 0,
+    "style": "plain",
+    "size": 60,
+    "lines": [
+     {
+      "text": "Official report on Flight 508: not public",
+      "at": 0.3,
+      "outAt": null,
+      "accent": false
+     }
+    ],
+    "typeSeconds": 1,
+    "durationSeconds": 6.23
+   }
+  },
+  {
+   "id": "s089",
+   "row": "44r",
+   "note": "'other people had lived through the crash': the crash zone map returns (comp reuse, not a still)",
+   "start": 717.02,
+   "end": 724.54,
+   "kind": "comp",
+   "composition": "Ep04-Map-44",
+   "component": "TrekBeat",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 7.52,
+   "xfade": 0.5,
+   "compSeconds": 7.52,
+   "props": {
+    "base": "map",
+    "dim": 0,
+    "fadeFromBlack": 0,
+    "zoom": [
+     1.5,
+     1.58
+    ],
+    "zones": [
+     {
+      "at": [
+       -75.45,
+       -9.675
+      ],
+      "rxKm": 5,
+      "ryKm": 4.5,
+      "rotate": 0,
+      "kind": "approx",
+      "label": "crash area (approx.)",
+      "in": 0.3,
+      "out": null,
+      "outSecs": 0.6,
+      "grow": null
+     },
+     {
+      "at": [
+       -75.45,
+       -9.675
+      ],
+      "rxKm": 9,
+      "ryKm": 2.6,
+      "rotate": -35,
+      "kind": "faint",
+      "label": "",
+      "in": 2.2,
+      "out": null,
+      "outSecs": 0.6,
+      "grow": null
+     }
+    ],
+    "lines": [],
+    "markers": [],
+    "planes": [],
+    "rings": [],
+    "labels": [],
+    "edges": [],
+    "tag": null,
+    "focus": [
+     -75.45,
+     -9.675
+    ],
+    "durationSeconds": 7.52
+   }
+  },
+  {
+   "id": "s090",
+   "row": "93a",
+   "note": "'asked the men… to fly with him': two men climb into the high-wing plane (0-3.5 s only, slowed)",
+   "start": 724.54,
+   "end": 728.53,
+   "kind": "flow",
+   "clip": "MEN_BOARD",
+   "desc": "From behind: two men climb into a small high-wing plane by a river",
+   "file": "episodes/04/media/AI_MEN_BOARD_0-3.5s.mp4",
+   "trim": 0.0,
+   "rate": 0.7,
+   "float": 2.0,
+   "seconds": 3.99,
+   "xfade": 0.5,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 0.7
+    }
+   ],
+   "sourceSeconds": 3.14,
+   "recon": true
+  },
+  {
+   "id": "s091",
+   "row": "93",
+   "note": "Plane backtracks her route low over the map; Bob Weninger, Wings of Hope",
+   "start": 728.53,
+   "end": 743.33,
+   "kind": "comp",
+   "composition": "Ep04-Map-93",
+   "component": "TrekBeat",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 14.8,
+   "xfade": 0.5,
+   "compSeconds": 14.8,
+   "props": {
+    "base": "map",
+    "dim": 0,
+    "fadeFromBlack": 0,
+    "zoom": [
+     1,
+     1.05
+    ],
+    "zones": [
+     {
+      "at": [
+       -75.45,
+       -9.675
+      ],
+      "rxKm": 5,
+      "ryKm": 4.5,
+      "rotate": 0,
+      "kind": "approx",
+      "label": "crash area (approx.)",
+      "in": 0.2,
+      "out": null,
+      "outSecs": 0.6,
+      "grow": null
+     }
+    ],
+    "lines": [],
+    "markers": [],
+    "planes": [
+     {
+      "path": [
+       [
+        -75.085,
+        -9.184
+       ],
+       [
+        -75.096,
+        -9.189
+       ],
+       [
+        -75.114,
+        -9.213
+       ],
+       [
+        -75.17,
+        -9.274
+       ],
+       [
+        -75.3,
+        -9.45
+       ],
+       [
+        -75.42,
+        -9.62
+       ]
+      ],
+      "in": 0.6,
+      "secs": 6.5,
+      "label": "Bob Weninger, Wings of Hope",
+      "trail": true,
+      "out": null
+     }
+    ],
+    "rings": [],
+    "labels": [],
+    "edges": [],
+    "tag": null,
+    "focus": [
+     -75.25,
+     -9.43
+    ],
+    "durationSeconds": 14.8
+   }
+  },
+  {
+   "id": "s092",
+   "row": "94",
+   "note": "Day after day: three search-plane icons cross the canopy, find nothing",
+   "start": 743.33,
+   "end": 747.98,
+   "kind": "comp",
+   "composition": "Ep04-Map-94",
+   "component": "TrekBeat",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 4.65,
+   "xfade": 0.5,
+   "compSeconds": 4.65,
+   "props": {
+    "base": "canopy",
+    "dim": 0,
+    "fadeFromBlack": 0,
+    "zoom": [
+     1,
+     1.04
+    ],
+    "zones": [],
+    "lines": [],
+    "markers": [],
+    "planes": [
+     {
+      "path": [
+       [
+        -75.78,
+        -9.25
+       ],
+       [
+        -74.48,
+        -9.4
+       ]
+      ],
+      "in": 0.2,
+      "secs": 4.5,
+      "label": "",
+      "trail": false,
+      "out": null
+     },
+     {
+      "path": [
+       [
+        -74.48,
+        -9.6
+       ],
+       [
+        -75.78,
+        -9.5
+       ]
+      ],
+      "in": 1.6,
+      "secs": 4.5,
+      "label": "",
+      "trail": false,
+      "out": null
+     },
+     {
+      "path": [
+       [
+        -75.4,
+        -9.82
+       ],
+       [
+        -74.9,
+        -9.06
+       ]
+      ],
+      "in": 2.8,
+      "secs": 3.8,
+      "label": "",
+      "trail": false,
+      "out": null
+     }
+    ],
+    "rings": [],
+    "labels": [],
+    "edges": [],
+    "tag": null,
+    "focus": [
+     -75.12,
+     -9.44
+    ],
+    "durationSeconds": 4.65
+   }
+  },
+  {
+   "id": "s093",
+   "row": "95",
+   "note": "Shelter -> flight path -> a glint -> HOLD -> '5 min flying' ring with the crash zone inside",
+   "start": 747.98,
+   "end": 758.36,
+   "kind": "comp",
+   "composition": "Ep04-Map-95",
+   "component": "TrekBeat",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 10.38,
+   "xfade": 0.5,
+   "compSeconds": 10.38,
+   "props": {
+    "base": "map",
+    "dim": 0,
+    "fadeFromBlack": 0,
+    "zoom": [
+     1,
+     1.04
+    ],
+    "zones": [
+     {
+      "at": [
+       -75.45,
+       -9.675
+      ],
+      "rxKm": 5,
+      "ryKm": 4.5,
+      "rotate": 0,
+      "kind": "approx",
+      "label": "crash area (approx.)",
+      "in": 4.2,
+      "out": null,
+      "outSecs": 0.6,
+      "grow": null
+     }
+    ],
+    "lines": [
+     {
+      "points": [
+       [
+        -75.085,
+        -9.184
+       ],
+       [
+        -75.45,
+        -9.675
+       ]
+      ],
+      "in": 1,
+      "draw": 2.6,
+      "style": "dashed",
+      "color": "ice",
+      "width": 2.5,
+      "arrow": false,
+      "hesitate": false,
+      "stopAt": 1,
+      "out": null
+     }
+    ],
+    "markers": [
+     {
+      "kind": "hut",
+      "at": [
+       -75.085,
+       -9.184
+      ],
+      "in": 0.3,
+      "out": null,
+      "label": "her shelter",
+      "side": "above"
+     },
+     {
+      "kind": "glint",
+      "at": [
+       -75.45,
+       -9.675
+      ],
+      "in": 4,
+      "out": null,
+      "label": "",
+      "side": "below"
+     }
+    ],
+    "planes": [
+     {
+      "path": [
+       [
+        -75.085,
+        -9.184
+       ],
+       [
+        -75.45,
+        -9.675
+       ]
+      ],
+      "in": 1,
+      "secs": 2.6,
+      "label": "",
+      "trail": false,
+      "out": 3.9
+     }
+    ],
+    "rings": [
+     {
+      "at": [
+       -75.085,
+       -9.184
+      ],
+      "radiusKm": 16,
+      "in": 6.3,
+      "grow": 1.2,
+      "label": "5 min flying"
+     }
+    ],
+    "labels": [],
+    "edges": [],
+    "tag": null,
+    "focus": [
+     -75.25,
+     -9.43
+    ],
+    "durationSeconds": 10.38
+   }
+  },
+  {
+   "id": "s094",
+   "row": "96",
+   "note": "PLACEHOLDER: 'no sign of life': distant aerial canopy, illustrative (never the site); no music",
+   "start": 758.36,
+   "end": 774.47,
+   "kind": "media",
+   "source": "real",
+   "key": "STOCK_95",
+   "desc": "stock clip STOCK_95",
+   "seconds": 16.11,
+   "xfade": 0.5
+  },
+  {
+   "id": "s095",
+   "row": "96b",
+   "note": "'called for her mother': the crash zone alone, very dark, fading",
+   "start": 774.47,
+   "end": 787.2,
+   "kind": "comp",
+   "composition": "Ep04-Map-96b",
+   "component": "TrekBeat",
+   "offset": 0.0,
+   "rate": 1.0,
+   "seconds": 12.73,
+   "xfade": 0.5,
+   "compSeconds": 12.73,
+   "props": {
+    "base": "map",
+    "dim": 0.55,
+    "fadeFromBlack": 0,
+    "zoom": [
+     1.5,
+     1.52
+    ],
+    "zones": [
+     {
+      "at": [
+       -75.45,
+       -9.675
+      ],
+      "rxKm": 5,
+      "ryKm": 4.5,
+      "rotate": 0,
+      "kind": "approx",
+      "label": "crash area (approx.)",
+      "in": 0.2,
+      "out": 2,
+      "outSecs": 4.5,
+      "grow": null
+     }
+    ],
+    "lines": [],
+    "markers": [],
+    "planes": [],
+    "rings": [],
+    "labels": [],
+    "edges": [],
+    "tag": null,
+    "focus": [
+     -75.45,
+     -9.675
+    ],
+    "durationSeconds": 12.73
+   }
+  },
+  {
+   "id": "s096",
+   "row": "97",
+   "note": "'found on the twelfth of January… a hummingbird carries her name' (use 2/2, ~13 min after #12); silence",
+   "start": 787.2,
+   "end": 801.39,
+   "kind": "media",
+   "source": "real",
+   "key": "M16",
+   "desc": "M16",
+   "file": "episodes/04/stills/M16_Koepckes_Hermit.jpg",
+   "isVideo": false,
+   "kb": {
+    "from": [
+     1.04,
+     0,
+     0
+    ],
+    "to": [
+     1.1,
+     0,
+     -1
+    ]
+   },
+   "grade": "dusk",
+   "label": "Koepcke's hermit",
+   "seconds": 14.19,
+   "xfade": 0.5
+  },
+  {
+   "id": "s097",
+   "row": "101",
+   "note": "PLACEHOLDER: The Rewind: key shots backwards in ~3 s (#87 -> #79 -> #73 -> #61 -> #51 -> #37 -> #77b)",
+   "start": 801.39,
+   "end": 806.0,
+   "kind": "media",
+   "source": "real",
+   "key": "RW_REWIND",
+   "desc": "Rewind montage to make (ffmpeg, as ep02's RW_REWIND)",
+   "seconds": 4.61,
+   "xfade": 0.6
+  },
+  {
+   "id": "s098",
+   "row": "102",
+   "note": "'You are seventeen… There is a boat in front of you.' The same boat, the other take (no repeated footage), slow push",
+   "start": 806.0,
+   "end": 816.89,
+   "kind": "flow",
+   "clip": "BOAT_BANK1",
+   "desc": "The same boat, the other take: on the beach in rain, slow push",
+   "file": "episodes/04/flow/AI_CLIP_BOAT_BANK1.mp4",
+   "trim": 0.0,
+   "rate": 1.0,
+   "float": 2.0,
+   "seconds": 10.89,
+   "xfade": 0.6,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 1.0
+    }
+   ],
+   "sourceSeconds": 11.49,
+   "recon": true
+  },
+  {
+   "id": "s099",
+   "row": "102b",
+   "note": "'But it belongs to someone else. Would you take it?' the motor and stern, frozen (bookend of #20)",
+   "start": 816.89,
+   "end": 825.88,
+   "kind": "flow",
+   "clip": "BOAT_CLOSE",
+   "desc": "Close: wet wooden stern and an old outboard motor in rain",
+   "file": "episodes/04/flow/AI_CLIP_BOAT_CLOSE.mp4",
+   "trim": 4.0,
+   "rate": 0.12,
+   "float": 2.0,
+   "seconds": 8.99,
+   "xfade": 0.6,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 0.12
+    }
+   ],
+   "sourceSeconds": 5.08
+  },
+  {
+   "id": "s100",
+   "row": "105",
+   "note": "Memorial: white on black, silent, HOLD 5",
+   "start": 825.88,
+   "end": 834.85,
+   "kind": "comp",
+   "composition": "Ep04-Remembrance",
+   "component": "Remembrance04",
+   "offset": 0.0,
+   "rate": 1.0,
+   "cut": "memorial",
+   "seconds": 8.97,
+   "compSeconds": 8.97,
+   "props": {
+    "lines": [
+     {
+      "text": "In memory of the 91 people who died on LANSA Flight 508",
+      "at": 0.5,
+      "small": false
+     },
+     {
+      "text": "24 December 1971",
+      "at": 1.8,
+      "small": true
+     }
+    ],
+    "durationSeconds": 8.97
+   }
+  },
+  {
+   "id": "s101",
+   "row": "107",
+   "note": "'Doctor Juliane Diller': at her decoration, 2019, colour (use 2/2, ~13 min after #7)",
+   "start": 834.85,
+   "end": 840.59,
+   "kind": "media",
+   "source": "real",
+   "key": "M12b",
+   "desc": "M12b",
+   "file": "episodes/04/stills/M12b_Koepcke_2019_46616983225_cropped.jpg",
+   "isVideo": false,
+   "kb": {
+    "from": [
+     1.0,
+     0,
+     0
+    ],
+    "to": [
+     1.05,
+     0,
+     0
+    ]
+   },
+   "grade": "warm",
+   "label": "Juliane Koepcke, 2019",
+   "portrait": "center",
+   "seconds": 5.74,
+   "xfade": 0.5
+  },
+  {
+   "id": "s102",
+   "row": "109",
+   "note": "'I survived because I knew it': the trickle returns (callback 2/2)",
+   "start": 840.59,
+   "end": 845.7,
+   "kind": "flow",
+   "clip": "TRICKLE",
+   "desc": "Macro: a thin trickle of clear water over roots and leaves",
+   "file": "episodes/04/flow/AI_CLIP_TRICKLE.mp4",
+   "trim": 5.0,
+   "rate": 0.8,
+   "float": 2.0,
+   "seconds": 5.11,
+   "xfade": 0.6,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 0.8
+    }
+   ],
+   "sourceSeconds": 9.09,
+   "recon": true
+  },
+  {
+   "id": "s103",
+   "row": "110",
+   "note": "After the last line: black, then the quote card; the trickle sound, then silence",
+   "start": 845.7,
+   "end": 849.8,
+   "kind": "black",
+   "variant": "black",
+   "seconds": 4.1
+  },
+  {
+   "id": "s104",
+   "row": "—",
+   "note": "End screen, neutral channel layout (no next-episode teaser)",
+   "start": 849.8,
+   "end": 869.8,
+   "kind": "endscreen",
+   "props": {
+    "brand": "DECISION ALTITUDE",
+    "leftLabel": "Watch next",
+    "rightLabel": "Recommended for you",
+    "rightTitle": "",
+    "showGuides": false
+   },
+   "teaserDesc": "",
+   "teaserFrom": 0.0,
+   "teaserSeconds": 0.0,
+   "noTeaser": true,
+   "seconds": 20.0
+  }
+ ],
+ "overlays": [
+  {
+   "kind": "comp",
+   "id": "o001",
+   "start": 1.0,
+   "end": 6.05,
+   "composition": "Ep04-Tag-1",
+   "component": "Tag04",
+   "offset": 0.0,
+   "note": "her account, 1972",
+   "props": {
+    "text": "her account, 1972",
+    "at": 0.3,
+    "durationSeconds": 5.05
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o002",
+   "start": 9.699,
+   "end": 14.099,
+   "composition": "Ep04-OneOf92",
+   "component": "OneOf92",
+   "offset": 0.0,
+   "note": "G4: 92 ON BOARD -> 1 CAME HOME, word by word (holds 4.4 s: build + 2.5 s rule)",
+   "props": {
+    "lines": [
+     {
+      "text": "92 ON BOARD",
+      "at": 0.25,
+      "accent": ""
+     },
+     {
+      "text": "1 CAME HOME",
+      "at": 2.7,
+      "accent": "1"
+     }
+    ],
+    "wordStagger": 0.12,
+    "size": 104,
+    "durationSeconds": 4.4
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o003",
+   "start": 19.73,
+   "end": 24.96,
+   "composition": "Ep04-Quote-5",
+   "component": "Quote04",
+   "offset": 0.0,
+   "note": "'I thought I was dreaming' · Juliane Koepcke, 1972",
+   "props": {
+    "text": "I thought I was dreaming",
+    "attribution": "Juliane Koepcke, January 1972",
+    "style": "punch",
+    "ground": "none",
+    "scrim": 0.45,
+    "quoted": true,
+    "at": 0.3,
+    "attributionAt": 1.2,
+    "tag": null,
+    "labels": null,
+    "durationSeconds": 5.23
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o004",
+   "start": 98.48,
+   "end": 103.41,
+   "composition": "Ep04-Tag-19",
+   "component": "Tag04",
+   "offset": 0.0,
+   "note": "her tenth day… the eleventh, in a 2024 interview",
+   "props": {
+    "text": "her tenth day, as she later reconstructed it · the eleventh, in a 2024 interview",
+    "at": 0.3,
+    "durationSeconds": 4.93
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o005",
+   "start": 134.25,
+   "end": 140.52,
+   "composition": "Ep04-Quote-24",
+   "component": "Quote04",
+   "offset": 0.0,
+   "note": "'Any other airline but not Lansa' · her recollection, 2012",
+   "props": {
+    "text": "Any other airline but not Lansa",
+    "attribution": "her recollection, 2012",
+    "style": "punch",
+    "ground": "none",
+    "scrim": 0.45,
+    "quoted": true,
+    "at": 0.3,
+    "attributionAt": 1.2,
+    "tag": null,
+    "labels": null,
+    "durationSeconds": 6.27
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o006",
+   "start": 142.02,
+   "end": 144.72,
+   "composition": "Ep04-Quote-26",
+   "component": "Quote04",
+   "offset": 0.0,
+   "note": "Maria Koepcke, as Juliane recalls",
+   "props": {
+    "text": "I think it will be OK",
+    "attribution": "Maria Koepcke, as Juliane recalls",
+    "style": "punch",
+    "ground": "none",
+    "scrim": 0.45,
+    "quoted": true,
+    "at": 0.3,
+    "attributionAt": 1.2,
+    "tag": null,
+    "labels": null,
+    "durationSeconds": 2.7
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o007",
+   "start": 168.85,
+   "end": 172.77,
+   "composition": "Ep04-Quote-32",
+   "component": "Quote04",
+   "offset": 0.0,
+   "note": "Maria Koepcke, as Juliane recalls",
+   "props": {
+    "text": "Now it's all over",
+    "attribution": "Maria Koepcke, as Juliane recalls",
+    "style": "punch",
+    "ground": "none",
+    "scrim": 0,
+    "quoted": true,
+    "at": 0.3,
+    "attributionAt": 1.2,
+    "tag": {
+     "text": "remembered in several ways",
+     "at": 1.8
+    },
+    "labels": null,
+    "durationSeconds": 3.92
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o008",
+   "start": 169.35,
+   "end": 172.77,
+   "composition": "Ep04-Tag-32",
+   "component": "Tag04",
+   "offset": 0.0,
+   "note": "remembered in several ways",
+   "props": {
+    "text": "remembered in several ways",
+    "at": 0.3,
+    "durationSeconds": 3.42
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o009",
+   "start": 175.48,
+   "end": 179.48,
+   "composition": "Ep04-AltitudeDrop",
+   "component": "AltitudeDrop",
+   "offset": 0.0,
+   "note": "G1: ~3,000 m -> CANOPY, never arrives; cut on its end",
+   "props": {
+    "topText": "~3,000 m",
+    "canopyText": "Canopy",
+    "note": "estimates vary",
+    "labelsAt": 0.2,
+    "dropFrom": 0.3,
+    "dropTo": 3.9,
+    "reach": 0.85,
+    "fadeOut": false,
+    "durationSeconds": 4.0
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o010",
+   "start": 183.622,
+   "end": 188.43,
+   "composition": "Ep04-Quote-35",
+   "component": "Quote04",
+   "offset": 0.0,
+   "note": "'my eyes were streaming' · Juliane, 1972",
+   "props": {
+    "text": "my eyes were streaming",
+    "attribution": "Juliane, 1972",
+    "style": "punch",
+    "ground": "none",
+    "scrim": 0.45,
+    "quoted": true,
+    "at": 0.3,
+    "attributionAt": 1.2,
+    "tag": null,
+    "labels": null,
+    "durationSeconds": 4.808
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o011",
+   "start": 197.79,
+   "end": 204.88,
+   "composition": "Ep04-Tag-37",
+   "component": "Tag04",
+   "offset": 0.0,
+   "note": "how long she lay there: her accounts differ",
+   "props": {
+    "text": "how long she lay there: her accounts differ",
+    "at": 0.3,
+    "durationSeconds": 7.09
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o012",
+   "start": 228.417,
+   "end": 235.94,
+   "composition": "Ep04-Quote-41",
+   "component": "Quote04",
+   "offset": 0.0,
+   "note": "'The plane had left me' · Juliane, 2021",
+   "props": {
+    "text": "The plane had left me",
+    "attribution": "Juliane, 2021",
+    "style": "punch",
+    "ground": "none",
+    "scrim": 0.45,
+    "quoted": true,
+    "at": 0.3,
+    "attributionAt": 1.2,
+    "tag": null,
+    "labels": null,
+    "durationSeconds": 7.523
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o013",
+   "start": 253.89,
+   "end": 258.16,
+   "composition": "Ep04-Tag-46",
+   "component": "Tag04",
+   "offset": 0.0,
+   "note": "~30 miles / ~50 km",
+   "props": {
+    "text": "~30 miles / ~50 km",
+    "at": 0.3,
+    "durationSeconds": 4.27
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o014",
+   "start": 287.32,
+   "end": 292.86,
+   "composition": "Ep04-Quote-50",
+   "component": "Quote04",
+   "offset": 0.0,
+   "note": "Juliane, 2010",
+   "props": {
+    "text": "probably would have stayed",
+    "attribution": "Juliane, 2010",
+    "style": "punch",
+    "ground": "none",
+    "scrim": 0.45,
+    "quoted": true,
+    "at": 0.3,
+    "attributionAt": 1.2,
+    "tag": null,
+    "labels": null,
+    "durationSeconds": 5.54
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o015",
+   "start": 296.56,
+   "end": 304.19,
+   "composition": "Ep04-Waterline",
+   "component": "Waterline",
+   "offset": 0.0,
+   "note": "water line: A TRICKLE · the line appears (waits for the Reconstruction tag)",
+   "props": {
+    "state": "A TRICKLE",
+    "at": 0.3,
+    "thenState": null,
+    "thenAt": 0,
+    "mapLarge": false,
+    "soundRing": false,
+    "durationSeconds": 7.63
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o016",
+   "start": 350.7,
+   "end": 357.06,
+   "composition": "Ep04-Tag-58",
+   "component": "Tag04",
+   "offset": 0.0,
+   "note": "her account, 2024",
+   "props": {
+    "text": "her account, 2024",
+    "at": 0.3,
+    "durationSeconds": 6.36
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o017",
+   "start": 357.46,
+   "end": 359.61,
+   "composition": "Ep04-Waterline",
+   "component": "Waterline",
+   "offset": 0.0,
+   "note": "water line: A CREEK · the line thickens",
+   "props": {
+    "state": "A CREEK",
+    "at": 0.3,
+    "thenState": null,
+    "thenAt": 0,
+    "mapLarge": false,
+    "soundRing": false,
+    "durationSeconds": 2.15
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o018",
+   "start": 372.6,
+   "end": 376.78,
+   "composition": "Ep04-Quote-62",
+   "component": "Quote04",
+   "offset": 0.0,
+   "note": "a searcher, as she reported it, 1973",
+   "props": {
+    "text": "We could see nothing",
+    "attribution": "a searcher, as she reported it, 1973",
+    "style": "punch",
+    "ground": "none",
+    "scrim": 0.45,
+    "quoted": true,
+    "at": 0.3,
+    "attributionAt": 1.2,
+    "tag": null,
+    "labels": null,
+    "durationSeconds": 4.18
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o019",
+   "start": 403.632,
+   "end": 407.46,
+   "composition": "Ep04-Quote-66",
+   "component": "Quote04",
+   "offset": 0.0,
+   "note": "'a boundless feeling of abandonment' · Juliane, 2021",
+   "props": {
+    "text": "a boundless feeling of abandonment",
+    "attribution": "Juliane, 2021",
+    "style": "long",
+    "ground": "none",
+    "scrim": 0.45,
+    "quoted": true,
+    "at": 0.3,
+    "attributionAt": 1.2,
+    "tag": null,
+    "labels": null,
+    "durationSeconds": 3.828
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o020",
+   "start": 443.75,
+   "end": 450.08,
+   "composition": "Ep04-Trial-TwoLessons",
+   "component": "TwoLessons",
+   "offset": 0.0,
+   "note": "T1 (trial): FATHER · follow the water / MOTHER · the hoatzin's call",
+   "props": {
+    "left": {
+     "who": "Father",
+     "what": "follow the water",
+     "at": 0.25
+    },
+    "right": {
+     "who": "Mother",
+     "what": "the hoatzin's call",
+     "at": 3.45
+    },
+    "scrim": 0.5,
+    "durationSeconds": 6.33
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o021",
+   "start": 462.76,
+   "end": 467.77,
+   "composition": "Ep04-Waterline",
+   "component": "Waterline",
+   "offset": 0.0,
+   "note": "water line: A SOUND · dashed, off the water (waits for the Reconstruction tag)",
+   "props": {
+    "state": "A SOUND",
+    "at": 0.3,
+    "thenState": null,
+    "thenAt": 0,
+    "mapLarge": false,
+    "soundRing": false,
+    "durationSeconds": 5.01
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o022",
+   "start": 468.27,
+   "end": 474.25,
+   "composition": "Ep04-Waterline",
+   "component": "Waterline",
+   "offset": 0.0,
+   "note": "water line: THE RIVER · the river",
+   "props": {
+    "state": "THE RIVER",
+    "at": 0.3,
+    "thenState": null,
+    "thenAt": 0,
+    "mapLarge": false,
+    "soundRing": false,
+    "durationSeconds": 5.98
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o023",
+   "start": 490.94,
+   "end": 493.73,
+   "composition": "Ep04-Tag-77",
+   "component": "Tag04",
+   "offset": 0.0,
+   "note": "her tenth day… the eleventh, in a 2024 interview",
+   "props": {
+    "text": "her tenth day, as she later reconstructed it · the eleventh, in a 2024 interview",
+    "at": 0.3,
+    "durationSeconds": 2.79
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o024",
+   "start": 541.769,
+   "end": 550.35,
+   "composition": "Ep04-Quote-82",
+   "component": "Quote04",
+   "offset": 0.0,
+   "note": "Juliane, 1972",
+   "props": {
+    "text": "it was someone else's",
+    "attribution": "Juliane, 1972",
+    "style": "punch",
+    "ground": "none",
+    "scrim": 0.45,
+    "quoted": true,
+    "at": 0.3,
+    "attributionAt": 1.2,
+    "tag": null,
+    "labels": null,
+    "durationSeconds": 8.581
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o025",
+   "start": 572.73,
+   "end": 577.94,
+   "composition": "Ep04-Tag-86",
+   "component": "Tag04",
+   "offset": 0.0,
+   "note": "three men (1973) · five (2024)",
+   "props": {
+    "text": "three men (1973) · five (2024)",
+    "at": 0.3,
+    "durationSeconds": 5.21
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o026",
+   "start": 580.638,
+   "end": 586.77,
+   "composition": "Ep04-Quote-86",
+   "component": "Quote04",
+   "offset": 0.0,
+   "note": "'they thought she was the water goddess' · La República, 2012 (translated)",
+   "props": {
+    "text": "they thought she was the water goddess",
+    "attribution": "La República, 2012 (translated)",
+    "style": "long",
+    "ground": "none",
+    "scrim": 0.45,
+    "quoted": true,
+    "at": 2.8,
+    "attributionAt": 3.6999999999999997,
+    "tag": {
+     "text": "three men (1973) · five (2024)",
+     "at": 0.3
+    },
+    "labels": null,
+    "durationSeconds": 6.132
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o027",
+   "start": 617.77,
+   "end": 624.34,
+   "composition": "Ep04-Quote-88",
+   "component": "Quote04",
+   "offset": 0.0,
+   "note": "'everything they had' · Juliane, 1972; cassava flour · sugar · salt",
+   "props": {
+    "text": "everything they had",
+    "attribution": "Juliane, 1972",
+    "style": "punch",
+    "ground": "none",
+    "scrim": 0.45,
+    "quoted": true,
+    "at": 0.3,
+    "attributionAt": 1.2,
+    "tag": null,
+    "labels": {
+     "items": [
+      "cassava flour",
+      "sugar",
+      "salt"
+     ],
+     "at": 1.9000000000000001,
+     "stagger": 0.45
+    },
+    "durationSeconds": 6.57
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o028",
+   "start": 631.022,
+   "end": 632.752,
+   "composition": "Ep04-Waterline",
+   "component": "Waterline",
+   "offset": 0.0,
+   "note": "water line: THE PACHITEA · the big river",
+   "props": {
+    "state": "THE PACHITEA",
+    "at": 0.3,
+    "thenState": null,
+    "thenAt": 0,
+    "mapLarge": false,
+    "soundRing": false,
+    "durationSeconds": 1.73
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o029",
+   "start": 632.752,
+   "end": 638.49,
+   "composition": "Ep04-Waterline",
+   "component": "Waterline",
+   "offset": 0.0,
+   "note": "water line: FOUND · the line stops, then fades",
+   "props": {
+    "state": "FOUND",
+    "at": 0.3,
+    "thenState": null,
+    "thenAt": 0,
+    "mapLarge": false,
+    "soundRing": false,
+    "durationSeconds": 5.738
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o030",
+   "start": 646.888,
+   "end": 650.29,
+   "composition": "Ep04-Quote-90",
+   "component": "Quote04",
+   "offset": 0.0,
+   "note": "Juliane, 2018 (translated)",
+   "props": {
+    "text": "it would not have been possible",
+    "attribution": "Juliane, 2018 (translated)",
+    "style": "long",
+    "ground": "none",
+    "scrim": 0.45,
+    "quoted": true,
+    "at": 0.3,
+    "attributionAt": 1.2,
+    "tag": null,
+    "labels": null,
+    "durationSeconds": 3.402
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o031",
+   "start": 657.45,
+   "end": 666.27,
+   "composition": "Ep04-Subscribe",
+   "component": "SubscribeTag",
+   "offset": 0.0,
+   "note": "One real decision. Every episode. + Subscribe",
+   "props": {
+    "line": "One real decision. Every episode.",
+    "cta": "Subscribe",
+    "durationSeconds": 8.82
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o032",
+   "start": 686.793,
+   "end": 694.1,
+   "composition": "Ep04-Quote-92",
+   "component": "Quote04",
+   "offset": 0.0,
+   "note": "Hans-Wilhelm Koepcke, 1972 (a longer card, held >= 4 s)",
+   "props": {
+    "text": "disadvantages to teaching one's children not to steal",
+    "attribution": "Hans-Wilhelm Koepcke, 1972",
+    "style": "long",
+    "ground": "none",
+    "scrim": 0.45,
+    "quoted": true,
+    "at": 0.3,
+    "attributionAt": 1.2,
+    "tag": null,
+    "labels": null,
+    "durationSeconds": 7.307
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o033",
+   "start": 732.804,
+   "end": 736.82,
+   "composition": "Ep04-Quote-93",
+   "component": "Quote04",
+   "offset": 0.0,
+   "note": "'great fear of airplanes' · FAA Aviation News, 1972",
+   "props": {
+    "text": "great fear of airplanes",
+    "attribution": "FAA Aviation News, 1972",
+    "style": "punch",
+    "ground": "none",
+    "scrim": 0.45,
+    "quoted": true,
+    "at": 0.3,
+    "attributionAt": 1.2,
+    "tag": null,
+    "labels": null,
+    "durationSeconds": 4.016
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o034",
+   "start": 752.216,
+   "end": 758.36,
+   "composition": "Ep04-Quote-95",
+   "component": "Quote04",
+   "offset": 0.0,
+   "note": "'just five minutes' flying time' · ICAO Bulletin, 1972",
+   "props": {
+    "text": "just five minutes' flying time",
+    "attribution": "ICAO Bulletin, 1972",
+    "style": "punch",
+    "ground": "none",
+    "scrim": 0.45,
+    "quoted": true,
+    "at": 0.3,
+    "attributionAt": 1.2,
+    "tag": null,
+    "labels": null,
+    "durationSeconds": 6.144
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o035",
+   "start": 762.38,
+   "end": 771.27,
+   "composition": "Ep04-Tag-96",
+   "component": "Tag04",
+   "offset": 0.0,
+   "note": "a searcher's estimate, in her 1973 account",
+   "props": {
+    "text": "a searcher's estimate, in her 1973 account",
+    "at": 0.3,
+    "durationSeconds": 8.89
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o036",
+   "start": 806.3,
+   "end": 816.99,
+   "composition": "Ep04-Trial-JourneyStrip-3",
+   "component": "JourneyStrip",
+   "offset": 0.0,
+   "note": "T2 (trial, 3 stops): CRASH -> RIVER -> FOUND",
+   "props": {
+    "stops": [
+     "Crash",
+     "River",
+     "Found"
+    ],
+    "startAt": 0.5,
+    "buildSeconds": 4,
+    "durationSeconds": 10.69
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o037",
+   "start": 822.78,
+   "end": 825.58,
+   "composition": "Ep04-Comment",
+   "component": "Comment04",
+   "offset": 0.0,
+   "note": "What would you have done? Take the boat, or leave it?",
+   "props": {
+    "scrim": 0.55,
+    "lines": [
+     {
+      "text": "What would you have done?",
+      "at": 0.3,
+      "small": false
+     },
+     {
+      "text": "Take the boat, or leave it?",
+      "at": 1.4,
+      "small": false
+     },
+     {
+      "text": "Tell us in the comments.",
+      "at": 2.6,
+      "small": true
+     }
+    ],
+    "durationSeconds": 2.8
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o038",
+   "start": 844.2,
+   "end": 845.7,
+   "composition": "Ep04-Waterline",
+   "component": "Waterline",
+   "offset": 0.0,
+   "note": "water line: FADING · one last fading trickle (waits for the Reconstruction tag)",
+   "props": {
+    "state": "FADING",
+    "at": 0.3,
+    "thenState": null,
+    "thenAt": 0,
+    "mapLarge": false,
+    "soundRing": false,
+    "durationSeconds": 1.5
+   }
+  },
+  {
+   "kind": "comp",
+   "id": "o039",
+   "start": 845.8,
+   "end": 849.6,
+   "composition": "Ep04-Quote-110",
+   "component": "Quote04",
+   "offset": 0.0,
+   "note": "'I survived because I knew it' · Juliane Koepcke, 2013 (translated)",
+   "props": {
+    "text": "I survived because I knew it",
+    "attribution": "Juliane Koepcke, 2013 (translated)",
+    "style": "long",
+    "ground": "none",
+    "scrim": 0,
+    "quoted": true,
+    "at": 0.3,
+    "attributionAt": 1.2,
+    "tag": null,
+    "labels": null,
+    "durationSeconds": 3.8
+   }
+  }
+ ],
+ "dips": [
+  {
+   "at": 0.0,
+   "out": 0.0,
+   "hold": 0.0,
+   "in": 0.8,
+   "reason": "fade up from black"
+  },
+  {
+   "at": 849.8,
+   "out": 1.2,
+   "hold": 0.1,
+   "in": 0.6,
+   "reason": "fade to the end screen"
+  }
+ ],
+ "signals": [],
+ "leaks": [],
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Christmas Eve, 1971"
+  },
+  {
+   "t": 49.94,
+   "title": "Taught by the forest"
+  },
+  {
+   "t": 111.58,
+   "title": "The last seats on LANSA"
+  },
+  {
+   "t": 172.87,
+   "title": "The fall"
+  },
+  {
+   "t": 235.84,
+   "title": "Alone at the wreck"
+  },
+  {
+   "t": 304.19,
+   "title": "A plan made before"
+  },
+  {
+   "t": 359.61,
+   "title": "The planes stop coming"
+  },
+  {
+   "t": 414.55,
+   "title": "The bird call"
+  },
+  {
+   "t": 490.24,
+   "title": "The boat"
+  },
+  {
+   "t": 561.31,
+   "title": "Voices in the rain"
+  },
+  {
+   "t": 667.27,
+   "title": "The search"
+  },
+  {
+   "t": 801.29,
+   "title": "Would you take it?"
+  }
+ ]
+}
