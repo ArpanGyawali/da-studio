@@ -99,7 +99,10 @@ MEDIA = json.loads(MEDIA_FILE.read_text(encoding="utf-8")) if MEDIA_FILE.exists(
 AI_LEN = {"CANOPY_FALL": 10.0, "CABIN_STORM": 12.0, "SEAT_ROW_FOREST": 10.0, "TRICKLE": 12.0, "CREEK_WALK": 7.9,
           "SANDAL_STEP": 7.9, "SANDAL_STOP": 7.9, "PLANE_CANOPY": 7.9, "THICKET": 6.0, "RIVER_OPEN": 7.9,
           "RIVER_DRIFT": 7.9, "BOAT_BANK1": 12.0, "BOAT_BANK2": 12.0, "BOAT_CLOSE": 7.9, "SHELTER_A": 7.9, "SHELTER_B": 7.9,
-          "MEN_ARRIVE": 12.0, "MEN_BOARD": 3.5, "MEN_UNDER_ROOF": 12.0}
+          "MEN_ARRIVE": 12.0, "MEN_BOARD": 3.5, "MEN_UNDER_ROOF": 12.0,
+          # v3 faceless-figure clips (creator 7 Dec); usable ends checked frame by frame (face readable after these)
+          "SEAT_FALL": 7.93, "BANK_STAGGER": 7.93, "WOUND_FUEL": 7.93, "SHELTER_WAIT": 7.93, "EYE_CLOSE": 7.93,
+          "RIVER_FACE": 7.93}
 AI_DESC = {
     "CANOPY_FALL": "POV straight down into a storm-dark canopy, cloud tearing past",
     "CABIN_STORM": "1970s cabin from behind two seat backs; parcels fall; flash on the wing",
@@ -120,6 +123,12 @@ AI_DESC = {
     "MEN_ARRIVE": "Through heavy rain: three dark silhouettes at the clearing's edge",
     "MEN_BOARD": "From behind: two men climb into a small high-wing plane by a river",
     "MEN_UNDER_ROOF": "The men under the roof edge, deeply out of focus, warm glow",
+    "SEAT_FALL": "Her row of three seats falling through storm cloud, hair over her face",
+    "BANK_STAGGER": "From the side, she staggers up the sand and catches the boat, head down",
+    "WOUND_FUEL": "Close from behind her shoulder: the can tips over her arm, her fist clenches",
+    "SHELTER_WAIT": "From behind, she sits against a post in the shelter, rain curtain, fast river",
+    "EYE_CLOSE": "Extreme close-up of one swollen eye opening to a slit in the rain",
+    "RIVER_FACE": "Her broken reflection in the brown river, then her hands cup the water",
 }
 # Takes rejected in flow/CLIP_REVIEW.md: shown as a placeholder until the new take is indexed.
 REJECTED: set[str] = set()
@@ -242,7 +251,10 @@ def chapter(t, title):
 
 # ---- Cold open -------------------------------------------------------------
 chapter(0.0, "Christmas Eve, 1971")
-flow(0.0, "CANOPY_FALL", "1", "Cold open: POV down into the storm canopy (use 1/2; callback at #34); the whole clip, slowed (dreamlike)", rate=0.9)
+flow(0.0, "CANOPY_FALL", "1", "Cold open: POV down into the storm canopy (use 1/2; callback at #34); first 6 s, slowed (dreamlike)", rate=0.9, upto=6.0)
+# v3: c02 'still belted to her row of seats' -> SEAT_FALL (0-3.6 s only: her face shows from ~4.4 s, and the end turns to pine)
+flow(T("c02", "s", -0.1), "SEAT_FALL", "1b", "c02 'still belted to her row of seats': her seat row falling, hair over her face (0-3.6 s)", upto=3.6)
+flow(W("c02", "Of the ninety-two", off=-0.3), "CANOPY_FALL", "1c", "CANOPY_FALL resumes (same placement as #1, source 6 s on) under 92 ON BOARD", trim=6.0)
 dip(0.0, "fade up from black", out=0.0, hold=0.0, inn=0.8)
 tag("1", T("c01", "s", 1.0), T("c02", "s", -0.2), "her account, 1972")
 # Hook (creator 7 Dec): typed date stamp + an altitude counter that freezes at the cut; G1 at the fall resumes from it.
@@ -323,6 +335,11 @@ comp(_ip0, "Ep04-InjuryPOV", "39", "Collarbone, eye, glasses: her POV from the f
                       {"key": "Glasses", "value": "Gone", "at": round(W("f09", "Her glasses are gone") - _ip0 + 0.4, 2)}],
            "stampsOut": round(T("f10", "s", -0.6) - _ip0, 2),
            "durationSeconds": round(T("f11", "s", -0.1) - _ip0 + 0.6, 2)})
+# v3: a 3 s cut-in to EYE_CLOSE on 'One eye is swollen shut', then the POV resumes where it would have been (offset)
+_ec0 = W("f09", "One eye is swollen", off=-0.15)
+flow(_ec0, "EYE_CLOSE", "39e", "f09 'One eye is swollen shut': one swollen eye opens to a slit and closes (no recognisable face)", trim=0.6, upto=3.6, zoom=1.15)  # zoom crops the other eye's inner corner at the right edge
+comp(_ec0 + 3.0, "Ep04-InjuryPOV", "39c", "InjuryPOV resumes after the eye cut-in (stamps persist)", offset=round(_ec0 + 3.0 - _ip0, 3),
+     over=next(s for s in SHOTS if s["row"] == "39")["_over"])
 still(T("f11", "s", -0.1), "M06b", "40", "'a bendy part of a tree': lianas, Panguana forest 2004, slow tilt down",
       kb=((1.1, 0, -4), (1.1, 0, 4)), label="Panguana forest, 2004")
 stock(T("f12", "s", -0.1), "STOCK_64", "41", "Darkened canopy texture for 'The plane had left me' (canopy-gap clip, late part; #64 uses its start ~3 min later)", trim=18.0, grade="night")
@@ -386,16 +403,16 @@ comp(T("h12", "s", -0.1), "Ep04-MapBeat-SearchOff", "76", "G3b: her marker on th
 
 # ---- The boat ---------------------------------------------------------------
 chapter(T("b01", "s", -0.2), "The boat")
-stock(T("b01", "s", -0.2), "STOCK_77", "77", "'the river grows wider': a wide river at sunset (Colombia; illustrative, no caption)", grade="warm")
+flow(T("b01", "s", -0.2), "RIVER_FACE", "77", "'the river grows wider' (day 10): her broken reflection in the brown river, then her hands cup the water (v3; was STOCK_77)")
 tag("77", T("b01", "s", 0.5), T("b02", "s", -0.1), "her tenth day… the eleventh, in a 2024 interview")
 flow(T("b02", "s", -0.1), "BOAT_BANK2", "77b", "'Something is on the bank.' -> 'A boat.' (the focus pull is in the clip's first seconds)")
 flow(T("b04", "s", -0.1), "SHELTER_A", "79", "'a shelter… an outboard motor… And fuel.': the pan lands on the fuel can")
-still(T("b07", "s", -0.1), "M09b", "80", "'She can hardly stand… the river runs fast': Río Pachitea, 2014, darkened",
+flow(T("b07", "s", -0.1), "BANK_STAGGER", "80", "'She can hardly stand… maggots in the wound': she staggers up the sand and catches the boat, head down (0-4.9 s; face from ~5 s; no wound shown)", upto=4.9)
+still(T("b08", "s", -0.1), "M09b", "80a", "'the river runs fast': Río Pachitea, 2014, darkened",
       kb=((1.04, 0, 0), (1.12, 0, 1)), grade="night", label="Río Pachitea, 2014")
 flow(T("b08", "e", 0.3), "BOAT_BANK2", "80b", "b08 HOLD -> 'There is a boat… But it belongs to someone else.' (same placement as #77b, later part)", trim=5.0)
 stock(T("b10", "e", 0.6), "STOCK_80c", "80c", "HOLD: rain on a brown river surface, macro", grade="dusk")
-still(T("b11", "s", -0.1), "M08", "83", "Fuel on the wound, the dog: Río Yuyapichis in flood, 2012, darkened (no wound shown)",
-      grade="night", label="Río Yuyapichis, 2012")
+flow(T("b11", "s", -0.1), "WOUND_FUEL", "83", "'treating their dog's wound with fuel… she does the same': the can tips over her arm, her fist clenches (no wound shown; v3, was M08)", trim=0.3)
 comp(T("b12", "s", -0.1), "Ep04-Map-83b", "83b", "Mini-map: her shelter on the Shebonya, fast-flow arrows on the river below")
 still(T("b14", "s", -0.1), "M10", "82", "'it was someone else's' over the Pachitea c. 1912, darkened (use 2/2, ~9 min after #11)",
       kb=((1.1, 0, 0), (1.16, 0, 0)), grade="night", nolabel=True)
@@ -404,7 +421,8 @@ stock(T("b16", "s", -0.1), "STOCK_84", "84", "'the rain comes down hard… She c
 
 # ---- The men ----------------------------------------------------------------
 chapter(T("w03", "s", -0.2), "Voices in the rain")
-black(T("w03b", "s", -0.1), "BLACK: w03b 'how would you have felt, hearing a human voice?' on black, rain + far voices only (slot for SHELTER_WAIT)", row="84b")
+flow(T("w03b", "s", -0.1), "SHELTER_WAIT", "84b", "w03b 'how would you have felt, hearing a human voice?': from behind, she sits against the post in the rain (0-3.3 s; profile readable from ~3.7 s)", upto=3.3)
+black(W("w03b", "human voice", off=0.1), "BLACK: the question ends in the dark; the voices come out of it (MEN_ARRIVE on w04)", row="84c")
 flow(T("w04", "s", -0.3), "MEN_ARRIVE", "85", "'like angels': three silhouettes appear in the rain (clip starts on w04, figures at ~2 s)", trim=0.5)
 stock(T("w05", "s", -0.1), "STOCK_86", "86", "'they see her… a water spirit': the river at dusk (illustrative)", grade="dusk")
 tag("86", T("w05", "s", 0.8), T("w06", "s", -0.2), "three men (1973) · five (2024)")
@@ -595,7 +613,7 @@ for s in SHOTS:
 for clip, rows in ai_rows.items():
     rows = {("77b" if r in ("77b", "80") else r) for r in rows}
     if clip == "CANOPY_FALL":
-        rows = {("1" if r in ("1", "5") else r) for r in rows}
+        rows = {("1" if r in ("1", "1c", "5") else r) for r in rows}
     if clip == "CABIN_STORM":
         rows = {"28"}
     lim = 2 if clip in CALLBACKS else 1
