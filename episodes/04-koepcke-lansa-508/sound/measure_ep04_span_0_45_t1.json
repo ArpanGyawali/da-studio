@@ -1,0 +1,149 @@
+{
+ "tag": "t1",
+ "narration": "E:\\Arpan_yt_extra\\da-studio\\remotion\\public\\episodes\\04\\voice\\ep04_en_v2.wav",
+ "timeline": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\voice\\timeline_en_v2.csv",
+ "edl_in_step": true,
+ "warnings": [],
+ "span_s": [
+  0.0,
+  45.0
+ ],
+ "mix_seconds": 45.0,
+ "programme_end_s": 869.8,
+ "mix": {
+  "lufs_i": -14.03,
+  "true_peak_dbtp": -1.46,
+  "limiter_ceiling_dbfs": -1.5,
+  "limiter_max_gr_db": -3.52,
+  "master_gain_db": 1.97,
+  "clipped_samples": 0
+ },
+ "dialog": {
+  "dialog_chain": {
+   "speech_ref_dbfs": -24.0,
+   "leveller_max_gr_db": -2.2,
+   "compressor_max_gr_db": -4.8,
+   "limiter_max_gr_db": -3.8
+  }
+ },
+ "guards": {
+  "foley_voice_guard_max_cut_db": 0.0,
+  "foley_bus_limiter_gr_db": -3.5,
+  "music_voice_guard_max_cut_db": -3.2,
+  "music_duck_db": -10.0,
+  "music_guard_db": 20.0
+ },
+ "stems": {
+  "narration": {
+   "lufs_i": -14.02,
+   "true_peak_dbtp": -1.52,
+   "max_short_term": -12.68
+  },
+  "music": {
+   "lufs_i": -36.8,
+   "true_peak_dbtp": -19.08,
+   "max_short_term": -34.57
+  },
+  "sfx": {
+   "lufs_i": -28.02,
+   "true_peak_dbtp": -12.17,
+   "max_short_term": -26.21
+  },
+  "ambience": {
+   "lufs_i": -26.65,
+   "true_peak_dbtp": -11.97,
+   "max_short_term": -22.7
+  },
+  "ME": {
+   "lufs_i": -27.05,
+   "true_peak_dbtp": -10.21,
+   "max_short_term": -21.8
+  }
+ },
+ "sections": {
+  "Cold open": {
+   "span_s": [
+    0.0,
+    34.9
+   ],
+   "music_present_pct": 19,
+   "speech_to_music_db": {
+    "median": 25.5,
+    "p10_closest": 22.5,
+    "min": 20.9
+   },
+   "speech_to_all_other_db": {
+    "median": 15.9,
+    "p10_closest": 8.6,
+    "min": 3.1
+   },
+   "speech_to_music_1_4kHz_db": {
+    "median": 36.1,
+    "p10_closest": 33.0,
+    "min": 30.6
+   },
+   "windows": 235
+  },
+  "Promise + title": {
+   "span_s": [
+    34.9,
+    45.0
+   ],
+   "music_present_pct": 100,
+   "speech_to_music_db": {
+    "median": 25.0,
+    "p10_closest": 22.1,
+    "min": 19.3
+   },
+   "speech_to_all_other_db": {
+    "median": 25.0,
+    "p10_closest": 22.1,
+    "min": 19.3
+   },
+   "speech_to_music_1_4kHz_db": {
+    "median": 34.0,
+    "p10_closest": 30.6,
+    "min": 23.6
+   },
+   "windows": 68
+  }
+ },
+ "windows": {
+  "cold open storm (no music)": {
+   "start_s": 0.0,
+   "end_s": 25.06,
+   "mix_peak": -1.5,
+   "mix_momentary_max_lufs": -10.6,
+   "music_stem_peak": "digital silence"
+  }
+ },
+ "speech_to_music_while_a_word_sounds_db": {
+  "median": 25.2,
+  "p10_closest": 22.2,
+  "min": 19.3,
+  "p5": 21.6,
+  "windows": 114,
+  "definition": "400 ms windows fully inside speech, voice within 6 dB of its median (-13.5 LUFS-M)"
+ },
+ "speech_to_music_1_4kHz_while_a_word_sounds_db": {
+  "median": 34.2,
+  "p10_closest": 31.1,
+  "min": 23.6,
+  "p5": 30.0,
+  "windows": 109
+ },
+ "beds_under_speech_max_short_term_lufs": {
+  "max": -21.8,
+  "window_s": [
+   5.7,
+   8.7
+  ],
+  "p95": -22.7,
+  "rule": "<= -20 LUFS-S (episode 01)"
+ },
+ "outputs": [
+  "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\preview\\ep04_span_0_45_t1.wav",
+  "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\preview\\ep04_span_0_45_t1.mp3"
+ ],
+ "note": "a window only: the loudness is normalised over the window, not the programme"
+}

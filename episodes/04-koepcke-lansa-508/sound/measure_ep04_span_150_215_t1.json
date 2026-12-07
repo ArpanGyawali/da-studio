@@ -1,0 +1,162 @@
+{
+ "tag": "t1",
+ "narration": "E:\\Arpan_yt_extra\\da-studio\\remotion\\public\\episodes\\04\\voice\\ep04_en_v2.wav",
+ "timeline": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\voice\\timeline_en_v2.csv",
+ "edl_in_step": true,
+ "warnings": [],
+ "span_s": [
+  150.0,
+  215.0
+ ],
+ "mix_seconds": 65.0,
+ "programme_end_s": 869.8,
+ "mix": {
+  "lufs_i": -14.04,
+  "true_peak_dbtp": -1.41,
+  "limiter_ceiling_dbfs": -1.5,
+  "limiter_max_gr_db": -3.52,
+  "master_gain_db": 1.73,
+  "clipped_samples": 0
+ },
+ "dialog": {
+  "dialog_chain": {
+   "speech_ref_dbfs": -24.0,
+   "leveller_max_gr_db": -2.2,
+   "compressor_max_gr_db": -4.8,
+   "limiter_max_gr_db": -3.8
+  }
+ },
+ "guards": {
+  "foley_voice_guard_max_cut_db": 0.0,
+  "foley_bus_limiter_gr_db": -3.5,
+  "music_voice_guard_max_cut_db": -2.9,
+  "music_duck_db": -10.0,
+  "music_guard_db": 20.0
+ },
+ "stems": {
+  "narration": {
+   "lufs_i": -14.04,
+   "true_peak_dbtp": -1.58,
+   "max_short_term": -12.45
+  },
+  "music": {
+   "lufs_i": -36.11,
+   "true_peak_dbtp": -18.13,
+   "max_short_term": -33.2
+  },
+  "sfx": {
+   "lufs_i": -25.08,
+   "true_peak_dbtp": -3.45,
+   "max_short_term": -19.08
+  },
+  "ambience": {
+   "lufs_i": -33.75,
+   "true_peak_dbtp": -13.09,
+   "max_short_term": -25.96
+  },
+  "ME": {
+   "lufs_i": -27.83,
+   "true_peak_dbtp": -3.44,
+   "max_short_term": -19.06
+  }
+ },
+ "sections": {
+  "The flight": {
+   "span_s": [
+    150.0,
+    173.0
+   ],
+   "music_present_pct": 100,
+   "speech_to_music_db": {
+    "median": 24.0,
+    "p10_closest": 19.3,
+    "min": 15.9
+   },
+   "speech_to_all_other_db": {
+    "median": 17.4,
+    "p10_closest": 13.8,
+    "min": 9.3
+   },
+   "speech_to_music_1_4kHz_db": {
+    "median": 37.3,
+    "p10_closest": 26.4,
+    "min": 18.7
+   },
+   "windows": 153
+  },
+  "The fall": {
+   "span_s": [
+    173.0,
+    193.9
+   ],
+   "music_present_pct": 0,
+   "speech_to_music_db": "no music under words",
+   "speech_to_all_other_db": {
+    "median": 19.6,
+    "p10_closest": 8.1,
+    "min": -1.2
+   },
+   "speech_to_music_1_4kHz_db": "no music under words",
+   "windows": 119
+  },
+  "Waking": {
+   "span_s": [
+    193.9,
+    215.0
+   ],
+   "music_present_pct": 0,
+   "speech_to_music_db": "no music under words",
+   "speech_to_all_other_db": {
+    "median": 27.0,
+    "p10_closest": 22.3,
+    "min": 14.0
+   },
+   "speech_to_music_1_4kHz_db": "no music under words",
+   "windows": 124
+  }
+ },
+ "windows": {
+  "G01 gate: THE FALL: 'Everything went dark after that.' -> 1.25 s of di": {
+   "start_s": 190.384,
+   "end_s": 191.626,
+   "mix_peak": "digital silence",
+   "mix_momentary_max_lufs": -200.7
+  },
+  "the fall: break-up -> black (no music)": {
+   "start_s": 172.87,
+   "end_s": 190.38,
+   "mix_peak": -1.5,
+   "mix_momentary_max_lufs": -10.2,
+   "music_stem_peak": "digital silence"
+  }
+ },
+ "speech_to_music_while_a_word_sounds_db": {
+  "median": 24.0,
+  "p10_closest": 19.3,
+  "min": 15.9,
+  "p5": 18.4,
+  "windows": 153,
+  "definition": "400 ms windows fully inside speech, voice within 6 dB of its median (-13.6 LUFS-M)"
+ },
+ "speech_to_music_1_4kHz_while_a_word_sounds_db": {
+  "median": 37.3,
+  "p10_closest": 26.4,
+  "min": 18.7,
+  "p5": 24.0,
+  "windows": 120
+ },
+ "beds_under_speech_max_short_term_lufs": {
+  "max": -19.06,
+  "window_s": [
+   172.7,
+   175.7
+  ],
+  "p95": -20.52,
+  "rule": "<= -20 LUFS-S (episode 01)"
+ },
+ "outputs": [
+  "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\preview\\ep04_span_150_215_t1.wav",
+  "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\preview\\ep04_span_150_215_t1.mp3"
+ ],
+ "note": "a window only: the loudness is normalised over the window, not the programme"
+}

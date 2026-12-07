@@ -1,0 +1,1089 @@
+{
+ "_about": {
+  "narration": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\voice\\timeline_en_v2.csv",
+  "wav": "E:\\Arpan_yt_extra\\da-studio\\remotion\\public\\episodes\\04\\voice\\ep04_en_v2.wav",
+  "renderer": "numpy",
+  "soundfont": null,
+  "seed": 1971,
+  "key": "C minor / E-flat major",
+  "themes": "lessons G Bb C_ | Bb G F Eb_; walk pulse C . G C"
+ },
+ "MUS7": {
+  "file": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\bulk\\score\\MUS7_walk.wav",
+  "renderer": "numpy",
+  "slot_start_s": 341.15,
+  "seconds": 18.61,
+  "samples": 893280,
+  "lufs_i": -24.0,
+  "true_peak_dbtp": -8.26,
+  "compressor_max_gr_db": -2.0,
+  "octave_band_energy_pct": {
+   "31.5": 12.76,
+   "63": 61.61,
+   "125": 11.45,
+   "250": 8.07,
+   "500": 5.13,
+   "1000": 0.87,
+   "2000": 0.09,
+   "4000": 0.01,
+   "8000": 0.0,
+   "16000": 0.01
+  },
+  "parts": {
+   "strings": {
+    "notes": 8,
+    "raw_lufs": -27.1,
+    "gain_db": -6
+   },
+   "cello": {
+    "notes": 8,
+    "raw_lufs": -25.9,
+    "gain_db": -4
+   },
+   "pizz": {
+    "notes": 34,
+    "raw_lufs": -25.4,
+    "gain_db": -2
+   },
+   "thump": {
+    "notes": 0,
+    "raw_lufs": -15.2,
+    "gain_db": -4
+   }
+  },
+  "marks": [
+   [
+    0.4,
+    "chord Cm"
+   ],
+   [
+    0.4,
+    "walk pulse 72->76 bpm"
+   ],
+   [
+    8.25,
+    "chord Abmaj7"
+   ],
+   [
+    15.81,
+    "chord Fm/C"
+   ],
+   [
+    17.81,
+    "chord Gsus4"
+   ]
+  ]
+ },
+ "MUS1": {
+  "file": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\bulk\\score\\MUS1_promise.wav",
+  "renderer": "numpy",
+  "slot_start_s": 27.42,
+  "seconds": 20.48,
+  "samples": 983040,
+  "lufs_i": -24.0,
+  "true_peak_dbtp": -8.79,
+  "compressor_max_gr_db": -1.2,
+  "octave_band_energy_pct": {
+   "31.5": 49.24,
+   "63": 21.53,
+   "125": 9.92,
+   "250": 7.5,
+   "500": 10.55,
+   "1000": 1.12,
+   "2000": 0.12,
+   "4000": 0.01,
+   "8000": 0.0,
+   "16000": 0.0
+  },
+  "parts": {
+   "piano": {
+    "notes": 6,
+    "raw_lufs": -23.3,
+    "gain_db": -3
+   },
+   "strings": {
+    "notes": 12,
+    "raw_lufs": -23.1,
+    "gain_db": -3
+   },
+   "cello": {
+    "notes": 12,
+    "raw_lufs": -21.7,
+    "gain_db": -4
+   },
+   "bass": {
+    "notes": 6,
+    "raw_lufs": -27.2,
+    "gain_db": -6
+   },
+   "sub": {
+    "notes": 0,
+    "raw_lufs": -12.8,
+    "gain_db": -3
+   }
+  },
+  "marks": [
+   [
+    0.2,
+    "chord Cm9"
+   ],
+   [
+    3.28,
+    "lessons theme (piano, 3 notes)"
+   ],
+   [
+    3.53,
+    "chord Abmaj7"
+   ],
+   [
+    7.22,
+    "chord Fm9"
+   ],
+   [
+    10.15,
+    "chord Eb"
+   ],
+   [
+    15.09,
+    "lessons theme, falling (unresolved) (piano, 3 notes)"
+   ],
+   [
+    15.34,
+    "chord Gsus4"
+   ],
+   [
+    17.84,
+    "chord G"
+   ]
+  ]
+ },
+ "MUS2": {
+  "file": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\bulk\\score\\MUS2_panguana.wav",
+  "renderer": "numpy",
+  "slot_start_s": 49.44,
+  "seconds": 46.74,
+  "samples": 2243520,
+  "lufs_i": -24.0,
+  "true_peak_dbtp": -10.47,
+  "compressor_max_gr_db": -2.3,
+  "octave_band_energy_pct": {
+   "31.5": 6.07,
+   "63": 29.77,
+   "125": 15.24,
+   "250": 20.2,
+   "500": 23.72,
+   "1000": 4.62,
+   "2000": 0.36,
+   "4000": 0.03,
+   "8000": 0.0,
+   "16000": 0.0
+  },
+  "parts": {
+   "piano": {
+    "notes": 10,
+    "raw_lufs": -25.0,
+    "gain_db": -2
+   },
+   "strings": {
+    "notes": 18,
+    "raw_lufs": -22.8,
+    "gain_db": -2
+   },
+   "cello": {
+    "notes": 18,
+    "raw_lufs": -24.3,
+    "gain_db": -4
+   },
+   "bass": {
+    "notes": 9,
+    "raw_lufs": -30.6,
+    "gain_db": -8
+   }
+  },
+  "marks": [
+   [
+    0.0,
+    "chord Ebmaj7"
+   ],
+   [
+    0.0,
+    "chord Ebmaj7"
+   ],
+   [
+    5.06,
+    "chord Abmaj7"
+   ],
+   [
+    5.06,
+    "chord Abmaj7"
+   ],
+   [
+    12.79,
+    "chord Cm9"
+   ],
+   [
+    12.79,
+    "chord Cm9"
+   ],
+   [
+    21.16,
+    "chord Bb/D"
+   ],
+   [
+    21.16,
+    "chord Bb/D"
+   ],
+   [
+    24.85,
+    "chord Abadd9"
+   ],
+   [
+    24.85,
+    "chord Abadd9"
+   ],
+   [
+    28.37,
+    "lessons theme (piano, 3 notes)"
+   ],
+   [
+    28.62,
+    "chord Eb/G"
+   ],
+   [
+    28.62,
+    "chord Eb/G"
+   ],
+   [
+    35.69,
+    "chord Fm9"
+   ],
+   [
+    35.69,
+    "chord Fm9"
+   ],
+   [
+    38.75,
+    "lessons theme (piano, 4 notes)"
+   ],
+   [
+    39.0,
+    "chord Abmaj7"
+   ],
+   [
+    39.0,
+    "chord Abmaj7"
+   ],
+   [
+    44.84,
+    "chord Gsus4"
+   ],
+   [
+    44.84,
+    "chord Gsus4"
+   ]
+  ]
+ },
+ "MUS3": {
+  "file": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\bulk\\score\\MUS3_warning.wav",
+  "renderer": "numpy",
+  "slot_start_s": 111.48,
+  "seconds": 33.24,
+  "samples": 1595520,
+  "lufs_i": -25.0,
+  "true_peak_dbtp": -12.23,
+  "compressor_max_gr_db": -1.6,
+  "octave_band_energy_pct": {
+   "31.5": 14.05,
+   "63": 49.07,
+   "125": 15.32,
+   "250": 10.69,
+   "500": 10.55,
+   "1000": 0.29,
+   "2000": 0.03,
+   "4000": 0.0,
+   "8000": 0.0,
+   "16000": 0.0
+  },
+  "parts": {
+   "piano": {
+    "notes": 4,
+    "raw_lufs": -26.1,
+    "gain_db": -3
+   },
+   "strings": {
+    "notes": 5,
+    "raw_lufs": -19.4,
+    "gain_db": -4
+   },
+   "cello": {
+    "notes": 1,
+    "raw_lufs": -25.9,
+    "gain_db": -3
+   },
+   "bass": {
+    "notes": 1,
+    "raw_lufs": -32.1,
+    "gain_db": -7
+   }
+  },
+  "marks": [
+   [
+    28.74,
+    "cluster C-Db-G in the BEAT after 'He had a reason.'"
+   ]
+  ]
+ },
+ "MUS4": {
+  "file": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\bulk\\score\\MUS4_flight.wav",
+  "renderer": "numpy",
+  "slot_start_s": 144.42,
+  "seconds": 28.0,
+  "samples": 1344000,
+  "lufs_i": -23.0,
+  "true_peak_dbtp": -7.17,
+  "compressor_max_gr_db": -1.7,
+  "octave_band_energy_pct": {
+   "31.5": 41.03,
+   "63": 32.75,
+   "125": 11.57,
+   "250": 10.43,
+   "500": 3.46,
+   "1000": 0.71,
+   "2000": 0.05,
+   "4000": 0.0,
+   "8000": 0.0,
+   "16000": 0.0
+  },
+  "parts": {
+   "strings": {
+    "notes": 3,
+    "raw_lufs": -16.3,
+    "gain_db": -6
+   },
+   "cello": {
+    "notes": 7,
+    "raw_lufs": -17.0,
+    "gain_db": -4
+   },
+   "bass": {
+    "notes": 48,
+    "raw_lufs": -28.1,
+    "gain_db": -5
+   },
+   "pizz": {
+    "notes": 96,
+    "raw_lufs": -20.1,
+    "gain_db": -3
+   },
+   "trem": {
+    "notes": 2,
+    "raw_lufs": -19.0,
+    "gain_db": -3
+   },
+   "sub": {
+    "notes": 0,
+    "raw_lufs": -14.0,
+    "gain_db": -6
+   }
+  },
+  "marks": [
+   [
+    0.3,
+    "flight ostinato 92->116 bpm"
+   ]
+  ]
+ },
+ "MUS5": {
+  "file": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\bulk\\score\\MUS5_christmas.wav",
+  "renderer": "numpy",
+  "slot_start_s": 235.24,
+  "seconds": 67.05,
+  "samples": 3218400,
+  "lufs_i": -25.5,
+  "true_peak_dbtp": -10.11,
+  "compressor_max_gr_db": -0.9,
+  "octave_band_energy_pct": {
+   "31.5": 69.25,
+   "63": 17.4,
+   "125": 4.67,
+   "250": 3.24,
+   "500": 3.19,
+   "1000": 2.05,
+   "2000": 0.18,
+   "4000": 0.02,
+   "8000": 0.0,
+   "16000": 0.0
+  },
+  "parts": {
+   "piano": {
+    "notes": 3,
+    "raw_lufs": -22.1,
+    "gain_db": -3
+   },
+   "strings": {
+    "notes": 11,
+    "raw_lufs": -29.8,
+    "gain_db": -5
+   },
+   "cello": {
+    "notes": 5,
+    "raw_lufs": -28.2,
+    "gain_db": -4
+   },
+   "sub": {
+    "notes": 0,
+    "raw_lufs": -17.1,
+    "gain_db": -4
+   }
+  },
+  "marks": [
+   [
+    39.68,
+    "lessons theme (piano, 3 notes)"
+   ],
+   [
+    57.42,
+    "chord Ebmaj7"
+   ],
+   [
+    61.75,
+    "chord Gsus4"
+   ]
+  ]
+ },
+ "MUS6": {
+  "file": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\bulk\\score\\MUS6_lens.wav",
+  "renderer": "numpy",
+  "slot_start_s": 303.89,
+  "seconds": 37.51,
+  "samples": 1800480,
+  "lufs_i": -25.0,
+  "true_peak_dbtp": -12.19,
+  "compressor_max_gr_db": -1.8,
+  "octave_band_energy_pct": {
+   "31.5": 0.01,
+   "63": 8.54,
+   "125": 23.98,
+   "250": 21.34,
+   "500": 43.27,
+   "1000": 2.56,
+   "2000": 0.27,
+   "4000": 0.02,
+   "8000": 0.0,
+   "16000": 0.0
+  },
+  "parts": {
+   "piano": {
+    "notes": 38,
+    "raw_lufs": -24.2,
+    "gain_db": -2
+   },
+   "strings": {
+    "notes": 14,
+    "raw_lufs": -27.7,
+    "gain_db": -5
+   },
+   "pizz": {
+    "notes": 28,
+    "raw_lufs": -31.8,
+    "gain_db": -5
+   }
+  },
+  "marks": [
+   [
+    0.0,
+    "chord Cm"
+   ],
+   [
+    6.82,
+    "chord Abmaj7"
+   ],
+   [
+    8.62,
+    "chord Fm9"
+   ],
+   [
+    17.66,
+    "chord Eb/G"
+   ],
+   [
+    24.64,
+    "chord Abmaj7"
+   ],
+   [
+    25.04,
+    "lessons theme (piano, 7 notes)"
+   ],
+   [
+    29.64,
+    "chord Bbsus2"
+   ],
+   [
+    33.51,
+    "chord Eb"
+   ]
+  ]
+ },
+ "MUS8": {
+  "file": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\bulk\\score\\MUS8_abandoned.wav",
+  "renderer": "numpy",
+  "slot_start_s": 394.3,
+  "seconds": 20.25,
+  "samples": 972000,
+  "lufs_i": -25.5,
+  "true_peak_dbtp": -10.72,
+  "compressor_max_gr_db": -1.2,
+  "octave_band_energy_pct": {
+   "31.5": 36.08,
+   "63": 29.06,
+   "125": 5.96,
+   "250": 2.44,
+   "500": 5.44,
+   "1000": 19.21,
+   "2000": 1.54,
+   "4000": 0.25,
+   "8000": 0.01,
+   "16000": 0.0
+  },
+  "parts": {
+   "strings": {
+    "notes": 6,
+    "raw_lufs": -32.1,
+    "gain_db": -3
+   },
+   "cello": {
+    "notes": 1,
+    "raw_lufs": -28.2,
+    "gain_db": -4
+   },
+   "bass": {
+    "notes": 1,
+    "raw_lufs": -36.6,
+    "gain_db": -7
+   },
+   "sub": {
+    "notes": 0,
+    "raw_lufs": -17.6,
+    "gain_db": -6
+   }
+  },
+  "marks": []
+ },
+ "MUS9": {
+  "file": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\bulk\\score\\MUS9_lessons.wav",
+  "renderer": "numpy",
+  "slot_start_s": 429.99,
+  "seconds": 34.33,
+  "samples": 1647840,
+  "lufs_i": -24.5,
+  "true_peak_dbtp": -10.37,
+  "compressor_max_gr_db": -2.8,
+  "octave_band_energy_pct": {
+   "31.5": 14.51,
+   "63": 15.83,
+   "125": 7.71,
+   "250": 32.15,
+   "500": 26.34,
+   "1000": 3.11,
+   "2000": 0.33,
+   "4000": 0.02,
+   "8000": 0.0,
+   "16000": 0.0
+  },
+  "parts": {
+   "piano": {
+    "notes": 8,
+    "raw_lufs": -23.7,
+    "gain_db": -2
+   },
+   "strings": {
+    "notes": 14,
+    "raw_lufs": -26.8,
+    "gain_db": -5
+   },
+   "cello": {
+    "notes": 3,
+    "raw_lufs": -19.2,
+    "gain_db": -2
+   },
+   "bass": {
+    "notes": 7,
+    "raw_lufs": -31.4,
+    "gain_db": -8
+   },
+   "trem": {
+    "notes": 3,
+    "raw_lufs": -22.6,
+    "gain_db": -5
+   }
+  },
+  "marks": [
+   [
+    0.0,
+    "chord Cm"
+   ],
+   [
+    3.04,
+    "chord Abmaj7"
+   ],
+   [
+    7.86,
+    "lessons theme (piano, 4 notes)"
+   ],
+   [
+    8.11,
+    "chord Db/C"
+   ],
+   [
+    13.51,
+    "chord Cm9"
+   ],
+   [
+    16.1,
+    "father's half (cello) (cello, 3 notes)"
+   ],
+   [
+    19.64,
+    "mother's half (piano) (piano, 4 notes)"
+   ],
+   [
+    19.89,
+    "chord Fm9"
+   ],
+   [
+    24.11,
+    "chord Db/C"
+   ],
+   [
+    28.87,
+    "chord Gsus4"
+   ]
+  ]
+ },
+ "MUS10": {
+  "file": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\bulk\\score\\MUS10_river.wav",
+  "renderer": "numpy",
+  "slot_start_s": 473.95,
+  "seconds": 16.29,
+  "samples": 781920,
+  "lufs_i": -23.5,
+  "true_peak_dbtp": -12.3,
+  "compressor_max_gr_db": -0.9,
+  "octave_band_energy_pct": {
+   "31.5": 3.67,
+   "63": 27.48,
+   "125": 18.78,
+   "250": 18.72,
+   "500": 28.43,
+   "1000": 2.63,
+   "2000": 0.27,
+   "4000": 0.02,
+   "8000": 0.0,
+   "16000": 0.0
+  },
+  "parts": {
+   "piano": {
+    "notes": 22,
+    "raw_lufs": -18.3,
+    "gain_db": -1
+   },
+   "strings": {
+    "notes": 14,
+    "raw_lufs": -23.5,
+    "gain_db": -3
+   },
+   "cello": {
+    "notes": 14,
+    "raw_lufs": -23.8,
+    "gain_db": -4
+   },
+   "bass": {
+    "notes": 7,
+    "raw_lufs": -31.2,
+    "gain_db": -8
+   }
+  },
+  "marks": [
+   [
+    0.0,
+    "chord Eb"
+   ],
+   [
+    1.27,
+    "lessons theme (piano, 3 notes)"
+   ],
+   [
+    2.17,
+    "chord Abmaj7"
+   ],
+   [
+    4.11,
+    "lessons theme (piano, 4 notes)"
+   ],
+   [
+    4.39,
+    "chord Eb/G"
+   ],
+   [
+    6.99,
+    "chord Bbsus2"
+   ],
+   [
+    9.23,
+    "chord Cm"
+   ],
+   [
+    11.23,
+    "chord Abmaj7"
+   ],
+   [
+    13.89,
+    "chord Gsus4"
+   ]
+  ]
+ },
+ "MUS11": {
+  "file": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\bulk\\score\\MUS11_warm.wav",
+  "renderer": "numpy",
+  "slot_start_s": 603.08,
+  "seconds": 63.99,
+  "samples": 3071520,
+  "lufs_i": -23.5,
+  "true_peak_dbtp": -10.28,
+  "compressor_max_gr_db": -1.8,
+  "octave_band_energy_pct": {
+   "31.5": 5.3,
+   "63": 31.69,
+   "125": 21.28,
+   "250": 28.37,
+   "500": 11.37,
+   "1000": 1.81,
+   "2000": 0.18,
+   "4000": 0.0,
+   "8000": 0.0,
+   "16000": 0.0
+  },
+  "parts": {
+   "piano": {
+    "notes": 7,
+    "raw_lufs": -19.8,
+    "gain_db": -2
+   },
+   "cello": {
+    "notes": 22,
+    "raw_lufs": -22.7,
+    "gain_db": -3
+   },
+   "bass": {
+    "notes": 11,
+    "raw_lufs": -30.9,
+    "gain_db": -8
+   },
+   "pizz": {
+    "notes": 19,
+    "raw_lufs": -32.6,
+    "gain_db": -7
+   },
+   "ensemble": {
+    "notes": 33,
+    "raw_lufs": -20.2,
+    "gain_db": -2
+   }
+  },
+  "marks": [
+   [
+    0.0,
+    "chord Eb"
+   ],
+   [
+    7.22,
+    "chord Abmaj7"
+   ],
+   [
+    10.72,
+    "chord Bb/D"
+   ],
+   [
+    13.94,
+    "lessons theme (piano, 7 notes)"
+   ],
+   [
+    14.19,
+    "chord Cm"
+   ],
+   [
+    21.06,
+    "chord Abmaj7"
+   ],
+   [
+    25.43,
+    "chord Eb"
+   ],
+   [
+    25.93,
+    "the walk pulse, now the boat 80->84 bpm"
+   ],
+   [
+    29.43,
+    "chord Eb/G"
+   ],
+   [
+    35.31,
+    "chord Abmaj7"
+   ],
+   [
+    38.9,
+    "chord Fm9"
+   ],
+   [
+    47.01,
+    "chord Bbsus2"
+   ],
+   [
+    51.97,
+    "chord Eb"
+   ]
+  ]
+ },
+ "MUS12": {
+  "file": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\bulk\\score\\MUS12_father.wav",
+  "renderer": "numpy",
+  "slot_start_s": 666.87,
+  "seconds": 50.05,
+  "samples": 2402400,
+  "lufs_i": -24.5,
+  "true_peak_dbtp": -12.19,
+  "compressor_max_gr_db": -1.5,
+  "octave_band_energy_pct": {
+   "31.5": 19.8,
+   "63": 28.63,
+   "125": 19.19,
+   "250": 17.35,
+   "500": 12.38,
+   "1000": 2.37,
+   "2000": 0.25,
+   "4000": 0.02,
+   "8000": 0.0,
+   "16000": 0.0
+  },
+  "parts": {
+   "piano": {
+    "notes": 4,
+    "raw_lufs": -20.7,
+    "gain_db": -2
+   },
+   "strings": {
+    "notes": 18,
+    "raw_lufs": -25.8,
+    "gain_db": -3
+   },
+   "cello": {
+    "notes": 18,
+    "raw_lufs": -24.2,
+    "gain_db": -3
+   },
+   "bass": {
+    "notes": 9,
+    "raw_lufs": -32.1,
+    "gain_db": -7
+   },
+   "sub": {
+    "notes": 0,
+    "raw_lufs": -17.3,
+    "gain_db": -7
+   }
+  },
+  "marks": [
+   [
+    0.0,
+    "chord Ebmaj7"
+   ],
+   [
+    5.22,
+    "chord Abmaj7"
+   ],
+   [
+    8.16,
+    "lessons theme (piano, 4 notes)"
+   ],
+   [
+    9.86,
+    "chord Fm9"
+   ],
+   [
+    15.65,
+    "chord Abmaj7"
+   ],
+   [
+    25.23,
+    "chord Eb"
+   ],
+   [
+    27.03,
+    "chord Cm"
+   ],
+   [
+    29.13,
+    "chord Db/C"
+   ],
+   [
+    39.17,
+    "chord Cm"
+   ],
+   [
+    43.72,
+    "chord C5"
+   ]
+  ]
+ },
+ "MUS13": {
+  "file": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\bulk\\score\\MUS13_search.wav",
+  "renderer": "numpy",
+  "slot_start_s": 716.72,
+  "seconds": 39.19,
+  "samples": 1881120,
+  "lufs_i": -23.0,
+  "true_peak_dbtp": -6.66,
+  "compressor_max_gr_db": -2.8,
+  "octave_band_energy_pct": {
+   "31.5": 25.1,
+   "63": 48.73,
+   "125": 12.7,
+   "250": 7.85,
+   "500": 4.06,
+   "1000": 1.42,
+   "2000": 0.12,
+   "4000": 0.01,
+   "8000": 0.0,
+   "16000": 0.0
+  },
+  "parts": {
+   "strings": {
+    "notes": 14,
+    "raw_lufs": -23.2,
+    "gain_db": -4
+   },
+   "cello": {
+    "notes": 14,
+    "raw_lufs": -20.4,
+    "gain_db": -4
+   },
+   "bass": {
+    "notes": 7,
+    "raw_lufs": -27.5,
+    "gain_db": -6
+   },
+   "pizz": {
+    "notes": 82,
+    "raw_lufs": -24.2,
+    "gain_db": -2
+   },
+   "trem": {
+    "notes": 2,
+    "raw_lufs": -21.8,
+    "gain_db": -4
+   },
+   "thump": {
+    "notes": 0,
+    "raw_lufs": -15.1,
+    "gain_db": -4
+   },
+   "sub": {
+    "notes": 0,
+    "raw_lufs": -14.3,
+    "gain_db": -6
+   }
+  },
+  "marks": [
+   [
+    0.0,
+    "chord Cm"
+   ],
+   [
+    0.4,
+    "the walk pulse returns (the search) 76->92 bpm"
+   ],
+   [
+    11.61,
+    "chord Fm/C"
+   ],
+   [
+    18.46,
+    "chord Abmaj7"
+   ],
+   [
+    20.2,
+    "chord Cm9"
+   ],
+   [
+    26.41,
+    "chord Db/C"
+   ],
+   [
+    31.06,
+    "chord Cm"
+   ],
+   [
+    34.7,
+    "chord Gsus4"
+   ]
+  ]
+ },
+ "MUS14": {
+  "file": "E:\\Arpan_yt_extra\\da-studio\\episodes\\04-koepcke-lansa-508\\sound\\bulk\\score\\MUS14_coda.wav",
+  "renderer": "numpy",
+  "slot_start_s": 834.35,
+  "seconds": 13.85,
+  "samples": 664800,
+  "lufs_i": -24.0,
+  "true_peak_dbtp": -11.65,
+  "compressor_max_gr_db": -0.8,
+  "octave_band_energy_pct": {
+   "31.5": 32.86,
+   "63": 12.18,
+   "125": 2.7,
+   "250": 22.96,
+   "500": 27.45,
+   "1000": 1.68,
+   "2000": 0.16,
+   "4000": 0.01,
+   "8000": 0.0,
+   "16000": 0.0
+  },
+  "parts": {
+   "piano": {
+    "notes": 11,
+    "raw_lufs": -21.7,
+    "gain_db": -1
+   },
+   "strings": {
+    "notes": 4,
+    "raw_lufs": -32.9,
+    "gain_db": -6
+   },
+   "sub": {
+    "notes": 0,
+    "raw_lufs": -17.3,
+    "gain_db": -7
+   }
+  },
+  "marks": [
+   [
+    0.0,
+    "chord Abmaj7"
+   ],
+   [
+    0.6,
+    "lessons theme (piano, 3 notes)"
+   ],
+   [
+    6.04,
+    "chord Eb"
+   ],
+   [
+    6.54,
+    "lessons theme (piano, 4 notes)"
+   ]
+  ]
+ }
+}

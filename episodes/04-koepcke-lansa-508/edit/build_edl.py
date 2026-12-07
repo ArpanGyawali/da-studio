@@ -310,7 +310,8 @@ hard(flow(T("f02", "s", -0.1), "CANOPY_FALL", "34", "The canopy POV again, faste
 ovl(T("f02", "s", -0.1), T("f02", "s", 3.9), "Ep04-AltitudeDrop", "G1: ~3,000 m -> CANOPY, never arrives; cut on its end")
 hard(black(T("f02", "s", 3.9), "cut to black on G1's end; 'My eyes were streaming…'", row="35"), "G1 cut")
 quote("35", W("f04", "My eyes were streaming", off=-0.3), T("f05", "s", -0.1), "'my eyes were streaming' · Juliane, 1972")
-stock(T("f05", "s", 0.2), "STOCK_36", "36", "Soft-eyes wake: a defocused rainforest floor fades up, rain on leaves; sound first", grade="night", xfade=1.5)
+black(T("f05", "s", -0.1), "BLACK: 'Everything went dark after that.' said on black; 1.25 s digital silence (sound gate G01)", row="35b")
+stock(T("f05", "e", 1.33), "STOCK_36", "36", "Soft-eyes wake: a defocused rainforest floor fades up, rain on leaves; sound first", grade="night", xfade=1.5)
 flow(T("f07", "s", -0.1), "SEAT_ROW_FOREST", "37", "'upside down beneath the triple seat' F1: the empty seat row under lianas")
 tag("37", T("f07", "s", 1.0), T("f09", "s", -0.2), "how long she lay there: her accounts differ")
 # Creator 7 Dec: the macro leaf here was weak. Now her POV from the forest floor (blur, swollen left eye, heartbeat,
