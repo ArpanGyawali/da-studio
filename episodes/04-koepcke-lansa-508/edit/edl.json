@@ -211,7 +211,8 @@
    "xfade": 0.5,
    "compSeconds": 10.27,
    "props": {
-    "reliefSrc": "",
+    "reliefSrc": "episodes/04/map/trek_relief.jpg",
+    "reliefMix": 0.9,
     "mapSrc": "episodes/04/map/trek_base.jpg",
     "placeholderRivers": [
      {
