@@ -2038,15 +2038,25 @@
   {
    "id": "s057",
    "row": "69",
-   "note": "PLACEHOLDER: h01b HOLD -> 'She stops.' HOLD: the sandal stops dead; the call off-screen left",
+   "note": "h01b HOLD -> 'She stops.' HOLD: the sandal stops dead; the call off-screen left",
    "start": 425.0,
    "end": 430.19,
-   "kind": "media",
-   "source": "real",
-   "key": "AI_SANDAL_STOP",
-   "desc": "v3 to come: the sandal wades, then stops dead; the other foot bare",
+   "kind": "flow",
+   "clip": "SANDAL_STOP",
+   "desc": "The sandal steps through the creek, then stops dead; the other foot bare",
+   "file": "episodes/04/flow/AI_CLIP_SANDAL_STOP.mp4",
+   "trim": 1.0,
+   "rate": 1.0,
+   "float": 2.0,
    "seconds": 5.19,
    "xfade": 0.6,
+   "ramp": [
+    {
+     "at": 0,
+     "rate": 1.0
+    }
+   ],
+   "sourceSeconds": 6.79,
    "recon": true
   },
   {

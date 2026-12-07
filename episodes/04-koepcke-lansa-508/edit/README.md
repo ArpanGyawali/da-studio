@@ -16,8 +16,8 @@ cut, change `build_edl.py`, rebuild, render.
 | `make_rewind.ps1` | The Rewind (#101): six placements reversed at x3.33 + the boat at x2, scan lines, chroma split, grain -> `public/episodes/04/media/RW_REWIND.mp4` |
 | `../visuals/ep04_props.json` | Composition id → component + props (the Remotion cards, maps, quotes, tags: `remotion/src/Ep04/`) |
 
-Anything not built yet (as of 7 Dec only the SANDAL_STOP v3 take) is a labelled placeholder card in the
-render and is listed under "Placeholders" in `edl_table.md`. Nothing crashes on a missing file.
+Anything not built yet is a labelled placeholder card in the render and is listed under "Placeholders" in
+`edl_table.md` (none since SANDAL_STOP v3 went in, 7 Dec). Nothing crashes on a missing file.
 
 ## Narration and audio
 

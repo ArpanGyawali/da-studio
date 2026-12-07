@@ -14,7 +14,7 @@ except SANDAL_STEP (1280x720, not upscaled). Every file has audio: ignore it, as
 | TRICKLE | 12.0 | **Use** | |
 | CREEK_WALK | 7.9 | **Use** | no feet in frame |
 | SANDAL_STEP | 7.9 | **Use v2 with a punch-in crop** (v2, 7 Dec, from Still A) | same sandal as SANDAL_STOP. The model still added a second foot in a sandal at the right edge from ~1 s: crop to ~1200x675 at x 300, y 200 (1.6x) and let the crop follow the front foot as it steps right; check the end for a strap sliver. If the crop looks too soft, redo with the v3 trick below. v1 in `_old_takes/` |
-| SANDAL_STOP | 7.9 | **Regenerate (v3)** | v2 (7 Dec) keeps the sandal identical, but a second foot in a sandal stands just behind the front foot for most of the clip (can't be cropped out), and the foot stands still from the start instead of wading, then stopping. Prompt v3 below |
+| SANDAL_STOP | 7.9 | **Use v3** (7 Dec, from Still B with the bare back foot) | the back foot is bare in every frame; same sandal as SANDAL_STEP (white, one toe strap, buckle). The front foot lifts and plants once (~1.2–2.2 s), then stands still to the end while ripples settle and a leaf drifts past. Used from 0 s at #69, so the stop lands on "She stops." v1 and v2 in `_old_takes/` (v2: a second foot in a sandal) |
 | PLANE_CANOPY | 7.9 | **Use** | slow to ~0.8x for the HOLD 2 |
 | THICKET | 7.9 | **Use 0–6 s only** | after ~6 s it opens into a sunny grass meadow with lens flares (wrong: the cut to RIVER_OPEN must come first) |
 | RIVER_OPEN | 7.9 | **Use** | strong |

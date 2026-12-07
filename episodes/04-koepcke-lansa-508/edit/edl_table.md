@@ -1,8 +1,8 @@
 # Ep04 edit v1: the cut (written by build_edl.py; do not edit by hand)
 
 ## Audit
-- Programme 14:29.8 (narration 14:05.2 + 20 s end screen), 104 shots, 39 overlays, AI on screen 198 s (3.3 min)
-- Placeholders / missing (1): 69: AI_SANDAL_STOP (v3 to come: the sandal wades, then stops dead; the other foot bare)
+- Programme 14:29.8 (narration 14:05.2 + 20 s end screen), 104 shots, 39 overlays, AI on screen 204 s (3.4 min)
+- Placeholders / missing (0): none
 - Phrase anchors placed by character position (no word times yet): 19
 - Problems (6):
   - s001 #1 AI CANOPY_FALL: slowed to 0.626x to fill the slot
@@ -71,7 +71,7 @@
 | s054 | 6:36.3 | 14.3 | 65 | media | STOCK_65 | 'she cannot hear them at all': tree tops under a flat grey sky, engine sound fades |
 | s055 | 6:50.6 | 4.0 | 66b | comp | Ep04-MapBeat-Alone | G3a chapter pause: her amber marker alone on the creek, crash area (approx.) behind |
 | s056 | 6:54.6 | 10.4 | 68 | media | STOCK_68 | 'Only the creek': low along the creek again, later part, darker |
-| s057 | 7:05.0 | 5.2 | 69 | media | AI_SANDAL_STOP | PLACEHOLDER: h01b HOLD -> 'She stops.' HOLD: the sandal stops dead; the call off-screen left |
+| s057 | 7:05.0 | 5.2 | 69 | flow | SANDAL_STOP | h01b HOLD -> 'She stops.' HOLD: the sandal stops dead; the call off-screen left |
 | s058 | 7:10.2 | 8.1 | 70 | media | M18 | 'Hoatzins… her mother had taught her': hoatzin above the Río Napo |
 | s059 | 7:18.3 | 20.8 | 71 | comp | Ep04-Map-71 | Mini-map large: the creek, the sound ring; on h06 a dashed line hesitates toward the ring |
 | s060 | 7:39.1 | 8.7 | 72 | flow | THICKET | 'pushes through the trees, towards the sound': POV through the thicket (0-6 s only) |

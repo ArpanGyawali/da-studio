@@ -579,14 +579,14 @@
   "caption": ""
  },
  "AI_SANDAL_STOP": {
-  "file": null,
+  "file": "episodes/04/flow/AI_CLIP_SANDAL_STOP.mp4",
   "kind": "ai_video",
-  "seconds": null,
-  "w": null,
-  "h": null,
-  "credit": "AI-generated reconstruction (Veo), Decision Altitude",
+  "seconds": 7.93,
+  "w": 1920,
+  "h": 1080,
+  "credit": "AI-generated reconstruction (Google Flow), Decision Altitude",
   "caption": "",
-  "note": "not usable; v3 pending (CLIP_REVIEW.md)"
+  "note": "v3 (7 Dec): back foot bare throughout; one step ~1.5 s, still from ~2.2 s"
  },
  "AI_SEAT_ROW_FOREST": {
   "file": "episodes/04/flow/AI_CLIP_SEAT_ROW_FOREST.mp4",

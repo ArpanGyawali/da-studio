@@ -97,7 +97,7 @@ MEDIA = json.loads(MEDIA_FILE.read_text(encoding="utf-8")) if MEDIA_FILE.exists(
 
 # AI clip lengths (flow/CLIP_REVIEW.md) when media_index.json has no entry yet; usable in-range [a, b] seconds.
 AI_LEN = {"CANOPY_FALL": 10.0, "CABIN_STORM": 12.0, "SEAT_ROW_FOREST": 10.0, "TRICKLE": 12.0, "CREEK_WALK": 7.9,
-          "SANDAL_STEP": 7.9, "SANDAL_STOP": 10.0, "PLANE_CANOPY": 7.9, "THICKET": 6.0, "RIVER_OPEN": 7.9,
+          "SANDAL_STEP": 7.9, "SANDAL_STOP": 7.9, "PLANE_CANOPY": 7.9, "THICKET": 6.0, "RIVER_OPEN": 7.9,
           "RIVER_DRIFT": 7.9, "BOAT_BANK1": 12.0, "BOAT_BANK2": 12.0, "BOAT_CLOSE": 7.9, "SHELTER_A": 7.9, "SHELTER_B": 7.9,
           "MEN_ARRIVE": 12.0, "MEN_BOARD": 3.5, "MEN_UNDER_ROOF": 12.0}
 AI_DESC = {
@@ -107,7 +107,7 @@ AI_DESC = {
     "TRICKLE": "Macro: a thin trickle of clear water over roots and leaves",
     "CREEK_WALK": "Low tracking just above a shallow forest creek",
     "SANDAL_STEP": "One foot, one white sandal, taps then steps into brown water",
-    "SANDAL_STOP": "v3 to come: the sandal wades, then stops dead; the other foot bare",
+    "SANDAL_STOP": "The sandal steps through the creek, then stops dead; the other foot bare",
     "PLANE_CANOPY": "Up through a canopy gap: a twin-engine plane passes far above, gone",
     "THICKET": "POV pushing through dense thicket toward light",
     "RIVER_OPEN": "The forest opens onto a wide brown river, open grey sky",
@@ -122,7 +122,7 @@ AI_DESC = {
     "MEN_UNDER_ROOF": "The men under the roof edge, deeply out of focus, warm glow",
 }
 # Takes rejected in flow/CLIP_REVIEW.md: shown as a placeholder until the new take is indexed.
-REJECTED = {"SANDAL_STOP"}
+REJECTED: set[str] = set()
 # Clips that may appear twice (flow/prompts.md reuse table); CABIN_STORM is one clip split by a map.
 CALLBACKS = {"CANOPY_FALL", "RIVER_OPEN", "BOAT_BANK2", "BOAT_CLOSE", "TRICKLE", "CABIN_STORM"}
 
@@ -351,7 +351,8 @@ comp(T("t15", "e", -0.6), "Ep04-MapBeat-Alone", "66b", "G3a chapter pause: her a
 # ---- The bird ---------------------------------------------------------------
 chapter(T("h01", "s", -0.2), "The bird call")
 stock(T("h01", "s", -0.2), "STOCK_68", "68", "'Only the creek': low along the creek again, later part, darker", trim=14.0, grade="night")
-flow(T("h01b", "e", 0.2), "SANDAL_STOP", "69", "h01b HOLD -> 'She stops.' HOLD: the sandal stops dead; the call off-screen left")
+flow(T("h01b", "e", 0.2), "SANDAL_STOP", "69", "h01b HOLD -> 'She stops.' HOLD: the sandal stops dead; the call off-screen left",
+     trim=1.0)  # v3 plants the foot at ~2.2 s: trim 1 s so the stop lands on "She stops." (h02 at +0.4 s)
 still(T("h03", "s", -0.1), "M18", "70", "'Hoatzins… her mother had taught her': hoatzin above the Río Napo", label="A hoatzin", portrait="center",
       kb=((1.0, 0, 0), (1.05, 0, 0)))
 comp(T("h05", "s", -0.1), "Ep04-Map-71", "71", "Mini-map large: the creek, the sound ring; on h06 a dashed line hesitates toward the ring")
