@@ -13,9 +13,10 @@ cut, change `build_edl.py`, rebuild, render.
 | `edl_table.md` | The cut as a table + the audit (placeholders, AI use, still reuse, slowed clips) |
 | `chapters.txt` | YouTube chapters (first at 0:00, ≥ 10 s apart) |
 | `media_index.json` | Media key → file, length, credit, caption (written by the media prep: `prep_stills.py`, `prep_media.ps1`) |
+| `make_rewind.ps1` | The Rewind (#101): six placements reversed at x3.33 + the boat at x2, scan lines, chroma split, grain -> `public/episodes/04/media/RW_REWIND.mp4` |
 | `../visuals/ep04_props.json` | Composition id → component + props (the Remotion cards, maps, quotes, tags: `remotion/src/Ep04/`) |
 
-Anything not built yet (a card, a still, the SANDAL_STOP v3 take, the Rewind) is a labelled placeholder card in the
+Anything not built yet (as of 7 Dec only the SANDAL_STOP v3 take) is a labelled placeholder card in the
 render and is listed under "Placeholders" in `edl_table.md`. Nothing crashes on a missing file.
 
 ## Narration and audio

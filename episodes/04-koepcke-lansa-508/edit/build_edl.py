@@ -248,7 +248,7 @@ tag("1", T("c01", "s", 1.0), T("c02", "s", -0.2), "her account, 1972")
 ovl(W("c02", "Of the ninety-two", off=-0.15), W("c02", "Of the ninety-two", off=4.25), "Ep04-OneOf92",
     "G4: 92 ON BOARD -> 1 CAME HOME, word by word (holds 4.4 s: build + 2.5 s rule)")
 comp(T("c03", "s", -0.1), "Ep04-Card-3", "3", "'Two nights ago… graduation ball': Lima · 22 December 1971, no picture of her")
-stock(T("c05", "s", -0.1), "STOCK_95", "5", "'I saw trees below me…': canopy from above, drained and slow (stock, illustrative; CANOPY_FALL is kept whole for #1 and #34)", trim=20.0, grade="mono")
+stock(T("c05", "s", -0.1), "STOCK_95", "5", "'I saw trees below me…': canopy from above, drained and slow (stock, illustrative; CANOPY_FALL is kept whole for #1 and #34)", trim=0.0, grade="mono")
 quote("5", T("c05", "s", 0.3), T("c06", "s", -0.1), "'I thought I was dreaming' · Juliane Koepcke, 1972")
 hard(black(T("c06"), "'She was not dreaming.' Hard cut to black, wind stops", row="6"), "into silence")
 comp(T("c07", "s", -0.2), "Ep04-Map-6b", "6b", "'Her parents taught her…' the 1951 topo sheet fades up dark; tiny x + blue thread")
@@ -307,7 +307,7 @@ tag("37", T("f07", "s", 1.0), T("f09", "s", -0.2), "how long she lay there: her 
 stock(T("f09", "s", -0.1), "STOCK_39", "39", "Collarbone, eye, glasses: macro rain on leaf litter (nothing of her body)", grade="night")
 still(T("f11", "s", -0.1), "M06b", "40", "'a bendy part of a tree': lianas, Panguana forest 2004, slow tilt down",
       kb=((1.1, 0, -4), (1.1, 0, 4)), label="Panguana forest, 2004")
-stock(T("f12", "s", -0.1), "STOCK_39", "41", "Dark ground for 'The plane had left me' (the same macro, later part, darker)", trim=6.0, grade="night")
+stock(T("f12", "s", -0.1), "STOCK_64", "41", "Darkened canopy texture for 'The plane had left me' (canopy-gap clip, late part; #64 uses its start ~3 min later)", trim=18.0, grade="night")
 quote("41", W("f12", "I hadn't left the plane", off=-0.3), T("d01", "s", -0.1), "'The plane had left me' · Juliane, 2021")
 
 # ---- Alone at the wreck ----------------------------------------------------
@@ -418,7 +418,7 @@ quote("93", W("a06", "great fear of airplanes", off=-0.3), T("a07", "e", 0.2), "
 comp(T("a09", "s", -0.1), "Ep04-Map-94", "94", "Day after day: three search-plane icons cross the canopy, find nothing")
 comp(T("a10", "s", -0.1), "Ep04-Map-95", "95", "Shelter -> flight path -> a glint -> HOLD -> '5 min flying' ring with the crash zone inside")
 quote("95", W("a11", "just five minutes", off=-0.3), T("a13", "s", -0.1), "'just five minutes' flying time' · ICAO Bulletin, 1972")
-stock(T("a13", "s", -0.1), "STOCK_95", "96", "'no sign of life': distant aerial canopy, illustrative (never the site); no music", grade="mono")
+stock(T("a13", "s", -0.1), "STOCK_95", "96", "'no sign of life': distant aerial canopy, illustrative (never the site); no music (from 8 s: #5 used its start)", trim=8.0, grade="mono")
 tag("96", T("a14", "s", 0.2), T("a15", "e", 0.3), "a searcher's estimate, in her 1973 account")
 comp(T("a24", "s", -0.1), "Ep04-Map-96b", "96b", "'called for her mother': the crash zone alone, very dark, fading")
 still(T("a17", "s", -0.1), "M16", "97", "'found on the twelfth of January… a hummingbird carries her name' (use 2/2, ~13 min after #12); silence",
@@ -426,8 +426,8 @@ still(T("a17", "s", -0.1), "M16", "97", "'found on the twelfth of January… a h
 
 # ---- The question -----------------------------------------------------------
 chapter(T("e01", "s", -0.2), "Would you take it?")
-placeholder(T("e01", "s", -0.1), "RW_REWIND", "101", "The Rewind: key shots backwards in ~3 s (#87 -> #79 -> #73 -> #61 -> #51 -> #37 -> #77b)",
-            "Rewind montage to make (ffmpeg, as ep02's RW_REWIND)")
+rw = stock(T("e01", "s", -0.1), "RW_REWIND", "101", "The Rewind (make_rewind.ps1): #87 -> #79 -> #73 -> #61 -> #51 -> #37 backwards, landing on the boat (#77b)", grade=None)
+rw["_ai"] = True  # AI footage: carries the Reconstruction tag for the run it starts
 flow(T("e02", "s", -0.1), "BOAT_BANK1", "102", "'You are seventeen… There is a boat in front of you.' The same boat, the other take (no repeated footage), slow push")
 ovl(T("e02", "s", 0.2), T("e04", "e", 0.6), "Ep04-Trial-JourneyStrip-3", "T2 (trial, 3 stops): CRASH -> RIVER -> FOUND")
 flow(T("e05", "s", -0.1), "BOAT_CLOSE", "102b", "'But it belongs to someone else. Would you take it?' the motor and stern, frozen (bookend of #20)",

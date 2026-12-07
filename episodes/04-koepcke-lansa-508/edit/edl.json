@@ -72,11 +72,11 @@
    "desc": "STOCK_95",
    "file": "episodes/04/media/ep04_s95_aerial_canopy_pexels35771035_1080.mp4",
    "isVideo": true,
-   "trim": 20.0,
+   "trim": 0.0,
    "grade": "mono",
    "seconds": 5.73,
    "xfade": 0.5,
-   "rate": 0.5
+   "rate": 1.0
   },
   {
    "id": "s004",
@@ -1183,20 +1183,20 @@
   {
    "id": "s034",
    "row": "41",
-   "note": "Dark ground for 'The plane had left me' (the same macro, later part, darker)",
+   "note": "Darkened canopy texture for 'The plane had left me' (canopy-gap clip, late part; #64 uses its start ~3 min later)",
    "start": 225.67,
    "end": 235.84,
    "kind": "media",
    "source": "real",
-   "key": "STOCK_39",
-   "desc": "STOCK_39",
-   "file": "episodes/04/media/ep04_s39_rain_leaves_bw_pexels28352561_1080.mp4",
+   "key": "STOCK_64",
+   "desc": "STOCK_64",
+   "file": "episodes/04/media/ep04_s64_canopy_gap_sky_pexels29721494_1080.mp4",
    "isVideo": true,
-   "trim": 6.0,
+   "trim": 18.0,
    "grade": "night",
    "seconds": 10.17,
    "xfade": 0.6,
-   "rate": 0.5
+   "rate": 1.0
   },
   {
    "id": "s035",
@@ -3733,7 +3733,7 @@
   {
    "id": "s094",
    "row": "96",
-   "note": "'no sign of life': distant aerial canopy, illustrative (never the site); no music",
+   "note": "'no sign of life': distant aerial canopy, illustrative (never the site); no music (from 8 s: #5 used its start)",
    "start": 758.36,
    "end": 774.47,
    "kind": "media",
@@ -3742,11 +3742,11 @@
    "desc": "STOCK_95",
    "file": "episodes/04/media/ep04_s95_aerial_canopy_pexels35771035_1080.mp4",
    "isVideo": true,
-   "trim": 0.0,
+   "trim": 8.0,
    "grade": "mono",
    "seconds": 16.11,
    "xfade": 0.5,
-   "rate": 1.0
+   "rate": 0.652
   },
   {
    "id": "s095",
@@ -3833,15 +3833,20 @@
   {
    "id": "s097",
    "row": "101",
-   "note": "PLACEHOLDER: The Rewind: key shots backwards in ~3 s (#87 -> #79 -> #73 -> #61 -> #51 -> #37 -> #77b)",
+   "note": "The Rewind (make_rewind.ps1): #87 -> #79 -> #73 -> #61 -> #51 -> #37 backwards, landing on the boat (#77b)",
    "start": 801.39,
    "end": 806.0,
    "kind": "media",
    "source": "real",
    "key": "RW_REWIND",
-   "desc": "Rewind montage to make (ffmpeg, as ep02's RW_REWIND)",
+   "desc": "RW_REWIND",
+   "file": "episodes/04/media/RW_REWIND.mp4",
+   "isVideo": true,
+   "trim": 0.0,
    "seconds": 4.61,
-   "xfade": 0.6
+   "xfade": 0.6,
+   "rate": 0.864,
+   "recon": true
   },
   {
    "id": "s098",
@@ -3864,8 +3869,7 @@
      "rate": 1.0
     }
    ],
-   "sourceSeconds": 11.49,
-   "recon": true
+   "sourceSeconds": 11.49
   },
   {
    "id": "s099",

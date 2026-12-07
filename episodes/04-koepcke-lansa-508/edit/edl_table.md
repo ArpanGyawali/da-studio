@@ -2,16 +2,15 @@
 
 ## Audit
 - Programme 14:29.8 (narration 14:05.2 + 20 s end screen), 104 shots, 39 overlays, AI on screen 198 s (3.3 min)
-- Placeholders / missing (2): 69: AI_SANDAL_STOP (v3 to come: the sandal wades, then stops dead; the other foot bare); 101: RW_REWIND (Rewind montage to make (ffmpeg, as ep02's RW_REWIND))
+- Placeholders / missing (1): 69: AI_SANDAL_STOP (v3 to come: the sandal wades, then stops dead; the other foot bare)
 - Phrase anchors placed by character position (no word times yet): 19
-- Problems (7):
+- Problems (6):
   - s001 #1 AI CANOPY_FALL: slowed to 0.626x to fill the slot
-  - s003 #5 STOCK_95: slowed to 0.5 (-1.2 s for 5.7 s)
-  - s034 #41 STOCK_39: slowed to 0.5 (4.9 s for 10.2 s)
   - s050 #61 AI PLANE_CANOPY: slowed to 0.601x to fill the slot
   - s060 #72 AI THICKET: slowed to 0.644x to fill the slot
   - s069 #80b AI BOAT_BANK2: slowed to 0.726x to fill the slot
   - s078 #87 AI MEN_UNDER_ROOF: slowed to 0.619x to fill the slot
+  - s094 #96 STOCK_95: slowed to 0.652 (10.8 s for 16.1 s)
 
 ## Shots
 | id | start | len | row | kind | source | note |
@@ -49,7 +48,7 @@
 | s031 | 3:16.7 | 8.3 | 37 | flow | SEAT_ROW_FOREST | 'upside down beneath the triple seat' F1: the empty seat row under lianas |
 | s032 | 3:25.0 | 9.6 | 39 | media | STOCK_39 | Collarbone, eye, glasses: macro rain on leaf litter (nothing of her body) |
 | s033 | 3:34.6 | 11.1 | 40 | media | M06b | 'a bendy part of a tree': lianas, Panguana forest 2004, slow tilt down |
-| s034 | 3:45.7 | 10.2 | 41 | media | STOCK_39 | Dark ground for 'The plane had left me' (the same macro, later part, darker) |
+| s034 | 3:45.7 | 10.2 | 41 | media | STOCK_64 | Darkened canopy texture for 'The plane had left me' (canopy-gap clip, late part; #64 uses its start ~3 min later) |
 | s035 | 3:55.8 | 10.9 | 44 | comp | Ep04-Map-44 | Searching for her mother: crash area (approx.), a faint ellipse on 'miles of forest' |
 | s036 | 4:06.7 | 6.1 | 45 | media | STOCK_45 | 'these frogs and these birds': a frog on a leaf, macro (no caption) |
 | s037 | 4:12.8 | 5.5 | 46 | comp | Ep04-Map-46 | 'about fifty kilometres away… nobody lives here': line crash zone -> Panguana |
@@ -109,10 +108,10 @@
 | s091 | 12:08.5 | 14.8 | 93 | comp | Ep04-Map-93 | Plane backtracks her route low over the map; Bob Weninger, Wings of Hope |
 | s092 | 12:23.3 | 4.7 | 94 | comp | Ep04-Map-94 | Day after day: three search-plane icons cross the canopy, find nothing |
 | s093 | 12:28.0 | 10.4 | 95 | comp | Ep04-Map-95 | Shelter -> flight path -> a glint -> HOLD -> '5 min flying' ring with the crash zone inside |
-| s094 | 12:38.4 | 16.1 | 96 | media | STOCK_95 | 'no sign of life': distant aerial canopy, illustrative (never the site); no music |
+| s094 | 12:38.4 | 16.1 | 96 | media | STOCK_95 | 'no sign of life': distant aerial canopy, illustrative (never the site); no music (from 8 s: #5 used its start) |
 | s095 | 12:54.5 | 12.7 | 96b | comp | Ep04-Map-96b | 'called for her mother': the crash zone alone, very dark, fading |
 | s096 | 13:07.2 | 14.2 | 97 | media | M16 | 'found on the twelfth of January… a hummingbird carries her name' (use 2/2, ~13 min after #12); silence |
-| s097 | 13:21.4 | 4.6 | 101 | media | RW_REWIND | PLACEHOLDER: The Rewind: key shots backwards in ~3 s (#87 -> #79 -> #73 -> #61 -> #51 -> #37 -> #77b) |
+| s097 | 13:21.4 | 4.6 | 101 | media | RW_REWIND | The Rewind (make_rewind.ps1): #87 -> #79 -> #73 -> #61 -> #51 -> #37 backwards, landing on the boat (#77b) |
 | s098 | 13:26.0 | 10.9 | 102 | flow | BOAT_BANK1 | 'You are seventeen… There is a boat in front of you.' The same boat, the other take (no repeated footage), slow push |
 | s099 | 13:36.9 | 9.0 | 102b | flow | BOAT_CLOSE | 'But it belongs to someone else. Would you take it?' the motor and stern, frozen (bookend of #20) |
 | s100 | 13:45.9 | 9.0 | 105 | comp | Ep04-Remembrance | Memorial: white on black, silent, HOLD 5 |
