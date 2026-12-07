@@ -86,3 +86,20 @@ sources:
 - xeno-canto XC1198671, hoatzin, by Ksawery Wodzyński, CC0.
 
 See `../sources.md`. No NC licences are used.
+
+## Full mix on the laptop (less than 7 GB free RAM)
+
+Mix in windows cut in narration pauses / gates, overlapping 0.25 s each side of a seam, then master once
+(`master_parts.py` crossfades the overlaps; same -14 LUFS-I / -1 dBTP loop as `mix.py`). No per-stem files this way.
+
+```
+$b = 0,141.02,239.67,376.18,484.21,587.71,710.73,849.73,887.38    # v3 seams (no cue edge within 0.75 s)
+$P = 0.25
+for ($i=0; $i -lt 8; $i++) { $a = if ($i) { $b[$i]-$P } else { 0 }; $e = if ($i -eq 7) { $b[8] } else { $b[$i+1]+$P }
+  & $PY mix.py --keep-cues --narr v3 --span $a $e --premaster --tag v3b }        # Hindi: add --wav <ep04_hi_fit3.wav>, --tag hi3
+& $PY master_parts.py --tag v3b --pad $P
+```
+
+v3 (7 Dec 2026): `ep04_mix_v3b` (English, in Episode04) and `ep04_mix_hi3` (Hindi, YouTube's second audio track), both
+887.38 s, -14.03 LUFS-I, -1.30 / -1.42 dBTP; seams checked for steps. The score is still the numpy sketch: the final
+mix on Spartan renders it with FluidSynth + MuseScore_General.sf2.
