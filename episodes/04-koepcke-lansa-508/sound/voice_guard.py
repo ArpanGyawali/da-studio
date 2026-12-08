@@ -1,4 +1,4 @@
-"""Dialogue guard on the M&E of a premaster part set: where the voice is less than TARGET dB above the background,
+﻿"""Dialogue guard on the M&E of a premaster part set: where the voice is less than TARGET dB above the background,
 turn the background down (max MAXCUT dB), smoothly, only while words sound. Writes mix_<out>_* and me_<out>_*."""
 import sys, glob, os, numpy as np, soundfile as sf
 from scipy.signal import lfilter
@@ -6,7 +6,8 @@ from scipy.ndimage import maximum_filter1d, uniform_filter1d
 
 P = r"E:\Arpan_yt_extra\da-studio\episodes\04-koepcke-lansa-508\sound\bulk\mix\parts"
 SRC, OUT = sys.argv[1], sys.argv[2]
-TARGET, MAXCUT = 10.0, 12.0
+TARGET = float(sys.argv[3]) if len(sys.argv) > 3 else 10.0
+MAXCUT = float(sys.argv[4]) if len(sys.argv) > 4 else 12.0
 SR, HOP, WIN = 48000, 0.05, 0.4
 B1, A1 = [1.53512485958697, -2.69169618940638, 1.19839281085285], [1.0, -1.69065929318241, 0.73248077421585]
 B2, A2 = [1.0, -2.0, 1.0], [1.0, -1.99004745483398, 0.99007225036621]
@@ -33,3 +34,4 @@ for f in sorted(glob.glob(os.path.join(P, f"mix_{SRC}_*.wav"))):
     k = cut > 0.5
     tot.append(k.mean())
     print(tag, f"guard active {k.mean()*100:.1f}% of part, max cut {cut.max():.1f} dB")
+
