@@ -117,6 +117,8 @@ no narration) `[DROP MUSIC]` `[NO MUSIC]` `[ROOM]` `[QUESTION]`. Strip all cues 
   traced ON the Pachitea's channel (from the sheet's blue pixels) downstream to the top edge, arrowhead (illustrative,
   not her surveyed route). C **"ALONE / 11 DAYS"**: Juliane in 2019 (M12b, Cancillería del Perú, CC BY-SA 2.0), the
   bright forest (was "ALONE AT 17"; changed because the new title carries "17"). None repeats the title's words.
+  **B dropped 8 Dec (creator):** a map and a line give a stranger no reason to click; it only means something after
+  watching. The test is A vs C.
   Credits for the description: M03 (US Army Map Service, public domain), M12b (CC BY-SA 2.0), M06g (CC BY-SA; C only).
 
 ## Titles (v6, audit 4 Dec: search words + what is new; her name in the title or the first description line)
