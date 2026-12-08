@@ -49,22 +49,24 @@ const Words: React.FC<{ lines: string[]; accent: string; size: number; left?: nu
 );
 
 // A four-engine turboprop, side view, drawn (not a photo, not the real aircraft's livery); broken behind the wing.
-const Electra: React.FC<{ x: number; y: number; w: number; rot: number }> = ({ x, y, w, rot }) => (
-  <svg viewBox="0 0 600 160" width={w} style={{ position: "absolute", left: x, top: y, rotate: `${rot}deg`, overflow: "visible", filter: "drop-shadow(0 6px 10px rgba(0,30,60,0.35))" }}>
-    <g fill="#EEF2F6" stroke="#5B6B7C" strokeWidth={3}>
+// v3b (creator 8 Dec): the white aircraft vanished into the grey storm on a phone. Now a dark silhouette with a bright
+// rim and a white halo (dark-on-light-glow reads at 168 px wide), still no real livery.
+const Electra: React.FC<{ x: number; y: number; w: number; rot: number; dark?: boolean }> = ({ x, y, w, rot, dark }) => (
+  <svg viewBox="0 0 600 160" width={w} style={{ position: "absolute", left: x, top: y, rotate: `${rot}deg`, overflow: "visible", filter: dark ? "drop-shadow(0 0 3px #FFFFFF) drop-shadow(0 0 14px rgba(255,255,255,0.85)) drop-shadow(0 0 30px rgba(220,235,255,0.6))" : "drop-shadow(0 6px 10px rgba(0,30,60,0.35))" }}>
+    <g fill={dark ? "#141C24" : "#EEF2F6"} stroke={dark ? "#F4F8FC" : "#5B6B7C"} strokeWidth={dark ? 5 : 3}>
       {/* front part */}
       <path d="M20 80 Q30 58 80 56 L300 56 L300 104 L80 104 Q30 102 20 80 Z" />
-      <path d="M150 74 L330 66 L380 70 L170 90 Z" fill="#DCE3EA" />
-      <rect x={210} y={58} width={16} height={22} rx={6} fill="#C9D2DB" />
-      <rect x={260} y={58} width={16} height={22} rx={6} fill="#C9D2DB" />
-      {[100, 125, 150, 175, 200, 225, 250, 275].map((cx) => <circle key={cx} cx={cx} cy={72} r={4} fill="#5B6B7C" stroke="none" />)}
+      <path d="M150 74 L330 66 L380 70 L170 90 Z" fill={dark ? "#2A3642" : "#DCE3EA"} />
+      <rect x={210} y={58} width={16} height={22} rx={6} fill={dark ? "#2A3642" : "#C9D2DB"} />
+      <rect x={260} y={58} width={16} height={22} rx={6} fill={dark ? "#2A3642" : "#C9D2DB"} />
+      {[100, 125, 150, 175, 200, 225, 250, 275].map((cx) => <circle key={cx} cx={cx} cy={72} r={dark ? 5 : 4} fill={dark ? "#FFD27A" : "#5B6B7C"} stroke="none" />)}
     </g>
     {/* the break: the tail section torn away, tumbling */}
-    <g transform="translate(345 92) rotate(28)" fill="#EEF2F6" stroke="#5B6B7C" strokeWidth={3}>
+    <g transform="translate(345 92) rotate(28)" fill={dark ? "#141C24" : "#EEF2F6"} stroke={dark ? "#F4F8FC" : "#5B6B7C"} strokeWidth={dark ? 5 : 3}>
       <path d="M0 -24 L170 -22 L230 -70 L250 -70 L232 -18 L250 -6 L232 4 L170 22 L0 24 Z" />
     </g>
     {[0, 1, 2, 3, 4].map((i) => (
-      <rect key={i} x={312 + i * 11} y={70 + (i % 2) * 26} width={9} height={6} fill="#8796A6" transform={`rotate(${i * 37} ${316 + i * 11} ${73 + (i % 2) * 26})`} />
+      <rect key={i} x={312 + i * 11} y={70 + (i % 2) * 26} width={9} height={6} fill={dark ? "#F4F8FC" : "#8796A6"} transform={`rotate(${i * 37} ${316 + i * 11} ${73 + (i % 2) * 26})`} />
     ))}
   </svg>
 );
@@ -96,7 +98,7 @@ const SeatThumb: React.FC<Thumb04Props> = (p) => (
     <svg width={1280} height={720} style={{ position: "absolute", left: 0, top: 0 }}>
       <path d="M1210 0 L1170 70 L1192 74 L1140 160 L1162 162 L1120 240" fill="none" stroke="#FFFFFF" strokeWidth={6} strokeLinejoin="round" style={{ filter: "drop-shadow(0 0 10px #CFE3FF) drop-shadow(0 0 22px #9CC2FF)" }} />
     </svg>
-    <Electra x={700} y={30} w={430} rot={-6} />
+    <Electra x={665} y={24} w={480} rot={-6} dark />
     <SeatRow x={830} y={290} w={190} rot={-24} />
     {[0, 1, 2].map((i) => (
       <div key={i} style={{ position: "absolute", left: 905 + i * 34, top: 200 + i * 8, width: 5, height: 90, borderRadius: 4, background: "linear-gradient(180deg, rgba(255,255,255,0), rgba(255,255,255,0.9))", rotate: "-24deg" }} />
