@@ -98,10 +98,16 @@ def design(tl):
         C("SX02", "sfx", W("thunder_close_01.flac"), L("c02", "e", 0.08), None, -8.0, 0.0, 1.5, -6.0,
           "a closer crack in the gap after c02 (rolls under 'Two nights ago')", hit=0.05),
         # creator 8 Dec: the lightning in the opening picture (CANOPY_FALL flashes at ~2.5 s and ~5.4 s) now has its crack
-        C("SX00", "sfx", W("thunder_close_01.flac"), H("1", "s", 2.50, T(2.50)), None, -5.0, 0.0, 1.5, -6.0,
-          "the first flash in the clouds (picture: CANOPY_FALL ~2.5 s): a close crack, then the roll", hit=0.05, sync="picture"),
-        C("SX00b", "sfx", W("thunder_close_01.flac"), H("1", "s", 5.42, T(5.42)), None, -10.0, 0.0, 1.2, -6.0,
-          "the second flash (~5.4 s): a further crack, a little lower", hit=0.05, rate=(0.9, 0.9), sync="picture"),
+        # creator 8 Dec (2): "can't hear" -- thunder_close_01 is only -37 LUFS (a bare transient), so each flash now gets the
+        # new dense thunder_crack_0x (-21 LUFS, make_sfx) plus the loud body of thunder_far (-15.5 LUFS), almost no duck
+        C("SX00", "sfx", W("thunder_crack_01.flac"), H("1", "s", 2.50, T(2.50)), None, -1.0, 0.0, 1.5, -1.0,
+          "the first flash in the clouds (picture: CANOPY_FALL ~2.5 s): a close crack", hit=0.0, sync="picture"),
+        C("SX00t", "sfx", W("thunder_far_01.flac"), H("1", "s", 2.48, T(2.48)), None, -3.0, 0.0, 2.0, -2.0,
+          "under the first crack: the thunder's body and roll, loud", sync="picture"),
+        C("SX00b", "sfx", W("thunder_crack_02.flac"), H("1", "s", 5.42, T(5.42)), None, -4.0, 0.0, 1.2, -1.0,
+          "the second flash (~5.4 s): a further crack", hit=0.0, rate=(0.9, 0.9), sync="picture"),
+        C("SX00c", "sfx", W("thunder_far_02.flac"), H("1", "s", 5.40, T(5.40)), None, -6.0, 0.0, 2.0, -2.0,
+          "the second roll, a little further off", sync="picture"),
         # c06 is said into silence (nothing scheduled until c07)
 
         # ---------------------------------------------------------------- promise + title
@@ -128,24 +134,42 @@ def design(tl):
           why="Lima: a quiet room, far traffic"),
 
         # ---------------------------------------------------------------- the flight
-        C("A05", "ambience", W("cabin_drone_01.flac"), L("s18", "s", -0.7), BREAK, -6.0, 1.5, 0.01, -9.0,
+        C("A05", "ambience", W("cabin_drone_01.flac"), L("s18", "s", -0.7), BREAK, -4.0, 1.5, 0.01, -7.0,
           "[MUSIC IN: pulse] Electra cabin: four turboprops through the hull, rising +3 dB; CUT DEAD on the break-up", ramp=3.0,
           sync="picture"),
-        C("SX04", "sfx", W("turbulence_01.flac"), L("s20", "s", 0.3), BREAK, -8.0, 1.2, 0.01, -7.0,
+        C("SX04", "sfx", W("turbulence_01.flac"), L("s20", "s", 0.3), BREAK, -5.0, 1.2, 0.01, -4.0,
           "'they fly into black cloud': buffets, airframe rattles, building +6 dB; cut on the break-up (creator 8 Dec: +3 dB, more intense)", ramp=6.0),
-        C("SX04b", "sfx", W("turbulence_01.flac"), H("30", "s", 0.0, L("s21", "s", -0.2)), BREAK, -12.0, 0.8, 0.01, -7.0,
+        C("SX04b", "sfx", W("turbulence_01.flac"), H("30", "s", 0.0, L("s21", "s", -0.2)), BREAK, -6.0, 0.8, 0.01, -3.0,
           "a second, rougher layer of buffeting from the storm shot (#30) to the break-up", offset=7.0, rate=(0.85, 0.85), ramp=4.0,
           sync="picture"),
-        C("SX05", "sfx", W("parcels_fall_01.flac"), P("s21", "Christmas presents fall"), None, -10.0, 0.0, 0.6, -5.0,
+        C("SX05", "sfx", W("parcels_fall_01.flac"), P("s21", "Christmas presents fall"), None, -5.0, 0.0, 0.6, -3.0,
           "'Christmas presents fall from above the seats': parcels thud and slide", hit=0.1),
-        # creator 8 Dec: the cracks now land on the flashes in CABIN_STORM (#30: 2.97 s, 6.47 s; the wing flash at 8.86 s)
-        C("SX06", "sfx", W("thunder_close_01.flac"), H("30", "s", 2.97, P("s21", "Lightning flashes", "s", -0.1)), None, -6.0, 0.0, 1.0, -6.0,
-          "'Lightning flashes all around them': a close crack through the hull, on the first flash", hit=0.05, sync="picture"),
-        C("SX06b", "sfx", W("thunder_far_02.flac"), H("30", "s", 6.47, P("s21", "Lightning flashes", "s", 3.4)), None, -8.0, 0.0, 1.0, -6.0,
-          "the next flash: thunder rolling round the hull", sync="picture"),
-        C("SX07", "sfx", W("lightning_wing_01.flac"), H("30", "s", 8.86, L("s22", "e", 0.05)), None, -4.0, 0.0, 1.0, -4.0,
-          "'a bright light on the wing': the strike, a white-noise flash and a dry crack (picture: the flash on the wing)",
+        # creator 8 Dec (2): "more intense, look at the visuals". CABIN_STORM (#30) shows the presents tumbling out of the
+        # bins in the first ~2.5 s, then lightning at the window on every flash (2.97, 3.46, 4.82, 6.47, 8.37 s) and the
+        # white-out on the wing (8.86 s). Each flash gets a crack at full level over thunder_far's body; small ducks only.
+        C("SX05b", "sfx", W("parcels_fall_01.flac"), H("30", "s", 0.9, P("s21", "Christmas presents fall", "s", -1.0)), None, -6.0, 0.0, 0.6, -3.0,
+          "the presents tumbling out of the bins on screen (#30 ~1 s)", hit=0.1, rate=(0.92, 0.92), pan=-0.25, sync="picture"),
+        C("SX06", "sfx", W("thunder_crack_01.flac"), H("30", "s", 2.97, P("s21", "Lightning flashes", "s", -0.1)), None, -1.0, 0.0, 1.0, -2.0,
+          "'Lightning flashes all around them': a close crack through the hull, on the first flash", hit=0.0, sync="picture"),
+        C("SX06t", "sfx", W("thunder_far_01.flac"), H("30", "s", 2.95, P("s21", "Lightning flashes", "s", -0.12)), None, -3.0, 0.0, 1.5, -3.0,
+          "the first flash's thunder, through the hull", sync="picture"),
+        C("SX06c", "sfx", W("thunder_crack_02.flac"), H("30", "s", 3.46, P("s21", "Lightning flashes", "s", 0.4)), None, -5.0, 0.0, 1.0, -2.0,
+          "a second crack right behind it (flash at 3.46 s)", hit=0.0, rate=(1.08, 1.08), pan=0.3, sync="picture"),
+        C("SX06d", "sfx", W("thunder_crack_01.flac"), H("30", "s", 4.82, P("s21", "Lightning flashes", "s", 1.8)), None, -4.0, 0.0, 1.0, -2.0,
+          "the window lights up again (4.82 s)", hit=0.0, rate=(0.95, 0.95), pan=-0.3, sync="picture"),
+        C("SX06b", "sfx", W("thunder_far_02.flac"), H("30", "s", 6.47, P("s21", "Lightning flashes", "s", 3.4)), None, -3.0, 0.0, 1.0, -3.0,
+          "the bolt past the engine (6.47 s): thunder rolling round the hull", sync="picture"),
+        C("SX06e", "sfx", W("thunder_crack_02.flac"), H("30", "s", 6.47, P("s21", "Lightning flashes", "s", 3.4)), None, -2.0, 0.0, 1.0, -2.0,
+          "its crack", hit=0.0, sync="picture"),
+        C("SX06f", "sfx", W("thunder_crack_01.flac"), H("30", "s", 8.37, L("s22", "e", -0.45)), None, -3.0, 0.0, 1.0, -2.0,
+          "the bolt by the propeller (8.37 s)", hit=0.0, rate=(1.05, 1.05), pan=0.2, sync="picture"),
+        C("SX07", "sfx", W("lightning_wing_01.flac"), H("30", "s", 8.86, L("s22", "e", 0.05)), None, 6.0, 0.0, 1.0, -1.0,
+          "'a bright light on the wing': the strike, a white-noise flash and a dry crack (picture: the white-out on the wing)",
           hit=0.03, sync="picture"),
+        C("SX07t", "sfx", W("thunder_far_01.flac"), H("30", "s", 8.84, L("s22", "e", 0.03)), None, -1.0, 0.0, 1.0, -2.0,
+          "the wing strike's body: the loudest thunder of the film, cut by the break-up", sync="picture"),
+        C("SX07c", "sfx", W("thunder_crack_02.flac"), H("30", "s", 8.86, L("s22", "e", 0.05)), None, 0.0, 0.0, 1.0, -1.0,
+          "the wing strike's crack: dense rip and boom on the white-out", hit=0.0, sync="picture"),
 
         # ---------------------------------------------------------------- 3. the fall
         C("SX08", "sfx", W("breakup_01.flac"), BREAK, None, -2.0, 0.0, 0.8, -3.0,
@@ -303,10 +327,11 @@ def design(tl):
           "pushing through the thicket: her breath with the leaves", offset=5.0),
         C("BR5", "foley", W("breath_strain_01.flac"), H("80", "s", 0.2, L("b07", "s", 0.0)), L("b08", "s", 0.0), -17.0, 0.6, 0.8, 0.0,
           "she staggers up the sand to the boat: ragged breathing", offset=9.0, sync="picture"),
-        C("FLY1", "foley", W("flies_01.flac"), H("80", "s", 1.5, L("b07", "s", 1.5)), L("b08", "s", 0.3), -19.0, 1.0, 1.0, 0.0,
-          "'maggots in the wound': flies around her, low (nothing shown)", pan=0.2, sync="picture"),
-        C("FLY2", "foley", W("flies_01.flac"), H("83", "s", 0.0, L("b11", "s", -0.1)), L("b12", "e", 0.5), -15.0, 0.5, 1.2, 0.0,
-          "the fuel and the wound: flies circling close (picture: WOUND_FUEL)", offset=4.0, sync="picture"),
+        # creator 8 Dec (2): "can't hear the fly sound properly" -- moved from foley (9 dB voice guard) to the sfx layer, louder
+        C("FLY1", "sfx", W("flies_01.flac"), H("80", "s", 1.5, L("b07", "s", 1.5)), L("b08", "s", 0.3), -7.0, 1.0, 1.0, -2.0,
+          "'maggots in the wound': flies around her (nothing shown)", pan=0.2, sync="picture"),
+        C("FLY2", "sfx", W("flies_01.flac"), H("83", "s", -0.5, L("b11", "s", -0.6)), L("b12", "e", 0.5), -2.0, 0.4, 1.2, -1.0,
+          "the fuel and the wound: flies circling close, clearly heard (picture: WOUND_FUEL)", offset=4.0, sync="picture"),
         C("BR6", "foley", W("breath_pain_01.flac"), H("83", "s", 1.8, L("b11", "s", 1.7)), None, -15.0, 0.0, 0.4, 0.0,
           "the fuel hits her arm: a sharp inhale through the teeth, a shaking exhale (picture: WOUND_FUEL ~2 s)", hit=0.05, sync="picture"),
 

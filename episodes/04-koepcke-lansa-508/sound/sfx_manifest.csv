@@ -49,6 +49,8 @@ gen/sub_hit_soft_01.flac,stings,5.00,-16.5,-1.0,no,4472,"soft low boom, no trans
 gen/tension_drone_01.flac,stings,30.00,-23.0,-13.5,yes,4473,"tension drone: C sub, a C/Db rub, moving low air, faint high cluster; 30 s loop"
 gen/thicket_01.flac,forest,5.50,-14.2,-1.0,no,4434,"pushing through a thicket: leaves brush past, a twig snaps, ~5 s [sync=0.0]"
 gen/thunder_close_01.flac,storm,6.00,-37.3,-1.0,no,4413,"close thunder: a crack at 0.05 s, then the roll [sync=0.05]"
+gen/thunder_crack_01.flac,storm,6.00,-21.0,-1.0,no,4421,"close lightning strike: dense crackling rip + sizzle + boom, then the roll [sync=0.0]"
+gen/thunder_crack_02.flac,storm,6.00,-21.3,-1.0,no,4422,"close lightning strike: dense crackling rip + sizzle + boom, then the roll [sync=0.0]"
 gen/thunder_far_01.flac,storm,7.00,-15.5,-1.0,no,4411,"distant rolling thunder, 7 s [sync=0.0]"
 gen/thunder_far_02.flac,storm,9.00,-15.6,-1.0,no,4412,"distant rolling thunder, 9 s [sync=0.0]"
 gen/trickle_01.flac,water,45.00,-23.0,-7.8,yes,4420,"THE WATER MOTIF 1: a thin trickle over roots (small bright bubbles), 45 s loop"

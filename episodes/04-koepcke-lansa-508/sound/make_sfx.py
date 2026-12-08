@@ -205,6 +205,27 @@ def fam_storm():
         write(f"thunder_far_{v:02d}", thunder(rng, L, False, lp), "storm", f"distant rolling thunder, {L:.0f} s [sync=0.0]", 4410 + v, mode="oneshot")
     rng = np.random.default_rng(4413)
     write("thunder_close_01", thunder(rng, 6.0, True, 900), "storm", "close thunder: a crack at 0.05 s, then the roll [sync=0.05]", 4413, mode="oneshot")
+    # creator 8 Dec (2): thunder_close_01's crack is a few sparse clicks (-37 LUFS), lost under wind and the limiter.
+    # A real close strike: a dense crackling rip (0.3 s), a white sizzle, a chest boom sweeping down, then the roll.
+    for v in (1, 2):
+        rng = np.random.default_rng(4420 + v)
+        L = 6.0
+        n = secs(L)
+        t = np.arange(n) / SR
+        imp = np.zeros(n)
+        k = rng.poisson(4000 * 0.32)
+        pos = (rng.gamma(1.3, 0.06, k) * SR).astype(int)
+        pos = pos[pos < secs(0.5)]
+        imp[pos] = rng.exponential(1, len(pos)) * rng.choice([-1, 1], len(pos))
+        rip = sos(sos(imp, "highpass", 400, 2), "lowpass", 7000, 2) * 2.2
+        sizzle = sos(rng.standard_normal(n), "highpass", 1000, 2) * env_ad(n, 0.002, 0.14) * 0.9
+        f = 75 * np.exp(-t / 0.25) + 32
+        boom = np.sin(2 * np.pi * np.cumsum(f) / SR) * env_ad(n, 0.004, 0.7) * 1.4
+        boom += sos(rng.standard_normal(n), "lowpass", 160, 4) * env_ad(n, 0.01, 0.9) * 2.5
+        roll = thunder(rng, L, False, 750)[:, 0] * np.clip((t - 0.25) / 0.4, 0, 1) * 1.2
+        x = rip + sizzle + boom + roll[:n]
+        write(f"thunder_crack_{v:02d}", fade(room(x, rng, 1.8, 0.4, 1.5), 0.0, 1.2), "storm",
+              "close lightning strike: dense crackling rip + sizzle + boom, then the roll [sync=0.0]", 4420 + v, mode="oneshot")
     # lightning on the wing: electric tear + flash + fuselage ring
     rng = np.random.default_rng(4414)
     n = secs(3.0)

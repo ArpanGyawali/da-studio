@@ -198,7 +198,7 @@ export const RemotionRoot: React.FC = () => {
           width={1920}
           height={1080}
           defaultProps={{
-            audioSrc: "episodes/04/sound/ep04_mix_v4.wav",
+            audioSrc: "episodes/04/sound/ep04_mix_v5b.wav",
           }}
         />
         {/* PRIVATE REVIEW CUT, never published: edit/edl_review.json (build_edl.py --review), watermarked. */}
@@ -2397,12 +2397,12 @@ export const RemotionRoot: React.FC = () => {
         />
       </Folder>
       <Folder name="Thumbnails-Ep04">
-        <Still id="Thumb04-A-1of92" component={Thumb04} schema={thumb04Schema} width={1280} height={720}
-          defaultProps={{ variant: "seat", lines: ["1 OF", "92"], accent: "92" }} />
+        <Still id="Thumb04-A-1Alive92" component={Thumb04} schema={thumb04Schema} width={1280} height={720}
+          defaultProps={{ variant: "seat", lines: ["1 ALIVE", "OF 92"], accent: "1 ALIVE" }} />
         <Still id="Thumb04-B-FollowWater" component={Thumb04} schema={thumb04Schema} width={1280} height={720}
           defaultProps={{ variant: "map", lines: ["FOLLOW", "THE WATER"], accent: "THE WATER" }} />
-        <Still id="Thumb04-C-AloneAt17" component={Thumb04} schema={thumb04Schema} width={1280} height={720}
-          defaultProps={{ variant: "face", lines: ["ALONE", "AT 17"], accent: "AT 17" }} />
+        <Still id="Thumb04-C-Alone11Days" component={Thumb04} schema={thumb04Schema} width={1280} height={720}
+          defaultProps={{ variant: "face", lines: ["ALONE", "11 DAYS"], accent: "11 DAYS" }} />
       </Folder>
       <Folder name="Thumbnails-v2">
         {(["watch", "storm", "night", "climberTime", "climberWait"] as const).map((v, i) => (

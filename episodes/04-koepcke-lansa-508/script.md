@@ -96,20 +96,21 @@ no narration) `[DROP MUSIC]` `[NO MUSIC]` `[ROOM]` `[QUESTION]`. Strip all cues 
 
 ---
 
-## Title and thumbnail (decided 8 Dec, v2: built to the playbook's 29 Nov rules and craft_watch_study §6)
-- **YouTube title:** **She Survived a 3 km Fall Into the Amazon. Then She Wouldn't Take the Boat** (73; the first 40
-  characters carry the searched premise; the second sentence is the held-back "why?", which the video itself promises
-  at ~1:45, r03 "She will not take it."; true: b14, S1/S2). Title tests: (2) "17, Alone in the Amazon, She Found a Boat.
-  She Didn't Take It."; (3) "She Fell 3 km Into the Amazon. The Hard Part Came Next". Name in the description's first
-  line ("LANSA 508 · Juliane Koepcke").
-- **Title card line:** "The Boat She Wouldn't Take" (DECISION ALTITUDE · PRESENTS · LANSA 508 · 1971).
+## Title and thumbnail (decided 8 Dec, v3: creator's notes -- drop the boat from the title, "1 ALIVE OF 92", a denser and
+## more dangerous forest, the red path on the river)
+- **YouTube title:** **At 17, She Survived a 3 km Fall Into the Amazon** (47; creator's wording: age + fall + place, the
+  searched premise only, no boat; the walk is left for the video). Title tests: (2) "She Was 17 When She Fell 3 km
+  Into the Amazon"; (3) "She Fell 3 km Into the Amazon. The Hard Part Came Next". Name in the description's first line
+  ("LANSA 508 · Juliane Koepcke"). v2's boat title ("…Then She Wouldn't Take the Boat") retired.
+- **Title card line:** "The Girl Who Survived the Amazon Alone" (DECISION ALTITUDE · PRESENTS · LANSA 508 · 1971).
 - **Thumbnails, Test & Compare, 3 genuinely different** (`remotion/src/Ep04/Thumb04.tsx` -> `visuals/Thumb04-*.png`):
-  A **"1 OF 92"** (main): a drawn Electra breaking apart high over a bright real canopy (M06g), one seat row circled red
-  (the "1 SURVIVOR" cutaway pattern; the survival is the famous premise, rule 4). B **"FOLLOW THE WATER"**: the 1952
-  topo sheet (M03, public domain), an illustrative dotted path from an X down to the Pachitea, yellow arrow (geography as
-  hero). C **"ALONE AT 17"**: Juliane in 2019 (M12b, Cancillería del Perú, CC BY-SA 2.0), the bright forest (real
-  person as the anchor). Daylight, 2-3 words, readable at 168x94 (checked). None repeats the title's words.
-  Credits for the description: M06g (CC BY-SA), M03 (US Army Map Service, public domain), M12b (CC BY-SA 2.0).
+  A **"1 ALIVE / OF 92"** (main): a drawn Electra breaking apart in a storm over the film's own dense, dark canopy and
+  flooded river (AI_CLIP_CANOPY_FALL at 6.6 s, a place, no person; saved as stills/T04_storm-canopy_*.jpg), lightning,
+  one seat row circled red. B **"FOLLOW THE WATER"**: the 1952 topo sheet (M03, public domain), the red dotted path now
+  traced ON the Pachitea's channel (from the sheet's blue pixels) downstream to the top edge, arrowhead (illustrative,
+  not her surveyed route). C **"ALONE / 11 DAYS"**: Juliane in 2019 (M12b, Cancillería del Perú, CC BY-SA 2.0), the
+  bright forest (was "ALONE AT 17"; changed because the new title carries "17"). None repeats the title's words.
+  Credits for the description: M03 (US Army Map Service, public domain), M12b (CC BY-SA 2.0), M06g (CC BY-SA; C only).
 
 ## Titles (v6, audit 4 Dec: search words + what is new; her name in the title or the first description line)
 1. **She Fell 3 km Into the Amazon. The Hard Part Came Next** (54) — the fall is the search hook; the promise is the

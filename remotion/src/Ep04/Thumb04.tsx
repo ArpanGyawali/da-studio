@@ -85,38 +85,47 @@ const SeatRow: React.FC<{ x: number; y: number; w: number; rot: number }> = ({ x
   </svg>
 );
 
+// v3 (creator 8 Dec): "make the forest below dense and more dangerous". The ground is now the episode's own storm
+// shot (AI_CLIP_CANOPY_FALL at 6.6 s, a place, no person): storm cloud over an unbroken dark canopy and a flooded river.
 const SeatThumb: React.FC<Thumb04Props> = (p) => (
-  <AbsoluteFill style={{ background: "linear-gradient(180deg, #2E7FD0 0%, #6FB3EA 45%, #CFE8F7 72%)", overflow: "hidden" }}>
-    {/* real canopy (Panguana 2004, CC BY-SA) as the ground, bright and green */}
-    <Img src={staticFile(`${S}M06g_Panguana-Lupuna-2004-1.jpg`)} style={{ position: "absolute", left: 0, top: 330, width: 1280, height: 560, objectFit: "cover", objectPosition: "50% 78%", filter: "saturate(1.35) brightness(1.05) contrast(1.1)", WebkitMaskImage: "linear-gradient(180deg, transparent 0%, #000 22%)" }} />
-    <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(207,232,247,0) 44%, rgba(220,238,250,0.5) 52%, rgba(207,232,247,0) 62%)" }} />
-    <Electra x={720} y={40} w={430} rot={-6} />
-    <SeatRow x={830} y={300} w={190} rot={-24} />
-    {/* fall streaks above the seats */}
+  <AbsoluteFill style={{ backgroundColor: "#0B1A10", overflow: "hidden" }}>
+    <Img src={staticFile(`${S}T04_storm-canopy_CANOPY_FALL-6.6s.jpg`)} style={{ position: "absolute", left: -40, top: -10, width: 1360, height: 765, objectFit: "cover", filter: "contrast(1.25) saturate(1.3) brightness(1.08)" }} />
+    {/* the storm sky lifted so the aircraft reads; the canopy kept deep */}
+    <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(200,215,230,0.28) 0%, rgba(200,215,230,0.08) 22%, rgba(0,0,0,0) 30%, rgba(0,10,4,0.25) 100%)" }} />
+    {/* a lightning bolt in the cloud behind the aircraft */}
+    <svg width={1280} height={720} style={{ position: "absolute", left: 0, top: 0 }}>
+      <path d="M1210 0 L1170 70 L1192 74 L1140 160 L1162 162 L1120 240" fill="none" stroke="#FFFFFF" strokeWidth={6} strokeLinejoin="round" style={{ filter: "drop-shadow(0 0 10px #CFE3FF) drop-shadow(0 0 22px #9CC2FF)" }} />
+    </svg>
+    <Electra x={700} y={30} w={430} rot={-6} />
+    <SeatRow x={830} y={290} w={190} rot={-24} />
     {[0, 1, 2].map((i) => (
-      <div key={i} style={{ position: "absolute", left: 905 + i * 34, top: 210 + i * 8, width: 5, height: 90, borderRadius: 4, background: "linear-gradient(180deg, rgba(255,255,255,0), rgba(255,255,255,0.9))", rotate: "-24deg" }} />
+      <div key={i} style={{ position: "absolute", left: 905 + i * 34, top: 200 + i * 8, width: 5, height: 90, borderRadius: 4, background: "linear-gradient(180deg, rgba(255,255,255,0), rgba(255,255,255,0.9))", rotate: "-24deg" }} />
     ))}
     {/* the one focal point */}
-    <div style={{ position: "absolute", left: 790, top: 270, width: 280, height: 230, borderRadius: "50%", border: `9px solid ${RED}`, boxShadow: "0 0 0 3px rgba(0,0,0,0.25)" }} />
-    <Words lines={p.lines} accent={p.accent} size={210} left={56} top={150} color={YELLOW} />
+    <div style={{ position: "absolute", left: 790, top: 260, width: 280, height: 230, borderRadius: "50%", border: `9px solid ${RED}`, boxShadow: "0 0 0 3px rgba(0,0,0,0.35), 0 0 30px rgba(232,53,43,0.5)" }} />
+    <Words lines={p.lines} accent={p.accent} size={165} left={46} top={190} color={YELLOW} />
   </AbsoluteFill>
 );
+
+// the Pachitea's channel on the Puerto Inca sheet as placed below (traced by script, 10 px steps)
+const RIVER_PATH =
+  "M450 536 L444 527 L437 520 L428 515 L420 510 L411 505 L402 500 L395 494 L388 486 L384 477 L383 467 L384 457 L388 448 L394 440 L401 434 L410 428 L419 424 L428 420 L438 418 L448 417 L458 416 L468 415 L477 412 L484 405 L484 395 L483 385 L488 376 L496 371 L504 365 L510 357 L514 348 L516 338 L518 328 L522 319 L529 312 L538 308 L548 306 L558 305 L568 304 L577 299 L584 292 L589 284 L593 275 L597 266 L601 256 L604 247 L606 237 L606 227 L605 217 L605 207 L605 197 L605 187 L604 177 L604 167 L605 157 L603 147 L600 138 L596 128 L592 119 L589 110 L586 100 L581 91 L577 82 L576 72 L577 62 L584 55 L594 53 L604 53 L614 52 L624 51 L634 50 L643 51 L653 53 L662 57 L669 65 L672 74 L674 84 L679 93 L685 101 L691 108 L699 115 L708 119 L717 119 L725 113 L728 103 L727 93 L726 83 L725 74 L724 64 L723 54 L721 44 L719 38";
 
 const MapThumb: React.FC<Thumb04Props> = (p) => (
   <AbsoluteFill style={{ backgroundColor: "#DDEBD5", overflow: "hidden" }}>
     {/* US Army Map Service 1952, Puerto Inca sheet (public domain): the Pachitea meanders down the left */}
     <Img src={staticFile(`${S}M03_Puerto-Inca-1952-100k_3840.jpg`)} style={{ position: "absolute", left: -260, top: -120, width: 2200, height: "auto", filter: "saturate(1.5) contrast(1.15) brightness(1.02)" }} />
     <AbsoluteFill style={{ background: "linear-gradient(90deg, rgba(10,30,20,0.0) 0%, rgba(10,30,20,0.0) 55%, rgba(10,30,20,0.0) 100%)" }} />
-    {/* an illustrative path (not a surveyed route): from the hills, down a stream, to the big river */}
+    {/* v3 (creator 8 Dec): the red path now runs ON the river -- traced from the sheet's own blue (river) pixels, a
+        cost-weighted shortest path kept to the channel's centre, downstream (north) to the top edge. Illustrative, not
+        her surveyed route. */}
     <svg width={1280} height={720} style={{ position: "absolute", left: 0, top: 0 }}>
-      <path d="M1140 330 C1080 360 1040 420 960 430 S800 450 720 470 S600 470 548 455" fill="none" stroke={RED} strokeWidth={11} strokeDasharray="4 22" strokeLinecap="round" />
-      <path d="M1122 312 L1158 348 M1158 312 L1122 348" stroke={RED} strokeWidth={11} strokeLinecap="round" />
+      <path d={RIVER_PATH} fill="none" stroke="rgba(0,0,0,0.35)" strokeWidth={17} strokeDasharray="2 22" strokeLinecap="round" strokeLinejoin="round" />
+      <path d={RIVER_PATH} fill="none" stroke={RED} strokeWidth={12} strokeDasharray="2 22" strokeLinecap="round" strokeLinejoin="round" />
+      <circle cx={450} cy={536} r={15} fill={RED} stroke="#FFFFFF" strokeWidth={4} />
+      <path d="M712 0 L694 38 L734 34 Z" fill={RED} stroke="#FFFFFF" strokeWidth={4} strokeLinejoin="round" />
     </svg>
-    {/* yellow arrow onto the river (the Pachitea bend) */}
-    <svg width={220} height={140} style={{ position: "absolute", left: 325, top: 432, rotate: "-30deg" }} viewBox="0 0 220 140">
-      <path d="M10 30 L150 70 L140 40 L210 90 L120 120 L135 92 L5 60 Z" fill={YELLOW} stroke="#1A1A1A" strokeWidth={5} strokeLinejoin="round" />
-    </svg>
-    <Words lines={p.lines} accent={p.accent} size={150} left={50} top={50} color={YELLOW} />
+    <Words lines={p.lines} accent={p.accent} size={108} left={612} top={505} color={YELLOW} />
   </AbsoluteFill>
 );
 
