@@ -98,10 +98,17 @@ no narration) `[DROP MUSIC]` `[NO MUSIC]` `[ROOM]` `[QUESTION]`. Strip all cues 
 
 ## Title and thumbnail (decided 8 Dec, v3: creator's notes -- drop the boat from the title, "1 ALIVE OF 92", a denser and
 ## more dangerous forest, the red path on the river)
-- **YouTube title:** **At 17, She Survived a 3 km Fall Into the Amazon** (47; creator's wording: age + fall + place, the
-  searched premise only, no boat; the walk is left for the video). Title tests: (2) "She Was 17 When She Fell 3 km
-  Into the Amazon"; (3) "She Fell 3 km Into the Amazon. The Hard Part Came Next". Name in the description's first line
-  ("LANSA 508 · Juliane Koepcke"). v2's boat title ("…Then She Wouldn't Take the Boat") retired.
+- **YouTube title (final, creator 8 Dec):** **At 17, She Fell 3 km Into the Amazon. The Hard Part Came Next** (61). Age
+  hook + searched premise up front (survives truncation), the open loop at the end promises the walk, which is what the
+  film is about. Never says she survived (thumbnail A carries that); repeats no thumbnail word. Name in the
+  description's first line ("LANSA 508 · Juliane Koepcke"). Retired: v2's boat title; "At 17, She Survived a 3 km Fall
+  Into the Amazon" (kept as the title-test challenger); "She Fell 3 km Into the Amazon. The Hard Part Came Next".
+- **Upload plan (Test & Compare runs one kind of test at a time):**
+  1. At upload: the title above, fixed; **thumbnail test A / B / C** (thumbnail-only, not combinations, so the winner
+     is unambiguous). A is the default.
+  2. When it finishes: keep the winning thumbnail; **title test** of the final title vs "At 17, She Survived a 3 km
+     Fall Into the Amazon".
+  3. Log both results in the playbook (what kind of thumbnail hook and title shape won).
 - **Title card line:** "The Girl Who Survived the Amazon Alone" (DECISION ALTITUDE · PRESENTS · LANSA 508 · 1971).
 - **Thumbnails, Test & Compare, 3 genuinely different** (`remotion/src/Ep04/Thumb04.tsx` -> `visuals/Thumb04-*.png`):
   A **"1 ALIVE / OF 92"** (main): a drawn Electra breaking apart in a storm over the film's own dense, dark canopy and
