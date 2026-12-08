@@ -2397,10 +2397,12 @@ export const RemotionRoot: React.FC = () => {
         />
       </Folder>
       <Folder name="Thumbnails-Ep04">
-        <Still id="Thumb04-A-AloneAt17" component={Thumb04} schema={thumb04Schema} width={1280} height={720}
-          defaultProps={{ image: "episodes/04/stills/M09b_View_of_Pachitea_river.jpg", lines: ["ALONE", "AT 17"], accent: "AT 17", focusX: 70 }} />
-        <Still id="Thumb04-B-AloneAmazon" component={Thumb04} schema={thumb04Schema} width={1280} height={720}
-          defaultProps={{ image: "episodes/04/stills/M09b_View_of_Pachitea_river.jpg", lines: ["ALONE IN", "THE AMAZON"], accent: "THE AMAZON", focusX: 40 }} />
+        <Still id="Thumb04-A-1of92" component={Thumb04} schema={thumb04Schema} width={1280} height={720}
+          defaultProps={{ variant: "seat", lines: ["1 OF", "92"], accent: "92" }} />
+        <Still id="Thumb04-B-FollowWater" component={Thumb04} schema={thumb04Schema} width={1280} height={720}
+          defaultProps={{ variant: "map", lines: ["FOLLOW", "THE WATER"], accent: "THE WATER" }} />
+        <Still id="Thumb04-C-AloneAt17" component={Thumb04} schema={thumb04Schema} width={1280} height={720}
+          defaultProps={{ variant: "face", lines: ["ALONE", "AT 17"], accent: "AT 17" }} />
       </Folder>
       <Folder name="Thumbnails-v2">
         {(["watch", "storm", "night", "climberTime", "climberWait"] as const).map((v, i) => (

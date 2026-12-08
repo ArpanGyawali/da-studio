@@ -273,7 +273,7 @@ const CARDS: Record<string, Item04> = {
     component: "TitleCard04",
     type: "full",
     seconds: 7.0,
-    props: { kicker: "Decision Altitude", presents: "Presents", title: "LANSA 508", subtitle: "1971", line: "The Hard Part Came Next", lineAt: 1.4, note: "Audio also in Hindi (हिंदी)", noteAt: 2.5, durationSeconds: 7.0 },
+    props: { kicker: "Decision Altitude", presents: "Presents", title: "LANSA 508", subtitle: "1971", line: "The Boat She Wouldn't Take", lineAt: 1.4, note: "Audio also in Hindi (हिंदी)", noteAt: 2.5, durationSeconds: 7.0 },
   },
   // #3 one small line over the dark texture
   "Ep04-Card-3": {
