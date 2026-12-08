@@ -124,6 +124,12 @@ Files in `footage/stock/` (gitignored, 4K originals). Shortlist and alternatives
 
 | File | Use | Source URL | Licence | Credit line |
 | --- | --- | --- | --- | --- |
+| ep04_flies_BSB0822.wav (1:13) | flies at #80 and WOUND_FUEL (since 8 Dec; replaces synthesized flies) | https://bigsoundbank.com/many-flies-s0822.html | CC0 | "Many flies", Joseph Sardin, BigSoundBank #822 (credit optional) |
+| ep04_trickle_BSB0864.wav (1:25) | water motif 1, trickle_01 (W1, W6) | https://bigsoundbank.com/brooklet-s0864.html | CC0 | "Brooklet", Joseph Sardin, BigSoundBank #864 |
+| ep04_creek_BSB1354.wav (1:45) | water motif 2, creek_01 (W2) | https://bigsoundbank.com/small-stream-4-s1354.html | CC0 | "Small Stream #4", Joseph Sardin, BigSoundBank #1354 |
+| ep04_frogs_BSB0997.wav (1:31) | frogs_01 (A08, A08b; European pond chorus standing in) | https://bigsoundbank.com/frogs-1-s0997.html | CC0 | "Frogs #1", Joseph Sardin, BigSoundBank #997 |
+| ep04_smallplane_pass_BSB2478.wav (0:16) | smallplane_pass_01 (SX18, Weninger's low pass) | https://bigsoundbank.com/passage-of-small-propeller-plane-s2478.html | CC0 | "Passage of Small Propeller Plane", Joseph Sardin, BigSoundBank #2478 |
+| ep04_smallplane_away_BSB0501.wav (0:16) | smallplane_far_01 (SX16) | https://bigsoundbank.com/small-airplane-moving-away-s0501.html | CC0 | "Small airplane moving away", Joseph Sardin, BigSoundBank #501 |
 | ep04_hoatzin_XC251282.wav (0:39) | hoatzin calls: s10 plant, h01b–h02, h08 (since 8 Dec; high-passed 450 Hz, cut, far copy reverbed) | https://commons.wikimedia.org/wiki/File:Opisthocomus_hoazin_-_Hoatzin_XC251282.mp3 (xeno-canto 251282) | CC BY-SA 4.0 | "Hoatzin" by Niels Krabbe, xeno-canto XC251282, CC BY-SA 4.0 (edited) |
 | ~~ep04_hoatzin_XC1198671.wav~~ | no longer used (8 Dec): a boat engine and a voice-like sweep under the calls read as people talking | https://xeno-canto.org/1198671 | CC0 | — |
 | mixkit_2414.wav (1:24) | night forest with insects | https://mixkit.co/free-sound-effects/jungle/ | Mixkit Sound Effects Free License | Mixkit |

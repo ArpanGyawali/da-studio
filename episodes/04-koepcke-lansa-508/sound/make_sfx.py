@@ -103,6 +103,30 @@ def loop_bed(make, seconds, xf=4.0):
     return m1.loop_xfade(x, secs(seconds), secs(xf))
 
 
+def real_rec(fname, a=None, b=None, hp=None, lp=None):
+    """creator 8 Dec (3): real CC0 field recordings in place of synthesis where it matters. Returns stereo (a mono source is
+    widened with a 15 ms decorrelation), trimmed to [a, b] s and filtered; None if the file is not in footage/sfx."""
+    p = EXT / fname
+    if not p.exists():
+        print(f"  (missing {p}: synth used)")
+        return None
+    x = read48(p)
+    if x.ndim == 1 or x.shape[1] == 1:
+        x = x.reshape(-1)
+        x = np.stack([x, np.roll(x, secs(0.015))], 1)
+    x = x[secs(a or 0.0): secs(b) if b else None]
+    if hp:
+        x = m1.sos_filter(x, "highpass", hp, 2)
+    if lp:
+        x = m1.sos_filter(x, "lowpass", lp, 2)
+    return x
+
+
+def real_loop(fname, a, b, keep, xf=5.0, **kw):
+    x = real_rec(fname, a, b, **kw)
+    return None if x is None else m1.loop_xfade(x, secs(keep), secs(xf))
+
+
 def doppler_engine(rng, L, tc, h, v, tone_fn, bright=1.0, far_lp=900, near_lp=6000):
     """A source passing overhead: closest at tc s, height h m, speed v m/s. tone_fn(phase_rate_scale) builds the dry engine
     from a per-sample Doppler factor. Distance sets level (1/r) and a darker tone (air absorption + canopy)."""
@@ -344,12 +368,21 @@ def water(rng, seconds, rate, f_lo, f_hi, noise_band, noise_amp, surge=0.3, bub_
 
 
 def fam_water():
-    rng = np.random.default_rng(4420)
-    write("trickle_01", water(rng, 45, 70, 1400, 5200, [1200, 7000], 0.05, 0.25), "water",
-          "THE WATER MOTIF 1: a thin trickle over roots (small bright bubbles), 45 s loop", 4420, loop=True)
-    rng = np.random.default_rng(4421)
-    write("creek_01", water(rng, 45, 260, 500, 4200, [250, 6000], 0.18, 0.3), "water",
-          "THE WATER MOTIF 2: a forest creek, shallow and busy, 45 s loop", 4421, loop=True)
+    # creator 8 Dec (3): the water motif's first two steps are now real recordings (BigSoundBank, Joseph Sardin, CC0)
+    x = real_loop("ep04_trickle_BSB0864.wav", 2.0, 77.0, 70.0, hp=150)
+    if x is not None:
+        write("trickle_01", x, "water", "THE WATER MOTIF 1: a small brook, real (BigSoundBank #864 'Brooklet', J. Sardin, CC0); seamless 70 s loop", 0, loop=True)
+    else:
+        rng = np.random.default_rng(4420)
+        write("trickle_01", water(rng, 45, 70, 1400, 5200, [1200, 7000], 0.05, 0.25), "water",
+              "THE WATER MOTIF 1: a thin trickle over roots (small bright bubbles), 45 s loop", 4420, loop=True)
+    x = real_loop("ep04_creek_BSB1354.wav", 2.0, 102.0, 95.0, hp=60)
+    if x is not None:
+        write("creek_01", x, "water", "THE WATER MOTIF 2: a forest stream, real (BigSoundBank #1354 'Small Stream #4', J. Sardin, CC0); seamless 95 s loop", 0, loop=True)
+    else:
+        rng = np.random.default_rng(4421)
+        write("creek_01", water(rng, 45, 260, 500, 4200, [250, 6000], 0.18, 0.3), "water",
+              "THE WATER MOTIF 2: a forest creek, shallow and busy, 45 s loop", 4421, loop=True)
     rng = np.random.default_rng(4422)
 
     def river(n):
@@ -451,8 +484,12 @@ def walk(rng, kind, L, period, walkers=1):
 
 def fam_forest():
     rng = np.random.default_rng(4430)
-    write("frogs_01", loop_bed(lambda n: frog_chorus(rng, n), 45), "forest",
-          "rainforest frog chorus (pulsed trills, low croaks, tinks; 11 callers, panned and distanced), 45 s loop", 4430, loop=True)
+    x = real_loop("ep04_frogs_BSB0997.wav", 1.0, 88.0, 80.0, hp=250)   # hp: the waterfall's low end behind the pond
+    if x is not None:            # creator 8 Dec (3): real chorus (BigSoundBank #997 'Frogs #1', J. Sardin, CC0)
+        write("frogs_01", x, "forest", "frog chorus, real (BigSoundBank #997 'Frogs #1', J. Sardin, CC0); seamless 80 s loop", 0, loop=True)
+    else:
+        write("frogs_01", loop_bed(lambda n: frog_chorus(rng, n), 45), "forest",
+              "rainforest frog chorus (pulsed trills, low croaks, tinks; 11 callers, panned and distanced), 45 s loop", 4430, loop=True)
     rng = np.random.default_rng(4431)
 
     def roof(n):
@@ -588,10 +625,20 @@ def fam_engines():
     rng = np.random.default_rng(4453)
     single = lambda seed: prop_tone(80, 1, 0.0, (1, 0.7, 0.5, 0.35, 0.25, 0.18, 0.12), 0.5, seed)
     x = room(doppler_engine(rng, 12.0, 5.0, 900, 60, single(4453), 1.0, 700, 3500), rng, 1.6, 0.35)
-    write("smallplane_far_01", fade(x, 1.0, 2.0), "engines", "small single-engine plane, far pass [sync=5.0]", 4453, mode="oneshot")
-    rng = np.random.default_rng(4454)
-    x = room(doppler_engine(rng, 12.0, 4.5, 140, 55, single(4454), 1.3, 1200, 7000), rng, 1.2, 0.25)
-    write("smallplane_pass_01", fade(x, 0.6, 1.5), "engines", "small plane passing LOW over the canopy, closest at 4.5 s [sync=4.5]", 4454, mode="oneshot")
+    real_far = real_rec("ep04_smallplane_away_BSB0501.wav", lp=3000)
+    if real_far is not None:     # creator 8 Dec (3): real (BigSoundBank #501 'Small airplane moving away', J. Sardin, CC0)
+        write("smallplane_far_01", fade(real_far, 1.5, 2.0), "engines",
+              "small single-engine plane moving away, real, darkened (BigSoundBank #501, CC0) [sync=0.0]", 0, mode="oneshot")
+    else:
+        write("smallplane_far_01", fade(x, 1.0, 2.0), "engines", "small single-engine plane, far pass [sync=5.0]", 4453, mode="oneshot")
+    real_pass = real_rec("ep04_smallplane_pass_BSB2478.wav", hp=40)
+    if real_pass is not None:    # real (BigSoundBank #2478 'Passage of Small Propeller Plane', J. Sardin, CC0); closest ~6.5 s
+        write("smallplane_pass_01", fade(real_pass, 0.3, 1.5), "engines",
+              "small plane passing low, real (BigSoundBank #2478, CC0), closest at 6.5 s [sync=6.5]", 0, mode="oneshot")
+    else:
+        rng = np.random.default_rng(4454)
+        x = room(doppler_engine(rng, 12.0, 4.5, 140, 55, single(4454), 1.3, 1200, 7000), rng, 1.2, 0.25)
+        write("smallplane_pass_01", fade(x, 0.6, 1.5), "engines", "small plane passing LOW over the canopy, closest at 4.5 s [sync=4.5]", 4454, mode="oneshot")
     # start: starter whine, coughs, catches, idle -> run-up
     rng = np.random.default_rng(4455)
     L = 7.5
@@ -864,7 +911,25 @@ def fam_body():
             out[:, 0] += tone * amp * np.sqrt((1 - p) / 2)
             out[:, 1] += tone * amp * np.sqrt((1 + p) / 2)
         return out
-    write("flies_01", loop_bed(flies, 14), "body", "flies: three buzzing, wandering close and away, landing now and then; 14 s loop", 4494, loop=True)
+    # creator 8 Dec (3): the synthesized flies "sound like a high speed bike or jet". Now a real field recording:
+    # BigSoundBank #822 "Many flies" (Joseph Sardin, outdoor, ME66; CC0). The densest steady stretch (44-58 s), high-
+    # passed at 120 Hz (wind/rumble), a 12 ms decorrelation for width; the synth stays only as a fallback.
+    p = EXT / "ep04_flies_BSB0822.wav"
+    if p.exists():
+        x = read48(p)
+        x = x.mean(1) if x.ndim == 2 else x
+        x = m1.sos_filter(x, "highpass", 120, 4)
+        seg = x[secs(44.0):secs(58.0)]
+        st = np.stack([seg, np.roll(seg, secs(0.012))], 1)
+        write("flies_01", m1.loop_xfade(st, secs(10.0), secs(4.0)), "body",
+              "flies, real: a swarm buzzing close (BigSoundBank #822 'Many flies', Joseph Sardin, CC0); seamless 10 s loop", 0, loop=True)
+        seg2 = m1.sos_filter(x[secs(20.0):secs(34.0)], "lowpass", 5000, 2)
+        st2 = np.stack([seg2, np.roll(seg2, secs(0.012))], 1)
+        write("flies_02", m1.loop_xfade(st2, secs(10.0), secs(4.0)), "body",
+              "flies, real, sparser: one or two passing (BigSoundBank #822, CC0); seamless 10 s loop", 0, loop=True)
+    else:
+        print(f"  (missing {p}: synth flies used)")
+        write("flies_01", loop_bed(flies, 14), "body", "flies: three buzzing, wandering close and away, landing now and then; 14 s loop", 4494, loop=True)
 
 
 FAMILIES = {"air": fam_air, "storm": fam_storm, "water": fam_water, "forest": fam_forest, "objects": fam_objects,
