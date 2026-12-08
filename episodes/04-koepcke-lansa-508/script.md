@@ -120,6 +120,9 @@ no narration) `[DROP MUSIC]` `[NO MUSIC]` `[ROOM]` `[QUESTION]`. Strip all cues 
   **B dropped 8 Dec (creator):** a map and a line give a stranger no reason to click; it only means something after
   watching. The test is A vs C.
   Credits for the description: M03 (US Army Map Service, public domain), M12b (CC BY-SA 2.0), M06g (CC BY-SA; C only).
+  **v4 (8 Dec, creator):** C's lone lupuna read calm; now real dense forest looking up through tall trunks, graded dark
+  (Pexels s91b, Saulo Nulo, already credited; frame at 10 s, stills/T04_forest-up_s91b-10s.jpg). A's aircraft redrawn
+  (truer Electra profile, prop discs, the tail torn away and tumbling, fire and smoke at the tear).
 
 ## Titles (v6, audit 4 Dec: search words + what is new; her name in the title or the first description line)
 1. **She Fell 3 km Into the Amazon. The Hard Part Came Next** (54) — the fall is the search hook; the promise is the

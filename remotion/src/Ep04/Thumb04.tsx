@@ -15,6 +15,7 @@ export const thumb04Schema = z.object({
   variant: z.enum(["seat", "map", "face"]),
   lines: z.array(z.string()),
   accent: z.string(),
+  forest: z.enum(["creek", "up", "lupuna"]).optional(),
 });
 export type Thumb04Props = z.infer<typeof thumb04Schema>;
 
@@ -51,25 +52,83 @@ const Words: React.FC<{ lines: string[]; accent: string; size: number; left?: nu
 // A four-engine turboprop, side view, drawn (not a photo, not the real aircraft's livery); broken behind the wing.
 // v3b (creator 8 Dec): the white aircraft vanished into the grey storm on a phone. Now a dark silhouette with a bright
 // rim and a white halo (dark-on-light-glow reads at 168 px wide), still no real livery.
-const Electra: React.FC<{ x: number; y: number; w: number; rot: number; dark?: boolean }> = ({ x, y, w, rot, dark }) => (
-  <svg viewBox="0 0 600 160" width={w} style={{ position: "absolute", left: x, top: y, rotate: `${rot}deg`, overflow: "visible", filter: dark ? "drop-shadow(0 0 3px #FFFFFF) drop-shadow(0 0 14px rgba(255,255,255,0.85)) drop-shadow(0 0 30px rgba(220,235,255,0.6))" : "drop-shadow(0 6px 10px rgba(0,30,60,0.35))" }}>
-    <g fill={dark ? "#141C24" : "#EEF2F6"} stroke={dark ? "#F4F8FC" : "#5B6B7C"} strokeWidth={dark ? 5 : 3}>
-      {/* front part */}
-      <path d="M20 80 Q30 58 80 56 L300 56 L300 104 L80 104 Q30 102 20 80 Z" />
-      <path d="M150 74 L330 66 L380 70 L170 90 Z" fill={dark ? "#2A3642" : "#DCE3EA"} />
-      <rect x={210} y={58} width={16} height={22} rx={6} fill={dark ? "#2A3642" : "#C9D2DB"} />
-      <rect x={260} y={58} width={16} height={22} rx={6} fill={dark ? "#2A3642" : "#C9D2DB"} />
-      {[100, 125, 150, 175, 200, 225, 250, 275].map((cx) => <circle key={cx} cx={cx} cy={72} r={dark ? 5 : 4} fill={dark ? "#FFD27A" : "#5B6B7C"} stroke="none" />)}
-    </g>
-    {/* the break: the tail section torn away, tumbling */}
-    <g transform="translate(345 92) rotate(28)" fill={dark ? "#141C24" : "#EEF2F6"} stroke={dark ? "#F4F8FC" : "#5B6B7C"} strokeWidth={dark ? 5 : 3}>
-      <path d="M0 -24 L170 -22 L230 -70 L250 -70 L232 -18 L250 -6 L232 4 L170 22 L0 24 Z" />
-    </g>
-    {[0, 1, 2, 3, 4].map((i) => (
-      <rect key={i} x={312 + i * 11} y={70 + (i % 2) * 26} width={9} height={6} fill={dark ? "#F4F8FC" : "#8796A6"} transform={`rotate(${i * 37} ${316 + i * 11} ${73 + (i % 2) * 26})`} />
-    ))}
-  </svg>
-);
+// v4 (creator 8 Dec, "make the airplane look even better"): a truer Electra profile -- rounded nose and cockpit glass,
+// long tube, four nacelles with spinning prop discs on a low wing seen slightly from above, tall fin with dorsal
+// fillet; a jagged tear with fire, a smoke trail and debris. Still a dark silhouette with the white halo for phones.
+const ElectraV4: React.FC<{ x: number; y: number; w: number; rot: number }> = ({ x, y, w, rot }) => {
+  const BODY = "#121A22", EDGE = "#F4F8FC", PART = "#26323E";
+  return (
+    <svg viewBox="0 0 680 230" width={w} style={{ position: "absolute", left: x, top: y, rotate: `${rot}deg`, overflow: "visible" }}>
+      <defs>
+        <radialGradient id="e4fire" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stopColor="#FFF4C2" />
+          <stop offset="35%" stopColor="#FFB02E" />
+          <stop offset="75%" stopColor="#E8352B" stopOpacity="0.85" />
+          <stop offset="100%" stopColor="#E8352B" stopOpacity="0" />
+        </radialGradient>
+        <linearGradient id="e4body" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#3A4856" />
+          <stop offset="45%" stopColor={BODY} />
+          <stop offset="100%" stopColor="#070B10" />
+        </linearGradient>
+        <filter id="e4halo" x="-20%" y="-40%" width="140%" height="180%">
+          <feDropShadow dx="0" dy="0" stdDeviation="2" floodColor="#FFFFFF" />
+          <feDropShadow dx="0" dy="0" stdDeviation="9" floodColor="#FFFFFF" floodOpacity="0.8" />
+          <feDropShadow dx="0" dy="0" stdDeviation="22" floodColor="#DCEBFF" floodOpacity="0.55" />
+        </filter>
+        <filter id="e4blur"><feGaussianBlur stdDeviation="6" /></filter>
+      </defs>
+      {/* smoke trail streaming back from the tear (the aircraft travels left) */}
+      <g filter="url(#e4blur)" opacity={0.9}>
+        {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => (
+          <circle key={i} cx={360 + i * 40} cy={78 - i * 16} r={18 + i * 8} fill={i < 3 ? "#1C1C1C" : "#3A3D40"} opacity={1 - i * 0.1} />
+        ))}
+      </g>
+      {/* flame tongues trailing from the tear */}
+      {[[350, 86, 120, -24], [356, 100, 96, -14], [348, 112, 70, -4]].map(([cx, cy, len, ang], i) => (
+        <path key={i} d={`M${cx} ${cy - 10} Q${cx + len * 0.5} ${cy - 16} ${cx + len} ${cy} Q${cx + len * 0.5} ${cy + 14} ${cx} ${cy + 10} Z`} fill={i === 1 ? "#FFD27A" : "#FF8A1F"} opacity={0.9} transform={`rotate(${ang} ${cx} ${cy})`} />
+      ))}
+      <g filter="url(#e4halo)">
+        {/* far wing + far engines (behind the fuselage) */}
+        <path d="M196 78 L262 78 L300 30 L284 26 Z" fill={PART} stroke={EDGE} strokeWidth={4} strokeLinejoin="round" />
+        <rect x={226} y={54} width={30} height={12} rx={6} fill={PART} stroke={EDGE} strokeWidth={3} transform="rotate(-8 241 60)" />
+        <rect x={252} y={36} width={28} height={11} rx={5} fill={PART} stroke={EDGE} strokeWidth={3} transform="rotate(-8 266 41)" />
+        {/* front section: nose to the tear */}
+        <path
+          d="M12 100 C14 84 34 74 70 72 L338 70 L328 82 L342 92 L326 102 L338 114 L326 124 L70 126 C34 124 12 114 12 100 Z"
+          fill="url(#e4body)" stroke={EDGE} strokeWidth={5} strokeLinejoin="round"
+        />
+        {/* cockpit glass */}
+        <path d="M30 88 L44 80 L62 79 L60 89 Z" fill="#9FC3E0" stroke={EDGE} strokeWidth={2} />
+        {/* cabin windows, lit */}
+        {Array.from({ length: 13 }, (_, i) => 92 + i * 18).map((cx) => <rect key={cx} x={cx} y={84} width={8} height={10} rx={3} fill="#FFD27A" />)}
+        {/* near wing, swept down toward the viewer, with two nacelles and prop discs */}
+        <path d="M180 112 L268 112 L330 182 L300 190 Z" fill={PART} stroke={EDGE} strokeWidth={4} strokeLinejoin="round" />
+        {[[226, 132], [270, 160]].map(([cx, cy], i) => (
+          <g key={i}>
+            <rect x={cx - 26} y={cy - 9} width={48} height={18} rx={9} fill={BODY} stroke={EDGE} strokeWidth={3} />
+            <ellipse cx={cx - 30} cy={cy} rx={6} ry={30} fill="rgba(235,242,250,0.55)" stroke="#FFFFFF" strokeWidth={2.5} />
+            <rect x={cx - 33} y={cy - 3} width={6} height={6} rx={2} fill="#F4F8FC" />
+          </g>
+        ))}
+        {/* tail section, torn off and tumbling */}
+        <g transform="translate(440 150) rotate(38)">
+          <path d="M0 -26 L150 -18 L214 -6 L214 6 L150 16 L0 26 L10 14 L-4 4 L10 -6 L-2 -16 Z" fill="url(#e4body)" stroke={EDGE} strokeWidth={5} strokeLinejoin="round" />
+          <path d="M120 -18 L176 -84 L206 -86 L204 -6 Z" fill={BODY} stroke={EDGE} strokeWidth={5} strokeLinejoin="round" />
+          <path d="M168 2 L232 -18 L240 -8 L178 12 Z" fill={PART} stroke={EDGE} strokeWidth={3} strokeLinejoin="round" />
+          {[24, 42, 60, 78].map((cx) => <rect key={cx} x={cx} y={-12} width={7} height={9} rx={3} fill="#FFD27A" opacity={0.8} />)}
+        </g>
+      </g>
+      {/* fire in the tear */}
+      <ellipse cx={352} cy={100} rx={46} ry={34} fill="url(#e4fire)" />
+      <ellipse cx={346} cy={98} rx={18} ry={14} fill="#FFF4C2" opacity={0.9} />
+      {/* debris */}
+      {[[384, 150, 14, 20], [410, 60, 10, 35], [338, 158, 9, 70], [430, 128, 12, 110], [460, 172, 8, 15], [398, 34, 7, 60]].map(([cx, cy, s, r], i) => (
+        <rect key={i} x={cx} y={cy} width={s} height={s * 0.6} fill={i % 2 ? "#F4F8FC" : "#121A22"} stroke="#F4F8FC" strokeWidth={1.5} transform={`rotate(${r} ${cx} ${cy})`} />
+      ))}
+    </svg>
+  );
+};
 
 // One row of three seats, side-on and turned, falling.
 const SeatRow: React.FC<{ x: number; y: number; w: number; rot: number }> = ({ x, y, w, rot }) => (
@@ -98,7 +157,7 @@ const SeatThumb: React.FC<Thumb04Props> = (p) => (
     <svg width={1280} height={720} style={{ position: "absolute", left: 0, top: 0 }}>
       <path d="M1210 0 L1170 70 L1192 74 L1140 160 L1162 162 L1120 240" fill="none" stroke="#FFFFFF" strokeWidth={6} strokeLinejoin="round" style={{ filter: "drop-shadow(0 0 10px #CFE3FF) drop-shadow(0 0 22px #9CC2FF)" }} />
     </svg>
-    <Electra x={665} y={24} w={480} rot={-6} dark />
+    <ElectraV4 x={640} y={10} w={540} rot={-6} />
     <SeatRow x={830} y={290} w={190} rot={-24} />
     {[0, 1, 2].map((i) => (
       <div key={i} style={{ position: "absolute", left: 905 + i * 34, top: 200 + i * 8, width: 5, height: 90, borderRadius: 4, background: "linear-gradient(180deg, rgba(255,255,255,0), rgba(255,255,255,0.9))", rotate: "-24deg" }} />
@@ -133,8 +192,25 @@ const MapThumb: React.FC<Thumb04Props> = (p) => (
 
 const FaceThumb: React.FC<Thumb04Props> = (p) => (
   <AbsoluteFill style={{ backgroundColor: "#0E2A14", overflow: "hidden" }}>
-    {/* bright forest on the right (Panguana 2004, CC BY-SA) */}
-    <Img src={staticFile(`${S}M06g_Panguana-Lupuna-2004-1.jpg`)} style={{ position: "absolute", left: 360, top: 0, width: 920, height: 720, objectFit: "cover", objectPosition: "50% 40%", filter: "saturate(1.3) contrast(1.08)" }} />
+    {/* v4 (creator 8 Dec): the lone lupuna read calm, like a travel photo. Now real, dense, dark forest (the film's own
+        Pexels footage, illustrative): "creek" = tangled jungle creek (s68, Tom Fisk); "up" = looking up through tall
+        trunks (s91b, Saulo Nulo). Graded dark, cool and closed-in, vignette toward the edges. */}
+    {(p.forest ?? "lupuna") === "lupuna" ? (
+      <Img src={staticFile(`${S}M06g_Panguana-Lupuna-2004-1.jpg`)} style={{ position: "absolute", left: 360, top: 0, width: 920, height: 720, objectFit: "cover", objectPosition: "50% 40%", filter: "saturate(1.3) contrast(1.08)" }} />
+    ) : (
+      <>
+        <Img
+          src={staticFile(p.forest === "creek" ? `${S}T04_forest-creek_s68-8s.jpg` : `${S}T04_forest-up_s91b-10s.jpg`)}
+          style={{
+            position: "absolute", left: 300, top: 0, width: 980, height: 720, objectFit: "cover",
+            objectPosition: p.forest === "creek" ? "40% 50%" : "50% 30%",
+            filter: p.forest === "creek" ? "brightness(0.62) contrast(1.35) saturate(0.85) hue-rotate(8deg)" : "brightness(0.68) contrast(1.4) saturate(0.9) hue-rotate(10deg)",
+          }}
+        />
+        <AbsoluteFill style={{ background: "radial-gradient(ellipse 60% 75% at 72% 45%, rgba(0,0,0,0) 35%, rgba(0,8,4,0.75) 100%)" }} />
+        <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,10,6,0.35) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 55%, rgba(0,8,4,0.55) 100%)" }} />
+      </>
+    )}
     {/* Juliane Koepcke, 2019, at the ceremony in Lima (real photo, respectful) on the left */}
     <div style={{ position: "absolute", left: 0, top: 0, width: 560, height: 720, overflow: "hidden", WebkitMaskImage: "linear-gradient(90deg, #000 78%, transparent 100%)" }}>
       <Img src={staticFile(`${S}M12b_Koepcke_2019_46616983225_cropped.jpg`)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 22%", filter: "contrast(1.05) brightness(1.05)" }} />

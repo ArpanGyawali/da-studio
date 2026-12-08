@@ -2402,7 +2402,7 @@ export const RemotionRoot: React.FC = () => {
         <Still id="Thumb04-B-FollowWater" component={Thumb04} schema={thumb04Schema} width={1280} height={720}
           defaultProps={{ variant: "map", lines: ["FOLLOW", "THE WATER"], accent: "THE WATER" }} />
         <Still id="Thumb04-C-Alone11Days" component={Thumb04} schema={thumb04Schema} width={1280} height={720}
-          defaultProps={{ variant: "face", lines: ["ALONE", "11 DAYS"], accent: "11 DAYS" }} />
+          defaultProps={{ variant: "face", lines: ["ALONE", "11 DAYS"], accent: "11 DAYS", forest: "up" }} />
       </Folder>
       <Folder name="Thumbnails-v2">
         {(["watch", "storm", "night", "climberTime", "climberWait"] as const).map((v, i) => (
