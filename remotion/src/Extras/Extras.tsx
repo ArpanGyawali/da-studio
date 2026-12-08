@@ -30,10 +30,13 @@ import {
 // YouTube Studio on top of these clear areas; turn `showGuides` on to align.
 // ---------------------------------------------------------------------------
 
+// Creator 8 Dec (ep04): YouTube's subscribe element is bigger than the old 220 px circle and can't be scaled, and the
+// player's own bar covers the bottom ~100 px. So: smaller video boxes (labels clear of the brand rule); a 320 px circle
+// below them that ends at y=960.
 export const END_SLOTS = {
-  left: { x: 160, y: 330, w: 720, h: 405 },
-  right: { x: 1040, y: 330, w: 720, h: 405 },
-  subscribe: { cx: 960, cy: 870, r: 110 },
+  left: { x: 200, y: 285, w: 608, h: 342 },
+  right: { x: 1112, y: 285, w: 608, h: 342 },
+  subscribe: { cx: 960, cy: 800, r: 160 },
 };
 
 export const endScreenSchema = z.object({
@@ -118,7 +121,7 @@ export const EndScreen: React.FC<EndScreenProps> = (p) => {
           position: "absolute",
           left: right.x,
           width: right.w,
-          top: right.y - 96,
+          top: right.y - (p.rightTitle ? 96 : 58),
           opacity: enter,
         }}
       >

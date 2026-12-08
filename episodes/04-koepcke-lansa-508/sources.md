@@ -124,7 +124,8 @@ Files in `footage/stock/` (gitignored, 4K originals). Shortlist and alternatives
 
 | File | Use | Source URL | Licence | Credit line |
 | --- | --- | --- | --- | --- |
-| ep04_hoatzin_XC1198671.wav (1:35) | hoatzin call, h01b–h02 | https://xeno-canto.org/1198671 | CC0 | Ksawery Wodzyński, xeno-canto XC1198671 (CC0) |
+| ep04_hoatzin_XC251282.wav (0:39) | hoatzin calls: s10 plant, h01b–h02, h08 (since 8 Dec; high-passed 450 Hz, cut, far copy reverbed) | https://commons.wikimedia.org/wiki/File:Opisthocomus_hoazin_-_Hoatzin_XC251282.mp3 (xeno-canto 251282) | CC BY-SA 4.0 | "Hoatzin" by Niels Krabbe, xeno-canto XC251282, CC BY-SA 4.0 (edited) |
+| ~~ep04_hoatzin_XC1198671.wav~~ | no longer used (8 Dec): a boat engine and a voice-like sweep under the calls read as people talking | https://xeno-canto.org/1198671 | CC0 | — |
 | mixkit_2414.wav (1:24) | night forest with insects | https://mixkit.co/free-sound-effects/jungle/ | Mixkit Sound Effects Free License | Mixkit |
 | mixkit_1247.wav (5:35) | long rain ambience | https://mixkit.co/free-sound-effects/rain/ | Mixkit Sound Effects Free License | Mixkit |
 | mixkit_2415.wav (0:49) | calm thunderstorm in the jungle | https://mixkit.co/free-sound-effects/rain/ | Mixkit Sound Effects Free License | Mixkit |

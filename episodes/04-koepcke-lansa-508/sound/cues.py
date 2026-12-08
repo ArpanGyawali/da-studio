@@ -97,6 +97,11 @@ def design(tl):
           "thunder rolls far below, in the gap after c01"),
         C("SX02", "sfx", W("thunder_close_01.flac"), L("c02", "e", 0.08), None, -8.0, 0.0, 1.5, -6.0,
           "a closer crack in the gap after c02 (rolls under 'Two nights ago')", hit=0.05),
+        # creator 8 Dec: the lightning in the opening picture (CANOPY_FALL flashes at ~2.5 s and ~5.4 s) now has its crack
+        C("SX00", "sfx", W("thunder_close_01.flac"), H("1", "s", 2.50, T(2.50)), None, -5.0, 0.0, 1.5, -6.0,
+          "the first flash in the clouds (picture: CANOPY_FALL ~2.5 s): a close crack, then the roll", hit=0.05, sync="picture"),
+        C("SX00b", "sfx", W("thunder_close_01.flac"), H("1", "s", 5.42, T(5.42)), None, -10.0, 0.0, 1.2, -6.0,
+          "the second flash (~5.4 s): a further crack, a little lower", hit=0.05, rate=(0.9, 0.9), sync="picture"),
         # c06 is said into silence (nothing scheduled until c07)
 
         # ---------------------------------------------------------------- promise + title
@@ -106,8 +111,8 @@ def design(tl):
         # ---------------------------------------------------------------- 2. setup: Panguana, the lessons
         C("A02", "ambience", W("mx_birds_day_01.flac"), L("s04", "s", -1.0), L("s10", "e", 0.35), -11.0, 2.5, 0.35,
           why="Panguana: day forest birds, low under the setup music (Mixkit)"),
-        C("FL01", "foley", W("hoatzin_plant_01.flac"), L("s10", "e", 0.12), None, -9.0, 0.02, 0.4, 0.0,
-          "'You will hear it again.' music cuts; ONE hoatzin call alone in the BEAT (the plant; xeno-canto XC1198671, CC0)",
+        C("FL01", "foley", W("hoatzin_plant_01.flac"), L("s10", "e", 0.12), None, -15.0, 0.02, 0.4, 0.0,
+          "'You will hear it again.' music cuts; the hoatzin calls alone in the BEAT (the plant; XC251282, Niels Krabbe, CC BY-SA 4.0)",
           fx="bird", pan=0.3, sync="picture"),
 
         # ---------------------------------------------------------------- re-hook: the boat
@@ -126,13 +131,19 @@ def design(tl):
         C("A05", "ambience", W("cabin_drone_01.flac"), L("s18", "s", -0.7), BREAK, -6.0, 1.5, 0.01, -9.0,
           "[MUSIC IN: pulse] Electra cabin: four turboprops through the hull, rising +3 dB; CUT DEAD on the break-up", ramp=3.0,
           sync="picture"),
-        C("SX04", "sfx", W("turbulence_01.flac"), L("s20", "s", 0.3), BREAK, -11.0, 1.2, 0.01, -7.0,
-          "'they fly into black cloud': buffets, airframe rattles, building +6 dB; cut on the break-up", ramp=6.0),
+        C("SX04", "sfx", W("turbulence_01.flac"), L("s20", "s", 0.3), BREAK, -8.0, 1.2, 0.01, -7.0,
+          "'they fly into black cloud': buffets, airframe rattles, building +6 dB; cut on the break-up (creator 8 Dec: +3 dB, more intense)", ramp=6.0),
+        C("SX04b", "sfx", W("turbulence_01.flac"), H("30", "s", 0.0, L("s21", "s", -0.2)), BREAK, -12.0, 0.8, 0.01, -7.0,
+          "a second, rougher layer of buffeting from the storm shot (#30) to the break-up", offset=7.0, rate=(0.85, 0.85), ramp=4.0,
+          sync="picture"),
         C("SX05", "sfx", W("parcels_fall_01.flac"), P("s21", "Christmas presents fall"), None, -10.0, 0.0, 0.6, -5.0,
           "'Christmas presents fall from above the seats': parcels thud and slide", hit=0.1),
-        C("SX06", "sfx", W("thunder_close_01.flac"), P("s21", "Lightning flashes", "s", -0.1), None, -8.0, 0.0, 1.0, -6.0,
-          "'Lightning flashes all around them': a close crack through the hull", hit=0.05),
-        C("SX07", "sfx", W("lightning_wing_01.flac"), L("s22", "e", 0.05), None, -6.0, 0.0, 1.0, -4.0,
+        # creator 8 Dec: the cracks now land on the flashes in CABIN_STORM (#30: 2.97 s, 6.47 s; the wing flash at 8.86 s)
+        C("SX06", "sfx", W("thunder_close_01.flac"), H("30", "s", 2.97, P("s21", "Lightning flashes", "s", -0.1)), None, -6.0, 0.0, 1.0, -6.0,
+          "'Lightning flashes all around them': a close crack through the hull, on the first flash", hit=0.05, sync="picture"),
+        C("SX06b", "sfx", W("thunder_far_02.flac"), H("30", "s", 6.47, P("s21", "Lightning flashes", "s", 3.4)), None, -8.0, 0.0, 1.0, -6.0,
+          "the next flash: thunder rolling round the hull", sync="picture"),
+        C("SX07", "sfx", W("lightning_wing_01.flac"), H("30", "s", 8.86, L("s22", "e", 0.05)), None, -4.0, 0.0, 1.0, -4.0,
           "'a bright light on the wing': the strike, a white-noise flash and a dry crack (picture: the flash on the wing)",
           hit=0.03, sync="picture"),
 
@@ -190,17 +201,17 @@ def design(tl):
           hit=3.0, sync="picture"),
 
         # ---------------------------------------------------------------- 6. the bird
-        C("FL08", "foley", W("hoatzin_far_01.flac"), H("69", "s", 0.0, L("h01b", "e", 0.2)), None, -9.0, 0.02, 0.6, -2.0,
+        C("FL08", "foley", W("hoatzin_far_01.flac"), H("69", "s", 0.0, L("h01b", "e", 0.2)), None, -13.0, 0.02, 0.6, -2.0,
           "THE CALL OFF-SCREEN LEFT (#69, ~7:05): a rough, strange call, far, from the left; nothing explained yet",
           fx="bird", pan=-0.75, sync="picture"),
-        C("FL09", "foley", W("hoatzin_near_01.flac"), L("h02", "e", 0.45), None, -5.0, 0.02, 0.6, 0.0,
-          "[HOLD 3] after 'She stops.': the call again, nearer (still left)", fx="bird", pan=-0.45),
+        C("FL09", "foley", W("hoatzin_near_01.flac"), L("h02", "e", 0.45), None, -10.0, 0.02, 0.6, 0.0,
+          "[HOLD 3] after 'She stops.': the call again, nearer (still left), clear, before 'Hoatzins.' names it", fx="bird", pan=-0.45),
         C("FL10", "foley", W("thicket_01.flac"), P("h08", "pushes through", "s", -0.1), None, -9.0, 0.05, 0.8, -4.0,
           "'She pushes through the trees, towards the sound.' leaves brush past; through the HOLD 3 (picture: THICKET)", fx="fabric",
           sync="picture"),
         C("FL11", "foley", W("steps_leaves_01.flac"), P("h08", "pushes through", "s", 0.2), L("h09", "s", -0.3), -14.0, 0.6, 0.3,
           why="[HOLD 3: leaves, steps, breath of the forest] her steps, off the water", fx="steps", offset=17.0),
-        C("FL12", "foley", W("hoatzin_near_01.flac"), L("h08", "e", 1.0), None, -7.0, 0.02, 0.6, 0.0,
+        C("FL12", "foley", W("hoatzin_near_01.flac"), L("h08", "e", 1.0), None, -13.0, 0.02, 0.6, 0.0,
           "the bird ahead now (only the bird and her steps)", fx="bird", pan=-0.1, offset=0.6, rate=(0.97, 0.97)),
         C("W3", "ambience", W("river_wide_01.flac"), H("73", "s", 0.0, L("h09", "s", -0.15)), L("b01", "s", 0.0), -2.0, 0.5, 0.8,
           why="'The trees open. She is standing at a river.' WIDE WATER, LOUD FOR THE FIRST TIME ([WATER LINE: THE RIVER])", sync="picture"),
@@ -279,6 +290,25 @@ def design(tl):
         C("SX21", "sfx", W("tension_drone_01.flac"), L("e02", "s", -0.5), L("e06", "s", -0.03), -20.0, 2.0, 0.02, -3.0,
           "'You are seventeen…' a low drone under the question; CUT DEAD on 'Would you take it?' -> river only in the HOLD 3", ramp=5.0,
           offset=4.0),
+
+        # ---------------------------------------------------------------- her body (creator 8 Dec: flies; her struggle, subtle)
+        # Breath only, never a voice or a word; low, and the foley voice guard keeps it under the narration.
+        C("BR1", "foley", W("breath_wake_01.flac"), H("37", "s", 0.6, L("f06b", "s", 0.5)), None, -17.0, 0.0, 0.4, 0.0,
+          "under the seats: two shaky, shallow breaths (she is alive)", hit=0.1, pan=0.1, sync="picture"),
+        C("BR2", "foley", W("breath_strain_01.flac"), H("39", "s", 0.3, L("f08", "s", -0.3)), L("f11", "s", -0.2), -20.0, 1.2, 1.0, 0.0,
+          "her POV on the forest floor: laboured breathing under the heartbeat picture", sync="picture"),
+        C("BR3", "foley", W("breath_effort_01.flac"), P("d16", "She stands up", "s", 0.3), None, -17.0, 0.0, 0.3, 0.0,
+          "'She stands up': one pushed exhale", hit=0.1),
+        C("BR4", "foley", W("breath_strain_01.flac"), P("h08", "pushes through", "s", 0.0), L("h09", "s", -0.3), -20.0, 0.8, 0.4, 0.0,
+          "pushing through the thicket: her breath with the leaves", offset=5.0),
+        C("BR5", "foley", W("breath_strain_01.flac"), H("80", "s", 0.2, L("b07", "s", 0.0)), L("b08", "s", 0.0), -17.0, 0.6, 0.8, 0.0,
+          "she staggers up the sand to the boat: ragged breathing", offset=9.0, sync="picture"),
+        C("FLY1", "foley", W("flies_01.flac"), H("80", "s", 1.5, L("b07", "s", 1.5)), L("b08", "s", 0.3), -19.0, 1.0, 1.0, 0.0,
+          "'maggots in the wound': flies around her, low (nothing shown)", pan=0.2, sync="picture"),
+        C("FLY2", "foley", W("flies_01.flac"), H("83", "s", 0.0, L("b11", "s", -0.1)), L("b12", "e", 0.5), -15.0, 0.5, 1.2, 0.0,
+          "the fuel and the wound: flies circling close (picture: WOUND_FUEL)", offset=4.0, sync="picture"),
+        C("BR6", "foley", W("breath_pain_01.flac"), H("83", "s", 1.8, L("b11", "s", 1.7)), None, -15.0, 0.0, 0.4, 0.0,
+          "the fuel hits her arm: a sharp inhale through the teeth, a shaking exhale (picture: WOUND_FUEL ~2 s)", hit=0.05, sync="picture"),
 
         # ---------------------------------------------------------------- coda
         C("W6", "ambience", W("trickle_01.flac"), L("z05", "s", -0.8), END, -9.0, 2.0, 12.0,

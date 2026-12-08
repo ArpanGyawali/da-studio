@@ -937,10 +937,11 @@
   "component": "TitleCard04",
   "props": {
    "kicker": "Decision Altitude",
+   "presents": "Presents",
    "title": "LANSA 508",
    "subtitle": "1971",
-   "line": "This is the story of how she walked out.",
-   "lineAt": 1,
+   "line": "The Hard Part Came Next",
+   "lineAt": 1.4,
    "note": "Audio also in Hindi (हिंदी)",
    "noteAt": 2.5,
    "durationSeconds": 7

@@ -96,6 +96,13 @@ no narration) `[DROP MUSIC]` `[NO MUSIC]` `[ROOM]` `[QUESTION]`. Strip all cues 
 
 ---
 
+## Title and thumbnail (decided 8 Dec)
+- **YouTube title:** She Fell 3 km Into the Amazon. The Hard Part Came Next (title 1 below). The title card's line
+  matches it: "The Hard Part Came Next" (DECISION ALTITUDE · PRESENTS · LANSA 508 · 1971).
+- **Thumbnail A (main):** "ALONE / AT 17" on the Río Pachitea at dusk (M09b, Arkanaperu, CC BY-SA 4.0; real photo, the
+  river she reached; no boat, no plane, no face). **B (Test & Compare):** "ALONE IN / THE AMAZON", same photo.
+  `remotion/src/Ep04/Thumb04.tsx`, renders in `visuals/Thumb04-*.png`. Credit M09b in the description.
+
 ## Titles (v6, audit 4 Dec: search words + what is new; her name in the title or the first description line)
 1. **She Fell 3 km Into the Amazon. The Hard Part Came Next** (54) — the fall is the search hook; the promise is the
    walk, which is what the film is about. **Recommended.**

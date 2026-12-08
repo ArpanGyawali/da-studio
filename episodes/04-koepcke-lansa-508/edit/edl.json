@@ -402,10 +402,11 @@
    "compSeconds": 6.98,
    "props": {
     "kicker": "Decision Altitude",
+    "presents": "Presents",
     "title": "LANSA 508",
     "subtitle": "1971",
-    "line": "This is the story of how she walked out.",
-    "lineAt": 1,
+    "line": "The Hard Part Came Next",
+    "lineAt": 1.4,
     "note": "Audio also in Hindi (हिंदी)",
     "noteAt": 2.5,
     "durationSeconds": 6.98
@@ -1201,39 +1202,39 @@
    "row": "37",
    "note": "f06b 'Imagine opening your eyes under a row of empty seats' -> 'upside down beneath the triple seat' F1: the empty seat row under lianas",
    "start": 199.15,
-   "end": 209.91,
+   "end": 208.07,
    "kind": "flow",
    "clip": "SEAT_ROW_FOREST",
    "desc": "An empty row of three seats upside down under lianas, rain",
    "file": "episodes/04/flow/AI_CLIP_SEAT_ROW_FOREST.mp4",
    "trim": 0.0,
-   "rate": 0.888,
+   "rate": 1.0,
    "float": 2.0,
-   "seconds": 10.76,
+   "seconds": 8.92,
    "xfade": 0.6,
    "ramp": [
     {
      "at": 0,
-     "rate": 0.888
+     "rate": 1.0
     }
    ],
-   "sourceSeconds": 10.0,
+   "sourceSeconds": 9.42,
    "recon": true
   },
   {
    "id": "s036",
    "row": "39",
    "note": "Collarbone, eye, glasses: her POV from the forest floor + three stamps (nothing of her body)",
-   "start": 209.91,
+   "start": 208.07,
    "end": 212.14,
    "kind": "comp",
    "composition": "Ep04-InjuryPOV",
    "component": "InjuryPOV",
    "offset": 0.0,
    "rate": 1.0,
-   "seconds": 2.23,
+   "seconds": 4.07,
    "xfade": 0.5,
-   "compSeconds": 2.23,
+   "compSeconds": 4.07,
    "props": {
     "src": "episodes/04/media/ep04_s64_canopy_gap_sky_pexels29721494_1080.mp4",
     "startFrom": 2,
@@ -1250,21 +1251,21 @@
      {
       "key": "Collarbone",
       "value": "Broken",
-      "at": 1.22
+      "at": 3.06
      },
      {
       "key": "One eye",
       "value": "Swollen shut",
-      "at": 2.68
+      "at": 4.52
      },
      {
       "key": "Glasses",
       "value": "Gone",
-      "at": 4.96
+      "at": 6.8
      }
     ],
-    "stampsOut": 5.76,
-    "durationSeconds": 2.23
+    "stampsOut": 7.6,
+    "durationSeconds": 4.07
    }
   },
   {
@@ -1301,11 +1302,11 @@
    "kind": "comp",
    "composition": "Ep04-InjuryPOV",
    "component": "InjuryPOV",
-   "offset": 5.23,
+   "offset": 7.07,
    "rate": 1.0,
    "seconds": 4.87,
    "xfade": 0.5,
-   "compSeconds": 10.1,
+   "compSeconds": 11.94,
    "props": {
     "src": "episodes/04/media/ep04_s64_canopy_gap_sky_pexels29721494_1080.mp4",
     "startFrom": 2,
@@ -1322,21 +1323,21 @@
      {
       "key": "Collarbone",
       "value": "Broken",
-      "at": 1.22
+      "at": 3.06
      },
      {
       "key": "One eye",
       "value": "Swollen shut",
-      "at": 2.68
+      "at": 4.52
      },
      {
       "key": "Glasses",
       "value": "Gone",
-      "at": 4.96
+      "at": 6.8
      }
     ],
-    "stampsOut": 5.76,
-    "durationSeconds": 10.1
+    "stampsOut": 7.6,
+    "durationSeconds": 11.94
    }
   },
   {
@@ -2621,31 +2622,31 @@
   {
    "id": "s071",
    "row": "77",
-   "note": "'the river grows wider' (day 10): her broken reflection in the brown river, then her hands cup the water (v3; was STOCK_77)",
+   "note": "'the river grows wider' (day 10): her cupped hands over the wide brown river (one continuous part, 4.1-7.6 s; v3, was STOCK_77)",
    "start": 501.9,
    "end": 505.39,
    "kind": "flow",
    "clip": "RIVER_FACE",
    "desc": "Her broken reflection in the brown river, then her hands cup the water",
    "file": "episodes/04/flow/AI_CLIP_RIVER_FACE.mp4",
-   "trim": 0.0,
-   "rate": 1.0,
+   "trim": 4.1,
+   "rate": 0.856,
    "float": 2.0,
    "seconds": 3.49,
    "xfade": 0.5,
    "ramp": [
     {
      "at": 0,
-     "rate": 1.0
+     "rate": 0.856
     }
    ],
-   "sourceSeconds": 4.09,
+   "sourceSeconds": 7.6,
    "recon": true
   },
   {
    "id": "s072",
    "row": "77b",
-   "note": "'Something is on the bank.' -> 'A boat.' (the focus pull is in the clip's first seconds)",
+   "note": "'Something is on the bank.' -> 'A boat.' (the focus pull is in the clip's first seconds; 0-3.35 s, slowed)",
    "start": 505.39,
    "end": 510.91,
    "kind": "flow",
@@ -2653,17 +2654,17 @@
    "desc": "A long wooden boat with an outboard on a sand beach at dusk, shelter above",
    "file": "episodes/04/flow/AI_CLIP_BOAT_BANK2.mp4",
    "trim": 0.0,
-   "rate": 1.0,
+   "rate": 0.55,
    "float": 2.0,
    "seconds": 5.52,
    "xfade": 0.6,
    "ramp": [
     {
      "at": 0,
-     "rate": 1.0
+     "rate": 0.55
     }
    ],
-   "sourceSeconds": 6.12
+   "sourceSeconds": 3.37
   },
   {
    "id": "s073",
@@ -2743,32 +2744,32 @@
   {
    "id": "s076",
    "row": "80b",
-   "note": "b08 HOLD -> 'There is a boat… But it belongs to someone else.' (same placement as #77b, later part)",
+   "note": "b08 HOLD -> 'There is a boat… But it belongs to someone else.' (same placement as #77b, 3.35-6.35 s)",
    "start": 528.11,
-   "end": 537.1,
+   "end": 532.97,
    "kind": "flow",
    "clip": "BOAT_BANK2",
    "desc": "A long wooden boat with an outboard on a sand beach at dusk, shelter above",
    "file": "episodes/04/flow/AI_CLIP_BOAT_BANK2.mp4",
-   "trim": 5.0,
-   "rate": 0.726,
+   "trim": 3.35,
+   "rate": 0.55,
    "float": 2.0,
-   "seconds": 8.99,
+   "seconds": 4.86,
    "xfade": 0.6,
    "ramp": [
     {
      "at": 0,
-     "rate": 0.726
+     "rate": 0.55
     }
    ],
-   "sourceSeconds": 11.96,
+   "sourceSeconds": 6.35,
    "recon": true
   },
   {
    "id": "s077",
    "row": "80c",
-   "note": "HOLD: rain on a brown river surface, macro",
-   "start": 537.1,
+   "note": "rain on a brown river surface, macro: 'But it belongs to someone else.' + HOLD",
+   "start": 532.97,
    "end": 540.0,
    "kind": "media",
    "source": "real",
@@ -2778,7 +2779,7 @@
    "isVideo": true,
    "trim": 0.0,
    "grade": "dusk",
-   "seconds": 2.9,
+   "seconds": 7.03,
    "xfade": 0.6,
    "rate": 1.0
   },
@@ -4634,7 +4635,7 @@
    "kind": "comp",
    "id": "o012",
    "start": 203.22,
-   "end": 210.31,
+   "end": 207.97,
    "composition": "Ep04-Tag-37",
    "component": "Tag04",
    "offset": 0.0,
@@ -4642,7 +4643,7 @@
    "props": {
     "text": "how long she lay there: her accounts differ",
     "at": 0.3,
-    "durationSeconds": 7.09
+    "durationSeconds": 4.75
    }
   },
   {

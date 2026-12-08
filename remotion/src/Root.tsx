@@ -5,6 +5,7 @@ import {
   Still,
 } from "remotion";
 import { ChapterCard, chapterCardSchema } from "./ChapterCard/ChapterCard";
+import { Thumb04, thumb04Schema } from "./Ep04/Thumb04";
 import {
   Episode,
   episodeMetadata,
@@ -197,7 +198,7 @@ export const RemotionRoot: React.FC = () => {
           width={1920}
           height={1080}
           defaultProps={{
-            audioSrc: "episodes/04/sound/ep04_mix_v3b.wav",
+            audioSrc: "episodes/04/sound/ep04_mix_v4.wav",
           }}
         />
         {/* PRIVATE REVIEW CUT, never published: edit/edl_review.json (build_edl.py --review), watermarked. */}
@@ -2394,6 +2395,12 @@ export const RemotionRoot: React.FC = () => {
             image: "episodes/01/everest-south-summit-goutam1962.jpg",
           }}
         />
+      </Folder>
+      <Folder name="Thumbnails-Ep04">
+        <Still id="Thumb04-A-AloneAt17" component={Thumb04} schema={thumb04Schema} width={1280} height={720}
+          defaultProps={{ image: "episodes/04/stills/M09b_View_of_Pachitea_river.jpg", lines: ["ALONE", "AT 17"], accent: "AT 17", focusX: 70 }} />
+        <Still id="Thumb04-B-AloneAmazon" component={Thumb04} schema={thumb04Schema} width={1280} height={720}
+          defaultProps={{ image: "episodes/04/stills/M09b_View_of_Pachitea_river.jpg", lines: ["ALONE IN", "THE AMAZON"], accent: "THE AMAZON", focusX: 40 }} />
       </Folder>
       <Folder name="Thumbnails-v2">
         {(["watch", "storm", "night", "climberTime", "climberWait"] as const).map((v, i) => (

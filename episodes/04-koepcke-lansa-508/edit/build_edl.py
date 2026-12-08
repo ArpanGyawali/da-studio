@@ -325,10 +325,11 @@ quote("35", W("f04", "My eyes were streaming", off=-0.3), T("f05", "s", -0.1), "
 black(T("f05", "s", -0.1), "BLACK: 'Everything went dark after that.' said on black; 1.25 s digital silence (sound gate G01)", row="35b")
 stock(T("f05", "e", 1.33), "STOCK_36", "36", "Soft-eyes wake: a defocused rainforest floor fades up, rain on leaves; sound first", grade="night", xfade=1.5)
 flow(W("f06b", "empty seats", off=-0.1), "SEAT_ROW_FOREST", "37", "f06b 'Imagine opening your eyes under a row of empty seats' -> 'upside down beneath the triple seat' F1: the empty seat row under lianas")
-tag("37", T("f07", "s", 1.0), T("f09", "s", -0.2), "how long she lay there: her accounts differ")
+tag("37", T("f07", "s", 1.0), T("f08", "s", -0.7), "how long she lay there: her accounts differ")
 # Creator 7 Dec: the macro leaf here was weak. Now her POV from the forest floor (blur, swollen left eye, heartbeat,
 # double vision) with three stamps timed to the words of f09; they fade before f10.
-_ip0 = T("f09", "s", -0.6)
+# Creator 8 Dec: the seat row held too long; the POV now starts on f08 'It is still light.' (3:28).
+_ip0 = T("f08", "s", -0.6)
 comp(_ip0, "Ep04-InjuryPOV", "39", "Collarbone, eye, glasses: her POV from the forest floor + three stamps (nothing of her body)",
      over={"stamps": [{"key": "Collarbone", "value": "Broken", "at": round(W("f09", "collarbone is broken") - _ip0 + 0.4, 2)},
                       {"key": "One eye", "value": "Swollen shut", "at": round(W("f09", "One eye is swollen") - _ip0 + 0.3, 2)},
@@ -403,15 +404,19 @@ comp(T("h12", "s", -0.1), "Ep04-MapBeat-SearchOff", "76", "G3b: her marker on th
 
 # ---- The boat ---------------------------------------------------------------
 chapter(T("b01", "s", -0.2), "The boat")
-flow(T("b01", "s", -0.2), "RIVER_FACE", "77", "'the river grows wider' (day 10): her broken reflection in the brown river, then her hands cup the water (v3; was STOCK_77)")
+# Creator 8 Dec: the clip jumps at ~1.5 s and ~4 s (looks like a glitch); keep one continuous part: 4.1-7.6 s, cupped
+# hands over the wide river (the river behind is the line's "grows wider").
+flow(T("b01", "s", -0.2), "RIVER_FACE", "77", "'the river grows wider' (day 10): her cupped hands over the wide brown river (one continuous part, 4.1-7.6 s; v3, was STOCK_77)", trim=4.1, upto=7.6)
 tag("77", T("b01", "s", 0.5), T("b02", "s", -0.1), "her tenth day… the eleventh, in a 2024 interview")
-flow(T("b02", "s", -0.1), "BOAT_BANK2", "77b", "'Something is on the bank.' -> 'A boat.' (the focus pull is in the clip's first seconds)")
+flow(T("b02", "s", -0.1), "BOAT_BANK2", "77b", "'Something is on the bank.' -> 'A boat.' (the focus pull is in the clip's first seconds; 0-3.35 s, slowed)", upto=3.35)
 flow(T("b04", "s", -0.1), "SHELTER_A", "79", "'a shelter… an outboard motor… And fuel.': the pan lands on the fuel can")
 flow(T("b07", "s", -0.1), "BANK_STAGGER", "80", "'She can hardly stand… maggots in the wound': she staggers up the sand and catches the boat, head down (0-4.9 s; face from ~5 s; no wound shown)", upto=4.9)
 still(T("b08", "s", -0.1), "M09b", "80a", "'the river runs fast': Río Pachitea, 2014, darkened",
       kb=((1.04, 0, 0), (1.12, 0, 1)), grade="night", label="Río Pachitea, 2014")
-flow(T("b08", "e", 0.3), "BOAT_BANK2", "80b", "b08 HOLD -> 'There is a boat… But it belongs to someone else.' (same placement as #77b, later part)", trim=5.0)
-stock(T("b10", "e", 0.6), "STOCK_80c", "80c", "HOLD: rain on a brown river surface, macro", grade="dusk")
+flow(T("b08", "e", 0.3), "BOAT_BANK2", "80b", "b08 HOLD -> 'There is a boat… But it belongs to someone else.' (same placement as #77b, 3.35-6.35 s)", trim=3.35, upto=6.35)
+# Creator 8 Dec: from ~6.5 s drops fall into one spot mid-frame (abnormal); the boat now stops at 6.2 s and the rain
+# macro takes over earlier, under 'But it belongs to someone else.'
+stock(T("b09", "e", -1.35), "STOCK_80c", "80c", "rain on a brown river surface, macro: 'But it belongs to someone else.' + HOLD", grade="dusk")
 flow(T("b11", "s", -0.1), "WOUND_FUEL", "83", "'treating their dog's wound with fuel… she does the same': the can tips over her arm, her fist clenches (no wound shown; v3, was M08)", trim=0.3)
 comp(T("b12", "s", -0.1), "Ep04-Map-83b", "83b", "Mini-map: her shelter on the Shebonya, fast-flow arrows on the river below")
 still(T("b14", "s", -0.1), "M10", "82", "'it was someone else's' over the Pachitea c. 1912, darkened (use 2/2, ~9 min after #11)",

@@ -185,8 +185,48 @@ export const Quote04: React.FC<Quote04Props> = (p) => {
 // #10 title card: channel name, episode title, year, and the quiet Hindi-audio note.
 // Forest-night ground (no mountain ridge, no snow: this is not a mountain episode).
 // ---------------------------------------------------------------------------
+// Episode 02's title card had drifting snow; the forest version is slow rising glints that twinkle (light motes, a
+// few warm). Seeded, so every render is identical.
+const Motes: React.FC<{ count?: number }> = ({ count = 70 }) => {
+  const frame = useCurrentFrame();
+  const { width, height, fps } = useVideoConfig();
+  const t = frame / fps;
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      {new Array(count).fill(0).map((_, i) => {
+        const depth = 0.3 + random(`md-${i}`) * 0.7;
+        const size = 1.5 + depth * 3.2;
+        const rise = (6 + random(`mr-${i}`) * 14) * depth;
+        const x = random(`mx-${i}`) * width + Math.sin(t * (0.25 + random(`mw-${i}`) * 0.3) + i) * 18 * depth;
+        const y = (((random(`my-${i}`) * (height + 80) - t * rise) % (height + 80)) + height + 80) % (height + 80) - 40;
+        const tw = 0.5 + 0.5 * Math.sin(t * (1.2 + random(`mt-${i}`) * 2.2) * Math.PI + random(`mp-${i}`) * 6.28);
+        const warm = random(`mc-${i}`) < 0.22;
+        const glint = Math.pow(tw, 3);
+        return (
+          <div
+            key={i}
+            style={{
+              position: "absolute",
+              left: x,
+              top: y,
+              width: size,
+              height: size,
+              borderRadius: size,
+              backgroundColor: warm ? E4.amber : E4.ice,
+              opacity: (0.15 + 0.75 * glint) * depth * 0.85,
+              boxShadow: glint > 0.6 ? `0 0 ${6 + 10 * depth}px ${warm ? E4.amber : E4.ice}` : undefined,
+              filter: depth < 0.5 ? "blur(1px)" : undefined,
+            }}
+          />
+        );
+      })}
+    </AbsoluteFill>
+  );
+};
+
 export type TitleCard04Props = {
   kicker: string;
+  presents?: string; // small amber line under the kicker rule (as episode 02)
   title: string;
   subtitle: string;
   line?: string; // one sentence under the subtitle
@@ -205,12 +245,20 @@ export const TitleCard04: React.FC<TitleCard04Props> = (p) => {
   const words = p.title.split(" ");
   return (
     <ForestNight>
+      <AbsoluteFill style={{ opacity: edge }}>
+        <Motes />
+      </AbsoluteFill>
       <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", opacity: edge, scale: String(push) }}>
         <div style={{ textAlign: "center" }}>
           <div style={{ fontFamily: DATA_FONT, fontWeight: 600, fontSize: 30, letterSpacing: 14, textTransform: "uppercase", color: E4.iceDim, opacity: ramp(frame, fps, 0, 0.6) }}>
             {p.kicker}
           </div>
           <div style={{ height: 4, width: 520 * rule, margin: "26px auto 30px", backgroundColor: E4.amber, boxShadow: `0 0 18px ${E4.amber}88` }} />
+          {p.presents ? (
+            <div style={{ marginTop: -12, marginBottom: 22, fontFamily: DATA_FONT, fontWeight: 500, fontSize: 22, letterSpacing: 12, textTransform: "uppercase", color: E4.amber, opacity: 0.8 * ramp(frame, fps, 0.7, 0.6) }}>
+              {p.presents}
+            </div>
+          ) : null}
           <div style={{ fontFamily: DISPLAY_FONT, fontVariantNumeric: "lining-nums", fontWeight: 700, fontSize: 150, lineHeight: 1.02, color: E4.ice, letterSpacing: -1 }}>
             {words.map((w, i) => {
               const o = ramp(frame, fps, 0.5 + i * 0.12, 0.7);
@@ -227,7 +275,7 @@ export const TitleCard04: React.FC<TitleCard04Props> = (p) => {
             </div>
           ) : null}
           {p.line ? (
-            <div style={{ marginTop: 28, fontFamily: DISPLAY_ITALIC, fontStyle: "italic", fontSize: 46, color: E4.ice, textWrap: "balance", maxWidth: 1300, ...reveal(ramp(frame, fps, p.lineAt ?? 1, 0.9), 12, 6) }}>
+            <div style={{ marginTop: 28, fontFamily: DISPLAY_ITALIC, fontStyle: "italic", fontSize: 56, color: E4.ice, textWrap: "balance", maxWidth: 1300, ...reveal(ramp(frame, fps, p.lineAt ?? 1, 0.9), 12, 6) }}>
               {p.line}
             </div>
           ) : null}

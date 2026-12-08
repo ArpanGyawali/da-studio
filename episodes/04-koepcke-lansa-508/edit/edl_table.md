@@ -1,15 +1,16 @@
 # Ep04 edit v1: the cut (written by build_edl.py; do not edit by hand)
 
 ## Audit
-- Programme 14:47.4 (narration 14:22.8 + 20 s end screen), 118 shots, 40 overlays, AI on screen 228 s (3.8 min)
+- Programme 14:47.4 (narration 14:22.8 + 20 s end screen), 118 shots, 40 overlays, AI on screen 222 s (3.7 min)
 - Placeholders / missing (0): none
 - Phrase anchors placed by character position (no word times yet): 0
-- Problems (6):
+- Problems (7):
   - s003 #1c AI CANOPY_FALL: slowed to 0.673x to fill the slot
   - s056 #61 AI PLANE_CANOPY: slowed to 0.601x to fill the slot
   - s066 #72 AI THICKET: slowed to 0.644x to fill the slot
+  - s072 #77b AI BOAT_BANK2: 3.4 s of clip for 6.1 s (holds its last frame)
   - s074 #80 AI BANK_STAGGER: slowed to 0.636x to fill the slot
-  - s076 #80b AI BOAT_BANK2: slowed to 0.726x to fill the slot
+  - s076 #80b AI BOAT_BANK2: 3.0 s of clip for 5.5 s (holds its last frame)
   - s087 #87 AI MEN_UNDER_ROOF: slowed to 0.619x to fill the slot
 
 ## Shots
@@ -49,8 +50,8 @@
 | s032 | 2:59.5 | 8.9 | 35 | black | black | cut to black on G1's end; 'My eyes were streaming…' |
 | s033 | 3:08.4 | 3.2 | 35b | black | black | BLACK: 'Everything went dark after that.' said on black; 1.25 s digital silence (sound gate G01) |
 | s034 | 3:11.6 | 7.5 | 36 | media | STOCK_36 | Soft-eyes wake: a defocused rainforest floor fades up, rain on leaves; sound first |
-| s035 | 3:19.2 | 10.8 | 37 | flow | SEAT_ROW_FOREST | f06b 'Imagine opening your eyes under a row of empty seats' -> 'upside down beneath the triple seat' F1: the empty seat row under lianas |
-| s036 | 3:29.9 | 2.2 | 39 | comp | Ep04-InjuryPOV | Collarbone, eye, glasses: her POV from the forest floor + three stamps (nothing of her body) |
+| s035 | 3:19.2 | 8.9 | 37 | flow | SEAT_ROW_FOREST | f06b 'Imagine opening your eyes under a row of empty seats' -> 'upside down beneath the triple seat' F1: the empty seat row under lianas |
+| s036 | 3:28.1 | 4.1 | 39 | comp | Ep04-InjuryPOV | Collarbone, eye, glasses: her POV from the forest floor + three stamps (nothing of her body) |
 | s037 | 3:32.1 | 3.0 | 39e | flow | EYE_CLOSE | f09 'One eye is swollen shut': one swollen eye opens to a slit and closes (no recognisable face) |
 | s038 | 3:35.1 | 4.9 | 39c | comp | Ep04-InjuryPOV | InjuryPOV resumes after the eye cut-in (stamps persist) |
 | s039 | 3:40.0 | 11.1 | 40 | media | M06b | 'a bendy part of a tree': lianas, Panguana forest 2004, slow tilt down |
@@ -85,13 +86,13 @@
 | s068 | 8:05.9 | 4.3 | 74 | media | M20 | 'Her mother gave her the river': Juliane and her mother in a dugout on the Yuyapichis, 1969 (PERMISSION PENDING; was M17c) |
 | s069 | 8:10.2 | 4.8 | 75 | flow | RIVER_DRIFT | 'she swims, and lets the current carry her': eye level on the river |
 | s070 | 8:15.0 | 6.9 | 76 | comp | Ep04-MapBeat-SearchOff | G3b: her marker on the river; SEARCH AREA fades on 'called off' |
-| s071 | 8:21.9 | 3.5 | 77 | flow | RIVER_FACE | 'the river grows wider' (day 10): her broken reflection in the brown river, then her hands cup the water (v3; was STOCK_77) |
-| s072 | 8:25.4 | 5.5 | 77b | flow | BOAT_BANK2 | 'Something is on the bank.' -> 'A boat.' (the focus pull is in the clip's first seconds) |
+| s071 | 8:21.9 | 3.5 | 77 | flow | RIVER_FACE | 'the river grows wider' (day 10): her cupped hands over the wide brown river (one continuous part, 4.1-7.6 s; v3, was STOCK_77) |
+| s072 | 8:25.4 | 5.5 | 77b | flow | BOAT_BANK2 | 'Something is on the bank.' -> 'A boat.' (the focus pull is in the clip's first seconds; 0-3.35 s, slowed) |
 | s073 | 8:30.9 | 7.3 | 79 | flow | SHELTER_A | 'a shelter… an outboard motor… And fuel.': the pan lands on the fuel can |
 | s074 | 8:38.2 | 7.1 | 80 | flow | BANK_STAGGER | 'She can hardly stand… maggots in the wound': she staggers up the sand and catches the boat, head down (0-4.9 s; face from ~5 s; no wound shown) |
 | s075 | 8:45.4 | 2.8 | 80a | media | M09b | 'the river runs fast': Río Pachitea, 2014, darkened |
-| s076 | 8:48.1 | 9.0 | 80b | flow | BOAT_BANK2 | b08 HOLD -> 'There is a boat… But it belongs to someone else.' (same placement as #77b, later part) |
-| s077 | 8:57.1 | 2.9 | 80c | media | STOCK_80c | HOLD: rain on a brown river surface, macro |
+| s076 | 8:48.1 | 4.9 | 80b | flow | BOAT_BANK2 | b08 HOLD -> 'There is a boat… But it belongs to someone else.' (same placement as #77b, 3.35-6.35 s) |
+| s077 | 8:53.0 | 7.0 | 80c | media | STOCK_80c | rain on a brown river surface, macro: 'But it belongs to someone else.' + HOLD |
 | s078 | 9:00.0 | 5.5 | 83 | flow | WOUND_FUEL | 'treating their dog's wound with fuel… she does the same': the can tips over her arm, her fist clenches (no wound shown; v3, was M08) |
 | s079 | 9:05.5 | 5.7 | 83b | comp | Ep04-Map-83b | Mini-map: her shelter on the Shebonya, fast-flow arrows on the river below |
 | s080 | 9:11.2 | 10.8 | 82 | media | M10 | 'it was someone else's' over the Pachitea c. 1912, darkened (use 2/2, ~9 min after #11) |
@@ -148,7 +149,7 @@
 | o009 | 2:49.3 | 2:52.8 | Ep04-Tag-32 | remembered in several ways |
 | o010 | 2:55.5 | 2:59.5 | Ep04-AltitudeDrop | G1: ~3,000 m -> CANOPY, never arrives; cut on its end |
 | o011 | 3:03.8 | 3:08.4 | Ep04-Quote-35 | 'my eyes were streaming' · Juliane, 1972 |
-| o012 | 3:23.2 | 3:30.3 | Ep04-Tag-37 | how long she lay there: her accounts differ |
+| o012 | 3:23.2 | 3:28.0 | Ep04-Tag-37 | how long she lay there: her accounts differ |
 | o013 | 3:53.7 | 4:01.4 | Ep04-Quote-41 | 'The plane had left me' · Juliane, 2021 |
 | o014 | 4:19.3 | 4:23.6 | Ep04-Tag-46 | ~30 miles / ~50 km |
 | o015 | 4:52.9 | 4:58.3 | Ep04-Quote-50 | Juliane, 2010 |

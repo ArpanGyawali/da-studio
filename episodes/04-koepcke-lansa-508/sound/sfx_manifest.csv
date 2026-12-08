@@ -3,18 +3,23 @@ gen/air_canopy_01.flac,air,45.00,-23.0,-6.6,yes,4404,"high thin air over a canop
 gen/air_floor_04.flac,air,60.00,-23.0,-6.2,yes,4403,"faint low air floor, seamless 60 s loop"
 gen/belt_buckle_01.flac,objects,0.90,-15.6,-1.0,no,4441,a seat-belt buckle rattles against the frame [sync=0.05]
 gen/breakup_01.flac,storm,6.50,-17.0,-1.0,no,4418,"the break-up: metal shriek, the BANG at 0.25 s, decompression blast and roar, tearing, debris [sync=0.25]"
+gen/breath_effort_01.flac,body,1.60,-11.4,-1.0,no,4493,effort: one pushed exhale as she gets up [sync=0.1]
+gen/breath_pain_01.flac,body,3.00,-14.6,-1.0,no,4491,"pain: a sharp inhale through the teeth (0.05 s), held, a shaking exhale [sync=0.05]"
+gen/breath_strain_01.flac,body,16.00,-23.0,-8.0,yes,4490,"her breath, labouring: ragged inhale/exhale, the odd catch; no voice; 16 s loop"
+gen/breath_wake_01.flac,body,4.00,-16.4,-1.0,no,4492,"waking: two shaky, shallow breaths [sync=0.1]"
 gen/cabin_drone_01.flac,storm,40.00,-23.0,-10.3,yes,4416,"1970s turboprop cabin: four props beating (~68 Hz), airflow, rattle; 40 s loop"
 gen/creek_01.flac,water,45.00,-23.0,-9.1,yes,4421,"THE WATER MOTIF 2: a forest creek, shallow and busy, 45 s loop"
 gen/drips_metal_01.flac,water,3.00,-18.9,-1.0,no,4424,a few raindrops tick on a metal motor cowling [sync=0.08]
 gen/fall_rush_01.flac,air,22.00,-23.0,-9.0,no,4402,"the fall: air rushing past, rising and roughening over 22 s (low buffeting grows)"
 gen/fire_crackle_01.flac,forest,30.00,-31.1,-1.0,yes,4432,a small fire: soft flame hiss and pops; 30 s loop
+gen/flies_01.flac,body,14.00,-23.0,-11.3,yes,4494,"flies: three buzzing, wandering close and away, landing now and then; 14 s loop"
 gen/frogs_01.flac,forest,45.00,-23.0,-6.9,yes,4430,"rainforest frog chorus (pulsed trills, low croaks, tinks; 11 callers, panned and distanced), 45 s loop"
 gen/fuel_can_01.flac,objects,1.80,-15.0,-1.0,no,4442,"a metal fuel can: hollow knock, then a slosh [sync=0.0]"
 gen/fuel_cap_01.flac,objects,0.75,-16.4,-1.0,no,4443,"a fuel can's cap squeaks open, a thread click [sync=0.0]"
 gen/glint_01.flac,stings,2.50,-10.0,-1.0,no,4471,a high glint (sunlight on metal) [sync=0.02]
-gen/hoatzin_far_01.flac,ext,3.85,-18.2,-1.0,no,0,"hoatzin calls, far off: low-passed + forest reverb (XC1198671, CC0) [sync=0.0]"
-gen/hoatzin_near_01.flac,ext,3.15,-22.6,-1.0,no,0,"hoatzin calls, near (XC1198671 86-94 s region; Ksawery Wodzyński, CC0) [sync=0.0]"
-gen/hoatzin_plant_01.flac,ext,2.30,-23.0,-1.0,no,0,"one hoatzin call, clean (XC1198671, CC0) [sync=0.0]"
+gen/hoatzin_far_01.flac,ext,3.90,-13.6,-1.0,no,0,"hoatzin calls, far off: low-passed + forest reverb (XC251282, Niels Krabbe, CC BY-SA 4.0) [sync=0.0]"
+gen/hoatzin_near_01.flac,ext,3.50,-14.7,-1.0,no,0,"hoatzin calls, near: a run of wheezing calls (XC251282, Niels Krabbe, CC BY-SA 4.0) [sync=0.0]"
+gen/hoatzin_plant_01.flac,ext,1.70,-15.2,-1.0,no,0,"hoatzin calls, clean (XC251282, Niels Krabbe, CC BY-SA 4.0) [sync=0.0]"
 gen/lightning_wing_01.flac,storm,3.00,-33.6,-1.0,no,4414,"lightning strike seen from the cabin: electric tear, white flash, low thud, the hull rings [sync=0.03]"
 gen/mx_birds_day_01.flac,ext,55.00,-23.0,-7.7,yes,0,"jungle birds by day (Mixkit 2434, Mixkit Free License), seamless 55 s loop"
 gen/mx_insects_night_01.flac,ext,78.00,-23.0,-9.6,yes,0,"night forest insects (Mixkit 2414, Mixkit Free License), seamless 78 s loop"

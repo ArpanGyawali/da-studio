@@ -83,7 +83,9 @@ All music is original and owned by the channel. The SFX are either procedural (m
 sources:
 - Mixkit, under the Mixkit Free License: 1247 rain, 2414 night insects, 2415 jungle thunderstorm, 2434 day birds,
   2456 river wildlife.
-- xeno-canto XC1198671, hoatzin, by Ksawery Wodzyński, CC0.
+- xeno-canto XC251282, hoatzin, by Niels Krabbe, CC BY-SA 4.0 (via Wikimedia Commons; `footage/sfx/ep04_hoatzin_XC251282.wav`).
+  Replaced XC1198671 (CC0) on 8 Dec: its calls sit on a boat engine with a voice-like sweep, and read as people talking.
+- Flies and her breath (`make_sfx.py body`) are procedural: noise and tones only, no recorded or cloned voice.
 
 See `../sources.md`. No NC licences are used.
 

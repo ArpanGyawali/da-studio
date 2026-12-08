@@ -743,28 +743,111 @@ def fam_ext():
         x = m1.sos_filter(x, "highpass", 35, 2)
         keep = min(keep, len(x) / SR - 5.0)
         write(name, m1.loop_xfade(x[: secs(keep + 5.0)], secs(keep), secs(5.0)), "ext", desc + f", seamless {keep:.0f} s loop", 0, loop=True)
-    p = EXT / "ep04_hoatzin_XC1198671.wav"
+    # Creator 8 Dec: the old source (XC1198671) has a boat engine under the calls and a voice-like sweep at ~92 s, and
+    # it read as "people talking". Now XC251282 (Niels Krabbe, Río Napo, Ecuador, 2003; CC BY-SA 4.0, via Wikimedia
+    # Commons): a pair's clean wheezing calls. High-passed at 450 Hz (a low wind/hum band sits under them).
+    p = EXT / "ep04_hoatzin_XC251282.wav"
     if not p.exists():
         print(f"  (missing {p}: hoatzin calls skipped)")
         return
     x = read48(p).mean(1)
-    x = m1.sos_filter(x, "highpass", 120, 2)
+    x = m1.sos_filter(x, "highpass", 450, 4)
     rng = np.random.default_rng(4480)
     lim = lambda y: np.tanh(y / (np.percentile(np.abs(y), 99.7) * 2.5 + 1e-9))          # tame the odd handling click
+    CR = "XC251282, Niels Krabbe, CC BY-SA 4.0"
 
     def cut(a, b, fi=0.08, fo=0.4):
         return fade(np.stack([lim(x[secs(a):secs(b)])] * 2, 1), fi, fo)
-    near = cut(91.45, 94.6)
-    write("hoatzin_near_01", near, "ext", "hoatzin calls, near (XC1198671 86-94 s region; Ksawery Wodzyński, CC0) [sync=0.0]", 0, mode="oneshot")
-    far = cut(86.45, 90.3)
+    write("hoatzin_near_01", cut(24.2, 27.7), "ext", f"hoatzin calls, near: a run of wheezing calls ({CR}) [sync=0.0]", 0, mode="oneshot")
+    far = cut(0.5, 4.4)
     far = m1.sos_filter(far, "lowpass", 3200, 2)
     far = far + 0.45 * m1.convolve_st(far.mean(1), m1.reverb_ir(1.8, rng, hf_decay=2.2, predelay=0.04))[: len(far)]
-    write("hoatzin_far_01", far, "ext", "hoatzin calls, far off: low-passed + forest reverb (XC1198671, CC0) [sync=0.0]", 0, mode="oneshot")
-    write("hoatzin_plant_01", cut(91.6, 93.9, 0.05, 0.5), "ext", "one hoatzin call, clean (XC1198671, CC0) [sync=0.0]", 0, mode="oneshot")
+    write("hoatzin_far_01", far, "ext", f"hoatzin calls, far off: low-passed + forest reverb ({CR}) [sync=0.0]", 0, mode="oneshot")
+    write("hoatzin_plant_01", cut(13.3, 15.0, 0.05, 0.5), "ext", f"hoatzin calls, clean ({CR}) [sync=0.0]", 0, mode="oneshot")
+
+
+# ----------------------------------------------------------------------------- body (creator 8 Dec: flies, her breath)
+def _breath(rng, dur, lo, hi, bright=0.0, shape=1.5, trem=0.0):
+    """One breath: shaped noise through two broad formant bands; `bright` tilts it up over the breath (an inhale)."""
+    n = secs(dur)
+    t = np.linspace(0, 1, n)
+    e = np.sin(np.pi * t) ** shape * (1 + trem * np.sin(2 * np.pi * rng.uniform(6, 9) * t * dur))
+    w = rng.standard_normal(n)
+    a = sos(w, "bandpass", [lo, hi], 2)
+    b = sos(w, "bandpass", [hi * 1.4, hi * 2.6], 2) * (0.25 + bright * t)
+    return (a + b) * e
+
+
+def fam_body():
+    rng = np.random.default_rng(4490)
+    # ragged, labouring breath: irregular inhale/exhale pairs, the odd catch (double inhale); 16 s loop
+    def strain(n):
+        out = np.zeros(n)
+        tt = 0.2
+        while tt < n / SR - 2.0:
+            i = secs(tt)
+            di, de = rng.uniform(0.4, 0.65), rng.uniform(0.5, 0.85)
+            inh = _breath(rng, di, 700, 1600, bright=0.6, shape=1.2)
+            if rng.random() < 0.25:                                   # a catch: the inhale breaks in two
+                k = len(inh) // 2
+                inh[k - secs(0.05):k + secs(0.05)] *= 0.1
+            exh = _breath(rng, de, 380, 1100, shape=1.8, trem=0.25 if rng.random() < 0.4 else 0.0)
+            out[i:i + len(inh)] += inh * rng.uniform(0.7, 1.0)
+            j = i + len(inh) + secs(rng.uniform(0.02, 0.12))
+            out[j:j + len(exh)] += exh * rng.uniform(0.8, 1.1)
+            tt = j / SR + de + rng.uniform(0.15, 0.6)
+        return room(out, rng, 0.35, 0.12)
+    write("breath_strain_01", loop_bed(strain, 16), "body", "her breath, labouring: ragged inhale/exhale, the odd catch; no voice; 16 s loop", 4490, loop=True)
+    # pain: a sharp inhale through the teeth, held, then a shaking exhale
+    n = secs(3.0)
+    x = np.zeros(n)
+    hiss = _breath(rng, 0.38, 2600, 5200, bright=0.3, shape=0.8)
+    x[secs(0.05):secs(0.05) + len(hiss)] += hiss * 1.2
+    ex = _breath(rng, 1.4, 380, 1200, shape=1.4, trem=0.6)
+    x[secs(1.1):secs(1.1) + len(ex)] += ex * 0.8
+    write("breath_pain_01", fade(room(x, rng, 0.3, 0.1), 0.0, 0.3), "body", "pain: a sharp inhale through the teeth (0.05 s), held, a shaking exhale [sync=0.05]", 4491, mode="oneshot")
+    # waking: two shaky, shallow breaths
+    n = secs(4.0)
+    x = np.zeros(n)
+    for t0 in (0.1, 1.9):
+        a = _breath(rng, 0.55, 650, 1500, bright=0.5, shape=1.1, trem=0.5)
+        b = _breath(rng, 0.9, 380, 1000, shape=1.6, trem=0.4)
+        i = secs(t0)
+        x[i:i + len(a)] += a
+        x[i + len(a) + secs(0.08):i + len(a) + secs(0.08) + len(b)] += b * 0.9
+    write("breath_wake_01", fade(room(x, rng, 0.3, 0.1), 0.0, 0.4), "body", "waking: two shaky, shallow breaths [sync=0.1]", 4492, mode="oneshot")
+    # effort: one pushed exhale (standing up), a breath of voice in it, no vowel
+    n = secs(1.6)
+    t = np.arange(n) / SR
+    ex = np.zeros(n)
+    e = _breath(rng, 0.9, 350, 1000, shape=0.9)
+    ex[secs(0.1):secs(0.1) + len(e)] += e
+    f0 = 95 * (1 - 0.15 * t)
+    fry = (np.mod(np.cumsum(f0) / SR, 1.0) < 0.08).astype(float)
+    fry = sos(fry, "bandpass", [300, 900], 2) * np.exp(-((t - 0.45) / 0.22) ** 2) * 0.12
+    write("breath_effort_01", fade(room(ex + fry, rng, 0.3, 0.1), 0.0, 0.3), "body", "effort: one pushed exhale as she gets up [sync=0.1]", 4493, mode="oneshot")
+    # flies: three, each a buzzing wingbeat tone that wanders, comes close and goes, lands now and then; 14 s loop
+    def flies(n):
+        t = np.arange(n) / SR
+        out = np.zeros((n, 2))
+        for k in range(3):
+            f0 = rng.uniform(170, 230) * (1 + 0.05 * m1.ctrl(n, 1.5, rng)) * (1 + 0.012 * np.sin(2 * np.pi * rng.uniform(15, 25) * t))
+            ph = np.cumsum(f0) / SR
+            tone = sum(np.sin(2 * np.pi * h * ph + rng.uniform(0, 6)) / h ** 0.9 for h in range(1, 14))
+            tone = sos(tone, "lowpass", 4200, 2)
+            dist = 0.5 + 0.5 * m1.ctrl(n, 0.35, rng)                 # 0 far .. 1 close
+            land = (m1.ctrl(n, 0.12, rng) > -0.55).astype(float)      # sometimes it lands and stops
+            land = sos(land, "lowpass", 8, 1)
+            amp = (0.15 + 0.85 * dist ** 2) * land
+            p = np.clip(m1.ctrl(n, 0.25, rng) * 0.8, -0.9, 0.9)
+            out[:, 0] += tone * amp * np.sqrt((1 - p) / 2)
+            out[:, 1] += tone * amp * np.sqrt((1 + p) / 2)
+        return out
+    write("flies_01", loop_bed(flies, 14), "body", "flies: three buzzing, wandering close and away, landing now and then; 14 s loop", 4494, loop=True)
 
 
 FAMILIES = {"air": fam_air, "storm": fam_storm, "water": fam_water, "forest": fam_forest, "objects": fam_objects,
-            "engines": fam_engines, "people": fam_people, "stings": fam_stings, "ext": fam_ext}
+            "engines": fam_engines, "people": fam_people, "stings": fam_stings, "ext": fam_ext, "body": fam_body}
 
 
 def main(argv):
