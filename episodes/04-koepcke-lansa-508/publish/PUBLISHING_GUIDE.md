@@ -1,6 +1,6 @@
 # Publishing guide: Episode 04, LANSA 508 (Juliane Koepcke)
 
-Long video only. Shorts are planned in a separate session and are not in this guide.
+Long video: §1–7. The five Shorts and their posting schedule: §8 (texts in `../shorts/shorts.md`).
 Follow it top to bottom. Times are **NPT (Kathmandu)** and **ET (US Eastern)**: NPT = ET + 10 h 45 min; UK = ET + 5 h;
 India = NPT − 15 min. YouTube moves buttons now and then: where it says "if you see…", skip it if it is not there.
 
@@ -23,8 +23,7 @@ Every text to paste is in **§6** at the end.
 | 3 | Thumbnails | `E:\Arpan_yt_extra\da-studio\episodes\04-koepcke-lansa-508\visuals\Thumb04-A-1Alive92.png` (A), `Thumb04-C-Alone11Days.png` (C). Thumbnail B (the map) is dropped: it only makes sense after watching. | 1280×720. If YouTube says a file is over 2 MB, tell Claude (a JPG copy takes a minute). |
 | 4 | Text | this file, §6 | The Hindi texts should be glanced at by a Hindi speaker. |
 
-No subtitle file this time: YouTube's automatic English captions are fine at launch (check them on the unlisted video,
-§2.1 step 11). Claude can make a checked SRT later from the narration timeline if you want one.
+| 5 | Subtitles | `E:\Arpan_yt_extra\da-studio\episodes\04-koepcke-lansa-508\edit\captions_en.srt` (English, 212 cues), `captions_hi.srt` (Hindi, 203 cues) | Made 8 Dec by `edit/build_captions.py`: English = the spoken script in written form (Juliane Koepcke, LANSA, Panguana, Pucallpa, hoatzin, 1971, Flight 508), timed to the narration's words; Hindi = the dub script, timed to the Hindi voice. Every English cue starts within 0.3 s of the voice. Max 2 lines × 42 characters, 1–6 s. Upload in §2.2 step 5; they can also be added any time after launch. |
 
 ### 1.2 Rights and disclosure (tick each)
 - [ ] **AI disclosure:** AI narrator voice (English and Hindi), realistic Google Flow (Veo) reconstructions, and thumbnail
@@ -82,7 +81,8 @@ breaks move any break that lands inside a sentence to the nearest chapter start 
 11. **Review the unlisted video** with its link, on a phone **and** a big screen. Watch at least: the first 2 minutes
     (thunder at 0:03), the title card at 0:47, the cabin storm at 2:39, the flies at 8:59, the end screen at 14:27.
     Check: HD is ready, the chapters show on the progress bar, ⚙ → Audio track → Hindi plays in sync (30 s around 1:00
-    and around 9:30), auto-captions are not nonsense on names. Do not share the link yet.
+    and around 9:30), **CC → English** shows our subtitles in time (names spelled right), **CC → Hindi** shows Hindi.
+    Do not share the link yet.
 12. **Schedule:** Studio → Content → the video → **Visibility** → **Schedule** → **8 Dec 2026, 11:00, (GMT-05:00) Eastern
     Time** (or **21:45, (GMT+05:45) Kathmandu**; zone and time must agree) → **Schedule**. It goes public by itself.
 
@@ -94,6 +94,10 @@ Studio → **Languages** → the video → **Add language → Hindi**:
 3. Preview: ⚙ → **Audio track** lists English (original) and Hindi.
 4. If YouTube offers **auto-dubbing** into other languages, leave it **off** (our Hindi is our own; auto-dubs of the
    AI voice into other languages are not checked).
+5. **Subtitles:** in the same Languages page, row **English** → Subtitles → **Add** → **Upload file** → **With timing** →
+   `captions_en.srt` → **Publish**. Row **Hindi** → Subtitles → **Add** → **Upload file** → **With timing** →
+   `captions_hi.srt` → **Publish**. (If YouTube already made "English (automatic)", leave it; ours shows first.)
+   Caption certification stays "This content has never aired on television in the US".
 
 ### 2.3 Launch hour: Tue 8 Dec, 21:45 NPT / 11:00 ET
 1. Open the video: public, HD available.
@@ -347,3 +351,47 @@ At 17, she fell 3 km into the Amazon and survived. The fall is not the story. Th
   above the background, the M&E dips (max 6 dB, held over the phrase). Worst 3-s stretch went from -2.5 dB to +3.5 dB
   voice-over-background (hi7, 10/12 dB, was too thin for the creator); storm hits between lines are untouched. English v6 has the same tight spots (2:42–2:48 is about
   0 dB) but is left as approved.
+
+---
+
+## 8. Shorts (five, English; why: `SHORTS_RESEARCH.md`)
+
+Files: `E:\Arpan_yt_extra\da-studio\episodes\04-koepcke-lansa-508\visuals\renders\shorts\Ep04-Short-*.mp4`.
+Titles, descriptions, pinned comments and FB/IG captions: `../shorts/shorts.md` (copy-paste blocks).
+
+### 8.1 Schedule (one every second day, the strongest first)
+The long video goes up on day 1 (Tue 8 Dec). Each Short goes up at **21:45 NPT / 11:00 ET**, the same slot as the long
+video. Publish directly or schedule it in Studio (Visibility → Schedule). FB and IG Reels go out the same evening.
+
+| Day | Date | Short | File |
+| --- | --- | --- | --- |
+| 2 | Wed 9 Dec | ① Fall: "She Fell 3 km Out of the Sky. Then She Woke Up." | `Ep04-Short-1-Fall.mp4` |
+| 4 | Fri 11 Dec | ④ Boat: "Day 10 Alone in the Amazon. Would You Take the Boat?" (+ Poll) | `Ep04-Short-4-Boat.mp4` |
+| 6 | Sun 13 Dec | ② Water: "Alone in the Amazon at 17: Stay at the Wreck or Walk?" | `Ep04-Short-2-Water.mp4` |
+| 8 | Tue 15 Dec | ③ Bird: "Lost in the Amazon at 17: Follow the Water or the Bird?" | `Ep04-Short-3-Bird.mp4` |
+| 10 | Thu 17 Dec | ⑤ Voices: "10 Days Alone in the Amazon. Then She Heard Voices." | `Ep04-Short-5-Voices.mp4` |
+
+Why this order: ① carries the most-searched hook (the fall) while the long video is newest. ④ is our own angle (the
+decision) and has the poll. ② ③ ⑤ follow the story order. If ① does clearly better than ④ by day 4, keep the order.
+If ④ beats ① by day 6, open the next episode's Shorts with its decision Short.
+
+### 8.2 Every Short, at upload (YouTube app or Studio)
+1. Upload the MP4 (it is vertical and under 60 s, so YouTube makes it a Short). Paste the title and description.
+2. **Related video → the long episode.** Check on a phone that the link shows under the title.
+3. **Altered or synthetic content → Yes.** Not made for kids.
+4. ④ only: **Poll sticker** "Would you take the boat?" → "Take it" / "Leave it", on the last ~4 s.
+5. After it is live, post the pinned comment and pin it. Don't put a link in it.
+6. Reply to comments that evening and the next morning (same routine as §4).
+
+### 8.3 Measure (48 h and day 7, one row per Short)
+Write these down in the table and don't react before day 7: views, **viewed vs swiped away** (%), average % viewed,
+subscribers gained, and **long-video views from Shorts** (long video → Analytics → Traffic source → Shorts feed /
+Related video). A Short under ~50 % "viewed" means the next Short gets a new opening.
+
+| Short | 48 h views | viewed % | avg % viewed | subs | long views from it | day 7 views |
+| --- | --- | --- | --- | --- | --- | --- |
+| ① Fall |  |  |  |  |  |  |
+| ④ Boat |  |  |  |  |  |  |
+| ② Water |  |  |  |  |  |  |
+| ③ Bird |  |  |  |  |  |  |
+| ⑤ Voices |  |  |  |  |  |  |
