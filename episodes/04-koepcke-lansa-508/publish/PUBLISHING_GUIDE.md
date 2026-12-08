@@ -18,8 +18,8 @@ Every text to paste is in **§6** at the end.
 ### 1.1 Files (absolute paths on the laptop)
 | # | What | File | Check |
 | --- | --- | --- | --- |
-| 1 | Long video (master) | `E:\Arpan_yt_extra\da-studio\footage\final\Ep04-Episode_v6_1080p.mp4` | 14:47, 1080p30, audio = English mix v6. Claude confirms when the render is done. Never the 540p preview files. |
-| 2 | Hindi audio track | `E:\Arpan_yt_extra\da-studio\episodes\04-koepcke-lansa-508\sound\bulk\mix\ep04_mix_hi6.m4a` | 14:47.38, AAC 256k, -14 LUFS (same file as `ep04_mix_hi6.wav`, smaller). |
+| 1 | Long video (master) | `E:\Arpan_yt_extra\da-studio\footage\final\Ep04-Episode_v6_1080p.mp4` | 14:47.38, 1920×1080 30 fps, 1.3 GB, audio = English mix v6 (render checked 8 Dec). Never the 540p preview files. |
+| 2 | Hindi audio track | `E:\Arpan_yt_extra\da-studio\episodes\04-koepcke-lansa-508\sound\bulk\mix\ep04_mix_hi7.m4a` | 14:47.38, AAC 256k, -14 LUFS. hi7 = hi6 with the background turned down under the words where it was loud (storm 2:39–2:54, cold open, 6:06–6:15, flies 9:00). The only .m4a in that folder; older mixes are in `mix\old\`. |
 | 3 | Thumbnails | `E:\Arpan_yt_extra\da-studio\episodes\04-koepcke-lansa-508\visuals\Thumb04-A-1Alive92.png` (A), `Thumb04-B-FollowWater.png` (B), `Thumb04-C-Alone11Days.png` (C) | 1280×720. If YouTube says a file is over 2 MB, tell Claude (a JPG copy takes a minute). |
 | 4 | Text | this file, §6 | The Hindi texts should be glanced at by a Hindi speaker. |
 
@@ -88,7 +88,7 @@ breaks move any break that lands inside a sentence to the nearest chapter start 
 
 ### 2.2 Hindi audio track (required: the title card says "Audio also in Hindi (हिंदी)")
 Studio → **Languages** → the video → **Add language → Hindi**:
-1. **Dub → Add → Select file** → `ep04_mix_hi6.m4a` → wait for processing → **Publish**.
+1. **Dub → Add → Select file** → `ep04_mix_hi7.m4a` → wait for processing → **Publish**.
    The video **must not go public without this track.** If there is no Dub column, stop and tell Claude.
 2. **Title & description → Add** → paste §6.5 (the text under TITLE and DESCRIPTION) → **Publish**.
 3. Preview: ⚙ → **Audio track** lists English (original) and Hindi.
@@ -343,3 +343,7 @@ At 17, she fell 3 km into the Amazon and survived. The fall is not the story. Th
   decision 7 Dec); the film never states it as a fact.
 - Mix v6 / hi6 (8 Dec): real CC0 flies, brook, stream, frogs and small planes (BigSoundBank). The score in v6 is the
   laptop render; it is what the creator approved for upload.
+- Hindi hi7 (8 Dec): `sound/voice_guard.py hi6 hi7` + `master_parts.py --tag hi7`. Wherever the voice was under 10 dB
+  above the background, the M&E dips (max 12 dB, held over the phrase). Worst 3-s stretch went from -2.5 dB to +9.5 dB
+  voice-over-background; storm hits between lines are untouched. English v6 has the same tight spots (2:42–2:48 is about
+  0 dB) but is left as approved.
