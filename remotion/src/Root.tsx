@@ -83,6 +83,7 @@ import { durationInSeconds, HEIGHT, WIDTH } from "./TurnaroundTimeline/layout";
 import { TurnaroundTimeline } from "./TurnaroundTimeline/TurnaroundTimeline";
 import { ShortsCompositions } from "./Shorts";
 import { ShortsEp02Compositions } from "./ShortsEp02";
+import { ShortsEp04Compositions } from "./ShortsEp04";
 import { Ep02Compositions } from "./Ep02/compositions";
 import { Ep04Compositions } from "./Ep04/compositions";
 import { Episode02, episode02Metadata, Episode02Review, episode02ReviewMetadata, episode02Schema } from "./Ep02Edit/Episode02";
@@ -2468,6 +2469,7 @@ export const RemotionRoot: React.FC = () => {
       </Folder>
       <ShortsCompositions />
       <ShortsEp02Compositions />
+      <ShortsEp04Compositions />
       <Ep02Compositions />
       <Ep04Compositions />
     </>

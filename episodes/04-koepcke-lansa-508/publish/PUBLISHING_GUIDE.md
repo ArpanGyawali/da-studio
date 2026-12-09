@@ -386,11 +386,18 @@ If ④ beats ① by day 6, open the next episode's Shorts with its decision Shor
 
 ### 8.2 Every Short, at upload (YouTube app or Studio)
 1. Upload the MP4 (it is vertical and under 60 s, so YouTube makes it a Short). Paste the title and description.
-2. **Related video → the long episode.** Check on a phone that the link shows under the title.
-3. **Altered or synthetic content → Yes.** Not made for kids.
-4. ④ only: **Poll sticker** "Would you take the boat?" → "Take it" / "Leave it", on the last ~4 s.
-5. After it is live, post the pinned comment and pin it. Don't put a link in it.
-6. Reply to comments that evening and the next morning (same routine as §4).
+2. **Thumbnail / cover → that Short's cover frame** (its time is under each Short in `../shorts/shorts.md`). The cover
+   shows on the channel's Shorts tab and in search; in the feed people see the video itself, so the first 1–2 s still
+   matter most. YouTube's help (support.google.com/youtube/answer/72431, checked 10 Dec 2026) documents only *uploading*
+   an image for a Short, on a verified account: Studio → Content → Shorts → the Short → Edit → Edit thumbnail → Upload
+   file (Studio app: Edit → Edit thumbnail → Upload). Upload the ready-made frame
+   `visuals\renders\shorts\covers\Ep04-Short-N-*_cover.png` (1080×1920, 9:16, the exact frame from the video). If the
+   upload screen offers frames from the Short instead, pick the same moment. No separately designed thumbnails.
+3. **Related video → the long episode.** Check on a phone that the link shows under the title.
+4. **Altered or synthetic content → Yes.** Not made for kids. Category: Entertainment (playbook §7).
+5. ④ only: **Poll sticker** "Would you take the boat?" → "Take it" / "Leave it", on the last ~4 s.
+6. After it is live, post the pinned comment and pin it. Don't put a link in it.
+7. Reply to comments that evening and the next morning (same routine as §4).
 
 ### 8.3 Measure (48 h and day 7, one row per Short)
 Write these down in the table and don't react before day 7: views, **viewed vs swiped away** (%), average % viewed,

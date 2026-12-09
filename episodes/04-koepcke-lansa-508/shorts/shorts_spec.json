@@ -1,0 +1,238 @@
+{
+  "_doc": "Ep04 Shorts (v2, 8 Dec 2026): native vertical, rebuilt from the episode EDL (edit/edl.json; programme time = narration time). parts: {from,to} plays programme [from,to] with the final English mix; {from, line, pre, post} plays a NEW line (shorts/voice/lines_shorts.txt) over the M&E bed (ep04_ME_v6.flac) with picture from programme time `from`. frames: per EDL shot id, {x: 0..1} = horizontal focus of the vertical crop, or {mode: 'fit'} = whole 16:9 frame over a blurred copy (cards, maps); {mode: 'fit', zoom: 1.6, x} = a taller fit band cropped left/right around x; {mode: 'cover'} forces the full-height crop on a comp. keepOverlays: EDL overlay ids drawn in the crop. picFrom (any part): take the picture from that programme time instead (sound stays at `from`); used to keep permission-pending photos (Panguana M20–M23, Wings of Hope M24–M25) out of Shorts. reconExtra: AI shots the EDL does not flag; they get the Reconstruction chip here. pics (any part): [{from, dur}, ..., {from}] = several picture windows in turn over the part's sound (the last fills the rest). fx (any part): sound effects laid on top, {src: sfx_gen file | 'heartbeat', at (s from the part's start), db (vs narration), dur, offset, fi, fo, rise, lowpass, beats, bpm}. Edit only this file; then build_shorts.py.",
+  "tail": 2.5,
+  "reconExtra": ["s002", "s003", "s019", "s020", "s067", "s072", "s073", "s074", "s112", "s113"],
+  "shorts": [
+    {
+      "id": "Ep04-Short-1-Fall",
+      "slug": "s1_fall",
+      "context": "CHRISTMAS EVE 1971 · PERU",
+      "pinned": "She fell 3 km. Then she woke up.",
+      "parts": [
+        {
+          "from": 0.0,
+          "to": 15.25
+        },
+        {
+          "from": 172.75,
+          "to": 179.45,
+          "picFrom": 161.75,
+          "_note": "creator 9 Dec: no third CANOPY_FALL here; the cabin storm (lightning, flash on the wing) instead"
+        },
+        {
+          "from": 188.4,
+          "to": 191.0,
+          "_note": "creator 9 Dec: the black was too quiet/long; trimmed, with a rising rumble, a low hit and a heartbeat under it",
+          "fx": [
+            {"src": "sub_hit_soft_01.flac", "at": 0.0, "db": -11},
+            {"src": "storm_air_01.flac", "at": 0.0, "dur": 2.65, "lowpass": 900, "rise": 14, "db": -12, "fi": 0.3, "fo": 0.03},
+            {"src": "heartbeat", "at": 1.25, "beats": 3, "bpm": 66, "db": -9}
+          ]
+        },
+        {
+          "from": 193.75,
+          "to": 202.05,
+          "pics": [{"from": 193.75, "dur": 2.95}, {"from": 199.15}],
+          "_note": "creator 9 Dec: the 'Imagine opening your eyes under a row of empty seats' line (f06b) added; her quote f07 ('upside down beneath the triple seat') dropped for it (same image, keeps the Short under 60 s)"
+        },
+        {
+          "from": 210.4,
+          "to": 218.2
+        },
+        {
+          "from": 231.0,
+          "to": 238.3
+        },
+        {
+          "from": 238.3,
+          "picFrom": 392.6,
+          "line": "n1z",
+          "pre": 0.5,
+          "post": 0.4
+        }
+      ],
+      "frames": {
+        "s036": {"mode": "cover"},
+        "s038": {"mode": "cover"}
+      },
+      "keepOverlays": []
+    },
+    {
+      "id": "Ep04-Short-2-Water",
+      "slug": "s2_water",
+      "context": "AMAZON, PERU · 25 DEC 1971",
+      "pinned": "Alone after a plane crash. Stay or walk?",
+      "parts": [
+        {
+          "from": 264.0,
+          "pics": [{"from": 402.0, "dur": 3.35}, {"from": 199.6}],
+          "_note": "creator 9 Dec: the grey sky ran too long; it now cuts to the seat row in the forest on 'A girl of seventeen'",
+          "line": "n2a",
+          "pre": 0.25,
+          "post": 0.45
+        },
+        {
+          "from": 74.45,
+          "to": 85.1
+        },
+        {
+          "from": 273.95,
+          "to": 285.62,
+          "_note": "creator 9 Dec: canopy section too long; 'And her mother may still be here, somewhere.' cut"
+        },
+        {
+          "from": 295.15,
+          "to": 302.4
+        },
+        {
+          "from": 334.05,
+          "to": 345.4
+        }
+      ],
+      "frames": {
+        "s016": {"mode": "fit", "zoom": 1.25, "x": 0.3},
+        "s046": {"mode": "fit", "zoom": 1.6, "x": 0.35},
+        "s052": {"mode": "fit", "zoom": 1.4, "x": 0.45}
+      },
+      "keepOverlays": []
+    },
+    {
+      "id": "Ep04-Short-3-Bird",
+      "slug": "s3_bird",
+      "context": "ALONE IN THE AMAZON · 1971",
+      "pinned": "Follow the water, or follow the bird?",
+      "parts": [
+        {
+          "from": 347.0,
+          "line": "n3a",
+          "pre": 0.25,
+          "post": 0.45
+        },
+        {
+          "from": 426.3,
+          "to": 431.35
+        },
+        {
+          "from": 437.0,
+          "to": 438.7
+        },
+        {
+          "from": 441.8,
+          "to": 465.9
+        },
+        {
+          "from": 470.7,
+          "to": 477.0
+        },
+        {
+          "from": 479.4,
+          "to": 483.6
+        },
+        {
+          "from": 485.9,
+          "to": 490.1,
+          "picFrom": 667.9
+        }
+      ],
+      "frames": {
+        "s065": {"mode": "fit", "zoom": 1.8, "x": 0.4}
+      },
+      "keepOverlays": []
+    },
+    {
+      "id": "Ep04-Short-4-Boat",
+      "slug": "s4_boat",
+      "context": "DAY 10 · ALONE IN THE AMAZON",
+      "pinned": "Would you take the boat?",
+      "poll": [
+        "Take it",
+        "Leave it"
+      ],
+      "parts": [
+        {
+          "from": 490.2,
+          "line": "n4a",
+          "pre": 0.25,
+          "post": 0.45
+        },
+        {
+          "from": 505.35,
+          "to": 525.3
+        },
+        {
+          "from": 530.25,
+          "to": 537.35,
+          "_note": "creator 9 Dec: the silence after 'someone else.' was too long; ~2.6 s cut"
+        },
+        {
+          "from": 540.0,
+          "to": 545.3
+        },
+        {
+          "from": 551.2,
+          "to": 557.7
+        },
+        {
+          "from": 838.6,
+          "to": 841.4
+        }
+      ],
+      "frames": {
+        "s070": {"mode": "fit", "zoom": 1.8, "x": 0.45}
+      },
+      "keepOverlays": []
+    },
+    {
+      "id": "Ep04-Short-5-Voices",
+      "slug": "s5_voices",
+      "context": "DAY 10 · ALONE IN THE AMAZON",
+      "pinned": "Days alone in the forest. Then, voices.",
+      "parts": [
+        {
+          "from": 561.9,
+          "pics": [{"from": 576.79, "dur": 3.55}, {"from": 564.0}],
+          "_note": "creator 9 Dec: opens on SHELTER_WAIT (from behind, first 3.3 s of source only: no face), then the rain on the thatch",
+          "line": "n5a",
+          "pre": 0.25,
+          "post": 0.45
+        },
+        {
+          "from": 573.0,
+          "to": 581.5,
+          "pics": [{"from": 567.04, "dur": 4.15}, {"from": 641.92}],
+          "_note": "creator 9 Dec: w03b 'how would you have felt, hearing a human voice?' added, over SHELTER_B (empty shelter at night; SHELTER_WAIT already opens this Short); the dark gap after it trimmed"
+        },
+        {
+          "from": 582.6,
+          "to": 587.4,
+          "_note": "9 Dec: the silent hold on the men arriving shortened by ~2 s (skip risk)"
+        },
+        {
+          "from": 589.41,
+          "to": 603.3
+        },
+        {
+          "from": 646.25,
+          "to": 655.2
+        },
+        {
+          "from": 689.85,
+          "to": 692.8
+        },
+        {
+          "from": 694.5,
+          "to": 699.6
+        },
+        {
+          "from": 843.6,
+          "to": 847.6
+        }
+      ],
+      "frames": {
+        "s090": {"mode": "fit", "zoom": 1.6, "x": 0.6},
+        "s114": {"mode": "fit", "zoom": 2.0, "x": 0.5}
+      },
+      "keepOverlays": []
+    }
+  ]
+}

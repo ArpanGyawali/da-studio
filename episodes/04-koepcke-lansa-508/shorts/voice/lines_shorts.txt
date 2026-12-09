@@ -1,0 +1,7 @@
+# Ep04 Shorts: NEW narration lines (creator-approved 8 Dec 2026). id|text as spoken (TTS respellings applied; none needed).
+# Display text (captions) = the same words; "1971" on screen.
+n1z|The fall made her famous. The eleven days after it are the real story.
+n2a|Christmas Day, nineteen seventy-one. A girl of seventeen wakes up alone in the Amazon, after a plane crash.
+n3a|She is seventeen, and she has been alone in the Amazon for days, since a plane crash.
+n4a|About ten days after a plane crash, a girl of seventeen is still alone in the Amazon, following a river.
+n5a|For ten days, a girl of seventeen has survived alone in the Amazon, after a plane crash.
