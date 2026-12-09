@@ -142,6 +142,204 @@ const ElectraV4: React.FC<{ x: number; y: number; w: number; rot: number }> = ({
   );
 };
 
+// v5 (creator 9 Dec, "make the plane and the seats more realistic"): a painted, shaded Electra instead of the flat
+// silhouette -- polished-metal fuselage with cylindrical light, a generic dark-blue cheatline (no real livery), lit and
+// dark windows, shaded wings and long nacelles, blurred prop discs, the torn section open on its frames, layered fire,
+// billowing smoke. Still clearly an illustration, never a fake photo of the event (playbook rule 1).
+const ElectraV5: React.FC<{ x: number; y: number; w: number; rot: number }> = ({ x, y, w, rot }) => {
+  const FUS = "M12 100 C14 84 34 74 70 72 L338 70 L328 82 L342 92 L326 102 L338 114 L326 124 L70 126 C34 124 12 114 12 100 Z";
+  const TAIL = "M0 -26 L150 -18 L214 -6 L214 6 L150 16 L0 26 L10 14 L-4 4 L10 -6 L-2 -16 Z";
+  const lit = [0, 1, 3, 4, 6, 8, 9, 11, 12];
+  return (
+    <svg viewBox="0 0 680 230" width={w} style={{ position: "absolute", left: x, top: y, rotate: `${rot}deg`, overflow: "visible" }}>
+      <defs>
+        <linearGradient id="e5metal" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#FBFCFD" />
+          <stop offset="22%" stopColor="#E3E8ED" />
+          <stop offset="50%" stopColor="#B3BCC6" />
+          <stop offset="78%" stopColor="#6F7A86" />
+          <stop offset="100%" stopColor="#3A434D" />
+        </linearGradient>
+        <linearGradient id="e5wing" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stopColor="#E6EBF0" />
+          <stop offset="55%" stopColor="#A2ACB7" />
+          <stop offset="100%" stopColor="#5E6873" />
+        </linearGradient>
+        <linearGradient id="e5wingFar" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stopColor="#9AA5B0" />
+          <stop offset="100%" stopColor="#56606B" />
+        </linearGradient>
+        <linearGradient id="e5nac" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#F2F5F8" />
+          <stop offset="50%" stopColor="#9BA6B1" />
+          <stop offset="100%" stopColor="#47515B" />
+        </linearGradient>
+        <radialGradient id="e5prop" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stopColor="#EEF3F8" stopOpacity="0.85" />
+          <stop offset="70%" stopColor="#D5DFE8" stopOpacity="0.55" />
+          <stop offset="100%" stopColor="#C7D2DC" stopOpacity="0" />
+        </radialGradient>
+        <radialGradient id="e5fire" cx="45%" cy="50%" r="55%">
+          <stop offset="0%" stopColor="#FFFBE0" />
+          <stop offset="25%" stopColor="#FFD067" />
+          <stop offset="55%" stopColor="#FF7A1A" stopOpacity="0.9" />
+          <stop offset="100%" stopColor="#C92A10" stopOpacity="0" />
+        </radialGradient>
+        <linearGradient id="e5flame" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stopColor="#FFF3B0" />
+          <stop offset="40%" stopColor="#FF9A2A" />
+          <stop offset="100%" stopColor="#D8361A" stopOpacity="0" />
+        </linearGradient>
+        <clipPath id="e5fusClip"><path d={FUS} /></clipPath>
+        <clipPath id="e5tailClip"><path d={TAIL} /></clipPath>
+        <filter id="e5smoke" x="-50%" y="-50%" width="200%" height="200%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves={3} seed={4} result="n" />
+          <feDisplacementMap in="SourceGraphic" in2="n" scale={38} xChannelSelector="R" yChannelSelector="G" result="d" />
+          <feGaussianBlur in="d" stdDeviation="5" />
+        </filter>
+        <filter id="e5soft"><feGaussianBlur stdDeviation="2.2" /></filter>
+        <filter id="e5glow" x="-30%" y="-60%" width="160%" height="220%">
+          <feDropShadow dx="0" dy="0" stdDeviation="10" floodColor="#FFFFFF" floodOpacity="0.35" />
+          <feDropShadow dx="0" dy="6" stdDeviation="8" floodColor="#000000" floodOpacity="0.35" />
+        </filter>
+      </defs>
+
+      {/* billowing smoke streaming back from the tear (the aircraft travels left) */}
+      <g filter="url(#e5smoke)">
+        {[0, 1, 2, 3, 4, 5, 6, 7, 8].map((i) => (
+          <circle key={i} cx={350 + i * 38} cy={84 - i * 15} r={16 + i * 9} fill={i < 3 ? "#16181A" : i < 6 ? "#2C3034" : "#4A4F55"} opacity={0.95 - i * 0.08} />
+        ))}
+      </g>
+
+      <g filter="url(#e5glow)">
+        {/* far wing and far nacelles, behind the fuselage, in shade */}
+        <path d="M196 78 L262 78 L300 30 L284 26 Z" fill="url(#e5wingFar)" />
+        {[[241, 60], [266, 41]].map(([cx, cy], i) => (
+          <g key={i} transform={`rotate(-8 ${cx} ${cy})`}>
+            <rect x={cx - 20} y={cy - 6} width={40} height={12} rx={6} fill="#6E7984" />
+            <ellipse cx={cx - 23} cy={cy} rx={4} ry={18} fill="url(#e5prop)" />
+          </g>
+        ))}
+
+        {/* fuselage: polished metal lit from above, generic cheatline, windows */}
+        <path d={FUS} fill="url(#e5metal)" />
+        <g clipPath="url(#e5fusClip)">
+          <rect x={0} y={93} width={360} height={6} fill="#1F3D66" />
+          <rect x={0} y={99.5} width={360} height={1.6} fill="#C9D6E4" opacity={0.8} />
+          {/* panel lines */}
+          {[70, 120, 175, 230, 285].map((px) => <line key={px} x1={px} y1={70} x2={px} y2={126} stroke="#5E6873" strokeWidth={0.8} opacity={0.45} />)}
+          {/* specular streak */}
+          <rect x={0} y={75} width={360} height={3} fill="#FFFFFF" opacity={0.7} filter="url(#e5soft)" />
+          {/* the torn end: open on its frames, lit by the fire */}
+          {/* scorched skin before the tear, then the dark open end with one bent frame catching the firelight */}
+          <path d="M282 70 L338 70 L328 82 L342 92 L326 102 L338 114 L326 124 L282 126 Z" fill="#2A2420" opacity={0.55} filter="url(#e5soft)" />
+          <path d="M318 70 L338 70 L328 82 L342 92 L326 102 L338 114 L326 124 L316 126 L322 112 L314 98 L321 84 Z" fill="#120C08" />
+          <path d="M320 73 C316 88 324 100 317 122" stroke="#FFB24A" strokeWidth={2} fill="none" opacity={0.85} />
+        </g>
+        {/* cockpit glass */}
+        <path d="M28 89 L42 80.5 L62 79 L60 89.5 Z" fill="#1C2A38" />
+        <path d="M33 86 L43 81.5 L52 81 L46 85 Z" fill="#BFD7EA" opacity={0.85} />
+        {/* cabin windows: some lit, some dark */}
+        {Array.from({ length: 13 }, (_, i) => i).map((i) => (
+          <rect key={i} x={92 + i * 16} y={83} width={6.5} height={8} rx={3} fill={lit.includes(i) ? "#FFD27A" : "#26323E"} />
+        ))}
+
+        {/* near wing with two long nacelles and blurred props */}
+        <path d="M180 112 L268 112 L330 182 L300 190 Z" fill="url(#e5wing)" />
+        <path d="M180 112 L268 112" stroke="#FFFFFF" strokeWidth={1.4} opacity={0.8} />
+        {[[226, 132], [270, 160]].map(([cx, cy], i) => (
+          <g key={i}>
+            <path d={`M${cx - 30} ${cy} C${cx - 30} ${cy - 10} ${cx - 18} ${cy - 11} ${cx} ${cy - 10} L${cx + 34} ${cy - 6} L${cx + 34} ${cy + 6} L${cx} ${cy + 10} C${cx - 18} ${cy + 11} ${cx - 30} ${cy + 10} ${cx - 30} ${cy} Z`} fill="url(#e5nac)" />
+            <path d={`M${cx - 30} ${cy} L${cx - 38} ${cy - 3} L${cx - 38} ${cy + 3} Z`} fill="#2B333B" />
+            <ellipse cx={cx - 37} cy={cy} rx={7} ry={33} fill="url(#e5prop)" />
+            <ellipse cx={cx - 37} cy={cy} rx={7} ry={33} fill="none" stroke="#FFFFFF" strokeWidth={1.4} opacity={0.6} />
+            <path d={`M${cx - 38} ${cy - 30} L${cx - 36} ${cy + 30}`} stroke="#FFFFFF" strokeWidth={1.2} opacity={0.35} />
+          </g>
+        ))}
+
+        {/* tail section, torn off and tumbling */}
+        <g transform="translate(440 150) rotate(38)">
+          <path d="M120 -18 L176 -84 L206 -86 L204 -6 Z" fill="url(#e5wing)" />
+          <path d={TAIL} fill="url(#e5metal)" />
+          <g clipPath="url(#e5tailClip)">
+            <rect x={-10} y={-3} width={240} height={5} fill="#1F3D66" />
+            <path d="M-6 -26 L14 -26 L4 -14 L16 -4 L4 6 L16 16 L2 26 L-6 26 Z" fill="#1A120C" />
+            {[6, 12].map((fx) => <line key={fx} x1={fx} y1={-24} x2={fx} y2={24} stroke="#FF9A3A" strokeWidth={1.6} opacity={0.6} />)}
+          </g>
+          <path d="M168 2 L232 -18 L240 -8 L178 12 Z" fill="url(#e5wingFar)" />
+          {[24, 40, 56, 72].map((cx, i) => <rect key={cx} x={cx} y={-12} width={6} height={7.5} rx={3} fill={i % 2 ? "#26323E" : "#FFD27A"} opacity={0.85} />)}
+        </g>
+      </g>
+
+      {/* fire in the tear: glow, core, flames streaming back */}
+      <ellipse cx={350} cy={98} rx={60} ry={44} fill="url(#e5fire)" style={{ mixBlendMode: "screen" }} />
+      {[[348, 84, 140, -26, 22], [352, 98, 116, -16, 18], [346, 112, 84, -6, 14]].map(([cx, cy, len, ang, th], i) => (
+        <path key={i} d={`M${cx} ${cy - th / 2} C${cx + len * 0.35} ${cy - th} ${cx + len * 0.7} ${cy - th * 0.3} ${cx + len} ${cy} C${cx + len * 0.7} ${cy + th * 0.3} ${cx + len * 0.35} ${cy + th} ${cx} ${cy + th / 2} Z`} fill="url(#e5flame)" transform={`rotate(${ang} ${cx} ${cy})`} filter="url(#e5soft)" />
+      ))}
+      <ellipse cx={344} cy={98} rx={16} ry={12} fill="#FFFBE0" opacity={0.95} filter="url(#e5soft)" />
+      {/* debris: metal shards, motion-blurred */}
+      {[[384, 150, 14, 20], [410, 60, 10, 35], [338, 158, 9, 70], [430, 128, 12, 110], [460, 172, 8, 15], [398, 34, 7, 60]].map(([cx, cy, s, r], i) => (
+        <path key={i} d={`M${cx} ${cy} l${s} ${s * 0.2} l${-s * 0.3} ${s * 0.7} l${-s * 0.6} ${-s * 0.2} Z`} fill={i % 2 ? "#C9D1D9" : "#4A5560"} transform={`rotate(${r} ${cx} ${cy})`} filter="url(#e5soft)" />
+      ))}
+    </svg>
+  );
+};
+
+// v5 seat row: a shaded 1970s triple seat (fabric backs with white headrest covers, cushions, chrome armrests, metal
+// frame and legs), clearly empty, with loose belts trailing up as it falls.
+const SeatRowV2: React.FC<{ x: number; y: number; w: number; rot: number }> = ({ x, y, w, rot }) => (
+  <svg viewBox="0 0 240 200" width={w} style={{ position: "absolute", left: x, top: y, rotate: `${rot}deg`, overflow: "visible", filter: "drop-shadow(0 10px 12px rgba(0,0,0,0.45))" }}>
+    <defs>
+      <linearGradient id="s5back" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stopColor="#4E7AA8" />
+        <stop offset="55%" stopColor="#355E8C" />
+        <stop offset="100%" stopColor="#1E3B5E" />
+      </linearGradient>
+      <linearGradient id="s5cush" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stopColor="#5C88B5" />
+        <stop offset="100%" stopColor="#24456B" />
+      </linearGradient>
+      <linearGradient id="s5chrome" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stopColor="#F4F7FA" />
+        <stop offset="50%" stopColor="#9AA6B2" />
+        <stop offset="100%" stopColor="#4D5762" />
+      </linearGradient>
+      <linearGradient id="s5cover" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stopColor="#F3EFE6" />
+        <stop offset="100%" stopColor="#C9C2B4" />
+      </linearGradient>
+    </defs>
+    {/* loose belts trailing upward */}
+    {[0, 1, 2].map((i) => (
+      <path key={`b${i}`} d={`M${34 + i * 62} ${118 - i * 6} q-8 -30 4 -58`} stroke="#6B7580" strokeWidth={4} fill="none" strokeLinecap="round" />
+    ))}
+    {[0, 1, 2].map((i) => (
+      <g key={i} transform={`translate(${i * 62} ${i * -6})`}>
+        {/* backrest with seams */}
+        <path d="M12 26 C12 18 18 14 26 14 L44 14 C52 14 56 18 56 26 L56 124 L12 124 Z" fill="url(#s5back)" />
+        <line x1={34} y1={46} x2={34} y2={120} stroke="#1A3352" strokeWidth={1.5} opacity={0.6} />
+        <path d="M14 70 L54 70" stroke="#1A3352" strokeWidth={1.2} opacity={0.5} />
+        {/* headrest cover */}
+        <path d="M15 22 C15 18 19 17 24 17 L46 17 C51 17 53 19 53 23 L53 40 L15 40 Z" fill="url(#s5cover)" />
+        {/* cushion */}
+        <path d="M6 120 C6 114 10 112 16 112 L62 112 C68 112 70 116 70 122 L70 140 C70 146 66 148 60 148 L14 148 C8 148 6 144 6 140 Z" fill="url(#s5cush)" />
+        <path d="M10 116 L66 116" stroke="#8FB2D6" strokeWidth={1.5} opacity={0.6} />
+        {/* chrome armrest */}
+        <rect x={54} y={98} width={12} height={5} rx={2.5} fill="url(#s5chrome)" />
+        <rect x={58} y={102} width={4} height={14} fill="url(#s5chrome)" />
+        {/* buckle */}
+        <rect x={30} y={112} width={9} height={5} rx={1.5} fill="url(#s5chrome)" />
+      </g>
+    ))}
+    {/* frame and legs */}
+    <rect x={0} y={150} width={196} height={9} rx={4} fill="url(#s5chrome)" />
+    <path d="M22 158 L18 190 L28 190 L30 158 Z" fill="url(#s5chrome)" />
+    <path d="M160 152 L156 184 L166 184 L168 152 Z" fill="url(#s5chrome)" />
+    <rect x={14} y={188} width={20} height={4} rx={2} fill="#4D5762" />
+    <rect x={152} y={182} width={20} height={4} rx={2} fill="#4D5762" />
+  </svg>
+);
+
 // One row of three seats, side-on and turned, falling.
 const SeatRow: React.FC<{ x: number; y: number; w: number; rot: number }> = ({ x, y, w, rot }) => (
   <svg viewBox="0 0 240 200" width={w} style={{ position: "absolute", left: x, top: y, rotate: `${rot}deg`, overflow: "visible", filter: "drop-shadow(0 8px 10px rgba(0,0,0,0.35))" }}>
@@ -180,8 +378,12 @@ const SeatThumb: React.FC<Thumb04Props> = (p) => (
         <path d="M1210 0 L1170 70 L1192 74 L1140 160 L1162 162 L1120 240" fill="none" stroke="#FFFFFF" strokeWidth={6} strokeLinejoin="round" style={{ filter: "drop-shadow(0 0 10px #CFE3FF) drop-shadow(0 0 22px #9CC2FF)" }} />
       </svg>
     )}
-    {p.cinema ? <ElectraV4 x={712} y={14} w={515} rot={-6} /> : <ElectraV4 x={640} y={10} w={540} rot={-6} />}
-    <SeatRow x={830} y={290} w={190} rot={-24} />
+    {p.cinema ? (
+      // darker storm behind the metal aircraft so it separates on a phone
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse 34% 26% at 76% 14%, rgba(8,12,18,0.6) 0%, rgba(8,12,18,0.3) 55%, rgba(0,0,0,0) 100%)" }} />
+    ) : null}
+    {p.cinema ? <ElectraV5 x={712} y={14} w={515} rot={-6} /> : <ElectraV4 x={640} y={10} w={540} rot={-6} />}
+    {p.cinema ? <SeatRowV2 x={830} y={286} w={196} rot={-24} /> : <SeatRow x={830} y={290} w={190} rot={-24} />}
     {[0, 1, 2].map((i) => (
       <div key={i} style={{ position: "absolute", left: 905 + i * 34, top: 200 + i * 8, width: 5, height: 90, borderRadius: 4, background: "linear-gradient(180deg, rgba(255,255,255,0), rgba(255,255,255,0.9))", rotate: "-24deg" }} />
     ))}
