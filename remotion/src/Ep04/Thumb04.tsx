@@ -16,6 +16,8 @@ export const thumb04Schema = z.object({
   lines: z.array(z.string()),
   accent: z.string(),
   forest: z.enum(["creek", "up", "lupuna"]).optional(),
+  // v5 (9 Dec, launch-day CTR 1.8%): lift the dark forest so the frame does not sink into YouTube's dark feed
+  bright: z.boolean().optional(),
 });
 export type Thumb04Props = z.infer<typeof thumb04Schema>;
 
@@ -151,8 +153,15 @@ const SeatRow: React.FC<{ x: number; y: number; w: number; rot: number }> = ({ x
 const SeatThumb: React.FC<Thumb04Props> = (p) => (
   <AbsoluteFill style={{ backgroundColor: "#0B1A10", overflow: "hidden" }}>
     <Img src={staticFile(`${S}T04_storm-canopy_CANOPY_FALL-6.6s.jpg`)} style={{ position: "absolute", left: -40, top: -10, width: 1360, height: 765, objectFit: "cover", filter: "contrast(1.25) saturate(1.3) brightness(1.08)" }} />
-    {/* the storm sky lifted so the aircraft reads; the canopy kept deep */}
-    <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(200,215,230,0.28) 0%, rgba(200,215,230,0.08) 22%, rgba(0,0,0,0) 30%, rgba(0,10,4,0.25) 100%)" }} />
+    {p.bright ? (
+      // the canopy and river lifted (a brighter copy masked in below the horizon); the sky left as it is so the
+      // aircraft's white halo still separates from it
+      <Img src={staticFile(`${S}T04_storm-canopy_CANOPY_FALL-6.6s.jpg`)} style={{ position: "absolute", left: -40, top: -10, width: 1360, height: 765, objectFit: "cover", filter: "brightness(1.75) contrast(1.12) saturate(1.65)", WebkitMaskImage: "linear-gradient(180deg, transparent 0%, transparent 27%, #000 42%, #000 100%)" }} />
+    ) : null}
+    {/* the storm sky lifted so the aircraft reads; the canopy kept deep (bright: no darkening at the bottom) */}
+    <AbsoluteFill style={{ background: p.bright
+      ? "linear-gradient(180deg, rgba(200,215,230,0.28) 0%, rgba(200,215,230,0.08) 22%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 100%)"
+      : "linear-gradient(180deg, rgba(200,215,230,0.28) 0%, rgba(200,215,230,0.08) 22%, rgba(0,0,0,0) 30%, rgba(0,10,4,0.25) 100%)" }} />
     {/* a lightning bolt in the cloud behind the aircraft */}
     <svg width={1280} height={720} style={{ position: "absolute", left: 0, top: 0 }}>
       <path d="M1210 0 L1170 70 L1192 74 L1140 160 L1162 162 L1120 240" fill="none" stroke="#FFFFFF" strokeWidth={6} strokeLinejoin="round" style={{ filter: "drop-shadow(0 0 10px #CFE3FF) drop-shadow(0 0 22px #9CC2FF)" }} />
@@ -204,11 +213,15 @@ const FaceThumb: React.FC<Thumb04Props> = (p) => (
           style={{
             position: "absolute", left: 300, top: 0, width: 980, height: 720, objectFit: "cover",
             objectPosition: p.forest === "creek" ? "40% 50%" : "50% 30%",
-            filter: p.forest === "creek" ? "brightness(0.62) contrast(1.35) saturate(0.85) hue-rotate(8deg)" : "brightness(0.68) contrast(1.4) saturate(0.9) hue-rotate(10deg)",
+            filter: p.bright
+              ? "brightness(1.12) contrast(1.22) saturate(1.35) hue-rotate(4deg)"
+              : p.forest === "creek" ? "brightness(0.62) contrast(1.35) saturate(0.85) hue-rotate(8deg)" : "brightness(0.68) contrast(1.4) saturate(0.9) hue-rotate(10deg)",
           }}
         />
-        <AbsoluteFill style={{ background: "radial-gradient(ellipse 60% 75% at 72% 45%, rgba(0,0,0,0) 35%, rgba(0,8,4,0.75) 100%)" }} />
-        <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,10,6,0.35) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 55%, rgba(0,8,4,0.55) 100%)" }} />
+        <AbsoluteFill style={{ background: `radial-gradient(ellipse 60% 75% at 72% 45%, rgba(0,0,0,0) 35%, rgba(0,8,4,${p.bright ? 0.4 : 0.75}) 100%)` }} />
+        <AbsoluteFill style={{ background: p.bright
+          ? "radial-gradient(ellipse 42% 38% at 66% 72%, rgba(0,12,6,0.55) 0%, rgba(0,12,6,0.3) 60%, rgba(0,0,0,0) 100%)"
+          : "linear-gradient(180deg, rgba(0,10,6,0.35) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 55%, rgba(0,8,4,0.55) 100%)" }} />
       </>
     )}
     {/* Juliane Koepcke, 2019, at the ceremony in Lima (real photo, respectful) on the left */}

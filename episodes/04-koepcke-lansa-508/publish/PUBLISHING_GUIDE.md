@@ -56,6 +56,12 @@ breaks move any break that lands inside a sentence to the nearest chapter start 
    → **Done**. YouTube shows the two evenly for up to 14 days and keeps the
    one with the most watch time; if none is clearly better it keeps A. If the button only appears after publishing,
    set it up at launch (§2.3).
+   **9 Dec update (CTR 1.8 %, 23 views in 12 h):** both thumbnails were too dark for YouTube's dark feed. Brighter
+   versions: `Thumb04-A2-1Alive92-bright.png` (canopy and river lifted, sky unchanged) and
+   `Thumb04-C2-Alone11Days-bright.png` (forest lifted, darker patch behind the words). Swap: Studio → the video →
+   Details → thumbnail → **Test & compare → Stop test** → upload A2 as the thumbnail → **Test & compare** → A2, then
+   C2 → **Done**. Stopping loses the first test's data, which is fine: at this traffic it could not have finished.
+   Leave the new test alone for 7 days.
 5. **Playlists:** "Decision Altitude".
 6. **Audience:** "No, it's not made for kids". Age restriction: no.
 7. **Show more:**
