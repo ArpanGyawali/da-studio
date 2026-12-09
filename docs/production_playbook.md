@@ -123,3 +123,10 @@ Why: ep01-03 thumbnails (dark AI scenes, 8-11 words, title repeating the thumbna
 8. **Titles: number or extreme fact + situation + held-back consequence**, plus the searched name or event where it helps (in the title or after a colon). Up to ~70 characters if the first 40 carry the hook. Plain English, clear subject and verb, facts checked. Do not avoid a phrase because competitors use it; it is often the search demand.
 9. **Every upload: Test & Compare with 3 genuinely different versions**, left alone ~2 weeks; judge on watch time share and CTR per traffic source, not the first days. Log the winner in the episode's publish/README.md.
 10. Credit every photo used in the thumbnail in the description and pinned comment.
+11. **Cinematic from the first draft** (creator, 9 Dec 2026, after ep04 launched dark at 1.8% CTR): bright enough for
+    YouTube's dark feed (lift dark ground/forest, keep the sky so drawn elements separate); a film grade (teal shadows,
+    warm highlights), one motivated warm light (horizon glow, sun through canopy), vignette, light grain; words placed
+    with the composition (ep04 A3: "1 ALIVE" above the horizon, "OF 92" below), never on the subject; realistic effects,
+    not clip-art (forked lightning with core, glow and lit cloud); distracting real-photo backgrounds (flags, press rooms)
+    sunk into the scene's tones. Reference: `remotion/src/Ep04/Thumb04.tsx` (`bright`, `cinema`, `CinemaGrade`,
+    `RealBolt`) and ep04 `visuals/Thumb04-A3-1Alive92-cinema.png`, `Thumb04-C3-Alone11Days-cinema.png`.
