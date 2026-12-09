@@ -29,7 +29,7 @@ const RED = "#E8352B";
 const YELLOW = "#FFC531";
 const S = "episodes/04/stills/";
 
-const Words: React.FC<{ lines: string[]; accent: string; size: number; left?: number; top?: number; color?: string; dark?: boolean }> = (p) => (
+const Words: React.FC<{ lines: string[]; accent: string; size: number; left?: number; top?: number; color?: string; dark?: boolean; firstSize?: number }> = (p) => (
   <div style={{ position: "absolute", left: p.left ?? 60, top: p.top ?? 60 }}>
     {p.lines.map((l, i) => (
       <div
@@ -48,7 +48,14 @@ const Words: React.FC<{ lines: string[]; accent: string; size: number; left?: nu
           whiteSpace: "nowrap",
         }}
       >
-        {l}
+        {p.firstSize && i === 0 && l.includes(" ") ? (
+          // the number set larger than the rest of the line, on the same baseline
+          <>
+            <span style={{ fontSize: p.firstSize }}>{l.split(" ")[0]}</span> {l.split(" ").slice(1).join(" ")}
+          </>
+        ) : (
+          l
+        )}
       </div>
     ))}
   </div>
@@ -184,7 +191,7 @@ const SeatThumb: React.FC<Thumb04Props> = (p) => (
     {p.cinema ? (
       <>
         {/* the horizon in this frame runs at y ~ 236: line 1 stands on it, line 2 hangs from it */}
-        <Words lines={[p.lines[0]]} accent={p.accent} size={160} left={40} top={90} color={YELLOW} />
+        <Words lines={[p.lines[0]]} accent={p.accent} size={160} firstSize={230} left={40} top={28} color={YELLOW} />
         <Words lines={[p.lines[1]]} accent={p.accent} size={160} left={40} top={254} color={YELLOW} />
       </>
     ) : (
