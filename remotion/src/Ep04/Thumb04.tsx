@@ -166,9 +166,13 @@ const SeatThumb: React.FC<Thumb04Props> = (p) => (
       ? "linear-gradient(180deg, rgba(200,215,230,0.28) 0%, rgba(200,215,230,0.08) 22%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 100%)"
       : "linear-gradient(180deg, rgba(200,215,230,0.28) 0%, rgba(200,215,230,0.08) 22%, rgba(0,0,0,0) 30%, rgba(0,10,4,0.25) 100%)" }} />
     {/* a lightning bolt in the cloud behind the aircraft */}
-    <svg width={1280} height={720} style={{ position: "absolute", left: 0, top: 0 }}>
-      <path d="M1210 0 L1170 70 L1192 74 L1140 160 L1162 162 L1120 240" fill="none" stroke="#FFFFFF" strokeWidth={6} strokeLinejoin="round" style={{ filter: "drop-shadow(0 0 10px #CFE3FF) drop-shadow(0 0 22px #9CC2FF)" }} />
-    </svg>
+    {p.cinema ? (
+      <RealBolt />
+    ) : (
+      <svg width={1280} height={720} style={{ position: "absolute", left: 0, top: 0 }}>
+        <path d="M1210 0 L1170 70 L1192 74 L1140 160 L1162 162 L1120 240" fill="none" stroke="#FFFFFF" strokeWidth={6} strokeLinejoin="round" style={{ filter: "drop-shadow(0 0 10px #CFE3FF) drop-shadow(0 0 22px #9CC2FF)" }} />
+      </svg>
+    )}
     {p.cinema ? <ElectraV4 x={712} y={14} w={515} rot={-6} /> : <ElectraV4 x={640} y={10} w={540} rot={-6} />}
     <SeatRow x={830} y={290} w={190} rot={-24} />
     {[0, 1, 2].map((i) => (
@@ -189,15 +193,75 @@ const SeatThumb: React.FC<Thumb04Props> = (p) => (
   </AbsoluteFill>
 );
 
+// A natural-looking bolt (v6b, creator 9 Dec: "make the thunder a bit realistic"): a jagged main channel made by
+// seeded midpoint displacement, thin forking branches, a white core inside a blue glow, and the cloud lit around it.
+type Pt = [number, number];
+const rng = (seed: number) => () => {
+  seed = (seed * 16807) % 2147483647;
+  return seed / 2147483647;
+};
+const jag = (a: Pt, b: Pt, depth: number, amp: number, r: () => number): Pt[] => {
+  if (depth === 0) return [a, b];
+  const len = Math.hypot(b[0] - a[0], b[1] - a[1]);
+  const nx = -(b[1] - a[1]) / len, ny = (b[0] - a[0]) / len;
+  const off = (r() - 0.5) * amp * len;
+  const m: Pt = [(a[0] + b[0]) / 2 + nx * off, (a[1] + b[1]) / 2 + ny * off];
+  return [...jag(a, m, depth - 1, amp, r).slice(0, -1), ...jag(m, b, depth - 1, amp, r)];
+};
+const toD = (pts: Pt[]) => pts.map((q, i) => `${i ? "L" : "M"}${q[0].toFixed(1)} ${q[1].toFixed(1)}`).join(" ");
+const RealBolt: React.FC = () => {
+  const r = rng(508);
+  const main = jag([1232, -20], [1128, 250], 6, 0.42, r);
+  const branches: { d: string; w: number }[] = [];
+  [10, 22, 33, 45].forEach((i, k) => {
+    const s = main[i];
+    const dir = k % 2 ? 1 : -1;
+    const e: Pt = [s[0] + dir * (40 + r() * 50), s[1] + 45 + r() * 45];
+    const br = jag(s, e, 4, 0.5, r);
+    branches.push({ d: toD(br), w: 2.2 - k * 0.25 });
+    if (k === 1) branches.push({ d: toD(jag(br[8], [br[8][0] + 30, br[8][1] + 35], 3, 0.5, r)), w: 1.1 });
+  });
+  const d = toD(main);
+  return (
+    <>
+      {/* the cloud lit by the strike */}
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse 22% 30% at 94% 8%, rgba(200,220,255,0.55) 0%, rgba(150,180,255,0.18) 50%, rgba(0,0,0,0) 100%)", mixBlendMode: "screen" }} />
+      <svg width={1280} height={720} style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
+        <defs>
+          <filter id="boltGlowWide" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14" /></filter>
+          <filter id="boltGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.5" /></filter>
+        </defs>
+        <g fill="none" strokeLinejoin="round" strokeLinecap="round">
+          <path d={d} stroke="#8FB4FF" strokeWidth={22} opacity={0.55} filter="url(#boltGlowWide)" />
+          {branches.map((b, i) => <path key={`g${i}`} d={b.d} stroke="#9CC2FF" strokeWidth={b.w * 4} opacity={0.5} filter="url(#boltGlow)" />)}
+          <path d={d} stroke="#CFE0FF" strokeWidth={10} opacity={0.95} filter="url(#boltGlow)" />
+          {branches.map((b, i) => <path key={`c${i}`} d={b.d} stroke="#F4F8FF" strokeWidth={b.w * 1.3} opacity={0.9} />)}
+          <path d={d} stroke="#FFFFFF" strokeWidth={4.2} />
+        </g>
+      </svg>
+    </>
+  );
+};
+
 // Film look for thumbnail A (under the words, over everything else).
-const CinemaGrade: React.FC = () => (
+const CinemaGrade: React.FC<{ face?: boolean }> = ({ face }) => (
   <>
     {/* teal in the shadows, warmth in the highlights */}
-    <AbsoluteFill style={{ background: "linear-gradient(180deg, #1d4f63 0%, #1d4f63 30%, #0f3d3a 100%)", mixBlendMode: "soft-light", opacity: 0.55 }} />
-    {/* last light breaking along the horizon behind the words */}
-    <AbsoluteFill style={{ background: "radial-gradient(ellipse 60% 16% at 32% 33%, rgba(255,175,95,1) 0%, rgba(255,120,50,0.45) 50%, rgba(0,0,0,0) 100%)", mixBlendMode: "screen" }} />
-    <AbsoluteFill style={{ background: "radial-gradient(ellipse 70% 30% at 32% 33%, rgba(255,150,70,0.5) 0%, rgba(0,0,0,0) 100%)", mixBlendMode: "overlay" }} />
-    <AbsoluteFill style={{ background: "radial-gradient(ellipse 30% 22% at 76% 13%, rgba(255,140,60,0.35) 0%, rgba(0,0,0,0) 100%)", mixBlendMode: "screen" }} />
+    <AbsoluteFill style={{ background: "linear-gradient(180deg, #1d4f63 0%, #1d4f63 30%, #0f3d3a 100%)", mixBlendMode: "soft-light", opacity: face ? 0.4 : 0.55 }} />
+    {face ? (
+      // C: warm sun where the rays break through the canopy, and a warm key on her face
+      <>
+        <AbsoluteFill style={{ background: "radial-gradient(ellipse 30% 30% at 67% 20%, rgba(255,200,120,0.75) 0%, rgba(255,160,80,0.2) 55%, rgba(0,0,0,0) 100%)", mixBlendMode: "screen" }} />
+        <AbsoluteFill style={{ background: "radial-gradient(ellipse 22% 30% at 24% 40%, rgba(255,170,110,0.35) 0%, rgba(0,0,0,0) 100%)", mixBlendMode: "soft-light" }} />
+      </>
+    ) : (
+      <>
+        {/* last light breaking along the horizon behind the words */}
+        <AbsoluteFill style={{ background: "radial-gradient(ellipse 60% 16% at 32% 33%, rgba(255,175,95,1) 0%, rgba(255,120,50,0.45) 50%, rgba(0,0,0,0) 100%)", mixBlendMode: "screen" }} />
+        <AbsoluteFill style={{ background: "radial-gradient(ellipse 70% 30% at 32% 33%, rgba(255,150,70,0.5) 0%, rgba(0,0,0,0) 100%)", mixBlendMode: "overlay" }} />
+        <AbsoluteFill style={{ background: "radial-gradient(ellipse 30% 22% at 76% 13%, rgba(255,140,60,0.35) 0%, rgba(0,0,0,0) 100%)", mixBlendMode: "screen" }} />
+      </>
+    )}
     {/* vignette */}
     <AbsoluteFill style={{ background: "radial-gradient(ellipse 75% 70% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,6,10,0.6) 100%)" }} />
     {/* film grain */}
@@ -257,8 +321,13 @@ const FaceThumb: React.FC<Thumb04Props> = (p) => (
     )}
     {/* Juliane Koepcke, 2019, at the ceremony in Lima (real photo, respectful) on the left */}
     <div style={{ position: "absolute", left: 0, top: 0, width: 560, height: 720, overflow: "hidden", WebkitMaskImage: "linear-gradient(90deg, #000 78%, transparent 100%)" }}>
-      <Img src={staticFile(`${S}M12b_Koepcke_2019_46616983225_cropped.jpg`)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 22%", filter: "contrast(1.05) brightness(1.05)" }} />
+      <Img src={staticFile(`${S}M12b_Koepcke_2019_46616983225_cropped.jpg`)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 22%", filter: p.cinema ? "contrast(1.12) brightness(1.02) saturate(0.95)" : "contrast(1.05) brightness(1.05)" }} />
+      {p.cinema ? (
+        // the press-room background (flag, wood panel) sunk into forest-dark so only she remains
+        <AbsoluteFill style={{ background: "radial-gradient(ellipse 48% 62% at 56% 42%, rgba(0,0,0,0) 55%, rgba(4,18,10,0.92) 100%), linear-gradient(90deg, rgba(4,18,10,0.85) 0%, rgba(4,18,10,0) 30%)" }} />
+      ) : null}
     </div>
+    {p.cinema ? <CinemaGrade face /> : null}
     <Words lines={p.lines} accent={p.accent} size={170} left={520} top={360} color={YELLOW} />
   </AbsoluteFill>
 );
