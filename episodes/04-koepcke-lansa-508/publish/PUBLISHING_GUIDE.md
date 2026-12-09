@@ -59,8 +59,9 @@ breaks move any break that lands inside a sentence to the nearest chapter start 
    **9 Dec update (CTR 1.8 %, 23 views in 12 h):** both thumbnails were too dark for YouTube's dark feed. Brighter
    versions: `Thumb04-A2-1Alive92-bright.png` (canopy and river lifted, sky unchanged) and
    `Thumb04-C2-Alone11Days-bright.png` (forest lifted, darker patch behind the words). Swap: Studio → the video →
-   Details → thumbnail → **Test & compare → Stop test** → upload A2 as the thumbnail → **Test & compare** → A2, then
-   C2 → **Done**. Stopping loses the first test's data, which is fine: at this traffic it could not have finished.
+   Details → thumbnail → **Test & compare → Stop test** → upload **A3** as the thumbnail → **Test & compare** → A3, then
+   C2 → **Done**. (A3 = `Thumb04-A3-1Alive92-cinema.png`: A2 graded as a film frame, "1 ALIVE" above the horizon,
+   "OF 92" below it, warm last light along the horizon, vignette, grain. It replaces A2.) Stopping loses the first test's data, which is fine: at this traffic it could not have finished.
    Leave the new test alone for 7 days.
 5. **Playlists:** "Decision Altitude".
 6. **Audience:** "No, it's not made for kids". Age restriction: no.

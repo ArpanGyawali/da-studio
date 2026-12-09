@@ -18,6 +18,9 @@ export const thumb04Schema = z.object({
   forest: z.enum(["creek", "up", "lupuna"]).optional(),
   // v5 (9 Dec, launch-day CTR 1.8%): lift the dark forest so the frame does not sink into YouTube's dark feed
   bright: z.boolean().optional(),
+  // v6 (9 Dec, creator): A as a film frame -- "1 ALIVE" sits just above the horizon, "OF 92" just below it, plus a
+  // teal/orange grade, a warm glow along the horizon, vignette and film grain
+  cinema: z.boolean().optional(),
 });
 export type Thumb04Props = z.infer<typeof thumb04Schema>;
 
@@ -166,15 +169,43 @@ const SeatThumb: React.FC<Thumb04Props> = (p) => (
     <svg width={1280} height={720} style={{ position: "absolute", left: 0, top: 0 }}>
       <path d="M1210 0 L1170 70 L1192 74 L1140 160 L1162 162 L1120 240" fill="none" stroke="#FFFFFF" strokeWidth={6} strokeLinejoin="round" style={{ filter: "drop-shadow(0 0 10px #CFE3FF) drop-shadow(0 0 22px #9CC2FF)" }} />
     </svg>
-    <ElectraV4 x={640} y={10} w={540} rot={-6} />
+    {p.cinema ? <ElectraV4 x={712} y={14} w={515} rot={-6} /> : <ElectraV4 x={640} y={10} w={540} rot={-6} />}
     <SeatRow x={830} y={290} w={190} rot={-24} />
     {[0, 1, 2].map((i) => (
       <div key={i} style={{ position: "absolute", left: 905 + i * 34, top: 200 + i * 8, width: 5, height: 90, borderRadius: 4, background: "linear-gradient(180deg, rgba(255,255,255,0), rgba(255,255,255,0.9))", rotate: "-24deg" }} />
     ))}
     {/* the one focal point */}
     <div style={{ position: "absolute", left: 790, top: 260, width: 280, height: 230, borderRadius: "50%", border: `9px solid ${RED}`, boxShadow: "0 0 0 3px rgba(0,0,0,0.35), 0 0 30px rgba(232,53,43,0.5)" }} />
-    <Words lines={p.lines} accent={p.accent} size={165} left={46} top={190} color={YELLOW} />
+    {p.cinema ? <CinemaGrade /> : null}
+    {p.cinema ? (
+      <>
+        {/* the horizon in this frame runs at y ~ 236: line 1 stands on it, line 2 hangs from it */}
+        <Words lines={[p.lines[0]]} accent={p.accent} size={160} left={40} top={90} color={YELLOW} />
+        <Words lines={[p.lines[1]]} accent={p.accent} size={160} left={40} top={254} color={YELLOW} />
+      </>
+    ) : (
+      <Words lines={p.lines} accent={p.accent} size={165} left={46} top={190} color={YELLOW} />
+    )}
   </AbsoluteFill>
+);
+
+// Film look for thumbnail A (under the words, over everything else).
+const CinemaGrade: React.FC = () => (
+  <>
+    {/* teal in the shadows, warmth in the highlights */}
+    <AbsoluteFill style={{ background: "linear-gradient(180deg, #1d4f63 0%, #1d4f63 30%, #0f3d3a 100%)", mixBlendMode: "soft-light", opacity: 0.55 }} />
+    {/* last light breaking along the horizon behind the words */}
+    <AbsoluteFill style={{ background: "radial-gradient(ellipse 60% 16% at 32% 33%, rgba(255,175,95,1) 0%, rgba(255,120,50,0.45) 50%, rgba(0,0,0,0) 100%)", mixBlendMode: "screen" }} />
+    <AbsoluteFill style={{ background: "radial-gradient(ellipse 70% 30% at 32% 33%, rgba(255,150,70,0.5) 0%, rgba(0,0,0,0) 100%)", mixBlendMode: "overlay" }} />
+    <AbsoluteFill style={{ background: "radial-gradient(ellipse 30% 22% at 76% 13%, rgba(255,140,60,0.35) 0%, rgba(0,0,0,0) 100%)", mixBlendMode: "screen" }} />
+    {/* vignette */}
+    <AbsoluteFill style={{ background: "radial-gradient(ellipse 75% 70% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,6,10,0.6) 100%)" }} />
+    {/* film grain */}
+    <svg width={1280} height={720} style={{ position: "absolute", left: 0, top: 0, mixBlendMode: "overlay", opacity: 0.35 }}>
+      <filter id="t04grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={7} /><feColorMatrix type="saturate" values="0" /></filter>
+      <rect width={1280} height={720} filter="url(#t04grain)" />
+    </svg>
+  </>
 );
 
 // the Pachitea's channel on the Puerto Inca sheet as placed below (traced by script, 10 px steps)
