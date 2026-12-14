@@ -127,7 +127,8 @@ Strongest three for the script: **1 (or 2), 5, 6.** Decision 3 is the lens.
 - **"Sucked out."** The report says "sucked partially out" and "blown backwards over the flight deck roof". His legs stayed inside, caught between the control column and the panel edge. Never say he was fully outside.
 - **"They thought he was dead."** Report: "survival was highly improbable". Co-pilot on the radio: "I believe he is dead." Both can be quoted exactly.
 - **Let go / hold on.** Not in the report. Origin is the 2005 TV film's dramatised narration. See decision 5. The working title "hold on or let go" is still honest (they did hold on to a man they thought dead), but no line may claim an order was given.
-- **Year the aircraft was built.** My notes of the report say 1977 (1.6.1); the Aviation Safety Network and a spotter record say 1971. [VERIFY on the scanned page; avoid stating it otherwise]
+- **Year the aircraft was built: 1971** (creator's check, 15 Dec 2026). The final report 1/92 para 1.6.1 prints 1977; the earlier AAIB bulletin 7/90 gives 1971, and production and delivery records agree. Treat 1977 as a misprint. Serial BAC 234.
+- **Ogden's Sydney Morning Herald interview** ("This is your captain screaming", 5 Feb 2005): creator confirms it exists and is the key lead, but an explicit "let go" statement is still not independently verified. The script must not state one.
 - **Atchison's later career.** Wikipedia: left BA soon after, flew for Channel Express/Jet2 until 2015. The 2005 film says he was still with British Airways then. Unresolved; leave out unless verified.
 - **A softened report?** The 2005 film claims human-factors material was cut from a first draft on legal advice. Uncorroborated TV claim; the published report still contains the psychologist's appendix. Do not use.
 - **"Serving tea."** TV and press lore. The report says the cabin crew were preparing a meal and drinks service (1.1).
@@ -160,7 +161,7 @@ Strongest three for the script: **1 (or 2), 5, 6.** Decision 3 is the lens.
 4. The windscreen is bolted on from the outside. Cabin pressure pushes it off, not on. The 90 bolts are mostly there to seal it (1.6.3).
 5. The thin bolts went in and tightened. Same thread pitch. They slipped at an average of 4.7 against the 20 he set, and he could not see it because his own hand was in the way (1.16.1, 1.17.4.2e).
 6. He noticed the bolt heads sat too deep and decided the holes were oversized (App F).
-7. The next night he fitted another windscreen with the correct bolts, remembered the others, and explained it away. The aircraft was still on the ground. There were about 24 hours left (1.17.4.2e).
+7. The next night he fitted another windscreen with the correct bolts, remembered the others, and explained it away. The aircraft was still on the ground and did not fly until 08:20 the next morning: a few hours left, not a day (1.17.4.2e; fact audit 15 Dec).
 8. The old windscreen had been on wrong bolts for four years. Copying them is what felt safe (1.12.1).
 9. Both pilots had taken their shoulder straps off. That was the rule (2.1).
 10. The captain's own body pushed the controls forward and knocked out the autopilot (1.1, 1.11.2).
