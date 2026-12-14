@@ -13,8 +13,9 @@ approve the wording of every narration line.
    study and script craft.
 5. `episodes/04-koepcke-lansa-508/publish/SHORTS_RESEARCH.md` §4: the Shorts rules now in force.
 6. `episodes/04-koepcke-lansa-508/publish/PUBLISHING_GUIDE.md`: the most complete publish kit so far. Copy its shape.
-7. `backlog/topics.csv`: topic candidates. The creator said (26 Nov) episode 05 should be **aviation** too. Trishuli
-   2026 is deferred.
+7. `backlog/topics.csv`: topic candidates. **The topic is open** (creator, 14 Dec 2026): any real survival or disaster
+   story that fits the promise (mountains, aviation, sea, floods, caves and so on), chosen on its own merits. This
+   replaces the 26 Nov note that ep05 should be aviation. Trishuli 2026 stays deferred unless the creator reopens it.
 
 ## 2. Workflow from zero
 topic-scout → story-dossier → lens-finder → script-writer → creator rewrite → fact-check → narration (VoxCPM2, EN + HI)
