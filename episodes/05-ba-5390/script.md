@@ -1,6 +1,18 @@
 # Script: British Airways Flight 5390, 10 June 1990: the sentence said once
 
-Status: **draft v3** (15 Dec 2026): v2 plus the creator's review of 15 Dec (see "v2 → v3" below).
+Status: **v4, FINAL for production** (creator: "the one you give next will be the final one"). Two things still hold
+recording of single lines: k20–k21 (Ogden's quotes, [VERIFY S15], fallback written) and z01 (next-episode tease).
+**v3 → v4 (second outside review; taken):** c06 "halfway out through the windscreen opening"; p03 "one warning… It
+was given. Once."; c07 "about" with an on-screen "reported at 18,000 ft"; n11b the parts catalogue he did not open;
+n20 "at least fifty"; n22 the labels he did not read; n25 the six old bolts put back; k20–k22 Ogden's recollection
+(verify); d03 "lowers the landing gear"; d12 "no second pilot"; a02 "I want to eat" (attributed); a08 reworded;
+a10c now "the first real test… came in the air, with passengers on board" (the "only check" claim is gone); a11
+corrected; e05 "The job will carry his signature, not yours."; comment card no longer says "let it go"; title 1 now
+"Sucked Halfway Out". **Not taken:** "highly improbable" in the cold open (the radio line and Ogden's own "I think
+he's dead" support "a dead man", and it is the hook); "2.4 tonnes", the leg-by-leg detail and the torque figures in
+speech (they go on screen; the ear gets round numbers); the 9D bolts; opening on a black text card (the first frame
+should be a picture); "halfway out at 17,300 feet" without "sucked" in the title.
+Earlier: **draft v3** (15 Dec 2026): v2 plus the creator's review of 15 Dec (see "v2 → v3" below).
 **v2 → v3:** cold open re-ordered (radio line and the captain outside first, then the bolt); night shift tightened to
 three beats (the old bolt, the warning, the third bolt) with n05–n06 cut, n22–n23 merged, n24b added and n26/n27
 swapped; lens cut to about 25 s and l04 reworded as a general night-shift finding; spoken subscribe ask dropped at
@@ -39,7 +51,7 @@ anyone spoke of letting go; that the engineer had "no sleep"; that a pressure te
 fully outside; the engineer's name; the year the aircraft was built. The famous "photo" is never shown.
 
 ## Titles (≤70 characters, hook in the first 40)
-1. **A Pilot Was Sucked Out at 17,000 ft. They Thought He Was Dead** (60) · description line 1: British Airways Flight 5390. **Recommended.**
+1. **A Pilot Was Sucked Halfway Out at 17,000 ft. They Thought He Was Dead** (68) · description line 1: British Airways Flight 5390. **Recommended.** ("Sucked out" is what people search for and what the report itself says: "sucked halfway out".)
 2. **His Captain Was Outside the Plane. He Had to Land It Alone** (57)
 3. **One Wrong Bolt. 87 People. 17,000 Feet.** (39) · the mystery angle, for Test & Compare against title 1.
    (The reviewer's "The Wrong Bolt That Nearly Killed 87 People" is not used: "nearly" tells the viewer everyone lived,
@@ -84,7 +96,7 @@ back (the sentence) carries to the last minute.
 > **c05** `0:00` "The captain is half sucked out of the aeroplane, I understand. I believe he is dead." (S2)
 [Cut: RECONSTRUCTION, from above and behind: a jet nose in bright sky, a figure across the roof, arms reaching out of the window frame]
 > **c04** `0:07` The man speaking is a co-pilot. He is alone at the controls of a passenger jet. (S1, S2)
-> **c06** His captain is outside the aircraft. The cabin crew are holding on to him. (S1)
+> **c06** His captain is halfway out through the windscreen opening. The cabin crew are holding on to him. (S1)
 > **c08** They think they are holding a dead man. [PAUSE] They do not let go. (S1)
 [DROP TO SILENCE] [Picture: the real AAIB photograph of the bolt heads, slow push]
 > **c01** `0:20` But this did not begin in the sky. It began with a bolt. (S1)
@@ -97,7 +109,7 @@ back (the sentence) carries to the last minute.
 [MUSIC IN: pulse, low]
 > **p01** `0:36` Eighty-seven people are on that aircraft. (S1)
 > **p02** They are in the hands of a co-pilot heading for a runway he does not know. (S2)
-> **p03** This is the story of British Airways Flight 5390. And of one sentence that could have stopped it. [PAUSE] It was said. Once. (S1)
+> **p03** This is the story of British Airways Flight 5390. And of one warning that might have stopped it. [PAUSE] It was given. Once. (S1)
 [TITLE CARD on "This is the story of…"] [HOLD 2 s]
 
 ## 2. An ordinary Sunday · chapter "Straps off"
@@ -125,7 +137,7 @@ back (the sentence) carries to the last minute.
 > **x04** It is not a bomb. The windscreen has gone. (S1)
 > **x05** The cabin pressure is gone in just over one second. (S1)
 > **x06** It hits the captain with a force of more than two tonnes. (S1)
-> **c07** Outside, the air is minus seventeen degrees. (S1)
+> **c07** Outside, the air is about minus seventeen degrees. (S1; on screen: "−17 °C · reported at 18,000 ft")
 [BEAT 1 s, picture: the empty left seat]
 > **x07** `2:15` His seat is empty. (S1)
 > **x08** He has gone out through the opening, and the wind has bent him back across the roof. (S1)
@@ -159,6 +171,7 @@ back (the sentence) carries to the last minute.
 > **n10** Nobody asks him to. He decides to change the windscreen himself. (S1)
 [BEAT 1 s]
 > **n11** `4:20` It is about four o'clock. He looks at the manual, briefly. It seems a simple job. (S1)
+> **n11b** The parts catalogue would give him the right bolt. He does not open it. (S1)
 > **n12** Ninety bolts hold the old windscreen. Some are worn. He will fit new ones. (S1)
 > **n13** So he takes one old bolt to the stores, and finds its match in a drawer. (S1)
 [DROP MUSIC] [Picture: two men at a counter, one bolt between them]
@@ -171,14 +184,14 @@ back (the sentence) carries to the last minute.
 [MUSIC IN: pulse, low]
 > **n18** `4:50` But the engineer has a reason to trust his own bolt. It came out of a windscreen that had flown for four years. So he will copy it. (S1)
 > **n19** What nobody at that counter knows is that the old bolts were wrong too. A little too short. They had simply been wide enough to hold. (S1)
-> **n20** And the drawer of them is nearly empty. It should hold fifty. It holds four or five. (S1)
+> **n20** And the drawer of them is nearly empty. It should hold at least fifty. It holds four or five. (S1)
 > **n21** `5:10` So he drives across the airfield, to a second store with nobody in it. (S1)
-> **n22** Faded labels. Poor light. No reading glasses. (S1)
+> **n22** Faded labels, which he does not read. Poor light. No reading glasses. (S1)
 <!-- v3: n22–n23 merged; the drawers and the shadow are in the picture, not the words. -->
 > **n24** By his own account, he holds the old bolt and a new one together, and rolls them between his fingers. They seem the same. (S2)
 [BEAT 1 s, the third bolt arrives in the on-screen build]
 > **n24b** They are not. He meant to copy the old bolt. What he has picked up is a third kind. (S1)
-> **n25** `5:35` Eighty-four go into the windscreen. (S1)
+> **n25** `5:35` Eighty-four go into the windscreen. The last six, at one corner, are old bolts put back. (S1)
 [Animation: cutaway of a bolt turning in a nut. SOUND: the click]
 > **n27** They fit. They turn. They even seem to tighten. (S1)
 [Picture: the real bolt photograph returns, with the gap marked: 0.66 mm] [SOUND: the click, doubled and wrong]
@@ -242,9 +255,13 @@ back (the sentence) carries to the last minute.
 [MUSIC IN: sorrow, very low] [Picture: the steward's hands on two ankles]
 > **k18** `9:30` The report is exact about this. The co-pilot and the men holding the captain had each decided, on their own, that his survival was "highly improbable". (S1)
 > **k19** Their arms are giving out. (S1)
-> **k20** And they keep holding. (S1)
-> **k21** Later tellings give them a reason: a body let go might hit the wing, or an engine. (S16)
-> **k22** The official report gives no reason. It records what they believed. And what they did. (S1)
+<!-- v4, [VERIFY S15]: k20–k22 below use Nigel Ogden's words as given in the reviewer's reading of the Sydney Morning Herald interview (5 Feb 2005). We have NOT read that text ourselves. The creator must confirm the two quotes word for word before these lines are recorded. On-screen tag for all three: "Nigel Ogden · 2005 interview · his later recollection". -->
+> **k20** Fifteen years later, Ogden remembered one of the others saying: "We're going to have to let him go." [VERIFY S15]
+> **k21** And he remembered his answer. "I'll never do that." [VERIFY S15]
+> **k22** None of this is in the official report. The report records what they believed. And what they did. (S1)
+[HOLD 1.5 s]
+> **k20x** They keep holding. (S1)
+<!-- FALLBACK if S15 is not confirmed (the v3 lines, fully sourced): "And they keep holding. / Later tellings give them a reason: a body let go might hit the wing, or an engine. (S16) / The official report gives no reason. It records what they believed. And what they did. (S1)" -->
 [BEAT 1.5 s]
 > **k23** `9:55` So the co-pilot flies on, with his captain's legs beside him, towards a runway he does not know. (S1, S2)
 
@@ -262,8 +279,8 @@ back (the sentence) carries to the last minute.
 [MUSIC IN: lift, held back]
 > **d09** `10:50` The report says the crew were "considerably reassured." (S1)
 > **d10** They still have to land. (S1)
-> **d03** Atchison sets the wheels down, and the flaps. Everything comes from memory. (S1, S2)
-> **d12** A short runway. A heavy aircraft. And nobody beside him to check a single decision. (S1, S2)
+> **d03** Atchison lowers the landing gear. Sets the flaps. Everything comes from memory. (S1, S2)
+> **d12** A short runway. A heavy aircraft. And no second pilot beside him to check a single decision. (S1, S2)
 [DROP MUSIC] [RADIO CARD] [ROOM: radio crackle]
 > **d04** `10:55` "Talk me down all the way. I need all the help I can get." (S2)
 [HOLD 1.5 s, picture: the radar screen; the range ring closing] [MUSIC IN: one low pulse per call]
@@ -283,7 +300,7 @@ back (the sentence) carries to the last minute.
 ## 7. Afterwards · chapter "Not a one-off"
 [MUSIC IN: air] [Picture: fire crew at the nose; a stretcher]
 > **a01** `12:00` Firefighters brought Tim Lancaster back in through the window frame. (S1)
-> **a02** He came round as they lifted him. (S1)
+> **a02** He came round as they lifted him. By one later account, his first words were: "I want to eat." (S1, S7)
 > **a03** He remembered lying on his back against the roof, finding that he could breathe, and thinking about nothing else. (S1)
 > **a04** He had broken bones, and frostbite. Five months later, he was flying again. (S1, S7, S8)
 [Picture: a field near Cholsey; the windscreen in the grass]
@@ -291,13 +308,13 @@ back (the sentence) carries to the last minute.
 > **a06** Investigators tried bolts of the same thin size in the same kind of nut. They slipped, again and again. (S1)
 > **a07** Then the airlines checked other One-Elevens. Four were flying with wrong bolts in a windscreen. (S1)
 [Picture: the report cover; three lines building]
-> **a08** `12:50` So the report did not stop at one tired man on one bad night. (S1)
+> **a08** `12:50` So the report did not treat this as one engineer's mistake on one bad night. (S1)
 > **a09** It said his shortcuts were probably not new. And that his managers had never directly watched how a shift manager worked. (S1)
 > **a10** Shown the full list of his mistakes, he had an explanation for each one. (S1)
-> **a10b** And for this job, the rules asked for no second inspection, and no test on the ground. (S1)
-> **a10c** So on that night, the only check on those bolts was one sentence, across a counter. (S1)
+> **a10b** And for this job, the rules asked for no second inspection, and no pressure test on the ground. (S1)
+> **a10c** The first real test of that windscreen came in the air, with passengers on board. (S1)
 <!-- v3: a10b–a10c carry the responsibility point before the close: the engineer signed the job and the system had no backstop; the storeman is not blamed (creator's review). -->
-> **a11** `13:10` Nigel Ogden later spoke of post-traumatic stress. He stopped flying. (S6, S16)
+> **a11** `13:10` Nigel Ogden went back to work. He later spoke of post-traumatic stress, and retired early, in 2001. (S6, S11; fact-check)
 > **a12** Alastair Atchison was commended by the Queen. (S4)
 > **a13** He chose not to take part in the television programme made about that morning. What we have of him are his words, in the transcript. (S2, S16)
 <!-- CREATOR APPROVES WORDING -->
@@ -314,11 +331,11 @@ back (the sentence) carries to the last minute.
 [ROOM: the store, a strip light humming] [POV: across the counter, a bolt in an open hand]
 > **e03** `13:55` You have worked in this store for sixteen years. (S1)
 > **e04** The man in front of you runs the shift. He has thirty-three years of service. He is holding the wrong bolt. (S1)
-> **e05** You have told him. He has decided. And nobody else is going to check. (S1)
+> **e05** You have told him. He has decided. The job will carry his signature, not yours. (S1)
 [QUESTION]
 > **e06** Do you say it again?
 <!-- v3: nothing is spoken after the question. The reviewer's closing paragraph ("There should have been checks…") is covered by a08–a10c before the Rewind, so the film still ends on the question and silence (house ending). -->
-[BEAT 3 s] [QUESTION CARD: "Say it twice, or let it go?" · "Tell us in the comments."]
+[BEAT 3 s] [QUESTION CARD: "Do you say it again?" · small: "Tell us in the comments."]
 
 <!-- CREATOR APPROVES WORDING: closing ask (separate, swappable take) -->
 > **z01** `14:10` Next on Decision Altitude: [NEXT EPISODE, one-line hook]. Subscribe, so you're there for the next decision.
