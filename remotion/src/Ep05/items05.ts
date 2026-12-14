@@ -405,4 +405,16 @@ const CARDS: Record<string, Item05> = {
   "Ep05-Roster-2": item("Roster", "full", 5, { present: 5, away: 2, awayAt: -2, chips: [], box: { text: "SHIFT MANAGER" }, walk: { at: 0.8, seconds: 1.5 } }, "Ep05-Cards"),
 };
 
-export const ITEMS05: Record<string, Item05> = { ...BOLTS, ...NINETY, ...PRESSURE, ...RADIO, ...SENTENCE, ...HUD, ...CLOCK, ...DECKS, ...MAPS, ...CARDS };
+// Quote cards (shared Quote04), over darkened footage. Words verified against S15 on 15 Dec 2026.
+const OGDEN = "NIGEL OGDEN · 2005 INTERVIEW · HIS LATER RECOLLECTION";
+const quote = (text: string, attribution: string) => ({ text, attribution, style: "long", ground: "none", scrim: 0.7, quoted: true, at: 0.3, attributionAt: 0.9, tag: null, labels: null });
+const QUOTES: Record<string, Item05> = {
+  // #84 (k20): what one of the others said, as Ogden remembered it fifteen years later
+  "Ep05-Quote-k20": item("Quote04", "overlay", 4.5, quote("We're going to have to let him go.", OGDEN), "Ep05-Cards"),
+  // #84 (k21): his answer
+  "Ep05-Quote-k21": item("Quote04", "overlay", 4.5, quote("I'll never do that.", OGDEN), "Ep05-Cards"),
+  // #98 (a02): the captain on the stretcher, as Ogden later told it (not in the AAIB report)
+  "Ep05-Quote-a02": item("Quote04", "overlay", 4.5, quote("I want to eat.", "as Ogden later told it"), "Ep05-Cards"),
+};
+
+export const ITEMS05: Record<string, Item05> = { ...BOLTS, ...NINETY, ...PRESSURE, ...RADIO, ...SENTENCE, ...HUD, ...CLOCK, ...DECKS, ...MAPS, ...CARDS, ...QUOTES };

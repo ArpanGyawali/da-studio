@@ -1,6 +1,6 @@
 # Episode 05 graphics (British Airways 5390)
 
-Code: `remotion/src/Ep05/`. Studio folder: `Ep05-BA5390`. 88 compositions, 1920×1080, 30 fps.
+Code: `remotion/src/Ep05/`. Studio folder: `Ep05-BA5390`. 91 compositions, 1920×1080, 30 fps.
 One preview still per composition is in `previews/` (overlays are shown on a grey stand-in
 backing; the real clips have a transparent background).
 
@@ -122,12 +122,13 @@ HUD values follow the table in `shots.md`. `clock` is seconds after midnight, lo
 | `Ep05-87`, `Ep05-Fleet`, `Ep05-TwoNights` | #14, #102, #68 | `Eighty7`, `Fleet`, `TwoNights` | ok |
 | `Ep05-EmptyFrame`, `Ep05-Fiche`, `Ep05-TechLog` | #108–109, #49b, #63 | `EmptyFrame`, `Fiche`, `TechLog` | ok |
 | `Ep05-Roster-1` / `-2` | #44, #48 | `Roster` | ok |
+| `Ep05-Quote-k20`, `-k21` (overlays) | #84 | shared `Quote04` · `text`, `attribution`, `scrim`, `at`, `attributionAt` | ok |
+| `Ep05-Quote-a02` (overlay) | #98 | shared `Quote04`, tag `as Ogden later told it` | ok |
 
 ## Not built
 - **RG_AIRFIELD** (#50, #55): needs the Birmingham plan traced from Appendix B, which has not been
   seen. Not drawn from memory.
 - **RG_REWIND** (#111): needs the finished clips it rewinds through.
-- **Ogden quote cards** (#84): not made until the creator confirms the words (VERIFY S15).
 - **RG_REASON state 1** (fallback only).
 - Chapter cards, subscribe tag, the "exemplary" quote card: use the existing shared components.
 
@@ -145,9 +146,11 @@ HUD values follow the table in `shots.md`. `clock` is seconds after midnight, lo
 5. **Maps:** the coast is a simplified hand-drawn outline; places are at their real coordinates.
    The radar blips in `Sector` and the track between the 7, 5 and 4 mile calls in `Approach` are
    pictures, not recorded positions. The roll-out stop point in `Runways` is not recorded either.
-6. **`6° DOWN` / `25° RIGHT`** still need checking against the scan of report section 1.11.2.
+6. **`6° DOWN` / `25° RIGHT`** are in `research/aaib_report_notes.md` (key facts, item 9, from report 1.11.2), so they stay in the graphic. The notes add one caution: the degree signs are lost in the PDF text ("60" / "250"), read as 6 and 25 degrees.
 7. **Radio wording** is from the Appendix A notes with the hesitations ("er") removed. `Radio-k11`
    uses his own words ("requesting radar assistance, please, for the nearest airfield"); `-d04`
    uses the script's line. Stamp times follow `shots.md`.
 8. **`TechLog`** shows only "Windscreen replaced." and a scrawl; no name, no second box.
 9. The engineer is never named, and A211-9D appears nowhere.
+10. **Ogden quote cards** (added 15 Dec 2026, after S15 was verified): both cards carry the tag `NIGEL OGDEN · 2005 INTERVIEW · HIS LATER RECOLLECTION`. The first quote was said by one of the others, as Ogden remembered it; the narration says so, the card alone does not.
+11. **Order k19–k23.** `script.md` runs k19, k20, k21, k22, k20x, k23. `shots.md` rows #83, #84, #84b, #84c, #85 are in the same order, so there is no mismatch in the order. What is out of date in `shots.md` is only the `[VERIFY S15]` warning on row #84 and in the build list (the quotes are now verified), and row #98's tag `as later told` (the card uses `as Ogden later told it`). Graphics for this stretch: `Ep05-Quote-k20`, `Ep05-Quote-k21`, `Ep05-Reason` (k22), then `Ep05-HUD-5500` and `Ep05-Route-4` (k23).

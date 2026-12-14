@@ -2930,5 +2930,59 @@
   },
   "seconds": 5,
   "type": "full"
+ },
+ "Ep05-Quote-k20": {
+  "component": "Quote04",
+  "props": {
+   "text": "We're going to have to let him go.",
+   "attribution": "NIGEL OGDEN · 2005 INTERVIEW · HIS LATER RECOLLECTION",
+   "style": "long",
+   "ground": "none",
+   "scrim": 0.7,
+   "quoted": true,
+   "at": 0.3,
+   "attributionAt": 0.9,
+   "tag": null,
+   "labels": null,
+   "durationSeconds": 4.5
+  },
+  "seconds": 4.5,
+  "type": "overlay"
+ },
+ "Ep05-Quote-k21": {
+  "component": "Quote04",
+  "props": {
+   "text": "I'll never do that.",
+   "attribution": "NIGEL OGDEN · 2005 INTERVIEW · HIS LATER RECOLLECTION",
+   "style": "long",
+   "ground": "none",
+   "scrim": 0.7,
+   "quoted": true,
+   "at": 0.3,
+   "attributionAt": 0.9,
+   "tag": null,
+   "labels": null,
+   "durationSeconds": 4.5
+  },
+  "seconds": 4.5,
+  "type": "overlay"
+ },
+ "Ep05-Quote-a02": {
+  "component": "Quote04",
+  "props": {
+   "text": "I want to eat.",
+   "attribution": "as Ogden later told it",
+   "style": "long",
+   "ground": "none",
+   "scrim": 0.7,
+   "quoted": true,
+   "at": 0.3,
+   "attributionAt": 0.9,
+   "tag": null,
+   "labels": null,
+   "durationSeconds": 4.5
+  },
+  "seconds": 4.5,
+  "type": "overlay"
  }
 }
