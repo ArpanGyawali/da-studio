@@ -6,29 +6,29 @@
   "status": "backlog",
   "source": "backlog",
   "wikipedia_article": "Endurance_(1912_ship)",
-  "scanned_at": "2026-11-05",
+  "scanned_at": "2026-12-14",
   "errors": [],
   "wikipedia_resolved": "Endurance_(1912_ship)",
   "pageviews": {
-    "range": "20251101-20261031",
+    "range": "20251201-20261130",
     "months": 12,
-    "monthly_avg": 21686,
-    "last_month": 19676,
+    "monthly_avg": 21262,
+    "last_month": 21808,
     "peak_month": "2026-01",
     "peak_views": 28673,
     "series": {
-      "202511": 25940,
       "202512": 25474,
       "202601": 28673,
       "202602": 24619,
       "202603": 18568,
       "202604": 18785,
       "202605": 17647,
-      "202606": 18454,
-      "202607": 24538,
-      "202608": 18412,
-      "202609": 19443,
-      "202610": 19676
+      "202606": 18361,
+      "202607": 23920,
+      "202608": 18393,
+      "202609": 19225,
+      "202610": 19670,
+      "202611": 21808
     }
   },
   "yt_query": "Shackleton Endurance documentary",
@@ -134,5 +134,6 @@
       "channel_subs": 117,
       "outlier": true
     }
-  ]
+  ],
+  "yt_scanned_at": "2026-11-05"
 }

@@ -1,0 +1,36 @@
+{
+  "slug": "lykov",
+  "title": "Lykov family",
+  "region": "Siberia",
+  "type": "isolation",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Lykov_family",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Lykov_family",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 7159,
+    "last_month": 5999,
+    "peak_month": "2026-01",
+    "peak_views": 20111,
+    "series": {
+      "202512": 5751,
+      "202601": 20111,
+      "202602": 9016,
+      "202603": 8232,
+      "202604": 5009,
+      "202605": 5987,
+      "202606": 4400,
+      "202607": 3705,
+      "202608": 7908,
+      "202609": 6557,
+      "202610": 3237,
+      "202611": 5999
+    }
+  },
+  "yt_query": "Lykov family documentary",
+  "yt_query2": null
+}

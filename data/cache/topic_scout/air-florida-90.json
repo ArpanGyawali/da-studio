@@ -1,0 +1,36 @@
+{
+  "slug": "air-florida-90",
+  "title": "Air Florida 90",
+  "region": "USA",
+  "type": "aviation",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Air_Florida_Flight_90",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Air_Florida_Flight_90",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 21687,
+    "last_month": 23871,
+    "peak_month": "2026-01",
+    "peak_views": 34698,
+    "series": {
+      "202512": 25163,
+      "202601": 34698,
+      "202602": 21157,
+      "202603": 16578,
+      "202604": 19336,
+      "202605": 28090,
+      "202606": 17049,
+      "202607": 16772,
+      "202608": 18771,
+      "202609": 19099,
+      "202610": 19665,
+      "202611": 23871
+    }
+  },
+  "yt_query": "Air Florida Flight 90 documentary",
+  "yt_query2": "Air Florida Flight 90 crash"
+}

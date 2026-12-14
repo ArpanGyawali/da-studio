@@ -1,0 +1,36 @@
+{
+  "slug": "ghinsberg-1981",
+  "title": "Yossi Ghinsberg Bolivia",
+  "region": "Amazon",
+  "type": "jungle",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Yossi_Ghinsberg",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Yossi_Ghinsberg",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 32382,
+    "last_month": 32695,
+    "peak_month": "2026-08",
+    "peak_views": 132138,
+    "series": {
+      "202512": 7653,
+      "202601": 10107,
+      "202602": 16057,
+      "202603": 13129,
+      "202604": 16537,
+      "202605": 23849,
+      "202606": 11291,
+      "202607": 52787,
+      "202608": 132138,
+      "202609": 43500,
+      "202610": 28844,
+      "202611": 32695
+    }
+  },
+  "yt_query": "Yossi Ghinsberg documentary",
+  "yt_query2": null
+}

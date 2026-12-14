@@ -1,14 +1,37 @@
 {
   "slug": "k2-winter-2021",
-  "title": "K2 winter first ascent 2021 (Nirmal Purja)",
+  "title": "K2 in winter 2021: his father told him to go down",
   "region": "Karakoram",
   "type": "mountain",
-  "status": "seed",
-  "source": "extra",
-  "wikipedia_article": "Nirmal_Purja",
-  "scanned_at": "2026-11-05",
+  "status": "planned-ep3",
+  "source": "backlog",
+  "wikipedia_article": "2021_K2_disaster",
+  "scanned_at": "2026-12-14",
   "errors": [],
-  "yt_query": "K2 winter ascent 2021 documentary",
+  "wikipedia_resolved": "2021_K2_disaster",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 11626,
+    "last_month": 17360,
+    "peak_month": "2026-10",
+    "peak_views": 59138,
+    "series": {
+      "202512": 5743,
+      "202601": 6676,
+      "202602": 5285,
+      "202603": 3087,
+      "202604": 3673,
+      "202605": 7358,
+      "202606": 5821,
+      "202607": 4886,
+      "202608": 14157,
+      "202609": 6324,
+      "202610": 59138,
+      "202611": 17360
+    }
+  },
+  "yt_query": "2021 K2 disaster documentary",
   "yt_query2": null,
   "videos": [
     {
@@ -112,27 +135,5 @@
       "outlier": true
     }
   ],
-  "wikipedia_resolved": "Nirmal_Purja",
-  "pageviews": {
-    "range": "20251101-20261031",
-    "months": 12,
-    "monthly_avg": 185055,
-    "last_month": 202375,
-    "peak_month": "2026-08",
-    "peak_views": 1481643,
-    "series": {
-      "202511": 24292,
-      "202512": 24479,
-      "202601": 37298,
-      "202602": 20560,
-      "202603": 14630,
-      "202604": 14897,
-      "202605": 26659,
-      "202606": 21914,
-      "202607": 241064,
-      "202608": 1481643,
-      "202609": 110852,
-      "202610": 202375
-    }
-  }
+  "yt_scanned_at": "2026-11-05"
 }

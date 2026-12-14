@@ -1,0 +1,36 @@
+{
+  "slug": "united-232",
+  "title": "United 232 Sioux City",
+  "region": "USA",
+  "type": "aviation",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "United_Airlines_Flight_232",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "United_Airlines_Flight_232",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 77005,
+    "last_month": 120369,
+    "peak_month": "2026-02",
+    "peak_views": 285576,
+    "series": {
+      "202512": 35755,
+      "202601": 34095,
+      "202602": 285576,
+      "202603": 52983,
+      "202604": 82260,
+      "202605": 59044,
+      "202606": 48972,
+      "202607": 54616,
+      "202608": 55370,
+      "202609": 47229,
+      "202610": 47791,
+      "202611": 120369
+    }
+  },
+  "yt_query": "United Airlines Flight 232 documentary",
+  "yt_query2": "United Airlines Flight 232 crash"
+}

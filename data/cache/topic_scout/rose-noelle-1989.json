@@ -1,0 +1,36 @@
+{
+  "slug": "rose-noelle-1989",
+  "title": "Rose-Noelle 119 days",
+  "region": "New Zealand",
+  "type": "sea-survival",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Rose-Noëlle",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Rose-Noëlle",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 3475,
+    "last_month": 1728,
+    "peak_month": "2026-08",
+    "peak_views": 6001,
+    "series": {
+      "202512": 3412,
+      "202601": 3801,
+      "202602": 4231,
+      "202603": 2126,
+      "202604": 4090,
+      "202605": 2714,
+      "202606": 3662,
+      "202607": 5110,
+      "202608": 6001,
+      "202609": 2842,
+      "202610": 1988,
+      "202611": 1728
+    }
+  },
+  "yt_query": "Rose-Noëlle documentary",
+  "yt_query2": null
+}

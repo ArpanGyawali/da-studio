@@ -1,0 +1,36 @@
+{
+  "slug": "poon-lim",
+  "title": "Poon Lim 133 days",
+  "region": "Atlantic",
+  "type": "sea-survival",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Poon_Lim",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Poon_Lim",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 6073,
+    "last_month": 4878,
+    "peak_month": "2026-09",
+    "peak_views": 11740,
+    "series": {
+      "202512": 4089,
+      "202601": 4174,
+      "202602": 3924,
+      "202603": 4011,
+      "202604": 4993,
+      "202605": 7596,
+      "202606": 8272,
+      "202607": 7460,
+      "202608": 5565,
+      "202609": 11740,
+      "202610": 6179,
+      "202611": 4878
+    }
+  },
+  "yt_query": "Poon Lim documentary",
+  "yt_query2": null
+}

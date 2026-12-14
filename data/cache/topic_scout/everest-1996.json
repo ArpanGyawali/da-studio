@@ -6,29 +6,29 @@
   "status": "planned-ep1",
   "source": "backlog",
   "wikipedia_article": "1996_Mount_Everest_disaster",
-  "scanned_at": "2026-11-05",
+  "scanned_at": "2026-12-14",
   "errors": [],
   "wikipedia_resolved": "1996_Mount_Everest_disaster",
   "pageviews": {
-    "range": "20251101-20261031",
+    "range": "20251201-20261130",
     "months": 12,
-    "monthly_avg": 56888,
-    "last_month": 47421,
+    "monthly_avg": 54279,
+    "last_month": 34272,
     "peak_month": "2026-05",
     "peak_views": 91257,
     "series": {
-      "202511": 67533,
       "202512": 56779,
       "202601": 69982,
       "202602": 45301,
       "202603": 32605,
       "202604": 43914,
       "202605": 91257,
-      "202606": 75644,
-      "202607": 53985,
-      "202608": 65744,
-      "202609": 32496,
-      "202610": 47421
+      "202606": 75797,
+      "202607": 54262,
+      "202608": 66526,
+      "202609": 32609,
+      "202610": 48043,
+      "202611": 34272
     }
   },
   "yt_query": "1996 Everest disaster documentary",
@@ -134,5 +134,6 @@
       "channel_subs": 1250,
       "outlier": true
     }
-  ]
+  ],
+  "yt_scanned_at": "2026-11-05"
 }

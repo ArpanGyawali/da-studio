@@ -1,0 +1,36 @@
+{
+  "slug": "aie-812",
+  "title": "Air India Express 812 Mangalore",
+  "region": "India",
+  "type": "aviation",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Air_India_Express_Flight_812",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Air_India_Express_Flight_812",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 7140,
+    "last_month": 5384,
+    "peak_month": "2026-05",
+    "peak_views": 9302,
+    "series": {
+      "202512": 7786,
+      "202601": 8193,
+      "202602": 7069,
+      "202603": 7820,
+      "202604": 6703,
+      "202605": 9302,
+      "202606": 6770,
+      "202607": 6672,
+      "202608": 8033,
+      "202609": 6304,
+      "202610": 5640,
+      "202611": 5384
+    }
+  },
+  "yt_query": "Air India Express Flight 812 documentary",
+  "yt_query2": "Air India Express Flight 812 crash"
+}

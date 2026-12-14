@@ -1,0 +1,36 @@
+{
+  "slug": "titan-2023",
+  "title": "Titan submersible",
+  "region": "Atlantic",
+  "type": "maritime",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Titan_submersible_implosion",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Titan_submersible_implosion",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 80941,
+    "last_month": 62067,
+    "peak_month": "2026-05",
+    "peak_views": 108563,
+    "series": {
+      "202512": 64118,
+      "202601": 72427,
+      "202602": 72069,
+      "202603": 72823,
+      "202604": 103558,
+      "202605": 108563,
+      "202606": 105769,
+      "202607": 89689,
+      "202608": 80529,
+      "202609": 71339,
+      "202610": 68341,
+      "202611": 62067
+    }
+  },
+  "yt_query": "Titan submersible implosion documentary",
+  "yt_query2": null
+}

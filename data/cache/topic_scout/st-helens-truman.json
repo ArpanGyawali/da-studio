@@ -1,0 +1,36 @@
+{
+  "slug": "st-helens-truman",
+  "title": "Harry Truman Mount St Helens",
+  "region": "USA",
+  "type": "volcano",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Harry_R._Truman",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Harry_R._Truman",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 42908,
+    "last_month": 83760,
+    "peak_month": "2026-08",
+    "peak_views": 174729,
+    "series": {
+      "202512": 10375,
+      "202601": 17979,
+      "202602": 11416,
+      "202603": 13958,
+      "202604": 12340,
+      "202605": 30731,
+      "202606": 11922,
+      "202607": 47992,
+      "202608": 174729,
+      "202609": 70684,
+      "202610": 29015,
+      "202611": 83760
+    }
+  },
+  "yt_query": "Harry R. Truman documentary",
+  "yt_query2": null
+}

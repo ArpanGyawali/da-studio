@@ -1,0 +1,36 @@
+{
+  "slug": "usbangla-211-b",
+  "title": "US-Bangla 211 Kathmandu",
+  "region": "Himalaya",
+  "type": "aviation",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "US-Bangla_Airlines_Flight_211",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "US-Bangla_Airlines_Flight_211",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 7034,
+    "last_month": 7422,
+    "peak_month": "2026-09",
+    "peak_views": 10474,
+    "series": {
+      "202512": 6018,
+      "202601": 6867,
+      "202602": 5719,
+      "202603": 7663,
+      "202604": 7029,
+      "202605": 6049,
+      "202606": 5292,
+      "202607": 7418,
+      "202608": 7943,
+      "202609": 10474,
+      "202610": 6518,
+      "202611": 7422
+    }
+  },
+  "yt_query": "US-Bangla Airlines Flight 211 documentary",
+  "yt_query2": "US-Bangla Airlines Flight 211 crash"
+}

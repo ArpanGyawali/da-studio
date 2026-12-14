@@ -6,29 +6,29 @@
   "status": "planned-ep4",
   "source": "backlog",
   "wikipedia_article": "Annapurna",
-  "scanned_at": "2026-11-05",
+  "scanned_at": "2026-12-14",
   "errors": [],
   "wikipedia_resolved": "Annapurna",
   "pageviews": {
-    "range": "20251101-20261031",
+    "range": "20251201-20261130",
     "months": 12,
-    "monthly_avg": 25563,
-    "last_month": 25304,
+    "monthly_avg": 24899,
+    "last_month": 22789,
     "peak_month": "2026-08",
-    "peak_views": 47956,
+    "peak_views": 48374,
     "series": {
-      "202511": 31134,
       "202512": 24429,
       "202601": 25089,
       "202602": 18787,
       "202603": 15414,
       "202604": 17003,
       "202605": 28432,
-      "202606": 26995,
-      "202607": 23462,
-      "202608": 47956,
-      "202609": 22750,
-      "202610": 25304
+      "202606": 26982,
+      "202607": 23223,
+      "202608": 48374,
+      "202609": 22743,
+      "202610": 25523,
+      "202611": 22789
     }
   },
   "yt_query": "Annapurna deadliest mountain documentary",
@@ -134,5 +134,6 @@
       "channel_subs": 54,
       "outlier": true
     }
-  ]
+  ],
+  "yt_scanned_at": "2026-11-05"
 }

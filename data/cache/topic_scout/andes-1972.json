@@ -6,29 +6,29 @@
   "status": "backlog",
   "source": "backlog",
   "wikipedia_article": "Uruguayan_Air_Force_Flight_571",
-  "scanned_at": "2026-11-05",
+  "scanned_at": "2026-12-14",
   "errors": [],
   "wikipedia_resolved": "Uruguayan_Air_Force_Flight_571",
   "pageviews": {
-    "range": "20251101-20261031",
+    "range": "20251201-20261130",
     "months": 12,
-    "monthly_avg": 75682,
-    "last_month": 59150,
+    "monthly_avg": 75816,
+    "last_month": 77229,
     "peak_month": "2026-01",
     "peak_views": 106105,
     "series": {
-      "202511": 78232,
       "202512": 87927,
       "202601": 106105,
       "202602": 86045,
       "202603": 76599,
       "202604": 67679,
       "202605": 71587,
-      "202606": 76334,
-      "202607": 72361,
-      "202608": 68425,
-      "202609": 57735,
-      "202610": 59150
+      "202606": 76611,
+      "202607": 72724,
+      "202608": 69241,
+      "202609": 58299,
+      "202610": 59749,
+      "202611": 77229
     }
   },
   "yt_query": "Andes plane crash 1972 survivors documentary",
@@ -134,5 +134,6 @@
       "channel_subs": 167000,
       "outlier": false
     }
-  ]
+  ],
+  "yt_scanned_at": "2026-11-05"
 }

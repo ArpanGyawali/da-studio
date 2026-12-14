@@ -3,32 +3,32 @@
   "title": "What the death zone does to your body",
   "region": "Himalaya",
   "type": "explainer",
-  "status": "planned-ep3",
+  "status": "backlog",
   "source": "backlog",
   "wikipedia_article": "Death_zone",
-  "scanned_at": "2026-11-05",
+  "scanned_at": "2026-12-14",
   "errors": [],
   "wikipedia_resolved": "Death_zone",
   "pageviews": {
-    "range": "20251101-20261031",
+    "range": "20251201-20261130",
     "months": 12,
-    "monthly_avg": 13753,
-    "last_month": 13607,
+    "monthly_avg": 13112,
+    "last_month": 10153,
     "peak_month": "2026-08",
-    "peak_views": 21451,
+    "peak_views": 21726,
     "series": {
-      "202511": 18034,
       "202512": 13518,
       "202601": 13536,
       "202602": 12090,
       "202603": 8209,
       "202604": 9602,
       "202605": 18638,
-      "202606": 16804,
-      "202607": 10682,
-      "202608": 21451,
-      "202609": 8868,
-      "202610": 13607
+      "202606": 16563,
+      "202607": 10665,
+      "202608": 21726,
+      "202609": 8830,
+      "202610": 13819,
+      "202611": 10153
     }
   },
   "yt_query": "death zone Everest documentary",
@@ -134,5 +134,6 @@
       "channel_subs": 9970,
       "outlier": true
     }
-  ]
+  ],
+  "yt_scanned_at": "2026-11-05"
 }

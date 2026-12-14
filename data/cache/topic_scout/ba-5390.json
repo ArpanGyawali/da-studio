@@ -1,0 +1,36 @@
+{
+  "slug": "ba-5390",
+  "title": "British Airways 5390",
+  "region": "UK",
+  "type": "aviation",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "British_Airways_Flight_5390",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "British_Airways_Flight_5390",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 16334,
+    "last_month": 11080,
+    "peak_month": "2026-07",
+    "peak_views": 30783,
+    "series": {
+      "202512": 21531,
+      "202601": 18794,
+      "202602": 15065,
+      "202603": 16742,
+      "202604": 12684,
+      "202605": 12426,
+      "202606": 19606,
+      "202607": 30783,
+      "202608": 16109,
+      "202609": 12635,
+      "202610": 8559,
+      "202611": 11080
+    }
+  },
+  "yt_query": "British Airways Flight 5390 documentary",
+  "yt_query2": "British Airways Flight 5390 crash"
+}

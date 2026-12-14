@@ -1,0 +1,36 @@
+{
+  "slug": "bounty-2012",
+  "title": "Bounty and Hurricane Sandy",
+  "region": "Atlantic",
+  "type": "maritime",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Bounty_(1960_ship)",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Bounty_(1960_ship)",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 3431,
+    "last_month": 3398,
+    "peak_month": "2026-07",
+    "peak_views": 5389,
+    "series": {
+      "202512": 2975,
+      "202601": 3303,
+      "202602": 2656,
+      "202603": 2614,
+      "202604": 2925,
+      "202605": 3752,
+      "202606": 3417,
+      "202607": 5389,
+      "202608": 4151,
+      "202609": 3339,
+      "202610": 3249,
+      "202611": 3398
+    }
+  },
+  "yt_query": "Bounty documentary",
+  "yt_query2": null
+}

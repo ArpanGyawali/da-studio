@@ -6,8 +6,31 @@
   "status": "backlog",
   "source": "backlog",
   "wikipedia_article": "2015_Mount_Everest_avalanches",
-  "scanned_at": "2026-11-05",
+  "scanned_at": "2026-12-14",
   "errors": [],
+  "wikipedia_resolved": "2015_Mount_Everest_avalanches",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 8401,
+    "last_month": 5325,
+    "peak_month": "2026-08",
+    "peak_views": 16524,
+    "series": {
+      "202512": 6967,
+      "202601": 9096,
+      "202602": 8071,
+      "202603": 5438,
+      "202604": 6596,
+      "202605": 11070,
+      "202606": 9589,
+      "202607": 8706,
+      "202608": 16524,
+      "202609": 5731,
+      "202610": 7696,
+      "202611": 5325
+    }
+  },
   "yt_query": "2015 Everest base camp avalanche earthquake documentary",
   "yt_query2": null,
   "videos": [
@@ -112,27 +135,5 @@
       "outlier": true
     }
   ],
-  "wikipedia_resolved": "2015_Mount_Everest_avalanches",
-  "pageviews": {
-    "range": "20251101-20261031",
-    "months": 12,
-    "monthly_avg": 8631,
-    "last_month": 7642,
-    "peak_month": "2026-08",
-    "peak_views": 16283,
-    "series": {
-      "202511": 8429,
-      "202512": 6967,
-      "202601": 9096,
-      "202602": 8071,
-      "202603": 5438,
-      "202604": 6596,
-      "202605": 11070,
-      "202606": 9585,
-      "202607": 8701,
-      "202608": 16283,
-      "202609": 5695,
-      "202610": 7642
-    }
-  }
+  "yt_scanned_at": "2026-11-05"
 }

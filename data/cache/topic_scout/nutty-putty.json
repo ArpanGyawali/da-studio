@@ -1,0 +1,36 @@
+{
+  "slug": "nutty-putty",
+  "title": "Nutty Putty Cave",
+  "region": "USA",
+  "type": "cave",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Nutty_Putty_Cave",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Nutty_Putty_Cave",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 118404,
+    "last_month": 119181,
+    "peak_month": "2026-05",
+    "peak_views": 190459,
+    "series": {
+      "202512": 109232,
+      "202601": 134147,
+      "202602": 105785,
+      "202603": 134649,
+      "202604": 101912,
+      "202605": 190459,
+      "202606": 90600,
+      "202607": 79452,
+      "202608": 115576,
+      "202609": 83149,
+      "202610": 156701,
+      "202611": 119181
+    }
+  },
+  "yt_query": "Nutty Putty Cave documentary",
+  "yt_query2": null
+}

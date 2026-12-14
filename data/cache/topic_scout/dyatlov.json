@@ -1,0 +1,36 @@
+{
+  "slug": "dyatlov",
+  "title": "Dyatlov Pass",
+  "region": "Urals",
+  "type": "mystery",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Dyatlov_Pass_incident",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Dyatlov_Pass_incident",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 98010,
+    "last_month": 78561,
+    "peak_month": "2026-08",
+    "peak_views": 138404,
+    "series": {
+      "202512": 113253,
+      "202601": 119772,
+      "202602": 100200,
+      "202603": 85394,
+      "202604": 77854,
+      "202605": 112943,
+      "202606": 80303,
+      "202607": 83191,
+      "202608": 138404,
+      "202609": 98442,
+      "202610": 87797,
+      "202611": 78561
+    }
+  },
+  "yt_query": "Dyatlov Pass incident documentary",
+  "yt_query2": null
+}

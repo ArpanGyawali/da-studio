@@ -1,0 +1,36 @@
+{
+  "slug": "yoshida",
+  "title": "Masao Yoshida",
+  "region": "Japan",
+  "type": "nuclear",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Masao_Yoshida_(nuclear_engineer)",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Masao_Yoshida_(nuclear_engineer)",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 3253,
+    "last_month": 2648,
+    "peak_month": "2026-04",
+    "peak_views": 6397,
+    "series": {
+      "202512": 3461,
+      "202601": 3711,
+      "202602": 3578,
+      "202603": 5872,
+      "202604": 6397,
+      "202605": 3974,
+      "202606": 1824,
+      "202607": 2105,
+      "202608": 2426,
+      "202609": 1675,
+      "202610": 1370,
+      "202611": 2648
+    }
+  },
+  "yt_query": "Masao Yoshida documentary",
+  "yt_query2": null
+}

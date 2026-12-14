@@ -1,0 +1,36 @@
+{
+  "slug": "challenger-1986",
+  "title": "Challenger: the night before",
+  "region": "USA",
+  "type": "space",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Space_Shuttle_Challenger_disaster",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Space_Shuttle_Challenger_disaster",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 185751,
+    "last_month": 81344,
+    "peak_month": "2026-04",
+    "peak_views": 753592,
+    "series": {
+      "202512": 106586,
+      "202601": 312242,
+      "202602": 146050,
+      "202603": 137125,
+      "202604": 753592,
+      "202605": 129329,
+      "202606": 105256,
+      "202607": 102486,
+      "202608": 151048,
+      "202609": 124100,
+      "202610": 79857,
+      "202611": 81344
+    }
+  },
+  "yt_query": "Space Shuttle Challenger disaster documentary",
+  "yt_query2": null
+}

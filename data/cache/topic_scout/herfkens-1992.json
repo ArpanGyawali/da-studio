@@ -1,0 +1,36 @@
+{
+  "slug": "herfkens-1992",
+  "title": "Annette Herfkens Vietnam 474",
+  "region": "Vietnam",
+  "type": "aviation",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Vietnam_Airlines_Flight_474",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Vietnam_Airlines_Flight_474",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 2632,
+    "last_month": 5788,
+    "peak_month": "2025-12",
+    "peak_views": 5901,
+    "series": {
+      "202512": 5901,
+      "202601": 2898,
+      "202602": 2489,
+      "202603": 2055,
+      "202604": 2385,
+      "202605": 2419,
+      "202606": 1551,
+      "202607": 1615,
+      "202608": 1853,
+      "202609": 1547,
+      "202610": 1083,
+      "202611": 5788
+    }
+  },
+  "yt_query": "Vietnam Airlines Flight 474 documentary",
+  "yt_query2": "Vietnam Airlines Flight 474 crash"
+}

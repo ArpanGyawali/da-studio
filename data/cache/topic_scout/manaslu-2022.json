@@ -1,0 +1,36 @@
+{
+  "slug": "manaslu-2022",
+  "title": "Manaslu 2022: the ski descent",
+  "region": "Himalaya",
+  "type": "mountain",
+  "status": "planned-ep2",
+  "source": "backlog",
+  "wikipedia_article": "Hilaree_Nelson",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Hilaree_Nelson",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 18515,
+    "last_month": 60891,
+    "peak_month": "2026-10",
+    "peak_views": 61048,
+    "series": {
+      "202512": 10343,
+      "202601": 11084,
+      "202602": 5717,
+      "202603": 3707,
+      "202604": 3444,
+      "202605": 4250,
+      "202606": 2908,
+      "202607": 5748,
+      "202608": 7088,
+      "202609": 45956,
+      "202610": 61048,
+      "202611": 60891
+    }
+  },
+  "yt_query": "Hilaree Nelson documentary",
+  "yt_query2": null
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "tenerife-1977",
+  "title": "Tenerife 1977",
+  "region": "Canary Islands",
+  "type": "aviation",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Tenerife_airport_disaster",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Tenerife_airport_disaster",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 77386,
+    "last_month": 72467,
+    "peak_month": "2026-08",
+    "peak_views": 104207,
+    "series": {
+      "202512": 70431,
+      "202601": 76670,
+      "202602": 71585,
+      "202603": 96643,
+      "202604": 66119,
+      "202605": 83893,
+      "202606": 77931,
+      "202607": 73821,
+      "202608": 104207,
+      "202609": 75252,
+      "202610": 59615,
+      "202611": 72467
+    }
+  },
+  "yt_query": "Tenerife airport disaster documentary",
+  "yt_query2": "Tenerife airport disaster crash"
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "hartwell-1972",
+  "title": "Martin Hartwell Arctic crash",
+  "region": "Canada",
+  "type": "aviation",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Martin_Hartwell",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Marten_Hartwell",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 1100,
+    "last_month": 777,
+    "peak_month": "2026-06",
+    "peak_views": 3657,
+    "series": {
+      "202512": 849,
+      "202601": 823,
+      "202602": 578,
+      "202603": 1007,
+      "202604": 643,
+      "202605": 706,
+      "202606": 3657,
+      "202607": 1375,
+      "202608": 986,
+      "202609": 1022,
+      "202610": 779,
+      "202611": 777
+    }
+  },
+  "yt_query": "Martin Hartwell documentary",
+  "yt_query2": "Martin Hartwell crash"
+}

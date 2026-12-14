@@ -6,8 +6,31 @@
   "status": "backlog",
   "source": "backlog",
   "wikipedia_article": "2014_Nepal_snowstorm_disaster",
-  "scanned_at": "2026-11-05",
+  "scanned_at": "2026-12-14",
   "errors": [],
+  "wikipedia_resolved": "2014_Nepal_snowstorm_disaster",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 2557,
+    "last_month": 2143,
+    "peak_month": "2026-08",
+    "peak_views": 5963,
+    "series": {
+      "202512": 2389,
+      "202601": 2592,
+      "202602": 2151,
+      "202603": 1700,
+      "202604": 1792,
+      "202605": 2565,
+      "202606": 2134,
+      "202607": 2180,
+      "202608": 5963,
+      "202609": 2097,
+      "202610": 2975,
+      "202611": 2143
+    }
+  },
   "yt_query": "2014 Annapurna blizzard Thorong La documentary",
   "yt_query2": null,
   "videos": [
@@ -112,27 +135,5 @@
       "outlier": false
     }
   ],
-  "wikipedia_resolved": "2014_Nepal_snowstorm_disaster",
-  "pageviews": {
-    "range": "20251101-20261031",
-    "months": 12,
-    "monthly_avg": 2609,
-    "last_month": 2962,
-    "peak_month": "2026-08",
-    "peak_views": 5921,
-    "series": {
-      "202511": 2813,
-      "202512": 2389,
-      "202601": 2592,
-      "202602": 2151,
-      "202603": 1700,
-      "202604": 1792,
-      "202605": 2565,
-      "202606": 2137,
-      "202607": 2188,
-      "202608": 5921,
-      "202609": 2099,
-      "202610": 2962
-    }
-  }
+  "yt_scanned_at": "2026-11-05"
 }

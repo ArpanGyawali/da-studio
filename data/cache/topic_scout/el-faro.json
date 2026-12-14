@@ -1,0 +1,36 @@
+{
+  "slug": "el-faro",
+  "title": "El Faro",
+  "region": "Atlantic",
+  "type": "maritime",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "SS_El_Faro",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "SS_El_Faro",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 11959,
+    "last_month": 16198,
+    "peak_month": "2026-09",
+    "peak_views": 19292,
+    "series": {
+      "202512": 9053,
+      "202601": 9201,
+      "202602": 7550,
+      "202603": 8103,
+      "202604": 9017,
+      "202605": 10111,
+      "202606": 11686,
+      "202607": 12289,
+      "202608": 12272,
+      "202609": 19292,
+      "202610": 18731,
+      "202611": 16198
+    }
+  },
+  "yt_query": "SS El Faro documentary",
+  "yt_query2": null
+}

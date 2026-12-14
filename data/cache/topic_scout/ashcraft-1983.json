@@ -1,0 +1,36 @@
+{
+  "slug": "ashcraft-1983",
+  "title": "Tami Oldham Ashcraft",
+  "region": "Pacific",
+  "type": "sea-survival",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Tami_Oldham_Ashcraft",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Tami_Oldham_Ashcraft",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 7051,
+    "last_month": 5008,
+    "peak_month": "2026-08",
+    "peak_views": 16410,
+    "series": {
+      "202512": 8211,
+      "202601": 8156,
+      "202602": 4568,
+      "202603": 8580,
+      "202604": 4978,
+      "202605": 6768,
+      "202606": 4497,
+      "202607": 6934,
+      "202608": 16410,
+      "202609": 5076,
+      "202610": 5428,
+      "202611": 5008
+    }
+  },
+  "yt_query": "Tami Oldham Ashcraft documentary",
+  "yt_query2": null
+}

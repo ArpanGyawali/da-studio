@@ -1,0 +1,36 @@
+{
+  "slug": "chile-miners",
+  "title": "Chile 33 miners",
+  "region": "Chile",
+  "type": "mine",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "2010_Copiapó_mining_accident",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "2010_Copiapó_mining_accident",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 14352,
+    "last_month": 23102,
+    "peak_month": "2026-11",
+    "peak_views": 23102,
+    "series": {
+      "202512": 13380,
+      "202601": 14513,
+      "202602": 15096,
+      "202603": 10533,
+      "202604": 11287,
+      "202605": 15797,
+      "202606": 10251,
+      "202607": 9508,
+      "202608": 10482,
+      "202609": 20588,
+      "202610": 17693,
+      "202611": 23102
+    }
+  },
+  "yt_query": "2010 Copiapó mining accident documentary",
+  "yt_query2": null
+}

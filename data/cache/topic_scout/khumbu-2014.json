@@ -6,8 +6,31 @@
   "status": "backlog",
   "source": "backlog",
   "wikipedia_article": "2014_Mount_Everest_ice_avalanche",
-  "scanned_at": "2026-11-05",
+  "scanned_at": "2026-12-14",
   "errors": [],
+  "wikipedia_resolved": "2014_Mount_Everest_ice_avalanche",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 4793,
+    "last_month": 4330,
+    "peak_month": "2026-08",
+    "peak_views": 9257,
+    "series": {
+      "202512": 3264,
+      "202601": 3754,
+      "202602": 3072,
+      "202603": 2965,
+      "202604": 4314,
+      "202605": 7013,
+      "202606": 6013,
+      "202607": 4074,
+      "202608": 9257,
+      "202609": 3750,
+      "202610": 5713,
+      "202611": 4330
+    }
+  },
   "yt_query": "2014 Everest avalanche Sherpa documentary",
   "yt_query2": null,
   "videos": [
@@ -112,27 +135,5 @@
       "outlier": false
     }
   ],
-  "wikipedia_resolved": "2014_Mount_Everest_ice_avalanche",
-  "pageviews": {
-    "range": "20251101-20261031",
-    "months": 12,
-    "monthly_avg": 4751,
-    "last_month": 5658,
-    "peak_month": "2026-08",
-    "peak_views": 9134,
-    "series": {
-      "202511": 3944,
-      "202512": 3264,
-      "202601": 3754,
-      "202602": 3072,
-      "202603": 2965,
-      "202604": 4314,
-      "202605": 7013,
-      "202606": 6016,
-      "202607": 4134,
-      "202608": 9134,
-      "202609": 3746,
-      "202610": 5658
-    }
-  }
+  "yt_scanned_at": "2026-11-05"
 }

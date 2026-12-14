@@ -1,0 +1,36 @@
+{
+  "slug": "alvarenga-2014",
+  "title": "Alvarenga 438 days adrift",
+  "region": "Pacific",
+  "type": "sea-survival",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "José_Salvador_Alvarenga",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "José_Salvador_Alvarenga",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 17537,
+    "last_month": 8895,
+    "peak_month": "2026-01",
+    "peak_views": 44707,
+    "series": {
+      "202512": 19832,
+      "202601": 44707,
+      "202602": 16500,
+      "202603": 13807,
+      "202604": 16261,
+      "202605": 17757,
+      "202606": 13852,
+      "202607": 17834,
+      "202608": 15483,
+      "202609": 14105,
+      "202610": 11409,
+      "202611": 8895
+    }
+  },
+  "yt_query": "José Salvador Alvarenga documentary",
+  "yt_query2": null
+}

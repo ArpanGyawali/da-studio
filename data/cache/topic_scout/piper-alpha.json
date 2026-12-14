@@ -1,0 +1,36 @@
+{
+  "slug": "piper-alpha",
+  "title": "Piper Alpha",
+  "region": "North Sea",
+  "type": "industrial",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Piper_Alpha",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Piper_Alpha",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 21500,
+    "last_month": 13390,
+    "peak_month": "2026-07",
+    "peak_views": 32463,
+    "series": {
+      "202512": 19079,
+      "202601": 28914,
+      "202602": 18446,
+      "202603": 19803,
+      "202604": 20174,
+      "202605": 24155,
+      "202606": 21871,
+      "202607": 32463,
+      "202608": 17259,
+      "202609": 21241,
+      "202610": 21209,
+      "202611": 13390
+    }
+  },
+  "yt_query": "Piper Alpha documentary",
+  "yt_query2": null
+}

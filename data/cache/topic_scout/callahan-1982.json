@@ -1,0 +1,36 @@
+{
+  "slug": "callahan-1982",
+  "title": "Steven Callahan 76 days adrift",
+  "region": "Atlantic",
+  "type": "sea-survival",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Steven_Callahan",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Steven_Callahan",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 5640,
+    "last_month": 3369,
+    "peak_month": "2026-09",
+    "peak_views": 7607,
+    "series": {
+      "202512": 5266,
+      "202601": 5405,
+      "202602": 5414,
+      "202603": 7268,
+      "202604": 3897,
+      "202605": 4577,
+      "202606": 6136,
+      "202607": 6558,
+      "202608": 6601,
+      "202609": 7607,
+      "202610": 5581,
+      "202611": 3369
+    }
+  },
+  "yt_query": "Steven Callahan documentary",
+  "yt_query2": null
+}

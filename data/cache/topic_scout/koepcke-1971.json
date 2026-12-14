@@ -3,32 +3,32 @@
   "title": "Juliane Koepcke: 11 days alone in the jungle",
   "region": "Amazon",
   "type": "survival",
-  "status": "backlog",
+  "status": "planned-ep4",
   "source": "backlog",
   "wikipedia_article": "LANSA_Flight_508",
-  "scanned_at": "2026-11-05",
+  "scanned_at": "2026-12-14",
   "errors": [],
   "wikipedia_resolved": "LANSA_Flight_508",
   "pageviews": {
-    "range": "20251101-20261031",
+    "range": "20251201-20261130",
     "months": 12,
-    "monthly_avg": 10841,
-    "last_month": 8560,
-    "peak_month": "2025-11",
-    "peak_views": 15949,
+    "monthly_avg": 10325,
+    "last_month": 9598,
+    "peak_month": "2025-12",
+    "peak_views": 12908,
     "series": {
-      "202511": 15949,
       "202512": 12908,
       "202601": 12169,
       "202602": 8795,
       "202603": 9520,
       "202604": 12699,
       "202605": 11487,
-      "202606": 8438,
-      "202607": 9517,
-      "202608": 11501,
-      "202609": 8549,
-      "202610": 8560
+      "202606": 8470,
+      "202607": 9579,
+      "202608": 11660,
+      "202609": 8578,
+      "202610": 8434,
+      "202611": 9598
     }
   },
   "yt_query": "Juliane Koepcke documentary",
@@ -134,5 +134,6 @@
       "channel_subs": 139000,
       "outlier": false
     }
-  ]
+  ],
+  "yt_scanned_at": "2026-11-05"
 }

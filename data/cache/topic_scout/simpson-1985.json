@@ -1,0 +1,36 @@
+{
+  "slug": "simpson-1985",
+  "title": "Simpson and Yates Siula Grande",
+  "region": "Andes",
+  "type": "mountain",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Joe_Simpson_(mountaineer)",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Joe_Simpson_(mountaineer)",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 6295,
+    "last_month": 8051,
+    "peak_month": "2026-08",
+    "peak_views": 9010,
+    "series": {
+      "202512": 5417,
+      "202601": 7994,
+      "202602": 5991,
+      "202603": 4124,
+      "202604": 6299,
+      "202605": 6156,
+      "202606": 5531,
+      "202607": 4770,
+      "202608": 9010,
+      "202609": 5709,
+      "202610": 6483,
+      "202611": 8051
+    }
+  },
+  "yt_query": "Joe Simpson documentary",
+  "yt_query2": null
+}

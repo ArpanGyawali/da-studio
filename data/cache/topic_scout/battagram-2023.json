@@ -1,0 +1,36 @@
+{
+  "slug": "battagram-2023",
+  "title": "Battagram cable car rescue",
+  "region": "Pakistan",
+  "type": "rescue",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "2023_Battagram_cable_car_incident",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "2023_Battagram_cable_car_incident",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 1186,
+    "last_month": 5629,
+    "peak_month": "2026-11",
+    "peak_views": 5629,
+    "series": {
+      "202512": 194,
+      "202601": 465,
+      "202602": 219,
+      "202603": 251,
+      "202604": 196,
+      "202605": 262,
+      "202606": 269,
+      "202607": 887,
+      "202608": 1385,
+      "202609": 640,
+      "202610": 3841,
+      "202611": 5629
+    }
+  },
+  "yt_query": "2023 Battagram cable car incident documentary",
+  "yt_query2": null
+}

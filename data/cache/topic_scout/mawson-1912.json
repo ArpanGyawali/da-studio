@@ -1,0 +1,36 @@
+{
+  "slug": "mawson-1912",
+  "title": "Mawson Far Eastern Party",
+  "region": "Antarctica",
+  "type": "polar",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Far_Eastern_Party",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Far_Eastern_Party",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 732,
+    "last_month": 794,
+    "peak_month": "2026-08",
+    "peak_views": 1029,
+    "series": {
+      "202512": 582,
+      "202601": 968,
+      "202602": 669,
+      "202603": 589,
+      "202604": 540,
+      "202605": 895,
+      "202606": 560,
+      "202607": 781,
+      "202608": 1029,
+      "202609": 743,
+      "202610": 634,
+      "202611": 794
+    }
+  },
+  "yt_query": "Far Eastern Party documentary",
+  "yt_query2": null
+}

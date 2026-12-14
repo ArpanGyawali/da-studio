@@ -3,32 +3,32 @@
   "title": "Lukla: the runway with no second try",
   "region": "Himalaya",
   "type": "aviation",
-  "status": "planned-ep2",
+  "status": "candidate",
   "source": "backlog",
   "wikipedia_article": "Tenzing-Hillary_Airport",
-  "scanned_at": "2026-11-05",
+  "scanned_at": "2026-12-14",
   "errors": [],
   "wikipedia_resolved": "Tenzing-Hillary_Airport",
   "pageviews": {
-    "range": "20251101-20261031",
+    "range": "20251201-20261130",
     "months": 12,
-    "monthly_avg": 9112,
-    "last_month": 8568,
-    "peak_month": "2025-11",
-    "peak_views": 11882,
+    "monthly_avg": 8944,
+    "last_month": 9831,
+    "peak_month": "2026-06",
+    "peak_views": 10943,
     "series": {
-      "202511": 11882,
       "202512": 10487,
       "202601": 9749,
       "202602": 6205,
       "202603": 6552,
       "202604": 8439,
       "202605": 10490,
-      "202606": 10941,
-      "202607": 8152,
-      "202608": 10400,
-      "202609": 7481,
-      "202610": 8568
+      "202606": 10943,
+      "202607": 8148,
+      "202608": 10486,
+      "202609": 7373,
+      "202610": 8629,
+      "202611": 9831
     }
   },
   "yt_query": "Lukla airport documentary",
@@ -224,5 +224,6 @@
       "channel_subs": 16,
       "outlier": true
     }
-  ]
+  ],
+  "yt_scanned_at": "2026-11-05"
 }

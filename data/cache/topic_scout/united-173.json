@@ -1,0 +1,36 @@
+{
+  "slug": "united-173",
+  "title": "United 173 Portland",
+  "region": "USA",
+  "type": "aviation",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "United_Airlines_Flight_173",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "United_Airlines_Flight_173",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 9596,
+    "last_month": 8877,
+    "peak_month": "2025-12",
+    "peak_views": 15269,
+    "series": {
+      "202512": 15269,
+      "202601": 9524,
+      "202602": 11043,
+      "202603": 8340,
+      "202604": 8879,
+      "202605": 9270,
+      "202606": 9597,
+      "202607": 7890,
+      "202608": 8829,
+      "202609": 10510,
+      "202610": 7126,
+      "202611": 8877
+    }
+  },
+  "yt_query": "United Airlines Flight 173 documentary",
+  "yt_query2": "United Airlines Flight 173 crash"
+}

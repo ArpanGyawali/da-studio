@@ -1,0 +1,36 @@
+{
+  "slug": "okene-2013",
+  "title": "Harrison Okene 60 hours underwater",
+  "region": "Nigeria",
+  "type": "sea-survival",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Harrison_Okene",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Aquanaut",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 10869,
+    "last_month": 4304,
+    "peak_month": "2026-04",
+    "peak_views": 45307,
+    "series": {
+      "202512": 5631,
+      "202601": 16974,
+      "202602": 5846,
+      "202603": 9960,
+      "202604": 45307,
+      "202605": 7835,
+      "202606": 5974,
+      "202607": 10556,
+      "202608": 8448,
+      "202609": 4908,
+      "202610": 4683,
+      "202611": 4304
+    }
+  },
+  "yt_query": "Harrison Okene documentary",
+  "yt_query2": null
+}

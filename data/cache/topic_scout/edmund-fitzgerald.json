@@ -6,29 +6,29 @@
   "status": "backlog",
   "source": "backlog",
   "wikipedia_article": "SS_Edmund_Fitzgerald",
-  "scanned_at": "2026-11-05",
+  "scanned_at": "2026-12-14",
   "errors": [],
   "wikipedia_resolved": "SS_Edmund_Fitzgerald",
   "pageviews": {
-    "range": "20251101-20261031",
+    "range": "20251201-20261130",
     "months": 12,
-    "monthly_avg": 160370,
-    "last_month": 114658,
-    "peak_month": "2025-11",
-    "peak_views": 1128926,
+    "monthly_avg": 118403,
+    "last_month": 623412,
+    "peak_month": "2026-11",
+    "peak_views": 623412,
     "series": {
-      "202511": 1128926,
       "202512": 106987,
       "202601": 76057,
       "202602": 54378,
       "202603": 51884,
       "202604": 48044,
       "202605": 59428,
-      "202606": 61794,
-      "202607": 70426,
-      "202608": 78842,
-      "202609": 73017,
-      "202610": 114658
+      "202606": 61379,
+      "202607": 70497,
+      "202608": 79410,
+      "202609": 73641,
+      "202610": 115714,
+      "202611": 623412
     }
   },
   "yt_query": "Edmund Fitzgerald documentary",
@@ -134,5 +134,6 @@
       "channel_subs": 595,
       "outlier": true
     }
-  ]
+  ],
+  "yt_scanned_at": "2026-11-05"
 }

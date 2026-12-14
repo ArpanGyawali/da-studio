@@ -1,0 +1,36 @@
+{
+  "slug": "jal-123",
+  "title": "Japan Air Lines 123",
+  "region": "Japan",
+  "type": "aviation",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Japan_Air_Lines_Flight_123",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Japan_Air_Lines_Flight_123",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 67380,
+    "last_month": 69112,
+    "peak_month": "2026-08",
+    "peak_views": 114728,
+    "series": {
+      "202512": 58420,
+      "202601": 55064,
+      "202602": 68940,
+      "202603": 61499,
+      "202604": 76035,
+      "202605": 65915,
+      "202606": 53189,
+      "202607": 56792,
+      "202608": 114728,
+      "202609": 61217,
+      "202610": 67654,
+      "202611": 69112
+    }
+  },
+  "yt_query": "Japan Air Lines Flight 123 documentary",
+  "yt_query2": "Japan Air Lines Flight 123 crash"
+}

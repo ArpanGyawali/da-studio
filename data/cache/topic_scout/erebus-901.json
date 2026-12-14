@@ -6,29 +6,29 @@
   "status": "backlog",
   "source": "backlog",
   "wikipedia_article": "Air_New_Zealand_Flight_901",
-  "scanned_at": "2026-11-05",
+  "scanned_at": "2026-12-14",
   "errors": [],
   "wikipedia_resolved": "Mount_Erebus_disaster",
   "pageviews": {
-    "range": "20251101-20261031",
+    "range": "20251201-20261130",
     "months": 12,
-    "monthly_avg": 25146,
-    "last_month": 23343,
+    "monthly_avg": 23588,
+    "last_month": 24971,
     "peak_month": "2026-01",
     "peak_views": 45887,
     "series": {
-      "202511": 44076,
       "202512": 43854,
       "202601": 45887,
       "202602": 17646,
       "202603": 16629,
       "202604": 14175,
       "202605": 15497,
-      "202606": 30637,
-      "202607": 16594,
-      "202608": 18113,
-      "202609": 15297,
-      "202610": 23343
+      "202606": 30628,
+      "202607": 16642,
+      "202608": 18331,
+      "202609": 15493,
+      "202610": 23297,
+      "202611": 24971
     }
   },
   "yt_query": "Air New Zealand Flight 901 Erebus documentary",
@@ -174,5 +174,6 @@
       "channel_subs": 56,
       "outlier": true
     }
-  ]
+  ],
+  "yt_scanned_at": "2026-11-05"
 }

@@ -6,29 +6,29 @@
   "status": "backlog",
   "source": "backlog",
   "wikipedia_article": "2008_K2_disaster",
-  "scanned_at": "2026-11-05",
+  "scanned_at": "2026-12-14",
   "errors": [],
   "wikipedia_resolved": "2008_K2_disaster",
   "pageviews": {
-    "range": "20251101-20261031",
+    "range": "20251201-20261130",
     "months": 12,
-    "monthly_avg": 20524,
-    "last_month": 23574,
+    "monthly_avg": 21471,
+    "last_month": 29845,
     "peak_month": "2026-08",
-    "peak_views": 47938,
+    "peak_views": 48580,
     "series": {
-      "202511": 19697,
       "202512": 21918,
       "202601": 22227,
       "202602": 18871,
       "202603": 11406,
       "202604": 12701,
       "202605": 21964,
-      "202606": 18655,
-      "202607": 14347,
-      "202608": 47938,
-      "202609": 12996,
-      "202610": 23574
+      "202606": 18675,
+      "202607": 14411,
+      "202608": 48580,
+      "202609": 13156,
+      "202610": 23894,
+      "202611": 29845
     }
   },
   "yt_query": "2008 K2 disaster documentary",
@@ -134,5 +134,6 @@
       "channel_subs": 38000,
       "outlier": false
     }
-  ]
+  ],
+  "yt_scanned_at": "2026-11-05"
 }

@@ -1,0 +1,36 @@
+{
+  "slug": "prosperi-1994",
+  "title": "Mauro Prosperi Sahara",
+  "region": "Sahara",
+  "type": "desert",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Mauro_Prosperi",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Mauro_Prosperi",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 3534,
+    "last_month": 2528,
+    "peak_month": "2026-09",
+    "peak_views": 6479,
+    "series": {
+      "202512": 2165,
+      "202601": 3904,
+      "202602": 2989,
+      "202603": 4040,
+      "202604": 3661,
+      "202605": 3358,
+      "202606": 3525,
+      "202607": 3363,
+      "202608": 3293,
+      "202609": 6479,
+      "202610": 3100,
+      "202611": 2528
+    }
+  },
+  "yt_query": "Mauro Prosperi documentary",
+  "yt_query2": null
+}

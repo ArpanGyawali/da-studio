@@ -6,8 +6,31 @@
   "status": "backlog",
   "source": "backlog",
   "wikipedia_article": "George_Mallory",
-  "scanned_at": "2026-11-05",
+  "scanned_at": "2026-12-14",
   "errors": [],
+  "wikipedia_resolved": "George_Mallory",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 45919,
+    "last_month": 70010,
+    "peak_month": "2026-10",
+    "peak_views": 120456,
+    "series": {
+      "202512": 32560,
+      "202601": 37307,
+      "202602": 28216,
+      "202603": 22043,
+      "202604": 27586,
+      "202605": 52841,
+      "202606": 51014,
+      "202607": 31417,
+      "202608": 49202,
+      "202609": 28378,
+      "202610": 120456,
+      "202611": 70010
+    }
+  },
   "yt_query": "Mallory and Irvine Everest documentary",
   "yt_query2": null,
   "videos": [
@@ -112,27 +135,5 @@
       "outlier": true
     }
   ],
-  "wikipedia_resolved": "George_Mallory",
-  "pageviews": {
-    "range": "20251101-20261031",
-    "months": 12,
-    "monthly_avg": 42607,
-    "last_month": 118275,
-    "peak_month": "2026-10",
-    "peak_views": 118275,
-    "series": {
-      "202511": 33378,
-      "202512": 32560,
-      "202601": 37307,
-      "202602": 28216,
-      "202603": 22043,
-      "202604": 27586,
-      "202605": 52841,
-      "202606": 51021,
-      "202607": 31395,
-      "202608": 48548,
-      "202609": 28113,
-      "202610": 118275
-    }
-  }
+  "yt_scanned_at": "2026-11-05"
 }

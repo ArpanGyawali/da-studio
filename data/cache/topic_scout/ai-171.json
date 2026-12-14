@@ -1,0 +1,36 @@
+{
+  "slug": "ai-171",
+  "title": "Air India 171 Ahmedabad",
+  "region": "India",
+  "type": "aviation",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Air_India_Flight_171",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Air_India_Flight_171",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 116997,
+    "last_month": 75312,
+    "peak_month": "2026-06",
+    "peak_views": 206230,
+    "series": {
+      "202512": 145714,
+      "202601": 141892,
+      "202602": 140114,
+      "202603": 107086,
+      "202604": 95911,
+      "202605": 113268,
+      "202606": 206230,
+      "202607": 89628,
+      "202608": 120997,
+      "202609": 91807,
+      "202610": 76006,
+      "202611": 75312
+    }
+  },
+  "yt_query": "Air India Flight 171 documentary",
+  "yt_query2": "Air India Flight 171 crash"
+}

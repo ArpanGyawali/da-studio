@@ -6,8 +6,31 @@
   "status": "backlog",
   "source": "backlog",
   "wikipedia_article": "Gokyo",
-  "scanned_at": "2026-11-05",
+  "scanned_at": "2026-12-14",
   "errors": [],
+  "wikipedia_resolved": "Gokyo",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 262,
+    "last_month": 300,
+    "peak_month": "2025-12",
+    "peak_views": 410,
+    "series": {
+      "202512": 410,
+      "202601": 340,
+      "202602": 273,
+      "202603": 211,
+      "202604": 229,
+      "202605": 242,
+      "202606": 194,
+      "202607": 159,
+      "202608": 288,
+      "202609": 196,
+      "202610": 296,
+      "202611": 300
+    }
+  },
   "yt_query": "Gokyo avalanche 1995 documentary",
   "yt_query2": null,
   "videos": [
@@ -42,27 +65,5 @@
       "outlier": false
     }
   ],
-  "wikipedia_resolved": "Gokyo",
-  "pageviews": {
-    "range": "20251101-20261031",
-    "months": 12,
-    "monthly_avg": 318,
-    "last_month": 311,
-    "peak_month": "2025-11",
-    "peak_views": 930,
-    "series": {
-      "202511": 930,
-      "202512": 410,
-      "202601": 340,
-      "202602": 273,
-      "202603": 211,
-      "202604": 229,
-      "202605": 242,
-      "202606": 201,
-      "202607": 186,
-      "202608": 284,
-      "202609": 197,
-      "202610": 311
-    }
-  }
+  "yt_scanned_at": "2026-11-05"
 }

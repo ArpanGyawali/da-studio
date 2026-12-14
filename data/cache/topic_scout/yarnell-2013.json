@@ -1,0 +1,36 @@
+{
+  "slug": "yarnell-2013",
+  "title": "Yarnell Hill Fire",
+  "region": "USA",
+  "type": "wildfire",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Yarnell_Hill_Fire",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Yarnell_Hill_Fire",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 34807,
+    "last_month": 16513,
+    "peak_month": "2026-01",
+    "peak_views": 69667,
+    "series": {
+      "202512": 29526,
+      "202601": 69667,
+      "202602": 44755,
+      "202603": 40398,
+      "202604": 24405,
+      "202605": 33705,
+      "202606": 34019,
+      "202607": 45424,
+      "202608": 30005,
+      "202609": 22100,
+      "202610": 27162,
+      "202611": 16513
+    }
+  },
+  "yt_query": "Yarnell Hill Fire documentary",
+  "yt_query2": null
+}

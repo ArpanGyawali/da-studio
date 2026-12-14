@@ -1,0 +1,28 @@
+{
+  "slug": "trishuli-2026",
+  "title": "Trishuli 2026: a flood, a school, and one decision",
+  "region": "Himalaya",
+  "type": "flood",
+  "status": "backlog",
+  "source": "backlog",
+  "wikipedia_article": "2026_Nepal–Tibet_floods",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "2026_Nepal–Tibet_floods",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 4,
+    "monthly_avg": 37035,
+    "last_month": 59264,
+    "peak_month": "2026-09",
+    "peak_views": 281137,
+    "series": {
+      "202608": 153,
+      "202609": 281137,
+      "202610": 103869,
+      "202611": 59264
+    }
+  },
+  "yt_query": "2026 Nepal–Tibet floods documentary",
+  "yt_query2": null
+}

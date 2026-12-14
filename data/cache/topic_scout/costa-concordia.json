@@ -1,0 +1,36 @@
+{
+  "slug": "costa-concordia",
+  "title": "Costa Concordia",
+  "region": "Italy",
+  "type": "maritime",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Costa_Concordia_disaster",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Costa_Concordia_disaster",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 118672,
+    "last_month": 49333,
+    "peak_month": "2026-07",
+    "peak_views": 885027,
+    "series": {
+      "202512": 34693,
+      "202601": 42947,
+      "202602": 30184,
+      "202603": 33681,
+      "202604": 37299,
+      "202605": 39902,
+      "202606": 56553,
+      "202607": 885027,
+      "202608": 122142,
+      "202609": 57098,
+      "202610": 35203,
+      "202611": 49333
+    }
+  },
+  "yt_query": "Costa Concordia disaster documentary",
+  "yt_query2": null
+}

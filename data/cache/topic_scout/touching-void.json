@@ -1,0 +1,36 @@
+{
+  "slug": "touching-void",
+  "title": "Touching the Void",
+  "region": "Andes",
+  "type": "mountain",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Touching_the_Void_(book)",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Touching_the_Void_(book)",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 3230,
+    "last_month": 4227,
+    "peak_month": "2026-11",
+    "peak_views": 4227,
+    "series": {
+      "202512": 2902,
+      "202601": 3881,
+      "202602": 3714,
+      "202603": 2897,
+      "202604": 2780,
+      "202605": 3196,
+      "202606": 3059,
+      "202607": 2529,
+      "202608": 3711,
+      "202609": 2827,
+      "202610": 3038,
+      "202611": 4227
+    }
+  },
+  "yt_query": "Touching the Void documentary",
+  "yt_query2": null
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "tham-luang-2018",
+  "title": "Tham Luang cave rescue",
+  "region": "Thailand",
+  "type": "cave",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Tham_Luang_cave_rescue",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Tham_Luang_cave_rescue",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 66641,
+    "last_month": 48292,
+    "peak_month": "2026-05",
+    "peak_views": 125496,
+    "series": {
+      "202512": 46004,
+      "202601": 46359,
+      "202602": 95127,
+      "202603": 44080,
+      "202604": 53064,
+      "202605": 125496,
+      "202606": 58339,
+      "202607": 108135,
+      "202608": 65193,
+      "202609": 58808,
+      "202610": 50791,
+      "202611": 48292
+    }
+  },
+  "yt_query": "Tham Luang cave rescue documentary",
+  "yt_query2": null
+}

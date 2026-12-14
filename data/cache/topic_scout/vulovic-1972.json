@@ -1,0 +1,36 @@
+{
+  "slug": "vulovic-1972",
+  "title": "Vesna Vulovic",
+  "region": "Czechoslovakia",
+  "type": "aviation",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Vesna_Vulović",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Vesna_Vulović",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 37802,
+    "last_month": 30488,
+    "peak_month": "2026-01",
+    "peak_views": 66440,
+    "series": {
+      "202512": 34933,
+      "202601": 66440,
+      "202602": 28951,
+      "202603": 47596,
+      "202604": 52232,
+      "202605": 34294,
+      "202606": 32899,
+      "202607": 27599,
+      "202608": 36817,
+      "202609": 31579,
+      "202610": 29799,
+      "202611": 30488
+    }
+  },
+  "yt_query": "Vesna Vulović documentary",
+  "yt_query2": "Vesna Vulović crash"
+}

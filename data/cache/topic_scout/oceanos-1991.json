@@ -1,0 +1,36 @@
+{
+  "slug": "oceanos-1991",
+  "title": "Oceanos: the guitarist",
+  "region": "South Africa",
+  "type": "maritime",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "MTS_Oceanos",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "MTS_Oceanos",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 10697,
+    "last_month": 17291,
+    "peak_month": "2026-05",
+    "peak_views": 48865,
+    "series": {
+      "202512": 5680,
+      "202601": 5199,
+      "202602": 4928,
+      "202603": 4785,
+      "202604": 6231,
+      "202605": 48865,
+      "202606": 9456,
+      "202607": 7216,
+      "202608": 7685,
+      "202609": 5274,
+      "202610": 5749,
+      "202611": 17291
+    }
+  },
+  "yt_query": "MTS Oceanos documentary",
+  "yt_query2": null
+}

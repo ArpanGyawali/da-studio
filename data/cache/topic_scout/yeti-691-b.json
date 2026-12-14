@@ -1,0 +1,36 @@
+{
+  "slug": "yeti-691-b",
+  "title": "Yeti 691 Pokhara",
+  "region": "Himalaya",
+  "type": "aviation",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Yeti_Airlines_Flight_691",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Yeti_Airlines_Flight_691",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 16088,
+    "last_month": 10589,
+    "peak_month": "2026-07",
+    "peak_views": 21221,
+    "series": {
+      "202512": 11929,
+      "202601": 14179,
+      "202602": 18141,
+      "202603": 19514,
+      "202604": 11943,
+      "202605": 14581,
+      "202606": 14936,
+      "202607": 21221,
+      "202608": 18721,
+      "202609": 19227,
+      "202610": 18079,
+      "202611": 10589
+    }
+  },
+  "yt_query": "Yeti Airlines Flight 691 documentary",
+  "yt_query2": "Yeti Airlines Flight 691 crash"
+}

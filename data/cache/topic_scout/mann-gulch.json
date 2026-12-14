@@ -1,0 +1,36 @@
+{
+  "slug": "mann-gulch",
+  "title": "Mann Gulch: the escape fire",
+  "region": "USA",
+  "type": "wildfire",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Mann_Gulch_fire",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Mann_Gulch_fire",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 2863,
+    "last_month": 2301,
+    "peak_month": "2026-08",
+    "peak_views": 4466,
+    "series": {
+      "202512": 2026,
+      "202601": 2515,
+      "202602": 2066,
+      "202603": 2381,
+      "202604": 2944,
+      "202605": 3023,
+      "202606": 3071,
+      "202607": 4014,
+      "202608": 4466,
+      "202609": 2665,
+      "202610": 2879,
+      "202611": 2301
+    }
+  },
+  "yt_query": "Mann Gulch fire documentary",
+  "yt_query2": null
+}

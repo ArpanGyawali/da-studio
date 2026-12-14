@@ -1,0 +1,36 @@
+{
+  "slug": "tilly-smith",
+  "title": "Tilly Smith 2004 tsunami",
+  "region": "Thailand",
+  "type": "tsunami",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Tilly_Smith",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Tilly_Smith",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 20416,
+    "last_month": 17465,
+    "peak_month": "2025-12",
+    "peak_views": 58118,
+    "series": {
+      "202512": 58118,
+      "202601": 21920,
+      "202602": 12727,
+      "202603": 11561,
+      "202604": 30519,
+      "202605": 29649,
+      "202606": 15570,
+      "202607": 9705,
+      "202608": 15080,
+      "202609": 14525,
+      "202610": 8152,
+      "202611": 17465
+    }
+  },
+  "yt_query": "Tilly Smith documentary",
+  "yt_query2": null
+}

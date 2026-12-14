@@ -1,0 +1,36 @@
+{
+  "slug": "apollo-13",
+  "title": "Apollo 13",
+  "region": "Space",
+  "type": "space",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Apollo_13",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Apollo_13",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 128016,
+    "last_month": 47683,
+    "peak_month": "2026-04",
+    "peak_views": 750942,
+    "series": {
+      "202512": 78395,
+      "202601": 85427,
+      "202602": 80566,
+      "202603": 73918,
+      "202604": 750942,
+      "202605": 98594,
+      "202606": 62410,
+      "202607": 75286,
+      "202608": 69687,
+      "202609": 60778,
+      "202610": 52505,
+      "202611": 47683
+    }
+  },
+  "yt_query": "Apollo 13 documentary",
+  "yt_query2": null
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "aloha-243",
+  "title": "Aloha 243",
+  "region": "Hawaii",
+  "type": "aviation",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Aloha_Airlines_Flight_243",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Aloha_Airlines_Flight_243",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 21868,
+    "last_month": 16674,
+    "peak_month": "2026-06",
+    "peak_views": 32534,
+    "series": {
+      "202512": 17923,
+      "202601": 21164,
+      "202602": 19090,
+      "202603": 16133,
+      "202604": 25077,
+      "202605": 19191,
+      "202606": 32534,
+      "202607": 28647,
+      "202608": 24820,
+      "202609": 24779,
+      "202610": 16381,
+      "202611": 16674
+    }
+  },
+  "yt_query": "Aloha Airlines Flight 243 documentary",
+  "yt_query2": "Aloha Airlines Flight 243 crash"
+}

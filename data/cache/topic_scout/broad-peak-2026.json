@@ -1,0 +1,36 @@
+{
+  "slug": "broad-peak-2026",
+  "title": "Broad Peak 2026: the team that stayed",
+  "region": "Karakoram",
+  "type": "mountain",
+  "status": "wait-for-report",
+  "source": "backlog",
+  "wikipedia_article": "Nirmal_Purja",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Nirmal_Purja",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 195126,
+    "last_month": 105042,
+    "peak_month": "2026-08",
+    "peak_views": 1511528,
+    "series": {
+      "202512": 24479,
+      "202601": 37298,
+      "202602": 20560,
+      "202603": 14630,
+      "202604": 14897,
+      "202605": 26659,
+      "202606": 21890,
+      "202607": 245785,
+      "202608": 1511528,
+      "202609": 112751,
+      "202610": 205987,
+      "202611": 105042
+    }
+  },
+  "yt_query": "Nirmal Purja documentary",
+  "yt_query2": null
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "gimli-glider",
+  "title": "Gimli Glider",
+  "region": "Canada",
+  "type": "aviation",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Gimli_Glider",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Gimli_Glider",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 27251,
+    "last_month": 29626,
+    "peak_month": "2025-12",
+    "peak_views": 54188,
+    "series": {
+      "202512": 54188,
+      "202601": 21702,
+      "202602": 18034,
+      "202603": 23687,
+      "202604": 28439,
+      "202605": 26166,
+      "202606": 22405,
+      "202607": 34516,
+      "202608": 25484,
+      "202609": 21464,
+      "202610": 21300,
+      "202611": 29626
+    }
+  },
+  "yt_query": "Gimli Glider documentary",
+  "yt_query2": "Gimli Glider crash"
+}

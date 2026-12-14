@@ -1,0 +1,36 @@
+{
+  "slug": "jal-516",
+  "title": "Haneda 2024 runway collision",
+  "region": "Japan",
+  "type": "aviation",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "2024_Haneda_Airport_runway_collision",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "2024_Haneda_Airport_runway_collision",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 10647,
+    "last_month": 8503,
+    "peak_month": "2026-01",
+    "peak_views": 23937,
+    "series": {
+      "202512": 12166,
+      "202601": 23937,
+      "202602": 9897,
+      "202603": 11756,
+      "202604": 9348,
+      "202605": 8232,
+      "202606": 9578,
+      "202607": 8724,
+      "202608": 9803,
+      "202609": 8379,
+      "202610": 7439,
+      "202611": 8503
+    }
+  },
+  "yt_query": "2024 Haneda Airport runway collision documentary",
+  "yt_query2": "2024 Haneda Airport runway collision crash"
+}

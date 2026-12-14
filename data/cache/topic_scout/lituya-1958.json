@@ -1,0 +1,36 @@
+{
+  "slug": "lituya-1958",
+  "title": "Lituya Bay megatsunami",
+  "region": "Alaska",
+  "type": "tsunami",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "1958_Lituya_Bay_earthquake_and_megatsunami",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "1958_Lituya_Bay_earthquake_and_megatsunami",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 29602,
+    "last_month": 21184,
+    "peak_month": "2026-03",
+    "peak_views": 72075,
+    "series": {
+      "202512": 50431,
+      "202601": 16540,
+      "202602": 13942,
+      "202603": 72075,
+      "202604": 43171,
+      "202605": 28647,
+      "202606": 18644,
+      "202607": 18780,
+      "202608": 30067,
+      "202609": 19496,
+      "202610": 22242,
+      "202611": 21184
+    }
+  },
+  "yt_query": "1958 Lituya Bay earthquake and megatsunami documentary",
+  "yt_query2": null
+}

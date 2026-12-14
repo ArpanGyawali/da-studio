@@ -1,0 +1,36 @@
+{
+  "slug": "ada-blackjack",
+  "title": "Ada Blackjack Wrangel Island",
+  "region": "Arctic",
+  "type": "polar",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Ada_Blackjack",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Ada_Blackjack",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 7857,
+    "last_month": 6041,
+    "peak_month": "2026-10",
+    "peak_views": 27775,
+    "series": {
+      "202512": 4169,
+      "202601": 5411,
+      "202602": 4547,
+      "202603": 3064,
+      "202604": 3031,
+      "202605": 13149,
+      "202606": 5255,
+      "202607": 7801,
+      "202608": 6446,
+      "202609": 7596,
+      "202610": 27775,
+      "202611": 6041
+    }
+  },
+  "yt_query": "Ada Blackjack documentary",
+  "yt_query2": null
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "silkyara-2023-b",
+  "title": "Silkyara tunnel rescue",
+  "region": "India",
+  "type": "tunnel",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "2023_Uttarakhand_tunnel_rescue",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Uttarakhand_tunnel_rescue",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 1171,
+    "last_month": 789,
+    "peak_month": "2026-09",
+    "peak_views": 2393,
+    "series": {
+      "202512": 1530,
+      "202601": 1128,
+      "202602": 740,
+      "202603": 692,
+      "202604": 745,
+      "202605": 970,
+      "202606": 901,
+      "202607": 1665,
+      "202608": 1675,
+      "202609": 2393,
+      "202610": 819,
+      "202611": 789
+    }
+  },
+  "yt_query": "2023 Uttarakhand tunnel rescue documentary",
+  "yt_query2": null
+}

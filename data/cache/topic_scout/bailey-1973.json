@@ -1,0 +1,36 @@
+{
+  "slug": "bailey-1973",
+  "title": "Maurice and Maralyn Bailey 117 days",
+  "region": "Pacific",
+  "type": "sea-survival",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Maurice_and_Maralyn_Bailey",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Maurice_and_Maralyn_Bailey",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 9604,
+    "last_month": 4802,
+    "peak_month": "2026-01",
+    "peak_views": 13647,
+    "series": {
+      "202512": 13620,
+      "202601": 13647,
+      "202602": 10599,
+      "202603": 9064,
+      "202604": 8346,
+      "202605": 8792,
+      "202606": 6832,
+      "202607": 11369,
+      "202608": 13192,
+      "202609": 9242,
+      "202610": 5745,
+      "202611": 4802
+    }
+  },
+  "yt_query": "Maurice and Maralyn Bailey documentary",
+  "yt_query2": null
+}

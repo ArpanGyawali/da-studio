@@ -1,0 +1,36 @@
+{
+  "slug": "robertson-1972",
+  "title": "Robertson family 38 days",
+  "region": "Pacific",
+  "type": "sea-survival",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Dougal_Robertson",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Dougal_Robertson",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 4912,
+    "last_month": 2407,
+    "peak_month": "2025-12",
+    "peak_views": 9059,
+    "series": {
+      "202512": 9059,
+      "202601": 6409,
+      "202602": 4117,
+      "202603": 3698,
+      "202604": 3321,
+      "202605": 4432,
+      "202606": 4055,
+      "202607": 6155,
+      "202608": 8102,
+      "202609": 4332,
+      "202610": 2854,
+      "202611": 2407
+    }
+  },
+  "yt_query": "Dougal Robertson documentary",
+  "yt_query2": null
+}

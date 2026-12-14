@@ -1,0 +1,36 @@
+{
+  "slug": "fukushima-2011",
+  "title": "Fukushima: Yoshida disobeys",
+  "region": "Japan",
+  "type": "nuclear",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Fukushima_nuclear_accident",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Fukushima_nuclear_accident",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 92169,
+    "last_month": 55755,
+    "peak_month": "2026-03",
+    "peak_views": 165439,
+    "series": {
+      "202512": 103132,
+      "202601": 98091,
+      "202602": 94132,
+      "202603": 165439,
+      "202604": 141886,
+      "202605": 101414,
+      "202606": 72323,
+      "202607": 71418,
+      "202608": 75643,
+      "202609": 64336,
+      "202610": 62462,
+      "202611": 55755
+    }
+  },
+  "yt_query": "Fukushima nuclear accident documentary",
+  "yt_query2": null
+}

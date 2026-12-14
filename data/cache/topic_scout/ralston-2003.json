@@ -1,0 +1,36 @@
+{
+  "slug": "ralston-2003",
+  "title": "Aron Ralston",
+  "region": "USA",
+  "type": "canyon",
+  "status": "seed",
+  "source": "extra",
+  "wikipedia_article": "Aron_Ralston",
+  "scanned_at": "2026-12-14",
+  "errors": [],
+  "wikipedia_resolved": "Aron_Ralston",
+  "pageviews": {
+    "range": "20251201-20261130",
+    "months": 12,
+    "monthly_avg": 35286,
+    "last_month": 26400,
+    "peak_month": "2026-01",
+    "peak_views": 49546,
+    "series": {
+      "202512": 30707,
+      "202601": 49546,
+      "202602": 29800,
+      "202603": 38526,
+      "202604": 36332,
+      "202605": 35213,
+      "202606": 32465,
+      "202607": 36980,
+      "202608": 46246,
+      "202609": 34549,
+      "202610": 26663,
+      "202611": 26400
+    }
+  },
+  "yt_query": "Aron Ralston documentary",
+  "yt_query2": null
+}
