@@ -5,6 +5,21 @@ blame; lenient on framing). Scope: all 147 spoken lines of `script.md` v4, its q
 titles and thumbnail words, the fallback under k20x, and the disclosure/safety notes in `shots.md` (read by search
 only). Nothing was edited except this file.
 
+## Update, 15 Dec 2026: S15 read, all lines now supported
+The orchestrating session read the original Sydney Morning Herald article (S15) at the creator's request. Confirmed
+there, word for word for the quotes: **k20** and **k21**; **a11** (return to work after a break, post-traumatic stress,
+early retirement in 2001 on grounds of ill health, night watchman at a Salvation Army hospital in 2005). Also now
+carrying S15: **a02** ("I want to eat", heard by Ogden from Lancaster on the stretcher after landing), **a04** (flying
+again within five months), x03 and x12. `[VERIFY S15]` is removed from the script; z01 is settled (a subscribe line, no
+fact).
+
+**Counts now: ✅ 147 · ⚠️ 0 · ❌ 0 · 🩺 0. Verdict: ready to record.** The v4 track is the one to use; the fallback lines
+(k20f–k22f, a11f) are a spare. S15 disagrees with the official report on two points that the script does not use:
+he gives 18 minutes (report: 22) and names or spells some of the crew differently. The report stays the authority.
+a02 keeps "By one later account" (the account is now known to be Ogden's; the wording is still true and reads better).
+
+Everything below is the check as written on 14 Dec 2026, before S15 was read.
+
 ## Summary
 **Not ready to record as a whole.** Three lines are ❌ and one line is an empty placeholder. Everything else is
 supported: the script is clean against the official report, word for word on every radio quote.

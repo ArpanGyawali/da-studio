@@ -1,7 +1,7 @@
 # Script: British Airways Flight 5390, 10 June 1990: the sentence said once
 
 Status: **v4, FINAL for production** (creator: "the one you give next will be the final one"). Two things still hold
-recording of single lines: k20–k21 (Ogden's quotes, [VERIFY S15], fallback written) and a11 ([VERIFY S15], fallback a11f). z01 is settled (14 Dec 2026): a subscribe line only.
+recording of single lines: k20–k21 (Ogden's quotes, [VERIFY S15], fallback written) and a11 were verified against the original S15 page on 15 Dec 2026: **the v4 lines are the ones to use**; the fallback lines (k20f–k22f, a11f) are recorded only as a spare. z01 is settled (14 Dec 2026): a subscribe line only.
 **v3 → v4 (second outside review; taken):** c06 "halfway out through the windscreen opening"; p03 "one warning… It
 was given. Once."; c07 "about" with an on-screen "reported at 18,000 ft"; n11b the parts catalogue he did not open;
 n20 "at least fifty"; n22 the labels he did not read; n25 the six old bolts put back; k20–k22 Ogden's recollection
@@ -255,13 +255,13 @@ back (the sentence) carries to the last minute.
 [MUSIC IN: sorrow, very low] [Picture: the steward's hands on two ankles]
 > **k18** `9:30` The report is exact about this. The co-pilot and the men holding the captain had each decided, on their own, that his survival was "highly improbable". (S1)
 > **k19** Their arms are giving out. (S1)
-<!-- v4, [VERIFY S15]: k20–k22 below use Nigel Ogden's words as given in the reviewer's reading of the Sydney Morning Herald interview (5 Feb 2005). We have NOT read that text ourselves. The creator must confirm the two quotes word for word before these lines are recorded. On-screen tag for all three: "Nigel Ogden · 2005 interview · his later recollection". Source (S15): Nigel Ogden, 'This is your captain screaming', The Sydney Morning Herald, 5 February 2005. Wording not yet checked by us against the original page. Both variants are recorded (creator, 14 Dec 2026). -->
-> **k20** Fifteen years later, Ogden remembered one of the others saying: "We're going to have to let him go." [VERIFY S15]
-> **k21** And he remembered his answer. "I'll never do that." [VERIFY S15]
+<!-- v4, VERIFIED 15 Dec 2026: both quotes in k20–k21 were read word for word in the original article (S15: Nigel Ogden, 'This is your captain screaming', The Sydney Morning Herald, 5 February 2005). On-screen tag for all three: "Nigel Ogden · 2005 interview · his later recollection". The fallback below is recorded as a spare only. -->
+> **k20** Fifteen years later, Ogden remembered one of the others saying: "We're going to have to let him go." (S15)
+> **k21** And he remembered his answer. "I'll never do that." (S15)
 > **k22** None of this is in the official report. The report records what they believed. And what they did. (S1)
 [HOLD 1.5 s]
 > **k20x** They keep holding. (S1)
-<!-- FALLBACK if S15 is not confirmed (the v3 lines, fully sourced): "And they keep holding. / Later tellings give them a reason: a body let go might hit the wing, or an engine. (S16) / The official report gives no reason. It records what they believed. And what they did. (S1)" -->
+<!-- SPARE (S15 is confirmed; the v3 lines, recorded as k20f–k22f in case they are ever needed): "And they keep holding. / Later tellings give them a reason: a body let go might hit the wing, or an engine. (S16) / The official report gives no reason. It records what they believed. And what they did. (S1)" -->
 [BEAT 1.5 s]
 > **k23** `9:55` So the co-pilot flies on, with his captain's legs beside him, towards a runway he does not know. (S1, S2)
 
@@ -300,9 +300,9 @@ back (the sentence) carries to the last minute.
 ## 7. Afterwards · chapter "Not a one-off"
 [MUSIC IN: air] [Picture: fire crew at the nose; a stretcher]
 > **a01** `12:00` Firefighters brought Tim Lancaster back in through the window frame. (S1)
-> **a02** He came round as they lifted him. By one later account, his first words were: "I want to eat." (S1, S7)
+> **a02** He came round as they lifted him. By one later account, his first words were: "I want to eat." (S1, S7, S15)
 > **a03** He remembered lying on his back against the roof, finding that he could breathe, and thinking about nothing else. (S1)
-> **a04** He had broken bones, and frostbite. Five months later, he was flying again. (S1, S7, S8)
+> **a04** He had broken bones, and frostbite. Five months later, he was flying again. (S1, S7, S8, S15)
 [Picture: a field near Cholsey; the windscreen in the grass]
 > **a05** `12:25` The windscreen was found in the countryside below. Eleven bolts were still in it. (S1)
 > **a06** Investigators tried bolts of the same thin size in the same kind of nut. They slipped, again and again. (S1)
@@ -314,8 +314,8 @@ back (the sentence) carries to the last minute.
 > **a10b** And for this job, the rules asked for no second inspection, and no pressure test on the ground. (S1)
 > **a10c** The first real test of that windscreen came in the air, with passengers on board. (S1)
 <!-- v3: a10b–a10c carry the responsibility point before the close: the engineer signed the job and the system had no backstop; the storeman is not blamed (creator's review). -->
-> **a11** `13:10` Nigel Ogden returned to work after a break. He later retired from the airline on health grounds. By 2005, he was working as a night watchman at a Salvation Army hospital. [VERIFY S15] (S6, S15)
-<!-- Creator's wording, 14 Dec 2026 (v4 track). Fact-check (factcheck.md): only "went back to work" is in a source we have read (S6); the rest rests on S15. FALLBACK for the fully sourced track, recorded as a11f: "Nigel Ogden went back to work." (S6) -->
+> **a11** `13:10` Nigel Ogden returned to work after a break. He later retired from the airline on health grounds. By 2005, he was working as a night watchman at a Salvation Army hospital. (S15, S6)
+<!-- Creator's wording, 14 Dec 2026; verified against S15 on 15 Dec 2026. Spare for the fallback track, recorded as a11f: "Nigel Ogden went back to work." (S6) -->
 > **a12** Alastair Atchison was commended by the Queen. (S4)
 > **a13** He chose not to take part in the television programme made about that morning. What we have of him are his words, in the transcript. (S2, S16)
 <!-- CREATOR APPROVES WORDING -->

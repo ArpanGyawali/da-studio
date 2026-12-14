@@ -6,10 +6,8 @@ Do not hand-edit; edit `script.md` and re-run. The planned pauses are in `../pau
 - Cue column: RADIO = flat, unhurried, slightly lower, never acted (radio filter is added in the mix);
   LOW = lower and slower (once only); QUESTION = the closing question; FALLBACK = see below.
 - `inside` = a planned silence inside the line: the line is recorded in two parts, split at that point.
-- **Two variants of k20–k22 are both recorded.** v4: k20, k21, k22, k20x (Ogden's recollection, still
-  [VERIFY S15]). Fallback: k20f, k21f, k22f (replace k20, k21, k22 and k20x). Only one set goes in the film.
-- **a11 is also recorded twice:** a11 (v4 track, the creator's wording, still [VERIFY S15]) and a11f (the fully
-  sourced track: only what The Telegraph supports). See `../factcheck.md`.
+- **Use the v4 lines** (k20, k21, k22, k20x, a11): verified against the original S15 page on 15 Dec 2026.
+  The FALLBACK lines (k20f, k21f, k22f replacing k20-k22 and k20x; a11f replacing a11) are recorded only as a spare.
 - z01 (the subscribe line) is the last take, separate and swappable. There is no spoken next-episode tease.
 - The flight number is spoken "five three nine zero"; on screen it stays "BA 5390".
 

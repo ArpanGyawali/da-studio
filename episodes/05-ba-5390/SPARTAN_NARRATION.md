@@ -59,8 +59,8 @@ Nothing was rendered on the laptop. No GPU work has been done yet.
 
 | File | Where | What |
 | --- | --- | --- |
-| `ep05_en_v1.wav` | bulk folder | the narration with the v4 lines (k20, k21, k22, k20x, a11) |
-| `ep05_en_v1_fallback.wav` | bulk folder | the same, with the fully sourced lines instead (k20f, k21f, k22f, a11f) |
+| `ep05_en_v1.wav` | bulk folder | **the track to use**: the v4 lines (k20, k21, k22, k20x, a11), verified against S15 on 15 Dec 2026 |
+| `ep05_en_v1_fallback.wav` | bulk folder | spare only: the same with the fallback lines (k20f, k21f, k22f, a11f) |
 | `timeline_en_v1.csv` | `voice/` in the repo | `id,start,end,gap_after` for every line (v4 track) |
 | `timeline_en_v1_fallback.csv` | `voice/` | the same for the fallback track (identical times up to k19) |
 | `timeline_en_v1.parts.csv` | `voice/` | the five lines recorded in two parts, part by part |

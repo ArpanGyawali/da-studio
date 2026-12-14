@@ -60,7 +60,8 @@ calls and the Rewind, where the shot plan already assumed it.
   ("They keep holding.") → [beat] → k23. k20x wants the ankles shot (the hands re-grip) and the hold after k22 wants the
   cut back to it.
 - Times in `shots.md` are estimates: re-time every row from `voice/timeline_en_v1.csv`.
-- Two narration tracks exist: v4 (Ogden's recollection) and the fallback for k20–k22. They differ only between k19
+- Two narration tracks exist: v4 (Ogden's recollection; **the one to use**, S15 verified 15 Dec 2026) and a spare
+  with the fallback for k20–k22 and a11. They differ only between k19
   and k23; everything before k20 has identical times.
 
 - z01 ("Subscribe, so you're there for the next decision.") is the last line of both tracks, after the 3.6 s of
