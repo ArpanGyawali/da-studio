@@ -314,7 +314,9 @@ back (the sentence) carries to the last minute.
 > **a10b** And for this job, the rules asked for no second inspection, and no pressure test on the ground. (S1)
 > **a10c** The first real test of that windscreen came in the air, with passengers on board. (S1)
 <!-- v3: a10b–a10c carry the responsibility point before the close: the engineer signed the job and the system had no backstop; the storeman is not blamed (creator's review). -->
-> **a11** `13:10` Nigel Ogden went back to work. He later spoke of post-traumatic stress, and retired early, in 2001. (S6, S11; fact-check)
+> **a11** `13:10` Nigel Ogden went back to work. He later spoke of post-traumatic stress, and retired early, in 2001. [VERIFY S15] (S6, S11)
+<!-- Fact-check 14 Dec 2026 (factcheck.md): "went back to work" is in S6; post-traumatic stress and "retired early, in 2001" are NOT in S6–S9, only in Wikipedia (citing the unread SMH, S15) and a blog. Confirm in the same SMH read as k20–k21. FALLBACK if not confirmed (S6 only; wording needs the creator's approval), recorded as a11f: "Nigel Ogden went back to flying. Years later, he left the airline, and went to work for the Salvation Army." (S6) -->
+
 > **a12** Alastair Atchison was commended by the Queen. (S4)
 > **a13** He chose not to take part in the television programme made about that morning. What we have of him are his words, in the transcript. (S2, S16)
 <!-- CREATOR APPROVES WORDING -->

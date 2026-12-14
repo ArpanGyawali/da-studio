@@ -1,0 +1,150 @@
+c05|"The captain is half sucked out of the aeroplane, I understand. I believe he is dead."
+c04|The man speaking is a co-pilot. He is alone at the controls of a passenger jet.
+c06|His captain is halfway out through the windscreen opening. The cabin crew are holding on to him.
+c08|They think they are holding a dead man. They do not let go.
+c01|But this did not begin in the sky. It began with a bolt.
+c02|Two-thirds of a millimetre too thin.
+c03|Eighty-four of them were holding the window in front of the captain.
+p01|Eighty-seven people are on that aircraft.
+p02|They are in the hands of a co-pilot heading for a runway he does not know.
+p03|This is the story of British Airways Flight fifty-three ninety. And of one warning that might have stopped it. It was given. Once.
+s01|Sunday, the tenth of June, nineteen ninety. Birmingham, England.
+s02|The flight is going to Málaga, on the Spanish coast. Eighty-one passengers.
+s03|The captain is Tim Lancaster. He is forty-two, with eleven thousand hours in the air.
+s04|Beside him sits Alastair Atchison, thirty-nine. Today he is the co-pilot.
+s05|At twenty past eight, Atchison flies the take-off. Then he hands the aircraft to his captain.
+s06|In the climb, both men slip off their shoulder straps. The captain loosens his lap belt.
+s07|This is allowed. The investigators would call it "quite in order".
+s08|Behind the cockpit door, a steward called Nigel Ogden is getting breakfast ready.
+s09|The aircraft is not new. But one part of it is.
+s10|The left windscreen, in front of the captain, was fitted two nights ago. This is its first flight.
+s11|One thing before we go on. There is no known film of what happens next.
+s12|What you see outside that window is a reconstruction. Every word on the radio is real.
+x01|Thirteen minutes after take-off, the jet is climbing through five thousand metres, above the town of Didcot.
+x02|A bang. The cabin fills with white mist.
+x03|Ogden said later that he had one thought: "My God, it's a bomb."
+x04|It is not a bomb. The windscreen has gone.
+x05|The cabin pressure is gone in just over one second.
+x06|It hits the captain with a force of more than two tonnes.
+c07|Outside, the air is about minus seventeen degrees.
+x07|His seat is empty.
+x08|He has gone out through the opening, and the wind has bent him back across the roof.
+x09|Only his legs are still inside. It seems they caught against the control column.
+x10|And that column goes forward, probably pushed by his body. So the nose drops. The aircraft rolls to the right. The autopilot switches off.
+x11|The cockpit door breaks away and falls across the radio panel between the seats.
+x12|Ogden comes through the doorway. In his own words, he "jumped over the control column and grabbed him around the waist."
+x13|On the right, Atchison takes the controls. He closes the throttles and takes the aircraft down, fast.
+x14|There is an oxygen mask beside him. He leaves it there. With a mask on, he cannot shout to the crew.
+x15|He calls Mayday. London answers him. He cannot hear a word.
+x16|Through the side window, the stewards can see their captain. They pull. The wind is too strong.
+x17|Nobody in that cockpit knows why the window left.
+x18|The answer is twenty-seven hours behind them, in a hangar in Birmingham. It begins with a man trying to help.
+n01|Friday night. The engineer in charge of the shift has spent ten years in the Royal Air Force and twenty-three with British Airways.
+n02|His record is described as exemplary. The report never names him, and neither will we.
+n03|This is his first night shift in about five weeks.
+n04|Two of his engineers are away tonight. So he comes in early, and works through his meal break.
+n07|Then there is one job left. A One-Eleven with a small patch of bubbling in its left windscreen.
+n08|The aircraft is not needed tomorrow. The job could wait.
+n09|But a team is booked to wash it at half past seven. Last week a wash team came in on overtime, and was not used.
+n10|Nobody asks him to. He decides to change the windscreen himself.
+n11|It is about four o'clock. He looks at the manual, briefly. It seems a simple job.
+n11b|The parts catalogue would give him the right bolt. He does not open it.
+n12|Ninety bolts hold the old windscreen. Some are worn. He will fit new ones.
+n13|So he takes one old bolt to the stores, and finds its match in a drawer.
+n14|The storeman has been in the job for about sixteen years.
+n15|And he tells the engineer that this windscreen takes a different bolt.
+n16|He is right.
+n17|The report records what happens next in five words. He "did not press the point."
+n18|But the engineer has a reason to trust his own bolt. It came out of a windscreen that had flown for four years. So he will copy it.
+n19|What nobody at that counter knows is that the old bolts were wrong too. A little too short. They had simply been wide enough to hold.
+n20|And the drawer of them is nearly empty. It should hold at least fifty. It holds four or five.
+n21|So he drives across the airfield, to a second store with nobody in it.
+n22|Faded labels, which he does not read. Poor light. No reading glasses.
+n24|By his own account, he holds the old bolt and a new one together, and rolls them between his fingers. They seem the same.
+n24b|They are not. He meant to copy the old bolt. What he has picked up is a third kind.
+n25|Eighty-four go into the windscreen. The last six, at one corner, are old bolts put back.
+n27|They fit. They turn. They even seem to tighten.
+n26|But each one is two-thirds of a millimetre too thin.
+n28|So they slip. On average, at less than a quarter of the force he has set.
+n29|He is stretched across the nose from a platform in the wrong place, with his left hand over the tool. He cannot see it happen.
+n30|And this windscreen is bolted on from the outside. In the air, the cabin pressure pushes it off the aircraft. Nothing holds it but the bolts.
+n31|Afterwards, he told a colleague that he had noticed one thing. Around the new bolt heads, the holes looked too big.
+n32|He took it for the holes. Not the bolts.
+n33|He signs the job off himself. No second person looks. The rules do not ask for one.
+l01|If that is right, he saw it. And he explained it.
+l03|The investigators' psychologist wrote down why. Once we are content with our picture of the world, we often need "overwhelming contradictory evidence" before we will change it.
+l04|And he was working at night. Across several studies, the risk of an incident at work was about thirty per cent higher on night shifts than on morning shifts.
+l05|The proof came the very next night. He changed another windscreen, on another aircraft.
+l06|The bolts laid out for him were the correct ones. Fatter. He remembered the ones he had used the night before.
+l07|And he decided the two aircraft must be different.
+l08|That night, the first aircraft was still on the ground. It would not fly until morning.
+u01|Sunday morning. Twenty-seven hours later. Five thousand metres.
+k01|Atchison is descending at more than six hundred kilometres an hour, towards air his passengers can breathe.
+k02|It takes two and a half minutes to level out. He slows down. The autopilot is flying again.
+k03|Behind him, Ogden's arms are failing. They are frozen, and bruised against the window frame.
+k04|The purser has hooked one arm through a seat harness and is holding on beside him.
+k05|So a second steward takes Ogden's place. And before he can get a firm hold, the captain slides further out.
+k06|A hand's length.
+k07|The steward straps himself into the spare seat and takes hold of the captain's ankles.
+k08|He will hold them until after the aircraft has landed.
+k09|On the radio, London keeps calling. "How do you read?" For about five minutes, Atchison hears nothing over the wind.
+k10|The controller on the ground does not understand how bad this is. He carries on with his other aircraft.
+k11|At about eight thirty-eight, Atchison can hear again. He asks for the nearest airfield.
+k12|London offers Southampton. Atchison knows a different airport, Gatwick, and he asks for it.
+k13|Then he takes Southampton.
+d02|And he tells its controller: "I am not familiar with Southampton."
+k15|Then Southampton asks one more question. Is the pressure the only problem?
+k16|"Negative, sir. The captain is half sucked out of the aeroplane, I understand. I believe he is dead."
+k17|It is twelve minutes since the bang. This is the first time he has said it on the radio.
+k18|The report is exact about this. The co-pilot and the men holding the captain had each decided, on their own, that his survival was "highly improbable".
+k19|Their arms are giving out.
+k20|Fifteen years later, Ogden remembered one of the others saying: "We're going to have to let him go."
+k21|And he remembered his answer. "I'll never do that."
+k22|None of this is in the official report. The report records what they believed. And what they did.
+k20x|They keep holding.
+k20f|And they keep holding.
+k21f|Later tellings give them a reason: a body let go might hit the wing, or an engine.
+k22f|The official report gives no reason. It records what they believed. And what they did.
+k23|So the co-pilot flies on, with his captain's legs beside him, towards a runway he does not know.
+k14|He asks for a runway of two and a half kilometres. Southampton can offer one point eight. And the aircraft is more than a tonne over its landing weight.
+d01|The Southampton controller turns him gently, a few degrees at a time.
+d06|The aircraft comes down through about nine hundred metres.
+d07|And in the steward's hands, something moves.
+d08|The captain is kicking his legs.
+d09|The report says the crew were "considerably reassured."
+d10|They still have to land.
+d03|Atchison lowers the landing gear. Sets the flaps. Everything comes from memory.
+d12|A short runway. A heavy aircraft. And no second pilot beside him to check a single decision.
+d04|"Talk me down all the way. I need all the help I can get."
+d05|Seven miles.
+d05b|Five.
+d05c|Four.
+d11|Three miles. He can see the runway.
+d13|The wheels touch. The aircraft stops on the runway.
+d14|Twenty-two minutes after the window left.
+d15|The controller tells him: "Fantastic approach."
+a01|Firefighters brought Tim Lancaster back in through the window frame.
+a02|He came round as they lifted him. By one later account, his first words were: "I want to eat."
+a03|He remembered lying on his back against the roof, finding that he could breathe, and thinking about nothing else.
+a04|He had broken bones, and frostbite. Five months later, he was flying again.
+a05|The windscreen was found in the countryside below. Eleven bolts were still in it.
+a06|Investigators tried bolts of the same thin size in the same kind of nut. They slipped, again and again.
+a07|Then the airlines checked other One-Elevens. Four were flying with wrong bolts in a windscreen.
+a08|So the report did not treat this as one engineer's mistake on one bad night.
+a09|It said his shortcuts were probably not new. And that his managers had never directly watched how a shift manager worked.
+a10|Shown the full list of his mistakes, he had an explanation for each one.
+a10b|And for this job, the rules asked for no second inspection, and no pressure test on the ground.
+a10c|The first real test of that windscreen came in the air, with passengers on board.
+a11|Nigel Ogden went back to work. He later spoke of post-traumatic stress, and retired early, in two thousand and one.
+a11f|Nigel Ogden went back to flying. Years later, he left the airline, and went to work for the Salvation Army.
+a12|Alastair Atchison was commended by the Queen.
+a13|He chose not to take part in the television programme made about that morning. What we have of him are his words, in the transcript.
+a14|And the picture you may have seen, of a pilot hanging from a cockpit window?
+a15|It comes from that programme.
+a16|No photograph of it is known. It happened anyway.
+e01|Two-thirds of a millimetre.
+e02|So forget how you know this ends.
+e03|You have worked in this store for sixteen years.
+e04|The man in front of you runs the shift. He has thirty-three years of service. He is holding the wrong bolt.
+e05|You have told him. He has decided. The job will carry his signature, not yours.
+e06|Do you say it again?

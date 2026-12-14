@@ -1,0 +1,35 @@
+id,where,current,proposed,on_screen,verdict
+c08,inside,PAUSE,PAUSE,"#7 AI_CLIP_07 ankles: in the pause the knuckles tighten, cloth snapping",keep: the clip moves; the line is recorded in two parts so the silence is exact
+c08,after,,BEAT 0.5,"#8→#9 hard cut, wind cut dead, 0.5 s of black, one torque click, then the real bolt photograph",new: shots.md puts 0.5 s of black and the first click here; without it c01 starts on the cut
+p03,inside,PAUSE,BEAT 0.6,"#16 title card; the redacted bar slides up (0.6 s) and pulses with the click on 'It was given'",shorten 1.6 → 1.2 s: a card; the bar slide covers 0.6 s only
+p03,after,HOLD 2,HOLD 1.5,"#16 slow push into the redacted bar, then ChapterCard 'Straps off'",shorten: a card with only a slow push; 2.1 s is enough before the chapter card
+x01,after,,BEAT 0.4,"#27–28 the bang sting; white mist fills the frame",new: 1.0 s so the bang lands in silence before 'A bang.'
+c07,after,BEAT 1,BEAT 1,"#31 AI_CLIP_05 empty seat: harness straps whip through the beat",keep
+x15,inside,PAUSE,PAUSE,"#38 RadioCall: London's reply is torn sideways and blows off the card (1.2 s)",keep: the letter scatter fills it
+x18,inside,PAUSE,PAUSE,"#41 RG_27H: the clock spins backwards 27 hours (2.5 s)",keep: the spin fills it
+x18,after,MIDROLL,BEAT 1,"#42 hangar clip fades up; ChapterCard 'They're 8Ds'; music in",new: mid-roll point and chapter turn; 1.6 s while the hangar fades up
+n10,after,BEAT 1,BEAT 1,"#48 RG_ROSTER: the manager figure walks to the aircraft (1.5 s)",keep
+n15,after,,HOLD 1,"#51 the redacted bar burns away to the quote card 'They're 8Ds in that windscreen' (not spoken)",new: the viewer must read the sentence the film is about before 'He is right.'
+n16,after,HOLD 1.5,HOLD 1.5,"#51b three-bolt build: 'THE RIGHT ONE' slides in (0.8 s), slow push; no music",keep: the head settling carries it; the decision point
+n24,after,BEAT 1,BEAT 1,"#57b three-bolt build: the third head slides in, amber (1 s)",keep
+n30,after,BEAT 1,BEAT 1,"#62 RG_COUNTERSINK: the thin head sinks into the countersink (1 s)",keep
+l08,after,HOLD 2 MIDROLL,HOLD 2,"#69 RG_27H: the clock runs forward to SUN 08:20 TAKE-OFF",keep: the running clock carries it; mid-roll point
+k05,after,BEAT 1,BEAT 1,"#74 RG_SIDECUT: the pictogram slides outward along a ruler (1 s), '6 to 8 inches'",keep
+k16,after,HOLD 2,HOLD 2,"#80 real transcript page: slow push and the highlight sweep; music out",keep: the highlight sweep moves; the film's first line returns here
+k17,after,MIDROLL,BEAT 0.6,"#81 clock arc '12 MIN' holds; then #82 report page, music in",new: mid-roll point; 1.2 s only because the arc card is static by then
+k22,after,HOLD 1.5,HOLD 1,"#84 RG_REASON two lines build (shots.md rows 83–84 are still in the v3 order)",shorten unless the cut back to the ankles (k20x) starts inside the hold: a built card does not move
+k20x,after,BEAT 1.5,BEAT 1.5,"#85 RG_ROUTE: the aircraft icon moves toward Southampton",keep
+k22f,after,BEAT 1.5,BEAT 1.5,"#85 RG_ROUTE: the aircraft icon moves toward Southampton (fallback variant)",keep
+k14,after,HOLD 1.5,HOLD 1.5,"#86 RadioCall chip 'That is acceptable.' (not spoken); the icon rolls down the short runway and stops near its end",keep: reading time and the icon roll
+d06,after,BEAT 2,BEAT 2,"#89 AI_CLIP_15: still hands, cloth fluttering, HUD resting at ~3,000 ft; music out",keep: the stillness before the kick is the point and the cloth and HUD keep the frame alive
+d07,after,HOLD 2,HOLD 2,"#89 the feet jerk, kick twice; the hands grip harder; the HUD starts to fall",keep: the event of the film
+d04,after,HOLD 1.5,HOLD 1.5,"#92 the RadioCall card slides away to the approach plan; the first range ring closes (1.5 s)",keep
+d05,after,,BEAT 1,"#93 the 7 NM ring locks (0.4 s), one low music pulse; the icon moves in",new: shots.md gives each call 2.5 s; at the default gap the three calls would run together
+d05b,after,,BEAT 1,"#93b the 5 NM ring locks, pulse",new: as d05
+d05c,after,,BEAT 1.2,"#93c the 4 NM ring locks, HUD 1,250 ft, pulse; cut to the runway through the frame",new: as d05 (3 s row)
+d11,inside,BEAT 1,BEAT 1,"#94 AI_CLIP_18: the runway grows in the open window frame",keep
+d11,after,HOLD 2,HOLD 2,"#94 the runway keeps growing; HUD falling; wind, then the first tyre sound",keep: wordless approach, the picture and sound carry it
+d15,after,HOLD 2.5 MIDROLL,HOLD 2,"#96 landing clip tail: the HUD fades out, heat haze shimmers; first quiet; then ChapterCard 'Not a one-off'",shorten 3.1 → 2.6 s: only the haze moves; mid-roll point
+a16,after,,BEAT 0.6,"#109→#110 report page slides off; music drops; ChapterCard 'Say it twice'",new: the music drops out here before the close (craft rule 19)
+e02,after,,HOLD 2.5,"#111 REWIND: 3 s of key shots run backwards, tape-rewind sound, landing on the bolt in an open hand",new: the Rewind has no words; without this gap e03 would start over it
+e06,after,BEAT 3,BEAT 3,"#113 the hand slowly closes around the bolt and lowers; one torque click; comment card",keep: the ending
