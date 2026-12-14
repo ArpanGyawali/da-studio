@@ -65,6 +65,10 @@ disputed-fact tags, attributions under quotes, one research label at the lens (l
 | d13 | about 08:55 | 0 | S1 1.1 |
 The HUD only ever falls in chapter 6, and passes through ~3,000 ft exactly as the kick happens.
 
+> **Update, 15 Dec 2026:** S15 (Ogden's Sydney Morning Herald account) has been read in the original and confirmed.
+> Every `[VERIFY S15]` flag below is cleared: the Ogden quote cards are the version to use, the fallback card is a
+> spare. The "I want to eat" card tag reads "AS OGDEN LATER TOLD IT". Cards built: `Ep05-Quote-k20`, `-k21`, `-a02`.
+
 ## Script v4 changes carried into this plan (v3 changes kept)
 - Cold open: card over a dim cockpit reconstruction (AI_CLIP_05, no new clip); c06 "halfway out" (#5); the 90 bolt
   positions always drawn, six muted old bolts never empty (#12–13, #58).
