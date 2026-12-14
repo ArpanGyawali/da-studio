@@ -80,11 +80,17 @@ production craft. Episode 01 is the worked example: `episodes/01-everest-1996/ed
 - **Nepali:** no local TTS speaks Nepali; the preferred route is the creator narrating the Nepali track in their own
   voice (allowed: recording, not cloning). Not yet decided.
 - Subtitles: English + Nepali + Hindi SRTs; new lines in NE/HI are flagged in the review sheets for a native speaker.
+  Ep04 (Dec 2026) made EN + HI from the script and narration timeline before launch
+  (`episodes/04-koepcke-lansa-508/edit/build_captions.py`); do this every episode rather than relying on auto-captions.
+- Hindi mix intelligibility: `episodes/04-koepcke-lansa-508/sound/voice_guard.py` (TARGET 6, MAXCUT 6 on ep04).
 
 ## 6. Shorts (see the shorts-cutter skill)
 
 Four Shorts per episode, one decision each, each a different emotion; the long video on day 1, Shorts days 2–5
 (strongest two on days 2–3). 32–40 s, Shorts rhythm, hook in 2 s, loop ending, question ending, no spoken subscribe.
+**Updated by ep04 (Dec 2026):** five self-contained Shorts under 60 s, one every second day at the long video's slot,
+strongest two first; Related video → the long episode; cover = a frame of the Short uploaded as the thumbnail;
+category Entertainment. Rules and evidence: `episodes/04-koepcke-lansa-508/publish/SHORTS_RESEARCH.md` §4.
 
 ## 7. Publishing
 - **Category: Entertainment** (creator, 5 Nov 2026; episode 01 went out as Education and can be switched in Studio at any time). Language English; altered content: Yes.
