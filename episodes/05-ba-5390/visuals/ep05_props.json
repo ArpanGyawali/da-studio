@@ -1,0 +1,2934 @@
+{
+ "Ep05-ThreeBolts-1": {
+  "component": "ThreeBolts",
+  "props": {
+   "heads": [
+    {
+     "key": "old",
+     "label": "THE OLD ONE",
+     "part": "A211-7D",
+     "accent": false,
+     "at": 0.3
+    }
+   ],
+   "slideSeconds": 0.7,
+   "push": [
+    1,
+    1.03
+   ],
+   "durationSeconds": 5
+  },
+  "seconds": 5,
+  "type": "full"
+ },
+ "Ep05-ThreeBolts-2": {
+  "component": "ThreeBolts",
+  "props": {
+   "heads": [
+    {
+     "key": "old",
+     "label": "THE OLD ONE",
+     "part": "A211-7D",
+     "accent": false,
+     "at": 0
+    },
+    {
+     "key": "right",
+     "label": "THE RIGHT ONE",
+     "part": "A211-8D",
+     "accent": false,
+     "at": 0.6
+    }
+   ],
+   "slideSeconds": 0.7,
+   "push": [
+    1,
+    1.03
+   ],
+   "durationSeconds": 5.5
+  },
+  "seconds": 5.5,
+  "type": "full"
+ },
+ "Ep05-ThreeBolts-3": {
+  "component": "ThreeBolts",
+  "props": {
+   "heads": [
+    {
+     "key": "old",
+     "label": "THE OLD ONE",
+     "part": "A211-7D",
+     "accent": false,
+     "at": 0
+    },
+    {
+     "key": "right",
+     "label": "THE RIGHT ONE",
+     "part": "A211-8D",
+     "accent": false,
+     "at": 0
+    },
+    {
+     "key": "fitted",
+     "label": "THE ONE HE FITTED",
+     "part": "A211-8C",
+     "accent": true,
+     "at": 0.8
+    }
+   ],
+   "slideSeconds": 0.8,
+   "push": [
+    1,
+    1.04
+   ],
+   "durationSeconds": 7
+  },
+  "seconds": 7,
+  "type": "full"
+ },
+ "Ep05-BoltPhoto-Whole": {
+  "component": "BoltPhoto",
+  "props": {
+   "from": {
+    "x": 441,
+    "y": 262,
+    "scale": 2.05
+   },
+   "to": {
+    "x": 441,
+    "y": 270,
+    "scale": 2.2
+   },
+   "moveAt": 0,
+   "moveSeconds": 6,
+   "ring": null,
+   "fadeIn": 0.4,
+   "fadeOut": 0.5,
+   "durationSeconds": 6
+  },
+  "seconds": 6,
+  "type": "full"
+ },
+ "Ep05-BoltPhoto-Thin": {
+  "component": "BoltPhoto",
+  "props": {
+   "from": {
+    "x": 441,
+    "y": 262,
+    "scale": 2.05
+   },
+   "to": {
+    "x": 413,
+    "y": 317,
+    "scale": 5.2
+   },
+   "moveAt": 0.6,
+   "moveSeconds": 2.2,
+   "ring": null,
+   "fadeIn": 0.4,
+   "fadeOut": 0.5,
+   "durationSeconds": 6
+  },
+  "seconds": 6,
+  "type": "full"
+ },
+ "Ep05-BoltPhoto-Gap": {
+  "component": "BoltPhoto",
+  "props": {
+   "from": {
+    "x": 413,
+    "y": 317,
+    "scale": 3.4
+   },
+   "to": {
+    "x": 440,
+    "y": 317,
+    "scale": 6.2
+   },
+   "moveAt": 0.2,
+   "moveSeconds": 2,
+   "ring": {
+    "at": 2,
+    "drawSeconds": 0.9,
+    "text": "0.66 mm",
+    "sub": "TOO THIN",
+    "labelAt": 2.8
+   },
+   "fadeIn": 0.4,
+   "fadeOut": 0.5,
+   "durationSeconds": 7
+  },
+  "seconds": 7,
+  "type": "full"
+ },
+ "Ep05-BoltCompare": {
+  "component": "BoltCompare",
+  "props": {
+   "chip": null,
+   "boltsAt": 0.3,
+   "diffAt": 2.2,
+   "left": {
+    "label": "THE RIGHT ONE",
+    "part": "A211-8D"
+   },
+   "right": {
+    "label": "THE OLD ONE",
+    "part": "A211-7D"
+   },
+   "diffText": "0.1 in SHORTER",
+   "durationSeconds": 6.5
+  },
+  "seconds": 6.5,
+  "type": "full"
+ },
+ "Ep05-BoltNut-1": {
+  "component": "BoltNut",
+  "props": {
+   "fitAt": 0.5,
+   "fitSeconds": 1.2,
+   "turnAt": 1.9,
+   "turnSeconds": 2.4,
+   "clickAt": 4.3,
+   "slipAt": null,
+   "slipTurnsPerSecond": 1.2,
+   "anatomy": {
+    "at": 0.3
+   },
+   "labels": [],
+   "unit": "lbf in",
+   "durationSeconds": 7.5
+  },
+  "seconds": 7.5,
+  "type": "full"
+ },
+ "Ep05-BoltNut-2": {
+  "component": "BoltNut",
+  "props": {
+   "fitAt": null,
+   "fitSeconds": 1,
+   "turnAt": 0.4,
+   "turnSeconds": 1.4,
+   "clickAt": null,
+   "slipAt": 1.8,
+   "slipTurnsPerSecond": 1.2,
+   "anatomy": null,
+   "labels": [
+    {
+     "key": "MANUAL",
+     "value": "15",
+     "at": 2.8,
+     "tone": "plain"
+    },
+    {
+     "key": "SET",
+     "value": "20",
+     "at": 3.9,
+     "tone": "plain"
+    },
+    {
+     "key": "SLIPPED AT (AVERAGE)",
+     "value": "4.7",
+     "at": 5.2,
+     "tone": "red"
+    }
+   ],
+   "unit": "lbf in",
+   "durationSeconds": 9.5
+  },
+  "seconds": 9.5,
+  "type": "full"
+ },
+ "Ep05-Countersink": {
+  "component": "Countersink",
+  "props": {
+   "sinkAt": 0.6,
+   "sinkSeconds": 1.2,
+   "tag": {
+    "text": "as he later told a colleague",
+    "at": 2.6
+   },
+   "seen": {
+    "text": "HOLES TOO BIG",
+    "at": 2.2
+   },
+   "truth": {
+    "text": "BOLT TOO THIN",
+    "at": 5
+   },
+   "pushAt": 7,
+   "research": {
+    "text": "Investigators' psychologist, 1992",
+    "at": 7.4
+   },
+   "durationSeconds": 11
+  },
+  "seconds": 11,
+  "type": "full"
+ },
+ "Ep05-Drawer": {
+  "component": "Drawer",
+  "props": {
+   "boltsAt": 0.5,
+   "labels": [
+    {
+     "text": "MINIMUM STOCK",
+     "value": "50",
+     "at": 1.4,
+     "accent": false
+    },
+    {
+     "text": "IN THE DRAWER",
+     "value": "4 or 5",
+     "at": 2.6,
+     "accent": true
+    }
+   ],
+   "durationSeconds": 6.5
+  },
+  "seconds": 6.5,
+  "type": "full"
+ },
+ "Ep05-TorqueTests": {
+  "component": "TorqueScale",
+  "props": {
+   "max": 22,
+   "marks": [
+    {
+     "value": 15,
+     "text": "MANUAL",
+     "at": 0.8,
+     "tone": "plain",
+     "side": "left"
+    },
+    {
+     "value": 20,
+     "text": "SET",
+     "at": 1.8,
+     "tone": "plain",
+     "side": "left"
+    },
+    {
+     "value": 4.7,
+     "text": "AVERAGE SLIP",
+     "at": 3.4,
+     "tone": "red",
+     "side": "right"
+    },
+    {
+     "value": 12,
+     "text": "MAXIMUM",
+     "at": 4.8,
+     "tone": "amber",
+     "side": "right"
+    }
+   ],
+   "unit": "lbf in",
+   "durationSeconds": 9
+  },
+  "seconds": 9,
+  "type": "full"
+ },
+ "Ep05-Ninety-C": {
+  "component": "Ninety",
+  "props": {
+   "outlineAt": 0.1,
+   "base": null,
+   "worn": 0,
+   "thin": {
+    "at": 0.5,
+    "seconds": 1.4
+   },
+   "old": {
+    "litAt": null
+   },
+   "remain": null,
+   "counter": null,
+   "glow": null,
+   "nose": {
+    "at": 2.1,
+    "seat": true
+   },
+   "camera": {
+    "from": {
+     "x": 410,
+     "y": -120,
+     "scale": 1
+    },
+    "to": {
+     "x": 0,
+     "y": 40,
+     "scale": 0.42
+    },
+    "at": 2.1,
+    "seconds": 1
+   },
+   "chip": null,
+   "page": null,
+   "lines": [],
+   "linesY": 930,
+   "durationSeconds": 6
+  },
+  "seconds": 6,
+  "type": "full"
+ },
+ "Ep05-Ninety-0": {
+  "component": "Ninety",
+  "props": {
+   "outlineAt": 0.1,
+   "base": null,
+   "worn": 0,
+   "thin": null,
+   "old": null,
+   "remain": null,
+   "counter": null,
+   "glow": {
+    "at": 1.3
+   },
+   "nose": {
+    "at": 0.1,
+    "seat": false
+   },
+   "camera": {
+    "from": {
+     "x": 0,
+     "y": 40,
+     "scale": 0.42
+    },
+    "to": {
+     "x": 0,
+     "y": 40,
+     "scale": 0.42
+    },
+    "at": 0,
+    "seconds": 1
+   },
+   "chip": null,
+   "page": null,
+   "lines": [
+    {
+     "text": "REPLACED 27 HOURS EARLIER · FIRST FLIGHT",
+     "at": 1.9,
+     "tone": "plain"
+    }
+   ],
+   "linesY": 965,
+   "durationSeconds": 6.5
+  },
+  "seconds": 6.5,
+  "type": "full"
+ },
+ "Ep05-Ninety-1a": {
+  "component": "Ninety",
+  "props": {
+   "outlineAt": 0.1,
+   "base": null,
+   "worn": 0,
+   "thin": null,
+   "old": null,
+   "remain": null,
+   "counter": null,
+   "glow": null,
+   "nose": null,
+   "camera": {
+    "from": {
+     "x": 0,
+     "y": 0,
+     "scale": 1
+    },
+    "to": {
+     "x": 0,
+     "y": 0,
+     "scale": 1
+    },
+    "at": 0,
+    "seconds": 1
+   },
+   "chip": {
+    "text": "~04:00",
+    "at": 0.6
+   },
+   "page": {
+    "at": 1.1
+   },
+   "lines": [],
+   "linesY": 930,
+   "durationSeconds": 4.5
+  },
+  "seconds": 4.5,
+  "type": "full"
+ },
+ "Ep05-Ninety-1": {
+  "component": "Ninety",
+  "props": {
+   "outlineAt": 0.1,
+   "base": {
+    "kind": "white",
+    "at": 0.4,
+    "seconds": 2
+   },
+   "worn": 9,
+   "thin": null,
+   "old": null,
+   "remain": null,
+   "counter": {
+    "to": 90,
+    "at": 0.4,
+    "seconds": 2
+   },
+   "glow": null,
+   "nose": null,
+   "camera": {
+    "from": {
+     "x": 0,
+     "y": 0,
+     "scale": 1
+    },
+    "to": {
+     "x": 0,
+     "y": 0,
+     "scale": 1
+    },
+    "at": 0,
+    "seconds": 1
+   },
+   "chip": null,
+   "page": null,
+   "lines": [],
+   "linesY": 930,
+   "durationSeconds": 5.5
+  },
+  "seconds": 5.5,
+  "type": "full"
+ },
+ "Ep05-Ninety-2": {
+  "component": "Ninety",
+  "props": {
+   "outlineAt": 0.1,
+   "base": {
+    "kind": "holes",
+    "at": 0,
+    "seconds": 0.1
+   },
+   "worn": 0,
+   "thin": {
+    "at": 0.5,
+    "seconds": 1.8
+   },
+   "old": {
+    "litAt": 4.4
+   },
+   "remain": null,
+   "counter": {
+    "to": 84,
+    "at": 0.5,
+    "seconds": 1.8
+   },
+   "glow": null,
+   "nose": null,
+   "camera": {
+    "from": {
+     "x": 0,
+     "y": 0,
+     "scale": 1
+    },
+    "to": {
+     "x": 0,
+     "y": 0,
+     "scale": 1
+    },
+    "at": 0,
+    "seconds": 1
+   },
+   "chip": null,
+   "page": null,
+   "lines": [
+    {
+     "text": "84 · THE ONE HE FITTED · TOO THIN",
+     "at": 2.4,
+     "tone": "amber"
+    },
+    {
+     "text": "6 · OLD BOLTS PUT BACK · TOO SHORT",
+     "at": 4.8,
+     "tone": "old"
+    }
+   ],
+   "linesY": 880,
+   "durationSeconds": 10
+  },
+  "seconds": 10,
+  "type": "full"
+ },
+ "Ep05-Ninety-E": {
+  "component": "Ninety",
+  "props": {
+   "outlineAt": 0.1,
+   "base": {
+    "kind": "holes",
+    "at": 0.3,
+    "seconds": 1
+   },
+   "worn": 0,
+   "thin": null,
+   "old": null,
+   "remain": {
+    "count": 1,
+    "at": 1.3,
+    "pulse": true
+   },
+   "counter": null,
+   "glow": null,
+   "nose": null,
+   "camera": {
+    "from": {
+     "x": 0,
+     "y": 0,
+     "scale": 1
+    },
+    "to": {
+     "x": 0,
+     "y": 0,
+     "scale": 1
+    },
+    "at": 0,
+    "seconds": 1
+   },
+   "chip": null,
+   "page": null,
+   "lines": [
+    {
+     "text": "1 BOLT LEFT",
+     "at": 1.5,
+     "tone": "amber"
+    }
+   ],
+   "linesY": 930,
+   "durationSeconds": 4.5
+  },
+  "seconds": 4.5,
+  "type": "full"
+ },
+ "Ep05-Ninety-F": {
+  "component": "Ninety",
+  "props": {
+   "outlineAt": 0.1,
+   "base": {
+    "kind": "holes",
+    "at": 0.3,
+    "seconds": 0.6
+   },
+   "worn": 0,
+   "thin": null,
+   "old": null,
+   "remain": {
+    "count": 11,
+    "at": 1,
+    "pulse": false
+   },
+   "counter": null,
+   "glow": null,
+   "nose": null,
+   "camera": {
+    "from": {
+     "x": 0,
+     "y": 0,
+     "scale": 1
+    },
+    "to": {
+     "x": 0,
+     "y": 0,
+     "scale": 1
+    },
+    "at": 0,
+    "seconds": 1
+   },
+   "chip": null,
+   "page": null,
+   "lines": [
+    {
+     "text": "11 BOLTS STILL IN IT",
+     "at": 2,
+     "tone": "amber"
+    }
+   ],
+   "linesY": 930,
+   "durationSeconds": 5.5
+  },
+  "seconds": 5.5,
+  "type": "full"
+ },
+ "Ep05-Pressure": {
+  "component": "Pressure",
+  "props": {
+   "variant": "outside",
+   "drawAt": 0.2,
+   "arrowsAt": 1.6,
+   "labels": {
+    "cabin": {
+     "text": "CABIN",
+     "at": 0.9
+    },
+    "outside": {
+     "text": "OUTSIDE",
+     "at": 1.2
+    },
+    "hold": {
+     "text": "BOLTS ONLY",
+     "at": 3.4
+    }
+   },
+   "durationSeconds": 8
+  },
+  "seconds": 8,
+  "type": "full"
+ },
+ "Ep05-Pressure-Plug": {
+  "component": "Pressure",
+  "props": {
+   "variant": "plug",
+   "drawAt": 0.2,
+   "arrowsAt": 1.6,
+   "labels": {
+    "cabin": {
+     "text": "CABIN",
+     "at": 0.9
+    },
+    "outside": {
+     "text": "OUTSIDE",
+     "at": 1.2
+    },
+    "hold": {
+     "text": "PRESSURE HOLDS IT",
+     "at": 3.2
+    }
+   },
+   "durationSeconds": 7
+  },
+  "seconds": 7,
+  "type": "full"
+ },
+ "Ep05-Radio-c05": {
+  "component": "Radio05",
+  "props": {
+   "layout": "card",
+   "ground": "none",
+   "scrim": 0.62,
+   "stamp": "SUNDAY · 08:45",
+   "speaker": "SPEEDBIRD 5390",
+   "note": "Official radio transcript, 10 June 1990",
+   "lines": [
+    {
+     "text": "The captain is half sucked out of the aeroplane, I understand.",
+     "at": 0.6,
+     "seconds": 4.2,
+     "words": null,
+     "tone": "main",
+     "scatterAt": null
+    },
+    {
+     "text": "I believe he is dead.",
+     "at": 5.6,
+     "seconds": 1.6,
+     "words": null,
+     "tone": "main",
+     "scatterAt": null
+    }
+   ],
+   "waveFlatAt": 7.6,
+   "push": [
+    1,
+    1.03
+   ],
+   "durationSeconds": 10.5
+  },
+  "seconds": 10.5,
+  "type": "overlay"
+ },
+ "Ep05-Radio-x15": {
+  "component": "Radio05",
+  "props": {
+   "layout": "card",
+   "ground": "none",
+   "scrim": 0.62,
+   "stamp": "08:33",
+   "speaker": "SPEEDBIRD 5390",
+   "note": "",
+   "lines": [
+    {
+     "text": "Mayday. Mayday. Mayday.",
+     "at": 0.5,
+     "seconds": 1.6,
+     "words": null,
+     "tone": "main",
+     "scatterAt": null
+    },
+    {
+     "text": "LONDON: Mayday acknowledged.",
+     "at": 2.8,
+     "seconds": 1.2,
+     "words": null,
+     "tone": "reply",
+     "scatterAt": 4.6
+    }
+   ],
+   "waveFlatAt": 4.6,
+   "push": [
+    1,
+    1.03
+   ],
+   "durationSeconds": 9
+  },
+  "seconds": 9,
+  "type": "overlay"
+ },
+ "Ep05-Radio-k11": {
+  "component": "Radio05",
+  "props": {
+   "layout": "card",
+   "ground": "none",
+   "scrim": 0.62,
+   "stamp": "ABOUT 08:39",
+   "speaker": "SPEEDBIRD 5390",
+   "note": "Official radio transcript, 10 June 1990",
+   "lines": [
+    {
+     "text": "…requesting radar assistance, please, for the nearest airfield.",
+     "at": 0.5,
+     "seconds": 3,
+     "words": null,
+     "tone": "main",
+     "scatterAt": null
+    }
+   ],
+   "waveFlatAt": null,
+   "push": [
+    1,
+    1.03
+   ],
+   "durationSeconds": 7
+  },
+  "seconds": 7,
+  "type": "overlay"
+ },
+ "Ep05-Radio-Gatwick": {
+  "component": "Radio05",
+  "props": {
+   "layout": "chip",
+   "ground": "none",
+   "scrim": 0,
+   "stamp": "ABOUT 08:39",
+   "speaker": "SPEEDBIRD 5390",
+   "note": "Official radio transcript, 10 June 1990",
+   "lines": [
+    {
+     "text": "I am familiar with Gatwick.",
+     "at": 0.4,
+     "seconds": 1.4,
+     "words": null,
+     "tone": "main",
+     "scatterAt": null
+    }
+   ],
+   "waveFlatAt": null,
+   "push": [
+    1,
+    1.03
+   ],
+   "durationSeconds": 4.5
+  },
+  "seconds": 4.5,
+  "type": "overlay"
+ },
+ "Ep05-Radio-d02": {
+  "component": "Radio05",
+  "props": {
+   "layout": "card",
+   "ground": "none",
+   "scrim": 0.62,
+   "stamp": "08:44",
+   "speaker": "SPEEDBIRD 5390",
+   "note": "Official radio transcript, 10 June 1990",
+   "lines": [
+    {
+     "text": "I am not familiar with Southampton.",
+     "at": 0.5,
+     "seconds": 2.2,
+     "words": null,
+     "tone": "main",
+     "scatterAt": null
+    }
+   ],
+   "waveFlatAt": null,
+   "push": [
+    1,
+    1.03
+   ],
+   "durationSeconds": 6
+  },
+  "seconds": 6,
+  "type": "overlay"
+ },
+ "Ep05-Radio-k16": {
+  "component": "Radio05",
+  "props": {
+   "layout": "card",
+   "ground": "none",
+   "scrim": 0.62,
+   "stamp": "08:45",
+   "speaker": "SPEEDBIRD 5390",
+   "note": "Official radio transcript, 10 June 1990",
+   "lines": [
+    {
+     "text": "SOUTHAMPTON: …is that the only problem?",
+     "at": 0.4,
+     "seconds": 1.6,
+     "words": null,
+     "tone": "reply",
+     "scatterAt": null
+    },
+    {
+     "text": "Negative, sir. The captain is half sucked out of the aeroplane, I understand.",
+     "at": 2.6,
+     "seconds": 5,
+     "words": null,
+     "tone": "main",
+     "scatterAt": null
+    },
+    {
+     "text": "I believe he is dead.",
+     "at": 8.3,
+     "seconds": 1.6,
+     "words": null,
+     "tone": "main",
+     "scatterAt": null
+    }
+   ],
+   "waveFlatAt": 10,
+   "push": [
+    1,
+    1.03
+   ],
+   "durationSeconds": 12.5
+  },
+  "seconds": 12.5,
+  "type": "overlay"
+ },
+ "Ep05-Radio-Acceptable": {
+  "component": "Radio05",
+  "props": {
+   "layout": "chip",
+   "ground": "none",
+   "scrim": 0,
+   "stamp": "08:46:30",
+   "speaker": "SPEEDBIRD 5390",
+   "note": "Official radio transcript, 10 June 1990",
+   "lines": [
+    {
+     "text": "That is acceptable.",
+     "at": 0.4,
+     "seconds": 1,
+     "words": null,
+     "tone": "main",
+     "scatterAt": null
+    }
+   ],
+   "waveFlatAt": null,
+   "push": [
+    1,
+    1.03
+   ],
+   "durationSeconds": 4.5
+  },
+  "seconds": 4.5,
+  "type": "overlay"
+ },
+ "Ep05-Radio-d04": {
+  "component": "Radio05",
+  "props": {
+   "layout": "card",
+   "ground": "none",
+   "scrim": 0.62,
+   "stamp": "ABOUT 08:50",
+   "speaker": "SPEEDBIRD 5390",
+   "note": "Official radio transcript, 10 June 1990",
+   "lines": [
+    {
+     "text": "Talk me down all the way.",
+     "at": 0.5,
+     "seconds": 1.7,
+     "words": null,
+     "tone": "main",
+     "scatterAt": null
+    },
+    {
+     "text": "I need all the help I can get.",
+     "at": 2.7,
+     "seconds": 2,
+     "words": null,
+     "tone": "main",
+     "scatterAt": null
+    }
+   ],
+   "waveFlatAt": null,
+   "push": [
+    1,
+    1.03
+   ],
+   "durationSeconds": 8
+  },
+  "seconds": 8,
+  "type": "overlay"
+ },
+ "Ep05-Radio-d15": {
+  "component": "Radio05",
+  "props": {
+   "layout": "chip",
+   "ground": "none",
+   "scrim": 0,
+   "stamp": "ABOUT 08:55",
+   "speaker": "SOUTHAMPTON",
+   "note": "Official radio transcript, 10 June 1990",
+   "lines": [
+    {
+     "text": "Fantastic approach.",
+     "at": 0.5,
+     "seconds": 1.2,
+     "words": null,
+     "tone": "main",
+     "scatterAt": null
+    }
+   ],
+   "waveFlatAt": null,
+   "push": [
+    1,
+    1.03
+   ],
+   "durationSeconds": 5.5
+  },
+  "seconds": 5.5,
+  "type": "overlay"
+ },
+ "Ep05-Sentence-Redacted": {
+  "component": "Sentence",
+  "props": {
+   "text": "They're 8Ds in that windscreen",
+   "attribution": "“words to the effect” · investigators' psychologist",
+   "y": 500,
+   "ground": "paper",
+   "scrim": 0,
+   "push": [
+    1,
+    1.04
+   ],
+   "slideAt": 0.3,
+   "pulseAt": 3.4,
+   "revealAt": null,
+   "revealSeconds": 1.6,
+   "attributionAt": 99,
+   "durationSeconds": 7
+  },
+  "seconds": 7,
+  "type": "full"
+ },
+ "Ep05-Sentence-Reveal": {
+  "component": "Sentence",
+  "props": {
+   "text": "They're 8Ds in that windscreen",
+   "attribution": "“words to the effect” · investigators' psychologist",
+   "y": 500,
+   "ground": "paper",
+   "scrim": 0,
+   "push": [
+    1,
+    1.04
+   ],
+   "slideAt": -1,
+   "pulseAt": null,
+   "revealAt": 1.2,
+   "revealSeconds": 1.8,
+   "attributionAt": 3.4,
+   "durationSeconds": 8
+  },
+  "seconds": 8,
+  "type": "full"
+ },
+ "Ep05-Title": {
+  "component": "Title05",
+  "props": {
+   "kicker": "DECISION ALTITUDE",
+   "title": "British Airways 5390",
+   "subtitle": "10 JUNE 1990",
+   "barAt": 2.2,
+   "pulseAt": 5.2,
+   "pushAt": 2.2,
+   "barText": "They're 8Ds in that windscreen",
+   "durationSeconds": 9
+  },
+  "seconds": 9,
+  "type": "full"
+ },
+ "Ep05-HUD-Climb": {
+  "component": "Hud05",
+  "props": {
+   "keys": [
+    {
+     "at": 0,
+     "clock": 30750,
+     "alt": 16700,
+     "approx": false
+    },
+    {
+     "at": 5,
+     "clock": 30780,
+     "alt": 17300,
+     "approx": false
+    },
+    {
+     "at": 12,
+     "clock": 30780,
+     "alt": 17300,
+     "approx": false
+    }
+   ],
+   "showSeconds": false,
+   "roundTo": 100,
+   "frozen": [
+    {
+     "from": 5,
+     "to": 12
+    }
+   ],
+   "inAt": 0.2,
+   "outAt": null,
+   "place": "corner",
+   "durationSeconds": 12
+  },
+  "seconds": 12,
+  "type": "overlay"
+ },
+ "Ep05-HUD-Frozen": {
+  "component": "Hud05",
+  "props": {
+   "keys": [
+    {
+     "at": 0,
+     "clock": 30780,
+     "alt": 17300,
+     "approx": false
+    },
+    {
+     "at": 10,
+     "clock": 30780,
+     "alt": 17300,
+     "approx": false
+    }
+   ],
+   "showSeconds": false,
+   "roundTo": 100,
+   "frozen": [
+    {
+     "from": 0,
+     "to": 10
+    }
+   ],
+   "inAt": 0.2,
+   "outAt": null,
+   "place": "corner",
+   "durationSeconds": 10
+  },
+  "seconds": 10,
+  "type": "overlay"
+ },
+ "Ep05-HUD-Dive": {
+  "component": "Hud05",
+  "props": {
+   "keys": [
+    {
+     "at": 0,
+     "clock": 30780,
+     "alt": 17300,
+     "approx": false
+    },
+    {
+     "at": 1,
+     "clock": 30780,
+     "alt": 17300,
+     "approx": false
+    },
+    {
+     "at": 10.5,
+     "clock": 30928,
+     "alt": 11000,
+     "approx": false
+    },
+    {
+     "at": 14,
+     "clock": 30928,
+     "alt": 11000,
+     "approx": false
+    }
+   ],
+   "showSeconds": true,
+   "roundTo": 100,
+   "frozen": [],
+   "inAt": 0.2,
+   "outAt": null,
+   "place": "corner",
+   "durationSeconds": 14
+  },
+  "seconds": 14,
+  "type": "overlay"
+ },
+ "Ep05-HUD-u01": {
+  "component": "Hud05",
+  "props": {
+   "keys": [
+    {
+     "at": 0,
+     "clock": 30780,
+     "alt": 0,
+     "approx": false
+    },
+    {
+     "at": 1.5,
+     "clock": 30780,
+     "alt": 17300,
+     "approx": false
+    },
+    {
+     "at": 5,
+     "clock": 30780,
+     "alt": 17300,
+     "approx": false
+    }
+   ],
+   "showSeconds": false,
+   "roundTo": 100,
+   "frozen": [],
+   "inAt": 0,
+   "outAt": null,
+   "place": "corner",
+   "durationSeconds": 5
+  },
+  "seconds": 5,
+  "type": "overlay"
+ },
+ "Ep05-HUD-FL100": {
+  "component": "Hud05",
+  "props": {
+   "keys": [
+    {
+     "at": 0,
+     "clock": 30960,
+     "alt": 10000,
+     "approx": true
+    },
+    {
+     "at": 12,
+     "clock": 31140,
+     "alt": 10000,
+     "approx": true
+    }
+   ],
+   "showSeconds": false,
+   "roundTo": 100,
+   "frozen": [],
+   "inAt": 0.2,
+   "outAt": null,
+   "place": "corner",
+   "durationSeconds": 12
+  },
+  "seconds": 12,
+  "type": "overlay"
+ },
+ "Ep05-HUD-6000": {
+  "component": "Hud05",
+  "props": {
+   "keys": [
+    {
+     "at": 0,
+     "clock": 31470,
+     "alt": 6000,
+     "approx": true
+    },
+    {
+     "at": 10,
+     "clock": 31530,
+     "alt": 6000,
+     "approx": true
+    }
+   ],
+   "showSeconds": false,
+   "roundTo": 100,
+   "frozen": [],
+   "inAt": 0.2,
+   "outAt": null,
+   "place": "corner",
+   "durationSeconds": 10
+  },
+  "seconds": 10,
+  "type": "overlay"
+ },
+ "Ep05-HUD-5500": {
+  "component": "Hud05",
+  "props": {
+   "keys": [
+    {
+     "at": 0,
+     "clock": 31560,
+     "alt": 5500,
+     "approx": false
+    },
+    {
+     "at": 7,
+     "clock": 31580,
+     "alt": 5500,
+     "approx": false
+    }
+   ],
+   "showSeconds": false,
+   "roundTo": 100,
+   "frozen": [],
+   "inAt": 0.2,
+   "outAt": null,
+   "place": "corner",
+   "durationSeconds": 7
+  },
+  "seconds": 7,
+  "type": "overlay"
+ },
+ "Ep05-HUD-ToFinal": {
+  "component": "Hud05",
+  "props": {
+   "keys": [
+    {
+     "at": 0,
+     "clock": 31590,
+     "alt": 5500,
+     "approx": false
+    },
+    {
+     "at": 8,
+     "clock": 31620,
+     "alt": 4500,
+     "approx": false
+    },
+    {
+     "at": 14,
+     "clock": 31620,
+     "alt": 3850,
+     "approx": false
+    }
+   ],
+   "showSeconds": false,
+   "roundTo": 100,
+   "frozen": [],
+   "inAt": 0.2,
+   "outAt": null,
+   "place": "corner",
+   "durationSeconds": 14
+  },
+  "seconds": 14,
+  "type": "overlay"
+ },
+ "Ep05-HUD-Kick": {
+  "component": "Hud05",
+  "props": {
+   "keys": [
+    {
+     "at": 0,
+     "clock": 31620,
+     "alt": 3850,
+     "approx": false
+    },
+    {
+     "at": 4,
+     "clock": 31650,
+     "alt": 3000,
+     "approx": true
+    },
+    {
+     "at": 10,
+     "clock": 31660,
+     "alt": 3000,
+     "approx": true
+    },
+    {
+     "at": 16,
+     "clock": 31680,
+     "alt": 1800,
+     "approx": false
+    }
+   ],
+   "showSeconds": false,
+   "roundTo": 100,
+   "frozen": [],
+   "inAt": 0.2,
+   "outAt": null,
+   "place": "corner",
+   "durationSeconds": 16
+  },
+  "seconds": 16,
+  "type": "overlay"
+ },
+ "Ep05-HUD-Approach": {
+  "component": "Hud05",
+  "props": {
+   "keys": [
+    {
+     "at": 0,
+     "clock": 31800,
+     "alt": 1500,
+     "approx": false
+    },
+    {
+     "at": 7,
+     "clock": 31830,
+     "alt": 1500,
+     "approx": true
+    },
+    {
+     "at": 13,
+     "clock": 31890,
+     "alt": 1250,
+     "approx": false
+    },
+    {
+     "at": 18,
+     "clock": 31950,
+     "alt": 950,
+     "approx": false
+    }
+   ],
+   "showSeconds": false,
+   "roundTo": 50,
+   "frozen": [],
+   "inAt": 0.2,
+   "outAt": null,
+   "place": "corner",
+   "durationSeconds": 18
+  },
+  "seconds": 18,
+  "type": "overlay"
+ },
+ "Ep05-HUD-Land": {
+  "component": "Hud05",
+  "props": {
+   "keys": [
+    {
+     "at": 0,
+     "clock": 31950,
+     "alt": 950,
+     "approx": false
+    },
+    {
+     "at": 6,
+     "clock": 32100,
+     "alt": 0,
+     "approx": true
+    },
+    {
+     "at": 9,
+     "clock": 32100,
+     "alt": 0,
+     "approx": true
+    }
+   ],
+   "showSeconds": false,
+   "roundTo": 50,
+   "frozen": [],
+   "inAt": 0.2,
+   "outAt": 8,
+   "place": "corner",
+   "durationSeconds": 9
+  },
+  "seconds": 9,
+  "type": "overlay"
+ },
+ "Ep05-TempLabel": {
+  "component": "TempLabel",
+  "props": {
+   "value": "−17 °C",
+   "note": "REPORTED AT 18,000 FT",
+   "at": 0.4,
+   "typeSeconds": 0.7,
+   "durationSeconds": 5
+  },
+  "seconds": 5,
+  "type": "overlay"
+ },
+ "Ep05-Descent": {
+  "component": "Descent",
+  "props": {
+   "fromFt": 17300,
+   "toFt": 11000,
+   "clockFrom": 30780,
+   "clockTo": 30928,
+   "at": 0.8,
+   "seconds": 4,
+   "speed": {
+    "text": "UP TO 340 KNOTS",
+    "at": 2.6
+   },
+   "lamp": {
+    "text": "AUTOPILOT ON",
+    "at": 5.2
+   },
+   "durationSeconds": 9
+  },
+  "seconds": 9,
+  "type": "full"
+ },
+ "Ep05-Stamp-Birmingham": {
+  "component": "Stamp05",
+  "props": {
+   "text": "BIRMINGHAM · SUNDAY 10 JUNE 1990",
+   "at": 0.4,
+   "durationSeconds": 5
+  },
+  "seconds": 5,
+  "type": "overlay"
+ },
+ "Ep05-Stamp-Hangar": {
+  "component": "Stamp05",
+  "props": {
+   "text": "BIRMINGHAM · FRIDAY NIGHT, 8 JUNE 1990",
+   "at": 0.4,
+   "durationSeconds": 5
+  },
+  "seconds": 5,
+  "type": "overlay"
+ },
+ "Ep05-Stamp-Store": {
+  "component": "Stamp05",
+  "props": {
+   "text": "SAT 9 JUNE 1990 · ~04:00",
+   "at": 0.4,
+   "durationSeconds": 5
+  },
+  "seconds": 5,
+  "type": "overlay"
+ },
+ "Ep05-27H-1": {
+  "component": "Clock27",
+  "props": {
+   "clock": {
+    "from": 1955,
+    "to": 240,
+    "at": 0.6,
+    "seconds": 2.5,
+    "suffix": null
+   },
+   "bands": [
+    {
+     "from": 240,
+     "to": 360,
+     "text": "WINDSCREEN CHANGED",
+     "tone": "amber",
+     "at": 3,
+     "row": 0
+    }
+   ],
+   "markers": [
+    {
+     "minute": 1953,
+     "text": "08:33",
+     "at": 0.2,
+     "tone": "amber"
+    }
+   ],
+   "bracket": {
+    "from": 330,
+    "to": 1953,
+    "text": "27 HOURS",
+    "at": 3.3
+   },
+   "ground": "navy",
+   "scrim": 0,
+   "durationSeconds": 7
+  },
+  "seconds": 7,
+  "type": "full"
+ },
+ "Ep05-27H-2": {
+  "component": "Clock27",
+  "props": {
+   "clock": null,
+   "bands": [
+    {
+     "from": 240,
+     "to": 360,
+     "text": "WINDSCREEN CHANGED",
+     "tone": "amber",
+     "at": 0.3,
+     "row": 0
+    },
+    {
+     "from": 360,
+     "to": 1440,
+     "text": "SAT · NOT NEEDED",
+     "tone": "ice",
+     "at": 1,
+     "row": 1
+    }
+   ],
+   "markers": [
+    {
+     "minute": 450,
+     "text": "07:30 WASH TEAM",
+     "at": 3.4,
+     "tone": "ice"
+    },
+    {
+     "minute": 450,
+     "text": "last week: not used",
+     "at": 6.4,
+     "tone": "ghost"
+    }
+   ],
+   "bracket": null,
+   "ground": "navy",
+   "scrim": 0,
+   "durationSeconds": 11
+  },
+  "seconds": 11,
+  "type": "full"
+ },
+ "Ep05-27H-3": {
+  "component": "Clock27",
+  "props": {
+   "clock": {
+    "from": 1320,
+    "to": 1940,
+    "at": 1,
+    "seconds": 3,
+    "suffix": {
+     "text": "TAKE-OFF",
+     "at": 4
+    }
+   },
+   "bands": [
+    {
+     "from": 240,
+     "to": 360,
+     "text": "WINDSCREEN CHANGED",
+     "tone": "amber",
+     "at": 0,
+     "row": 0
+    },
+    {
+     "from": 360,
+     "to": 1940,
+     "text": "ON THE GROUND",
+     "tone": "ice",
+     "at": 0.5,
+     "row": 1
+    }
+   ],
+   "markers": [
+    {
+     "minute": 1940,
+     "text": "08:20",
+     "at": 4,
+     "tone": "amber"
+    }
+   ],
+   "bracket": null,
+   "ground": "navy",
+   "scrim": 0,
+   "durationSeconds": 7
+  },
+  "seconds": 7,
+  "type": "full"
+ },
+ "Ep05-Arc-12": {
+  "component": "Arc05",
+  "props": {
+   "fromMinute": 513,
+   "toMinute": 525,
+   "fromText": "08:33",
+   "toText": "08:45",
+   "text": "12 MIN",
+   "at": 0.4,
+   "seconds": 1,
+   "ground": "none",
+   "scrim": 0.55,
+   "durationSeconds": 5
+  },
+  "seconds": 5,
+  "type": "overlay"
+ },
+ "Ep05-Arc-22": {
+  "component": "Arc05",
+  "props": {
+   "fromMinute": 513,
+   "toMinute": 535,
+   "fromText": "08:33",
+   "toText": "08:55",
+   "text": "22 MIN",
+   "at": 0.4,
+   "seconds": 1,
+   "ground": "none",
+   "scrim": 0.55,
+   "durationSeconds": 5
+  },
+  "seconds": 5,
+  "type": "overlay"
+ },
+ "Ep05-FlightDeck-1": {
+  "component": "FlightDeck",
+  "props": {
+   "drawAt": 0.2,
+   "seatLabels": {
+    "left": "CAPTAIN",
+    "right": "CO-PILOT",
+    "at": 1
+   },
+   "door": {
+    "state": "closed",
+    "fallAt": null,
+    "label": null
+   },
+   "screenOut": false,
+   "captain": null,
+   "dots": [
+    {
+     "id": "ogden",
+     "text": "NIGEL OGDEN · steward",
+     "from": [
+      960,
+      880
+     ],
+     "to": null,
+     "showAt": 1.3,
+     "moveAt": 0,
+     "moveSeconds": 1,
+     "hideAt": null,
+     "side": "right"
+    }
+   ],
+   "links": [],
+   "galleyLabel": {
+    "text": "GALLEY",
+    "at": 1
+   },
+   "durationSeconds": 5
+  },
+  "seconds": 5,
+  "type": "full"
+ },
+ "Ep05-FlightDeck-2": {
+  "component": "FlightDeck",
+  "props": {
+   "drawAt": 0,
+   "seatLabels": null,
+   "door": {
+    "state": "closed",
+    "fallAt": 0.7,
+    "label": {
+     "text": "RADIO / NAVIGATION CONSOLE",
+     "at": 1.6
+    }
+   },
+   "screenOut": true,
+   "captain": {
+    "at": 0,
+    "slipAt": null
+   },
+   "dots": [],
+   "links": [],
+   "galleyLabel": null,
+   "durationSeconds": 5
+  },
+  "seconds": 5,
+  "type": "full"
+ },
+ "Ep05-FlightDeck-3": {
+  "component": "FlightDeck",
+  "props": {
+   "drawAt": 0,
+   "seatLabels": null,
+   "door": {
+    "state": "fallen",
+    "fallAt": null,
+    "label": null
+   },
+   "screenOut": true,
+   "captain": {
+    "at": 0,
+    "slipAt": 4.9
+   },
+   "dots": [
+    {
+     "id": "ogden",
+     "text": "OGDEN",
+     "from": [
+      846,
+      372
+     ],
+     "to": [
+      960,
+      742
+     ],
+     "showAt": 0,
+     "moveAt": 2.6,
+     "moveSeconds": 1.6,
+     "hideAt": 4.6,
+     "side": "right"
+    },
+    {
+     "id": "purser",
+     "text": "PURSER",
+     "from": [
+      960,
+      640
+     ],
+     "to": [
+      880,
+      650
+     ],
+     "showAt": 0,
+     "moveAt": 0.6,
+     "moveSeconds": 1.4,
+     "hideAt": null,
+     "side": "right"
+    },
+    {
+     "id": "no2",
+     "text": "No 2 STEWARD",
+     "from": [
+      960,
+      742
+     ],
+     "to": [
+      846,
+      372
+     ],
+     "showAt": 2.8,
+     "moveAt": 3.2,
+     "moveSeconds": 1.6,
+     "hideAt": null,
+     "side": "left"
+    }
+   ],
+   "links": [
+    {
+     "from": [
+      880,
+      650
+     ],
+     "to": [
+      770,
+      672
+     ],
+     "at": 2,
+     "text": "",
+     "tone": "ice"
+    }
+   ],
+   "galleyLabel": null,
+   "durationSeconds": 9
+  },
+  "seconds": 9,
+  "type": "full"
+ },
+ "Ep05-FlightDeck-4": {
+  "component": "FlightDeck",
+  "props": {
+   "drawAt": 0,
+   "seatLabels": null,
+   "door": {
+    "state": "fallen",
+    "fallAt": null,
+    "label": null
+   },
+   "screenOut": true,
+   "captain": {
+    "at": 0,
+    "slipAt": -5
+   },
+   "dots": [
+    {
+     "id": "purser",
+     "text": "PURSER",
+     "from": [
+      880,
+      650
+     ],
+     "to": null,
+     "showAt": 0,
+     "moveAt": 0,
+     "moveSeconds": 1,
+     "hideAt": null,
+     "side": "right"
+    },
+    {
+     "id": "no2",
+     "text": "No 2 STEWARD",
+     "from": [
+      846,
+      372
+     ],
+     "to": [
+      770,
+      672
+     ],
+     "showAt": 0,
+     "moveAt": 0.5,
+     "moveSeconds": 1.5,
+     "hideAt": null,
+     "side": "left"
+    }
+   ],
+   "links": [
+    {
+     "from": [
+      770,
+      672
+     ],
+     "to": [
+      800,
+      330
+     ],
+     "at": 2.2,
+     "text": "HOLDS THE ANKLES",
+     "tone": "amber"
+    }
+   ],
+   "galleyLabel": null,
+   "durationSeconds": 8
+  },
+  "seconds": 8,
+  "type": "full"
+ },
+ "Ep05-SideCut-1": {
+  "component": "SideCut",
+  "props": {
+   "drawAt": 0.2,
+   "figureAt": 1.2,
+   "slip": null,
+   "back": null,
+   "tag": {
+    "text": "as found by the second steward",
+    "at": 2.2
+   },
+   "durationSeconds": 7
+  },
+  "seconds": 7,
+  "type": "full"
+ },
+ "Ep05-SideCut-2": {
+  "component": "SideCut",
+  "props": {
+   "drawAt": -2,
+   "figureAt": -2,
+   "slip": {
+    "at": 0.8,
+    "text": "6 to 8 inches"
+   },
+   "back": null,
+   "tag": null,
+   "durationSeconds": 6
+  },
+  "seconds": 6,
+  "type": "full"
+ },
+ "Ep05-SideCut-3": {
+  "component": "SideCut",
+  "props": {
+   "drawAt": -2,
+   "figureAt": -2,
+   "slip": null,
+   "back": {
+    "at": 0.8,
+    "text": "BACK INSIDE"
+   },
+   "tag": null,
+   "durationSeconds": 6
+  },
+  "seconds": 6,
+  "type": "full"
+ },
+ "Ep05-Decomp": {
+  "component": "Decomp",
+  "props": {
+   "streamAt": 0.5,
+   "watch": {
+    "at": 0.5,
+    "seconds": 1.3,
+    "stopAt": 1.3,
+    "text": "1.1–1.5 s"
+   },
+   "force": {
+    "at": 2.4,
+    "text": "≈ 2.4 TONNES"
+   },
+   "durationSeconds": 7
+  },
+  "seconds": 7,
+  "type": "full"
+ },
+ "Ep05-Attitude": {
+  "component": "Attitude",
+  "props": {
+   "pitch": {
+    "deg": 6,
+    "text": "6° DOWN",
+    "at": 0.8
+   },
+   "bank": {
+    "deg": 25,
+    "text": "25° RIGHT",
+    "at": 2
+   },
+   "lamp": {
+    "text": "AUTOPILOT OFF",
+    "at": 3.2
+   },
+   "durationSeconds": 7
+  },
+  "seconds": 7,
+  "type": "full"
+ },
+ "Ep05-GearFlap": {
+  "component": "GearFlap",
+  "props": {
+   "lampsAt": 0.5,
+   "stagger": 0.25,
+   "flap": {
+    "at": 2.2,
+    "steps": [
+     0,
+     8,
+     18,
+     26,
+     45
+    ]
+   },
+   "label": {
+    "text": "THREE GREENS",
+    "at": 1.4
+   },
+   "durationSeconds": 6.5
+  },
+  "seconds": 6.5,
+  "type": "overlay"
+ },
+ "Ep05-Sector": {
+  "component": "Sector",
+  "props": {
+   "clockFrom": 30840,
+   "clockTo": 31080,
+   "callsigns": [
+    "BAW 218",
+    "DAN 231",
+    "BAL 224A",
+    "EIN 522",
+    "RYR 506",
+    "PAA 34"
+   ],
+   "own": "BAW 5390",
+   "calls": [
+    {
+     "text": "5390, HOW DO YOU READ?",
+     "at": 1.5
+    },
+    {
+     "text": "5390, HOW DO YOU READ?",
+     "at": 4.5
+    },
+    {
+     "text": "5390, HOW DO YOU READ?",
+     "at": 7.5
+    }
+   ],
+   "noReply": "NO REPLY",
+   "durationSeconds": 14
+  },
+  "seconds": 14,
+  "type": "full"
+ },
+ "Ep05-Route-1": {
+  "component": "Route05",
+  "props": {
+   "camera": {
+    "from": {
+     "lon": -1.2,
+     "lat": 51.65,
+     "scale": 470
+    },
+    "to": {
+     "lon": -1.2,
+     "lat": 51.55,
+     "scale": 470
+    },
+    "at": 0,
+    "seconds": 7
+   },
+   "places": [
+    {
+     "name": "BIRMINGHAM",
+     "at": [
+      -1.748,
+      52.454
+     ],
+     "showAt": 0.3,
+     "side": "right",
+     "tone": "ice"
+    }
+   ],
+   "legs": [
+    {
+     "from": [
+      -1.748,
+      52.454
+     ],
+     "to": [
+      -2.25,
+      50.5
+     ],
+     "at": 0.8,
+     "seconds": 1.5,
+     "dashed": false,
+     "solidAt": null,
+     "tone": "ice",
+     "arrow": true,
+     "label": {
+      "text": "MÁLAGA",
+      "at": 2
+     }
+    }
+   ],
+   "track": null,
+   "pin": null,
+   "chips": [
+    {
+     "text": "81 PASSENGERS",
+     "at": 2.6,
+     "x": 1240,
+     "y": 420,
+     "quote": false
+    }
+   ],
+   "stamps": [],
+   "durationSeconds": 7
+  },
+  "seconds": 7,
+  "type": "full"
+ },
+ "Ep05-Route-2": {
+  "component": "Route05",
+  "props": {
+   "camera": {
+    "from": {
+     "lon": -1.2,
+     "lat": 51.65,
+     "scale": 470
+    },
+    "to": {
+     "lon": -1.2,
+     "lat": 51.65,
+     "scale": 470
+    },
+    "at": 0,
+    "seconds": 1
+   },
+   "places": [
+    {
+     "name": "BIRMINGHAM",
+     "at": [
+      -1.748,
+      52.454
+     ],
+     "showAt": 0,
+     "side": "right",
+     "tone": "dim"
+    },
+    {
+     "name": "DIDCOT",
+     "at": [
+      -1.241,
+      51.606
+     ],
+     "showAt": 1.6,
+     "side": "right",
+     "tone": "ice"
+    }
+   ],
+   "legs": [],
+   "track": {
+    "path": [
+     [
+      -1.748,
+      52.454
+     ],
+     [
+      -1.5,
+      52
+     ],
+     [
+      -1.241,
+      51.606
+     ]
+    ],
+    "at": 0.4,
+    "seconds": 1.6
+   },
+   "pin": null,
+   "chips": [],
+   "stamps": [],
+   "durationSeconds": 5.5
+  },
+  "seconds": 5.5,
+  "type": "full"
+ },
+ "Ep05-Route-u01": {
+  "component": "Route05",
+  "props": {
+   "camera": {
+    "from": {
+     "lon": -1.24,
+     "lat": 51.6,
+     "scale": 900
+    },
+    "to": {
+     "lon": -1,
+     "lat": 51.35,
+     "scale": 640
+    },
+    "at": 0,
+    "seconds": 6
+   },
+   "places": [
+    {
+     "name": "DIDCOT",
+     "at": [
+      -1.241,
+      51.606
+     ],
+     "showAt": 0,
+     "side": "right",
+     "tone": "ice"
+    }
+   ],
+   "legs": [],
+   "track": {
+    "path": [
+     [
+      -1.33,
+      51.78
+     ],
+     [
+      -1.241,
+      51.606
+     ]
+    ],
+    "at": 0,
+    "seconds": 7
+   },
+   "pin": null,
+   "chips": [],
+   "stamps": [
+    {
+     "text": "SUNDAY MORNING",
+     "at": 0.4
+    },
+    {
+     "text": "+27 HOURS",
+     "at": 2.2
+    }
+   ],
+   "durationSeconds": 7
+  },
+  "seconds": 7,
+  "type": "full"
+ },
+ "Ep05-Route-3": {
+  "component": "Route05",
+  "props": {
+   "camera": {
+    "from": {
+     "lon": -1,
+     "lat": 51.35,
+     "scale": 640
+    },
+    "to": {
+     "lon": -1,
+     "lat": 51.35,
+     "scale": 640
+    },
+    "at": 0,
+    "seconds": 1
+   },
+   "places": [
+    {
+     "name": "DIDCOT",
+     "at": [
+      -1.241,
+      51.606
+     ],
+     "showAt": 0,
+     "side": "right",
+     "tone": "dim"
+    },
+    {
+     "name": "GATWICK",
+     "at": [
+      -0.19,
+      51.148
+     ],
+     "showAt": 1,
+     "side": "right",
+     "tone": "ice"
+    },
+    {
+     "name": "SOUTHAMPTON",
+     "at": [
+      -1.357,
+      50.95
+     ],
+     "showAt": 1.6,
+     "side": "left",
+     "tone": "ice"
+    }
+   ],
+   "legs": [
+    {
+     "from": [
+      -1.27,
+      51.4
+     ],
+     "to": [
+      -0.19,
+      51.148
+     ],
+     "at": 0.8,
+     "seconds": 1,
+     "dashed": true,
+     "solidAt": null,
+     "tone": "dim",
+     "arrow": false,
+     "label": null
+    },
+    {
+     "from": [
+      -1.27,
+      51.4
+     ],
+     "to": [
+      -1.357,
+      50.95
+     ],
+     "at": 1.4,
+     "seconds": 1,
+     "dashed": true,
+     "solidAt": 5.6,
+     "tone": "amber",
+     "arrow": false,
+     "label": null
+    }
+   ],
+   "track": {
+    "path": [
+     [
+      -1.241,
+      51.606
+     ],
+     [
+      -1.27,
+      51.4
+     ]
+    ],
+    "at": 0,
+    "seconds": 0.4
+   },
+   "pin": null,
+   "chips": [],
+   "stamps": [],
+   "durationSeconds": 9
+  },
+  "seconds": 9,
+  "type": "full"
+ },
+ "Ep05-Route-4": {
+  "component": "Route05",
+  "props": {
+   "camera": {
+    "from": {
+     "lon": -1,
+     "lat": 51.35,
+     "scale": 640
+    },
+    "to": {
+     "lon": -1.15,
+     "lat": 51.2,
+     "scale": 760
+    },
+    "at": 0,
+    "seconds": 7
+   },
+   "places": [
+    {
+     "name": "SOUTHAMPTON",
+     "at": [
+      -1.357,
+      50.95
+     ],
+     "showAt": 0,
+     "side": "left",
+     "tone": "ice"
+    }
+   ],
+   "legs": [
+    {
+     "from": [
+      -1.27,
+      51.4
+     ],
+     "to": [
+      -1.357,
+      50.95
+     ],
+     "at": -2,
+     "seconds": 1,
+     "dashed": false,
+     "solidAt": null,
+     "tone": "amber",
+     "arrow": false,
+     "label": null
+    }
+   ],
+   "track": {
+    "path": [
+     [
+      -1.27,
+      51.4
+     ],
+     [
+      -1.31,
+      51.2
+     ]
+    ],
+    "at": 0,
+    "seconds": 7
+   },
+   "pin": null,
+   "chips": [],
+   "stamps": [],
+   "durationSeconds": 7
+  },
+  "seconds": 7,
+  "type": "full"
+ },
+ "Ep05-Route-5": {
+  "component": "Route05",
+  "props": {
+   "camera": {
+    "from": {
+     "lon": -1.2,
+     "lat": 51.59,
+     "scale": 1500
+    },
+    "to": {
+     "lon": -1.19,
+     "lat": 51.585,
+     "scale": 1900
+    },
+    "at": 0,
+    "seconds": 7
+   },
+   "places": [
+    {
+     "name": "DIDCOT",
+     "at": [
+      -1.241,
+      51.606
+     ],
+     "showAt": 0,
+     "side": "left",
+     "tone": "dim"
+    }
+   ],
+   "legs": [],
+   "track": null,
+   "pin": {
+    "at": [
+     -1.154,
+     51.574
+    ],
+    "text": "CHOLSEY",
+    "showAt": 0.8
+   },
+   "chips": [],
+   "stamps": [],
+   "durationSeconds": 7
+  },
+  "seconds": 7,
+  "type": "full"
+ },
+ "Ep05-Runways": {
+  "component": "Runways",
+  "props": {
+   "rows": [
+    {
+     "text": "ASKED FOR",
+     "metres": 2500,
+     "value": "2,500 m",
+     "at": 0.5,
+     "tone": "ice"
+    },
+    {
+     "text": "SOUTHAMPTON",
+     "metres": 1800,
+     "value": "1,800 m",
+     "at": 2.2,
+     "tone": "amber"
+    }
+   ],
+   "chip": {
+    "text": "+1,265 kg OVER LANDING WEIGHT",
+    "at": 4.2
+   },
+   "roll": {
+    "at": 6,
+    "seconds": 2.6,
+    "stopAt": 0.9
+   },
+   "durationSeconds": 11.5
+  },
+  "seconds": 11.5,
+  "type": "full"
+ },
+ "Ep05-Approach-1": {
+  "component": "Approach",
+  "props": {
+   "track": [
+    {
+     "at": 0,
+     "e": -6.2,
+     "n": -4.6
+    },
+    {
+     "at": 2.5,
+     "e": -5.4,
+     "n": -6.2
+    },
+    {
+     "at": 5,
+     "e": -3.9,
+     "n": -7.6
+    },
+    {
+     "at": 8,
+     "e": -2.9,
+     "n": -8
+    }
+   ],
+   "rings": [],
+   "closing": null,
+   "runwayLabel": {
+    "text": "SOUTHAMPTON · RUNWAY 02",
+    "at": 0.8
+   },
+   "durationSeconds": 8
+  },
+  "seconds": 8,
+  "type": "full"
+ },
+ "Ep05-Approach-2": {
+  "component": "Approach",
+  "props": {
+   "track": [
+    {
+     "at": 0,
+     "e": -2.9,
+     "n": -8
+    },
+    {
+     "at": 5,
+     "e": -2.5309490606099487,
+     "n": -6.953725393815723
+    }
+   ],
+   "rings": [],
+   "closing": {
+    "fromNm": 10,
+    "toNm": 7,
+    "at": 0.6,
+    "seconds": 1.5
+   },
+   "runwayLabel": null,
+   "durationSeconds": 5
+  },
+  "seconds": 5,
+  "type": "full"
+ },
+ "Ep05-Approach-7-5-4": {
+  "component": "Approach",
+  "props": {
+   "track": [
+    {
+     "at": 0,
+     "e": -2.4625450319448148,
+     "n": -6.765786869658541
+    },
+    {
+     "at": 0.4,
+     "e": -2.394141003279681,
+     "n": -6.5778483455013586
+    },
+    {
+     "at": 2.9,
+     "e": -1.7101007166283435,
+     "n": -4.698463103929543
+    },
+    {
+     "at": 5.4,
+     "e": -1.3680805733026749,
+     "n": -3.7587704831436337
+    },
+    {
+     "at": 9,
+     "e": -1.2312725159724074,
+     "n": -3.3828934348292705
+    }
+   ],
+   "rings": [
+    {
+     "nm": 7,
+     "text": "7 MILES",
+     "at": 0.4
+    },
+    {
+     "nm": 5,
+     "text": "5",
+     "at": 2.9
+    },
+    {
+     "nm": 4,
+     "text": "4",
+     "at": 5.4
+    }
+   ],
+   "closing": null,
+   "runwayLabel": null,
+   "durationSeconds": 9
+  },
+  "seconds": 9,
+  "type": "full"
+ },
+ "Ep05-ShiftRisk": {
+  "component": "ShiftRisk",
+  "props": {
+   "heading": "RISK OF AN INCIDENT AT WORK",
+   "left": {
+    "text": "MORNING SHIFTS",
+    "at": 0.6
+   },
+   "right": {
+    "text": "NIGHT SHIFTS",
+    "at": 1.6,
+    "growSeconds": 1.4
+   },
+   "ratio": 1.3,
+   "diff": {
+    "text": "+30 %",
+    "at": 3.2
+   },
+   "research": {
+    "text": "Folkard, Lombardi & Tucker, 2005",
+    "at": 3.8
+   },
+   "durationSeconds": 9
+  },
+  "seconds": 9,
+  "type": "full"
+ },
+ "Ep05-Causes": {
+  "component": "Lines05",
+  "props": {
+   "kicker": "",
+   "lines": [
+    {
+     "text": "ONE MAN SIGNED OFF HIS OWN WORK",
+     "at": 0.5,
+     "tone": "plain"
+    },
+    {
+     "text": "HIS PRACTICES WERE NOT A ONE-OFF",
+     "at": 3,
+     "tone": "plain"
+    },
+    {
+     "text": "MANAGEMENT DID NOT DIRECTLY MONITOR HIS WORK",
+     "at": 5.5,
+     "tone": "plain"
+    }
+   ],
+   "size": 58,
+   "ground": "none",
+   "scrim": 0.66,
+   "numbered": true,
+   "push": [
+    1,
+    1.03
+   ],
+   "durationSeconds": 10
+  },
+  "seconds": 10,
+  "type": "overlay"
+ },
+ "Ep05-Checks": {
+  "component": "Lines05",
+  "props": {
+   "kicker": "",
+   "lines": [
+    {
+     "text": "NO SECOND INSPECTION",
+     "at": 0.5,
+     "tone": "plain"
+    },
+    {
+     "text": "NO PRESSURE TEST",
+     "at": 2,
+     "tone": "plain"
+    },
+    {
+     "text": "FIRST TEST: IN THE AIR",
+     "at": 3.5,
+     "tone": "amber"
+    }
+   ],
+   "size": 76,
+   "ground": "navy",
+   "scrim": 0,
+   "numbered": false,
+   "push": [
+    1,
+    1.03
+   ],
+   "durationSeconds": 8
+  },
+  "seconds": 8,
+  "type": "full"
+ },
+ "Ep05-Reason": {
+  "component": "Lines05",
+  "props": {
+   "kicker": "OFFICIAL REPORT",
+   "lines": [
+    {
+     "text": "WHAT THEY BELIEVED",
+     "at": 1.2,
+     "tone": "plain"
+    },
+    {
+     "text": "WHAT THEY DID",
+     "at": 3,
+     "tone": "amber"
+    }
+   ],
+   "size": 84,
+   "ground": "navy",
+   "scrim": 0,
+   "numbered": false,
+   "push": [
+    1,
+    1.03
+   ],
+   "durationSeconds": 7.5
+  },
+  "seconds": 7.5,
+  "type": "full"
+ },
+ "Ep05-Cues": {
+  "component": "Cues",
+  "props": {
+   "stamp": "MISSED CUE",
+   "cues": [
+    {
+     "text": "STOREMAN'S WORD",
+     "at": 0.3,
+     "stampAt": 1
+    },
+    {
+     "text": "BOLT MATCH",
+     "at": 1.7,
+     "stampAt": 2.4
+    },
+    {
+     "text": "DEEP HEADS",
+     "at": 3.1,
+     "stampAt": 3.8
+    },
+    {
+     "text": "NEXT NIGHT",
+     "at": 4.5,
+     "stampAt": 5.2
+    },
+    {
+     "text": "NO CATALOGUE",
+     "at": 5.9,
+     "stampAt": 6.6
+    }
+   ],
+   "durationSeconds": 10
+  },
+  "seconds": 10,
+  "type": "full"
+ },
+ "Ep05-87": {
+  "component": "Eighty7",
+  "props": {
+   "count": 87,
+   "fillAt": 0.5,
+   "fillSeconds": 1.6,
+   "label": {
+    "text": "87 ON BOARD",
+    "at": 2
+   },
+   "durationSeconds": 5.5
+  },
+  "seconds": 5.5,
+  "type": "full"
+ },
+ "Ep05-Fleet": {
+  "component": "Fleet",
+  "props": {
+   "rows": [
+    {
+     "text": "BRITISH AIRWAYS",
+     "count": 9,
+     "flagged": [
+      1,
+      4
+     ],
+     "open": true,
+     "at": 0.3
+    },
+    {
+     "text": "ANOTHER AIRLINE",
+     "count": 4,
+     "flagged": [
+      0,
+      2
+     ],
+     "open": false,
+     "at": 0.8
+    }
+   ],
+   "checkAt": 1.4,
+   "checkSeconds": 2.6,
+   "label": {
+    "text": "2 BRITISH AIRWAYS · 2 ANOTHER AIRLINE",
+    "at": 4.4
+   },
+   "durationSeconds": 8
+  },
+  "seconds": 8,
+  "type": "full"
+ },
+ "Ep05-TwoNights": {
+  "component": "TwoNights",
+  "props": {
+   "left": "NIGHT 1",
+   "right": "NIGHT 2",
+   "at": 0.3,
+   "signAt": 2,
+   "durationSeconds": 6
+  },
+  "seconds": 6,
+  "type": "full"
+ },
+ "Ep05-EmptyFrame": {
+  "component": "EmptyFrame",
+  "props": {
+   "label": {
+    "text": "NO KNOWN PHOTOGRAPH",
+    "at": 1.4
+   },
+   "tag": {
+    "text": "the familiar image: from a 2005 TV programme",
+    "at": 2.6
+   },
+   "slideAt": null,
+   "durationSeconds": 7
+  },
+  "seconds": 7,
+  "type": "full"
+ },
+ "Ep05-Fiche": {
+  "component": "Fiche",
+  "props": {
+   "ghost": {
+    "text": "A211-8D",
+    "at": 1,
+    "seconds": 1.4
+   },
+   "durationSeconds": 5
+  },
+  "seconds": 5,
+  "type": "full"
+ },
+ "Ep05-TechLog": {
+  "component": "TechLog",
+  "props": {
+   "defectHead": "",
+   "defect": "",
+   "actionHead": "ACTION TAKEN",
+   "action": "Windscreen replaced.",
+   "typeAt": 0.8,
+   "typeSeconds": 1.4,
+   "signAt": 2.8,
+   "callout": {
+    "text": "NO DUPLICATE INSPECTION REQUIRED",
+    "at": 4.6
+   },
+   "durationSeconds": 9
+  },
+  "seconds": 9,
+  "type": "full"
+ },
+ "Ep05-Roster-1": {
+  "component": "Roster",
+  "props": {
+   "present": 5,
+   "away": 2,
+   "awayAt": 0.4,
+   "chips": [
+    {
+     "text": "IN EARLY",
+     "at": 1.4
+    },
+    {
+     "text": "NO MEAL BREAK",
+     "at": 2
+    }
+   ],
+   "box": null,
+   "walk": null,
+   "durationSeconds": 5.5
+  },
+  "seconds": 5.5,
+  "type": "full"
+ },
+ "Ep05-Roster-2": {
+  "component": "Roster",
+  "props": {
+   "present": 5,
+   "away": 2,
+   "awayAt": -2,
+   "chips": [],
+   "box": {
+    "text": "SHIFT MANAGER"
+   },
+   "walk": {
+    "at": 0.8,
+    "seconds": 1.5
+   },
+   "durationSeconds": 5
+  },
+  "seconds": 5,
+  "type": "full"
+ }
+}

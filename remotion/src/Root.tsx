@@ -86,6 +86,7 @@ import { ShortsEp02Compositions } from "./ShortsEp02";
 import { ShortsEp04Compositions } from "./ShortsEp04";
 import { Ep02Compositions } from "./Ep02/compositions";
 import { Ep04Compositions } from "./Ep04/compositions";
+import { Ep05Compositions } from "./Ep05/compositions";
 import { Episode02, episode02Metadata, Episode02Review, episode02ReviewMetadata, episode02Schema } from "./Ep02Edit/Episode02";
 import { Episode04, episode04Metadata, episode04Schema } from "./Ep04Edit/Episode04";
 import {
@@ -2472,6 +2473,7 @@ export const RemotionRoot: React.FC = () => {
       <ShortsEp04Compositions />
       <Ep02Compositions />
       <Ep04Compositions />
+      <Ep05Compositions />
     </>
   );
 };
