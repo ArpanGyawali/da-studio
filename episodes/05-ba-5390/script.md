@@ -79,7 +79,7 @@ back (the sentence) carries to the last minute.
 
 ## 1. Cold open (≤35 s) · chapter "I believe he is dead"
 <!-- CREATOR REWRITE: cold open -->
-[BLACK. Wind roar, radio hiss. No music.]
+[Dim RECONSTRUCTION behind the card: the cockpit from behind the right seat, the left seat empty, sky in the open frame. Wind roar, radio hiss. No music.]
 [RADIO CARD: his exact words appear as they are read; small type "Official radio transcript, 10 June 1990". We have the transcript, not the tape: read by the voice, radio filter, never presented as the recording.]
 > **c05** `0:00` "The captain is half sucked out of the aeroplane, I understand. I believe he is dead." (S2)
 [Cut: RECONSTRUCTION, from above and behind: a jet nose in bright sky, a figure across the roof, arms reaching out of the window frame]
