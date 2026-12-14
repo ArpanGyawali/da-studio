@@ -1,6 +1,15 @@
 # Script: British Airways Flight 5390, 10 June 1990: the sentence said once
 
-Status: **draft v2** (15 Dec 2026): v1 corrected line by line against the fact audit
+Status: **draft v3** (15 Dec 2026): v2 plus the creator's review of 15 Dec (see "v2 → v3" below).
+**v2 → v3:** cold open re-ordered (radio line and the captain outside first, then the bolt); night shift tightened to
+three beats (the old bolt, the warning, the third bolt) with n05–n06 cut, n22–n23 merged, n24b added and n26/n27
+swapped; lens cut to about 25 s and l04 reworded as a general night-shift finding; spoken subscribe ask dropped at
+u01; the approach given room (d05 split, d12 moved); a10b–a10c added so the close does not put the blame on the
+storeman; title 3 changed. **Not taken from the review:** "7Ds would do because there were not enough 8Ds" (the
+report, 1.17.4.2c, says he chose 7Ds because 7Ds had come out; it was the 7D drawer that was nearly empty); "22
+minutes later the aircraft would be on the ground" in the open (gives away the landing); any spoken lines after the
+closing question; "real radio audio" (we hold the transcript, not the tape). About 2,000 spoken words.
+Earlier: **draft v2**: v1 corrected line by line against the fact audit
 (`research/script_v1_fact_audit.md`) and with the lens number added (`research/lens_research.md`).
 Not creator-rewritten. The formal fact-check comes after the creator's rewrite.
 Length: **about 2,050 spoken words** → roughly 15 minutes at 145–150 wpm with the written beats and holds. Set by the story.
@@ -32,7 +41,9 @@ fully outside; the engineer's name; the year the aircraft was built. The famous 
 ## Titles (≤70 characters, hook in the first 40)
 1. **A Pilot Was Sucked Out at 17,000 ft. They Thought He Was Dead** (60) · description line 1: British Airways Flight 5390. **Recommended.**
 2. **His Captain Was Outside the Plane. He Had to Land It Alone** (57)
-3. **The Wrong Bolt: British Airways Flight 5390** (43) · for search; pair with the boldest thumbnail.
+3. **One Wrong Bolt. 87 People. 17,000 Feet.** (39) · the mystery angle, for Test & Compare against title 1.
+   (The reviewer's "The Wrong Bolt That Nearly Killed 87 People" is not used: "nearly" tells the viewer everyone lived,
+   and the captain is one of the 87.)
 None says whether he lived.
 
 ## Thumbnails (Test & Compare, three really different ideas; bright, cinematic, 0–3 words)
@@ -68,18 +79,19 @@ back (the sentence) carries to the last minute.
 
 ## 1. Cold open (≤35 s) · chapter "I believe he is dead"
 <!-- CREATOR REWRITE: cold open -->
-[ROOM: a quiet hangar hum] [Picture: the real AAIB photograph of the bolt heads, slow push]
-> **c01** `0:00` Look at these two bolts. (S2)
-> **c02** One is thinner than the other. By two-thirds of a millimetre. (S1)
-> **c03** At about four in the morning, an engineer with thirty-three years of service took one for the other. (S1, S2)
-[STING] [Cut: sky, a jet nose, wind] [DROP MUSIC]
-> **c04** `0:14` One day later, a co-pilot is alone at the controls of a passenger jet. He is on the radio. (S1, S2)
-[RADIO CARD, his exact words on screen, narrator reads flat, radio filter]
-> **c05** "The captain is half sucked out of the aeroplane, I understand. I believe he is dead." (S2)
-[BEAT 1.5 s, picture: arms stretched out through an open window frame]
-> **c06** Behind him, the cabin crew are holding on to the captain. (S1)
-> **c07** When the window went, the air outside was minus seventeen degrees. (S1)
-> **c08** `0:30` They think they are holding a dead man. [PAUSE] They do not let go. (S1)
+[BLACK. Wind roar, radio hiss. No music.]
+[RADIO CARD: his exact words appear as they are read; small type "Official radio transcript, 10 June 1990". We have the transcript, not the tape: read by the voice, radio filter, never presented as the recording.]
+> **c05** `0:00` "The captain is half sucked out of the aeroplane, I understand. I believe he is dead." (S2)
+[Cut: RECONSTRUCTION, from above and behind: a jet nose in bright sky, a figure across the roof, arms reaching out of the window frame]
+> **c04** `0:07` The man speaking is a co-pilot. He is alone at the controls of a passenger jet. (S1, S2)
+> **c06** His captain is outside the aircraft. The cabin crew are holding on to him. (S1)
+> **c08** They think they are holding a dead man. [PAUSE] They do not let go. (S1)
+[DROP TO SILENCE] [Picture: the real AAIB photograph of the bolt heads, slow push]
+> **c01** `0:20` But this did not begin in the sky. It began with a bolt. (S1)
+> **c02** Two-thirds of a millimetre too thin. (S1)
+> **c03** `0:28` Eighty-four of them were holding the window in front of the captain. (S1)
+<!-- v3: order changed after the creator's review of 15 Dec: the human cost first (it proves the title and thumbnail in the first 10 s), then the bolt. c07 (minus seventeen) moved to x06b. Ids kept. -->
+<!-- v2 opening, kept as option D: "Look at these two bolts. One is thinner than the other. By two-thirds of a millimetre. At about four in the morning, an engineer with thirty-three years of service took one for the other." then the radio line. -->
 
 <!-- CREATOR APPROVES WORDING: promise line -->
 [MUSIC IN: pulse, low]
@@ -113,6 +125,7 @@ back (the sentence) carries to the last minute.
 > **x04** It is not a bomb. The windscreen has gone. (S1)
 > **x05** The cabin pressure is gone in just over one second. (S1)
 > **x06** It hits the captain with a force of more than two tonnes. (S1)
+> **c07** Outside, the air is minus seventeen degrees. (S1)
 [BEAT 1 s, picture: the empty left seat]
 > **x07** `2:15` His seat is empty. (S1)
 > **x08** He has gone out through the opening, and the wind has bent him back across the roof. (S1)
@@ -136,9 +149,9 @@ back (the sentence) carries to the last minute.
 > **n01** `3:20` Friday night. The engineer in charge of the shift has spent ten years in the Royal Air Force and twenty-three with British Airways. (S1)
 > **n02** His record is described as exemplary. The report never names him, and neither will we. (S1)
 > **n03** This is his first night shift in about five weeks. (S1)
-> **n04** Two of his engineers are away tonight. He comes in forty-five minutes early. (S1)
-> **n05** Around one in the morning, a Boeing arrives that none of his engineers know. He handles it himself, with one of them beside him to learn. (S1)
-> **n06** He eats his sandwiches at the desk, doing paperwork. (S1)
+> **n04** Two of his engineers are away tonight. So he comes in early, and works through his meal break. (S1)
+<!-- v3: n05 (the Boeing) and n06 (sandwiches) cut to keep the chapter moving. -->
+[On-screen build: the three bolts from the real photograph, labelled in plain words as each arrives: "THE OLD ONE" (n13), "THE RIGHT ONE" (n15), "THE ONE HE FITTED" (n24b)]
 [Picture: the nose of G-BJRT in the hangar doorway]
 > **n07** `3:55` Then there is one job left. A One-Eleven with a small patch of bubbling in its left windscreen. (S1)
 > **n08** The aircraft is not needed tomorrow. The job could wait. (S1)
@@ -156,19 +169,21 @@ back (the sentence) carries to the last minute.
 [HOLD 1.5 s]
 > **n17** The report records what happens next in five words. He "did not press the point." (S1)
 [MUSIC IN: pulse, low]
-> **n18** `5:00` And the engineer has a reason to trust his own bolt. It came out of a windscreen that had flown for four years. (S1)
-> **n19** But those old bolts were wrong as well. They were too short. They had simply been wide enough to hold. (S1)
-> **n20** And the drawer is nearly empty. It should hold fifty. It holds four or five. (S1)
-> **n21** `5:20` So he drives across the airfield, to a second store with nobody in it. (S1)
-> **n22** About four hundred drawers. Old, faded labels. Poor light, and to reach the drawers he has to stand in his own shadow. (S1)
-> **n23** His reading glasses are not on. (S1)
+> **n18** `4:50` But the engineer has a reason to trust his own bolt. It came out of a windscreen that had flown for four years. So he will copy it. (S1)
+> **n19** What nobody at that counter knows is that the old bolts were wrong too. A little too short. They had simply been wide enough to hold. (S1)
+> **n20** And the drawer of them is nearly empty. It should hold fifty. It holds four or five. (S1)
+> **n21** `5:10` So he drives across the airfield, to a second store with nobody in it. (S1)
+> **n22** Faded labels. Poor light. No reading glasses. (S1)
+<!-- v3: n22–n23 merged; the drawers and the shadow are in the picture, not the words. -->
 > **n24** By his own account, he holds the old bolt and a new one together, and rolls them between his fingers. They seem the same. (S2)
-> **n25** He takes them back to the aircraft. Eighty-four go into the windscreen. (S1)
-[Picture: the real bolt photograph returns, with the gap marked: 0.66 mm]
-> **n26** `5:45` Each one is two-thirds of a millimetre too thin. (S1)
-> **n27** But the thread has the same pitch. So they screw in. They even seem to tighten. (S1)
-[Animation: cutaway of a thin bolt turning in a nut, then slipping]
-> **n28** Then they slip. On average, at less than a quarter of the force he has set. (S1)
+[BEAT 1 s, the third bolt arrives in the on-screen build]
+> **n24b** They are not. He meant to copy the old bolt. What he has picked up is a third kind. (S1)
+> **n25** `5:35` Eighty-four go into the windscreen. (S1)
+[Animation: cutaway of a bolt turning in a nut. SOUND: the click]
+> **n27** They fit. They turn. They even seem to tighten. (S1)
+[Picture: the real bolt photograph returns, with the gap marked: 0.66 mm] [SOUND: the click, doubled and wrong]
+> **n26** But each one is two-thirds of a millimetre too thin. (S1)
+> **n28** So they slip. On average, at less than a quarter of the force he has set. (S1)
 > **n29** He is stretched across the nose from a platform in the wrong place, with his left hand over the tool. He cannot see it happen. (S1)
 [Animation: the windscreen from the side; arrows of cabin pressure pushing outward]
 > **n30** `6:10` And this windscreen is bolted on from the outside. In the air, the cabin pressure pushes it off the aircraft. Nothing holds it but the bolts. (S1)
@@ -180,10 +195,10 @@ back (the sentence) carries to the last minute.
 ### The lens (folded in; about 40 s)
 [Picture: stay on the deep bolt head. Research label: "Investigators' psychologist, 1992"]
 > **l01** `6:35` If that is right, he saw it. And he explained it. (S2)
-> **l02** The psychologist who interviewed him for the investigators wrote down why this happens. (R1)
-> **l03** Once we are content with our picture of the world, we often need what the report calls "overwhelming contradictory evidence" before we will change it. (R1)
+> **l03** The investigators' psychologist wrote down why. Once we are content with our picture of the world, we often need "overwhelming contradictory evidence" before we will change it. (R1)
 [Research label: "Folkard, Lombardi & Tucker, 2005"]
-> **l04** And night is when the brain has least to spare. Across studies of shift workers, accidents were thirty per cent more likely on the night shift than in the morning. (R1, R5)
+> **l04** And he was working at night. Across several studies, the risk of an incident at work was about thirty per cent higher on night shifts than on morning shifts. (R5)
+<!-- v3: l02 folded into l03; l04 worded as a general finding about night shifts, not a measure of this man. Lens is now about 25 s. -->
 [MUSIC: thin, one note] [Picture: a second aircraft, the next night; fatter bolts laid out on a cloth]
 > **l05** `7:00` The proof came the very next night. He changed another windscreen, on another aircraft. (S1)
 > **l06** The bolts laid out for him were the correct ones. Fatter. He remembered the ones he had used the night before. (S1)
@@ -192,8 +207,8 @@ back (the sentence) carries to the last minute.
 > **l08** That night, the first aircraft was still on the ground. It would not fly until morning. (S1)
 [HOLD 2 s] [MIDROLL]
 
-<!-- CREATOR APPROVES WORDING: mid-video subscribe line -->
-> **u01** `7:25` Every episode, we stop at one decision like this one. Subscribe, and you'll be there for the next. [PAUSE] Now. Back to five thousand metres.
+<!-- CREATOR DECIDES: v3 drops the spoken subscribe ask here. It broke the tension straight after the mistake, and the playbook (4 Dec 2026) asks for one episode without the mid-video ask to compare retention. The SubscribeTag card can ride silently at a11. To restore: "Every episode, we stop at one decision like this one. Subscribe, and you'll be there for the next." -->
+> **u01** `7:05` Sunday morning. Twenty-seven hours later. Five thousand metres.
 
 ## 5. Holding on · chapter "How do you read"
 [DROP MUSIC] [ROOM: wind roar] [Clock on screen: 08:33]
@@ -247,15 +262,20 @@ back (the sentence) carries to the last minute.
 [MUSIC IN: lift, held back]
 > **d09** `10:50` The report says the crew were "considerably reassured." (S1)
 > **d10** They still have to land. (S1)
-> **d03** Atchison sets the wheels down, and the flaps. He has no second pilot to check him. Everything comes from memory. (S1, S2)
-[RADIO CARD]
-> **d04** `11:10` "Talk me down all the way. I need all the help I can get." (S2)
-> **d05** Seven miles. Five. Four. The controller counts him in. (S2)
-> **d11** At three miles, Atchison has the runway in sight. (S2)
-> **d12** A short runway. A heavy aircraft. One pilot. (S1, S2)
-[ROOM: tyres, reverse thrust, then quiet]
-> **d13** `11:35` At about five to nine, the wheels touch. The aircraft stops on the runway. (S1)
-> **d14** Twenty-two minutes after the bang. (S1)
+> **d03** Atchison sets the wheels down, and the flaps. Everything comes from memory. (S1, S2)
+> **d12** A short runway. A heavy aircraft. And nobody beside him to check a single decision. (S1, S2)
+[DROP MUSIC] [RADIO CARD] [ROOM: radio crackle]
+> **d04** `10:55` "Talk me down all the way. I need all the help I can get." (S2)
+[HOLD 1.5 s, picture: the radar screen; the range ring closing] [MUSIC IN: one low pulse per call]
+> **d05** Seven miles. (S2)
+> **d05b** Five. (S2)
+> **d05c** Four. (S2)
+[Picture: the runway, small, through the open window frame]
+> **d11** `11:15` Three miles. [BEAT 1 s] He can see the runway. (S2)
+[HOLD 2 s: approach, no words. ROOM: wind, then tyres, reverse thrust, then quiet]
+> **d13** `11:30` The wheels touch. The aircraft stops on the runway. (S1)
+> **d14** Twenty-two minutes after the window left. (S1)
+<!-- v3: the approach is given room (creator's review): one call per line, pictures carry the gaps. -->
 [RADIO CARD]
 > **d15** The controller tells him: "Fantastic approach." (S2)
 [HOLD 2.5 s] [MIDROLL]
@@ -274,6 +294,9 @@ back (the sentence) carries to the last minute.
 > **a08** `12:50` So the report did not stop at one tired man on one bad night. (S1)
 > **a09** It said his shortcuts were probably not new. And that his managers had never directly watched how a shift manager worked. (S1)
 > **a10** Shown the full list of his mistakes, he had an explanation for each one. (S1)
+> **a10b** And for this job, the rules asked for no second inspection, and no test on the ground. (S1)
+> **a10c** So on that night, the only check on those bolts was one sentence, across a counter. (S1)
+<!-- v3: a10b–a10c carry the responsibility point before the close: the engineer signed the job and the system had no backstop; the storeman is not blamed (creator's review). -->
 > **a11** `13:10` Nigel Ogden later spoke of post-traumatic stress. He stopped flying. (S6, S16)
 > **a12** Alastair Atchison was commended by the Queen. (S4)
 > **a13** He chose not to take part in the television programme made about that morning. What we have of him are his words, in the transcript. (S2, S16)
@@ -291,9 +314,10 @@ back (the sentence) carries to the last minute.
 [ROOM: the store, a strip light humming] [POV: across the counter, a bolt in an open hand]
 > **e03** `13:55` You have worked in this store for sixteen years. (S1)
 > **e04** The man in front of you runs the shift. He has thirty-three years of service. He is holding the wrong bolt. (S1)
-> **e05** You have told him. He has decided. (S1)
+> **e05** You have told him. He has decided. And nobody else is going to check. (S1)
 [QUESTION]
 > **e06** Do you say it again?
+<!-- v3: nothing is spoken after the question. The reviewer's closing paragraph ("There should have been checks…") is covered by a08–a10c before the Rewind, so the film still ends on the question and silence (house ending). -->
 [BEAT 3 s] [QUESTION CARD: "Say it twice, or let it go?" · "Tell us in the comments."]
 
 <!-- CREATOR APPROVES WORDING: closing ask (separate, swappable take) -->
