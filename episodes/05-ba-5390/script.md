@@ -1,7 +1,7 @@
 # Script: British Airways Flight 5390, 10 June 1990: the sentence said once
 
 Status: **v4, FINAL for production** (creator: "the one you give next will be the final one"). Two things still hold
-recording of single lines: k20–k21 (Ogden's quotes, [VERIFY S15], fallback written) and z01 (next-episode tease).
+recording of single lines: k20–k21 (Ogden's quotes, [VERIFY S15], fallback written) and a11 ([VERIFY S15], fallback a11f). z01 is settled (14 Dec 2026): a subscribe line only.
 **v3 → v4 (second outside review; taken):** c06 "halfway out through the windscreen opening"; p03 "one warning… It
 was given. Once."; c07 "about" with an on-screen "reported at 18,000 ft"; n11b the parts catalogue he did not open;
 n20 "at least fifty"; n22 the labels he did not read; n25 the six old bolts put back; k20–k22 Ogden's recollection
@@ -255,7 +255,7 @@ back (the sentence) carries to the last minute.
 [MUSIC IN: sorrow, very low] [Picture: the steward's hands on two ankles]
 > **k18** `9:30` The report is exact about this. The co-pilot and the men holding the captain had each decided, on their own, that his survival was "highly improbable". (S1)
 > **k19** Their arms are giving out. (S1)
-<!-- v4, [VERIFY S15]: k20–k22 below use Nigel Ogden's words as given in the reviewer's reading of the Sydney Morning Herald interview (5 Feb 2005). We have NOT read that text ourselves. The creator must confirm the two quotes word for word before these lines are recorded. On-screen tag for all three: "Nigel Ogden · 2005 interview · his later recollection". -->
+<!-- v4, [VERIFY S15]: k20–k22 below use Nigel Ogden's words as given in the reviewer's reading of the Sydney Morning Herald interview (5 Feb 2005). We have NOT read that text ourselves. The creator must confirm the two quotes word for word before these lines are recorded. On-screen tag for all three: "Nigel Ogden · 2005 interview · his later recollection". Source (S15): Nigel Ogden, 'This is your captain screaming', The Sydney Morning Herald, 5 February 2005. Wording not yet checked by us against the original page. Both variants are recorded (creator, 14 Dec 2026). -->
 > **k20** Fifteen years later, Ogden remembered one of the others saying: "We're going to have to let him go." [VERIFY S15]
 > **k21** And he remembered his answer. "I'll never do that." [VERIFY S15]
 > **k22** None of this is in the official report. The report records what they believed. And what they did. (S1)
@@ -314,9 +314,8 @@ back (the sentence) carries to the last minute.
 > **a10b** And for this job, the rules asked for no second inspection, and no pressure test on the ground. (S1)
 > **a10c** The first real test of that windscreen came in the air, with passengers on board. (S1)
 <!-- v3: a10b–a10c carry the responsibility point before the close: the engineer signed the job and the system had no backstop; the storeman is not blamed (creator's review). -->
-> **a11** `13:10` Nigel Ogden went back to work. He later spoke of post-traumatic stress, and retired early, in 2001. [VERIFY S15] (S6, S11)
-<!-- Fact-check 14 Dec 2026 (factcheck.md): "went back to work" is in S6; post-traumatic stress and "retired early, in 2001" are NOT in S6–S9, only in Wikipedia (citing the unread SMH, S15) and a blog. Confirm in the same SMH read as k20–k21. FALLBACK if not confirmed (S6 only; wording needs the creator's approval), recorded as a11f: "Nigel Ogden went back to flying. Years later, he left the airline, and went to work for the Salvation Army." (S6) -->
-
+> **a11** `13:10` Nigel Ogden returned to work after a break. He later retired from the airline on health grounds. By 2005, he was working as a night watchman at a Salvation Army hospital. [VERIFY S15] (S6, S15)
+<!-- Creator's wording, 14 Dec 2026 (v4 track). Fact-check (factcheck.md): only "went back to work" is in a source we have read (S6); the rest rests on S15. FALLBACK for the fully sourced track, recorded as a11f: "Nigel Ogden went back to work." (S6) -->
 > **a12** Alastair Atchison was commended by the Queen. (S4)
 > **a13** He chose not to take part in the television programme made about that morning. What we have of him are his words, in the transcript. (S2, S16)
 <!-- CREATOR APPROVES WORDING -->
@@ -340,7 +339,8 @@ back (the sentence) carries to the last minute.
 [BEAT 3 s] [QUESTION CARD: "Do you say it again?" · small: "Tell us in the comments."]
 
 <!-- CREATOR APPROVES WORDING: closing ask (separate, swappable take) -->
-> **z01** `14:10` Next on Decision Altitude: [NEXT EPISODE, one-line hook]. Subscribe, so you're there for the next decision.
+> **z01** `14:10` Subscribe, so you're there for the next decision.
+<!-- Creator, 14 Dec 2026: no spoken next-episode tease. The end screen carries the next episode. z01 is a separate, swappable last take. -->
 [END SCREEN 20 s: silent Subscribe slot + next episode. No memorial card: nobody died.]
 
 ---
@@ -356,6 +356,7 @@ back (the sentence) carries to the last minute.
 - Radio lines (c05, d02, k16, d04, d15 and the two quote cards): flat, unhurried, slightly lower; radio filter in the
   mix. They are never acted.
 - [LOW] once only, at l08.
+- The flight number is spoken "five three nine zero" everywhere (creator, 14 Dec 2026); on screen it stays "BA 5390".
 
 ## Sound and music (words drive the music)
 - **Motif:** a single torque-screwdriver click. Heard at n27 (seems to tighten), doubled and wrong at n28 (slip), and
@@ -369,6 +370,6 @@ back (the sentence) carries to the last minute.
 1. Creator rewrites: cold open, n07–n18, k18–k23, e01–e06. Creator approves: p01–p03, s11–s12, u01, a14–a16, z01.
 2. Ogden's quotes (x03, x12) reach us through The Telegraph; the Sydney Morning Herald original is still to be read by hand.
 3. a04 "five months" and a11 rest on press and the 2005 programme: fact-check.
-4. Next-episode line (z01).
+4. Done (14 Dec 2026): z01 is the subscribe line only; the end screen carries the next episode.
 5. shots.md was planned on v1: lines k14 and d02 moved and d03–d11 re-ordered in v2 (ids unchanged).
 6. Read every line aloud (rule 14).

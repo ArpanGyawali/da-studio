@@ -63,6 +63,9 @@ calls and the Rewind, where the shot plan already assumed it.
 - Two narration tracks exist: v4 (Ogden's recollection) and the fallback for k20–k22. They differ only between k19
   and k23; everything before k20 has identical times.
 
+- z01 ("Subscribe, so you're there for the next decision.") is the last line of both tracks, after the 3.6 s of
+  silence that follows the question (e06 BEAT 3). It is a separate take, so it can be moved or dropped in the edit.
+
 ## Not changed
 
 The script's words. These are timing changes only. If the creator rejects one, change the `proposed` cell in

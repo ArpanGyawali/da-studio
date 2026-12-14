@@ -205,6 +205,13 @@ repeat them. Fix the dossier before Shorts are cut from it.
 No spoken wording was changed: the check found no line that is provably wrong, only three that are not yet supported.
 1. **a11**: source tag `(S6, S11; fact-check)` replaced by `[VERIFY S15] (S6, S11)`, and a comment added under it with
    the reason and the S6-only fallback. The fallback is recorded as **a11f** (wording needs the creator's approval).
+2. **Creator's decisions, 14 Dec 2026 (after this check):** a11 reworded by the creator for the v4 track ("returned to
+   work after a break… retired from the airline on health grounds… By 2005… night watchman at a Salvation Army
+   hospital"): still `[VERIFY S15]`, since "after a break", "health grounds" and "night watchman … hospital" are not in a
+   source we have read (S6 has only "continued with BA until leaving the industry to work for the Salvation Army").
+   a11f (sourced track) is now only "Nigel Ogden went back to work." (S6 ✅). z01 is now "Subscribe, so you're there
+   for the next decision." (no fact). The flight number is spoken "five three nine zero".
+
 Nothing else. The optional polish items were not applied (they are the creator's call).
 
 ## Verdict

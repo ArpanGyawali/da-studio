@@ -35,7 +35,7 @@ def words(n):
 
 def norm(s):
     s = s.lower().replace("-", " ").replace(",", "").replace("%", " percent")
-    s = s.replace("5390", "fifty three ninety").replace("1.8", "one point eight").replace("2/3", "two thirds")
+    s = s.replace("5390", "five three nine zero").replace("1.8", "one point eight").replace("2/3", "two thirds")
     s = re.sub(r"(\d{1,2}):(\d\d)", lambda m: words(int(m[1])) + " " + words(int(m[2])), s)
     s = re.sub(r"(\d+)(st|nd|rd|th)\b", lambda m: {"10": "tenth"}.get(m[1], m[0]), s)
     s = re.sub(r"\d+", lambda m: words(int(m.group())), s)

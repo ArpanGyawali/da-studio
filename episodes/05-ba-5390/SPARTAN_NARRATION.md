@@ -66,6 +66,7 @@ Nothing was rendered on the laptop. No GPU work has been done yet.
 | `timeline_en_v1.parts.csv` | `voice/` | the five lines recorded in two parts, part by part |
 | `picks_en_v1.csv`, `takes_en_v1.csv` | `voice/` | which take was chosen; the word check of every take |
 | `pick_report_en_v1.txt` | `voice/` | lines where every take has word errors: listen to these first |
+| `out/picks/ep05_en_v1/z01.wav` | bulk folder | the closing subscribe line as its own take (it is also the last line of both tracks, 3.6 s after the question) |
 | all takes, trimmed takes, picks | bulk folder `out/vox`, `out/clean`, `out/picks` | keep until the episode is published |
 
 Bulk folder: `/data/gpfs/projects/punim0406/da_render/ep05/voice/`.
@@ -99,4 +100,4 @@ The same join also runs on the laptop in seconds once the picked takes are there
 
 ## Not included
 
-z01 (next-episode line, wording pending), the Hindi track, the mix and the edit.
+The Hindi track, the mix and the edit.

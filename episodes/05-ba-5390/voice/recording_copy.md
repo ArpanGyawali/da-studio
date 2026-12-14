@@ -8,9 +8,10 @@ Do not hand-edit; edit `script.md` and re-run. The planned pauses are in `../pau
 - `inside` = a planned silence inside the line: the line is recorded in two parts, split at that point.
 - **Two variants of k20–k22 are both recorded.** v4: k20, k21, k22, k20x (Ogden's recollection, still
   [VERIFY S15]). Fallback: k20f, k21f, k22f (replace k20, k21, k22 and k20x). Only one set goes in the film.
-- **a11 is also recorded twice:** a11 (v4, [VERIFY S15]: post-traumatic stress and 2001 are not in any source
-  we have read) and a11f (The Telegraph only; wording needs the creator's approval). See `../factcheck.md`.
-- z01 (next-episode tease) is not here: wording pending; record last as a separate take.
+- **a11 is also recorded twice:** a11 (v4 track, the creator's wording, still [VERIFY S15]) and a11f (the fully
+  sourced track: only what The Telegraph supports). See `../factcheck.md`.
+- z01 (the subscribe line) is the last take, separate and swappable. There is no spoken next-episode tease.
+- The flight number is spoken "five three nine zero"; on screen it stays "BA 5390".
 
 
 ## 1 Cold open · mood: cold
@@ -26,7 +27,7 @@ Do not hand-edit; edit `script.md` and re-run. The planned pauses are in `../pau
 | c03 |  | Eighty-four of them were holding the window in front of the captain. |  |  |
 | p01 |  | Eighty-seven people are on that aircraft. |  |  |
 | p02 |  | They are in the hands of a co-pilot heading for a runway he does not know. |  |  |
-| p03 |  | This is the story of British Airways Flight fifty-three ninety. And of one warning that might have stopped it. // It was given. Once. | [PAUSE] | [HOLD 2] |
+| p03 |  | This is the story of British Airways Flight five three nine zero. And of one warning that might have stopped it. // It was given. Once. | [PAUSE] | [HOLD 2] |
 
 ## 2 An ordinary Sunday · mood: setup
 
@@ -184,8 +185,8 @@ Do not hand-edit; edit `script.md` and re-run. The planned pauses are in `../pau
 | a10 |  | Shown the full list of his mistakes, he had an explanation for each one. |  |  |
 | a10b |  | And for this job, the rules asked for no second inspection, and no pressure test on the ground. |  |  |
 | a10c |  | The first real test of that windscreen came in the air, with passengers on board. |  |  |
-| a11 |  | Nigel Ogden went back to work. He later spoke of post-traumatic stress, and retired early, in two thousand and one. |  |  |
-| a11f | FALLBACK | Nigel Ogden went back to flying. Years later, he left the airline, and went to work for the Salvation Army. |  |  |
+| a11 |  | Nigel Ogden returned to work after a break. He later retired from the airline on health grounds. By two thousand and five, he was working as a night watchman at a Salvation Army hospital. |  |  |
+| a11f | FALLBACK | Nigel Ogden went back to work. |  |  |
 | a12 |  | Alastair Atchison was commended by the Queen. |  |  |
 | a13 |  | He chose not to take part in the television programme made about that morning. What we have of him are his words, in the transcript. |  |  |
 | a14 |  | And the picture you may have seen, of a pilot hanging from a cockpit window? |  |  |
@@ -202,3 +203,4 @@ Do not hand-edit; edit `script.md` and re-run. The planned pauses are in `../pau
 | e04 |  | The man in front of you runs the shift. He has thirty-three years of service. He is holding the wrong bolt. |  |  |
 | e05 |  | You have told him. He has decided. The job will carry his signature, not yours. |  |  |
 | e06 | QUESTION | Do you say it again? |  | [BEAT 3] |
+| z01 |  | Subscribe, so you're there for the next decision. |  |  |

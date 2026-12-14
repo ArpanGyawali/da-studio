@@ -7,7 +7,8 @@ Run: python voice/build_copy.py   (stdlib only). Re-run after any script.md word
   (c08 -> c08.1, c08.2) so the planned silence is exact; TTS respellings applied. assemble_ep05.py joins the parts
   back into one timeline row per id.
 - Variants: k20, k21, k22, k20x are the v4 lines (Ogden's recollection, [VERIFY S15]); k20f, k21f, k22f are the
-  fallback from the script comment (they replace k20, k21, k22 AND k20x). z01 is left out (wording pending).
+  fallback from the script comment (they replace k20, k21, k22 AND k20x). a11 ([VERIFY S15]) has the fallback a11f.
+  z01 (the subscribe line) is the last take, separate and swappable.
 """
 import csv, re
 from pathlib import Path
@@ -18,13 +19,13 @@ SCRIPT = HERE.parent / "script.md"
 ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
 TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
 RESPELL = {"Málaga": "Malaga"}                      # TTS input only
-SKIP = {"z01"}
+SKIP = set()
 RADIO = {"c05", "d02", "k16", "d04", "d15"}         # flat, unhurried, slightly lower; never acted
 FALLBACK = {"k20x": [("k20f", "And they keep holding."),
                      ("k21f", "Later tellings give them a reason: a body let go might hit the wing, or an engine."),
                      ("k22f", "The official report gives no reason. It records what they believed. And what they did.")],
-            # a11 fallback: The Telegraph (S6) only, from factcheck.md; wording needs the creator's approval
-            "a11": [("a11f", "Nigel Ogden went back to flying. Years later, he left the airline, and went to work for the Salvation Army.")]}
+            # a11 fallback: only what The Telegraph (S6) supports (creator, 14 Dec 2026)
+            "a11": [("a11f", "Nigel Ogden went back to work.")]}
 MOODS = {"1": "cold", "2": "setup", "3": "tense", "4": "night", "5": "tense", "6": "tense", "7": "aftermath", "8": "close"}
 
 
@@ -48,7 +49,7 @@ def year(n):
 
 
 def spoken(t):
-    t = t.replace("Flight 5390", "Flight fifty-three ninety")
+    t = t.replace("Flight 5390", "Flight five three nine zero")
     t = re.sub(r"\b(\d{1,2}):(\d{2})\b", lambda m: words(int(m[1])) + " " + ("oh " + ONES[int(m[2])] if int(m[2]) < 10 else below100(int(m[2]))), t)
     t = re.sub(r"\b(20[012]\d|19\d\d)\b", lambda m: year(int(m[1])) if int(m[1]) < 2000 else words(int(m[1])), t)
     t = re.sub(r"\b\d+\b", lambda m: words(int(m[0])), t)
@@ -127,9 +128,10 @@ def main():
            "- `inside` = a planned silence inside the line: the line is recorded in two parts, split at that point.",
            "- **Two variants of k20–k22 are both recorded.** v4: k20, k21, k22, k20x (Ogden's recollection, still",
            "  [VERIFY S15]). Fallback: k20f, k21f, k22f (replace k20, k21, k22 and k20x). Only one set goes in the film.",
-           "- **a11 is also recorded twice:** a11 (v4, [VERIFY S15]: post-traumatic stress and 2001 are not in any source",
-           "  we have read) and a11f (The Telegraph only; wording needs the creator's approval). See `../factcheck.md`.",
-           "- z01 (next-episode tease) is not here: wording pending; record last as a separate take.", ""]
+           "- **a11 is also recorded twice:** a11 (v4 track, the creator's wording, still [VERIFY S15]) and a11f (the fully",
+           "  sourced track: only what The Telegraph supports). See `../factcheck.md`.",
+           "- z01 (the subscribe line) is the last take, separate and swappable. There is no spoken next-episode tease.",
+           "- The flight number is spoken \"five three nine zero\"; on screen it stays \"BA 5390\".", ""]
     last = None
     for r in rows:
         if r["sec"] != last:
