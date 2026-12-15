@@ -1,7 +1,8 @@
 import React from "react";
-import { Composition, Folder } from "remotion";
+import { Composition, Folder, Still } from "remotion";
 import { ITEMS05, type Item05 } from "./items05";
 import { COMPONENTS05 } from "./registry";
+import { Thumb05 } from "./Thumb05";
 
 // Episode 05 (British Airways 5390) graphics, Studio folder Ep05-BA5390.
 // Every composition comes from items05.ts (pure data: id -> component, type, seconds, props;
@@ -58,6 +59,12 @@ export const Ep05Compositions: React.FC = () => {
             {list.map(([id, item]) => one(id, item))}
           </Folder>
         ))}
+      {/* thumbnails, 1280 x 720 (render: node scripts/render-ep05.mjs thumbs) */}
+      <Folder name="Ep05-Thumbs">
+        <Still id="Thumb05-A-22Minutes" component={Thumb05} width={1280} height={720} defaultProps={{ variant: "outside" as const, lines: ["22", "MINUTES"] }} />
+        <Still id="Thumb05-B-Bolt" component={Thumb05} width={1280} height={720} defaultProps={{ variant: "bolt" as const, lines: ["0.66", "mm"] }} />
+        <Still id="Thumb05-C-DontLetGo" component={Thumb05} width={1280} height={720} defaultProps={{ variant: "seat" as const, lines: ["DON'T", "LET GO"] }} />
+      </Folder>
     </Folder>
   );
 };

@@ -2984,5 +2984,118 @@
   },
   "seconds": 4.5,
   "type": "overlay"
+ },
+ "Ep05-Airfield-1": {
+  "component": "Airfield",
+  "props": {
+   "tilt": 38,
+   "drawAt": 0.3,
+   "drawSeconds": 1.6,
+   "labels": [
+    {
+     "key": "pier",
+     "text": "INTERNATIONAL PIER",
+     "at": 2
+    },
+    {
+     "key": "hangar",
+     "text": "HANGAR",
+     "at": 2.6
+    }
+   ],
+   "mover": null,
+   "note": null,
+   "durationSeconds": 6
+  },
+  "seconds": 6,
+  "type": "full"
+ },
+ "Ep05-Airfield-2": {
+  "component": "Airfield",
+  "props": {
+   "tilt": 38,
+   "drawAt": 0.2,
+   "drawSeconds": 1,
+   "labels": [
+    {
+     "key": "hangar",
+     "text": "HANGAR",
+     "at": 1
+    },
+    {
+     "key": "store",
+     "text": "MANNED STORE",
+     "at": 2.6,
+     "tone": "amber"
+    }
+   ],
+   "mover": {
+    "kind": "bolt",
+    "at": 1.6,
+    "seconds": 1,
+    "trail": true
+   },
+   "note": null,
+   "durationSeconds": 6.5
+  },
+  "seconds": 6.5,
+  "type": "full"
+ },
+ "Ep05-Airfield-3": {
+  "component": "Airfield",
+  "props": {
+   "tilt": 38,
+   "drawAt": 0,
+   "drawSeconds": 0.6,
+   "labels": [
+    {
+     "key": "hangar",
+     "text": "HANGAR",
+     "at": 0.3
+    },
+    {
+     "key": "pier",
+     "text": "UNMANNED STORE",
+     "at": 2.6,
+     "tone": "amber"
+    }
+   ],
+   "mover": {
+    "kind": "car",
+    "at": 0.8,
+    "seconds": 2,
+    "trail": true
+   },
+   "note": {
+    "text": "ROUTE APPROX.",
+    "at": 1.6
+   },
+   "durationSeconds": 6.5
+  },
+  "seconds": 6.5,
+  "type": "full"
+ },
+ "Ep05-Final3D": {
+  "component": "Final3D",
+  "props": {
+   "fromNm": 2.6,
+   "toNm": 0.32,
+   "moveAt": 0,
+   "moveSeconds": 6.5,
+   "lengthM": 1723,
+   "label": {
+    "text": "RUNWAY 02",
+    "sub": "1,723 m",
+    "at": 1.2
+   },
+   "tag": {
+    "text": "SCHEMATIC",
+    "at": 0.6
+   },
+   "sway": 40,
+   "durationSeconds": 9
+  },
+  "seconds": 9,
+  "type": "full"
  }
 }

@@ -417,4 +417,16 @@ const QUOTES: Record<string, Item05> = {
   "Ep05-Quote-a02": item("Quote04", "overlay", 4.5, quote("I want to eat.", "as Ogden later told it"), "Ep05-Cards"),
 };
 
-export const ITEMS05: Record<string, Item05> = { ...BOLTS, ...NINETY, ...PRESSURE, ...RADIO, ...SENTENCE, ...HUD, ...CLOCK, ...DECKS, ...MAPS, ...CARDS, ...QUOTES };
+// Birmingham airfield plan (traced from AAIB Appendix B) and the 3D final approach (schematic).
+const AIRFIELD: Record<string, Item05> = {
+  // the plan alone: runways, International Pier (west), hangar (east)
+  "Ep05-Airfield-1": item("Airfield", "full", 6, { tilt: 38, drawAt: 0.3, drawSeconds: 1.6, labels: [{ key: "pier", text: "INTERNATIONAL PIER", at: 2.0 }, { key: "hangar", text: "HANGAR", at: 2.6 }], mover: null, note: null }, "Ep05-Maps"),
+  // #50 (n13): one old bolt goes from the aircraft in the hangar bay to the manned store beside it
+  "Ep05-Airfield-2": item("Airfield", "full", 6.5, { tilt: 38, drawAt: 0.2, drawSeconds: 1.0, labels: [{ key: "hangar", text: "HANGAR", at: 1.0 }, { key: "store", text: "MANNED STORE", at: 2.6, tone: "amber" }], mover: { kind: "bolt", at: 1.6, seconds: 1.0, trail: true }, note: null }, "Ep05-Maps"),
+  // #55 (n21): he drives across the airfield to the store under the pier; the route is not in the report
+  "Ep05-Airfield-3": item("Airfield", "full", 6.5, { tilt: 38, drawAt: 0, drawSeconds: 0.6, labels: [{ key: "hangar", text: "HANGAR", at: 0.3 }, { key: "pier", text: "UNMANNED STORE", at: 2.6, tone: "amber" }], mover: { kind: "car", at: 0.8, seconds: 2.0, trail: true }, note: { text: "ROUTE APPROX.", at: 1.6 } }, "Ep05-Maps"),
+  // new, for the final approach (#88-#94): a low camera flying down to the short runway
+  "Ep05-Final3D": item("Final3D", "full", 9, { fromNm: 2.6, toNm: 0.32, moveAt: 0, moveSeconds: 6.5, lengthM: 1723, label: { text: "RUNWAY 02", sub: "1,723 m", at: 1.2 }, tag: { text: "SCHEMATIC", at: 0.6 }, sway: 40 }, "Ep05-Maps"),
+};
+
+export const ITEMS05: Record<string, Item05> = { ...BOLTS, ...NINETY, ...PRESSURE, ...RADIO, ...SENTENCE, ...HUD, ...CLOCK, ...DECKS, ...MAPS, ...CARDS, ...QUOTES, ...AIRFIELD };

@@ -1,5 +1,6 @@
 import type React from "react";
 import { Quote04 } from "../Ep04/Cards04";
+import { Airfield, Final3D } from "./Airfield";
 import { BoltCompare, BoltNut, BoltPhoto, Countersink, Drawer, ThreeBolts, TorqueScale } from "./Bolts";
 import { Cues, Eighty7, EmptyFrame, Fiche, Fleet, Lines05, Roster, ShiftRisk, Stamp05, TechLog, TwoNights } from "./Cards05";
 import { Attitude, Decomp, FlightDeck, GearFlap, SideCut } from "./FlightDeck";
@@ -44,6 +45,8 @@ export const COMPONENTS05: Record<string, React.FC<any>> = {
   Route05,
   Runways,
   Approach,
+  Airfield,
+  Final3D,
   // cards
   Quote04, // shared quote card (Ep04): the Ogden recollection cards and "I want to eat"
   ShiftRisk,

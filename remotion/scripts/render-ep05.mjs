@@ -69,6 +69,18 @@ const serveUrl = await bundle({
   entryPoint: path.join(root, "src/index.ts"),
   publicDir: path.join(root, "public"),
 });
+if (mode === "thumbs") {
+  // The three 1280 x 720 thumbnails, each also at 320 x 180 (the size it is judged at on a phone).
+  const dir = path.join(OUT, "thumbs");
+  fs.mkdirSync(dir, { recursive: true });
+  for (const id of ["Thumb05-A-22Minutes", "Thumb05-B-Bolt", "Thumb05-C-DontLetGo"].filter((i) => i.includes(filter))) {
+    const c = await selectComposition({ serveUrl, id });
+    await renderStill({ composition: c, serveUrl, output: path.join(dir, `${id}.jpg`), inputProps: c.props, imageFormat: "jpeg", jpegQuality: 93 });
+    await renderStill({ composition: c, serveUrl, output: path.join(dir, `${id}_320.jpg`), inputProps: c.props, scale: 0.25, imageFormat: "jpeg", jpegQuality: 90 });
+    log("thumb", id);
+  }
+  process.exit(0);
+}
 // selectComposition per id: getCompositions() would evaluate every episode's metadata
 // (ep01/ep02 read audio files that are not on every machine).
 const comps = [];
