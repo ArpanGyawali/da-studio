@@ -214,8 +214,8 @@ const HUD: Record<string, Item05> = {
   "Ep05-HUD-Dive": item("Hud05", "overlay", 14, hud([key(0, T0, 17300), key(1, T0, 17300), key(10.5, hms(8, 35, 28), 11000), key(14, hms(8, 35, 28), 11000)], { showSeconds: true }), "Ep05-HUD"),
   // u01: snaps back on and counts up to 17,300 at 08:33
   "Ep05-HUD-u01": item("Hud05", "overlay", 5, hud([key(0, T0, 0), key(1.5, T0, 17300), key(5, T0, 17300)], { inAt: 0 }), "Ep05-HUD"),
-  // k03-k11: about 10,000 ft (FL100)
-  "Ep05-HUD-FL100": item("Hud05", "overlay", 12, hud([key(0, hms(8, 36), 10000, true), key(12, hms(8, 39), 10000, true)]), "Ep05-HUD"),
+  // k03-k11: about 11,000 ft (App A: "maintaining one one zero" at about 08:34 and 08:40)
+  "Ep05-HUD-FL110": item("Hud05", "overlay", 12, hud([key(0, hms(8, 36), 11000, true), key(12, hms(8, 39), 11000, true)]), "Ep05-HUD"),
   // d02 / k15-k17: about 6,000 ft
   "Ep05-HUD-6000": item("Hud05", "overlay", 10, hud([key(0, hms(8, 44, 30), 6000, true), key(10, hms(8, 45, 30), 6000, true)]), "Ep05-HUD"),
   // k23

@@ -86,7 +86,7 @@ one time per word once the narration exists.
 ### 4. HUD and clocks (`Hud.tsx`, `Cards05.tsx`)
 | Composition id | Shot | Component · main props | Status |
 | --- | --- | --- | --- |
-| `Ep05-HUD-Climb`, `-Frozen`, `-Dive`, `-u01`, `-FL100`, `-6000`, `-5500`, `-ToFinal`, `-Kick`, `-Approach`, `-Land` | ch. 3, 5, 6 | `Hud05` · `keys[{at,clock,alt,approx}]`, `frozen[{from,to}]`, `showSeconds`, `roundTo`, `place` | ok |
+| `Ep05-HUD-Climb`, `-Frozen`, `-Dive`, `-u01`, `-FL110`, `-6000`, `-5500`, `-ToFinal`, `-Kick`, `-Approach`, `-Land` | ch. 3, 5, 6 | `Hud05` · `keys[{at,clock,alt,approx}]`, `frozen[{from,to}]`, `showSeconds`, `roundTo`, `place` | ok |
 | `Ep05-TempLabel` | #30b | `TempLabel` · `value`, `note`, `at` | ok |
 | `Ep05-Descent` | #71 | `Descent` · `fromFt`, `toFt`, `clockFrom`, `clockTo`, `speed`, `lamp` | ok |
 | `Ep05-Stamp-Birmingham`, `-Hangar`, `-Store` | #17, #42, #112 | `Stamp05` · `text`, `at` | ok |
@@ -192,9 +192,10 @@ reckoning from heading and speed, and the climb before Didcot is a smooth guess.
 08:41; whether it was flown is not recorded, so it is not drawn. Heights are six times life size. Hence the tag
 `Schematic · height not to scale` on screen.
 
-**To check:** on the radio at 08:40 he says he is "maintaining one one zero" (11,000 ft), so the ribbon is level at
-11,000 ft until then. `HUD-FL100` and `shots.md` show about 10,000 ft for 08:36 to 08:39 (the report's summary says he
-descended to FL100). Do not put `HUD-FL100` over a 3D map shot until one of them is chosen.
+**Height from 08:36 to 08:39: 11,000 ft (creator's decision, 15 Dec 2026).** The co-pilot says "maintaining one one zero" at about
+08:34 and again at about 08:40, and the note at the top of Appendix A has him slowing to 150 kt at FL 110. The report's summary
+(1.1) says he descended to FL100, which is the level he was heading for. `HUD-FL100` is now `HUD-FL110`; `shots.md` (k03-k11)
+still says ~10,000.
 ## Not built
 - **RG_REWIND** (#111): needs the finished clips it rewinds through.
 - **RG_REASON state 1** (fallback only).
