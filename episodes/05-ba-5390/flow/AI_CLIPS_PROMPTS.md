@@ -1,270 +1,280 @@
-# AI clips: prompt sheet for Google Flow / Veo (Episode 05, BA 5390)
+# AI clips: prompt sheet v2 for Google Flow / Veo (Episode 05, BA 5390)
 
-Source: `shots.md`, section "AI clips". Prompts are copied word for word; do not edit them. Clips are listed in priority order: the captain outside and the cold open first.
+**v2, 15 Dec 2026.** Rewritten after the first test take of clip 01: the man was far too big for the aircraft, he came
+out of a side door, and the aircraft looked like a small business jet. Every prompt now locks scale and position in
+numbers, and is written for hard, photoreal, intense footage. **This sheet replaces the prompts in `shots.md`.**
 
 ## How to use this sheet
-1. Paste the prompt into Flow (Veo), 16:9. Generate 2-3 takes of each clip.
-2. Check each take against "Must be true" and "Reject if". Watch it frame by frame for faces, text, logos, marks on skin.
-3. Download the take that passes, upload/save it under a temp name, then rename it to the exact file name shown (in `flow/`).
-4. Each clip is used once in the film (the only repeats are the planned callbacks listed under "Used in"). Log each pick in `flow/CLIP_REVIEW.md`.
+1. **16:9, best quality model, 8 seconds.** Generate 3 takes of each clip. Where a clip needs more than 8 s, use Extend
+   on the chosen take. If Extend drifts, stop at 8 s; the edit covers the rest. Never loop a clip.
+2. **For the two outside shots (clips 01 and 16) make a still first.** Paste the "Still first" prompt into Flow's image
+   tool, make 4 stills, pick the one where the aircraft is clearly a full-size airliner and the man is small, then use
+   that still as the **first frame** (frames to video) with the video prompt. This is the reliable cure for wrong size:
+   the video model keeps the proportions it is given.
+3. Check each take against "Must be true" and "Reject if", frame by frame.
+4. Save the take that passes as the exact file name shown, in `flow/`. Each clip is used once in the film, apart from
+   the planned callbacks under "Used in". Log each pick in `flow/CLIP_REVIEW.md`.
 
-**Count: 18 clips + 2 trials = 20 prompts.** The two trials (`AI_CLIP_T1_FIRE_CREW`, `AI_CLIP_T2_FIELD`) can be skipped: the film has graphic fallbacks. If AI time runs long, cut trials first.
+**Scale test for any outside shot (reject at a glance):** the man's visible upper body must be shorter than the
+cockpit windscreen row is wide, and less than a third of the fuselage's height. A long row of cabin windows must be
+visible. If he could lie across the roof and reach both sides, the take is wrong.
+
+**The real position, for every captain shot:** he comes out through the **front-left cockpit windscreen opening**
+(the forward-facing window in front of the left pilot seat). Every door is shut. From the waist up he is outside, bent
+backwards and pressed against the cockpit roof by the wind. His legs stay inside. He never stands, sits or crawls on
+the aircraft.
+
+**Never in any take:** a face you could recognise, blood or injury, an airline name, logo or registration, readable
+text, a modern glass cockpit.
+
+**Count: 18 clips + 2 trials.** The trials (T1, T2) can be skipped.
 
 ---
 
 ## 1. AI_CLIP_01_CAPTAIN_ROOF
 
-- **Save as:** `flow/AI_CLIP_01_CAPTAIN_ROOF.mp4`
-- **Length / aspect:** 8 s, 16:9
-- **Used in:** Shots #3, #5 (cold open flash-forward, c04a, c06a) and #32 (x08)
-- **Must be true:** Seen from above-behind; small figure on his back across the cockpit roof, head turned away, arms trailing to the tail; two white-sleeved arms reach up out of the empty window; aircraft unmarked.
-- **Reject if:** face visible, front three-quarter view of the nose, figure looks limp or dead, any mark on skin, any airline name or registration.
+- **Save as:** `flow/AI_CLIP_01_CAPTAIN_ROOF.mp4` · 8 s · 16:9
+- **Used in:** shots #3, #5 (cold open) and #32
+- **Must be true:** full-size airliner with a long row of cabin windows; all doors shut; the man's upper body only,
+  out of the front-left windscreen opening, bent back flat on the cockpit roof, small; two white-sleeved arms reach up
+  from inside the opening; face hidden.
+- **Reject if:** he is on a side door, sits, stands or crawls; his whole body is outside; he looks as big as in the
+  first test; a small jet with few windows; face visible; any marking.
 
+**Still first (image tool):**
 ```text
-Full-frame documentary footage, no border, no on-screen text. Air-to-air view from slightly above and behind the left side of a 1960s-design British twin-jet airliner climbing through bright clear morning sky: two engines mounted on the rear fuselage, a high T-tail, plain white and grey paint with no markings. The left front cockpit windscreen panel is missing, leaving a dark empty rectangle. A small figure in a dark pilot's uniform is pressed on his back across the top of the cockpit roof just behind the empty window by the wind, arms trailing back toward the tail, head turned away from the camera, legs disappearing down through the window frame; two arms in white shirt sleeves reach up out of the empty frame toward him. His clothing ripples hard in the slipstream. The figure is small, about one tenth of the frame height; his face is not visible. Far below, hazy green English fields. Steady chase-plane camera with slight drift, warm sun from the right, crisp natural colour of the early 1990s.
+Photorealistic air-to-air photograph, sharp, natural colour, no text. A full-size 1960s British short-haul jet airliner in level flight at altitude, a 100-seat aircraft 32 metres long with a round fuselage 3.4 metres wide, two engines mounted on the rear fuselage, a high T-tail, low swept wings, and a long unbroken row of more than twenty small oval cabin windows along its side. Plain white upper fuselage, bare metal belly, no markings of any kind. Every door is closed. Seen from a chase aircraft 30 metres away, slightly above and behind the left side of the nose, so the frame holds the cockpit, the forward door and the first ten cabin windows. The front-left cockpit windscreen panel is missing: a dark empty opening about 60 centimetres wide. A man in a white pilot's shirt is out through that opening from the waist up, bent backwards and pinned flat against the curved cockpit roof by the wind, arms dragged back toward the tail, head turned away from the camera. His legs are inside the cockpit. He is small against the aircraft: his visible upper body is about 90 centimetres long, shorter than the width of the windscreen row and less than a third of the fuselage height. Two arms in white sleeves reach up out of the opening and grip his belt. Low morning sun, hazy green farmland 5,000 metres below, thin high cloud.
+```
+
+**Video (use the chosen still as first frame):**
+```text
+Photorealistic live-action air-to-air footage, full frame, no border, no text. The same full-size 100-seat airliner, 32 metres long, holds level flight at 500 km/h. The man is out through the front-left cockpit windscreen opening from the waist up, bent backwards and pinned flat against the cockpit roof; he stays exactly this size and in this position, his legs inside the cockpit, every door closed. The slipstream is violent: his white shirt tears and snaps against his back, his arms are dragged straight back toward the tail and shudder, condensation streaks off the window frame. Two arms in white sleeves strain upward out of the opening, gripping his belt, slipping and re-gripping. The aircraft buffets and rolls a few degrees. The chase camera shakes, drifts slowly closer along the left side, long lens, natural motion blur, hard low sunlight glinting on rivets and panel lines. His face is never visible. Audio: deafening wind and jet roar only, no music, no voices.
 ```
 
 ## 2. AI_CLIP_02_CAPTAIN_INSIDE
 
-- **Save as:** `flow/AI_CLIP_02_CAPTAIN_INSIDE.mp4`
-- **Length / aspect:** 9 s, 16:9
-- **Used in:** Shots #6 (cold open, c06b) and #36 (x12)
-- **Must be true:** Forearms in white sleeves locked round the waist of a man whose upper half is outside; only his dark trousers and belt inside; no face anywhere.
-- **Reject if:** any face, any mark on skin, modern glass cockpit, readable text.
+- **Save as:** `flow/AI_CLIP_02_CAPTAIN_INSIDE.mp4` · 9 s · 16:9
+- **Used in:** shots #6 (cold open) and #36
+- **Must be true:** white-sleeved forearms locked round the waist of a man whose upper half is outside the front-left
+  windscreen opening; only his dark trousers and belt inside; no face.
+- **Reject if:** any face, a door instead of the windscreen, modern screens, readable text, any mark on skin.
 
 ```text
-Full-frame documentary footage, no border, no on-screen text. Inside a cramped airliner cockpit of around 1990 with round analogue dials, camera low behind the left pilot seat looking forward. The left windscreen is gone: an empty frame filled with bright white-blue sky, wind roaring in. In the foreground two forearms in white shirt sleeves, seen from behind with the holder's head out of frame, are locked around the waist of a man whose upper half is outside through the window opening; only his dark uniform trousers and belt are inside the cockpit. Charts, papers and small debris stream past toward the camera; the control column shakes. No faces are visible anywhere. Handheld, shaking with the airflow, hard daylight.
+Photorealistic live-action footage, full frame, no border, no text. Inside the cramped two-seat cockpit of a 1960s British jet airliner, around 1990: grey metal panels, round analogue dials, worn paint, toggle switches. Camera low behind the left pilot seat, looking forward, wide lens. The front-left windscreen panel is gone: an empty frame about 60 centimetres wide, blinding white-blue sky beyond, a 500 km/h wind howling through it. A steward kneels across the left seat with his back to the camera, head out of frame, both forearms in white shirt sleeves locked around the waist of a man whose whole upper body is outside through that opening; only the man's dark uniform trousers, belt and shoes are inside, his legs jammed against the control column. The steward's arms shake with effort; his sleeves and the trouser cloth whip violently. Charts, paper and dust blast toward the camera; the control column judders; loose straps flail. Handheld, shaking hard, hard daylight, deep shadows, natural motion blur, fine dust in the light. No faces anywhere. Audio: roaring wind only.
 ```
 
 ## 3. AI_CLIP_07_ANKLES
 
-- **Save as:** `flow/AI_CLIP_07_ANKLES.mp4`
-- **Length / aspect:** 11 s, 16:9
-- **Used in:** Shots #7-8 (cold open, c08a/c08b), #83 (k19) and #84c (k20x)
-- **Must be true:** Dark trousers and socks run up and out of an empty windscreen frame; two hands grip the ankles; the knuckles tighten and re-grip once; locked-off camera; no face.
-- **Reject if:** any face, trousers look limp or lifeless, any mark on skin, camera moves.
+- **Save as:** `flow/AI_CLIP_07_ANKLES.mp4` · 11 s (8 + Extend) · 16:9
+- **Used in:** shots #7–8 (cold open), #83 and #84c
+- **Must be true:** legs in dark trousers run up and out of the empty front-left windscreen frame; two hands grip the
+  ankles; the knuckles whiten, slip and re-grip once; camera locked off; no face.
+- **Reject if:** any face, limp or lifeless legs, any mark on skin, the camera moves.
 
 ```text
-Full-frame documentary footage, no border, no on-screen text. Close shot low in an airliner cockpit of around 1990: a pair of legs in dark uniform trousers and dark socks runs from beside the control column up and out through an empty windscreen frame into bright sky. Two hands grip the ankles firmly; the holder's forearms in white shirt sleeves come from the lower left, and a lap-belt strap crosses the bottom of the frame where he sits strapped into a fold-down seat. The trouser cloth snaps in the wind; the knuckles tighten and re-grip once. No faces, nothing else in frame. Locked-off camera, hard daylight.
+Photorealistic live-action footage, full frame, no border, no text. Extreme close shot, low in the cockpit of a 1960s jet airliner around 1990, grey metal and analogue dials out of focus behind. A pair of legs in dark uniform trousers, dark socks and black shoes runs from beside the control column up and out through the empty front-left windscreen frame into glaring sky. Two bare hands clamp the ankles with all their strength: knuckles white, tendons standing out, forearms in white shirt sleeves trembling, coming from the lower left. A lap-belt strap is pulled tight across the bottom of the frame. The trouser cloth snaps like a flag in the wind; the hands slip a centimetre, then clamp down again harder. Shallow depth of field, sharp skin and fabric texture, hard side light, locked-off camera, the whole frame vibrating slightly with the airframe. No faces. Audio: roaring wind only.
 ```
 
 ## 4. AI_CLIP_05_SEAT_EMPTY
 
-- **Save as:** `flow/AI_CLIP_05_SEAT_EMPTY.mp4`
-- **Length / aspect:** 8 s, 16:9
-- **Used in:** Shots #1-2 (cold open, darkened behind the c05 radio card) and #31 (x07)
-- **Must be true:** Left seat empty with harness straps whipping; empty windscreen frame with mist streaming out; right-hand pilot only as shoulder and one hand from behind, no face.
-- **Reject if:** a person in the left seat, any face, modern glass cockpit, straps not moving.
+- **Save as:** `flow/AI_CLIP_05_SEAT_EMPTY.mp4` · 8 s · 16:9
+- **Used in:** shots #1–2 (cold open, behind the radio card) and #31
+- **Must be true:** left seat empty, harness straps whipping; empty front-left windscreen frame with mist streaming
+  out; the right-hand pilot only as a shoulder and one hand from behind.
+- **Reject if:** anyone in the left seat, any face, modern screens, straps not moving.
 
 ```text
-Full-frame documentary footage, no border, no on-screen text. The left pilot seat of an airliner cockpit of around 1990, seen from just behind and to the right: the seat is empty, its released shoulder harness straps whipping in a violent wind. The windscreen in front of it is an empty frame of white sky; white condensation mist streams out through the opening. A broken cockpit door panel lies across the radio and navigation console between the seats. At the right edge of the frame, the shoulder and one hand of the right-hand pilot on his controls, seen from behind, face not visible. The only other movement is wind, straps, mist and blowing papers. Handheld, shaking.
+Photorealistic live-action footage, full frame, no border, no text. The cockpit of a 1960s British jet airliner around 1990, grey metal panels and round analogue dials, seen from just behind and to the right of the left pilot seat. The seat is empty. Its released shoulder harness straps thrash and crack in a violent wind. The front-left windscreen panel in front of it is gone: an empty frame of white sky, and thick white condensation mist is being sucked out through it in fast streams. A broken cockpit door panel lies across the radio console between the two seats. Paper, dust and a loose headset whirl through the air. At the right edge of frame, the shoulder and one hand of the right-hand pilot gripping his control column, seen from behind, knuckles tight, face not visible. Handheld, shaking hard, hard cold daylight, natural motion blur. Audio: explosive roaring wind only.
 ```
 
 ## 5. AI_CLIP_06_THROTTLES
 
-- **Save as:** `flow/AI_CLIP_06_THROTTLES.mp4`
-- **Length / aspect:** 14 s, 16:9
-- **Used in:** Shots #4 (cold open, first 3 s, c04b) and #37 (x13-x14)
-- **Must be true:** First 3 s: right hand resting on two throttle levers, calm; then hand pulls both fully back, horizon tilts into a dive, camera ends on a swinging oxygen mask; no face.
-- **Reject if:** face visible, pilot's left hand or wrong hand on throttles, the pull starts before 3 s, mask worn or touched.
+- **Save as:** `flow/AI_CLIP_06_THROTTLES.mp4` · 14 s (8 + Extend) · 16:9
+- **Used in:** shots #4 (cold open, first 3 s) and #37
+- **Must be true:** first 3 s the right hand rests on two throttle levers; then it pulls both fully back and the
+  horizon rises as the nose drops; ends on an oxygen mask swinging in its holder, untouched; no face.
+- **Reject if:** face visible, the pull starts before 3 s, the mask is worn or touched.
 
 ```text
-Full-frame documentary footage, no border, no on-screen text. Cockpit of an airliner of around 1990, from behind and to the right of the right-hand pilot seat: for the first three seconds a pilot's right hand rests on two throttle levers on the centre console, bright white sky beyond the windscreen, the seat to his left out of focus; then the hand grips the levers and pulls them fully back. Outside the windscreen the horizon tilts and rises steeply as the nose pushes down into a dive; wind roars in from the left, papers fly across the cockpit. The camera tilts down to an oxygen mask hanging in its holder beside the seat, swinging, untouched. Only the pilot's right arm, shoulder and the back of his headset are visible; his face is never visible. Handheld, hard light.
+Photorealistic live-action footage, full frame, no border, no text. Cockpit of a 1960s jet airliner around 1990, from behind and to the right of the right-hand pilot seat. For the first three seconds a pilot's right hand rests on two worn metal throttle levers on the centre console, bright white sky through the windscreen, wind tearing in from the missing window on the left, his white sleeve rippling. Then the hand closes and hauls both levers fully back in one hard movement. Through the windscreen the horizon swings up steeply as the nose drops into a fast descent; loose paper streams across the cockpit; the panel shakes. The camera tilts down to an oxygen mask hanging in its holder beside the seat, swinging hard, untouched. Only his right arm, shoulder and the back of his headset are ever visible. Handheld, hard light, natural motion blur, sharp detail on the worn levers. Audio: roaring wind only.
 ```
 
 ## 6. AI_CLIP_08_SIDE_WINDOW
 
-- **Save as:** `flow/AI_CLIP_08_SIDE_WINDOW.mp4`
-- **Length / aspect:** 8 s, 16:9
-- **Used in:** Shot #39 (x16)
-- **Must be true:** Shape pressed on the outside of the side window is blurred cloth and an arm, never sharp; two hands inside pull the frame; focus stays on the frame edge.
-- **Reject if:** the outside shape becomes sharp, any feature or face visible, any mark on skin.
+- **Save as:** `flow/AI_CLIP_08_SIDE_WINDOW.mp4` · 8 s · 16:9
+- **Used in:** shot #39
+- **Must be true:** the shape outside the left side window is blurred white cloth and an arm, never sharp; two hands
+  inside reach past it; focus stays on the window frame.
+- **Reject if:** the outside shape turns sharp, any face or feature, any mark on skin.
 
 ```text
-Full-frame documentary footage, no border, no on-screen text. From inside an airliner cockpit of around 1990, a small square side window beside the left seat. Pressed against the outside of the glass is a blurred, indistinct shape of white shirt cloth and an arm, flattened by the wind, entirely out of focus, no features visible. Beyond it, bright sky. In the foreground two hands reach to the window frame and pull hard. Shallow focus that stays on the frame edge and never sharpens on the shape. Handheld, shaking with the airflow.
+Photorealistic live-action footage, full frame, no border, no text. Inside the cockpit of a 1960s jet airliner around 1990: the small square side window beside the left pilot seat, its metal frame scratched and worn, in sharp focus. Pressed against the outside of the glass is a soft, out-of-focus shape of white shirt cloth and an arm, flattened by the wind and shuddering, with no features visible at any moment. Beyond it, glaring sky. In the foreground two hands in white sleeves brace on the window frame, fingers straining. Very shallow depth of field: focus stays on the frame edge and the hands and never reaches the shape outside. Handheld, shaking with the airframe, hard daylight. Audio: roaring wind only.
 ```
 
 ## 7. AI_CLIP_15_KICK
 
-- **Save as:** `flow/AI_CLIP_15_KICK.mp4`
-- **Length / aspect:** 14 s, 16:9
-- **Used in:** Shot #89 (d06-d09)
-- **Must be true:** Legs and ankles held by two hands; nothing moves except the cloth for the first 3 s, then the feet kick twice strongly and the hands grip harder; locked-off camera.
-- **Reject if:** the kick starts before 3 s, a face is visible, the camera moves, a mark on skin.
+- **Save as:** `flow/AI_CLIP_15_KICK.mp4` · 14 s (8 + Extend) · 16:9
+- **Used in:** shot #89
+- **Must be true:** same framing as clip 07 in warmer, hazier light; for 3 s only the cloth moves; then the feet kick
+  twice, hard, and the hands clamp tighter; camera locked off.
+- **Reject if:** the kick starts before 3 s, a face is visible, the camera moves.
+- **Tip:** start it from the last frame of your chosen clip 07 take so the two match.
 
 ```text
-Full-frame documentary footage, no border, no on-screen text. Close shot low in an airliner cockpit of around 1990, warmer, lower morning light than before and haze outside: a pair of legs in dark uniform trousers and dark socks runs from beside the control column up and out through an empty windscreen frame. Two hands in white shirt sleeves grip the ankles; a lap-belt strap crosses the bottom of the frame. For the first three seconds nothing moves except the cloth in the wind. Then the feet jerk and kick twice, strongly, and the hands grip harder. No faces. Locked-off camera.
+Photorealistic live-action footage, full frame, no border, no text. Extreme close shot, low in the cockpit of a 1960s jet airliner around 1990, in warm, low, hazy morning light. A pair of legs in dark uniform trousers, dark socks and black shoes runs from beside the control column up and out through the empty front-left windscreen frame. Two hands in white shirt sleeves hold the ankles; a lap-belt strap is tight across the bottom of the frame. For the first three seconds nothing moves except the cloth fluttering in the wind. Then, suddenly, both feet jerk and kick twice, hard, with real force; the hands are thrown, then clamp down tighter, knuckles white. Shallow depth of field, sharp skin and fabric texture, locked-off camera. No faces. Audio: wind only.
 ```
 
 ## 8. AI_CLIP_18_RUNWAY_FRAME
 
-- **Save as:** `flow/AI_CLIP_18_RUNWAY_FRAME.mp4`
-- **Length / aspect:** 11 s, 16:9
-- **Used in:** Shot #94 (d11)
-- **Must be true:** From behind the left seat through an empty frame (no glass): short runway ahead slowly grows larger; legs held at the ankles along the lower edge; slow level approach.
-- **Reject if:** glass in the frame, any face, readable instruments or text, a fast or steep dive.
+- **Save as:** `flow/AI_CLIP_18_RUNWAY_FRAME.mp4` · 11 s (8 + Extend) · 16:9
+- **Used in:** shot #94
+- **Must be true:** from behind the left seat through the empty frame (no glass), a short runway far ahead grows
+  slowly; legs held at the ankles along the lower edge; a slow, shallow approach.
+- **Reject if:** glass in the frame, any face, readable instruments, a steep dive.
 
 ```text
-Full-frame documentary footage, no border, no on-screen text. From inside an airliner cockpit of around 1990, camera low behind the left pilot seat, looking forward through an empty windscreen frame with no glass in it: hazy warm morning light, green fields, and far ahead and small, a short runway with white markings that slowly grows larger as the aircraft descends toward it. Along the lower edge of the frame a pair of legs in dark uniform trousers runs up and out through the opening, held at the ankles by two hands in white shirt sleeves; the cloth buffets in the wind. No faces, no readable instruments, no text, no logos. Steady with a slight shake, a slow, level approach.
+Photorealistic live-action footage, full frame, no border, no text. Inside the cockpit of a 1960s jet airliner around 1990, camera low behind the left pilot seat, looking forward through the empty front-left windscreen frame, no glass in it. Warm hazy morning light, green English fields and hedgerows sliding beneath, and far ahead, small, a short grey runway with white markings that slowly grows as the aircraft sinks toward it on a shallow approach. Along the lower edge of the frame a pair of legs in dark uniform trousers runs up and out through the opening, held at the ankles by two hands in white sleeves; the cloth buffets. The airframe shudders and rocks in low turbulence. Instruments out of focus and unreadable. Slight handheld shake, natural motion blur on the ground rushing below. No faces. Audio: wind and engine whine only.
 ```
 
 ## 9. AI_CLIP_04_MIST
 
-- **Save as:** `flow/AI_CLIP_04_MIST.mp4`
-- **Length / aspect:** 11 s, 16:9
-- **Used in:** Shot #29 (x05, the bang)
-- **Must be true:** One calm second, then instant white mist, papers fly toward camera, curtain whips; passengers only as backs of heads; no faces, no logos.
-- **Reject if:** any face, readable text or logo, the mist arrives gradually instead of in an instant.
+- **Save as:** `flow/AI_CLIP_04_MIST.mp4` · 11 s (8 + Extend) · 16:9
+- **Used in:** shot #29 (the bang)
+- **Must be true:** one calm second, then white mist fills the cabin in an instant; paper and napkins fly forward at
+  the camera; passengers only as backs of heads.
+- **Reject if:** any face, readable text or logo, the mist builds slowly.
 
 ```text
-Full-frame documentary footage, no border, no on-screen text. Interior of a single-aisle airliner cabin of around 1990, seen from the front galley curtain looking back down the aisle; the passengers are seen only as the backs of heads above the seat backs; a meal trolley stands in the aisle. Calm for one second, then in an instant the whole cabin fills with thick white mist, napkins and papers fly forward toward the camera, the curtain whips, the trolley rattles. No faces visible, no logos, no readable text. Camera locked off, then shaking.
+Photorealistic live-action footage, full frame, no border, no text. The cabin of a single-aisle jet airliner around 1990, patterned cloth seats, overhead lockers, seen from the front galley looking back down the aisle. About eighty passengers are seen only as the backs of heads above the seat backs. A meal trolley stands in the aisle. One calm second. Then, with a violent jolt, the entire cabin fills with dense white mist in a single instant; napkins, papers and plastic cups are ripped forward toward the camera; the galley curtain snaps flat; the trolley jumps and rattles; heads duck down. The mist thins in streaks as it is pulled forward. Camera locked off, then shaking hard. No faces, no logos, no readable text. Audio: one deep bang, then rushing air.
 ```
 
 ## 10. AI_CLIP_03_HARNESS
 
-- **Save as:** `flow/AI_CLIP_03_HARNESS.mp4`
-- **Length / aspect:** 10 s, 16:9
-- **Used in:** Shot #21 (s06-s07)
-- **Must be true:** A hand presses the harness release bar, the shoulder straps slide back off the shoulder over the seat, then the hand eases the lap strap; only hand, white shirt shoulder and seat back.
-- **Reject if:** any face, a four-point harness that looks wrong (straps not released), modern cockpit.
+- **Save as:** `flow/AI_CLIP_03_HARNESS.mp4` · 10 s (8 + Extend) · 16:9
+- **Used in:** shot #21
+- **Must be true:** a hand presses the harness release; both shoulder straps slide back off the shoulders; then the
+  hand loosens the lap strap; only hand, white shirt shoulder and seat back.
+- **Reject if:** any face, the straps stay on, modern cockpit.
 
 ```text
-Full-frame documentary footage, no border, no on-screen text. Bright morning light in the cockpit of an airliner of around 1990 during a calm climb, seen from behind and slightly beside the left pilot seat. A pilot's hand presses the release bar on a four-point harness buckle at his lap; the two shoulder straps slide back off his shoulders over the top of the seat. Then the hand eases the lap strap a little looser. Only the hand, the white shirt shoulder and the seat back are visible; no face. Through the windscreen, blue sky and thin cloud below. Calm, slow push in, quiet.
+Photorealistic live-action footage, full frame, no border, no text. Calm, bright morning in the cockpit of a 1960s jet airliner around 1990 during a smooth climb, seen from behind and slightly beside the left pilot seat. A pilot's hand presses the release on a four-point harness buckle at his lap; the two shoulder straps slide back off his shoulders and retract over the top of the seat. Then the hand eases the lap strap a little looser. Only the hand, a white shirt shoulder with a captain's epaulette and the worn seat back are visible; no face. Through the intact windscreen, blue sky and thin cloud below. Sunlight on worn metal, dust in the light. Slow, steady push in. Audio: quiet engine hum only.
 ```
 
 ## 11. AI_CLIP_10_STORE_COUNTER
 
-- **Save as:** `flow/AI_CLIP_10_STORE_COUNTER.mp4`
-- **Length / aspect:** 16 s, 16:9
-- **Used in:** Shot #51 (n14-n15, push section), #104b (a10b-a10c, locked-off wide section) and the Rewind run
-- **Must be true:** Two men chest to waist, faces out of frame; open palm with one small countersunk bolt; locked-off for 6 s, then a very slow push to the bolt; terminal text unreadable.
-- **Reject if:** any face, readable terminal text, a logo, more than one bolt in the palm, the push starts early.
+- **Save as:** `flow/AI_CLIP_10_STORE_COUNTER.mp4` · 16 s (8 + Extend) · 16:9
+- **Used in:** shots #51, #104b and the Rewind
+- **Must be true:** two men chest to waist, faces out of frame; an open palm with one small countersunk bolt; locked
+  off for 6 s, then a very slow push to the bolt; screen text unreadable.
+- **Reject if:** any face, readable text, a logo, more than one bolt, the push starts early.
 
 ```text
-Full-frame documentary footage, no border, no on-screen text. A small aircraft parts store at night around 1990, harsh white strip light: a counter; on it a beige computer terminal with green text on its screen (unreadable); behind it a tall rotating carousel cabinet of many small labelled drawers. Two men stand either side of the counter, seen only from chest to waist, their faces out of frame. One, in work overalls, holds out an open palm with a single small countersunk steel bolt in it. The other, behind the counter, rests one hand flat on the counter. Camera locked off for six seconds, then a very slow push in to the bolt in the palm. No readable text, no logos.
+Photorealistic live-action footage, full frame, no border, no text. A small aircraft parts store at about four in the morning, around 1990: harsh, slightly green strip light, a scuffed counter, a beige computer terminal glowing with unreadable green characters, and behind it a tall rotating carousel cabinet of hundreds of small metal drawers. Two men stand either side of the counter, seen only from chest to waist, faces out of frame. One, in oil-marked work overalls, holds out an open, grimy palm with a single small countersunk steel bolt lying in it. The other, behind the counter, rests one hand flat on the counter and does not move. Total stillness. Camera locked off for six seconds, then a very slow push in until the bolt in the palm fills the frame, every thread sharp. Shallow depth of field. Audio: strip-light hum only.
 ```
 
 ## 12. AI_CLIP_17_STORE_POV
 
-- **Save as:** `flow/AI_CLIP_17_STORE_POV.mp4`
-- **Length / aspect:** 23 s, 16:9
-- **Used in:** Shots #112-113 (e03-e06)
-- **Must be true:** Across the counter a man chest down holds an open palm with one bolt; almost still for 15 s with a very slow push; then the hand slowly closes around the bolt and lowers out of frame.
+- **Save as:** `flow/AI_CLIP_17_STORE_POV.mp4` · 23 s (8 + two Extends) · 16:9
+- **Used in:** shots #112–113 (the closing question)
+- **Must be true:** across the counter a man seen chest down holds out an open palm with one bolt; almost still, a
+  very slow push; at the end the hand closes on the bolt and lowers out of frame.
 - **Reject if:** any face, the hand closes early, more than one bolt, readable text.
 
 ```text
-Full-frame documentary footage, no border, no on-screen text. Point of view from behind the counter of a small aircraft parts store at night around 1990, harsh strip light. Across the counter, a man in work overalls, seen only from the chest down, holds his open palm out toward the camera with one small countersunk steel bolt in the centre of it. Behind him, out of focus, a tall carousel of small drawers. Almost no movement for fifteen seconds, a very slow push toward the bolt; then the hand slowly closes around the bolt and lowers out of frame. No faces, no readable text.
+Photorealistic live-action footage, full frame, no border, no text. Point of view from behind the counter of a small aircraft parts store at about four in the morning, around 1990, harsh slightly green strip light. Directly across the counter a man in oil-marked work overalls, seen only from the chest down, holds his open, grimy palm out toward the camera with one small countersunk steel bolt in the centre of it. Behind him, out of focus, a tall carousel of small metal drawers. He waits. Almost no movement: a very slow push toward the bolt, his fingers shifting slightly. In the final seconds the hand slowly closes around the bolt and lowers out of frame. Shallow depth of field, sharp skin and metal texture. No faces. Audio: strip-light hum only.
 ```
 
 ## 13. AI_CLIP_16_LANDING
 
-- **Save as:** `flow/AI_CLIP_16_LANDING.mp4`
-- **Length / aspect:** 10 s, 16:9
-- **Used in:** Shot #95 (d13) and the Rewind run
-- **Must be true:** Side long lens: unmarked white-and-grey twin-jet touches down from the left, tyre smoke, reverse thrust, rolls to a stop; cockpit too far to see detail.
-- **Reject if:** any airline name, registration or livery, cockpit detail visible, a crash or fire.
+- **Save as:** `flow/AI_CLIP_16_LANDING.mp4` · 10 s (8 + Extend) · 16:9
+- **Used in:** shot #95 and the Rewind
+- **Must be true:** a full-size unmarked twin-jet with a long row of cabin windows touches down from the left, tyre
+  smoke, slows hard and stops; too far to see the cockpit.
+- **Reject if:** a small business jet, any airline name or registration, cockpit detail visible, fire or a crash.
+- **Tip:** make a still first with the first two sentences, check the aircraft is a full-size airliner, then use it
+  as the first frame.
 
 ```text
-Full-frame documentary footage, no border, no on-screen text. Morning, light haze, a short runway with grass either side near the south coast of England. Long lens from the side: a 1960s-design twin-jet airliner with rear-mounted engines and a high T-tail, plain white and grey paint with no markings, touches down from the left, a puff of tyre smoke, engines roaring in reverse; it rolls and slows to a stop on the runway. The cockpit is too far away to see any detail. Tracking pan, heat shimmer.
+Photorealistic live-action footage, full frame, no border, no text. Hazy summer morning at a small English airport: a short runway with grass either side. Long telephoto lens from 600 metres to the side. A full-size 1960s British jet airliner, 32 metres long, a 100-seat aircraft with a long row of more than twenty cabin windows, two engines on the rear fuselage and a high T-tail, plain white and bare metal with no markings, comes in from the left, nose high, and touches down hard: a burst of blue tyre smoke, the nose drops, the engines bellow in reverse thrust, spray and dust tear off the runway. It slows hard and comes to a stop on the runway. The cockpit is too distant to show any detail. Tracking pan, strong heat shimmer, compressed telephoto perspective. Audio: jet roar in reverse thrust only.
 ```
 
 ## 14. AI_CLIP_09_HANGAR_NIGHT
 
-- **Save as:** `flow/AI_CLIP_09_HANGAR_NIGHT.mp4`
-- **Length / aspect:** 14 s, 16:9
-- **Used in:** Shot #42 (n01-n02)
-- **Must be true:** Night apron under orange floodlights, slow push to a hangar with doors partly open and the nose of a plain twin-jet lit inside; deserted.
-- **Reject if:** any readable sign, logo or name, any person, a modern aircraft or livery.
+- **Save as:** `flow/AI_CLIP_09_HANGAR_NIGHT.mp4` · 14 s (8 + Extend) · 16:9
+- **Used in:** shot #42
+- **Must be true:** night apron under orange floodlights; a slow push to a hangar with doors partly open and the nose
+  of a plain full-size twin-jet lit inside; deserted.
+- **Reject if:** any readable sign or logo, any person, a modern aircraft, a small jet.
 
 ```text
-Full-frame documentary footage, no border, no on-screen text. Night, a plain concrete airport apron under orange sodium floodlights, around 1990. Slow push across the apron toward a large aircraft maintenance hangar with its doors partly open; just inside the doors sits the nose of a 1960s-design twin-jet airliner, plain paint, lit by white strip lights inside. Still air. Deserted; no readable signs, no logos.
+Photorealistic live-action footage, full frame, no border, no text. Three in the morning on a dry concrete airport apron around 1990, orange sodium floodlights, still air, deep black sky. A slow, low push across the empty apron toward a very large aircraft maintenance hangar whose doors stand partly open. Inside, under cold white strip lights, the nose and cockpit of a full-size 1960s jet airliner, plain white and bare metal, towering over a wheeled work platform beside it. Long hard shadows, light spilling out across the concrete, moths in the floodlight beams. Deserted. No signs, no logos. Audio: distant generator hum only.
 ```
 
 ## 15. AI_CLIP_13_NOSE_PLATFORM
 
-- **Save as:** `flow/AI_CLIP_13_NOSE_PLATFORM.mp4`
-- **Length / aspect:** 10 s, 16:9
-- **Used in:** Shot #60 (n29)
-- **Must be true:** Engineer on a wheeled platform set too far to the side of the nose, reaching outside the rail; right hand on the torque screwdriver, left hand covering the bolt head in its socket; face not visible.
-- **Reject if:** face visible, the platform is centred or the rail is not outside his reach, hands the wrong way round.
+- **Save as:** `flow/AI_CLIP_13_NOSE_PLATFORM.mp4` · 10 s (8 + Extend) · 16:9
+- **Used in:** shot #60
+- **Must be true:** the engineer is small against the nose; the platform stands too far to the side; he leans out past
+  the rail; right hand on the screwdriver, left hand over the bolt head; face not visible.
+- **Reject if:** face visible, platform centred, hands the wrong way round, the man too big for the aircraft.
 
 ```text
-Full-frame documentary footage, no border, no on-screen text. Inside an aircraft hangar at night around 1990, white strip lights. From behind and below: an engineer in overalls stands on a wheeled metal work platform set too far to the side of the nose of an old twin-jet airliner. He stretches across the curved nose, outside the platform's safety rail, to reach the row of countersunk bolts around a new cockpit windscreen. His right hand holds the torque screwdriver; his left hand holds the bit in its socket, covering the bolt head so it cannot be seen. His head is turned toward the glass, away from the camera; his face is not visible. Slow push, slight sway.
+Photorealistic live-action footage, full frame, no border, no text. Inside an aircraft hangar at night around 1990, cold white strip lights. From behind and below: the nose of a full-size 1960s jet airliner fills the frame, its cockpit windscreens four metres above the floor. An engineer in overalls, small against the nose, stands on a wheeled metal work platform that has been set too far to one side. He leans out past the platform's safety rail and stretches awkwardly across the curved nose to reach a row of small countersunk bolts around a newly fitted cockpit windscreen. His right hand works a torque screwdriver; his left hand steadies the bit in the bolt, covering the bolt head. His head is turned to the glass, away from the camera. Tired, strained posture. Slow push in, slight sway, sharp reflections in the new glass. Audio: hangar hum and the click of the screwdriver.
 ```
 
 ## 16. AI_CLIP_11_PIER_CAROUSEL
 
-- **Save as:** `flow/AI_CLIP_11_PIER_CAROUSEL.mp4`
-- **Length / aspect:** 11 s, 16:9
-- **Used in:** Shot #56 (n22)
-- **Must be true:** Faded drawer labels in poor light, a man's shadow falls across, a hand opens one drawer, then focus slips so the labels become unreadable; deserted, no face.
-- **Reject if:** labels stay legible, any readable text, any face.
+- **Save as:** `flow/AI_CLIP_11_PIER_CAROUSEL.mp4` · 11 s (8 + Extend) · 16:9
+- **Used in:** shot #56
+- **Must be true:** rows of small drawers with faded labels in poor light; a man's shadow falls across them; a hand
+  opens one drawer; the focus slips so the labels go soft.
+- **Reject if:** labels stay sharp enough to read, any face.
 
 ```text
-Full-frame documentary footage, no border, no on-screen text. An unmanned parts store beneath an airport pier at night around 1990: rows of small drawers with old, faded labels, poor light. A man's shadow falls across the drawers. Close on the faded labels first; then a hand opens one drawer. Slow drift in; then the focus slips so the labels become soft and unreadable. Deserted, no readable text.
+Photorealistic live-action footage, full frame, no border, no text. A small unmanned parts store under an airport building at night around 1990: one weak yellow lamp, rows of small metal drawers, their paper labels old, faded and curling, too worn to read. A man's shadow falls across the drawers. Close on the faded labels; a hand in an overall sleeve moves along the row, stops, and pulls one drawer open; small steel bolts shift inside. Then the focus slips and the labels dissolve into soft blur. Dust in the lamplight, deep shadow. Slow drift in. No faces. Audio: silence and the scrape of the drawer.
 ```
 
 ## 17. AI_CLIP_12_BOLTS_FINGERS
 
-- **Save as:** `flow/AI_CLIP_12_BOLTS_FINGERS.mp4`
-- **Length / aspect:** 8 s, 16:9
-- **Used in:** Shot #57 (n24)
-- **Must be true:** Macro: two small countersunk bolts between forefinger and thumb, rolled together by the other hand, look identical; only fingers and bolts in frame.
-- **Reject if:** the bolts look different, any face, a visible mark on skin, dials or text in frame.
+- **Save as:** `flow/AI_CLIP_12_BOLTS_FINGERS.mp4` · 8 s · 16:9
+- **Used in:** shot #57
+- **Must be true:** macro: two small countersunk bolts held side by side between finger and thumb, rolled together;
+  they look the same.
+- **Reject if:** the bolts look clearly different, any face, text in frame.
 
 ```text
-Full-frame documentary footage, no border, no on-screen text. Extreme macro in dim yellowish light: two small steel countersunk bolts held side by side between a man's forefinger and thumb, while the forefinger and thumb of his other hand roll them together; they look identical. Shallow depth of field, dust in the light, slow drift. Only fingers and bolts in frame.
+Photorealistic live-action macro footage, full frame, no border, no text. Dim yellow light. Two small steel countersunk bolts, each about two centimetres long, held side by side between a man's grimy forefinger and thumb, while the forefinger and thumb of his other hand slowly roll them against each other. To the eye they look identical. Extreme shallow depth of field, every thread and fingerprint ridge sharp, dust drifting through the light, slow drift. Only fingers and bolts in frame. Audio: near silence.
 ```
 
 ## 18. AI_CLIP_14_NEXT_NIGHT
 
-- **Save as:** `flow/AI_CLIP_14_NEXT_NIGHT.mp4`
-- **Length / aspect:** 12 s, 16:9
-- **Used in:** Shot #67 (l05-l06)
-- **Must be true:** Workbench with a clean cloth and a neat row of small countersunk bolts and a torque screwdriver; a hand picks one, turns it, pauses and puts it back in the row.
-- **Reject if:** any face, the bolt is not put back, readable text or logo.
+- **Save as:** `flow/AI_CLIP_14_NEXT_NIGHT.mp4` · 12 s (8 + Extend) · 16:9
+- **Used in:** shot #67
+- **Must be true:** a workbench with a clean cloth, a neat row of small countersunk bolts and a torque screwdriver; a
+  hand picks one bolt, turns it, pauses, and puts it back.
+- **Reject if:** any face, the bolt is not put back, readable text.
 
 ```text
-Full-frame documentary footage, no border, no on-screen text. Another aircraft hangar at night around 1990, strip light. On a workbench, a clean cloth with a neat row of small countersunk steel bolts laid out ready, a torque screwdriver beside them. A hand enters, picks up one bolt, turns it in the light, pauses, and puts it back in the row. Only the hand and the bench in frame. Slow push.
+Photorealistic live-action footage, full frame, no border, no text. An aircraft hangar at night around 1990, cold strip light. On a steel workbench, a clean cloth with a neat row of small countersunk steel bolts laid out ready, a torque screwdriver beside them. A hand in an overall sleeve enters, picks up one bolt, turns it slowly in the light, stops, holds it still for two seconds, and sets it back in the row. Only the hand and the bench in frame. Shallow depth of field, sharp metal texture, slow push in. Audio: hangar hum only.
 ```
 
 ## 19. AI_CLIP_T1_FIRE_CREW (trial, can skip)
 
-- **Save as:** `flow/AI_CLIP_T1_FIRE_CREW.mp4`
-- **Length / aspect:** 7 s, 16:9
-- **Used in:** Shot #97 (a01), trial; the fallback is the graphic RG_SIDECUT
-- **Must be true:** Everyone small and indistinct: stopped old twin-jet, red fire engines, a white ambulance, firefighters in yellow helmets on a platform at the cockpit, passengers on airstairs.
-- **Reject if:** any face, any injury or graphic content, readable markings, modern vehicles.
+- **Save as:** `flow/AI_CLIP_T1_FIRE_CREW.mp4` · 7 s · 16:9 · shot #97 (fallback: a graphic)
+- **Must be true:** everyone small and far away; a stopped full-size twin-jet, red fire engines, a white ambulance,
+  firefighters on a platform at the cockpit, passengers on airstairs.
+- **Reject if:** any face, any injury, readable markings, modern vehicles.
 
 ```text
-Full-frame documentary footage, no border, no on-screen text. Long lens, wide and distant: an old twin-jet airliner stopped on a runway on a hazy morning; red fire engines and a small white ambulance parked by its nose; small firefighters in yellow helmets on a platform at the cockpit; far away, passengers walking down airstairs at the front and rear. Everyone small and indistinct, no faces, nothing graphic. Slow push.
+Photorealistic live-action footage, full frame, no border, no text. Long telephoto lens, wide and distant, hazy morning: a full-size 1960s jet airliner, plain white and bare metal, stopped on a runway. Red 1980s fire engines and a small white ambulance are parked by its nose with blue lights turning; tiny firefighters in yellow helmets work from a raised platform at the cockpit; far along the fuselage, passengers walk down airstairs. Everyone is small and indistinct. Heat shimmer, slow push. Audio: distant engines and sirens winding down.
 ```
 
 ## 20. AI_CLIP_T2_FIELD (trial, can skip)
 
-- **Save as:** `flow/AI_CLIP_T2_FIELD.mp4`
-- **Length / aspect:** 5 s, 16:9
-- **Used in:** Shot #100 (a05), trial; the graphic alone is the fallback
-- **Must be true:** A curved windscreen panel flat in long summer grass with a few bolts still in the frame edge; insects, wind; no people.
-- **Reject if:** any person, readable text, damage that looks like a crash scene.
+- **Save as:** `flow/AI_CLIP_T2_FIELD.mp4` · 5 s · 16:9 · shot #100 (fallback: a graphic)
+- **Must be true:** a curved windscreen panel lying in long summer grass, a few bolts still in its edge; no people.
+- **Reject if:** any person, readable text, a crash scene.
 
 ```text
-Full-frame documentary footage, no border, no on-screen text. A curved aircraft cockpit windscreen panel lying flat in long summer grass at the edge of an English field on a bright day, a few bolts still in the metal edge of its frame; insects, wind in the grass. Deserted. Slow push in.
+Photorealistic live-action footage, full frame, no border, no text. A thick curved aircraft cockpit windscreen panel, about one metre across, lying flat and unbroken in long summer grass at the edge of an English field on a bright day; a few small bolts still sit in the metal edge of its frame; the glass reflects moving cloud. Insects, wind in the grass. Deserted. Slow push in. Audio: birdsong and wind.
 ```
-
----
-
-## Questions
-- Lengths vs Veo: Flow/Veo clips are normally 4, 6 or 8 s, but shots.md asks for 9-23 s (02 = 9 s, 03 = 10 s, 04 = 11 s, 06 = 14 s, 07 = 11 s, 09 = 14 s, 10 = 16 s, 11 = 11 s, 13 = 10 s, 14 = 12 s, 15 = 14 s, 16 = 10 s, 17 = 23 s, 18 = 11 s). Should longer ones be generated as 8 s clips and extended or joined? Prompts left unchanged.
-- Clip 17 (23 s) is used only at #112-113 (about 14 s on screen); clip 06 (14 s) runs 10 s at #37. Longer than the stated rule "longest use + 1-2 s". Not edited.
-- Clips 01 and 05 say "crisp natural colour of the early 1990s" / "of around 1990"; the stated rule says no archive look (FilmLook is added in the edit). Probably fine (period setting, not a film look), flagging only.
-- Clips 02, 04, 07, 17, 18 and others use negative phrasing ("No faces", "no logos") although the rules say to describe emptiness positively. Left as written.
-- Clip 15 begins "warmer, lower morning light than before", which refers to clip 07 and will mean nothing to Veo on its own. Left as written.
-
-
-## Answers to the questions above (orchestrator, final)
-1. **Length.** Generate every clip at 8 seconds. Where the sheet asks for more than 8 s, use Flow's Extend on the chosen take until it covers the asked length (or make a second 8 s take of the same scene that continues the action). If Extend drifts, stop at 8 s: the edit will cover the rest with a slow push or a graphic. Never loop a clip.
-2. **Clips 06 and 17 being long** is on purpose: 06 carries a wordless hold and 17 is the closing point-of-view shot. Keep them.
-3. **"Early 1990s" / "around 1990"** wording is fine. Only "35mm film" is banned (it adds fake film borders).
-4. **"No faces", "no logos"** stay in the prompts. If a take still shows a readable airline name, a clear face or any blood, reject the take.
-5. **Clip 15 ("than before")**: generate it from clip 07's chosen take, using Extend or "frames to video" from clip 07's last frame, so "before" has something to refer to. If you generate it fresh, read "than before" as "lower in the sky, warmer light".
