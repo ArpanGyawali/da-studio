@@ -73,7 +73,8 @@ if (mode === "thumbs") {
   // The three 1280 x 720 thumbnails, each also at 320 x 180 (the size it is judged at on a phone).
   const dir = path.join(OUT, "thumbs");
   fs.mkdirSync(dir, { recursive: true });
-  for (const id of ["Thumb05-A-22Minutes", "Thumb05-B-Bolt", "Thumb05-C-DontLetGo"].filter((i) => i.includes(filter))) {
+  // C (Thumb05-C-DontLetGo) is parked: it renders only when asked for by name
+  for (const id of ["Thumb05-A1-22Minutes-Wide", "Thumb05-A2-22Minutes-Tight", "Thumb05-B-Bolt", ...(filter.includes("-C") ? ["Thumb05-C-DontLetGo"] : [])].filter((i) => i.includes(filter))) {
     const c = await selectComposition({ serveUrl, id });
     await renderStill({ composition: c, serveUrl, output: path.join(dir, `${id}.jpg`), inputProps: c.props, imageFormat: "jpeg", jpegQuality: 93 });
     await renderStill({ composition: c, serveUrl, output: path.join(dir, `${id}_320.jpg`), inputProps: c.props, scale: 0.25, imageFormat: "jpeg", jpegQuality: 90 });

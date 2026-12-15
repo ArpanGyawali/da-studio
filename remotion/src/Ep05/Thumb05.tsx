@@ -14,11 +14,20 @@ import { DATA_FONT } from "../brand/theme";
 //                     arms out through the opening. An AI still may replace the drawn plate later.
 // No airline name or logo; nothing is presented as a photograph of the event.
 
-export type Thumb05Props = { variant: "outside" | "bolt" | "seat"; lines: string[] };
+export type Thumb05Props = {
+  variant: "outside" | "bolt" | "seat";
+  lines: string[];
+  plate?: string | null; // file in public/episodes/05/stills/ (A: the aircraft still; C: swaps the drawing for a still)
+  pw?: number; // A: plate width on the thumbnail
+  px?: number;
+  py?: number;
+  cue?: { x: number; y: number; rx: number; ry: number }; // A: the ring, in plate pixels
+  wordsAt?: [number, number];
+  size?: number;
+};
 
 const WHITE = "#F7FAFC";
 const YELLOW = "#FFC531";
-const RED = "#E8352B";
 const S = "episodes/05/stills/";
 
 const Word: React.FC<{ text: string; size: number; color?: string; stroke?: number; spacing?: number }> = ({ text, size, color = WHITE, stroke = 3, spacing = -3 }) => (
@@ -55,101 +64,95 @@ const Grade: React.FC<{ sun: [number, number]; warm?: number; teal?: number; vig
 );
 
 // ---------------------------------------------------------------------------
-// A. Outside
+// A. Outside. Plate: the creator's approved AI still (flow/stills/CLIP01_still.jpg, 2000 x 1332): the
+// aircraft with no livery, a small man in a white shirt out of the front-left windscreen, seen from
+// behind, no face. An AI image of a reconstruction: never to be captioned as a photograph of the event.
+// `pw`, `px`, `py` place the plate (width and offset in thumbnail px); `cue` is the amber ring, in the
+// plate's own pixels.
 // ---------------------------------------------------------------------------
-const PW = 1500; // plate width on the thumbnail (the plate is 2000 x 1333)
-const PX = -70;
-const PY = -92;
-const Outside: React.FC<Thumb05Props> = (p) => (
-  <AbsoluteFill style={{ backgroundColor: "#7C96A8", overflow: "hidden" }}>
-    <Img src={staticFile(`${S}T05_one-eleven_plate.jpg`)} style={{ position: "absolute", left: PX, top: PY, width: PW, height: "auto", filter: "contrast(1.16) saturate(1.38) brightness(1.07)" }} />
-    {/* the far fields behind the words taken down a little, the sky kept */}
-    <AbsoluteFill style={{ background: "radial-gradient(ellipse 46% 40% at 24% 20%, rgba(8,30,44,0.5) 0%, rgba(8,30,44,0.22) 60%, rgba(0,0,0,0) 100%)" }} />
-    {/* the figure, drawn in the plate's own pixels: lying back on the roof above the open left windscreen,
-        legs inside, held from within. Dark uniform so it separates from the white roof on a phone. */}
-    <svg viewBox="0 0 2000 1333" width={PW} style={{ position: "absolute", left: PX, top: PY, overflow: "visible" }}>
-      <defs>
-        <filter id="t5soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.1" /></filter>
-        <filter id="t5shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" /></filter>
-        <linearGradient id="t5cloth" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#3B5078" />
-          <stop offset="55%" stopColor="#1B2740" />
-          <stop offset="100%" stopColor="#0C1322" />
-        </linearGradient>
-      </defs>
-      {/* the opening itself, deepened so the legs read as coming out of it */}
-      <path d="M444 716 L562 708 L556 776 L470 772 Z" fill="#070B10" opacity={0.78} filter="url(#t5soft)" />
-      {/* contact shadow on the roof (sun from the right) */}
-      <g filter="url(#t5shadow)" opacity={0.55}>
-        <path d="M494 752 L530 708 L604 660 L700 630" stroke="#0A1420" strokeWidth={40} fill="none" strokeLinecap="round" strokeLinejoin="round" />
-      </g>
-      <g filter="url(#t5soft)">
-        {/* arms holding from inside: white shirt sleeves at the sill */}
-        <path d="M468 764 L504 742" stroke="#F3F5F7" strokeWidth={11} strokeLinecap="round" />
-        <path d="M486 774 L520 750" stroke="#E3E8EE" strokeWidth={11} strokeLinecap="round" />
-        {/* legs out of the opening */}
-        <path d="M500 748 L538 702" stroke="url(#t5cloth)" strokeWidth={22} strokeLinecap="round" />
-        <path d="M514 756 L548 712" stroke="#131C2E" strokeWidth={20} strokeLinecap="round" />
-        <circle cx={505} cy={741} r={6.5} fill="#D9A784" />
-        <circle cx={521} cy={749} r={6.5} fill="#C9966F" />
-        {/* torso lying back up the roof */}
-        <path d="M540 704 L612 650" stroke="url(#t5cloth)" strokeWidth={38} strokeLinecap="round" />
-        <path d="M546 690 L610 642" stroke="#6C86B4" strokeWidth={5} strokeLinecap="round" opacity={0.85} />
-        {/* arms flung back along the roof */}
-        <path d="M606 640 L662 620 L708 612" stroke="#1B2740" strokeWidth={14} fill="none" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M618 658 L672 652 L716 654" stroke="#131C2E" strokeWidth={14} fill="none" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M694 613 L700 612 M702 653 L708 653" stroke="#E7C46A" strokeWidth={4} />
-        <circle cx={714} cy={611} r={7} fill="#D9A784" />
-        <circle cx={722} cy={654} r={7} fill="#C9966F" />
-        {/* head: hair only, seen from above and behind; no face */}
-        <ellipse cx={632} cy={632} rx={14} ry={12.5} fill="#2E2219" transform="rotate(-35 632 632)" />
-        <ellipse cx={636} cy={628} rx={6} ry={4} fill="#6B5442" opacity={0.7} transform="rotate(-35 636 628)" />
-      </g>
-    </svg>
-    {/* a touch of light on the roof round him: the one focal point */}
-    <AbsoluteFill style={{ background: "radial-gradient(ellipse 17% 20% at 31.5% 51%, rgba(255,240,210,0.34) 0%, rgba(0,0,0,0) 100%)", mixBlendMode: "screen" }} />
-    <Grade sun={[92, 8]} warm={0.75} teal={0.4} vignette={0.62} />
-    <div style={{ position: "absolute", left: 44, top: 14 }}>
-      <Word text={p.lines[0]} size={236} color={YELLOW} stroke={4} spacing={-7} />
-      <div style={{ marginTop: -4 }}><Word text={p.lines[1]} size={108} spacing={-3} /></div>
-    </div>
-  </AbsoluteFill>
-);
-
-// ---------------------------------------------------------------------------
-// B. The bolt (the real AAIB photograph, 883 x 674)
-// ---------------------------------------------------------------------------
-const BK = 2.9; // photo px -> thumbnail px
-const BX = -143;
-const BY = -470;
-const Bolt: React.FC<Thumb05Props> = (p) => {
-  const fx = 413 * BK + BX;
-  const fy = 317 * BK + BY;
+const Outside: React.FC<Thumb05Props> = (p) => {
+  const pw = p.pw ?? 1800;
+  const px = p.px ?? 0;
+  const py = p.py ?? -190;
+  const k = pw / 2000;
+  const cue = p.cue ?? { x: 585, y: 688, rx: 190, ry: 128 };
+  const cx = cue.x * k + px;
+  const cy = cue.y * k + py;
+  const file = staticFile(`${S}${p.plate ?? "T05_one-eleven_still.jpg"}`);
+  const img: React.CSSProperties = { position: "absolute", left: px, top: py, width: pw, height: "auto" };
+  const spot = `radial-gradient(ellipse ${cue.rx * k * 1.05}px ${cue.ry * k * 1.05}px at ${cx}px ${cy}px, #000 55%, transparent 100%)`;
   return (
-    <AbsoluteFill style={{ background: "linear-gradient(180deg, #F3D968 0%, #E6CF5C 100%)", overflow: "hidden" }}>
-      {/* the photograph: the two new bolts side by side; the top fades into primer yellow so the report's
-          own caption leaders do not show */}
-      <Img
-        src={staticFile(`${S}M01_aaib_bolt_heads.jpg`)}
-        style={{ position: "absolute", left: BX, top: BY, width: 883 * BK, height: 674 * BK, filter: "blur(1.1px) contrast(1.16) saturate(1.2) brightness(1.05)", WebkitMaskImage: "linear-gradient(180deg, transparent 0px, transparent 610px, #000 740px)", maskImage: "linear-gradient(180deg, transparent 0px, transparent 610px, #000 740px)" }}
-      />
-      {/* depth: the light falls from the upper right, the left edge goes to shadow */}
-      <AbsoluteFill style={{ background: "linear-gradient(100deg, rgba(40,28,0,0.42) 0%, rgba(40,28,0,0) 38%)" }} />
-      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0) 78%, rgba(10,8,0,0.5) 100%)" }} />
+    <AbsoluteFill style={{ backgroundColor: "#7C96A8", overflow: "hidden" }}>
+      <Img src={file} style={{ ...img, filter: "contrast(1.14) saturate(1.36) brightness(1.03)" }} />
+      {/* everything but the man taken down a little; the far fields behind the words a little more */}
+      <AbsoluteFill style={{ background: `radial-gradient(ellipse ${cue.rx * k * 2.6}px ${cue.ry * k * 2.8}px at ${cx}px ${cy}px, rgba(0,0,0,0) 35%, rgba(4,18,28,0.3) 100%)` }} />
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse 46% 40% at 22% 16%, rgba(8,30,44,0.5) 0%, rgba(8,30,44,0.2) 60%, rgba(0,0,0,0) 100%)" }} />
+      {/* the man again, brighter and crisper, inside the ring only: a motivated sun kick on the white shirt */}
+      <Img src={file} style={{ ...img, filter: "contrast(1.3) saturate(1.3) brightness(1.2)", WebkitMaskImage: spot, maskImage: spot }} />
+      <Grade sun={[94, 6]} warm={0.7} teal={0.4} vignette={0.6} />
       <svg width={1280} height={720} style={{ position: "absolute", left: 0, top: 0 }}>
-        {/* the one focal point: the countersink round the head that was fitted */}
-        <circle cx={fx} cy={fy} r={54 * BK + 14} fill="none" stroke="rgba(0,0,0,0.4)" strokeWidth={16} />
-        <circle cx={fx} cy={fy} r={54 * BK + 14} fill="none" stroke={RED} strokeWidth={11} style={{ filter: "drop-shadow(0 0 14px rgba(232,53,43,0.6))" }} />
+        <ellipse cx={cx} cy={cy} rx={cue.rx * k} ry={cue.ry * k} fill="none" stroke="rgba(0,0,0,0.45)" strokeWidth={11} />
+        <ellipse cx={cx} cy={cy} rx={cue.rx * k} ry={cue.ry * k} fill="none" stroke={YELLOW} strokeWidth={6.5} style={{ filter: "drop-shadow(0 0 12px rgba(255,197,49,0.75))" }} />
       </svg>
-      <Grade sun={[88, 6]} warm={0.5} teal={0.3} vignette={0.55} />
-      <div style={{ position: "absolute", left: 0, right: 0, top: 26, display: "flex", justifyContent: "center", alignItems: "baseline", gap: 26 }}>
-        <Word text={p.lines[0]} size={236} stroke={5} spacing={-8} />
-        <Word text={p.lines[1]} size={150} stroke={4} spacing={-4} />
+      <div style={{ position: "absolute", left: p.wordsAt?.[0] ?? 44, top: p.wordsAt?.[1] ?? 14 }}>
+        <Word text={p.lines[0]} size={p.size ?? 236} color={YELLOW} stroke={4} spacing={-7} />
+        <div style={{ marginTop: -4 }}><Word text={p.lines[1]} size={(p.size ?? 236) * 0.46} spacing={-3} /></div>
       </div>
     </AbsoluteFill>
   );
 };
 
+// ---------------------------------------------------------------------------
+// B. The bolt (the real AAIB photograph, 883 x 674). Both real heads, enlarged 2.5 times and
+// sharpened with an unsharp mask (no detail is invented), graded dark: steel on a deep ground
+// instead of the washed primer yellow. No ring and no measuring mark: the photograph shows the
+// heads, while 0.66 mm is the difference in the shanks. The cue is a small label on the fitted one.
+// ---------------------------------------------------------------------------
+const BK = 2.5; // photo px -> thumbnail px
+const BX = 640 - 270.5 * BK;
+const BY = 452 - 317 * BK;
+const Bolt: React.FC<Thumb05Props> = (p) => {
+  const fx = 413 * BK + BX;
+  const rx = 128 * BK + BX;
+  const hy = 317 * BK + BY;
+  const fade = "linear-gradient(180deg, transparent 0px, transparent 560px, #000 700px)";
+  return (
+    <AbsoluteFill style={{ background: "linear-gradient(180deg, #0B1622 0%, #14283A 60%, #0E1C2A 100%)", overflow: "hidden" }}>
+      <svg width={0} height={0} style={{ position: "absolute" }}>
+        <filter id="b5grade" colorInterpolationFilters="sRGB">
+          {/* unsharp mask, then most of the yellow taken out and the contrast raised */}
+          <feGaussianBlur in="SourceGraphic" stdDeviation="3.2" result="soft" />
+          <feComposite in="SourceGraphic" in2="soft" operator="arithmetic" k1="0" k2="2.1" k3="-1.1" k4="0" result="sharp" />
+          <feColorMatrix in="sharp" type="saturate" values="0.22" result="grey" />
+          <feComponentTransfer in="grey">
+            <feFuncR type="linear" slope="1.4" intercept="-0.3" />
+            <feFuncG type="linear" slope="1.4" intercept="-0.28" />
+            <feFuncB type="linear" slope="1.45" intercept="-0.24" />
+          </feComponentTransfer>
+        </filter>
+      </svg>
+      <Img src={staticFile(`${S}M01_aaib_bolt_heads.jpg`)} style={{ position: "absolute", left: BX, top: BY, width: 883 * BK, height: 674 * BK, filter: "url(#b5grade)", WebkitMaskImage: fade, maskImage: fade }} />
+      {/* deep blue in the plate, the heads left bright */}
+      <AbsoluteFill style={{ background: `radial-gradient(circle 190px at ${rx}px ${hy}px, rgba(0,0,0,0) 62%, rgba(10,34,58,0.62) 100%), radial-gradient(circle 190px at ${fx}px ${hy}px, rgba(0,0,0,0) 62%, rgba(10,34,58,0.62) 100%)`, mixBlendMode: "multiply", opacity: 0.55 }} />
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, #17466B 0%, #0E3350 100%)", mixBlendMode: "soft-light", opacity: 0.8 }} />
+      {/* a warm key on the fitted head, a cool one on the right-size head */}
+      <AbsoluteFill style={{ background: `radial-gradient(circle 210px at ${fx}px ${hy}px, rgba(255,170,70,0.95) 0%, rgba(255,150,60,0.5) 55%, rgba(0,0,0,0) 100%)`, mixBlendMode: "soft-light" }} />
+      <AbsoluteFill style={{ background: `radial-gradient(circle 200px at ${rx}px ${hy}px, rgba(190,220,255,0.26) 0%, rgba(0,0,0,0) 100%)`, mixBlendMode: "screen" }} />
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse 80% 78% at 50% 55%, rgba(0,0,0,0) 50%, rgba(0,6,12,0.72) 100%)" }} />
+      <svg width={1280} height={720} style={{ position: "absolute", left: 0, top: 0, mixBlendMode: "overlay", opacity: 0.3 }}>
+        <filter id="b5grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={9} /><feColorMatrix type="saturate" values="0" /></filter>
+        <rect width={1280} height={720} filter="url(#b5grain)" />
+      </svg>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 22, display: "flex", justifyContent: "center", alignItems: "baseline", gap: 24 }}>
+        <Word text={p.lines[0]} size={230} stroke={5} spacing={-8} />
+        <Word text={p.lines[1]} size={146} stroke={4} spacing={-4} />
+      </div>
+      {p.lines[2] ? (
+        <div style={{ position: "absolute", left: fx - 300, width: 600, top: hy + 138, textAlign: "center", fontFamily: DATA_FONT, fontWeight: 800, fontSize: 46, letterSpacing: 1.5, color: YELLOW, WebkitTextStroke: "2px rgba(0,0,0,0.85)", paintOrder: "stroke fill", textShadow: "0 3px 14px rgba(0,0,0,0.8)", whiteSpace: "nowrap" }}>{p.lines[2]}</div>
+      ) : null}
+    </AbsoluteFill>
+  );
+};
 // ---------------------------------------------------------------------------
 // C. The empty seat (drawn)
 // ---------------------------------------------------------------------------
@@ -168,6 +171,20 @@ const holes = (() => {
   }
   return out;
 })();
+
+// PARKED (15 Dec 2026): the drawing below is flat and does not meet the cinematic rule, so C does not ship
+// as drawn. When the creator has the AI still for clip 05 (empty seat) or clip 07 (hands on the ankles),
+// put it in public/episodes/05/stills/ and pass its file name as `plate`: SeatPlate is used instead.
+const SeatPlate: React.FC<Thumb05Props> = (p) => (
+  <AbsoluteFill style={{ backgroundColor: "#0B1118", overflow: "hidden" }}>
+    <Img src={staticFile(`${S}${p.plate}`)} style={{ position: "absolute", left: p.px ?? 0, top: p.py ?? 0, width: p.pw ?? 1280, height: p.pw ? "auto" : 720, objectFit: "cover", filter: "contrast(1.14) saturate(1.3) brightness(1.06)" }} />
+    <Grade sun={[86, 30]} warm={0.6} teal={0.42} vignette={0.6} />
+    <div style={{ position: "absolute", right: p.wordsAt ? undefined : 46, bottom: p.wordsAt ? undefined : 30, left: p.wordsAt?.[0], top: p.wordsAt?.[1], display: "flex", flexDirection: "column", alignItems: p.wordsAt ? "flex-start" : "flex-end" }}>
+      <Word text={p.lines[0]} size={128} stroke={4} spacing={-4} />
+      <Word text={p.lines[1]} size={156} color={YELLOW} stroke={4} spacing={-5} />
+    </div>
+  </AbsoluteFill>
+);
 
 const Seat: React.FC<Thumb05Props> = (p) => (
   <AbsoluteFill style={{ background: "linear-gradient(180deg, #2B74C2 0%, #5FA6E2 30%, #BFE0F5 52%, #FFE7BE 64%)", overflow: "hidden" }}>
@@ -317,4 +334,4 @@ const Seat: React.FC<Thumb05Props> = (p) => (
   </AbsoluteFill>
 );
 
-export const Thumb05: React.FC<Thumb05Props> = (p) => (p.variant === "outside" ? <Outside {...p} /> : p.variant === "bolt" ? <Bolt {...p} /> : <Seat {...p} />);
+export const Thumb05: React.FC<Thumb05Props> = (p) => (p.variant === "outside" ? <Outside {...p} /> : p.variant === "bolt" ? <Bolt {...p} /> : p.plate ? <SeatPlate {...p} /> : <Seat {...p} />);

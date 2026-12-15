@@ -61,9 +61,11 @@ export const Ep05Compositions: React.FC = () => {
         ))}
       {/* thumbnails, 1280 x 720 (render: node scripts/render-ep05.mjs thumbs) */}
       <Folder name="Ep05-Thumbs">
-        <Still id="Thumb05-A-22Minutes" component={Thumb05} width={1280} height={720} defaultProps={{ variant: "outside" as const, lines: ["22", "MINUTES"] }} />
-        <Still id="Thumb05-B-Bolt" component={Thumb05} width={1280} height={720} defaultProps={{ variant: "bolt" as const, lines: ["0.66", "mm"] }} />
-        <Still id="Thumb05-C-DontLetGo" component={Thumb05} width={1280} height={720} defaultProps={{ variant: "seat" as const, lines: ["DON'T", "LET GO"] }} />
+        <Still id="Thumb05-A1-22Minutes-Wide" component={Thumb05} width={1280} height={720} defaultProps={{ variant: "outside" as const, lines: ["22", "MINUTES"], pw: 1800, px: 0, py: -176, size: 206, wordsAt: [44, 10] }} />
+        <Still id="Thumb05-A2-22Minutes-Tight" component={Thumb05} width={1280} height={720} defaultProps={{ variant: "outside" as const, lines: ["22", "MINUTES"], pw: 2500, px: -170, py: -376, size: 190, wordsAt: [44, 10] }} />
+        <Still id="Thumb05-B-Bolt" component={Thumb05} width={1280} height={720} defaultProps={{ variant: "bolt" as const, lines: ["0.66", "mm", "THE ONE HE FITTED"] }} />
+        {/* C is parked until an AI still exists: pass its file name as `plate` */}
+        <Still id="Thumb05-C-DontLetGo" component={Thumb05} width={1280} height={720} defaultProps={{ variant: "seat" as const, lines: ["DON'T", "LET GO"], plate: null as string | null }} />
       </Folder>
     </Folder>
   );

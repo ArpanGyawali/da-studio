@@ -142,21 +142,29 @@ HUD values follow the table in `shots.md`. `clock` is seconds after midnight, lo
 
 ## Thumbnails (`thumbs/`, 1280×720, code `remotion/src/Ep05/Thumb05.tsx`)
 Render (laptop, seconds): `node scripts/render-ep05.mjs thumbs` with `OUT` set as for the stills. Each also renders at
-320×180 (`_320.jpg`), the size it was checked at.
+320×180 (`_320.jpg`), the size it was checked at. Version 2 (15 Dec 2026, after the orchestrator's review).
 
 | File | Still id | Words | What it is |
 | --- | --- | --- | --- |
-| `Thumb05-A-22Minutes.jpg` | `Thumb05-A-22Minutes` | 22 MINUTES | The creator's AI plate of the aircraft (`flow/stills/CLIP01_plate.jpg`, no livery), graded; a small drawn figure lying back on the cockpit roof at the size of the guide shape: dark uniform, no face, no injury, seen from far and above |
-| `Thumb05-B-Bolt.jpg` | `Thumb05-B-Bolt` | 0.66 mm | The real AAIB bolt photograph (Appendix E, OGL v3.0), enlarged: the right bolt on the left, the fitted one ringed in red |
-| `Thumb05-C-DontLetGo.jpg` | `Thumb05-C-DontLetGo` | DON'T LET GO | Drawn: the empty seat, the open windscreen frame with its empty bolt holes, a steward's back, arms out through the opening |
+| `Thumb05-A1-22Minutes-Wide.jpg` | `Thumb05-A1-22Minutes-Wide` | 22 MINUTES | The creator's approved AI still (`flow/stills/CLIP01_still.jpg`): the aircraft with no livery, a small man in a white shirt out of the front-left windscreen, seen from behind, no face. Wider crop: nose, cockpit and the cabin windows. A thin amber ring and a sun kick on him |
+| `Thumb05-A2-22Minutes-Tight.jpg` | `Thumb05-A2-22Minutes-Tight` | 22 MINUTES | Same still, pushed in on the cockpit (the still is enlarged 1.25 times, so slightly softer) |
+| `Thumb05-B-Bolt.jpg` | `Thumb05-B-Bolt` | 0.66 mm · THE ONE HE FITTED | The real AAIB bolt photograph (Appendix E, OGL v3.0): both new bolts, enlarged 2.5 times, sharpened with an unsharp mask (nothing invented), graded to steel on deep blue. No ring and no measuring mark; a small amber label names the fitted one |
+| (parked) | `Thumb05-C-DontLetGo` | DON'T LET GO | Not shipped. See below |
 
-- Credit if B is used: "Contains public sector information licensed under the Open Government Licence v3.0." (AAIB).
-- A uses an AI image of an object (allowed by rule 1); the figure is an illustration, never a photo of the event.
-- Weak points: B is a 1990 print enlarged about three times, so it is soft; the red ring marks the countersink, while
-  0.66 mm is the difference in shank diameter. C is a flat illustration; an AI still of the empty flight deck as the
-  plate would lift it. In A the figure is small by design and is a dark mark at 168 px.
-- No airline name or logo on any of them. None says whether he lived.
-
+- **A is an AI image of a reconstruction.** The video is disclosed as altered content. The thumbnail must never be
+  captioned, described or credited as a photograph of the event, here or in the description, community posts or
+  Shorts covers. It has no airline name or logo and shows no face and no injury.
+- **A1 against A2 at 320 px:** the man is found at once in both. A2 makes him larger; A1 keeps the whole nose and
+  reads more clearly as an airliner. Props to re-crop: `pw` (plate width), `px`, `py`, `cue` (the ring, in the
+  still's own pixels), `wordsAt`, `size`.
+- **B:** credit if used: "Contains public sector information licensed under the Open Government Licence v3.0."
+  (AAIB). It is as sharp as a 1990 print honestly allows. With the label it has five words, one over the rule; the
+  label is the cue that replaced the ring. `lines[2]` empty removes it.
+- **C is parked.** The drawn version is flat and breaks the cinematic rule. The composition stays in the Studio. To
+  finish it: put the creator's AI still for clip 05 (empty seat) or clip 07 (hands on the ankles) in
+  `remotion/public/episodes/05/stills/`, set `plate` to that file name in the `Thumb05-C-DontLetGo` still
+  (`compositions.tsx`; `pw`, `px`, `py`, `wordsAt` place it), then `node scripts/render-ep05.mjs thumbs Thumb05-C`.
+- None says whether he lived.
 ## Not built
 - **RG_REWIND** (#111): needs the finished clips it rewinds through.
 - **RG_REASON state 1** (fallback only).
