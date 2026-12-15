@@ -41,7 +41,22 @@ text, a modern glass cockpit.
 - **Reject if:** he is on a side door, sits, stands or crawls; his whole body is outside; he looks as big as in the
   first test; a small jet with few windows; face visible; any marking.
 
-**Still first (image tool):**
+**v3 route (15 Dec, after the second test): build the first frame in two steps.** The image model draws the aircraft
+well but cannot place a small man in this pose from words: it makes him a giant standing in the side window with extra
+arms. So do not ask for both at once.
+
+Step A, aircraft only (image tool, 4 stills, save the best as `flow/stills/CLIP01_plate.png`):
+```text
+Photorealistic air-to-air photograph, sharp, natural colour, no text, no people. A full-size 1960s British short-haul jet airliner in level flight at altitude, a 100-seat aircraft 32 metres long, two engines mounted on the rear fuselage, a high T-tail, low swept wings, a long unbroken row of more than twenty small oval cabin windows. Plain white upper fuselage, bare metal belly, no markings. Every door and every side window is closed and intact. Seen from a chase aircraft slightly above and ahead of the left side of the nose, so the frame holds the whole cockpit roof, the cockpit windscreens and the first ten cabin windows. The front-left forward-facing cockpit windscreen panel is missing: a dark empty opening. Nobody is visible anywhere. Low morning sun, hazy green farmland 5,000 metres below.
+```
+Step B: send that still to Claude. Claude places a grey guide shape of the man at true size and position on it and
+returns `CLIP01_guide.png`. Step C, image edit on the guide (keep everything else):
+```text
+Edit this photograph. Replace the grey guide shape, and only that shape, with a photoreal man in a white pilot's shirt and dark trousers, seen from behind: he is out of the front windscreen opening from the waist up, lying bent backwards flat against the cockpit roof, arms dragged back by the wind, shirt rippling, head turned away. Keep exactly the size, position and outline of the guide shape. He has two arms only. Do not change the aircraft, the windows, the doors or the background. No one else is visible.
+```
+Then use the result as the first frame with the video prompt below.
+
+**Old one-step still prompt (did not work, kept for reference):**
 ```text
 Photorealistic air-to-air photograph, sharp, natural colour, no text. A full-size 1960s British short-haul jet airliner in level flight at altitude, a 100-seat aircraft 32 metres long with a round fuselage 3.4 metres wide, two engines mounted on the rear fuselage, a high T-tail, low swept wings, and a long unbroken row of more than twenty small oval cabin windows along its side. Plain white upper fuselage, bare metal belly, no markings of any kind. Every door is closed. Seen from a chase aircraft 30 metres away, slightly above and behind the left side of the nose, so the frame holds the cockpit, the forward door and the first ten cabin windows. The front-left cockpit windscreen panel is missing: a dark empty opening about 60 centimetres wide. A man in a white pilot's shirt is out through that opening from the waist up, bent backwards and pinned flat against the curved cockpit roof by the wind, arms dragged back toward the tail, head turned away from the camera. His legs are inside the cockpit. He is small against the aircraft: his visible upper body is about 90 centimetres long, shorter than the width of the windscreen row and less than a third of the fuselage height. Two arms in white sleeves reach up out of the opening and grip his belt. Low morning sun, hazy green farmland 5,000 metres below, thin high cloud.
 ```
