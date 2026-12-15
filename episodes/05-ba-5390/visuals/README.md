@@ -1,6 +1,6 @@
 # Episode 05 graphics (British Airways 5390)
 
-Code: `remotion/src/Ep05/`. Studio folder: `Ep05-BA5390`. 102 compositions, 1920×1080, 30 fps.
+Code: `remotion/src/Ep05/`. Studio folder: `Ep05-BA5390`. 103 compositions, 1920×1080, 30 fps.
 One preview still per composition is in `previews/` (overlays are shown on a grey stand-in
 backing; the real clips have a transparent background).
 
@@ -167,17 +167,18 @@ Render (laptop, seconds): `node scripts/render-ep05.mjs thumbs` with `OUT` set a
 - None says whether he lived.
 ## The route map in 3D (`Map3D.tsx`, added 15 Dec 2026 at the creator's request)
 The flight as a ribbon standing on the map, seen from the west (north left, south right). Blue = before the bang,
-amber = after. One upright line per minute. Plain perspective maths in SVG, nothing installed. The flat versions are
-all still there; pick one set and do not mix them.
+amber = after. One upright line per minute. Plain perspective maths in SVG, nothing installed. **The creator chose
+this set on 15 Dec 2026: use it for every route map in the episode.** The flat versions stay only as a fallback.
 
 | Composition id | Shot | Can replace | What it shows |
 | --- | --- | --- | --- |
 | `Ep05-Map3D-1` | #18 | `Route-1` | Birmingham, a line south, `TO MÁLAGA`, `81 PASSENGERS` |
 | `Ep05-Map3D-2` | #28 | `Route-2` | the climb to Didcot, `17,300 FT` |
 | `Ep05-Map3D-u01` | #70 | `Route-u01` | pull-out over Didcot with the two stamps. The HUD overlay and the stamps both sit top left, as in the flat version |
-| `Ep05-Map3D-Drop` | #71 | `Descent` | 17,300 to 11,000 ft with its own running clock, so no HUD over it. It does not carry the `UP TO 340 KNOTS` and `AUTOPILOT ON` labels that `Descent` has |
+| `Ep05-Map3D-Drop` | #71 | `Descent` | 17,300 to 11,000 ft with its own running clock, so no HUD over it. Chips `UP TO 340 KNOTS` and `AUTOPILOT ON`, as in `Descent` |
 | `Ep05-Map3D-Choice` | #78 | `Route-3` | Gatwick or Southampton; the Southampton line goes solid at 5.6 s |
 | `Ep05-Map3D-On` | #85 | `Route-4` | 08:42 to 08:46, ends at 5,500 ft to match `HUD-5500` |
+| `Ep05-Map3D-Cholsey` | #100 | `Route-5` | the end of the blue ribbon over Didcot, then the `CHOLSEY` pin. No fall line: how the windscreen fell is not recorded |
 | `Ep05-Map3D-Whole` | spare | - | the whole flight in one 14 s move: trailer, Short or recap |
 
 Props: `camera{from,to,at,seconds}` (each `{lon,lat,ft,az,tilt,dist}`: the point looked at, the bearing looked along,

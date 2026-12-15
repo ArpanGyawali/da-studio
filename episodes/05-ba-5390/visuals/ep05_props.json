@@ -3350,7 +3350,22 @@
    ],
    "legs": [],
    "readout": true,
-   "chips": [],
+   "chips": [
+    {
+     "text": "UP TO 340 KNOTS",
+     "at": 2.6,
+     "x": 1150,
+     "y": 210,
+     "quote": false
+    },
+    {
+     "text": "AUTOPILOT ON",
+     "at": 5.6,
+     "x": 1410,
+     "y": 540,
+     "quote": false
+    }
+   ],
    "stamps": [],
    "planeSize": 170,
    "tag": "Schematic · height not to scale",
@@ -3550,6 +3565,69 @@
     "to": 31560,
     "at": 0,
     "seconds": 7
+   },
+   "durationSeconds": 7
+  },
+  "seconds": 7,
+  "type": "full"
+ },
+ "Ep05-Map3D-Cholsey": {
+  "component": "Map3D",
+  "props": {
+   "places": [
+    {
+     "name": "DIDCOT",
+     "at": [
+      -1.241,
+      51.606
+     ],
+     "showAt": 0,
+     "side": "below",
+     "tone": "dim"
+    },
+    {
+     "name": "CHOLSEY",
+     "at": [
+      -1.154,
+      51.574
+     ],
+     "showAt": 1.2,
+     "side": "right",
+     "tone": "amber"
+    }
+   ],
+   "posts": [],
+   "legs": [],
+   "readout": false,
+   "chips": [],
+   "stamps": [],
+   "planeSize": 0,
+   "tag": "Schematic · height not to scale",
+   "camera": {
+    "from": {
+     "lon": -1.3,
+     "lat": 51.6,
+     "ft": 9000,
+     "az": 92,
+     "tilt": 15,
+     "dist": 56
+    },
+    "to": {
+     "lon": -1.2,
+     "lat": 51.59,
+     "ft": 7500,
+     "az": 88,
+     "tilt": 17,
+     "dist": 34
+    },
+    "at": 0,
+    "seconds": 5
+   },
+   "fly": {
+    "from": 30780,
+    "to": 30780,
+    "at": 0,
+    "seconds": 1
    },
    "durationSeconds": 7
   },

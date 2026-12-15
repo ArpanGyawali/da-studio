@@ -360,7 +360,7 @@ export const Map3D: React.FC<Map3DProps> = (p) => {
           })}
           {/* the aircraft and its shadow on the ground */}
           {p.planeSize > 0 ? (
-            <g opacity={ramp(frame, fps, p.fly.at - 0.3, 0.3)}>
+            <g>
               <g fill="#020712" opacity={0.4} filter="url(#m3soft)">
                 {PLANE.slice(32).map((f, i) => <path key={i} d={poly(f.map((v) => { const w = toWorld(v); return [w[0], w[1], 0] as V3; }))} />)}
               </g>
