@@ -1,6 +1,6 @@
 # Episode 05 graphics (British Airways 5390)
 
-Code: `remotion/src/Ep05/`. Studio folder: `Ep05-BA5390`. 95 compositions, 1920×1080, 30 fps.
+Code: `remotion/src/Ep05/`. Studio folder: `Ep05-BA5390`. 102 compositions, 1920×1080, 30 fps.
 One preview still per composition is in `previews/` (overlays are shown on a grey stand-in
 backing; the real clips have a transparent background).
 
@@ -165,6 +165,35 @@ Render (laptop, seconds): `node scripts/render-ep05.mjs thumbs` with `OUT` set a
   `remotion/public/episodes/05/stills/`, set `plate` to that file name in the `Thumb05-C-DontLetGo` still
   (`compositions.tsx`; `pw`, `px`, `py`, `wordsAt` place it), then `node scripts/render-ep05.mjs thumbs Thumb05-C`.
 - None says whether he lived.
+## The route map in 3D (`Map3D.tsx`, added 15 Dec 2026 at the creator's request)
+The flight as a ribbon standing on the map, seen from the west (north left, south right). Blue = before the bang,
+amber = after. One upright line per minute. Plain perspective maths in SVG, nothing installed. The flat versions are
+all still there; pick one set and do not mix them.
+
+| Composition id | Shot | Can replace | What it shows |
+| --- | --- | --- | --- |
+| `Ep05-Map3D-1` | #18 | `Route-1` | Birmingham, a line south, `TO MÁLAGA`, `81 PASSENGERS` |
+| `Ep05-Map3D-2` | #28 | `Route-2` | the climb to Didcot, `17,300 FT` |
+| `Ep05-Map3D-u01` | #70 | `Route-u01` | pull-out over Didcot with the two stamps. The HUD overlay and the stamps both sit top left, as in the flat version |
+| `Ep05-Map3D-Drop` | #71 | `Descent` | 17,300 to 11,000 ft with its own running clock, so no HUD over it. It does not carry the `UP TO 340 KNOTS` and `AUTOPILOT ON` labels that `Descent` has |
+| `Ep05-Map3D-Choice` | #78 | `Route-3` | Gatwick or Southampton; the Southampton line goes solid at 5.6 s |
+| `Ep05-Map3D-On` | #85 | `Route-4` | 08:42 to 08:46, ends at 5,500 ft to match `HUD-5500` |
+| `Ep05-Map3D-Whole` | spare | - | the whole flight in one 14 s move: trailer, Short or recap |
+
+Props: `camera{from,to,at,seconds}` (each `{lon,lat,ft,az,tilt,dist}`: the point looked at, the bearing looked along,
+tilt down, distance in nautical miles), `fly{from,to,at,seconds}` (local clock, seconds after midnight), `posts`,
+`legs`, `places`, `chips`, `stamps`, `readout`, `planeSize`, `tag`.
+
+**What is recorded and what is joined up.** Heights and times at 08:33, 08:35:28, 08:40, 08:42, 08:44, 08:46, 08:47,
+08:48, and the positions over Didcot, 6 miles west and 7 miles south-west of Southampton, and 9 miles on final, come from
+the report and its transcript. The track between them is joined smoothly; positions from 08:35 to 08:42 are dead
+reckoning from heading and speed, and the climb before Didcot is a smooth guess. A left-hand orbit was asked for at
+08:41; whether it was flown is not recorded, so it is not drawn. Heights are six times life size. Hence the tag
+`Schematic · height not to scale` on screen.
+
+**To check:** on the radio at 08:40 he says he is "maintaining one one zero" (11,000 ft), so the ribbon is level at
+11,000 ft until then. `HUD-FL100` and `shots.md` show about 10,000 ft for 08:36 to 08:39 (the report's summary says he
+descended to FL100). Do not put `HUD-FL100` over a 3D map shot until one of them is chosen.
 ## Not built
 - **RG_REWIND** (#111): needs the finished clips it rewinds through.
 - **RG_REASON state 1** (fallback only).

@@ -5,6 +5,7 @@ import { BoltCompare, BoltNut, BoltPhoto, Countersink, Drawer, ThreeBolts, Torqu
 import { Cues, Eighty7, EmptyFrame, Fiche, Fleet, Lines05, Roster, ShiftRisk, Stamp05, TechLog, TwoNights } from "./Cards05";
 import { Attitude, Decomp, FlightDeck, GearFlap, SideCut } from "./FlightDeck";
 import { Arc05, Clock27, Descent, Hud05, TempLabel } from "./Hud";
+import { Map3D } from "./Map3D";
 import { Approach, Route05, Runways, Sector } from "./Maps";
 import { Radio05, Sentence, Title05 } from "./Radio";
 import { Ninety, Pressure } from "./Windscreen";
@@ -47,6 +48,7 @@ export const COMPONENTS05: Record<string, React.FC<any>> = {
   Approach,
   Airfield,
   Final3D,
+  Map3D,
   // cards
   Quote04, // shared quote card (Ep04): the Ogden recollection cards and "I want to eat"
   ShiftRisk,
