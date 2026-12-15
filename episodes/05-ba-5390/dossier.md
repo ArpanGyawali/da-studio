@@ -6,7 +6,7 @@ Source IDs are in `sources.md`. Paragraph numbers in brackets are from the AAIB 
 **Gap sweep folded in 14 Dec 2026** (`research/gap_search.md`).
 
 ## One-line story
-At 17,300 feet a cockpit windscreen fitted 27 hours earlier with the wrong bolts blows out, the captain is pulled halfway out of the aircraft, and a 39-year-old co-pilot who believes his captain is dead has to land 87 people alone at an airport he has never seen, while three stewards refuse to let go of the body.
+At 17,300 feet a cockpit windscreen fitted 27 hours earlier with the wrong bolts blows out, the captain is pulled halfway out of the aircraft, and a 39-year-old co-pilot who believes his captain is dead has to land 87 people alone at an airport he does not know, while the cabin crew refuse to let go of the man they think is dead.
 
 ## Protagonist
 **The co-pilot, First Officer Alastair Atchison (39).** He makes every decision in the air: descend at once, no oxygen mask, keep flying while the captain hangs outside his window, ask for Gatwick, accept Southampton, land overweight on a short runway.
@@ -61,7 +61,7 @@ At 17,300 feet a cockpit windscreen fitted 27 hours earlier with the wrong bolts
 | About 08:50 | "Talk me down all the way, I need all the help I can get" | S2 App A |
 | About 3,000 ft | The captain starts to kick his legs. The crew holding him are "considerably reassured" | S1 1.15 |
 | 08:55 (0755) | Lands on runway 02 and stops on the runway. Southampton: "fantastic approach" | S1 1.1; S2 App A |
-| After | Passengers leave by the stairs. Firefighters lift the captain back in through the cockpit. He comes round on the stretcher. Right arm and wrist fractured, left thumb broken, frostbite, bruising, shock | S1 1.1, 1.15 |
+| After | Passengers leave by the stairs. Firefighters lift the captain back in through the cockpit. He comes round as they recover him, inside the flight deck, before he is put on a stretcher. Right arm and wrist fractured, left thumb broken, frostbite, bruising, shock | S1 1.1, 1.15 |
 
 ### Afterwards
 | When | What happened | Source |
@@ -118,7 +118,7 @@ At 17,300 feet a cockpit windscreen fitted 27 hours earlier with the wrong bolts
 3. **Explain away what he saw.** The bolt heads sat too deep. He decided the holes were big. The next night he saw the correct bolts on another aircraft and decided the aircraft differed. Each time the simpler story won. (App F; 1.17.4.2e)
 4. **Dive without a mask (08:33).** What the co-pilot knew: decompression, captain gone from his seat, aircraft rolling. What he chose: descend fast and stay unmasked to shout to the crew. The report calls it "probably sensible" but says above 20,000 ft it would have had to be the mask (2.1).
 5. **Keep holding a man they believed was dead.** The report says the co-pilot and the stewards "had individually reached the conclusion that his survival was highly improbable" (1.15). They held on for 22 minutes. **Gap sweep result:** the "let go" moment and the co-pilot's "hold on" order come from the 2005 TV film (S16), which itself says "no words are said" and shows the order as dramatisation; an expert in the film says a released body could have hit the wing's leading edge or the engine. Wikipedia's version is tagged "citation needed". No witness statement for an order has been found. In interview in that film Ogden says he told Heward "I think he's dead" and that he could not hold on any longer. **Safe to say:** they believed he was dead and did not let go. **Not safe to say:** that the co-pilot ordered it, or why. S15 (unread) may change this.
-6. **Gatwick or Southampton (08:39).** He knew Gatwick: long runway, familiar. Southampton was nearer, short, and unknown to him. He took the nearer one and asked to be talked down.
+6. **Gatwick or Southampton (08:39).** He knew Gatwick: long runway, familiar. He had asked for the nearest airfield and London offered Southampton: short, and unknown to him ("I am not familiar with Southampton"). No source says which was nearer. He took Southampton and asked to be talked down.
 
 Strongest three for the script: **1 (or 2), 5, 6.** Decision 3 is the lens.
 
@@ -141,7 +141,7 @@ Strongest three for the script: **1 (or 2), 5, 6.** Decision 3 is the lens.
 - **Windscreen found.** Near Cholsey (report), not Didcot.
 - **Who was commended.** The Gazette page (S4, read) lists only Atchison and Gibbins. Ogden, Heward and Rogers are not on it. Press says Ogden was commended too. Say only what the Gazette shows.
 - **Ogden's injuries.** Report: frostbite and bruising to the arms; "one steward… cuts and bruising". Dislocated shoulder is press only.
-- **Lancaster's memory.** Report: he recalls lying on his back against the roof, finding he could breathe, concentrating on that, then nothing until the stretcher (1.15). Press, from the 2005 film: he turned to breathe. Prefer the report.
+- **Lancaster's memory.** Report: he recalls lying on his back against the roof, finding he could breathe, concentrating on that, then nothing until he was being recovered inside the flight deck, before the stretcher (1.15). Press, from the 2005 film: he turned to breathe. Prefer the report.
 - **"I want to eat."** Attributed to Lancaster on waking; second-hand only. [VERIFY with S15]
 - **The famous photograph.** A still from the 2005 TV reconstruction (S9). We must never present any image as a real photo of the captain outside.
 - **Time zone of "0300 to 0600".** The psychologist's low point of human performance is quoted without a zone. The work was 04:00–06:00 local. Say "around four in the morning".
@@ -169,7 +169,7 @@ Strongest three for the script: **1 (or 2), 5, 6.** Decision 3 is the lens.
 12. What stopped him going all the way out, at first, was probably his legs catching under the control column. "It is not certain" (2.1).
 13. For five minutes the co-pilot was talking to a controller he could not hear, partly because of "the captain flailing on the outside of the aircraft" (App A).
 14. London never understood how bad it was. Nobody on the ground knew a man was outside the aircraft until 12 minutes in (3(a)(xxi), App A).
-15. He asked for the airport he knew. He got one he had never seen, with a runway 700 metres shorter than he wanted, in an aircraft too heavy to land (App A, 1.6.2).
+15. He asked for the airport he knew. He got one he did not know, with a runway 700 metres shorter than he wanted, in an aircraft too heavy to land (App A, 1.6.2).
 16. "I believe he is dead." Then, at about 3,000 feet, the legs kicked (App A, 1.15).
 17. The windscreen was "unique": perhaps the only part on the aircraft where every one of these errors could pass unseen until the first flight (2.2.2, 3(a)(xv)).
 18. Afterwards, four more aircraft were found with wrong windscreen bolts (1.16.3).
@@ -183,7 +183,7 @@ Strongest three for the script: **1 (or 2), 5, 6.** Decision 3 is the lens.
 4. **The bang and the first decision (to ~7:30).** 1.13 seconds. Captain out, door in, nose down. Ogden's grab. The co-pilot's dive without a mask.
 5. **Lens break (to ~9:00).** Why a careful man did not see it: the mental picture that needs "overwhelming contradictory evidence" (App F; Reason and Hobbs). The next-night windscreen is the proof. Then straight back to the cockpit: the stewards are now inside the same trap in reverse, holding on to a man every sign says is dead.
 6. **Holding on and getting down (to ~13:00).** Arms failing, the slip of 6 to 8 inches, the silent radio, Gatwick or Southampton, the short runway, "I need all the help I can get", the kick at 3,000 ft, "fantastic approach".
-7. **Aftermath and the thought to keep (to ~15:00).** He wakes on the stretcher. Four more aircraft. The report's verdict: not one man's bad night. Back to the storeman's sentence that was not pressed. Close on the co-pilot's last flight in 2015 if verified.
+7. **Aftermath and the thought to keep (to ~15:00).** He wakes as they lift him back in. Four more aircraft. The report's verdict: not one man's bad night. Back to the storeman's sentence that was not pressed. Close on the co-pilot's last flight in 2015 if verified.
 
 Open questions the cut can carry between beats: Is he alive? Will they let go? Why didn't the engineer see it? Can he land it alone?
 

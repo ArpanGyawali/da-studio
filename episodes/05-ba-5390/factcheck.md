@@ -181,7 +181,7 @@ repeat them. Fix the dossier before Shorts are cut from it.
   report's own terms; the storeman is not blamed (n16 "He is right", e03–e06 is a question); the London controller is
   unnamed and k10 follows 1.9.1 ("continued to operate the sector as if no emergency existed").
 - **Engineer unnamed:** ✅ in `script.md` and `shots.md` (shots risk 3: "never named, never given a face").
-  Note: `research/lens_research.md` lines 23 and 50 call him by a first name ("Bill"). It is in no source we hold;
+  Note: `research/lens_research.md` lines 23 and 50 called him by a first name (removed 15 Dec 2026). It is in no source we hold;
   delete it from the research file so it cannot leak into a Short or a description.
 - **"Co-pilot ordered them to hold on":** ✅ not said anywhere (k20–k22, k20x, fallback, titles, thumbnails).
 - **Names:** ✅ Alastair Atchison (Gazette), Tim Lancaster, Nigel Ogden, Málaga, Didcot, Southampton, Gatwick. Simon
