@@ -1,0 +1,49 @@
+file,family,seconds,lufs_i,peak_dbfs,loop,seed,description
+gen/ap_tone_01.flac,cabin,0.87,-3.5,-1.0,no,5524,one generic warning tone as AUTOPILOT OFF lights (a plain tone; not a real BAC warning) [sync=0.0]
+gen/bang_01.flac,cabin,1.60,-15.0,-1.0,no,5522,"THE BANG: a dry, very short thump and crack at 0.05 s, the pressure whoosh behind it; the loudest sound of the film [sync=0.05]"
+gen/bolt_cloth_01.flac,hangar,0.50,nan,-1.0,no,5542,"one bolt set down on a cloth: a soft, damped tap [sync=0.0]"
+gen/bolt_drawer_01.flac,hangar,2.01,-17.2,-1.0,no,5536,a drawer pulled out; four small bolts roll and rattle in it; it should hold fifty [sync=0.42]
+gen/bolt_fingers_01.flac,hangar,2.20,-19.7,-1.0,no,5538,"two bolts rolled together between finger and thumb: faint steel on steel, 2 s [sync=0.0]"
+gen/bolt_turn_01.flac,hangar,1.30,-9.3,-1.0,no,5540,"a bolt running down in its nut, slowing as it seats, 1.3 s; click (d) lands just after [sync=1.3 = end]"
+gen/cabin_jet_01.flac,cabin,40.00,-23.0,-10.6,yes,5520,"One-Eleven cabin in the climb: two rear jets as a low rumble and a slow beat, airflow; no propellers; 40 s loop"
+gen/carousel_drawer_01.flac,hangar,3.64,-18.7,-1.0,no,5537,a parts carousel turns and stops at 2.0 s; a drawer slides out [sync=0.0]
+gen/click_01.flac,motif,0.22,nan,-1.0,no,5501,"THE CLICK: one torque-limiting screwdriver cam-over, dry and close (procedural stand-in for a recorded click) [sync=0.013]"
+gen/click_double_wrong_01.flac,motif,0.42,nan,-1.0,no,5502,"click (e): the same click doubled, the second 70 ms late and 1.5 semitones flat, a thread scrape between [sync=0.013]"
+gen/cloth_snap_01.flac,cabin,0.50,nan,-1.0,no,5526,a sharp snap of cloth in the wind (the kick) [sync=0.0]
+gen/cloth_snap_02.flac,cabin,0.50,nan,-1.0,no,5527,a sharp snap of cloth in the wind (the kick) [sync=0.0]
+gen/cutlery_01.flac,cabin,4.21,-15.8,-1.0,no,5521,"galley: cutlery and china, a few light touches over 4 s [sync=0.15]"
+gen/decomp_rush_01.flac,wind,2.20,-13.9,-1.0,no,5514,"the rush: cabin air leaving through the frame, 1.3 s then gone [sync=0.0]"
+gen/ep04_air_floor_04.flac,air,60.00,-23.0,-6.2,yes,4403,"faint low air floor so a quiet is never dead (episode 04 file, procedural); 60 s loop"
+gen/ep04_sub_hit_soft_01.flac,stings,5.00,-16.5,-1.0,no,4472,"soft low boom, no transient (episode 04 file, procedural): under the title card [sync=0.0]"
+gen/gear_clunks_01.flac,cabin,2.78,-22.1,-1.0,no,5525,"three soft low clunks as the gear locks (generic) [sync=0.1, 0.95, 1.7]"
+gen/hangar_door_01.flac,hangar,8.50,-13.7,-1.0,no,5546,"a hangar door rolling shut far away, the clank at 3.55 s, all of it in the room's echo [sync=0.0]"
+gen/paper_slide_01.flac,hangar,0.52,-9.9,-1.0,no,5543,a card sliding in over paper and stopping [sync=0.0]
+gen/paper_slide_02.flac,hangar,0.60,-13.2,-1.0,no,5544,a card sliding in over paper and stopping [sync=0.0]
+gen/pulse_low_01.flac,stings,4.00,-17.2,-1.0,no,5561,"one low pulse (D), soft, no transient: one per range call (seven, five, four) [sync=0.0]"
+gen/radar_room_01.flac,radio,16.00,-23.0,-10.2,yes,5558,"the radar room: quiet equipment air and one soft tone per sweep, every 4 s; 16 s loop (cut on a sweep)"
+gen/radio_crackle_01.flac,radio,9.00,-30.4,-1.0,no,5557,"radio crackle in bursts, 9 s (the talk-down) [sync=0.0]"
+gen/radio_squelch_close_01.flac,radio,0.33,nan,-1.0,no,5554,a transmission closes: the squelch tail [sync=0.0]
+gen/radio_squelch_close_02.flac,radio,0.27,nan,-1.0,no,5555,a transmission closes: the squelch tail [sync=0.0]
+gen/radio_squelch_close_03.flac,radio,0.38,nan,-1.0,no,5556,a transmission closes: the squelch tail [sync=0.0]
+gen/radio_squelch_open_01.flac,radio,0.37,nan,-1.0,no,5551,a transmission opens: key click and a short burst of static [sync=0.0]
+gen/radio_squelch_open_02.flac,radio,0.41,nan,-1.0,no,5552,a transmission opens: key click and a short burst of static [sync=0.0]
+gen/radio_squelch_open_03.flac,radio,0.41,nan,-1.0,no,5553,a transmission opens: key click and a short burst of static [sync=0.0]
+gen/radio_static_bed_01.flac,radio,30.00,-23.0,-11.4,yes,5550,"VHF static bed under every radio card: band-limited hiss, slow flutter, a light crackle; 30 s loop"
+gen/reverse_thrust_01.flac,cabin,9.00,-13.3,-1.0,no,5529,"reverse thrust: a jet roar that swells in 1.2 s, holds, and dies away by 8 s; then quiet [sync=0.0]"
+gen/rewind_05.flac,stings,3.00,-16.6,-1.0,no,5560,"THE REWIND: the cockpit wind wound back, speeding up over 3 s, a soft stop at 2.90 s; no click, no tape tone [sync=2.90]"
+gen/roomtone_hangar_01.flac,hangar,60.00,-23.0,-9.6,yes,5532,"the hangar at night: a very large still space, far lights, a far metal tick now and then; no rain, no wind; 60 s loop"
+gen/roomtone_store_01.flac,hangar,40.00,-23.0,-11.4,yes,5531,"the stores: a small hard room, close air, the strip light overhead; nothing else; 40 s loop"
+gen/speedbrace_01.flac,hangar,3.50,-14.5,-1.0,no,5539,"the speedbrace: four turns of the crank, the bit working in the bolt head [sync=0.1]"
+gen/strip_light_01.flac,hangar,40.00,-23.0,-15.4,yes,5530,"a fluorescent strip light: 100 Hz ballast hum, faint tube fizz; 40 s loop"
+gen/thread_ride_01.flac,hangar,1.50,-19.7,-1.0,no,5541,"the thread riding over: the bolt runs down, then slips three times, each lower (0.93, 1.05, 1.15 s); click (e) follows [sync=0.93]"
+gen/tool_metal_01.flac,hangar,2.08,-17.6,-1.0,no,5533,"a tool on metal in the hangar, with the space around it [sync=0.0]"
+gen/tool_metal_02.flac,hangar,2.08,-17.7,-1.0,no,5534,"a tool on metal in the hangar, with the space around it [sync=0.0]"
+gen/tool_metal_03.flac,hangar,2.08,-14.2,-1.0,no,5535,"a tool on metal in the hangar, with the space around it [sync=0.0]"
+gen/trolley_rattle_01.flac,cabin,2.58,-14.1,-1.0,no,5523,"after the bang: trolley and cutlery thrown about, 1.7 s dying [sync=0.0]"
+gen/tyres_touch_01.flac,cabin,7.00,-22.0,-1.0,no,5528,"touchdown: two main-wheel chirps at 0.30 s, the nose wheel at 1.6 s, runway rumble dying over 6 s [sync=0.30]"
+gen/van_drive_01.flac,hangar,12.00,-12.7,-1.0,no,5545,"a small diesel van: pulls away at 1.2 s, crosses the airfield, slows and stops at 10.8 s; heard from inside (synthetic sketch) [sync=1.2]"
+gen/wind_cockpit_high_01.flac,wind,60.00,-23.0,-7.9,yes,5510,"cockpit wind, 17,300 ft at over 600 km/h through the open frame: roar, hard low buffet, edge tear; seamless 60 s loop"
+gen/wind_cockpit_low_01.flac,wind,60.00,-23.0,-4.7,yes,5512,"cockpit wind, below 4,000 ft on the approach: thinner, lower, steadier; seamless 60 s loop"
+gen/wind_cockpit_mid_01.flac,wind,60.00,-23.0,-7.0,yes,5511,"cockpit wind, level at 10,000 ft and slowed: the same wind, less roar, slower buffet; seamless 60 s loop"
+gen/wind_cold_thin_01.flac,wind,14.00,-23.0,-7.9,no,5513,"thin, high, cold wind layer for the minus-seventeen beat (sits on the main bed), 14 s"
+gen/wind_gust_tear_01.flac,wind,1.40,-12.1,-1.0,no,5515,one hard gust that tears the reply text away [sync=0.45]
