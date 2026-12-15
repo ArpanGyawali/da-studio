@@ -183,7 +183,7 @@ back (the sentence) carries to the last minute.
 > **n17** The report records what happens next in five words. He "did not press the point." (S1)
 [MUSIC IN: pulse, low]
 > **n18** `4:50` But the engineer has a reason to trust his own bolt. It came out of a windscreen that had flown for four years. So he will copy it. (S1)
-> **n19** What nobody at that counter knows is that the old bolts were wrong too. A little too short. They had simply been wide enough to hold. (S1)
+> **n19** What the engineer does not take in is that the old bolts were wrong too. A little too short. They had simply been wide enough to hold. (S1)
 > **n20** And the drawer of them is nearly empty. It should hold at least fifty. It holds four or five. (S1)
 > **n21** `5:10` So he drives across the airfield, to a second store with nobody in it. (S1)
 > **n22** Faded labels, which he does not read. Poor light. No reading glasses. (S1)
@@ -330,7 +330,7 @@ back (the sentence) carries to the last minute.
 > **e02** So forget how you know this ends.
 [REWIND → the stores at Birmingham, about four in the morning, Saturday 9 June 1990] [3 s, key shots run backwards: the runway, the ankles, the descent, the mist, the hangar, the counter]
 [ROOM: the store, a strip light humming] [POV: across the counter, a bolt in an open hand]
-> **e03** `13:55` You have worked in this store for sixteen years. (S1)
+> **e03** `13:55` You have done this job for sixteen years. (S1)
 > **e04** The man in front of you runs the shift. He has thirty-three years of service. He is holding the wrong bolt. (S1)
 > **e05** You have told him. He has decided. The job will carry his signature, not yours. (S1)
 [QUESTION]

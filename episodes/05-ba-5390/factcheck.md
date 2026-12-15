@@ -227,7 +227,10 @@ No spoken wording was changed: the check found no line that is provably wrong, o
    a11f (sourced track) is now only "Nigel Ogden went back to work." (S6 ✅). z01 is now "Subscribe, so you're there
    for the next decision." (no fact). The flight number is spoken "five three nine zero".
 
-Nothing else. The optional polish items were not applied (they are the creator's call).
+3. **Creator, 15 Dec 2026:** optional polish 1 and 2 applied: n19 "What the engineer does not take in is that the old
+   bolts were wrong too."; e03 "You have done this job for sixteen years." The other four were left as they are.
+
+Nothing else.
 
 ## Verdict
 **Not ready to record in full: 3 ❌ (k20, k21, a11) and the z01 placeholder.** Everything else is ready. To clear:

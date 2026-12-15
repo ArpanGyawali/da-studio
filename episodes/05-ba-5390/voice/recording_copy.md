@@ -89,7 +89,7 @@ Do not hand-edit; edit `script.md` and re-run. The planned pauses are in `../pau
 | n16 |  | He is right. |  | [HOLD 1.5] |
 | n17 |  | The report records what happens next in five words. He "did not press the point." |  |  |
 | n18 |  | But the engineer has a reason to trust his own bolt. It came out of a windscreen that had flown for four years. So he will copy it. |  |  |
-| n19 |  | What nobody at that counter knows is that the old bolts were wrong too. A little too short. They had simply been wide enough to hold. |  |  |
+| n19 |  | What the engineer does not take in is that the old bolts were wrong too. A little too short. They had simply been wide enough to hold. |  |  |
 | n20 |  | And the drawer of them is nearly empty. It should hold at least fifty. It holds four or five. |  |  |
 | n21 |  | So he drives across the airfield, to a second store with nobody in it. |  |  |
 | n22 |  | Faded labels, which he does not read. Poor light. No reading glasses. |  |  |
@@ -197,7 +197,7 @@ Do not hand-edit; edit `script.md` and re-run. The planned pauses are in `../pau
 | --- | --- | --- | --- | --- |
 | e01 |  | Two-thirds of a millimetre. |  |  |
 | e02 |  | So forget how you know this ends. |  |  |
-| e03 |  | You have worked in this store for sixteen years. |  |  |
+| e03 |  | You have done this job for sixteen years. |  |  |
 | e04 |  | The man in front of you runs the shift. He has thirty-three years of service. He is holding the wrong bolt. |  |  |
 | e05 |  | You have told him. He has decided. The job will carry his signature, not yours. |  |  |
 | e06 | QUESTION | Do you say it again? |  | [BEAT 3] |
