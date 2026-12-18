@@ -1,0 +1,32 @@
+{
+  "_readme": "Trimmed, cropped masters of the Episode 05 AI clips. The .mp4 files in this folder are git-ignored; regenerate them with: python -I make_cuts.py (in this folder). Times are seconds in the source file. crop = [x, y, w, h] in source pixels (null = none), scaled back to the source resolution. speed is a recommendation for the edit (Remotion playbackRate); the masters are cut at 100 % speed unless 'interp' is set, in which case the file is a motion-interpolated half-speed version (check it before use). Review notes: ../CLIP_REVIEW.md",
+  "encode": "libx264 crf 14, preset slow, yuv420p, source fps (24), audio removed",
+  "cuts": [
+    {"out": "AI_CLIP_01_CAPTAIN_ROOF_a.mp4", "source": "AI_CLIP_01_CAPTAIN_ROOF.mp4", "in": 0.0, "out_t": 8.0, "crop": null, "hflip": false, "speed": 1.0, "shots": "#3 (0.0-2.5), #5 (2.8-5.3), #32 (2.0-8.0)"},
+    {"out": "AI_CLIP_02_CAPTAIN_INSIDE_a.mp4", "source": "AI_CLIP_02_CAPTAIN_INSIDE.mp4", "in": 1.9, "out_t": 8.0, "crop": null, "hflip": true, "speed": 1.0, "shots": "#4 alternative only (mirrored: lone pilot in the right seat). Not the bear hug; #6 and #36 stay uncovered"},
+    {"out": "AI_CLIP_03_HARNESS_a.mp4", "source": "AI_CLIP_03_HARNESS.mp4", "in": 0.0, "out_t": 10.0, "crop": [0, 62, 1056, 594], "hflip": false, "speed": 1.0, "shots": "#21"},
+    {"out": "AI_CLIP_04_MIST_a.mp4", "source": "AI_CLIP_04_MIST.mp4", "in": 0.0, "out_t": 11.0, "crop": null, "hflip": false, "speed": 1.0, "shots": "#29"},
+    {"out": "AI_CLIP_05_SEAT_EMPTY_a.mp4", "source": "AI_CLIP_05_SEAT_EMPTY.mp4", "in": 4.4, "out_t": 8.0, "crop": null, "hflip": false, "speed": 0.9, "shots": "#31"},
+    {"out": "AI_CLIP_05_SEAT_EMPTY_b.mp4", "source": "AI_CLIP_05_SEAT_EMPTY.mp4", "in": 0.9, "out_t": 8.0, "crop": null, "hflip": false, "speed": 1.0, "shots": "#1-2 (behind the radio card, darkened)"},
+    {"out": "AI_CLIP_06_THROTTLES_a.mp4", "source": "AI_CLIP_06_THROTTLES.mp4", "in": 8.9, "out_t": 14.0, "crop": null, "hflip": false, "speed": 1.0, "shots": "#37 (last part: the mask, untouched)"},
+    {"out": "AI_CLIP_06_THROTTLES_b.mp4", "source": "AI_CLIP_06_THROTTLES.mp4", "in": 5.45, "out_t": 7.0, "crop": [384, 60, 1536, 864], "hflip": false, "speed": 0.8, "shots": "#37 (conditional: modern screens visible; use under 2 s or not at all)"},
+    {"out": "AI_CLIP_07_ANKLES_a.mp4", "source": "AI_CLIP_07_ANKLES.mp4", "in": 0.0, "out_t": 2.2, "crop": [71, 80, 1778, 1000], "hflip": false, "speed": 0.8, "shots": "#6 fallback, #83"},
+    {"out": "AI_CLIP_07_ANKLES_b.mp4", "source": "AI_CLIP_07_ANKLES.mp4", "in": 4.3, "out_t": 10.0, "crop": null, "hflip": false, "speed": 1.0, "shots": "#7-8 (4.3-9.8 of source), #84c"},
+    {"out": "AI_CLIP_08_SIDE_WINDOW_a.mp4", "source": "AI_CLIP_08_SIDE_WINDOW.mp4", "in": 4.0, "out_t": 6.9, "crop": null, "hflip": false, "speed": 0.7, "shots": "#39"},
+    {"out": "AI_CLIP_09_HANGAR_NIGHT_a.mp4", "source": "AI_CLIP_09_HANGAR_NIGHT.mp4", "in": 0.0, "out_t": 5.7, "crop": null, "hflip": false, "speed": 0.75, "shots": "#42"},
+    {"out": "AI_CLIP_10_STORE_COUNTER_a.mp4", "source": "AI_CLIP_10_STORE_COUNTER.mp4", "in": 0.0, "out_t": 6.8, "crop": null, "hflip": false, "speed": 1.0, "shots": "#51 (0.0-6.8), #104b (0.0-2.5), Rewind"},
+    {"out": "AI_CLIP_11_PIER_CAROUSEL_a.mp4", "source": "AI_CLIP_11_PIER_CAROUSEL.mp4", "in": 0.0, "out_t": 6.9, "crop": null, "hflip": false, "speed": 1.0, "shots": "#56"},
+    {"out": "AI_CLIP_12_BOLTS_FINGERS_a.mp4", "source": "AI_CLIP_12_BOLTS_FINGERS.mp4", "in": 0.0, "out_t": 10.0, "crop": null, "hflip": false, "speed": 1.0, "shots": "#57; close-up fallback for #51"},
+    {"out": "AI_CLIP_13_NOSE_PLATFORM_a.mp4", "source": "AI_CLIP_13_NOSE_PLATFORM.mp4", "in": 0.0, "out_t": 1.6, "crop": null, "hflip": false, "speed": 0.7, "shots": "#60 (wide; the head must be darkened or softened in the edit)"},
+    {"out": "AI_CLIP_13_NOSE_PLATFORM_b.mp4", "source": "AI_CLIP_13_NOSE_PLATFORM.mp4", "in": 6.4, "out_t": 8.1, "crop": [115, 130, 1689, 950], "hflip": false, "speed": 0.6, "shots": "#60 (hands on the bolt ring)"},
+    {"out": "AI_CLIP_14_NEXT_NIGHT_a.mp4", "source": "AI_CLIP_14_NEXT_NIGHT.mp4", "in": 0.0, "out_t": 12.0, "crop": null, "hflip": false, "speed": 1.0, "shots": "#67 (1.5-11.5)"},
+    {"out": "AI_CLIP_15_KICK_a.mp4", "source": "AI_CLIP_15_KICK.mp4", "in": 0.0, "out_t": 9.0, "crop": null, "hflip": false, "speed": 1.0, "shots": "#89 (kick at 2.7-4.4)"},
+    {"out": "AI_CLIP_16_LANDING_a.mp4", "source": "AI_CLIP_16_LANDING.mp4", "in": 0.0, "out_t": 2.3, "crop": null, "hflip": false, "speed": 0.5, "shots": "#95, Rewind"},
+    {"out": "AI_CLIP_17_STORE_POV_a.mp4", "source": "AI_CLIP_17_STORE_POV.mp4", "in": 0.0, "out_t": 10.0, "crop": null, "hflip": false, "speed": 0.67, "shots": "#112; #113 has no hand-closing footage"},
+    {"out": "AI_CLIP_18_RUNWAY_FRAME_a.mp4", "source": "AI_CLIP_18_RUNWAY_FRAME.mp4", "in": 0.0, "out_t": 8.0, "crop": null, "hflip": false, "speed": 0.9, "shots": "#94 (add a slow 100->112 % push so the runway grows)"},
+    {"out": "AI_CLIP_T2_FIELD_a.mp4", "source": "AI_CLIP_T2_FIELD.mp4", "in": 0.0, "out_t": 5.0, "crop": null, "hflip": false, "speed": 1.0, "shots": "#100 (3 s)"}
+  ],
+  "not_cut": [
+    {"source": "AI_CLIP_T1_FIRE_CREW.mp4", "reason": "Wrong aircraft (engines under the wings, cheat line, red tail marking), modern ambulance livery, orange glow in the engine. Use RG_SIDECUT state 3 for #97."}
+  ]
+}
