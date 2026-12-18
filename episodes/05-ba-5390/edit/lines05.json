@@ -1,0 +1,590 @@
+{
+ "c05": {
+  "text": "\"The captain is half sucked out of the aeroplane, I understand. I believe he is dead.\"",
+  "words": 16
+ },
+ "c04": {
+  "text": "The man speaking is a co-pilot. He is alone at the controls of a passenger jet.",
+  "words": 16
+ },
+ "c06": {
+  "text": "His captain is halfway out through the windscreen opening. The cabin crew are holding on to him.",
+  "words": 17
+ },
+ "c08": {
+  "text": "They think they are holding a dead man. They do not let go.",
+  "words": 13
+ },
+ "c01": {
+  "text": "But this did not begin in the sky. It began with a bolt.",
+  "words": 13
+ },
+ "c02": {
+  "text": "Two-thirds of a millimetre too thin.",
+  "words": 6
+ },
+ "c03": {
+  "text": "Eighty-four of them were holding the window in front of the captain.",
+  "words": 12
+ },
+ "p01": {
+  "text": "Eighty-seven people are on that aircraft.",
+  "words": 6
+ },
+ "p02": {
+  "text": "They are in the hands of a co-pilot heading for a runway he does not know.",
+  "words": 16
+ },
+ "p03": {
+  "text": "This is the story of British Airways Flight five three nine zero. And of one warning that might have stopped it. It was given. Once.",
+  "words": 25
+ },
+ "s01": {
+  "text": "Sunday, the tenth of June, nineteen ninety. Birmingham, England.",
+  "words": 9
+ },
+ "s02": {
+  "text": "The flight is going to Malaga, on the Spanish coast. Eighty-one passengers.",
+  "words": 12
+ },
+ "s03": {
+  "text": "The captain is Tim Lancaster. He is forty-two, with eleven thousand hours in the air.",
+  "words": 15
+ },
+ "s04": {
+  "text": "Beside him sits Alastair Atchison, thirty-nine. Today he is the co-pilot.",
+  "words": 11
+ },
+ "s05": {
+  "text": "At twenty past eight, Atchison flies the take-off. Then he hands the aircraft to his captain.",
+  "words": 16
+ },
+ "s06": {
+  "text": "In the climb, both men slip off their shoulder straps. The captain loosens his lap belt.",
+  "words": 16
+ },
+ "s07": {
+  "text": "This is allowed. The investigators would call it \"quite in order\".",
+  "words": 11
+ },
+ "s08": {
+  "text": "Behind the cockpit door, a steward called Nigel Ogden is getting breakfast ready.",
+  "words": 13
+ },
+ "s09": {
+  "text": "The aircraft is not new. But one part of it is.",
+  "words": 11
+ },
+ "s10": {
+  "text": "The left windscreen, in front of the captain, was fitted two nights ago. This is its first flight.",
+  "words": 18
+ },
+ "s11": {
+  "text": "One thing before we go on. There is no known film of what happens next.",
+  "words": 15
+ },
+ "s12": {
+  "text": "What you see outside that window is a reconstruction. Every word on the radio is real.",
+  "words": 16
+ },
+ "x01": {
+  "text": "Thirteen minutes after take-off, the jet is climbing through five thousand metres, above the town of Didcot.",
+  "words": 17
+ },
+ "x02": {
+  "text": "A bang. The cabin fills with white mist.",
+  "words": 8
+ },
+ "x03": {
+  "text": "Ogden said later that he had one thought: \"My God, it's a bomb.\"",
+  "words": 13
+ },
+ "x04": {
+  "text": "It is not a bomb. The windscreen has gone.",
+  "words": 9
+ },
+ "x05": {
+  "text": "The cabin pressure is gone in just over one second.",
+  "words": 10
+ },
+ "x06": {
+  "text": "It hits the captain with a force of more than two tonnes.",
+  "words": 12
+ },
+ "c07": {
+  "text": "Outside, the air is about minus seventeen degrees.",
+  "words": 8
+ },
+ "x07": {
+  "text": "His seat is empty.",
+  "words": 4
+ },
+ "x08": {
+  "text": "He has gone out through the opening, and the wind has bent him back across the roof.",
+  "words": 17
+ },
+ "x09": {
+  "text": "Only his legs are still inside. It seems they caught against the control column.",
+  "words": 14
+ },
+ "x10": {
+  "text": "And that column goes forward, probably pushed by his body. So the nose drops. The aircraft rolls to the right. The autopilot switches off.",
+  "words": 24
+ },
+ "x11": {
+  "text": "The cockpit door breaks away and falls across the radio panel between the seats.",
+  "words": 14
+ },
+ "x12": {
+  "text": "Ogden comes through the doorway. In his own words, he \"jumped over the control column and grabbed him around the waist.\"",
+  "words": 21
+ },
+ "x13": {
+  "text": "On the right, Atchison takes the controls. He closes the throttles and takes the aircraft down, fast.",
+  "words": 17
+ },
+ "x14": {
+  "text": "There is an oxygen mask beside him. He leaves it there. With a mask on, he cannot shout to the crew.",
+  "words": 21
+ },
+ "x15": {
+  "text": "He calls Mayday. London answers him. He cannot hear a word.",
+  "words": 11
+ },
+ "x16": {
+  "text": "Through the side window, the stewards can see their captain. They pull. The wind is too strong.",
+  "words": 17
+ },
+ "x17": {
+  "text": "Nobody in that cockpit knows why the window left.",
+  "words": 9
+ },
+ "x18": {
+  "text": "The answer is twenty-seven hours behind them, in a hangar in Birmingham. It begins with a man trying to help.",
+  "words": 20
+ },
+ "n01": {
+  "text": "Friday night. The engineer in charge of the shift has spent ten years in the Royal Air Force and twenty-three with British Airways.",
+  "words": 23
+ },
+ "n02": {
+  "text": "His record is described as exemplary. The report never names him, and neither will we.",
+  "words": 15
+ },
+ "n03": {
+  "text": "This is his first night shift in about five weeks.",
+  "words": 10
+ },
+ "n04": {
+  "text": "Two of his engineers are away tonight. So he comes in early, and works through his meal break.",
+  "words": 18
+ },
+ "n07": {
+  "text": "Then there is one job left. A One-Eleven with a small patch of bubbling in its left windscreen.",
+  "words": 18
+ },
+ "n08": {
+  "text": "The aircraft is not needed tomorrow. The job could wait.",
+  "words": 10
+ },
+ "n09": {
+  "text": "But a team is booked to wash it at half past seven. Last week a wash team came in on overtime, and was not used.",
+  "words": 25
+ },
+ "n10": {
+  "text": "Nobody asks him to. He decides to change the windscreen himself.",
+  "words": 11
+ },
+ "n11": {
+  "text": "It is about four o'clock. He looks at the manual, briefly. It seems a simple job.",
+  "words": 16
+ },
+ "n11b": {
+  "text": "The parts catalogue would give him the right bolt. He does not open it.",
+  "words": 14
+ },
+ "n12": {
+  "text": "Ninety bolts hold the old windscreen. Some are worn. He will fit new ones.",
+  "words": 14
+ },
+ "n13": {
+  "text": "So he takes one old bolt to the stores, and finds its match in a drawer.",
+  "words": 16
+ },
+ "n14": {
+  "text": "The storeman has been in the job for about sixteen years.",
+  "words": 11
+ },
+ "n15": {
+  "text": "And he tells the engineer that this windscreen takes a different bolt.",
+  "words": 12
+ },
+ "n16": {
+  "text": "He is right.",
+  "words": 3
+ },
+ "n17": {
+  "text": "The report records what happens next in five words. He \"did not press the point.\"",
+  "words": 15
+ },
+ "n18": {
+  "text": "But the engineer has a reason to trust his own bolt. It came out of a windscreen that had flown for four years. So he will copy it.",
+  "words": 28
+ },
+ "n19": {
+  "text": "What the engineer does not take in is that the old bolts were wrong too. A little too short. They had simply been wide enough to hold.",
+  "words": 27
+ },
+ "n20": {
+  "text": "And the drawer of them is nearly empty. It should hold at least fifty. It holds four or five.",
+  "words": 19
+ },
+ "n21": {
+  "text": "So he drives across the airfield, to a second store with nobody in it.",
+  "words": 14
+ },
+ "n22": {
+  "text": "Faded labels, which he does not read. Poor light. No reading glasses.",
+  "words": 12
+ },
+ "n24": {
+  "text": "By his own account, he holds the old bolt and a new one together, and rolls them between his fingers. They seem the same.",
+  "words": 24
+ },
+ "n24b": {
+  "text": "They are not. He meant to copy the old bolt. What he has picked up is a third kind.",
+  "words": 19
+ },
+ "n25": {
+  "text": "Eighty-four go into the windscreen. The last six, at one corner, are old bolts put back.",
+  "words": 16
+ },
+ "n27": {
+  "text": "They fit. They turn. They even seem to tighten.",
+  "words": 9
+ },
+ "n26": {
+  "text": "But each one is two-thirds of a millimetre too thin.",
+  "words": 10
+ },
+ "n28": {
+  "text": "So they slip. On average, at less than a quarter of the force he has set.",
+  "words": 16
+ },
+ "n29": {
+  "text": "He is stretched across the nose from a platform in the wrong place, with his left hand over the tool. He cannot see it happen.",
+  "words": 25
+ },
+ "n30": {
+  "text": "And this windscreen is bolted on from the outside. In the air, the cabin pressure pushes it off the aircraft. Nothing holds it but the bolts.",
+  "words": 26
+ },
+ "n31": {
+  "text": "Afterwards, he told a colleague that he had noticed one thing. Around the new bolt heads, the holes looked too big.",
+  "words": 21
+ },
+ "n32": {
+  "text": "He took it for the holes. Not the bolts.",
+  "words": 9
+ },
+ "n33": {
+  "text": "He signs the job off himself. No second person looks. The rules do not ask for one.",
+  "words": 17
+ },
+ "l01": {
+  "text": "If that is right, he saw it. And he explained it.",
+  "words": 11
+ },
+ "l03": {
+  "text": "The investigators' psychologist wrote down why. Once we are content with our picture of the world, we often need \"overwhelming contradictory evidence\" before we will change it.",
+  "words": 27
+ },
+ "l04": {
+  "text": "And he was working at night. Across several studies, the risk of an incident at work was about thirty per cent higher on night shifts than on morning shifts.",
+  "words": 29
+ },
+ "l05": {
+  "text": "The proof came the very next night. He changed another windscreen, on another aircraft.",
+  "words": 14
+ },
+ "l06": {
+  "text": "The bolts laid out for him were the correct ones. Fatter. He remembered the ones he had used the night before.",
+  "words": 21
+ },
+ "l07": {
+  "text": "And he decided the two aircraft must be different.",
+  "words": 9
+ },
+ "l08": {
+  "text": "That night, the first aircraft was still on the ground. It would not fly until morning.",
+  "words": 16
+ },
+ "u01": {
+  "text": "Sunday morning. Twenty-seven hours later. Five thousand metres.",
+  "words": 8
+ },
+ "k01": {
+  "text": "Atchison is descending at more than six hundred kilometres an hour, towards air his passengers can breathe.",
+  "words": 17
+ },
+ "k02": {
+  "text": "It takes two and a half minutes to level out. He slows down. The autopilot is flying again.",
+  "words": 18
+ },
+ "k03": {
+  "text": "Behind him, Ogden's arms are failing. They are frozen, and bruised against the window frame.",
+  "words": 15
+ },
+ "k04": {
+  "text": "The purser has hooked one arm through a seat harness and is holding on beside him.",
+  "words": 16
+ },
+ "k05": {
+  "text": "So a second steward takes Ogden's place. And before he can get a firm hold, the captain slides further out.",
+  "words": 20
+ },
+ "k06": {
+  "text": "A hand's length.",
+  "words": 3
+ },
+ "k07": {
+  "text": "The steward straps himself into the spare seat and takes hold of the captain's ankles.",
+  "words": 15
+ },
+ "k08": {
+  "text": "He will hold them until after the aircraft has landed.",
+  "words": 10
+ },
+ "k09": {
+  "text": "On the radio, London keeps calling. \"How do you read?\" For about five minutes, Atchison hears nothing over the wind.",
+  "words": 20
+ },
+ "k10": {
+  "text": "The controller on the ground does not understand how bad this is. He carries on with his other aircraft.",
+  "words": 19
+ },
+ "k11": {
+  "text": "At about eight thirty-eight, Atchison can hear again. He asks for the nearest airfield.",
+  "words": 14
+ },
+ "k12": {
+  "text": "London offers Southampton. Atchison knows a different airport, Gatwick, and he asks for it.",
+  "words": 14
+ },
+ "k13": {
+  "text": "Then he takes Southampton.",
+  "words": 4
+ },
+ "d02": {
+  "text": "And he tells its controller: \"I am not familiar with Southampton.\"",
+  "words": 11
+ },
+ "k15": {
+  "text": "Then Southampton asks one more question. Is the pressure the only problem?",
+  "words": 12
+ },
+ "k16": {
+  "text": "\"Negative, sir. The captain is half sucked out of the aeroplane, I understand. I believe he is dead.\"",
+  "words": 18
+ },
+ "k17": {
+  "text": "It is twelve minutes since the bang. This is the first time he has said it on the radio.",
+  "words": 19
+ },
+ "k18": {
+  "text": "The report is exact about this. The co-pilot and the men holding the captain had each decided, on their own, that his survival was \"highly improbable\".",
+  "words": 26
+ },
+ "k19": {
+  "text": "Their arms are giving out.",
+  "words": 5
+ },
+ "k20": {
+  "text": "Fifteen years later, Ogden remembered one of the others saying: \"We're going to have to let him go.\"",
+  "words": 18
+ },
+ "k21": {
+  "text": "And he remembered his answer. \"I'll never do that.\"",
+  "words": 9
+ },
+ "k22": {
+  "text": "None of this is in the official report. The report records what they believed. And what they did.",
+  "words": 18
+ },
+ "k20x": {
+  "text": "They keep holding.",
+  "words": 3
+ },
+ "k23": {
+  "text": "So the co-pilot flies on, with his captain's legs beside him, towards a runway he does not know.",
+  "words": 18
+ },
+ "k14": {
+  "text": "He asks for a runway of two and a half kilometres. Southampton can offer one point eight. And the aircraft is more than a tonne over its landing weight.",
+  "words": 29
+ },
+ "d01": {
+  "text": "The Southampton controller turns him gently, a few degrees at a time.",
+  "words": 12
+ },
+ "d06": {
+  "text": "The aircraft comes down through about nine hundred metres.",
+  "words": 9
+ },
+ "d07": {
+  "text": "And in the steward's hands, something moves.",
+  "words": 7
+ },
+ "d08": {
+  "text": "The captain is kicking his legs.",
+  "words": 6
+ },
+ "d09": {
+  "text": "The report says the crew were \"considerably reassured.\"",
+  "words": 8
+ },
+ "d10": {
+  "text": "They still have to land.",
+  "words": 5
+ },
+ "d03": {
+  "text": "Atchison lowers the landing gear. Sets the flaps. Everything comes from memory.",
+  "words": 12
+ },
+ "d12": {
+  "text": "A short runway. A heavy aircraft. And no second pilot beside him to check a single decision.",
+  "words": 17
+ },
+ "d04": {
+  "text": "\"Talk me down all the way. I need all the help I can get.\"",
+  "words": 14
+ },
+ "d05": {
+  "text": "Seven miles.",
+  "words": 2
+ },
+ "d05b": {
+  "text": "Five.",
+  "words": 1
+ },
+ "d05c": {
+  "text": "Four.",
+  "words": 1
+ },
+ "d11": {
+  "text": "Three miles. He can see the runway.",
+  "words": 7
+ },
+ "d13": {
+  "text": "The wheels touch. The aircraft stops on the runway.",
+  "words": 9
+ },
+ "d14": {
+  "text": "Twenty-two minutes after the window left.",
+  "words": 6
+ },
+ "d15": {
+  "text": "The controller tells him: \"Fantastic approach.\"",
+  "words": 6
+ },
+ "a01": {
+  "text": "Firefighters brought Tim Lancaster back in through the window frame.",
+  "words": 10
+ },
+ "a02": {
+  "text": "He came round as they lifted him. By one later account, his first words were: \"I want to eat.\"",
+  "words": 19
+ },
+ "a03": {
+  "text": "He remembered lying on his back against the roof, finding that he could breathe, and thinking about nothing else.",
+  "words": 19
+ },
+ "a04": {
+  "text": "He had broken bones, and frostbite. Five months later, he was flying again.",
+  "words": 13
+ },
+ "a05": {
+  "text": "The windscreen was found in the countryside below. Eleven bolts were still in it.",
+  "words": 14
+ },
+ "a06": {
+  "text": "Investigators tried bolts of the same thin size in the same kind of nut. They slipped, again and again.",
+  "words": 19
+ },
+ "a07": {
+  "text": "Then the airlines checked other One-Elevens. Four were flying with wrong bolts in a windscreen.",
+  "words": 15
+ },
+ "a08": {
+  "text": "So the report did not treat this as one engineer's mistake on one bad night.",
+  "words": 15
+ },
+ "a09": {
+  "text": "It said his shortcuts were probably not new. And that his managers had never directly watched how a shift manager worked.",
+  "words": 21
+ },
+ "a10": {
+  "text": "Shown the full list of his mistakes, he had an explanation for each one.",
+  "words": 14
+ },
+ "a10b": {
+  "text": "And for this job, the rules asked for no second inspection, and no pressure test on the ground.",
+  "words": 18
+ },
+ "a10c": {
+  "text": "The first real test of that windscreen came in the air, with passengers on board.",
+  "words": 15
+ },
+ "a11": {
+  "text": "Nigel Ogden returned to work after a break. He later retired from the airline on health grounds. By two thousand and five, he was working as a night watchman at a Salvation Army hospital.",
+  "words": 34
+ },
+ "a12": {
+  "text": "Alastair Atchison was commended by the Queen.",
+  "words": 7
+ },
+ "a13": {
+  "text": "He chose not to take part in the television programme made about that morning. What we have of him are his words, in the transcript.",
+  "words": 25
+ },
+ "a14": {
+  "text": "And the picture you may have seen, of a pilot hanging from a cockpit window?",
+  "words": 15
+ },
+ "a15": {
+  "text": "It comes from that programme.",
+  "words": 5
+ },
+ "a16": {
+  "text": "No photograph of it is known. It happened anyway.",
+  "words": 9
+ },
+ "e01": {
+  "text": "Two-thirds of a millimetre.",
+  "words": 4
+ },
+ "e02": {
+  "text": "So forget how you know this ends.",
+  "words": 7
+ },
+ "e03": {
+  "text": "You have done this job for sixteen years.",
+  "words": 8
+ },
+ "e04": {
+  "text": "The man in front of you runs the shift. He has thirty-three years of service. He is holding the wrong bolt.",
+  "words": 21
+ },
+ "e05": {
+  "text": "You have told him. He has decided. The job will carry his signature, not yours.",
+  "words": 15
+ },
+ "e06": {
+  "text": "Do you say it again?",
+  "words": 5
+ },
+ "z01": {
+  "text": "Subscribe, so you're there for the next decision.",
+  "words": 8
+ }
+}

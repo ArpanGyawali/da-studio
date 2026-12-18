@@ -89,6 +89,7 @@ import { Ep04Compositions } from "./Ep04/compositions";
 import { Ep05Compositions } from "./Ep05/compositions";
 import { Episode02, episode02Metadata, Episode02Review, episode02ReviewMetadata, episode02Schema } from "./Ep02Edit/Episode02";
 import { Episode04, episode04Metadata, episode04Schema } from "./Ep04Edit/Episode04";
+import { Episode05, episode05Metadata, episode05Schema } from "./Ep05Edit/Episode05";
 import {
   turnaroundTimelineSchema,
   type TurnaroundTimelineProps,
@@ -203,7 +204,19 @@ export const RemotionRoot: React.FC = () => {
             audioSrc: "episodes/04/sound/ep04_mix_v6.wav",
           }}
         />
-        {/* PRIVATE REVIEW CUT, never published: edit/edl_review.json (build_edl.py --review), watermarked. */}
+        {/* Episode 05 (BA 5390): plan Ep05Edit/plan05.ts on voice/timeline_en_v1.csv, else the ESTIMATED edit/timeline_estimated.csv.
+            audioSrc stays empty until the narration/mix exists (sound is a separate job). */}
+        <Composition
+          id="Ep05-Episode"
+          component={Episode05}
+          schema={episode05Schema}
+          calculateMetadata={episode05Metadata}
+          durationInFrames={28800}
+          fps={30}
+          width={1920}
+          height={1080}
+          defaultProps={{ audioSrc: "" }}
+        />        {/* PRIVATE REVIEW CUT, never published: edit/edl_review.json (build_edl.py --review), watermarked. */}
         <Composition
           id="Ep02-Episode-Review"
           component={Episode02Review}

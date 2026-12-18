@@ -67,3 +67,8 @@ remotion/public/episodes/04/stills/
 remotion/public/episodes/04/media/
 
 episodes/*/edit/stills/
+
+# Episode 05 edit: links to the episode folder (edit/README.md), never committed
+remotion/public/episodes/05/flow
+remotion/public/episodes/05/voice
+remotion/public/episodes/05/edit
