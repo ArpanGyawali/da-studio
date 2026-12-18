@@ -64,7 +64,24 @@ export const Ep05Compositions: React.FC = () => {
         <Still id="Thumb05-A1-22Minutes-Wide" component={Thumb05} width={1280} height={720} defaultProps={{ variant: "outside" as const, lines: ["22", "MINUTES"], pw: 1800, px: 0, py: -176, size: 206, wordsAt: [44, 10] }} />
         <Still id="Thumb05-A2-22Minutes-Tight" component={Thumb05} width={1280} height={720} defaultProps={{ variant: "outside" as const, lines: ["22", "MINUTES"], pw: 2500, px: -170, py: -376, size: 190, wordsAt: [44, 10] }} />
         <Still id="Thumb05-B-Bolt" component={Thumb05} width={1280} height={720} defaultProps={{ variant: "bolt" as const, lines: ["0.66", "mm", "THE ONE HE FITTED"] }} />
-        {/* C is parked until an AI still exists: pass its file name as `plate` */}
+        {/* A3: the roof still as tight as it holds up (man about a quarter of the height), no ring */}
+        <Still id="Thumb05-A3-HesOutside" component={Thumb05} width={1280} height={720} defaultProps={{ variant: "outside" as const, lines: ["HE'S", "OUTSIDE"], pw: 2200, px: 0, py: -329, size: 200, size2: 150, noRing: true, wordsAt: [40, 14] }} />
+        {/* C1 / C2: the creator's hands-on-ankles still (CLIP_REVIEW.md: best thumbnail plate) */}
+        <Still
+          id="Thumb05-C1-DontLetGo-Right"
+          component={Thumb05}
+          width={1280}
+          height={720}
+          defaultProps={{ variant: "hands" as const, lines: ["DON'T", "LET GO"], hands: { crop: { x: 320, y: 80, w: 2400 }, flip: true, glow: [[585, 345, 70], [455, 530, 80]], sky: [1130, 90, 360, 220], words: { x: 1250, y: 330, align: "right" as const, size: 140 }, tag: { text: "17,000 FT", x: 900, y: 40 } } }}
+        />
+        <Still
+          id="Thumb05-C2-DontLetGo-Bottom"
+          component={Thumb05}
+          width={1280}
+          height={720}
+          defaultProps={{ variant: "hands" as const, lines: ["DON'T", "LET GO"], hands: { crop: { x: 450, y: 300, w: 1900 }, flip: false, glow: [[600, 290, 75], [760, 500, 90]], sky: [80, 40, 330, 200], words: { x: 34, y: 410, align: "left" as const, size: 122 }, tag: null } }}
+        />
+        {/* C (drawn) is parked */}
         <Still id="Thumb05-C-DontLetGo" component={Thumb05} width={1280} height={720} defaultProps={{ variant: "seat" as const, lines: ["DON'T", "LET GO"], plate: null as string | null }} />
       </Folder>
     </Folder>

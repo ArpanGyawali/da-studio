@@ -5,6 +5,7 @@
 //   node scripts/render-ep05-edit.mjs stills <outDir> [rows]      one JPEG per shot (at its `still` time, else 45 %);
 //                                                                 rows = "12,13,40-45" to redo some
 //   node scripts/render-ep05-edit.mjs chunk <i> <n> <outDir>      chunk i of n, VIDEO ONLY (Spartan: render-ep05-edit.slurm)
+//   node scripts/render-ep05-edit.mjs check <out.mp4> [seconds]   the first N seconds (default 60) at SCALE 0.5, with narration
 //
 // Env: SCALE (stills default 0.5), CRF (default 18), CONCURRENCY.
 // The timeline is voice/timeline_en_v1.csv when it exists, else edit/timeline_estimated.csv (ESTIMATED; tagged on screen).
@@ -120,7 +121,25 @@ if (mode === "info") {
   });
   fs.writeFileSync(path.join(outDir, `chunk_${String(i).padStart(2, "0")}.json`), JSON.stringify({ from, to, frames: to - from + 1, seconds: ((Date.now() - t0) / 1000).toFixed(0) }));
   log(`chunk ${i}/${n} frames ${from}-${to} -> ${out} in ${((Date.now() - t0) / 1000).toFixed(0)} s`);
+} else if (mode === "check") {
+  // A short low-resolution review copy WITH the narration (laptop CPU is fine for a minute of it).
+  const [out, secs] = args;
+  const to = Math.min(total, Math.round(Number(secs ?? 60) * fps)) - 1;
+  const t0 = Date.now();
+  let last = -1;
+  await renderMedia({
+    composition, serveUrl, outputLocation: out, concurrency, frameRange: [0, to], scale: Number(process.env.SCALE ?? 0.5),
+    timeoutInMilliseconds: 120000, codec: "h264", crf: 23, x264Preset: "fast", pixelFormat: "yuv420p", imageFormat: "jpeg", jpegQuality: 85,
+    onProgress: ({ progress: p }) => {
+      const pc = Math.floor(p * 100);
+      if (pc >= last + 10) {
+        last = pc;
+        log(`check ${pc}%`);
+      }
+    },
+  });
+  log(`check frames 0-${to} -> ${out} in ${((Date.now() - t0) / 1000).toFixed(0)} s, audio ${composition.props.audioSrc || "none"}`);
 } else {
-  console.error("usage: render-ep05-edit.mjs info|plan|stills|chunk …");
+  console.error("usage: render-ep05-edit.mjs info|plan|stills|chunk|check …");
   process.exit(1);
 }

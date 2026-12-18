@@ -9,6 +9,7 @@ const T = (id: string, e: "s" | "e" = "s", off = 0): At => (c) => c.T(id, e, off
 const W = (id: string, phrase: string, off = 0): At => (c) => c.W(id, phrase, off);
 const G = (id: string, off = 0): At => (c) => c.G(id, off);
 type Span = { start: number; end: number };
+const r1 = (x: number) => Math.round(x * 10) / 10;
 const rel = (c: Ctx, s: Span, at: At) => Math.max(0, Math.round((at(c) - s.start) * 100) / 100);
 
 const STILL = (name: string) => `episodes/05/flow/stills/${name}`;
@@ -66,15 +67,29 @@ const quote = (text: string, attribution: string) => () => ({
 // ---------------------------------------------------------------------------
 export const SHOTS: ShotPlan[] = [
   // ===== COLD OPEN (0:00 "I believe he is dead") =====
-  { line: "c05", from: () => 0, kind: "clip", master: "05_SEAT_EMPTY_b", grade: "dark", push: [1.04, 1.0], note: "Empty seat, wind through the frame, darkened; radio card c05 on top" },
-  { line: "c04", from: T("c04"), kind: "clip", master: "02_CAPTAIN_INSIDE_a", grade: "dim", note: "Lone pilot at the controls (mirrored: right seat)" },
+  // Pacing rule for the open: a picture from frame 0, no shot over 4 s before the title.
+  { line: "c05", from: () => 0, kind: "clip", master: "05_SEAT_EMPTY_b", out: 4.4, grade: "dark", push: [1.04, 1.0], note: "Empty seat, wind through the frame, darkened; radio card c05 on top" },
+  { line: "c05", from: W("c05", "I understand", 0.3), kind: "clip", master: "05_SEAT_EMPTY_b", in: 4.6, grade: "dark", push: [1.0, 1.04], note: "Jump cut, later in the same take: the seat stays empty" },
+  { line: "c04", from: T("c04"), kind: "clip", master: "02_CAPTAIN_INSIDE_a", out: 3.0, grade: "dim", note: "Lone pilot at the controls (mirrored: right seat)" },
+  { line: "c04", from: W("c04", "He is alone", 0.6), kind: "clip", master: "02_CAPTAIN_INSIDE_a", in: 3.2, grade: "dim", push: [1.22, 1.28], note: "Punch-in on the lone pilot (02_a 3.2-; 06_THROTTLES_b is a modern glass cockpit, not used)" },
   { line: "c06", from: T("c06"), kind: "clip", master: "01_CAPTAIN_ROOF_a", in: 0, out: 2.75, minRate: 0.68, outside: true, note: "The captain out on the roof (01 0.0-2.5)" },
-  { line: "c06", from: W("c06", "The cabin crew"), kind: "clip", master: "07_ANKLES_a", note: "Hands holding the ankles (no bear hug exists: #6 answer)" },
+  { line: "c06", from: W("c06", "The cabin crew", -0.2), kind: "clip", master: "07_ANKLES_a", note: "Hands holding the ankles (no bear hug exists: #6 answer)" },
   { line: "c08", from: T("c08"), kind: "clip", master: "01_CAPTAIN_ROOF_a", in: 2.8, out: 5.3, outside: true, note: "The captain outside (01 2.8-5.3)" },
   { line: "c08", from: W("c08", "a dead man"), kind: "clip", master: "07_ANKLES_b", in: 0, rate: 1, note: "Strongest: the hands do not let go (07_b 0.0-4.7)" },
+  { line: "c08", from: T("c08", "e", 0.15), kind: "black", note: "One beat of black before the bolt" },
   { line: "c01", from: T("c01"), kind: "comp", comp: "Ep05-BoltPhoto-Whole", caption: "AAIB photograph · the bolts · 1990", note: "Real photo M01: the three bolt heads" },
-  { line: "c01-c02", from: W("c01", "It began with a bolt"), kind: "comp", comp: "Ep05-BoltPhoto-Thin", caption: "AAIB photograph · 1990", note: "Push in on the thin bolt" },
-  { line: "c03", from: T("c03"), kind: "comp", comp: "Ep05-Ninety-C", note: "84 of 90 bolt holes light up, in front of the captain's seat" },
+  { line: "c01", from: W("c01", "It began with a bolt"), kind: "comp", comp: "Ep05-BoltPhoto-Thin", caption: "AAIB photograph · 1990", note: "Push in on the thin bolt" },
+  {
+    line: "c02",
+    from: T("c02"),
+    kind: "comp",
+    comp: "Ep05-BoltPhoto-Gap",
+    props: () => ({ from: { x: 413, y: 317, scale: 5.2 }, to: { x: 440, y: 317, scale: 6.2 }, moveAt: 0, moveSeconds: 2, ring: { at: 0.5, drawSeconds: 0.6, text: "0.66 mm", sub: "TOO THIN", labelAt: 0.9 } }),
+    caption: "AAIB photograph · 1990",
+    note: "The gap round the thin head: 0.66 mm (same line again at n26)",
+  },
+  { line: "c03", from: T("c03"), kind: "comp", comp: "Ep05-Ninety-C", note: "84 of 90 bolt holes light up" },
+  { line: "c03", from: W("c03", "in front of", -0.2), kind: "comp", comp: "Ep05-FlightDeck-1", props: () => ({ drawAt: 0, seatLabels: { left: "CAPTAIN", right: "CO-PILOT", at: 0.2 }, dots: [], galleyLabel: null }), note: "Flight-deck plan: the captain's seat, behind that window" },
   {
     line: "p01",
     from: T("p01"),
@@ -84,6 +99,7 @@ export const SHOTS: ShotPlan[] = [
     note: "87 figures fill",
   },
   { line: "p02", from: T("p02"), kind: "still", src: S.runwaySeat, ai: true, kb: { from: [1.0, 0.5, 0.5], to: [1.08, 0.42, 0.46] }, grade: "dim", note: "Creator still: empty left seat, the runway ahead, the co-pilot from behind" },
+  { line: "p02", from: W("p02", "heading for"), kind: "comp", comp: "Ep05-Map3D-On", offset: 2.5, note: "3D map: on towards Southampton (foreshadows k23)" },
   { line: "p03", from: T("p03"), kind: "comp", comp: "Ep05-Title", note: "Title card: British Airways 5390, 10 June 1990" },
   { line: "p03", from: W("p03", "It was given"), kind: "comp", comp: "Ep05-Sentence-Redacted", note: "The warning, redacted: one sentence, given once" },
 
@@ -119,7 +135,7 @@ export const SHOTS: ShotPlan[] = [
     props: (c, s) => ({ streamAt: 0.5, watch: { at: rel(c, s, T("x05")), seconds: 1.3, stopAt: 1.3, text: "1.1–1.5 s" }, force: { at: rel(c, s, T("x06")), text: "≈ 2.4 TONNES" } }),
     note: "Decompression: the stopwatch at x05, the force at x06",
   },
-  { line: "c07", from: T("c07"), kind: "clip", master: "04_MIST_a", in: 8.0, grade: "cool", tagSide: "right", note: "The air streaming past (04 8.0-11.0, the rest of the master) + −17 °C label" },
+  { line: "c07", from: T("c07"), kind: "clip", master: "04_MIST_a", in: 8.0, grade: "cool", tagSide: "right", cover: { kind: "comp", comp: "Ep05-Map3D-2", offset: 30, grade: "cool", push: [1.0, 1.05], tagSide: "right", note: "cover: the 3D map, held at 17,300 ft (the −17 °C label stays on top)" }, note: "The air streaming past (04 8.0-11.0, the rest of the master) + −17 °C label" },
   { line: "x07-x08", from: T("x07"), kind: "clip", master: "05_SEAT_EMPTY_a", note: "Strongest: his seat is empty (05_a whole)" },
   { line: "x08", from: W("x08", "and the wind", -0.3), kind: "clip", master: "01_CAPTAIN_ROOF_a", in: 2.0, outside: true, note: "Strongest: bent back across the roof (01 2.0-)" },
   { line: "x09", from: T("x09"), kind: "comp", comp: "Ep05-SideCut-1", note: "Side cut: only his legs inside, caught at the column" },
@@ -145,8 +161,17 @@ export const SHOTS: ShotPlan[] = [
     note: "#36 answer (no bear-hug clip): plan view, Ogden goes over the column to the captain; his words as a quote",
   },
   { line: "x13", from: T("x13"), kind: "comp", comp: "Ep05-Map3D-Drop", props: () => ({ readout: false, chips: [{ text: "THROTTLES CLOSED", at: 2.2, x: 1150, y: 210, quote: false }] }), note: "#37 answer: the dive on the 3D map + HUD (no clean dive clip)" },
-  { line: "x14", from: T("x14"), kind: "clip", master: "06_THROTTLES_a", minRate: 0.58, note: "The oxygen mask he leaves (06_a, untouched)" },
-  { line: "x15", from: T("x15"), kind: "haze", note: "Radio card: Mayday, London answers, he cannot hear" },
+  {
+    line: "x14",
+    from: T("x14"),
+    kind: "clip",
+    master: "06_THROTTLES_a",
+    rate: 1,
+    minRate: 0.8,
+    cover: { kind: "comp", comp: "Ep05-Map3D-Drop", offset: 30, props: () => ({ readout: false, chips: [] }), push: [1.0, 1.03], note: "cover: the 3D map, levelled at 11,000 ft" },
+    note: "The oxygen mask he leaves (06_a, not slowed below 0.8: 0.58 judders)",
+  },
+  { line: "x15", from: T("x15"), kind: "comp", comp: "Ep05-Map3D-Drop", offset: 30, props: () => ({ readout: false, chips: [] }), grade: "deep", push: [1.03, 1.08], note: "Under the Mayday card: the same map, darkened, still moving" },
   { line: "x16", from: T("x16"), kind: "clip", master: "08_SIDE_WINDOW_a", outside: true, cover: { kind: "still", src: S.aerial, ai: true, outside: true, kb: { from: [1.0, 0.5, 0.5], to: [1.1, 0.42, 0.47] }, grade: "cool", note: "cover: the aircraft in flight, captain on the roof (wide: no face)" }, note: "Through the side window (08_a)" },
   { line: "x17", from: T("x17"), kind: "comp", comp: "Ep05-Ninety-E", note: "The empty frame: why did it go?" },
   { line: "x18", from: T("x18"), kind: "comp", comp: "Ep05-27H-1", note: "Clock runs back 27 hours" },
@@ -173,8 +198,18 @@ export const SHOTS: ShotPlan[] = [
   { line: "n14-n15", from: T("n14"), kind: "clip", master: "10_STORE_COUNTER_a", note: "Store counter: the storeman (10_a)" },
   { line: "n15-n16", from: W("n15", "this windscreen takes"), kind: "comp", comp: "Ep05-Sentence-Reveal", note: "The warning, revealed: \"They're 8Ds in that windscreen\"" },
   { line: "n17", from: T("n17"), kind: "card", component: "Quote04", props: doc("did not press the point", AAIB), note: "Report quote: five words" },
-  { line: "n18", from: T("n18"), kind: "comp", comp: "Ep05-ThreeBolts-1", props: () => ({ push: [1, 1.07] }), note: "THE OLD ONE (A211-7D): his reason to trust it" },
-  { line: "n19", from: T("n19"), kind: "comp", comp: "Ep05-ThreeBolts-2", note: "THE RIGHT ONE joins" },
+  // n18 in three beats: the old bolt alone; the real photo of an old head; the right one joins, then the "wrong too" reveal.
+  { line: "n18", from: T("n18"), kind: "comp", comp: "Ep05-ThreeBolts-1", note: "THE OLD ONE (A211-7D): his reason to trust it" },
+  {
+    line: "n18",
+    from: W("n18", "It came out"),
+    kind: "comp",
+    comp: "Ep05-BoltPhoto-Whole",
+    props: () => ({ from: { x: 587, y: 318, scale: 3.6 }, to: { x: 650, y: 318, scale: 4.6 }, moveAt: 0, moveSeconds: 5, ring: null }), // stays inside the photo (883 px wide)
+    caption: "AAIB photograph · an old bolt · 1990",
+    note: "Real photo M01: slow move on to an old bolt head, four years in the windscreen",
+  },
+  { line: "n18-n19", from: W("n18", "So he will copy it"), kind: "comp", comp: "Ep05-ThreeBolts-2", note: "He copies it: THE RIGHT ONE joins" },
   { line: "n19", from: W("n19", "A little too short"), kind: "comp", comp: "Ep05-BoltCompare", note: "The old one: 0.1 in shorter" },
   { line: "n20", from: T("n20"), kind: "comp", comp: "Ep05-Drawer", note: "Drawer: minimum 50, holds 4 or 5" },
   { line: "n21", from: T("n21"), kind: "comp", comp: "Ep05-Airfield-3", note: "Airfield: across to the unmanned store" },
@@ -223,11 +258,11 @@ export const SHOTS: ShotPlan[] = [
   { line: "k07", from: T("k07"), kind: "still", src: S.holdWide, ai: true, kb: { from: [1.0, 0.5, 0.5], to: [1.07, 0.56, 0.52] }, grade: "cool", note: "Creator still: the steward strapped into the spare seat, holding the ankles" },
   { line: "k08", from: T("k08"), kind: "still", src: S.anklesClose, ai: true, kb: { from: [1.08, 0.5, 0.5], to: [1.0, 0.5, 0.5] }, grade: "cool", note: "Creator still: the hands on the ankles, close" },
   { line: "k09-k10", from: T("k09"), kind: "comp", comp: "Ep05-Sector", note: "Radar sector: HOW DO YOU READ? The controller carries on" },
-  { line: "k11", from: T("k11"), kind: "haze", note: "Radio card: he can hear again, asks for the nearest airfield" },
+  { line: "k11", from: T("k11"), kind: "comp", comp: "Ep05-Sector", offset: (c) => c.T("k11") - c.T("k09"), grade: "deep", push: [1.0, 1.06], note: "Under radio card k11: the radar display continues, darkened" },
   { line: "k12-k13", from: T("k12"), kind: "comp", comp: "Ep05-Map3D-Choice", note: "3D map: Gatwick or Southampton; he takes Southampton" },
-  { line: "d02", from: T("d02"), kind: "media", key: "M09", desc: "Southampton Airport control tower (Roy Gray, geograph, CC BY-SA 2.0)", caption: "Southampton Airport control tower", quiet: true, grade: "dim", kb: { from: [1.0, 0.5, 0.5], to: [1.05, 0.5, 0.48] }, note: "Real photo M09 under the radio card \"I am not familiar with Southampton\"" },
-  { line: "k15-k16", from: T("k15"), kind: "haze", note: "Radio card: is that the only problem? \"I believe he is dead\" (the cold open line, now in place)" },
-  { line: "k17", from: T("k17"), kind: "haze", note: "Arc: 12 minutes since the bang" },
+  { line: "d02-k15", from: T("d02"), kind: "comp", comp: "Ep05-Map3D-Choice", offset: (c) => c.T("d02") - c.T("k12"), grade: "deep", push: [1.0, 1.1], note: "Under radio cards d02 and k15: the Southampton choice map continues, darkened (M09 photo dropped)" },
+  { line: "k16", from: T("k16"), kind: "clip", master: "05_SEAT_EMPTY_b", grade: "dark", push: [1.0, 1.05], note: "Callback: the cold-open picture under the same words, \"I believe he is dead\"" },
+  { line: "k17", from: T("k17"), kind: "clip", master: "02_CAPTAIN_INSIDE_a", grade: "dark", minRate: 0.7, note: "Callback, darkened: the lone pilot on the radio; arc 12 min on top" },
   { line: "k18", from: T("k18"), kind: "card", component: "Quote04", props: doc("highly improbable", AAIB), note: "Report quote: survival \"highly improbable\"" },
   { line: "k19", from: T("k19"), kind: "clip", master: "07_ANKLES_a", note: "Callback (planned #83): the hands on the ankles" },
   { line: "k20-k21", from: T("k20"), kind: "still", src: S.holdSide, ai: true, kb: { from: [1.0, 0.5, 0.5], to: [1.1, 0.45, 0.5] }, grade: "dark", note: "Creator still, darkened, under the two Ogden quote cards" },
@@ -239,11 +274,11 @@ export const SHOTS: ShotPlan[] = [
   { line: "k14", from: T("k14"), kind: "comp", comp: "Ep05-Runways", note: "Asked for 2,500 m, offered 1,800 m, over landing weight" },
   { line: "d01", from: T("d01"), kind: "comp", comp: "Ep05-Approach-1", note: "Radar track: turned a few degrees at a time" },
   { line: "d06", from: T("d06"), kind: "comp", comp: "Ep05-Approach-2", note: "Closing: 10 to 7 miles, coming down; HUD to final" },
-  { line: "d07-d08", from: T("d07"), kind: "clip", master: "15_KICK_a", sync: { src: 2.7, at: W("d07", "something moves"), before: 1 }, rate: 0.9, note: "Strongest: the kick (15_a, 2.7 lands on \"something moves\")" },
+  { line: "d07-d08", from: T("d07"), kind: "clip", master: "15_KICK_a", sync: { src: 2.7, at: W("d07", "something moves"), before: 1 }, rate: 0.78, note: "Strongest: the kick (15_a, 2.7 lands on \"something moves\")" },
   { line: "d09-d10", from: T("d09"), kind: "card", component: "Quote04", props: doc("considerably reassured", AAIB), note: "Report quote: considerably reassured" },
   { line: "d03", from: T("d03"), kind: "still", src: S.runwaySeat, ai: true, kb: { from: [1.1, 0.4, 0.42], to: [1.22, 0.35, 0.4] }, grade: "none", note: "Creator still (2nd use, 11 min after the first): runway ahead + gear/flap lamps" },
-  { line: "d12", from: T("d12"), kind: "comp", comp: "Ep05-Final3D", note: "Runway 02, 1,723 m: short, heavy, alone" },
-  { line: "d04", from: T("d04"), kind: "haze", note: "Radio card: \"Talk me down all the way\"" },
+  { line: "d12", from: T("d12"), kind: "comp", comp: "Ep05-Final3D", props: (c) => ({ moveSeconds: r1(0.95 * (c.T("d05") - c.T("d12"))) }), note: "Runway 02, 1,723 m: short, heavy, alone (the approach runs on under d04)" },
+  { line: "d04", from: T("d04"), kind: "comp", comp: "Ep05-Final3D", offset: (c) => c.T("d04") - c.T("d12"), props: (c) => ({ moveSeconds: r1(0.95 * (c.T("d05") - c.T("d12"))) }), grade: "deep", note: "Under radio card d04: the same approach, still closing, darkened" },
   {
     line: "d05-d05c",
     from: T("d05"),
@@ -259,7 +294,7 @@ export const SHOTS: ShotPlan[] = [
     note: "Rings: seven, five, four",
   },
   { line: "d11", from: T("d11"), kind: "clip", master: "18_RUNWAY_FRAME_a", push: [1.0, 1.12], note: "Close behind strongest: he can see the runway (18_a, push 100 > 112 %)" },
-  { line: "d13", from: T("d13"), kind: "clip", master: "16_LANDING_a", minRate: 0.6, cover: { kind: "card", component: "Lines05", props: lines("SOUTHAMPTON · ABOUT 08:55", [["WHEELS STOP", 0.1]], 96), note: "cover: wheels-stop card" }, note: "#95: the touchdown (16_a, 2.3 s clean), then the wheels-stop card" },
+  { line: "d13", from: T("d13"), kind: "clip", master: "16_LANDING_a", rate: 0.8, minRate: 0.8, cover: { kind: "card", component: "Lines05", props: lines("SOUTHAMPTON · ABOUT 08:55", [["WHEELS STOP", 0.1]], 96), note: "cover: wheels-stop card" }, note: "#95: the touchdown (16_a, 2.3 s clean, at 0.8: 0.5 doubled every frame), then the wheels-stop card" },
   { line: "d14-d15", from: T("d14"), kind: "comp", comp: "Ep05-Map3D-Whole", props: () => ({}), note: "3D map: the whole flight, Birmingham to Southampton; 22 MIN; \"Fantastic approach\"" },
 
   // ===== NOT A ONE-OFF (a01) =====
@@ -333,7 +368,7 @@ export const SHOTS: ShotPlan[] = [
   { line: "e04", from: T("e04"), kind: "card", component: "Lines05", props: lines("THE MAN IN FRONT OF YOU", [["RUNS THE SHIFT", 0.2], ["33 YEARS OF SERVICE", W("e04", "He has thirty-three")]], 72), note: "Card: who you are talking to" },
   { line: "e04", from: W("e04", "He is holding"), kind: "clip", master: "10_STORE_COUNTER_a", in: 0, out: 2.5, note: "Callback (planned #104b): the wrong bolt on the counter (10_a 0-2.5)" },
   { line: "e05", from: T("e05"), kind: "clip", master: "17_STORE_POV_a", note: "Your point of view across the counter (17_a)" },
-  { line: "e05", from: W("e05", "The job will carry"), kind: "still", src: S.palm, ai: true, kb: { from: [1.02, 0.5, 0.58], to: [1.22, 0.47, 0.64] }, grade: "dim", note: "#113: end on the open palm (no hand-closing footage), hold" },
+  { line: "e05", from: W("e05", "The job will carry"), kind: "comp", comp: "Ep05-Sentence-Redacted", props: () => ({ slideAt: 0.2, pulseAt: 1.2 }), note: "#113 callback: the warning, redacted again, as in the title" },
   { line: "e06-z01", from: T("e06"), kind: "card", component: "Comment04", ground: "black", props: () => ({ lines: [{ text: "Do you say it again?", at: 0.3, small: false }, { text: "Tell us in the comments.", at: 2.0, small: true }], scrim: 0 }), note: "Question card" },
   { line: "end", from: T("z01", "e", 0.8), kind: "card", component: "EndScreen", ground: "black", props: () => ({ brand: "DECISION ALTITUDE", leftLabel: "Watch next", rightLabel: "Recommended for you", rightTitle: "", showGuides: false }), note: "End screen, 20 s" },
 ];

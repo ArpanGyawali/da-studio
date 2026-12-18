@@ -57,7 +57,17 @@ export const episode05Metadata: CalculateMetadataFunction<Episode05Props> = asyn
       /* not there yet: placeholder */
     }
   }
-  return { durationInFrames: Math.ceil(cut.programmeEnd * FPS), props: { ...props, cut, available } };
+  // The narration runs only with the real timeline, and only if the file is there (it is not in git).
+  let audioSrc = "";
+  if (real && props.audioSrc) {
+    try {
+      const r = await fetch(staticFile(props.audioSrc), { method: "HEAD" });
+      if (r.ok) audioSrc = props.audioSrc;
+    } catch {
+      /* no audio: picture only */
+    }
+  }
+  return { durationInFrames: Math.ceil(cut.programmeEnd * FPS), props: { ...props, audioSrc, cut, available } };
 };
 
 // ---------------------------------------------------------------------------
@@ -67,6 +77,7 @@ const GRADE: Record<Grade, string | undefined> = {
   none: undefined,
   dim: "brightness(0.8) saturate(0.92)",
   dark: "brightness(0.52) saturate(0.8)",
+  deep: "brightness(0.34) saturate(0.7) blur(2px)",
   night: "brightness(0.72) saturate(0.75) contrast(1.05)",
   warm: "sepia(0.12) saturate(1.04) brightness(0.98)",
   cool: "saturate(0.82) hue-rotate(-6deg) brightness(0.93) contrast(1.04)",
@@ -220,20 +231,23 @@ const component = (name: string): React.FC<any> => {
 };
 
 const ShotView: React.FC<{ shot: Shot; available: string[] }> = ({ shot, available }) => {
+  const { fps } = useVideoConfig();
   switch (shot.kind) {
     case "clip":
       return <ClipView shot={shot} />;
     case "comp": {
       const it = ITEMS05[shot.comp];
       const C = component(it.component);
-      return (
-        <AbsoluteFill style={{ backgroundColor: "#000" }}>
+      const body = (
+        <AbsoluteFill style={{ filter: GRADE[shot.grade] }}>
           {it.type === "overlay" ? <Haze /> : null}
-          <TimeRemap offset={shot.offset} rate={1} compSeconds={Number(shot.props.durationSeconds)}>
+          {/* a Sequence starting before the shot, not TimeRemap: a frozen frame past the shot's own length is clipped away */}
+          <Sequence from={-Math.round(shot.offset * fps)} layout="none" name="offset">
             <C {...shot.props} />
-          </TimeRemap>
+          </Sequence>
         </AbsoluteFill>
       );
+      return <AbsoluteFill style={{ backgroundColor: "#000" }}>{shot.push ? <Push from={shot.push[0]} to={shot.push[1]}>{body}</Push> : body}</AbsoluteFill>;
     }
     case "still":
       return <KenBurnsImg src={shot.src} kb={shot.kb} filter={GRADE[shot.grade]} />;
@@ -276,7 +290,7 @@ const BottomLabel: React.FC<{ text: string; hold?: number; side?: "left" | "righ
   );
 };
 const EstimatedTag: React.FC = () => (
-  <div style={{ position: "absolute", right: 40, top: 32, ...LABEL, color: E5.amber, opacity: 0.85 }}>TIMING ESTIMATED · NO NARRATION</div>
+  <div style={{ position: "absolute", right: 40, top: 32, zIndex: 50, ...LABEL, color: E5.amber, opacity: 0.85 }}>TIMING ESTIMATED · NO NARRATION</div>
 );
 
 const Fade: React.FC<{ seconds: number; inn: boolean; children?: React.ReactNode }> = ({ seconds, inn, children }) => {
@@ -340,8 +354,8 @@ export const Episode05: React.FC<Episode05Props> = ({ audioSrc, cut, available }
             );
           return null;
         })}
-        <Sequence durationInFrames={f(0.8)} name="fade up">
-          <Fade seconds={0.8} inn />
+        <Sequence durationInFrames={f(0.4)} name="fade up">
+          <Fade seconds={0.4} inn />
         </Sequence>
         <Sequence from={f(end.start) - f(1.0)} durationInFrames={f(1.0)} name="fade to end screen">
           <Fade seconds={1.0} inn={false} />

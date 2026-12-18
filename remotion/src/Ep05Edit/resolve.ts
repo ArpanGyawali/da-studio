@@ -54,7 +54,7 @@ export type Ctx = {
   G: (id: string, off?: number) => number; // end of the gap after a line (where the next line starts)
 };
 export type At = (c: Ctx) => number;
-export type Grade = "none" | "dim" | "dark" | "night" | "warm" | "cool" | "steel";
+export type Grade = "none" | "dim" | "dark" | "deep" | "night" | "warm" | "cool" | "steel"; // deep: a graphic under a radio card
 export type KB = { from: [number, number, number]; to: [number, number, number] };
 
 type PlanBase = {
@@ -84,8 +84,10 @@ export type ClipPlan = PlanBase & {
 export type CompPlan = PlanBase & {
   kind: "comp";
   comp: string; // Ep05 composition id (items05.ts)
-  offset?: number;
+  offset?: number | ((c: Ctx) => number); // seconds into the graphic; a function continues an earlier shot of it
   props?: (c: Ctx, s: { start: number; end: number }) => Record<string, unknown>;
+  grade?: Grade; // darken a graphic under a radio card
+  push?: [number, number]; // slow push over the whole shot (keeps a finished graphic moving)
 };
 export type StillPlan = PlanBase & { kind: "still"; src: string; ai: boolean; kb?: KB; grade?: Grade };
 export type MediaPlan = PlanBase & { kind: "media"; key: string; desc: string; kb?: KB; grade?: Grade; quiet?: boolean }; // quiet: under a card, a missing photo shows as plain haze
@@ -119,7 +121,7 @@ export type ChapterPlan = { at: At; n: number; title: string };
 type Placed = { start: number; end: number; row: number; line: string; note: string; recon: boolean; caption?: string; tagSide?: "left" | "right"; xfade?: number; still?: number };
 export type Shot =
   | (Placed & { kind: "clip"; master: string; file: string; in: number; segs: { at: number; rate: number }[]; push?: [number, number]; grade: Grade; soften?: ClipPlan["soften"]; blurAt?: number; clipEnd: number })
-  | (Placed & { kind: "comp"; comp: string; offset: number; props: Record<string, unknown> })
+  | (Placed & { kind: "comp"; comp: string; offset: number; props: Record<string, unknown>; grade: Grade; push?: [number, number] })
   | (Placed & { kind: "still"; src: string; kb?: KB; grade: Grade })
   | (Placed & { kind: "media"; key: string; desc: string; file: string; kb?: KB; grade: Grade; quiet?: boolean })
   | (Placed & { kind: "card"; component: string; props: Record<string, unknown>; ground: "haze" | "black" })
@@ -242,7 +244,8 @@ export const resolveCut = (
         const it = items[p.comp];
         if (!it) throw new Error(`Unknown composition ${p.comp} (${p.line})`);
         const patch = p.props ? p.props(c, span) : {};
-        return { ...base, kind: "comp", comp: p.comp, offset: p.offset ?? 0, props: { ...it.props, ...patch, durationSeconds: r2(end - start + (p.offset ?? 0)) } };
+        const off = typeof p.offset === "function" ? r2(p.offset(c)) : (p.offset ?? 0);
+        return { ...base, kind: "comp", comp: p.comp, offset: off, props: { ...it.props, ...patch, durationSeconds: r2(end - start + off) }, grade: p.grade ?? "none", push: p.push };
       }
       case "still":
         return { ...base, kind: "still", src: p.src, kb: p.kb, grade: p.grade ?? "none" };

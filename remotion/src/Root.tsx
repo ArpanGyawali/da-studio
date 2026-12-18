@@ -215,7 +215,7 @@ export const RemotionRoot: React.FC = () => {
           fps={30}
           width={1920}
           height={1080}
-          defaultProps={{ audioSrc: "" }}
+          defaultProps={{ audioSrc: "episodes/05/voice/ep05_en_v1.wav" }}
         />        {/* PRIVATE REVIEW CUT, never published: edit/edl_review.json (build_edl.py --review), watermarked. */}
         <Composition
           id="Ep02-Episode-Review"

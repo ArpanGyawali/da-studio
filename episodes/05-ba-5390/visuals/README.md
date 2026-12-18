@@ -149,7 +149,10 @@ Render (laptop, seconds): `node scripts/render-ep05.mjs thumbs` with `OUT` set a
 | `Thumb05-A1-22Minutes-Wide.jpg` | `Thumb05-A1-22Minutes-Wide` | 22 MINUTES | The creator's approved AI still (`flow/stills/CLIP01_still.jpg`): the aircraft with no livery, a small man in a white shirt out of the front-left windscreen, seen from behind, no face. Wider crop: nose, cockpit and the cabin windows. A thin amber ring and a sun kick on him |
 | `Thumb05-A2-22Minutes-Tight.jpg` | `Thumb05-A2-22Minutes-Tight` | 22 MINUTES | Same still, pushed in on the cockpit (the still is enlarged 1.25 times, so slightly softer) |
 | `Thumb05-B-Bolt.jpg` | `Thumb05-B-Bolt` | 0.66 mm · THE ONE HE FITTED | The real AAIB bolt photograph (Appendix E, OGL v3.0): both new bolts, enlarged 2.5 times, sharpened with an unsharp mask (nothing invented), graded to steel on deep blue. No ring and no measuring mark; a small amber label names the fitted one |
-| (parked) | `Thumb05-C-DontLetGo` | DON'T LET GO | Not shipped. See below |
+| `Thumb05-A3-HesOutside.jpg` | `Thumb05-A3-HesOutside` | HE'S OUTSIDE | Same still, enlarged 1.1 times: the man is about a quarter of the frame height. No ring. The still is soft at this size and holds no tighter |
+| `Thumb05-C1-DontLetGo-Right.jpg` | `Thumb05-C1-DontLetGo-Right` | DON'T LET GO · 17,000 FT | The creator's AI still `flow/stills/Gemini_…7s7z` (hands on ankles; copied to `public/episodes/05/stills/T05_hands_ankles_still.jpg`), mirrored. Hands left, the open windscreen and blown-out sky top right, words on the dark trousers. Deep contrast, teal shadows, warm rim on the knuckles, vignette, grain |
+| `Thumb05-C2-DontLetGo-Bottom.jpg` | `Thumb05-C2-DontLetGo-Bottom` | DON'T LET GO | Same still, not mirrored, tighter (the hands about 60 % of the frame), words bottom left. The windscreen is only a sliver top left, so the cockpit reads less well at 320 px than in C1 |
+| (parked) | `Thumb05-C-DontLetGo` | DON'T LET GO | The drawn version. Not shipped. See below |
 
 - **A is an AI image of a reconstruction.** The video is disclosed as altered content. The thumbnail must never be
   captioned, described or credited as a photograph of the event, here or in the description, community posts or

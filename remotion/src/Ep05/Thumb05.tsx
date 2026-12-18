@@ -15,7 +15,9 @@ import { DATA_FONT } from "../brand/theme";
 // No airline name or logo; nothing is presented as a photograph of the event.
 
 export type Thumb05Props = {
-  variant: "outside" | "bolt" | "seat";
+  variant: "outside" | "bolt" | "seat" | "hands";
+  noRing?: boolean; // A: no ring round the man
+  size2?: number; // A: size of the second line (default 0.46 of the first)
   lines: string[];
   plate?: string | null; // file in public/episodes/05/stills/ (A: the aircraft still; C: swaps the drawing for a still)
   pw?: number; // A: plate width on the thumbnail
@@ -90,13 +92,15 @@ const Outside: React.FC<Thumb05Props> = (p) => {
       {/* the man again, brighter and crisper, inside the ring only: a motivated sun kick on the white shirt */}
       <Img src={file} style={{ ...img, filter: "contrast(1.3) saturate(1.3) brightness(1.2)", WebkitMaskImage: spot, maskImage: spot }} />
       <Grade sun={[94, 6]} warm={0.7} teal={0.4} vignette={0.6} />
-      <svg width={1280} height={720} style={{ position: "absolute", left: 0, top: 0 }}>
-        <ellipse cx={cx} cy={cy} rx={cue.rx * k} ry={cue.ry * k} fill="none" stroke="rgba(0,0,0,0.45)" strokeWidth={11} />
-        <ellipse cx={cx} cy={cy} rx={cue.rx * k} ry={cue.ry * k} fill="none" stroke={YELLOW} strokeWidth={6.5} style={{ filter: "drop-shadow(0 0 12px rgba(255,197,49,0.75))" }} />
-      </svg>
+      {p.noRing ? null : (
+        <svg width={1280} height={720} style={{ position: "absolute", left: 0, top: 0 }}>
+          <ellipse cx={cx} cy={cy} rx={cue.rx * k} ry={cue.ry * k} fill="none" stroke="rgba(0,0,0,0.45)" strokeWidth={11} />
+          <ellipse cx={cx} cy={cy} rx={cue.rx * k} ry={cue.ry * k} fill="none" stroke={YELLOW} strokeWidth={6.5} style={{ filter: "drop-shadow(0 0 12px rgba(255,197,49,0.75))" }} />
+        </svg>
+      )}
       <div style={{ position: "absolute", left: p.wordsAt?.[0] ?? 44, top: p.wordsAt?.[1] ?? 14 }}>
         <Word text={p.lines[0]} size={p.size ?? 236} color={YELLOW} stroke={4} spacing={-7} />
-        <div style={{ marginTop: -4 }}><Word text={p.lines[1]} size={(p.size ?? 236) * 0.46} spacing={-3} /></div>
+        <div style={{ marginTop: -4 }}><Word text={p.lines[1]} size={p.size2 ?? (p.size ?? 236) * 0.46} spacing={-3} /></div>
       </div>
     </AbsoluteFill>
   );
@@ -334,4 +338,52 @@ const Seat: React.FC<Thumb05Props> = (p) => (
   </AbsoluteFill>
 );
 
-export const Thumb05: React.FC<Thumb05Props> = (p) => (p.variant === "outside" ? <Outside {...p} /> : p.variant === "bolt" ? <Bolt {...p} /> : p.plate ? <SeatPlate {...p} /> : <Seat {...p} />);
+// ---------------------------------------------------------------------------
+// C (v2). The hands. Plate: the creator's AI still of two hands locked on two ankles, the open
+// windscreen behind (flow/stills/Gemini_…7s7z, 2720 x 1530; CLIP_REVIEW.md: best thumbnail plate).
+// No face. `crop` is the 16:9 window in plate pixels (after the mirror when `flip`); `glow` puts a warm
+// rim on the knuckles and `sky` blows out the windscreen, both in thumbnail pixels.
+// ---------------------------------------------------------------------------
+export type HandsProps = {
+  crop: { x: number; y: number; w: number };
+  flip?: boolean;
+  glow: number[][]; // [x, y, radius] each
+  sky: number[]; // x, y, rx, ry
+  words: { x: number; y: number; align: "left" | "right"; size: number };
+  tag?: { text: string; x: number; y: number } | null;
+};
+const Hands: React.FC<Thumb05Props & { hands: HandsProps }> = (p) => {
+  const h = p.hands;
+  const s = 1280 / h.crop.w;
+  return (
+    <AbsoluteFill style={{ backgroundColor: "#05080C", overflow: "hidden" }}>
+      <Img
+        src={staticFile(`${S}${p.plate ?? "T05_hands_ankles_still.jpg"}`)}
+        style={{ position: "absolute", left: -h.crop.x * s, top: -h.crop.y * s, width: 2720 * s, height: 1530 * s, transform: h.flip ? "scaleX(-1)" : undefined, filter: "contrast(1.32) saturate(1.12) brightness(0.98)" }}
+      />
+      {/* the windscreen: blinding sky */}
+      <AbsoluteFill style={{ background: `radial-gradient(ellipse ${h.sky[2]}px ${h.sky[3]}px at ${h.sky[0]}px ${h.sky[1]}px, rgba(255,250,238,0.95) 0%, rgba(255,236,205,0.55) 45%, rgba(0,0,0,0) 100%)`, mixBlendMode: "screen" }} />
+      {/* teal shadows, deep contrast */}
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, #123a4c 0%, #0b2a36 100%)", mixBlendMode: "soft-light", opacity: 0.75 }} />
+      {/* warm rim light on the knuckles, from the open window */}
+      {h.glow.map(([x, y, r], i) => (
+        <AbsoluteFill key={i} style={{ background: `radial-gradient(circle ${r}px at ${x}px ${y}px, rgba(255,170,80,0.85) 0%, rgba(255,150,70,0.35) 55%, rgba(0,0,0,0) 100%)`, mixBlendMode: "overlay" }} />
+      ))}
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse 74% 70% at 46% 46%, rgba(0,0,0,0) 48%, rgba(0,5,10,0.78) 100%)" }} />
+      <svg width={1280} height={720} style={{ position: "absolute", left: 0, top: 0, mixBlendMode: "overlay", opacity: 0.34 }}>
+        <filter id="h5grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={7} /><feColorMatrix type="saturate" values="0" /></filter>
+        <rect width={1280} height={720} filter="url(#h5grain)" />
+      </svg>
+      <div style={{ position: "absolute", left: h.words.align === "left" ? h.words.x : undefined, right: h.words.align === "right" ? 1280 - h.words.x : undefined, top: h.words.y, display: "flex", flexDirection: "column", alignItems: h.words.align === "left" ? "flex-start" : "flex-end" }}>
+        <Word text={p.lines[0]} size={h.words.size} stroke={5} spacing={-5} />
+        <div style={{ marginTop: -6 }}><Word text={p.lines[1]} size={h.words.size * 1.18} color={YELLOW} stroke={5} spacing={-6} /></div>
+      </div>
+      {h.tag ? (
+        <div style={{ position: "absolute", left: h.tag.x, top: h.tag.y, padding: "6px 14px", background: "rgba(8,10,14,0.78)", border: `3px solid ${YELLOW}`, fontFamily: DATA_FONT, fontWeight: 800, fontSize: 40, letterSpacing: 2, color: YELLOW }}>{h.tag.text}</div>
+      ) : null}
+    </AbsoluteFill>
+  );
+};
+
+export const Thumb05: React.FC<Thumb05Props & { hands?: HandsProps }> = (p) =>
+  p.variant === "hands" && p.hands ? <Hands {...p} hands={p.hands} /> : p.variant === "outside" ? <Outside {...p} /> : p.variant === "bolt" ? <Bolt {...p} /> : p.plate ? <SeatPlate {...p} /> : <Seat {...p} />;
