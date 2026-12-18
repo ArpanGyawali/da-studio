@@ -104,15 +104,15 @@ export const SHOTS: ShotPlan[] = [
   { line: "p03", from: W("p03", "It was given"), kind: "comp", comp: "Ep05-Sentence-Redacted", note: "The warning, redacted: one sentence, given once" },
 
   // ===== STRAPS OFF (s01) =====
-  { line: "s01", from: T("s01"), kind: "media", key: "M02", desc: "G-BJRT at Birmingham, July 1989 (Rob Hodgkins, CC BY-SA 2.0)", caption: "The aircraft, G-BJRT · Birmingham · 1989", kb: { from: [1.0, 0.5, 0.5], to: [1.06, 0.5, 0.5] }, note: "Real photo M02 + stamp BIRMINGHAM · SUNDAY 10 JUNE 1990" },
+  { line: "s01", from: T("s01"), kind: "media", key: "M02", desc: "G-BJRT at Birmingham, July 1989 (Rob Hodgkins, CC BY-SA 2.0)", credit: "Photo: Rob Hodgkins · CC BY-SA 2.0", caption: "The aircraft, G-BJRT · Birmingham · 1989", kb: { from: [1.0, 0.5, 0.5], to: [1.06, 0.5, 0.5] }, note: "Real photo M02 + stamp BIRMINGHAM · SUNDAY 10 JUNE 1990" },
   { line: "s02", from: T("s02"), kind: "comp", comp: "Ep05-Map3D-1", note: "3D map: Birmingham to Malaga" },
   { line: "s03", from: T("s03"), kind: "still", src: S.captainBack, ai: true, kb: { from: [1.35, 0.36, 0.3], to: [1.5, 0.33, 0.27] }, grade: "warm", note: "Creator still, tight: the captain's four stripes, from behind (the s06 clip is the wide)" },
   { line: "s04", from: T("s04"), kind: "comp", comp: "Ep05-FlightDeck-1", props: () => ({ dots: [], galleyLabel: null }), note: "Flight-deck plan: CAPTAIN / CO-PILOT seats" },
-  { line: "s05", from: T("s05"), kind: "media", key: "M06", desc: "BAC One-Eleven flight deck, museum aircraft (Alan Wilson, CC BY-SA 2.0)", caption: "A One-Eleven flight deck · museum aircraft", kb: { from: [1.02, 0.5, 0.5], to: [1.1, 0.55, 0.5] }, note: "Real photo M06" },
+  { line: "s05", from: T("s05"), kind: "media", key: "M06", desc: "BAC One-Eleven flight deck, museum aircraft (Alan Wilson, CC BY-SA 2.0)", credit: "Photo: Alan Wilson · CC BY-SA 2.0", caption: "A One-Eleven flight deck · museum aircraft", kb: { from: [1.02, 0.5, 0.5], to: [1.1, 0.55, 0.5] }, note: "Real photo M06" },
   { line: "s06", from: T("s06"), kind: "clip", master: "03_HARNESS_a", note: "Shoulder straps off (03 0.0-6.8)" },
   { line: "s07", from: T("s07"), kind: "card", component: "Quote04", props: doc("Quite in order", AAIB), note: "Report quote card: \"quite in order\"" },
   { line: "s08", from: T("s08"), kind: "comp", comp: "Ep05-FlightDeck-1", props: () => ({ seatLabels: null }), note: "Flight-deck plan: behind the door, Nigel Ogden in the galley" },
-  { line: "s09", from: T("s09"), kind: "media", key: "M03", desc: "G-BJRT at Gatwick, July 1984 (Andrew Thomas, CC BY-SA 2.0)", caption: "G-BJRT · Gatwick · 1984", kb: { from: [1.0, 0.5, 0.5], to: [1.06, 0.48, 0.5] }, note: "Real photo M03: the same aircraft six years earlier" },
+  { line: "s09", from: T("s09"), kind: "media", key: "M03", desc: "G-BJRT at Gatwick, July 1984 (Andrew Thomas, CC BY-SA 2.0)", credit: "Photo: Andrew Thomas · CC BY-SA 2.0", caption: "G-BJRT, in front · Gatwick · 1984", kb: { from: [1.04, 0.47, 0.56], to: [1.18, 0.43, 0.6] }, note: "Real photo M03: the same aircraft six years earlier" },
   { line: "s10", from: T("s10"), kind: "comp", comp: "Ep05-Ninety-0", note: "The new left windscreen glows" },
   { line: "s11", from: T("s11"), kind: "card", component: "Lines05", props: lines("BEFORE WE GO ON", [["THERE IS NO KNOWN FILM", W("s11", "There is no known")]], 80), note: "Card: there is no known film" },
   {
@@ -188,7 +188,7 @@ export const SHOTS: ShotPlan[] = [
   },
   { line: "n03", from: T("n03"), kind: "card", component: "Lines05", props: lines("", [["FIRST NIGHT SHIFT", 0.3], ["IN ABOUT FIVE WEEKS", 1.0, "dim"]], 76), note: "Card: first night shift in five weeks" },
   { line: "n04", from: T("n04"), kind: "comp", comp: "Ep05-Roster-1", note: "Roster: two away, in early, no meal break" },
-  { line: "n07", from: T("n07"), kind: "media", key: "M02", desc: "G-BJRT at Birmingham, July 1989 (2nd use)", caption: "G-BJRT · Birmingham · 1989", kb: { from: [1.12, 0.3, 0.5], to: [1.25, 0.22, 0.48] }, note: "Real photo M02, push towards the nose" },
+  { line: "n07", from: T("n07"), kind: "media", key: "M02", desc: "G-BJRT at Birmingham, July 1989 (2nd use)", credit: "Photo: Rob Hodgkins · CC BY-SA 2.0", caption: "G-BJRT · Birmingham · 1989", kb: { from: [1.8, 0.27, 0.56], to: [2.3, 0.24, 0.55] }, note: "Real photo M02, push towards the nose" },
   { line: "n08-n09", from: T("n08"), kind: "comp", comp: "Ep05-27H-2", note: "Timeline: not needed Saturday, the wash at 07:30" },
   { line: "n10", from: T("n10"), kind: "comp", comp: "Ep05-Roster-2", note: "He walks out of the roster: he will do it himself" },
   { line: "n11", from: T("n11"), kind: "comp", comp: "Ep05-Ninety-1a", note: "Windscreen outline + stamp SAT 9 JUNE 1990 · ~04:00" },

@@ -11,7 +11,7 @@ Only these sources are used:
 - **AI clips:** the trimmed, cropped masters in `flow/cut/*.mp4`, within the clean ranges in `flow/CLIP_REVIEW.md`, never the raw clips. Each clip plays at or above the minimum speed the review allows (0.6 unless the review says otherwise). If a clip's clean range is shorter than its line, the resolver ends the clip at the end of the range and hands over to a planned cover shot. It never holds a frozen frame.
 - **Graphics:** the Ep05 graphics, including the 3D route maps.
 - **Creator stills** from `flow/stills/`, with a slow push and a grade. They are used for #p02/#d03, #s03, #k07, #k08, #k20–k21, #a02, #a03/#x16 and #e03, and as the n29 cover.
-- **Real photographs:** M01, the AAIB bolt heads, is on disk. M02, M03 and M06 are not downloaded yet (waiting for the creator's OK), so each shows a labelled placeholder slot. M09 is dropped: d02 now runs over the darkened Southampton map. Each photo replaces its slot when the file is placed in `remotion/public/episodes/05/photos/<key>.jpg`.
+- **Real photographs:** M01 (the AAIB bolt heads) and M02, M03, M06 (Wikimedia Commons, CC BY-SA 2.0, licences confirmed on the file pages; see `sources.md`) are in. Each CC photo carries "Photo: <author> · CC BY-SA 2.0" bottom right for the whole shot, the year and place caption bottom left, over a soft dark band. M09 is dropped: d02 runs over the darkened Southampton map. The photo files sit in `remotion/public/episodes/05/photos/` and are not in git (as in episode 04).
 
 ## The five strongest moments (CLIP_REVIEW.md) anchor the open and the peaks
 
@@ -99,7 +99,7 @@ Programme 14:26.7 (narration ends 14:05.9, then the 20 s end screen).
 | 25 | s06 | 1:25.8 | 6.2 | 03_HARNESS_a 0.0+ @1.00 | Shoulder straps off (03 0.0-6.8) | RECONSTRUCTION |
 | 26 | s07 | 1:32.0 | 4.3 | card Quote04 | Report quote card: "quite in order" |  |
 | 27 | s08 | 1:36.3 | 5.7 | FlightDeck-1 | Flight-deck plan: behind the door, Nigel Ogden in the galley |  |
-| 28 | s09 | 1:42.0 | 4.6 | photo M03 | Real photo M03: the same aircraft six years earlier | caption "G-BJRT · Gatwick · 1984" |
+| 28 | s09 | 1:42.0 | 4.6 | photo M03 | Real photo M03: the same aircraft six years earlier | caption "G-BJRT, in front · Gatwick · 1984" |
 | 29 | s10 | 1:46.5 | 7.5 | Ninety-0 | The new left windscreen glows |  |
 | 30 | s11 | 1:54.0 | 5.2 | card Lines05 | Card: there is no known film |  |
 | 31 | s12 | 1:59.2 | 5.4 | card Lines05 | Card: what is reconstruction, what is real |  |

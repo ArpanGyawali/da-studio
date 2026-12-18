@@ -252,7 +252,15 @@ const ShotView: React.FC<{ shot: Shot; available: string[] }> = ({ shot, availab
     case "still":
       return <KenBurnsImg src={shot.src} kb={shot.kb} filter={GRADE[shot.grade]} />;
     case "media":
-      return available.includes(shot.key) ? <KenBurnsImg src={shot.file} kb={shot.kb} filter={GRADE[shot.grade]} /> : shot.quiet ? <Haze /> : <PhotoSlot k={shot.key} desc={shot.desc} />;
+      return available.includes(shot.key) ? (
+        <AbsoluteFill>
+          <KenBurnsImg src={shot.file} kb={shot.kb} filter={GRADE[shot.grade]} />
+          {/* a soft band so the caption and credit read over a bright photo */}
+          <AbsoluteFill style={{ background: "linear-gradient(0deg, rgba(4,8,14,0.7) 0%, rgba(4,8,14,0.35) 13%, rgba(0,0,0,0) 24%)" }} />
+          {/* licence credit (CC BY-SA 2.0): on screen for the whole shot, opposite the caption */}
+          {shot.credit ? <div style={{ position: "absolute", ...(shot.tagSide === "right" ? { left: 120 } : { right: 120 }), bottom: 72, ...LABEL, opacity: 0.85 }}>{shot.credit}</div> : null}
+        </AbsoluteFill>
+      ) : shot.quiet ? <Haze /> : <PhotoSlot k={shot.key} desc={shot.desc} />;
     case "card": {
       const C = component(shot.component);
       return (

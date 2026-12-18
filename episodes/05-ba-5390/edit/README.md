@@ -34,7 +34,7 @@ To make the links:
 - Windows (from `remotion/public/episodes/05`): `mklink /J flow ..\..\..\..\episodes\05-ba-5390\flow` (the same for `voice` and `edit`)
 - Spartan (from `remotion/public/episodes/05`): `ln -s ../../../../episodes/05-ba-5390/{flow,voice,edit} .`
 
-Licensed photos go in `remotion/public/episodes/05/photos/<key>.jpg` (M02, M03, M06, M09). Each one replaces its placeholder with no code change. Until a photo is there, its slot shows a labelled placeholder.
+Licensed photos go in `remotion/public/episodes/05/photos/<key>.jpg` (M02, M03, M06; sources and credits in `sources.md`). They are not in git, like episode 04's `media/`: copy the folder to Spartan before a render. A missing photo shows a labelled placeholder.
 
 ## Commands (from `remotion/`)
 

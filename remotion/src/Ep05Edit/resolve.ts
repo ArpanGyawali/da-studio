@@ -90,7 +90,7 @@ export type CompPlan = PlanBase & {
   push?: [number, number]; // slow push over the whole shot (keeps a finished graphic moving)
 };
 export type StillPlan = PlanBase & { kind: "still"; src: string; ai: boolean; kb?: KB; grade?: Grade };
-export type MediaPlan = PlanBase & { kind: "media"; key: string; desc: string; kb?: KB; grade?: Grade; quiet?: boolean }; // quiet: under a card, a missing photo shows as plain haze
+export type MediaPlan = PlanBase & { kind: "media"; key: string; desc: string; credit?: string; kb?: KB; grade?: Grade; quiet?: boolean }; // quiet: under a card, a missing photo shows as plain haze
 export type CardPlan = PlanBase & {
   kind: "card";
   component: string; // shared component (Card04, Comment04, Quote04, EndScreen)
@@ -123,7 +123,7 @@ export type Shot =
   | (Placed & { kind: "clip"; master: string; file: string; in: number; segs: { at: number; rate: number }[]; push?: [number, number]; grade: Grade; soften?: ClipPlan["soften"]; blurAt?: number; clipEnd: number })
   | (Placed & { kind: "comp"; comp: string; offset: number; props: Record<string, unknown>; grade: Grade; push?: [number, number] })
   | (Placed & { kind: "still"; src: string; kb?: KB; grade: Grade })
-  | (Placed & { kind: "media"; key: string; desc: string; file: string; kb?: KB; grade: Grade; quiet?: boolean })
+  | (Placed & { kind: "media"; key: string; desc: string; credit?: string; file: string; kb?: KB; grade: Grade; quiet?: boolean })
   | (Placed & { kind: "card"; component: string; props: Record<string, unknown>; ground: "haze" | "black" })
   | (Placed & { kind: "haze" | "black" })
   | (Placed & { kind: "rewind"; segs: RewindPlan["segs"] });
@@ -250,7 +250,7 @@ export const resolveCut = (
       case "still":
         return { ...base, kind: "still", src: p.src, kb: p.kb, grade: p.grade ?? "none" };
       case "media":
-        return { ...base, kind: "media", key: p.key, desc: p.desc, file: `episodes/05/photos/${p.key}.jpg`, kb: p.kb, grade: p.grade ?? "none", quiet: p.quiet };
+        return { ...base, kind: "media", key: p.key, desc: p.desc, credit: p.credit, file: `episodes/05/photos/${p.key}.jpg`, kb: p.kb, grade: p.grade ?? "none", quiet: p.quiet };
       case "card":
         return { ...base, kind: "card", component: p.component, props: { ...p.props(c, span), durationSeconds: r2(end - start) }, ground: p.ground ?? "haze" };
       case "rewind":
