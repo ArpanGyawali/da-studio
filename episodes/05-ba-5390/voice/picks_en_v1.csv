@@ -1,0 +1,157 @@
+part,take,errors,spread_st,flag,heard
+c05,ep05_en_s3007,0,2.5,,"The captain is half sucked out of the aeroplane, I understand. I believe he is dead."
+c04,ep05_en_s3011,0,3.63,,The man speaking is a co-pilot. He is alone at the controls of a passenger jet.
+c06,ep05_en_s3011,0,3.02,,His captain is halfway out through the windscreen opening.  The cabin crew are holding onto him.
+c08.1,ep05_en_s3011,0,3.78,,They think they are holding a dead man.
+c08.2,ep05_en_s3011,0,4.22,,They do not let go.
+c01,ep05_en_s3007,0,3.03,,But this did not begin in the sky. It began with a bolt.
+c02,ep05_en_s3007,0,5.14,,two thirds of a millimetre too thin.
+c03,ep05_en_s3007,0,4.22,,84 of them were holding the window in front of the captain.
+p01,ep05_en_s3011,0,2.93,,87 people are on that aircraft.
+p02,ep05_en_s3007,0,3.9,,They are in the hands of a co-pilot heading for a runway he does not know.
+p03.1,ep05_en_s3011,0,3.57,,This is the story of British Airways Flight 5390 and of one warning that might have stopped it.
+p03.2,ep05_en_s3007,0,0.0,,it was given once.
+s01,ep05_en_s3011,0,3.46,,"Sunday, the 10th of June, 1990, Birmingham, England."
+s02,ep05_en_s3007,0,2.7,,"The flight is going to Malaga on the Spanish coast, 81 passengers."
+s03,ep05_en_s3011,0,4.74,,"The captain is Tim Lancaster. He is 42 with 11,000 hours in the air."
+s04,ep05_en_s3007,0,3.52,,"Beside him sits Alastair Acheson, 39. Today he is the co-pilot."
+s05,ep05_en_s3011,0,3.96,,"At 20 past 8, Acheson flies the takeoff.  Then he hands the aircraft to his captain."
+s06,ep05_en_s3011,0,3.48,,"In the climb, both men slip off their shoulder straps.  The captain loosens his lap belt."
+s07,ep05_en_s3007,0,3.02,,"this is allowed, the investigators would call it quite in order."
+s08,ep05_en_s3007,0,3.89,,"Behind the cockpit door, a steward called Nigel Ogden is getting breakfast ready."
+s09,ep05_en_s3007,0,4.04,,"The aircraft is not new, but one part of it is."
+s10,ep05_en_s3011,0,5.76,,The left windscreen in front of the captain was fitted two nights ago. This is its first flight.
+s11,ep05_en_s3011,0,3.71,,"One thing before we go on, there is no known film of what happens next."
+s12,ep05_en_s3011,0,3.54,,"What you see outside that window is a reconstruction, every word on the radio is real."
+x01,ep05_en_s3007,0,4.08,,"13 minutes after take-off, the jet is climbing through 5,000 metres above the town of Didcot."
+x02,ep05_en_s3011,0,3.79,,A bang. The cabin fills with white mist.
+x03,ep05_en_s3007,0,3.01,,"Ogden said later that he had one thought.  My God, it's a bomb."
+x04,ep05_en_s3007,0,4.34,,It is not a bomb. The windscreen has gone.
+x05,ep05_en_s3011,0,3.74,,The cabin pressure is gone in just over one second.
+x06,ep05_en_s3011,0,3.41,,It hits the captain with a force of more than two tons.
+c07,ep05_en_s3007,0,2.27,,"Outside, the air is about minus 17 degrees."
+x07,ep05_en_s3007,0,0.0,,His seat is empty.
+x08,ep05_en_s3011,0,3.68,,He has gone out through the opening and the wind has bent him back across the roof.
+x09,ep05_en_s3011,0,2.7,,"Only his legs are still inside, it seems they caught against the control column."
+x10,ep05_en_s3011,0,3.78,,"and that column goes forward, probably pushed by his body,  so the nose drops, the aircraft rolls to the right,  the autopilot switches off."
+x11,ep05_en_s3007,0,3.99,,the cockpit door breaks away and falls across the radio panel between the seats.
+x12,ep05_en_s3007,0,3.6,,"Ogden comes through the doorway.  In his own words, he jumped over the control column and grabbed him around the waist."
+x13,ep05_en_s3011,0,3.42,,"On the right, Acheson takes the controls,  he closes the throttles and takes the aircraft down, fast."
+x14,ep05_en_s3011,0,3.6,,"There is an oxygen mask beside him. He leaves it there. With a mask on, he cannot shout to the crew."
+x15.1,ep05_en_s3011,0,3.72,,He calls Mayday.  London answers him.
+x15.2,ep05_en_s3007,0,2.66,,he cannot hear a word.
+x16,ep05_en_s3007,0,2.82,,"Through the side window, the stewards can see their captain. They pull. The wind is too strong."
+x17,ep05_en_s3011,0,2.43,,Nobody in that cockpit knows why the window left.
+x18.1,ep05_en_s3011,0,4.81,,The answer is 27 hours behind them in a hangar in Birmingham.
+x18.2,ep05_en_s3007,0,2.39,,It begins with a man trying to help.
+n01,ep05_en_s3011,0,3.16,,"Friday night, the engineer in charge of the shift  has spent 10 years in the Royal Air Force  and 23 with British Airways."
+n02,ep05_en_s3011,0,3.43,,His record is described as exemplary.  The report never names him and neither will we.
+n03,ep05_en_s3007,0,3.94,,This is his first night shift in about five weeks.
+n04,ep05_en_s3007,0,3.86,,"Two of his engineers are away tonight, so he comes in early and works through his meal break."
+n07,ep05_en_s3011,0,3.68,,"Then there is one job left, a 111 with a small patch of bubbling in its left windscreen."
+n08,ep05_en_s3011,0,3.75,,The aircraft is not needed tomorrow. The job could wait.
+n09,ep05_en_s3011,0,3.72,,"but a team is booked to wash it at half past seven.  Last week, a wash team came in on overtime and was not used."
+n10,ep05_en_s3011,0,4.94,,Nobody asks him to. He decides to change the windscreen himself.
+n11,ep05_en_s3011,0,4.18,,It is about 4 o'clock. He looks at the manual briefly. It seems a simple job.
+n11b,ep05_en_s3007,0,2.76,,The part's catalogue would give him the right bolt. He does not open it.
+n12,ep05_en_s3007,0,2.38,,"90 bolts hold the old windscreen, some are worn, he will fit new ones."
+n13,ep05_en_s3011,0,3.44,,so he takes one old bolt to the stores and finds its match in a drawer.
+n14,ep05_en_s3011,0,4.79,,The storeman has been in the job for about 16 years.
+n15,ep05_en_s3011,0,3.09,,And he tells the engineer that this windscreen takes a different bolt.
+n16,ep05_en_s3007,0,0.0,,He is right.
+n17,ep05_en_s3011,0,3.38,,The report records what happens next in five words. He did not press the point.
+n18,ep05_en_s3007,0,3.2,,"but the engineer has a reason to trust his own bolt.  It came out of a windscreen that had flown for four years,  so he will copy it."
+n19,ep05_en_s3007,0,3.1,,"What the engineer does not take in is that the old bolts were wrong too.  A little too short, they had simply been wide enough to hold."
+n20,ep05_en_s3007,0,3.88,,and the drawer of them is nearly empty.  It should hold at least 50.  It holds four or five.
+n21,ep05_en_s3007,0,3.34,,so he drives across the airfield to a second store with nobody in it.
+n22,ep05_en_s3007,0,4.29,,"Faded labels, which he does not read.  Poor light, no reading glasses."
+n24,ep05_en_s3011,0,2.79,,"By his own account, he holds the old bolt and a new one together, and rolls them between his fingers. They seem the same."
+n24b,ep05_en_s3007,0,2.62,,They are not. He meant to copy the old bolt. What he has picked up is a third kind.
+n25,ep05_en_s3007,0,3.44,,"Eighty-four go into the windscreen, the last six at one corner are old bolts put back."
+n27,ep05_en_s3007,0,4.24,,"They fit, they turn, they even seem to tighten."
+n26,ep05_en_s3011,0,3.99,,but each one is two thirds of a millimeter too thin.
+n28,ep05_en_s3007,0,3.05,,"So they slip, on average at less than a quarter of the force he has set."
+n29,ep05_en_s3007,0,3.43,,"He is stretched across the nose from a platform in the wrong place, with his left hand over the tool.  He cannot see it happen."
+n30,ep05_en_s3011,0,3.55,,"and this windscreen is bolted on from the outside.  In the air, the cabin pressure pushes it off the aircraft.  Nothing holds it but the bolts."
+n31,ep05_en_s3007,0,3.67,,"Afterwards, he told a colleague that he had noticed one thing.  Around the new bolt heads, the holes looked too big."
+n32,ep05_en_s3011,0,4.7,,"He took it for the holes, not the bolts."
+n33,ep05_en_s3011,0,3.52,,He signs the job off himself. No second person looks. The rules do not ask for one.
+l01,ep05_en_s3011,0,3.39,,"If that is right, he saw it, and he explained it."
+l03,ep05_en_s3011,0,3.85,,"The investigator's psychologist wrote down why,  Once we are content with our picture of the world, we often need overwhelming contradictory evidence before we will change it."
+l04,ep05_en_s3011,0,3.91,,"And he was working at night. Across several studies, the risk of an incident at work was about 30% higher on night shifts than on morning shifts."
+l05,ep05_en_s3011,0,3.13,,"The proof came the very next night, he changed another windscreen on another aircraft."
+l06,ep05_en_s3007,0,2.71,,"The bolts laid out for him were the correct ones, fatter, he remembered the ones he had used the night before."
+l07,ep05_en_s3011,0,3.87,,and he decided the two aircraft must be different.
+l08,ep05_en_s3011,0,4.35,,"That night, the first aircraft was still on the ground. It would not fly until morning."
+u01,ep05_en_s3011,0,4.06,,"Sunday morning, 27 hours later, 5,000 meters."
+k01,ep05_en_s3011,0,2.92,,Acheson is descending at more than 600 km an hour towards air his passengers can breathe.
+k02,ep05_en_s3011,0,3.84,,"It takes two and a half minutes to level out.  He slows down, the autopilot is flying again."
+k03,ep05_en_s3007,0,3.55,,"Behind him, Ogden's arms are failing. They are frozen and bruised against the window frame."
+k04,ep05_en_s3007,0,2.8,,The purser has hooked one arm through a seat harness and is holding on beside him.
+k05,ep05_en_s3011,0,3.52,,"So a second steward takes Ogden's place  and before he can get a firm hold, the captain slides further out."
+k06,ep05_en_s3007,0,0.0,,A hand's length.
+k07,ep05_en_s3007,0,3.31,,The steward straps himself into the spare seat and takes hold of the captain's ankles.
+k08,ep05_en_s3011,0,4.16,,He will hold them until after the aircraft has landed.
+k09,ep05_en_s3011,0,3.3,,"On the radio, London keeps calling.  How do you read?  For about five minutes, Acheson hears nothing over the wind."
+k10,ep05_en_s3007,0,3.22,,"The controller on the ground does not understand how bad this is, he carries on with his other aircraft."
+k11,ep05_en_s3011,0,3.74,,"At about 8.38, Acheson can hear again. He asks for the nearest airfield."
+k12,ep05_en_s3007,0,4.12,,"London offers Southampton, Acheson knows a different airport, Gatwick, and he asks for it."
+k13,ep05_en_s3007,0,3.0,,Then he takes Southampton.
+d02,ep05_en_s3011,0,3.43,,"and he tells its controller,  I am not familiar with Southampton."
+k15,ep05_en_s3011,0,4.04,,Then Southampton asks one more question. Is the pressure the only problem?
+k16,ep05_en_s3023,0,1.43,,"Negative, sir. The captain is half sucked out of the aeroplane, I understand. I believe he is dead."
+k17,ep05_en_s3007,0,3.74,,It is 12 minutes since the bang.  This is the first time he has said it on the radio.
+k18,ep05_en_s3011,0,4.29,,The report is exact about this. The co-pilot and the men holding the captain  had each decided on their own that his survival was highly improbable.
+k19,ep05_en_s3007,0,2.53,,Their arms are giving out.
+k20,ep05_en_s3007,0,3.5,,"15 years later, Ogden remembered one of the others saying,  we're going to have to let him go."
+k21,ep05_en_s3011,0,4.48,,"he remembered his answer, I'll never do that."
+k22,ep05_en_s3011,0,3.59,,None of this is in the official report. The report records what they believed and what they did.
+k20x,ep05_en_s3007,0,0.0,,They keep holding.
+k20f,ep05_en_s3007,0,0.0,,and they keep holding.
+k21f,ep05_en_s3007,0,4.74,,"Later tellings give them a reason, a body let go might hit the wing or an engine."
+k22f,ep05_en_s3007,0,4.3,,"The official report gives no reason, it records what they believed and what they did."
+k23,ep05_en_s3007,0,2.74,,"So the co-pilot flies on, with his captain's legs beside him, towards a runway he does not know."
+k14,ep05_en_s3011,0,3.4,,"He asks for a runway of two and a half kilometers.  Southampton can offer 1.8,  and the aircraft is more than a ton over its landing weight."
+d01,ep05_en_s3007,0,3.78,,"The Southampton Controller turns him gently, a few degrees at a time."
+d06,ep05_en_s3007,0,3.21,,The aircraft comes down through about 900 meters.
+d07,ep05_en_s3011,0,3.37,,and in the steward's hands something moves.
+d08,ep05_en_s3007,0,3.26,,The captain is kicking his legs.
+d09,ep05_en_s3007,0,3.35,,The report says the crew were considerably reassured.
+d10,ep05_en_s3007,0,3.87,,they still have to land.
+d03,ep05_en_s3007,0,2.96,,"Acheson lowers the landing gear, sets the flaps. Everything comes from memory."
+d12,ep05_en_s3011,0,3.67,,"A short runway, a heavy aircraft and no second pilot beside him to check a single decision."
+d04,ep05_en_s3023,0,2.46,MANUAL,Talk me down all the way. I need all the help I can get.
+d05,ep05_en_s3007,0,0.0,,7 miles.
+d05b,ep05_en_s3007,0,0.0,,5.
+d05c,ep05_en_s3011,0,0.0,,4
+d11.1,ep05_en_s3011,0,0.0,,three miles.
+d11.2,ep05_en_s3011,0,5.21,,he can see the runway.
+d13,ep05_en_s3007,0,3.66,,The wheels touch. The aircraft stops on the runway.
+d14,ep05_en_s3011,0,3.04,,22 minutes after the window left.
+d15,ep05_en_s3007,0,2.57,,"The controller tells him, fantastic approach."
+a01,ep05_en_s3007,0,2.64,,Firefighters brought Tim Lancaster back in through the window frame.
+a02,ep05_en_s3011,0,4.05,,"He came round as they lifted him. By one later account, his first words were,  I want to eat."
+a03,ep05_en_s3011,0,3.23,,"He remembered lying on his back against the roof, finding that he could breathe, and thinking about nothing else."
+a04,ep05_en_s3011,0,4.53,,He had broken bones and frostbite. Five months later he was flying again.
+a05,ep05_en_s3011,0,3.07,,"The windscreen was found in the countryside below, 11 bolts were still in it."
+a06,ep05_en_s3011,0,2.77,,"Investigators tried bolts of the same thin size in the same kind of nut, they slipped again and again."
+a07,ep05_en_s3011,0,3.03,,Then the airlines checked other 111s.  Four were flying with wrong bolts in a windscreen.
+a08,ep05_en_s3007,0,3.04,,So the report did not treat this as one engineer's mistake on one bad night.
+a09,ep05_en_s3007,0,3.97,,It said his shortcuts were probably not new and that his managers had never directly watched how a shift manager worked.
+a10,ep05_en_s3007,0,4.08,,"shown the full list of his mistakes, he had an explanation for each one."
+a10b,ep05_en_s3011,0,3.14,,"And for this job, the rules asked for no second inspection and no pressure test on the ground."
+a10c,ep05_en_s3007,0,4.7,,The first real test of that windscreen came in the air with passengers on board.
+a11,ep05_en_s3007,0,3.76,,"Nigel Ogden returned to work after a break.  He later retired from the airline on health grounds.  By 2005, he was working as a night watchman  at a Salvation Army hospital."
+a11f,ep05_en_s3007,0,2.93,,Nigel Ogden went back to work.
+a12,ep05_en_s3007,0,3.67,,Alastair Acheson was commended by the Queen.
+a13,ep05_en_s3007,0,2.87,,He chose not to take part in the television program made about that morning.  What we have of him are his words in the transcript.
+a14,ep05_en_s3011,0,3.55,,and the picture you may have seen of a pilot hanging from a cockpit window.
+a15,ep05_en_s3007,0,4.08,,It comes from that program.
+a16,ep05_en_s3011,0,3.07,,No photograph of it is known. It happened anyway.
+e01,ep05_en_s3007,0,5.1,,two-thirds of a millimeter.
+e02,ep05_en_s3011,0,3.52,,So forget how you know this ends.
+e03,ep05_en_s3007,0,4.58,,You have done this job for 16 years.
+e04,ep05_en_s3007,0,3.47,,The man in front of you runs the shift. He has 33 years of service. He is holding the wrong bolt.
+e05,ep05_en_s3011,0,3.52,,"You have told him, he has decided, the job will carry his signature, not yours."
+e06,ep05_en_s3007,0,1.35,,Do you say it again?
+z01,ep05_en_s3011,0,2.84,,"Subscribe, so you're there for the next decision."

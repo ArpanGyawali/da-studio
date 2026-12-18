@@ -20,7 +20,8 @@ SAME = {"atcheson": "atchison", "acheson": "atchison", "atchinson": "atchison", 
         "programme": "program", "mayday": "mayday", "didcott": "didcot", "8ds": "eight ds", "takeoff": "take off",
         "copilot": "co pilot", "halfway": "half way", "airfield": "air field", "storeman": "store man",
         "windscreen": "wind screen", "signoff": "sign off", "firefighters": "fire fighters", "frostbite": "frost bite",
-        "overtime": "over time", "countryside": "country side", "doorway": "door way", "minus": "minus"}
+        "overtime": "over time", "tonnes": "tons", "tonne": "ton", "onto": "on to", "km": "kilometers",
+        "kilometer": "kilometers", "catalog": "catalogue", "countryside": "country side", "doorway": "door way", "minus": "minus"}
 ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
 TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
 
@@ -34,7 +35,8 @@ def words(n):
 
 
 def norm(s):
-    s = s.lower().replace("-", " ").replace(",", "").replace("%", " percent")
+    s = s.lower().replace("-", " ").replace(",", "").replace("%", " percent").replace("'", "").replace("\u2019", "")
+    s = s.replace("111s", "one elevens").replace("111", "one eleven")
     s = s.replace("5390", "five three nine zero").replace("1.8", "one point eight").replace("2/3", "two thirds")
     s = re.sub(r"(\d{1,2}):(\d\d)", lambda m: words(int(m[1])) + " " + words(int(m[2])), s)
     s = re.sub(r"(\d+)(st|nd|rd|th)\b", lambda m: {"10": "tenth"}.get(m[1], m[0]), s)

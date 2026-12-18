@@ -1,0 +1,4 @@
+156 parts picked from 4 take folders; parts where every take has word errors: 0
+
+
+Manual override: d04 uses seed 3023 (unhurried, 3.9 s) instead of the rule's pick 3011 (3.5 s). See NARRATION_EN_V1.md.
