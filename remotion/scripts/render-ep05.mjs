@@ -74,7 +74,7 @@ if (mode === "thumbs") {
   const dir = path.join(OUT, "thumbs");
   fs.mkdirSync(dir, { recursive: true });
   // C (Thumb05-C-DontLetGo) is parked: it renders only when asked for by name
-  for (const id of ["Thumb05-A1-22Minutes-Wide", "Thumb05-A2-22Minutes-Tight", "Thumb05-A3-HesOutside", "Thumb05-B-Bolt", "Thumb05-C1-DontLetGo-Right", "Thumb05-C2-DontLetGo-Bottom", ...(filter.includes("-C") ? ["Thumb05-C-DontLetGo"] : [])].filter((i) => i.includes(filter))) {
+  for (const id of ["Thumb05-A1-22Minutes-Wide", "Thumb05-A2-22Minutes-Tight", "Thumb05-A3-HesOutside", "Thumb05-B-Bolt", "Thumb05-C1-DontLetGo-Right", "Thumb05-C2-DontLetGo-Bottom", "Thumb05-D1-HesOutside", "Thumb05-D2-17000ft", "Thumb05-D3-NoText", "Thumb05-E1-DontLetGo", "Thumb05-E2-22Minutes", ...(filter.includes("-C") ? ["Thumb05-C-DontLetGo"] : [])].filter((i) => i.includes(filter))) {
     const c = await selectComposition({ serveUrl, id });
     await renderStill({ composition: c, serveUrl, output: path.join(dir, `${id}.jpg`), inputProps: c.props, imageFormat: "jpeg", jpegQuality: 93 });
     await renderStill({ composition: c, serveUrl, output: path.join(dir, `${id}_320.jpg`), inputProps: c.props, scale: 0.25, imageFormat: "jpeg", jpegQuality: 90 });

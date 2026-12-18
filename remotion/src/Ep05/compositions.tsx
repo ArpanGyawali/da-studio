@@ -43,6 +43,8 @@ const one = (id: string, item: Item05) => {
   );
 };
 
+const D_PLATE = { file: "T05_inside_window.jpg", size: [1672, 941] as [number, number], crop: { x: 40, y: 30, w: 1600 }, filter: "contrast(1.28) saturate(1.12) brightness(0.97)", cold: 0.55, warm: [[596, 200, 120], [835, 320, 130]], shade: "radial-gradient(ellipse 620px 360px at 0px 720px, rgba(2,6,10,0.88) 0%, rgba(2,6,10,0.55) 55%, rgba(0,0,0,0) 100%), linear-gradient(0deg, rgba(2,5,9,0.62) 0%, rgba(0,0,0,0) 34%)", vignette: "radial-gradient(ellipse 76% 72% at 56% 40%, rgba(0,0,0,0) 50%, rgba(0,5,10,0.72) 100%)" };
+const E_PLATE = { file: "T05_outside_close.jpg", size: [2000, 1125] as [number, number], crop: { x: 330, y: 40, w: 1100 }, filter: "sepia(0.16) saturate(1.3) contrast(1.24) brightness(0.98)", cold: 0.28, warm: [[640, 250, 160], [500, 470, 120]], shade: "radial-gradient(ellipse 560px 380px at 1180px 120px, rgba(8,18,28,0.62) 0%, rgba(8,18,28,0.25) 60%, rgba(0,0,0,0) 100%)", vignette: "radial-gradient(ellipse 78% 74% at 42% 50%, rgba(0,0,0,0) 52%, rgba(0,5,10,0.6) 100%)" };
 export const Ep05Compositions: React.FC = () => {
   const groups = new Map<string, [string, Item05][]>();
   for (const [id, item] of Object.entries(ITEMS05)) {
@@ -72,7 +74,7 @@ export const Ep05Compositions: React.FC = () => {
           component={Thumb05}
           width={1280}
           height={720}
-          defaultProps={{ variant: "hands" as const, lines: ["DON'T", "LET GO"], hands: { crop: { x: 320, y: 80, w: 2400 }, flip: true, glow: [[585, 345, 70], [455, 530, 80]], sky: [1130, 90, 360, 220], words: { x: 1250, y: 330, align: "right" as const, size: 140 }, tag: { text: "17,000 FT", x: 900, y: 40 } } }}
+          defaultProps={{ variant: "hands" as const, lines: ["DON'T", "LET GO"], hands: { crop: { x: 320, y: 160, w: 2400 }, flip: true, glow: [[585, 302, 70], [455, 487, 80]], sky: [1130, 47, 360, 220], words: { x: 1250, y: 596, align: "right" as const, size: 96, inline: true }, tag: { text: "17,000 FT", x: 900, y: 40 } } }}
         />
         <Still
           id="Thumb05-C2-DontLetGo-Bottom"
@@ -81,6 +83,13 @@ export const Ep05Compositions: React.FC = () => {
           height={720}
           defaultProps={{ variant: "hands" as const, lines: ["DON'T", "LET GO"], hands: { crop: { x: 450, y: 300, w: 1900 }, flip: false, glow: [[600, 290, 75], [760, 500, 90]], sky: [80, 40, 330, 200], words: { x: 34, y: 410, align: "left" as const, size: 122 }, tag: null } }}
         />
+        {/* D: inside, the creator's THUMB_inside_window plate (lead). Type only in the dark lower left. */}
+        <Still id="Thumb05-D1-HesOutside" component={Thumb05} width={1280} height={720} defaultProps={{ variant: "plate" as const, lines: ["HE'S", "OUTSIDE"], plateProps: { ...D_PLATE, words: { x: 34, y: 470, align: "left" as const, size: 104, lines: 2 } } }} />
+        <Still id="Thumb05-D2-17000ft" component={Thumb05} width={1280} height={720} defaultProps={{ variant: "plate" as const, lines: ["17,000 FT"], plateProps: { ...D_PLATE, words: { x: 34, y: 580, align: "left" as const, size: 100, lines: 1 } } }} />
+        <Still id="Thumb05-D3-NoText" component={Thumb05} width={1280} height={720} defaultProps={{ variant: "plate" as const, lines: [""], plateProps: { ...D_PLATE, words: null } }} />
+        {/* E: outside close, THUMB_outside_close plate. Man and windows left two-thirds, type in the sky. */}
+        <Still id="Thumb05-E1-DontLetGo" component={Thumb05} width={1280} height={720} defaultProps={{ variant: "plate" as const, lines: ["DON'T", "LET GO"], plateProps: { ...E_PLATE, words: { x: 1250, y: 24, align: "right" as const, size: 118, lines: 2 } } }} />
+        <Still id="Thumb05-E2-22Minutes" component={Thumb05} width={1280} height={720} defaultProps={{ variant: "plate" as const, lines: ["22", "MINUTES"], plateProps: { ...E_PLATE, words: { x: 1250, y: 14, align: "right" as const, size: 128, lines: 2 } } }} />
         {/* C (drawn) is parked */}
         <Still id="Thumb05-C-DontLetGo" component={Thumb05} width={1280} height={720} defaultProps={{ variant: "seat" as const, lines: ["DON'T", "LET GO"], plate: null as string | null }} />
       </Folder>

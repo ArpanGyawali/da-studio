@@ -15,7 +15,7 @@ import { DATA_FONT } from "../brand/theme";
 // No airline name or logo; nothing is presented as a photograph of the event.
 
 export type Thumb05Props = {
-  variant: "outside" | "bolt" | "seat" | "hands";
+  variant: "outside" | "bolt" | "seat" | "hands" | "plate";
   noRing?: boolean; // A: no ring round the man
   size2?: number; // A: size of the second line (default 0.46 of the first)
   lines: string[];
@@ -349,7 +349,7 @@ export type HandsProps = {
   flip?: boolean;
   glow: number[][]; // [x, y, radius] each
   sky: number[]; // x, y, rx, ry
-  words: { x: number; y: number; align: "left" | "right"; size: number };
+  words: { x: number; y: number; align: "left" | "right"; size: number; inline?: boolean };
   tag?: { text: string; x: number; y: number } | null;
 };
 const Hands: React.FC<Thumb05Props & { hands: HandsProps }> = (p) => {
@@ -374,9 +374,9 @@ const Hands: React.FC<Thumb05Props & { hands: HandsProps }> = (p) => {
         <filter id="h5grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={7} /><feColorMatrix type="saturate" values="0" /></filter>
         <rect width={1280} height={720} filter="url(#h5grain)" />
       </svg>
-      <div style={{ position: "absolute", left: h.words.align === "left" ? h.words.x : undefined, right: h.words.align === "right" ? 1280 - h.words.x : undefined, top: h.words.y, display: "flex", flexDirection: "column", alignItems: h.words.align === "left" ? "flex-start" : "flex-end" }}>
+      <div style={{ position: "absolute", left: h.words.align === "left" ? h.words.x : undefined, right: h.words.align === "right" ? 1280 - h.words.x : undefined, top: h.words.y, display: "flex", flexDirection: h.words.inline ? "row" : "column", alignItems: h.words.inline ? "baseline" : h.words.align === "left" ? "flex-start" : "flex-end", gap: h.words.inline ? h.words.size * 0.28 : 0 }}>
         <Word text={p.lines[0]} size={h.words.size} stroke={5} spacing={-5} />
-        <div style={{ marginTop: -6 }}><Word text={p.lines[1]} size={h.words.size * 1.18} color={YELLOW} stroke={5} spacing={-6} /></div>
+        <div style={{ marginTop: h.words.inline ? 0 : -6 }}><Word text={p.lines[1]} size={h.words.size * (h.words.inline ? 1 : 1.18)} color={YELLOW} stroke={5} spacing={-6} /></div>
       </div>
       {h.tag ? (
         <div style={{ position: "absolute", left: h.tag.x, top: h.tag.y, padding: "6px 14px", background: "rgba(8,10,14,0.78)", border: `3px solid ${YELLOW}`, fontFamily: DATA_FONT, fontWeight: 800, fontSize: 40, letterSpacing: 2, color: YELLOW }}>{h.tag.text}</div>
@@ -385,5 +385,51 @@ const Hands: React.FC<Thumb05Props & { hands: HandsProps }> = (p) => {
   );
 };
 
-export const Thumb05: React.FC<Thumb05Props & { hands?: HandsProps }> = (p) =>
-  p.variant === "hands" && p.hands ? <Hands {...p} hands={p.hands} /> : p.variant === "outside" ? <Outside {...p} /> : p.variant === "bolt" ? <Bolt {...p} /> : p.plate ? <SeatPlate {...p} /> : <Seat {...p} />;
+// ---------------------------------------------------------------------------
+// D / E. The creator's two close plates (flow/stills/THUMB_inside_window.jpg 1672x941, THUMB_outside_close.jpg
+// 2000x1125). One general treatment: crop, contrast, a cold/warm split, a shade where the type goes, vignette, grain.
+// `warm` lifts skin and shirt (overlay glows, thumbnail px); `shade` darkens the type area; type never over the man.
+// ---------------------------------------------------------------------------
+export type PlateProps = {
+  file: string;
+  size: [number, number];
+  crop: { x: number; y: number; w: number };
+  filter: string;
+  cold: number; // opacity of the teal soft-light
+  warm: number[][]; // [x, y, r]
+  shade: string | null; // a CSS background darkening the type area
+  vignette: string;
+  words: { x: number; y: number; align: "left" | "right"; size: number; lines: number } | null;
+  tag?: { text: string; x: number; y: number; size?: number } | null;
+};
+const Plate: React.FC<Thumb05Props & { plateProps: PlateProps }> = (p) => {
+  const q = p.plateProps;
+  const s = 1280 / q.crop.w;
+  return (
+    <AbsoluteFill style={{ backgroundColor: "#05080C", overflow: "hidden" }}>
+      <Img src={staticFile(`${S}${q.file}`)} style={{ position: "absolute", left: -q.crop.x * s, top: -q.crop.y * s, width: q.size[0] * s, height: q.size[1] * s, filter: q.filter }} />
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, #0e3a52 0%, #0a2633 100%)", mixBlendMode: "soft-light", opacity: q.cold }} />
+      {q.warm.map(([x, y, r], i) => (
+        <AbsoluteFill key={i} style={{ background: `radial-gradient(circle ${r}px at ${x}px ${y}px, rgba(255,168,92,0.8) 0%, rgba(255,150,80,0.3) 55%, rgba(0,0,0,0) 100%)`, mixBlendMode: "overlay" }} />
+      ))}
+      {q.shade ? <AbsoluteFill style={{ background: q.shade }} /> : null}
+      <AbsoluteFill style={{ background: q.vignette }} />
+      <svg width={1280} height={720} style={{ position: "absolute", left: 0, top: 0, mixBlendMode: "overlay", opacity: 0.3 }}>
+        <filter id="p5grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={11} /><feColorMatrix type="saturate" values="0" /></filter>
+        <rect width={1280} height={720} filter="url(#p5grain)" />
+      </svg>
+      {q.words ? (
+        <div style={{ position: "absolute", left: q.words.align === "left" ? q.words.x : undefined, right: q.words.align === "right" ? 1280 - q.words.x : undefined, top: q.words.y, display: "flex", flexDirection: "column", alignItems: q.words.align === "left" ? "flex-start" : "flex-end" }}>
+          <Word text={p.lines[0]} size={q.words.size} color={q.words.lines === 1 ? YELLOW : WHITE} stroke={5} spacing={-5} />
+          {q.words.lines > 1 ? <div style={{ marginTop: -8 }}><Word text={p.lines[1]} size={q.words.size * 1.12} color={YELLOW} stroke={5} spacing={-6} /></div> : null}
+        </div>
+      ) : null}
+      {q.tag ? (
+        <div style={{ position: "absolute", left: q.tag.x, top: q.tag.y, padding: "6px 14px", background: "rgba(8,10,14,0.78)", border: `3px solid ${YELLOW}`, fontFamily: DATA_FONT, fontWeight: 800, fontSize: q.tag.size ?? 40, letterSpacing: 2, color: YELLOW }}>{q.tag.text}</div>
+      ) : null}
+    </AbsoluteFill>
+  );
+};
+
+export const Thumb05: React.FC<Thumb05Props & { hands?: HandsProps; plateProps?: PlateProps }> = (p) =>
+  p.variant === "plate" && p.plateProps ? <Plate {...p} plateProps={p.plateProps} /> : p.variant === "hands" && p.hands ? <Hands {...p} hands={p.hands} /> : p.variant === "outside" ? <Outside {...p} /> : p.variant === "bolt" ? <Bolt {...p} /> : p.plate ? <SeatPlate {...p} /> : <Seat {...p} />;
