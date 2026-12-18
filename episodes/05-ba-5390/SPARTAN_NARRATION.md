@@ -24,21 +24,21 @@ On the laptop: `E:\Arpan_yt_extra\Decision Altitude\spartan_en_ep05\` (built fro
 
 ## Step 1 · Copy the kit to Spartan (PowerShell on the laptop)
 
-Replace `USERNAME` with your Spartan username.
+`gagan-spartan` is the ssh alias on the laptop.
 
 ```powershell
-ssh USERNAME@spartan.hpc.unimelb.edu.au "mkdir -p /data/gpfs/projects/punim0406/da_render/ep05"
+ssh gagan-spartan "mkdir -p /data/projects/punim0406/std/da/da_render/ep05"
 ```
 
 ```powershell
-scp -r "E:\Arpan_yt_extra\Decision Altitude\spartan_en_ep05" USERNAME@spartan.hpc.unimelb.edu.au:/data/gpfs/projects/punim0406/da_render/ep05/
+scp -r "E:\Arpan_yt_extra\Decision Altitude\spartan_en_ep05" gagan-spartan:/data/projects/punim0406/std/da/da_render/ep05/
 ```
 
 ## Step 2 · Start the render (on Spartan)
 
 ```bash
-ssh USERNAME@spartan.hpc.unimelb.edu.au
-cd /data/gpfs/projects/punim0406/da_render/ep05/spartan_en_ep05
+ssh gagan-spartan
+cd /data/projects/punim0406/std/da/da_render/ep05/spartan_en_ep05
 sed -i 's/\r$//' *.sh *.slurm          # in case Windows line endings came along
 mkdir -p logs
 sbatch render_en.slurm
@@ -69,7 +69,7 @@ You should see `seed 3007: 156 of 156 takes`, the same for 3011, `5 of 5` for 30
 ## Step 5 · Bring it back (PowerShell on the laptop)
 
 ```powershell
-scp USERNAME@spartan.hpc.unimelb.edu.au:/data/gpfs/projects/punim0406/da_render/ep05/spartan_en_ep05/ep05_en_takes.tar.gz "E:\Arpan_yt_extra\Decision Altitude\voice_tests\out\vox\"
+scp gagan-spartan:/data/projects/punim0406/std/da/da_render/ep05/spartan_en_ep05/ep05_en_takes.tar.gz "E:\Arpan_yt_extra\Decision Altitude\voice_tests\out\vox"
 ```
 
 ## Step 6 · Tell Claude it is there
@@ -103,7 +103,6 @@ z01 (the subscribe line) is the last line of both tracks and also exists as its 
 
 ## Not known from the laptop
 
-- Your Spartan username (the `USERNAME` in the commands).
 - Whether `punim0406/envs/voxcpm` is still in place: you said VoxCPM2 is on Spartan, and the job uses exactly the
   path episode 04 used. If it has moved, change the `ENV=` line in `render_en.slurm`.
 - The job file has run on Spartan only in its episode 04 form (Hindi); the ep05 changes are the line file, the
