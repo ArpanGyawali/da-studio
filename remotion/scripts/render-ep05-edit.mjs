@@ -140,7 +140,7 @@ if (mode === "info") {
   let last = -1;
   await renderMedia({
     composition, serveUrl, outputLocation: out, concurrency, frameRange: [0, to], scale: Number(process.env.SCALE ?? 0.5),
-    timeoutInMilliseconds: 120000, codec: "h264", crf: 23, x264Preset: "fast", pixelFormat: "yuv420p", imageFormat: "jpeg", jpegQuality: 85,
+    timeoutInMilliseconds: 120000, codec: "h264", crf: Number(process.env.CRF ?? 23), x264Preset: process.env.PRESET ?? "fast", pixelFormat: "yuv420p", imageFormat: "jpeg", jpegQuality: Number(process.env.JPEG ?? 85),
     onProgress: ({ progress: p }) => {
       const pc = Math.floor(p * 100);
       if (pc >= last + 10) {
