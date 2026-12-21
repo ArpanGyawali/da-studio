@@ -303,7 +303,7 @@ Each Short goes up at **21:45 NPT / 11:00 ET**. If the launch moves, move these 
 | Day | Date | Short |
 | --- | --- | --- |
 | 2 | Wed 23 Dec | ① Outside: "His Captain Is Outside the Jet at 17,000 ft. Would You Let Go?" (+ Poll) |
-| 5 | Sat 26 Dec | ② Never let go: "They Thought Their Captain Was Dead. Then He Kicked." |
+| 5 | Sat 26 Dec | ② Never let go: "They Thought Their Captain Was Dead. Then Something Moved." (stops on the cliffhanger) |
 | 8 | Tue 29 Dec | ③ Talk me down: "Captain Outside the Window. He Had to Land It Alone." |
 | 11 | Fri 1 Jan | ④ Say it again: "4 a.m. He Is Holding the Wrong Bolt. Do You Say It Again?" (+ Poll) |
 

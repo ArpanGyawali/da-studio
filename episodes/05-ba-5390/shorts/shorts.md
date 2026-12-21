@@ -27,7 +27,7 @@ context (②); Talk me down (③) says why he is alone; Say it again (④) now e
 | # | File | Length | Hook on screen | Ends on |
 | --- | --- | --- | --- | --- |
 | ① | `Ep05-Short-1-Outside.mp4` | 32.0 s | The captain is outside the jet. | The question: would you have let go? |
-| ② | `Ep05-Short-2-NeverLetGo.mp4` | 51.1 s | They think he is dead. | The bolt: 0.66 mm too thin |
+| ② | `Ep05-Short-2-NeverLetGo.mp4` | 37.9 s | They think he is dead. | A cliffhanger: "something moves" |
 | ③ | `Ep05-Short-3-TalkMeDown.mp4` | 54.6 s | He has to land it alone. | 87 lived, including the captain |
 | ④ | `Ep05-Short-4-SayItAgain.mp4` | 46.5 s | You are the storeman. | The question: do you say it again? |
 
@@ -54,11 +54,12 @@ New lines are marked (new). The others are the episode's own narration.
 4. (new) One of them is a steward called Nigel Ogden.
 5. Fifteen years later, Ogden remembered one of the others saying: "We're going to have to let him go."
 6. And he remembered his answer. "I'll never do that."
-7. They keep holding.
+7. (new) They hold on, as the co-pilot takes the jet down. Then, on the way down,
 8. And in the steward's hands, something moves.
-9. The captain is kicking his legs.
-10. (new) Twenty-two minutes after the bang, they are on a runway. He lived. Five months later, he was flying again.
-11. (new) And it all began with one bolt, two-thirds of a millimetre too thin.
+
+It stops there on purpose (third pass, 21 Dec): the first version went on to the kick, the landing, "he lived" and
+the bolt, and left no reason to open the long video. What moved, whether he lived and why the windscreen left are
+now only in the long video. Do not put the answer in the title, the description or a pinned comment.
 
 Lines 5 and 6 are not in the official report. They carry the label "As the steward recalled it in 2005".
 
@@ -109,11 +110,11 @@ Music by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au
 ```
 
 ### ② Title
-`They Thought Their Captain Was Dead. Then He Kicked.`
+`They Thought Their Captain Was Dead. Then Something Moved.`
 
 Description:
 ```
-The windscreen blew out at 17,000 feet. Two men held their captain by the legs for 22 minutes, sure he was dead.
+The windscreen blew out at 17,000 feet. Two men are holding their captain by the legs, sure he is dead. Then something moves.
 Full story: LONG_VIDEO_URL
 
 Reconstruction. Scenes are AI-generated; no real footage is used. The quoted words are the steward's own later
