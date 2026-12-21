@@ -11,7 +11,8 @@ CL-c,click_01.flac,54.73,54.95,-7 dBFS pk,click (c): 'Once.'
 F02,cabin_jet_01.flac,78.96,131.73,-34 LUFS,the cabin before the bang
 SX01,cutlery_01.flac,98.3,102.51,-24 dBFS pk,breakfast
 SX02,bang_01.flac,131.73,133.33,-1 dBFS pk,THE BANG: the loudest sound in the film
-SX02b,ep04_sub_hit_soft_01.flac,131.73,136.73,-8 dBFS pk,weight under the bang
+SX02c,boom-explosion-crunch-01.wav,131.75,133.7,-6 dBFS pk,sub weight under the bang (vidIQ library)
+SX02b,boom-explosive-impact-01.wav,131.77,133.58,-3 dBFS pk,"sharp front edge on the bang (vidIQ library), lined up with its peak"
 SX04,decomp_rush_01.flac,131.81,134.01,-6 dBFS pk,the air leaves
 A02,wind_cockpit_high_01.flac,131.93,233.38,-20 LUFS,the window is gone; pulled down over x18
 SX04b,wind_gust_tear_01.flac,131.93,133.33,-8 dBFS pk,tear

@@ -28,6 +28,7 @@ import radio_filter  # noqa: E402
 SR = 48000
 GEN = HERE / "bulk" / "sfx_gen"
 MUS = HERE / "bulk" / "music_lib"
+VID = HERE / "bulk" / "vidiq_lib"
 OUT = HERE / "bulk" / "mix"
 FFMPEG = os.environ.get("FFMPEG", str(EP.parents[1] / "remotion/node_modules/@remotion/compositor-win32-x64-msvc/ffmpeg.exe"))
 PROGRAMME_END = 866.7  # the Remotion cut (edit/edl.json programmeEnd)
@@ -217,8 +218,8 @@ for k, (i, s, e) in enumerate(radio_spans):
 print("effects ...")
 
 
-def hit(cid, f, t, peak, why, fout=0.0, dur=None, bus=fx):
-    x = load(GEN / f)
+def hit(cid, f, t, peak, why, fout=0.0, dur=None, bus=fx, src=None):
+    x = load((src or GEN) / f)
     if dur:
         x = x[: int(dur * SR)]
     x = x * db(peak) / (np.max(np.abs(x)) + 1e-9)
@@ -239,7 +240,8 @@ hit("CL-f", "click_01.flac", T("e06", "e", 1.2), -5, "click (f): inside the last
 # the flight
 hit("SX01", "cutlery_01.flac", T("s08", "s", 2.0), -24, "breakfast")
 hit("SX02", "bang_01.flac", BANG, -1, "THE BANG: the loudest sound in the film")
-hit("SX02b", "ep04_sub_hit_soft_01.flac", BANG, -8, "weight under the bang")
+hit("SX02b", "boom-explosive-impact-01.wav", BANG + 0.045, -3, "sharp front edge on the bang (vidIQ library), lined up with its peak", src=VID)
+hit("SX02c", "boom-explosion-crunch-01.wav", BANG + 0.02, -6, "sub weight under the bang (vidIQ library)", src=VID)
 hit("SX04", "decomp_rush_01.flac", BANG + 0.08, -6, "the air leaves")
 hit("SX04b", "wind_gust_tear_01.flac", BANG + 0.2, -8, "tear")
 hit("SX03", "trolley_rattle_01.flac", BANG + 0.5, -14, "cabin rattle")
