@@ -1,9 +1,9 @@
 ep05_mix_v1.wav  866.7 s
-integrated loudness -14.00 LUFS (target -14.0); true peak -1.31 dBTP (limit -1.0)
-stems before the master (LUFS): voice -16.0, music -32.3, beds -27.8, fx -21.9
+integrated loudness -14.00 LUFS (target -14.0); true peak -1.39 dBTP (limit -1.0)
+stems before the master (LUFS): voice -16.0, music -32.3, beds -27.3, fx -22.4
 voice vs (music+beds+fx) in the flight, k03-k13: voice -12.9, rest -26.2 LUFS
-voice vs rest right after the bang, x03-x12: voice -13.1, rest -24.6 LUFS
+voice vs rest right after the bang, x03-x12: voice -13.1, rest -23.4 LUFS
 voice vs rest in the hangar, n18-n25: voice -12.9, rest -32.7 LUFS
 peak at the bang -2.0 dBFS; loudest other second: (-2.000000229482218, 0)
 gates (peak dBFS, -180 = digital zero): S1 before click (a) -178, G1 -179, G4 before the click -180
-cues: 80; clicks: 6
+cues: 85; clicks: 6

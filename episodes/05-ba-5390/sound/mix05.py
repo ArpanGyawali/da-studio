@@ -182,6 +182,23 @@ def bed(cid, f, s, e, tgt, fin, fout, why, bus=beds):
     put(bus, fades(x * db(tgt - lufs(x[: 30 * SR])), fin, fout), s, cid, f, f"{tgt} LUFS", why)
 
 
+def varied(f, n, rates=(1.0, 0.89, 1.07, 0.94, 1.12, 0.84)):
+    """A long layer from a short library loop: each pass at a different speed, so its gust pattern never repeats exactly."""
+    x = load(VID / f)
+    out, k, i = x.copy(), int(1.5 * SR), 1
+    w = np.linspace(0, 1, k, dtype=np.float32)[:, None]
+    while len(out) < n:
+        y = signal.resample_poly(x, 100, int(round(100 * rates[i % len(rates)])), axis=0).astype(np.float32)
+        out = np.concatenate([out[:-k], out[-k:] * (1 - w) + y[:k] * w, y[k:]])
+        i += 1
+    return out[:n]
+
+
+def layer(cid, f, s, e, tgt, fin, fout, why, bus):
+    x = varied(f, int((e - s) * SR))
+    put(bus, fades(x * db(tgt - lufs(x[: 30 * SR])), fin, fout), s, cid, f, f"{tgt} LUFS", why)
+
+
 BANG = T("x02", "s", -0.25)
 TOUCH = T("d13", "s", -0.6)
 wind = np.zeros((N, 2), np.float32)
@@ -191,12 +208,18 @@ bed("A03a", "wind_cockpit_high_01.flac", T("k01", "s", -0.4), T("k02", "s", 6.0)
 bed("A03b", "wind_cockpit_mid_01.flac", T("k02", "s", 0.0), T("k14", "s", 6.0), -23, 6.0, 6.0, "slower, lower", wind)
 bed("A03c", "wind_cockpit_low_01.flac", T("k14", "s", 0.0), TOUCH + 6.5, -24, 6.0, 5.5, "approach; ends with the reverse thrust", wind)
 bed("A03d", "wind_cold_thin_01.flac", T("c07", "s", 0.0), T("c07", "e", 1.6), -30, 1.0, 1.5, "minus seventeen", wind)
+# the creator's pick (vidIQ "blizzard howl"): the howl on top of the bed where the wind is at its worst. It is a 9.5 s
+# mono loop with 13 dB gusts, so it is a layer at varied speeds, not the bed itself.
+layer("A01h", "nature-blizzard-howl-0729.wav", 0.0, T("c08", "e", 0.0), -29, 0.3, 0.005, "howl on the preview", wind)
+layer("A02h", "nature-blizzard-howl-0729.wav", BANG + 0.25, T("x13", "s", 2.0), -25, 0.1, 5.0, "howl from the bang to the dive", wind)
+layer("A03h", "nature-blizzard-howl-0729.wav", T("k01", "s", -0.4), T("k03", "s", 0.0), -27, 0.005, 6.0, "howl on the hard cut back", wind)
 wind *= db(-6 * mask - 4 * radio_mask)[:, None]
 beds += wind
 del wind
 
 tone = np.zeros((N, 2), np.float32)
-bed("F02", "cabin_jet_01.flac", T("s05", "s", 0.0), BANG, -34, 3.0, 0.005, "the cabin before the bang", tone)
+layer("F02", "foley-airplane-cabin-cruise-0842.wav", T("s05", "s", 0.0), BANG, -35, 3.0, 0.005, "the cabin before the bang (vidIQ library, the creator's pick)", tone)
+bed("F02b", "cabin_jet_01.flac", T("s05", "s", 0.0), BANG, -40, 3.0, 0.005, "stereo width under the mono cabin loop", tone)
 bed("A04", "roomtone_hangar_01.flac", T("n01", "s", 0.0), T("n14", "s", 0.0), -40, 2.0, 0.5, "hangar", tone)
 bed("A05", "roomtone_store_01.flac", T("n14", "s", 0.0), T("n18", "s", 0.0), -36, 0.3, 0.8, "the stores: no music", tone)
 bed("A05b", "strip_light_01.flac", T("n14", "s", 0.0), T("n18", "s", 0.0), -42, 0.3, 0.8, "strip light", tone)
@@ -218,8 +241,10 @@ for k, (i, s, e) in enumerate(radio_spans):
 print("effects ...")
 
 
-def hit(cid, f, t, peak, why, fout=0.0, dur=None, bus=fx, src=None):
+def hit(cid, f, t, peak, why, fout=0.0, dur=None, bus=fx, src=None, rate=1.0):
     x = load((src or GEN) / f)
+    if rate != 1.0:
+        x = signal.resample_poly(x, 100, int(round(100 * rate)), axis=0).astype(np.float32)
     if dur:
         x = x[: int(dur * SR)]
     x = x * db(peak) / (np.max(np.abs(x)) + 1e-9)
@@ -227,21 +252,22 @@ def hit(cid, f, t, peak, why, fout=0.0, dur=None, bus=fx, src=None):
 
 
 # the click motif: exactly six
-hit("CL-a", "click_01.flac", T("c08", "e", 0.35), -5, "click (a): in silence after 'They do not let go'")
-hit("CL-b", "click_01.flac", PH("c03", "were holding", "s"), -7, "click (b): the 84th dot")
-hit("CL-c", "click_01.flac", CLICK_C, -7, "click (c): 'Once.'")
+hit("CL-a", "click-appliance-toggle-single-on-click-2453.wav", T("c08", "e", 0.35), -5, "click (a): in silence after 'They do not let go'", src=VID)
+hit("CL-b", "click-appliance-toggle-single-on-click-2453.wav", PH("c03", "were holding", "s"), -7, "click (b): the 84th dot", src=VID)
+hit("CL-c", "click-appliance-toggle-single-on-click-2453.wav", CLICK_C, -7, "click (c): 'Once.'", src=VID)
 hit("SX14", "bolt_turn_01.flac", PH("n27", "They turn", "s", -0.1), -14, "they turn")
-hit("CL-d", "click_01.flac", T("n27", "e", 0.05), -5, "click (d): 'tighten'")
+hit("CL-d", "click-appliance-toggle-single-on-click-2453.wav", T("n27", "e", 0.05), -5, "click (d): 'tighten'", src=VID)
 SLIP = PH("n28", "So they slip.", "e", 0.1)
 hit("SX15", "thread_ride_01.flac", SLIP, -12, "the thread rides over")
-hit("CL-e", "click_double_wrong_01.flac", SLIP + 1.25, -6, "click (e): the wrong double click")
-hit("CL-f", "click_01.flac", T("e06", "e", 1.2), -5, "click (f): inside the last silence")
+hit("CL-e", "click-appliance-toggle-single-on-click-2453.wav", SLIP + 1.25, -6, "click (e): the wrong double click, first", src=VID)
+hit("CL-e2", "click-appliance-toggle-single-on-click-2453.wav", SLIP + 1.25 + 0.17, -9, "click (e): second, lower and softer: it has slipped", src=VID, rate=0.82)
+hit("CL-f", "click-appliance-toggle-single-on-click-2453.wav", T("e06", "e", 1.2), -5, "click (f): inside the last silence", src=VID)
 
 # the flight
 hit("SX01", "cutlery_01.flac", T("s08", "s", 2.0), -24, "breakfast")
 hit("SX02", "bang_01.flac", BANG, -1, "THE BANG: the loudest sound in the film")
 hit("SX02b", "boom-explosive-impact-01.wav", BANG + 0.045, -3, "sharp front edge on the bang (vidIQ library), lined up with its peak", src=VID)
-hit("SX02c", "boom-explosion-crunch-01.wav", BANG + 0.02, -6, "sub weight under the bang (vidIQ library)", src=VID)
+hit("SX02c", "ep04_sub_hit_soft_01.flac", BANG, -8, "weight under the bang")
 hit("SX04", "decomp_rush_01.flac", BANG + 0.08, -6, "the air leaves")
 hit("SX04b", "wind_gust_tear_01.flac", BANG + 0.2, -8, "tear")
 hit("SX03", "trolley_rattle_01.flac", BANG + 0.5, -14, "cabin rattle")
@@ -339,7 +365,7 @@ rep = [
     f"voice vs rest in the hangar, n18-n25: voice {win_lufs(voice, T('n18'), T('n25', 'e')):.1f}, rest {win_lufs(music + beds + fx, T('n18'), T('n25', 'e')):.1f} LUFS",
     f"peak at the bang {pk(mix, BANG, BANG + 1):.1f} dBFS; loudest other second: " + max(((pk(mix, s, s + 1), s) for s in range(0, int(PROGRAMME_END) - 1) if abs(s - BANG) > 2), key=lambda p: p[0]).__repr__(),
     "gates (peak dBFS, -180 = digital zero): " + ", ".join(f"{n} {pk(mix, a + 0.01, b - 0.01):.0f}" for a, b, n in dead[:2]) + f", G4 before the click {pk(mix, G4[0] + 0.01, T('e06', 'e', 1.15)):.0f}",
-    f"cues: {len(CUES)}; clicks: {sum(c['id'].startswith('CL-') for c in CUES)}",
+    f"cues: {len(CUES)}; clicks: {sum(c['id'].startswith('CL-') and not c['id'].endswith('2') for c in CUES)}",
 ]
 (HERE / "mix_report.txt").write_text("\n".join(rep) + "\n", encoding="utf8")
 with open(HERE / "cue_sheet.csv", "w", newline="", encoding="utf8") as fh:
