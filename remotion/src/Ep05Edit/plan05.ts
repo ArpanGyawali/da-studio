@@ -264,7 +264,7 @@ export const SHOTS: ShotPlan[] = [
   { line: "k16", from: T("k16"), kind: "clip", master: "05_SEAT_EMPTY_b", grade: "dark", push: [1.0, 1.05], note: "Callback: the cold-open picture under the same words, \"I believe he is dead\"" },
   { line: "k17", from: T("k17"), kind: "clip", master: "02_CAPTAIN_INSIDE_a", grade: "dark", minRate: 0.7, note: "Callback, darkened: the lone pilot on the radio; arc 12 min on top" },
   { line: "k18", from: T("k18"), kind: "card", component: "Quote04", props: doc("highly improbable", AAIB), note: "Report quote: survival \"highly improbable\"" },
-  { line: "k19", from: T("k19"), kind: "clip", master: "21_ARMS_a", grade: "cool", note: "From behind: arms straining, shoulders giving (new clip)" },
+  { line: "k19", from: T("k19"), kind: "clip", master: "21_ARMS_a", grade: "cool", note: "Close: the grip slips on the ankles and locks again (new clip, cropped to the hands)" },
   { line: "k20-k21", from: T("k20"), kind: "still", src: S.holdSide, ai: true, kb: { from: [1.0, 0.5, 0.5], to: [1.1, 0.45, 0.5] }, grade: "dark", note: "Creator still, darkened, under the two Ogden quote cards" },
   { line: "k22", from: T("k22"), kind: "comp", comp: "Ep05-Reason", note: "Official report: what they believed, what they did" },
   { line: "k20x", from: T("k20x"), kind: "clip", master: "07_ANKLES_b", in: 1.0, rate: 1, note: "Callback (planned #84c): they keep holding (07_b 1.0-)" },
