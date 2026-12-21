@@ -33,7 +33,7 @@ OUT = HERE / "bulk" / "mix"
 FFMPEG = os.environ.get("FFMPEG", str(EP.parents[1] / "remotion/node_modules/@remotion/compositor-win32-x64-msvc/ffmpeg.exe"))
 PROGRAMME_END = 866.7  # the Remotion cut (edit/edl.json programmeEnd)
 N = int(PROGRAMME_END * SR)
-VOICE_LUFS, MASTER_LUFS, CEILING_DB = -16.0, -14.0, -1.5
+VOICE_LUFS, MASTER_LUFS, CEILING_DB = -16.0, -14.0, -2.0
 
 # ---------- timeline ----------
 TL = {r["id"]: (float(r["start"]), float(r["end"])) for r in csv.DictReader(open(EP / "voice/timeline_en_v1.csv", encoding="utf8"))}
