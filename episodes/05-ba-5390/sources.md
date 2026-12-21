@@ -55,7 +55,25 @@ Reading notes with paragraph numbers: `research/aaib_report_notes.md` (S1, S2). 
 | The "captain outside the window" picture | TV still (Mayday, 2005) | **Not usable. Not a real photo** (S9) | none |
 | Real photo of the aircraft at Southampton after landing | agency/press | **Not usable** unless a free copy is found | none |
 
+## Music (licence + credit line)
+All by Scott Buckley, from www.scottbuckley.com.au, licence **CC BY 4.0** (read on the "Using This Music" page and on each track page, 21 Dec 2026). Downloaded 21 Dec 2026 to `sound/bulk/music_lib/` (mp3, not in git). The credit **must be in the video description**, not only in the video, or his Content ID system places an automatic claim; the claim-release guide is at scottbuckley.com.au/library/copyright-claims-release. The music may not be submitted to Content ID.
+
+| Track | Page | Length | Measured key | Planned use (not final until the mix is approved) |
+|---|---|---|---|---|
+| She Moved Mountains | /library/she-moved-mountains/ | 5:13 | A major | p01–p03, s01–s12, end screen |
+| Decoherence | /library/decoherence/ | 10:18 | B major | x13–x18 |
+| Intervention (no-melody mix and full mix) | /library/intervention/ | 4:18 | E flat minor | n01–n13 (no melody), n18–l08 (full) |
+| The Weight of Air: Katabasis I | /library/katabasis-i/ | 9:50 | E flat major | k03–d01 |
+| Permafrost | /library/permafrost/ | 7:28 | G major | d09–d12 |
+| The Long Dark | /library/the-long-dark/ | 7:20 | B flat minor | a01–a13 |
+| The Weight of Air: Anabasis I | /library/anabasis-i/ | 9:21 | C major | spare; most of its energy sits in the voice's range |
+
+Remove from the description any track that is not in the final mix.
+
 ## Description block (paste into YouTube description)
+Music by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au
+Tracks: She Moved Mountains, Decoherence, Intervention, The Weight of Air: Katabasis I, Permafrost, The Long Dark. (Keep only the tracks in the final mix.)
+
 Sources:
 - UK Air Accidents Investigation Branch, Aircraft Accident Report 1/92 (BAC One-Eleven G-BJRT, 10 June 1990), with Appendices A–F
 - Hansard, written answers, 20 June 1990

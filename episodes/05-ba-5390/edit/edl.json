@@ -1,0 +1,1503 @@
+{
+ "source": "episodes/05/voice/timeline_en_v1.csv",
+ "estimated": false,
+ "narrationEnd": 845.9,
+ "programmeEnd": 866.7,
+ "fps": 30,
+ "shots": [
+  {
+   "row": 1,
+   "line": "c05",
+   "start": 0,
+   "end": 3.29,
+   "kind": "clip",
+   "label": "05_SEAT_EMPTY_b 0.0+ @1.00",
+   "recon": true
+  },
+  {
+   "row": 2,
+   "line": "c05",
+   "start": 3.29,
+   "end": 5.74,
+   "kind": "clip",
+   "label": "05_SEAT_EMPTY_b 4.6+ @1.00",
+   "recon": false
+  },
+  {
+   "row": 3,
+   "line": "c04",
+   "start": 5.74,
+   "end": 8.16,
+   "kind": "clip",
+   "label": "02_CAPTAIN_INSIDE_a 0.0+ @1.00",
+   "recon": false
+  },
+  {
+   "row": 4,
+   "line": "c04",
+   "start": 8.16,
+   "end": 10.83,
+   "kind": "clip",
+   "label": "02_CAPTAIN_INSIDE_a 3.2+ @1.00",
+   "recon": false
+  },
+  {
+   "row": 5,
+   "line": "c06",
+   "start": 10.83,
+   "end": 14.32,
+   "kind": "clip",
+   "label": "01_CAPTAIN_ROOF_a 0.0+ @0.78",
+   "recon": true
+  },
+  {
+   "row": 6,
+   "line": "c06",
+   "start": 14.32,
+   "end": 17.44,
+   "kind": "clip",
+   "label": "07_ANKLES_a 0.0+ @0.70",
+   "recon": false
+  },
+  {
+   "row": 7,
+   "line": "c08",
+   "start": 17.44,
+   "end": 20.07,
+   "kind": "clip",
+   "label": "01_CAPTAIN_ROOF_a 2.8+ @0.95",
+   "recon": true
+  },
+  {
+   "row": 8,
+   "line": "c08",
+   "start": 20.07,
+   "end": 23.13,
+   "kind": "clip",
+   "label": "07_ANKLES_b 0.0+ @1.00",
+   "recon": false
+  },
+  {
+   "row": 9,
+   "line": "c08",
+   "start": 23.13,
+   "end": 24.08,
+   "kind": "black",
+   "label": "black",
+   "recon": false
+  },
+  {
+   "row": 10,
+   "line": "c01",
+   "start": 24.08,
+   "end": 26.61,
+   "kind": "comp",
+   "label": "BoltPhoto-Whole",
+   "recon": false
+  },
+  {
+   "row": 11,
+   "line": "c01",
+   "start": 26.61,
+   "end": 28.72,
+   "kind": "comp",
+   "label": "BoltPhoto-Thin",
+   "recon": false
+  },
+  {
+   "row": 12,
+   "line": "c02",
+   "start": 28.72,
+   "end": 31.88,
+   "kind": "comp",
+   "label": "BoltPhoto-Gap",
+   "recon": false
+  },
+  {
+   "row": 13,
+   "line": "c03",
+   "start": 31.88,
+   "end": 33.87,
+   "kind": "comp",
+   "label": "Ninety-C",
+   "recon": false
+  },
+  {
+   "row": 14,
+   "line": "c03",
+   "start": 33.87,
+   "end": 35.87,
+   "kind": "comp",
+   "label": "FlightDeck-1",
+   "recon": false
+  },
+  {
+   "row": 15,
+   "line": "p01",
+   "start": 35.87,
+   "end": 39.22,
+   "kind": "comp",
+   "label": "87",
+   "recon": false
+  },
+  {
+   "row": 16,
+   "line": "p02",
+   "start": 39.22,
+   "end": 41.15,
+   "kind": "still",
+   "label": "still 469c7885e628",
+   "recon": true
+  },
+  {
+   "row": 17,
+   "line": "p02",
+   "start": 41.15,
+   "end": 43.79,
+   "kind": "comp",
+   "label": "Map3D-On",
+   "recon": false
+  },
+  {
+   "row": 18,
+   "line": "p03",
+   "start": 43.79,
+   "end": 52.64,
+   "kind": "comp",
+   "label": "Title",
+   "recon": false
+  },
+  {
+   "row": 19,
+   "line": "p03",
+   "start": 52.64,
+   "end": 56.23,
+   "kind": "comp",
+   "label": "Sentence-Redacted",
+   "recon": false
+  },
+  {
+   "row": 20,
+   "line": "s01",
+   "start": 56.23,
+   "end": 61.59,
+   "kind": "media",
+   "label": "photo M02",
+   "recon": false
+  },
+  {
+   "row": 21,
+   "line": "s02",
+   "start": 61.59,
+   "end": 66.79,
+   "kind": "comp",
+   "label": "Map3D-1",
+   "recon": false
+  },
+  {
+   "row": 22,
+   "line": "s03",
+   "start": 66.79,
+   "end": 72.6,
+   "kind": "still",
+   "label": "still b5b62a49ffd3",
+   "recon": true
+  },
+  {
+   "row": 23,
+   "line": "s04",
+   "start": 72.6,
+   "end": 78.96,
+   "kind": "comp",
+   "label": "FlightDeck-1",
+   "recon": false
+  },
+  {
+   "row": 24,
+   "line": "s05",
+   "start": 78.96,
+   "end": 85.8,
+   "kind": "media",
+   "label": "photo M06",
+   "recon": false
+  },
+  {
+   "row": 25,
+   "line": "s06",
+   "start": 85.8,
+   "end": 91.99,
+   "kind": "clip",
+   "label": "03_HARNESS_a 0.0+ @1.00",
+   "recon": true
+  },
+  {
+   "row": 26,
+   "line": "s07",
+   "start": 91.99,
+   "end": 96.3,
+   "kind": "card",
+   "label": "card Quote04",
+   "recon": false
+  },
+  {
+   "row": 27,
+   "line": "s08",
+   "start": 96.3,
+   "end": 101.96,
+   "kind": "comp",
+   "label": "FlightDeck-1",
+   "recon": false
+  },
+  {
+   "row": 28,
+   "line": "s09",
+   "start": 101.96,
+   "end": 106.54,
+   "kind": "media",
+   "label": "photo M03",
+   "recon": false
+  },
+  {
+   "row": 29,
+   "line": "s10",
+   "start": 106.54,
+   "end": 114.04,
+   "kind": "comp",
+   "label": "Ninety-0",
+   "recon": false
+  },
+  {
+   "row": 30,
+   "line": "s11",
+   "start": 114.04,
+   "end": 119.23,
+   "kind": "card",
+   "label": "card Lines05",
+   "recon": false
+  },
+  {
+   "row": 31,
+   "line": "s12",
+   "start": 119.23,
+   "end": 124.67,
+   "kind": "card",
+   "label": "card Lines05",
+   "recon": false
+  },
+  {
+   "row": 32,
+   "line": "x01",
+   "start": 124.67,
+   "end": 131.98,
+   "kind": "comp",
+   "label": "Map3D-2",
+   "recon": false
+  },
+  {
+   "row": 33,
+   "line": "x02-x03",
+   "start": 131.98,
+   "end": 141.34,
+   "kind": "clip",
+   "label": "04_MIST_a 0.6+ @0.79",
+   "recon": true
+  },
+  {
+   "row": 34,
+   "line": "x04-x06",
+   "start": 141.34,
+   "end": 152.56,
+   "kind": "comp",
+   "label": "Decomp",
+   "recon": false
+  },
+  {
+   "row": 35,
+   "line": "c07",
+   "start": 152.56,
+   "end": 155.56,
+   "kind": "clip",
+   "label": "04_MIST_a 8.0+ @1.00",
+   "recon": true
+  },
+  {
+   "row": 36,
+   "line": "c07",
+   "start": 155.56,
+   "end": 157.68,
+   "kind": "comp",
+   "label": "Map3D-2",
+   "recon": false
+  },
+  {
+   "row": 37,
+   "line": "x07-x08",
+   "start": 157.68,
+   "end": 161.92,
+   "kind": "clip",
+   "label": "05_SEAT_EMPTY_a 0.0+ @0.84",
+   "recon": true
+  },
+  {
+   "row": 38,
+   "line": "x08",
+   "start": 161.92,
+   "end": 165.68,
+   "kind": "clip",
+   "label": "01_CAPTAIN_ROOF_a 2.0+ @1.00",
+   "recon": true
+  },
+  {
+   "row": 39,
+   "line": "x09",
+   "start": 165.68,
+   "end": 170.9,
+   "kind": "comp",
+   "label": "SideCut-1",
+   "recon": false
+  },
+  {
+   "row": 40,
+   "line": "x10",
+   "start": 170.9,
+   "end": 180.05,
+   "kind": "comp",
+   "label": "Attitude",
+   "recon": false
+  },
+  {
+   "row": 41,
+   "line": "x11",
+   "start": 180.05,
+   "end": 185.82,
+   "kind": "comp",
+   "label": "FlightDeck-2",
+   "recon": false
+  },
+  {
+   "row": 42,
+   "line": "x12",
+   "start": 185.82,
+   "end": 193.52,
+   "kind": "comp",
+   "label": "FlightDeck-3",
+   "recon": false
+  },
+  {
+   "row": 43,
+   "line": "x13",
+   "start": 193.52,
+   "end": 200.75,
+   "kind": "comp",
+   "label": "Map3D-Drop",
+   "recon": false
+  },
+  {
+   "row": 44,
+   "line": "x14",
+   "start": 200.75,
+   "end": 205.85,
+   "kind": "clip",
+   "label": "06_THROTTLES_a 0.0+ @1.00",
+   "recon": true
+  },
+  {
+   "row": 45,
+   "line": "x14",
+   "start": 205.85,
+   "end": 207.74,
+   "kind": "comp",
+   "label": "Map3D-Drop",
+   "recon": false
+  },
+  {
+   "row": 46,
+   "line": "x15",
+   "start": 207.74,
+   "end": 214.28,
+   "kind": "comp",
+   "label": "Map3D-Drop",
+   "recon": false
+  },
+  {
+   "row": 47,
+   "line": "x16",
+   "start": 214.28,
+   "end": 218.42,
+   "kind": "clip",
+   "label": "08_SIDE_WINDOW_a 0.0+ @0.70",
+   "recon": true
+  },
+  {
+   "row": 48,
+   "line": "x16",
+   "start": 218.42,
+   "end": 220.57,
+   "kind": "still",
+   "label": "still CLIP01_still",
+   "recon": true
+  },
+  {
+   "row": 49,
+   "line": "x17",
+   "start": 220.57,
+   "end": 224.05,
+   "kind": "comp",
+   "label": "Ninety-E",
+   "recon": false
+  },
+  {
+   "row": 50,
+   "line": "x18",
+   "start": 224.05,
+   "end": 233.38,
+   "kind": "comp",
+   "label": "27H-1",
+   "recon": false
+  },
+  {
+   "row": 51,
+   "line": "n01",
+   "start": 233.38,
+   "end": 235.9,
+   "kind": "clip",
+   "label": "09_HANGAR_NIGHT_a 0.0+ @0.75",
+   "recon": true
+  },
+  {
+   "row": 52,
+   "line": "n01-n02",
+   "start": 235.9,
+   "end": 247.87,
+   "kind": "card",
+   "label": "card Lines05",
+   "recon": false
+  },
+  {
+   "row": 53,
+   "line": "n03",
+   "start": 247.87,
+   "end": 251.76,
+   "kind": "card",
+   "label": "card Lines05",
+   "recon": false
+  },
+  {
+   "row": 54,
+   "line": "n04",
+   "start": 251.76,
+   "end": 258.12,
+   "kind": "comp",
+   "label": "Roster-1",
+   "recon": false
+  },
+  {
+   "row": 55,
+   "line": "n07",
+   "start": 258.12,
+   "end": 264.3,
+   "kind": "media",
+   "label": "photo M02",
+   "recon": false
+  },
+  {
+   "row": 56,
+   "line": "n08-n09",
+   "start": 264.3,
+   "end": 277.65,
+   "kind": "comp",
+   "label": "27H-2",
+   "recon": false
+  },
+  {
+   "row": 57,
+   "line": "n10",
+   "start": 277.65,
+   "end": 283.33,
+   "kind": "comp",
+   "label": "Roster-2",
+   "recon": false
+  },
+  {
+   "row": 58,
+   "line": "n11",
+   "start": 283.33,
+   "end": 288.94,
+   "kind": "comp",
+   "label": "Ninety-1a",
+   "recon": false
+  },
+  {
+   "row": 59,
+   "line": "n11b",
+   "start": 288.94,
+   "end": 293.47,
+   "kind": "comp",
+   "label": "Fiche",
+   "recon": false
+  },
+  {
+   "row": 60,
+   "line": "n12",
+   "start": 293.47,
+   "end": 298.87,
+   "kind": "comp",
+   "label": "Ninety-1",
+   "recon": false
+  },
+  {
+   "row": 61,
+   "line": "n13",
+   "start": 298.87,
+   "end": 304.18,
+   "kind": "comp",
+   "label": "Airfield-2",
+   "recon": false
+  },
+  {
+   "row": 62,
+   "line": "n14-n15",
+   "start": 304.18,
+   "end": 310.21,
+   "kind": "clip",
+   "label": "10_STORE_COUNTER_a 0.0+ @1.00",
+   "recon": true
+  },
+  {
+   "row": 63,
+   "line": "n15-n16",
+   "start": 310.21,
+   "end": 316.96,
+   "kind": "comp",
+   "label": "Sentence-Reveal",
+   "recon": false
+  },
+  {
+   "row": 64,
+   "line": "n17",
+   "start": 316.96,
+   "end": 322.79,
+   "kind": "card",
+   "label": "card Quote04",
+   "recon": false
+  },
+  {
+   "row": 65,
+   "line": "n18",
+   "start": 322.79,
+   "end": 325.65,
+   "kind": "comp",
+   "label": "ThreeBolts-1",
+   "recon": false
+  },
+  {
+   "row": 66,
+   "line": "n18",
+   "start": 325.65,
+   "end": 328.83,
+   "kind": "comp",
+   "label": "BoltPhoto-Whole",
+   "recon": false
+  },
+  {
+   "row": 67,
+   "line": "n18-n19",
+   "start": 328.83,
+   "end": 334.49,
+   "kind": "comp",
+   "label": "ThreeBolts-2",
+   "recon": false
+  },
+  {
+   "row": 68,
+   "line": "n19",
+   "start": 334.49,
+   "end": 338.47,
+   "kind": "comp",
+   "label": "BoltCompare",
+   "recon": false
+  },
+  {
+   "row": 69,
+   "line": "n20",
+   "start": 338.47,
+   "end": 345.37,
+   "kind": "comp",
+   "label": "Drawer",
+   "recon": false
+  },
+  {
+   "row": 70,
+   "line": "n21",
+   "start": 345.37,
+   "end": 350.15,
+   "kind": "comp",
+   "label": "Airfield-3",
+   "recon": false
+  },
+  {
+   "row": 71,
+   "line": "n22",
+   "start": 350.15,
+   "end": 355.73,
+   "kind": "clip",
+   "label": "11_PIER_CAROUSEL_a 0.0+ @1.00",
+   "recon": true
+  },
+  {
+   "row": 72,
+   "line": "n24",
+   "start": 355.73,
+   "end": 364.58,
+   "kind": "clip",
+   "label": "12_BOLTS_FINGERS_a 0.0+ @1.00",
+   "recon": false
+  },
+  {
+   "row": 73,
+   "line": "n24b",
+   "start": 364.58,
+   "end": 370.86,
+   "kind": "comp",
+   "label": "ThreeBolts-3",
+   "recon": false
+  },
+  {
+   "row": 74,
+   "line": "n25",
+   "start": 370.86,
+   "end": 377.66,
+   "kind": "comp",
+   "label": "Ninety-2",
+   "recon": false
+  },
+  {
+   "row": 75,
+   "line": "n27",
+   "start": 377.66,
+   "end": 381.76,
+   "kind": "comp",
+   "label": "BoltNut-1",
+   "recon": false
+  },
+  {
+   "row": 76,
+   "line": "n26",
+   "start": 381.76,
+   "end": 385.81,
+   "kind": "comp",
+   "label": "BoltPhoto-Gap",
+   "recon": false
+  },
+  {
+   "row": 77,
+   "line": "n28",
+   "start": 385.81,
+   "end": 391.09,
+   "kind": "comp",
+   "label": "BoltNut-2",
+   "recon": false
+  },
+  {
+   "row": 78,
+   "line": "n29",
+   "start": 391.09,
+   "end": 393.38,
+   "kind": "clip",
+   "label": "13_NOSE_PLATFORM_a 0.0+ @0.70",
+   "recon": true
+  },
+  {
+   "row": 79,
+   "line": "n29",
+   "start": 393.38,
+   "end": 395.32,
+   "kind": "still",
+   "label": "still 3430549ecde3",
+   "recon": false
+  },
+  {
+   "row": 80,
+   "line": "n29",
+   "start": 395.32,
+   "end": 397.74,
+   "kind": "clip",
+   "label": "13_NOSE_PLATFORM_b 0.0+ @0.60",
+   "recon": false
+  },
+  {
+   "row": 81,
+   "line": "n29",
+   "start": 397.74,
+   "end": 399.9,
+   "kind": "comp",
+   "label": "BoltNut-2",
+   "recon": false
+  },
+  {
+   "row": 82,
+   "line": "n30",
+   "start": 399.9,
+   "end": 409.93,
+   "kind": "comp",
+   "label": "Pressure",
+   "recon": false
+  },
+  {
+   "row": 83,
+   "line": "n31-n32",
+   "start": 409.93,
+   "end": 421.72,
+   "kind": "comp",
+   "label": "Countersink",
+   "recon": false
+  },
+  {
+   "row": 84,
+   "line": "n33",
+   "start": 421.72,
+   "end": 429.02,
+   "kind": "comp",
+   "label": "TechLog",
+   "recon": false
+  },
+  {
+   "row": 85,
+   "line": "l01",
+   "start": 429.02,
+   "end": 433.34,
+   "kind": "card",
+   "label": "card Lines05",
+   "recon": false
+  },
+  {
+   "row": 86,
+   "line": "l03",
+   "start": 433.34,
+   "end": 444,
+   "kind": "card",
+   "label": "card Quote04",
+   "recon": false
+  },
+  {
+   "row": 87,
+   "line": "l04",
+   "start": 444,
+   "end": 453.77,
+   "kind": "comp",
+   "label": "ShiftRisk",
+   "recon": false
+  },
+  {
+   "row": 88,
+   "line": "l05-l06",
+   "start": 453.77,
+   "end": 466.09,
+   "kind": "clip",
+   "label": "14_NEXT_NIGHT_a 1.5+ @0.81",
+   "recon": true
+  },
+  {
+   "row": 89,
+   "line": "l07",
+   "start": 466.09,
+   "end": 469.78,
+   "kind": "comp",
+   "label": "TwoNights",
+   "recon": false
+  },
+  {
+   "row": 90,
+   "line": "l08",
+   "start": 469.78,
+   "end": 477.82,
+   "kind": "comp",
+   "label": "27H-3",
+   "recon": false
+  },
+  {
+   "row": 91,
+   "line": "u01",
+   "start": 477.82,
+   "end": 482.72,
+   "kind": "comp",
+   "label": "Map3D-u01",
+   "recon": false
+  },
+  {
+   "row": 92,
+   "line": "k01-k02",
+   "start": 482.72,
+   "end": 495.72,
+   "kind": "comp",
+   "label": "Descent",
+   "recon": false
+  },
+  {
+   "row": 93,
+   "line": "k03-k05",
+   "start": 495.72,
+   "end": 509.58,
+   "kind": "comp",
+   "label": "FlightDeck-3",
+   "recon": false
+  },
+  {
+   "row": 94,
+   "line": "k05-k06",
+   "start": 509.58,
+   "end": 517.28,
+   "kind": "comp",
+   "label": "SideCut-2",
+   "recon": false
+  },
+  {
+   "row": 95,
+   "line": "k07",
+   "start": 517.28,
+   "end": 523.03,
+   "kind": "still",
+   "label": "still byjv6byjv6by",
+   "recon": true
+  },
+  {
+   "row": 96,
+   "line": "k08",
+   "start": 523.03,
+   "end": 527.2,
+   "kind": "still",
+   "label": "still 7s7zyx7s7zyx",
+   "recon": false
+  },
+  {
+   "row": 97,
+   "line": "k09-k10",
+   "start": 527.2,
+   "end": 541.43,
+   "kind": "comp",
+   "label": "Sector",
+   "recon": false
+  },
+  {
+   "row": 98,
+   "line": "k11",
+   "start": 541.43,
+   "end": 547.55,
+   "kind": "comp",
+   "label": "Sector",
+   "recon": false
+  },
+  {
+   "row": 99,
+   "line": "k12-k13",
+   "start": 547.55,
+   "end": 557.07,
+   "kind": "comp",
+   "label": "Map3D-Choice",
+   "recon": false
+  },
+  {
+   "row": 100,
+   "line": "d02-k15",
+   "start": 557.07,
+   "end": 566.57,
+   "kind": "comp",
+   "label": "Map3D-Choice",
+   "recon": false
+  },
+  {
+   "row": 101,
+   "line": "k16",
+   "start": 566.57,
+   "end": 574.84,
+   "kind": "clip",
+   "label": "05_SEAT_EMPTY_b 0.0+ @0.85",
+   "recon": true
+  },
+  {
+   "row": 102,
+   "line": "k17",
+   "start": 574.84,
+   "end": 580.93,
+   "kind": "clip",
+   "label": "02_CAPTAIN_INSIDE_a 0.0+ @1.00",
+   "recon": false
+  },
+  {
+   "row": 103,
+   "line": "k18",
+   "start": 580.93,
+   "end": 591.05,
+   "kind": "card",
+   "label": "card Quote04",
+   "recon": false
+  },
+  {
+   "row": 104,
+   "line": "k19",
+   "start": 591.05,
+   "end": 593.61,
+   "kind": "clip",
+   "label": "07_ANKLES_a 0.0+ @0.80",
+   "recon": true
+  },
+  {
+   "row": 105,
+   "line": "k20-k21",
+   "start": 593.61,
+   "end": 603.02,
+   "kind": "still",
+   "label": "still pkuysapkuysa",
+   "recon": false
+  },
+  {
+   "row": 106,
+   "line": "k22",
+   "start": 603.02,
+   "end": 610.23,
+   "kind": "comp",
+   "label": "Reason",
+   "recon": false
+  },
+  {
+   "row": 107,
+   "line": "k20x",
+   "start": 610.23,
+   "end": 613.54,
+   "kind": "clip",
+   "label": "07_ANKLES_b 1.0+ @1.00",
+   "recon": true
+  },
+  {
+   "row": 108,
+   "line": "k23",
+   "start": 613.54,
+   "end": 620.29,
+   "kind": "comp",
+   "label": "Map3D-On",
+   "recon": false
+  },
+  {
+   "row": 109,
+   "line": "k14",
+   "start": 620.29,
+   "end": 630.84,
+   "kind": "comp",
+   "label": "Runways",
+   "recon": false
+  },
+  {
+   "row": 110,
+   "line": "d01",
+   "start": 630.84,
+   "end": 635.83,
+   "kind": "comp",
+   "label": "Approach-1",
+   "recon": false
+  },
+  {
+   "row": 111,
+   "line": "d06",
+   "start": 635.83,
+   "end": 641.54,
+   "kind": "comp",
+   "label": "Approach-2",
+   "recon": false
+  },
+  {
+   "row": 112,
+   "line": "d07-d08",
+   "start": 641.54,
+   "end": 650.31,
+   "kind": "clip",
+   "label": "15_KICK_a 1.2+ @1.00/0.78",
+   "recon": true
+  },
+  {
+   "row": 113,
+   "line": "d09-d10",
+   "start": 650.31,
+   "end": 656.79,
+   "kind": "card",
+   "label": "card Quote04",
+   "recon": false
+  },
+  {
+   "row": 114,
+   "line": "d03",
+   "start": 656.79,
+   "end": 662.16,
+   "kind": "still",
+   "label": "still 469c7885e628",
+   "recon": true
+  },
+  {
+   "row": 115,
+   "line": "d12",
+   "start": 662.16,
+   "end": 668.88,
+   "kind": "comp",
+   "label": "Final3D",
+   "recon": false
+  },
+  {
+   "row": 116,
+   "line": "d04",
+   "start": 668.88,
+   "end": 674.9,
+   "kind": "comp",
+   "label": "Final3D",
+   "recon": false
+  },
+  {
+   "row": 117,
+   "line": "d05-d05c",
+   "start": 674.9,
+   "end": 682.55,
+   "kind": "comp",
+   "label": "Approach-7-5-4",
+   "recon": false
+  },
+  {
+   "row": 118,
+   "line": "d11",
+   "start": 682.55,
+   "end": 689.73,
+   "kind": "clip",
+   "label": "18_RUNWAY_FRAME_a 0.0+ @0.90",
+   "recon": true
+  },
+  {
+   "row": 119,
+   "line": "d13",
+   "start": 689.73,
+   "end": 692.61,
+   "kind": "clip",
+   "label": "16_LANDING_a 0.0+ @0.80",
+   "recon": false
+  },
+  {
+   "row": 120,
+   "line": "d13",
+   "start": 692.61,
+   "end": 693.97,
+   "kind": "card",
+   "label": "card Lines05",
+   "recon": false
+  },
+  {
+   "row": 121,
+   "line": "d14-d15",
+   "start": 693.97,
+   "end": 702.24,
+   "kind": "comp",
+   "label": "Map3D-Whole",
+   "recon": false
+  },
+  {
+   "row": 122,
+   "line": "a01",
+   "start": 702.24,
+   "end": 706.72,
+   "kind": "comp",
+   "label": "SideCut-3",
+   "recon": false
+  },
+  {
+   "row": 123,
+   "line": "a02",
+   "start": 706.72,
+   "end": 714.3,
+   "kind": "still",
+   "label": "still 993147e0a330",
+   "recon": true
+  },
+  {
+   "row": 124,
+   "line": "a03",
+   "start": 714.3,
+   "end": 721.53,
+   "kind": "still",
+   "label": "still CLIP01_still",
+   "recon": true
+  },
+  {
+   "row": 125,
+   "line": "a04",
+   "start": 721.53,
+   "end": 728.23,
+   "kind": "card",
+   "label": "card Lines05",
+   "recon": false
+  },
+  {
+   "row": 126,
+   "line": "a05",
+   "start": 728.23,
+   "end": 731.18,
+   "kind": "comp",
+   "label": "Map3D-Cholsey",
+   "recon": false
+  },
+  {
+   "row": 127,
+   "line": "a05",
+   "start": 731.18,
+   "end": 733.52,
+   "kind": "comp",
+   "label": "Ninety-F",
+   "recon": false
+  },
+  {
+   "row": 128,
+   "line": "a06",
+   "start": 733.52,
+   "end": 741.58,
+   "kind": "comp",
+   "label": "TorqueTests",
+   "recon": false
+  },
+  {
+   "row": 129,
+   "line": "a07",
+   "start": 741.58,
+   "end": 747.57,
+   "kind": "comp",
+   "label": "Fleet",
+   "recon": false
+  },
+  {
+   "row": 130,
+   "line": "a08-a09",
+   "start": 747.57,
+   "end": 760.14,
+   "kind": "card",
+   "label": "card Lines05",
+   "recon": false
+  },
+  {
+   "row": 131,
+   "line": "a10",
+   "start": 760.14,
+   "end": 765.29,
+   "kind": "comp",
+   "label": "Cues",
+   "recon": false
+  },
+  {
+   "row": 132,
+   "line": "a10b-a10c",
+   "start": 765.29,
+   "end": 777.3,
+   "kind": "comp",
+   "label": "Checks",
+   "recon": false
+  },
+  {
+   "row": 133,
+   "line": "a11",
+   "start": 777.3,
+   "end": 789.07,
+   "kind": "card",
+   "label": "card Lines05",
+   "recon": false
+  },
+  {
+   "row": 134,
+   "line": "a12",
+   "start": 789.07,
+   "end": 792.66,
+   "kind": "card",
+   "label": "card Lines05",
+   "recon": false
+  },
+  {
+   "row": 135,
+   "line": "a13",
+   "start": 792.66,
+   "end": 800.05,
+   "kind": "card",
+   "label": "card Quote04",
+   "recon": false
+  },
+  {
+   "row": 136,
+   "line": "a14-a16",
+   "start": 800.05,
+   "end": 811.9,
+   "kind": "comp",
+   "label": "EmptyFrame",
+   "recon": false
+  },
+  {
+   "row": 137,
+   "line": "e01",
+   "start": 811.9,
+   "end": 814.29,
+   "kind": "comp",
+   "label": "BoltPhoto-Gap",
+   "recon": false
+  },
+  {
+   "row": 138,
+   "line": "e02",
+   "start": 814.29,
+   "end": 819.3,
+   "kind": "rewind",
+   "label": "rewind",
+   "recon": true
+  },
+  {
+   "row": 139,
+   "line": "e03",
+   "start": 819.3,
+   "end": 822.59,
+   "kind": "still",
+   "label": "still ee6e0c1a7dec",
+   "recon": false
+  },
+  {
+   "row": 140,
+   "line": "e04",
+   "start": 822.59,
+   "end": 827.63,
+   "kind": "card",
+   "label": "card Lines05",
+   "recon": false
+  },
+  {
+   "row": 141,
+   "line": "e04",
+   "start": 827.63,
+   "end": 830.11,
+   "kind": "clip",
+   "label": "10_STORE_COUNTER_a 0.0+ @1.00",
+   "recon": true
+  },
+  {
+   "row": 142,
+   "line": "e05",
+   "start": 830.11,
+   "end": 833.47,
+   "kind": "clip",
+   "label": "17_STORE_POV_a 0.0+ @0.67",
+   "recon": false
+  },
+  {
+   "row": 143,
+   "line": "e05",
+   "start": 833.47,
+   "end": 838.3,
+   "kind": "comp",
+   "label": "Sentence-Redacted",
+   "recon": false
+  },
+  {
+   "row": 144,
+   "line": "e06-z01",
+   "start": 838.3,
+   "end": 846.7,
+   "kind": "card",
+   "label": "card Comment04",
+   "recon": false
+  },
+  {
+   "row": 145,
+   "line": "end",
+   "start": 846.7,
+   "end": 866.7,
+   "kind": "card",
+   "label": "card EndScreen",
+   "recon": false
+  }
+ ],
+ "overlays": [
+  {
+   "start": 0,
+   "end": 5.74,
+   "name": "Radio-c05"
+  },
+  {
+   "start": 56.23,
+   "end": 61.59,
+   "name": "Stamp-Birmingham"
+  },
+  {
+   "start": 124.67,
+   "end": 131.98,
+   "name": "HUD-Climb"
+  },
+  {
+   "start": 139.04,
+   "end": 141.34,
+   "name": "Quote04"
+  },
+  {
+   "start": 152.56,
+   "end": 157.68,
+   "name": "TempLabel"
+  },
+  {
+   "start": 152.56,
+   "end": 165.68,
+   "name": "HUD-Frozen"
+  },
+  {
+   "start": 189.07,
+   "end": 193.52,
+   "name": "Quote04"
+  },
+  {
+   "start": 193.52,
+   "end": 207.74,
+   "name": "HUD-Dive"
+  },
+  {
+   "start": 207.74,
+   "end": 214.28,
+   "name": "Radio-x15"
+  },
+  {
+   "start": 233.38,
+   "end": 235.9,
+   "name": "Stamp-Hangar"
+  },
+  {
+   "start": 517.28,
+   "end": 527.2,
+   "name": "HUD-FL110"
+  },
+  {
+   "start": 541.43,
+   "end": 547.55,
+   "name": "Radio-k11"
+  },
+  {
+   "start": 557.07,
+   "end": 561.12,
+   "name": "Radio-d02"
+  },
+  {
+   "start": 561.12,
+   "end": 574.84,
+   "name": "Radio-k16"
+  },
+  {
+   "start": 574.84,
+   "end": 580.93,
+   "name": "Arc-12"
+  },
+  {
+   "start": 597.31,
+   "end": 599.91,
+   "name": "Quote-k20"
+  },
+  {
+   "start": 599.91,
+   "end": 603.02,
+   "name": "Quote-k21"
+  },
+  {
+   "start": 613.54,
+   "end": 620.29,
+   "name": "HUD-5500"
+  },
+  {
+   "start": 625.29,
+   "end": 630.84,
+   "name": "Radio-Acceptable"
+  },
+  {
+   "start": 635.83,
+   "end": 641.54,
+   "name": "HUD-ToFinal"
+  },
+  {
+   "start": 641.54,
+   "end": 650.31,
+   "name": "HUD-Kick"
+  },
+  {
+   "start": 656.79,
+   "end": 662.16,
+   "name": "GearFlap"
+  },
+  {
+   "start": 668.88,
+   "end": 674.9,
+   "name": "Radio-d04"
+  },
+  {
+   "start": 689.73,
+   "end": 693.97,
+   "name": "HUD-Land"
+  },
+  {
+   "start": 693.97,
+   "end": 696.83,
+   "name": "Arc-22"
+  },
+  {
+   "start": 696.83,
+   "end": 702.24,
+   "name": "Radio-d15"
+  },
+  {
+   "start": 712.59,
+   "end": 714.3,
+   "name": "Quote-a02"
+  },
+  {
+   "start": 843.09,
+   "end": 846.7,
+   "name": "SubscribeTag"
+  }
+ ],
+ "chapters": [
+  {
+   "at": 0,
+   "n": 0,
+   "title": "I believe he is dead"
+  },
+  {
+   "at": 56.23,
+   "n": 1,
+   "title": "Straps off"
+  },
+  {
+   "at": 124.67,
+   "n": 2,
+   "title": "It's a bomb"
+  },
+  {
+   "at": 233.38,
+   "n": 3,
+   "title": "They're 8Ds"
+  },
+  {
+   "at": 429.02,
+   "n": 4,
+   "title": "What he saw"
+  },
+  {
+   "at": 477.82,
+   "n": 5,
+   "title": "How do you read"
+  },
+  {
+   "at": 620.29,
+   "n": 6,
+   "title": "All the help I can get"
+  },
+  {
+   "at": 702.24,
+   "n": 7,
+   "title": "Not a one-off"
+  },
+  {
+   "at": 811.9,
+   "n": 8,
+   "title": "Say it twice"
+  }
+ ]
+}

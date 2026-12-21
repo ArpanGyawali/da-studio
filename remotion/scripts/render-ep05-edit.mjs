@@ -48,6 +48,17 @@ const label = (s) =>
 if (mode === "info") {
   for (const a of cut.audit) console.log("  " + a);
   console.log(JSON.stringify({ frames: total, seconds: total / fps, narrationEnd: cut.narrationEnd, available: composition.props.available }));
+} else if (mode === "edl") {
+  // The resolved cut as data, for the sound scripts (sound/narr05.py): picture hits by edit row.
+  const [out] = args;
+  const r3 = (x) => Math.round(x * 1000) / 1000;
+  fs.writeFileSync(out, JSON.stringify({
+    source: cut.source, estimated: cut.estimated, narrationEnd: r3(cut.narrationEnd), programmeEnd: r3(cut.programmeEnd), fps,
+    shots: cut.shots.map((s) => ({ row: s.row, line: s.line, start: r3(s.start), end: r3(s.end), kind: s.kind, label: label(s), recon: !!s.recon })),
+    overlays: cut.overlays.map((o) => ({ start: r3(o.start), end: r3(o.end), name: (o.comp ?? o.component ?? "").replace(/^Ep05-/, "") })),
+    chapters: cut.chapters,
+  }, null, 1));
+  log("edl ->", out);
 } else if (mode === "plan") {
   const [out] = args;
   const ov = (s) => cut.overlays.filter((o) => o.start < s.end - 0.05 && o.end > s.start + 0.05).map((o) => (o.comp ?? o.component).replace(/^Ep05-/, ""));
