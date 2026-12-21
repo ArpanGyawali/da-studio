@@ -1,6 +1,6 @@
 # Publishing guide: Episode 05, British Airways Flight 5390
 
-Long video: §1–7. The three Shorts and their schedule: §8 (texts in `../shorts/shorts.md`).
+Long video: §1–7. The four Shorts and their schedule: §8 (texts in `../shorts/shorts.md`).
 Follow it top to bottom. Times are **NPT (Kathmandu)** and **ET (US Eastern)**: NPT = ET + 10 h 45 min; UK = ET + 5 h;
 India = NPT − 15 min. YouTube moves buttons now and then: where it says "if you see…", skip it if it is not there.
 
@@ -290,9 +290,9 @@ A captain was sucked halfway out of his jet at 17,000 ft. His crew held on to a 
 
 ---
 
-## 8. Shorts (three, English)
+## 8. Shorts (four, English)
 
-The creator's rule for this episode (21 Dec): fewer Shorts, each one strong. Three, not five. Each has its own script
+The creator's rule for this episode (21 Dec): fewer Shorts, each one strong. Four (second pass, 21 Dec: the first Short was split in two and the others got more context). Each has its own script
 and its own sound mix; none is a crop of the long video. Details, scripts and copy-paste texts: `../shorts/shorts.md`.
 
 Files: `E:\Arpan_yt_extra\da-studio\episodes\05-ba-5390\visuals\renders\shorts\Ep05-Short-*.mp4`.
@@ -302,12 +302,14 @@ Each Short goes up at **21:45 NPT / 11:00 ET**. If the launch moves, move these 
 
 | Day | Date | Short |
 | --- | --- | --- |
-| 2 | Wed 23 Dec | ① Outside: "His Captain Was Outside the Jet at 17,000 ft. They Held On." |
-| 5 | Sat 26 Dec | ② Talk me down: "Captain Outside the Window. He Had to Land It Alone." |
-| 8 | Tue 29 Dec | ③ Say it again: "4 a.m. He Is Holding the Wrong Bolt. Do You Say It Again?" (+ Poll) |
+| 2 | Wed 23 Dec | ① Outside: "His Captain Is Outside the Jet at 17,000 ft. Would You Let Go?" (+ Poll) |
+| 5 | Sat 26 Dec | ② Never let go: "They Thought Their Captain Was Dead. Then He Kicked." |
+| 8 | Tue 29 Dec | ③ Talk me down: "Captain Outside the Window. He Had to Land It Alone." |
+| 11 | Fri 1 Jan | ④ Say it again: "4 a.m. He Is Holding the Wrong Bolt. Do You Say It Again?" (+ Poll) |
 
-Why this order: ① carries the hook people search for while the long video is newest. ② is the most tense. ③ is our own
-angle and has the poll; it also works as a second push for the long video a week in.
+Why this order: ① carries the hook people search for while the long video is newest, and ends on a question. ② answers
+it three days later. ③ is the most tense. ④ is our own angle and has the second poll; it also works as a second push
+for the long video.
 
 ### 8.2 Every Short, at upload (YouTube app or Studio)
 1. Upload the MP4 (vertical, under 60 s). Paste the title and description from `../shorts/shorts.md`.
@@ -315,14 +317,15 @@ angle and has the poll; it also works as a second push for the long video a week
 3. **Altered or synthetic content → Yes.** Not made for kids. Category: Entertainment.
 4. The description must keep the line "Music by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au".
    A Short over 60 s with a music claim is blocked worldwide; ours are under 60 s and credited, so both guards hold.
-5. ③ only: **Poll sticker** "Do you say it again?" → "Say it again" / "Leave it", on the last ~4 s.
+5. **Poll sticker** on the last ~4 s of two Shorts. ①: "Would you have let go?" → "Hold on" / "Let go". ④: "Do you say it again?" → "Say it again" / "Leave it".
 6. Don't put a link in the comments (it cannot be tapped). Reply to comments that evening and the next morning.
 
 ### 8.3 Measure (48 h and day 7, one row per Short)
 | Short | 48 h views | viewed vs swiped % | avg % viewed | subs | long views from it | day 7 views |
 | --- | --- | --- | --- | --- | --- | --- |
 | ① Outside |  |  |  |  |  |  |
-| ② Talk me down |  |  |  |  |  |  |
-| ③ Say it again |  |  |  |  |  |  |
+| ② Never let go |  |  |  |  |  |  |
+| ③ Talk me down |  |  |  |  |  |  |
+| ④ Say it again |  |  |  |  |  |  |
 
 A Short under ~50 % "viewed" means the next one gets a new opening before it goes up.

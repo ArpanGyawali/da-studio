@@ -57,6 +57,7 @@ DIGITS = [
     ("seventeen thousand feet", "17,000 feet"), ("eighty-seven", "87"), ("eighty-four", "84"), ("twenty-two", "22"),
     ("nineteen ninety", "1990"), ("thirty-three", "33"), ("sixteen", "16"), ("five months", "5 months"),
     ("seven miles", "7 miles"), ("three miles", "3 miles"), ("four in the morning", "4 in the morning"),
+    ("minus seventeen degrees", "minus 17 degrees"), ("ninety bolts", "90 bolts"), ("fifteen years", "15 years"),
 ]
 
 

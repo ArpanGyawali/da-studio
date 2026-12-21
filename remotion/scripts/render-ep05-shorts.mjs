@@ -14,7 +14,7 @@ import { fileURLToPath } from "node:url";
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, "..");
 const [mode, outDir, ...rest] = process.argv.slice(2);
-const ALL = ["Ep05-Short-1-Outside", "Ep05-Short-2-TalkMeDown", "Ep05-Short-3-SayItAgain"];
+const ALL = ["Ep05-Short-1-Outside", "Ep05-Short-2-NeverLetGo", "Ep05-Short-3-TalkMeDown", "Ep05-Short-4-SayItAgain"];
 const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
 fs.mkdirSync(outDir, { recursive: true });
 

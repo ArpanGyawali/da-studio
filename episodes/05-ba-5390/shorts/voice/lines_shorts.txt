@@ -28,3 +28,10 @@ s5a|This co-pilot is flying a passenger jet alone. His captain is outside the wi
 s5b|For about five minutes, he cannot hear the radio over the wind. And the nearest airport is one he does not know.
 s5c|The runway is shorter than he asked for. And the aircraft is over its landing weight.
 s5d|All eighty-seven people on board lived. Including the captain.
+# Added 21 Dec 2026 (second pass: four Shorts, more context).
+s1h|Would you have let go?
+s5e|Its windscreen blew out at seventeen thousand feet. Eighty-seven people are sitting behind him.
+s5f|He sets up the landing from memory. There is no one beside him to check it.
+s6a|His windscreen was held on by ninety bolts. Eighty-four of them were two-thirds of a millimetre too thin.
+s6b|The engineer who fitted them went to the parts store first, at about four in the morning, with an old bolt to match.
+s6c|And you know this windscreen takes a different bolt. So you tell him.
