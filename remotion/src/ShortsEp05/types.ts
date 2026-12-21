@@ -6,7 +6,7 @@ type PicBase = {
   dur: number;
   x?: number; // horizontal focus of the vertical crop: 0 = left edge of the 16:9 frame, 1 = right edge
   zoom?: number;
-  mode?: "cover" | "fit"; // cover: full height (default for clips and stills); fit: a 16:9 band over a blurred copy
+  mode?: "cover" | "fit" | "vert"; // cover: full height (default for clips and stills); fit: a 16:9 band over a blurred copy; vert: a 9:16 source, full frame
   grade?: Grade05;
   push?: [number, number]; // slow scale over the picture's time
   recon?: boolean;

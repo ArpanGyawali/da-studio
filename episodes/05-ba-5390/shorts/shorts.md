@@ -152,5 +152,14 @@ The audio goes to `sound/bulk/mix/shorts/`, which Remotion reads through the jun
 
 - No Hindi versions.
 - Topic research on rival Shorts through vidIQ was not run (it costs credits).
-- Optional: one new vertical (9:16) clip of the captain on the roof would make the first frame of ① and ③ sharper
-  than the crop of the 16:9 clip.
+
+## Vertical roof clip (added 21 Dec 2026)
+
+The roof shot in all three Shorts is now a clip made in 9:16 (`flow/clip.mp4`, master `22_ROOF_VERTICAL_a`,
+picture mode `vert`), not a crop of the 16:9 clip. Two limits:
+
+- The source is 480x848, so it is enlarged 2.25 times and is softer than a 1080p source would be.
+- The man lies face down and leaves by the side window. The report has him on his back, out of the left
+  windscreen. The shot carries the Reconstruction tag.
+
+A second new clip (`flow/hf_20261221_114203_….mp4`) is not used: the aircraft has engines under the wings.

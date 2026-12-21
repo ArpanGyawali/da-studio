@@ -93,6 +93,16 @@ const PicView: React.FC<{ p: Pic05 }> = ({ p }) => {
   const z = p.zoom ?? 1;
   const filter = GRADE[p.grade ?? "none"];
   const fit = (p.mode ?? "cover") === "fit";
+  if (p.mode === "vert") {
+    // a source that is already 9:16: fill the frame, no crop
+    return (
+      <AbsoluteFill style={{ overflow: "hidden", backgroundColor: "#000" }}>
+        <AbsoluteFill style={{ scale: String(s * z), transformOrigin: `${x * 100}% 45%`, filter }}>
+          <Inner p={p} />
+        </AbsoluteFill>
+      </AbsoluteFill>
+    );
+  }
   if (!fit) {
     const w = W169 * COVER * z;
     const left = -(w - V.W) * x;

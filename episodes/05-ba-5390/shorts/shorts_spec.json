@@ -23,7 +23,7 @@
              {"src": "click-appliance-toggle-single-on-click-2453.wav", "lib": "vidiq", "at": "b11e+0.25", "peak": -6}],
       "gates": [{"from": "b6e+0.05", "to": "b6e+0.4", "back": 0.3}],
       "beats": [
-        {"v": "new:s1a", "pre": 0.18, "pics": [{"clip": "01_CAPTAIN_ROOF_a", "in": 2.0, "rate": 0.85, "x": 0.2}], "over": [{"big": "17,000 FT", "at": 1.9, "dur": 1.7}]},
+        {"v": "new:s1a", "pre": 0.18, "pics": [{"clip": "22_ROOF_VERTICAL_a", "in": 1.0, "mode": "vert", "x": 0.55, "push": [1.0, 1.03]}], "over": [{"big": "17,000 FT", "at": 1.9, "dur": 1.7}]},
         {"v": "new:s1b", "pics": [{"clip": "04_MIST_a", "in": 0.6, "x": 0.5}]},
         {"v": "new:s1c", "pics": [{"clip": "07_ANKLES_a", "in": 0.0, "rate": 0.6, "x": 0.62, "dur": 2.7}, {"clip": "07_ANKLES_b", "in": 0.0, "x": 0.62}]},
         {"v": "new:s1d", "pics": [{"clip": "19_DOORWAY_a", "in": 0.6, "x": 0.66, "dur": 2.0}, {"clip": "02_CAPTAIN_INSIDE_a", "in": 0.0, "x": 0.7}], "over": [{"big": "87 ON BOARD", "at": 0.05, "dur": 1.9}]},
@@ -58,7 +58,7 @@
              {"src": "tyres_touch_01.flac", "at": "b10v+0.75", "peak": -7, "fo": 0.6},
              {"src": "reverse_thrust_01.flac", "at": "b10v+1.6", "peak": -12, "dur": 3.2, "fo": 1.6}],
       "beats": [
-        {"v": "new:s5a", "pre": 0.18, "pics": [{"clip": "02_CAPTAIN_INSIDE_a", "in": 0.0, "x": 0.7, "dur": 2.9}, {"clip": "01_CAPTAIN_ROOF_a", "in": 2.4, "rate": 0.9, "x": 0.22}], "over": [{"big": "ALONE", "at": 0.25, "dur": 2.5}]},
+        {"v": "new:s5a", "pre": 0.18, "pics": [{"clip": "02_CAPTAIN_INSIDE_a", "in": 0.0, "x": 0.7, "dur": 2.9}, {"clip": "22_ROOF_VERTICAL_a", "in": 4.6, "mode": "vert", "x": 0.55, "push": [1.0, 1.03]}], "over": [{"big": "ALONE", "at": 0.25, "dur": 2.5}]},
         {"v": "new:s5b", "pics": [{"clip": "05_SEAT_EMPTY_a", "in": 0.0, "rate": 0.85, "x": 0.1, "dur": 3.1}, {"clip": "05_SEAT_EMPTY_b", "in": 0.5, "x": 0.12}]},
         {"v": "ep:d02", "radio": "quote", "pre": 0.25, "gap": 0.3, "pics": [{"clip": "02_CAPTAIN_INSIDE_a", "in": 3.0, "x": 0.7}], "over": [{"tag": "OFFICIAL RADIO TRANSCRIPT \u00b7 READ BY THE NARRATOR", "at": 0.9}]},
         {"v": "new:s5c", "pics": [{"still": "runwaySeat", "x": 0.25, "zoom": 1.05, "push": [1.0, 1.14], "ai": true}], "over": [{"big": "ASKED: 2,500 M", "at": 0.0, "dur": 1.5}, {"big": "GOT: 1,800 M", "at": 1.5, "dur": 1.7}]},
@@ -93,13 +93,13 @@
              {"src": "click-appliance-toggle-single-on-click-2453.wav", "lib": "vidiq", "at": "b6e+0.9", "peak": -5}],
       "gates": [{"from": "b5e+0.3", "to": "end", "keep_fx": true}],
       "beats": [
-        {"v": "new:s2a", "pre": 0.18, "gap": 0.3, "pics": [{"clip": "01_CAPTAIN_ROOF_a", "in": 2.0, "rate": 0.85, "x": 0.2}], "over": [{"big": "ONE SENTENCE", "at": 0.05, "dur": 2.6}]},
+        {"v": "new:s2a", "pre": 0.18, "gap": 0.3, "pics": [{"clip": "22_ROOF_VERTICAL_a", "in": 1.5, "mode": "vert", "x": 0.55, "push": [1.0, 1.03]}], "over": [{"big": "ONE SENTENCE", "at": 0.05, "dur": 2.6}]},
         {"v": "new:s2b", "pics": [{"clip": "09_HANGAR_NIGHT_a", "in": 0.0, "rate": 0.75, "x": 0.72, "dur": 2.6}, {"clip": "11_PIER_CAROUSEL_a", "in": 1.0, "x": 0.6}], "over": [{"big": "THE DAY BEFORE", "at": 1.0, "dur": 2.2}]},
         {"v": "new:s2c", "gap": 0.35, "pics": [{"clip": "17_STORE_POV_a", "in": 0.0, "rate": 0.67, "x": 0.5}]},
         {"v": "ep:e03", "pics": [{"still": "counter", "x": 0.9, "zoom": 1.15, "ai": true}]},
         {"v": "ep:e04", "gap": 0.5, "pics": [{"clip": "10_STORE_COUNTER_a", "in": 0.0, "x": 0.42, "dur": 4.3}, {"clip": "12_BOLTS_FINGERS_a", "in": 1.0, "x": 0.5}]},
         {"v": "ep:e05", "gap": 1.0, "pics": [{"clip": "17_STORE_POV_a", "in": 4.0, "rate": 0.67, "x": 0.55, "dur": 3.6}, {"still": "palm", "x": 0.5, "zoom": 1.15, "ai": true}]},
-        {"v": "ep:e06", "pics": [{"clip": "01_CAPTAIN_ROOF_a", "in": 2.0, "rate": 0.85, "x": 0.2, "grade": "dark"}], "over": [{"question": "Do you say it again?", "options": ["SAY IT AGAIN", "LEAVE IT"], "at": -0.1}]}
+        {"v": "ep:e06", "pics": [{"clip": "22_ROOF_VERTICAL_a", "in": 3.2, "mode": "vert", "x": 0.55, "push": [1.0, 1.03], "grade": "dark"}], "over": [{"question": "Do you say it again?", "options": ["SAY IT AGAIN", "LEAVE IT"], "at": -0.1}]}
       ]
     }
   ]

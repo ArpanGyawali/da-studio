@@ -12,10 +12,14 @@
  "poll": null,
  "pics": [
   {
-   "clip": "01_CAPTAIN_ROOF_a",
-   "in": 2.0,
-   "rate": 0.85,
-   "x": 0.2,
+   "clip": "22_ROOF_VERTICAL_a",
+   "in": 1.0,
+   "mode": "vert",
+   "x": 0.55,
+   "push": [
+    1.0,
+    1.03
+   ],
    "t0": 0.0,
    "dur": 4.5491
   },

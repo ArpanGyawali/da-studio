@@ -19,10 +19,14 @@
    "t0": 0.0
   },
   {
-   "clip": "01_CAPTAIN_ROOF_a",
-   "in": 2.4,
-   "rate": 0.9,
-   "x": 0.22,
+   "clip": "22_ROOF_VERTICAL_a",
+   "in": 4.6,
+   "mode": "vert",
+   "x": 0.55,
+   "push": [
+    1.0,
+    1.03
+   ],
    "t0": 2.9,
    "dur": 3.1369
   },
