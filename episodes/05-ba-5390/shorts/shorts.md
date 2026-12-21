@@ -27,7 +27,7 @@ context (②); Talk me down (③) says why he is alone; Say it again (④) now e
 | # | File | Length | Hook on screen | Ends on |
 | --- | --- | --- | --- | --- |
 | ① | `Ep05-Short-1-Outside.mp4` | 32.0 s | The captain is outside the jet. | The question: would you have let go? |
-| ② | `Ep05-Short-2-NeverLetGo.mp4` | 37.9 s | They think he is dead. | A cliffhanger: "something moves" |
+| ② | `Ep05-Short-2-NeverLetGo.mp4` | 37.3 s | They think he is dead. | A cliffhanger: "something moves" |
 | ③ | `Ep05-Short-3-TalkMeDown.mp4` | 54.6 s | He has to land it alone. | 87 lived, including the captain |
 | ④ | `Ep05-Short-4-SayItAgain.mp4` | 46.5 s | You are the storeman. | The question: do you say it again? |
 
@@ -54,8 +54,8 @@ New lines are marked (new). The others are the episode's own narration.
 4. (new) One of them is a steward called Nigel Ogden.
 5. Fifteen years later, Ogden remembered one of the others saying: "We're going to have to let him go."
 6. And he remembered his answer. "I'll never do that."
-7. (new) They hold on, as the co-pilot takes the jet down. Then, on the way down,
-8. And in the steward's hands, something moves.
+7. (new) They hold on, as the co-pilot takes the jet down. Then, on the way down, something moves in the steward's hands.
+   (One recording. The first cut joined two takes here with a dip in the sound, and it jumped.)
 
 It stops there on purpose (third pass, 21 Dec): the first version went on to the kick, the landing, "he lived" and
 the bolt, and left no reason to open the long video. What moved, whether he lived and why the windscreen left are
