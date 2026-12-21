@@ -101,7 +101,7 @@ export const SHOTS: ShotPlan[] = [
   { line: "p02", from: T("p02"), kind: "still", src: S.runwaySeat, ai: true, kb: { from: [1.0, 0.5, 0.5], to: [1.08, 0.42, 0.46] }, grade: "dim", note: "Creator still: empty left seat, the runway ahead, the co-pilot from behind" },
   { line: "p02", from: W("p02", "heading for"), kind: "comp", comp: "Ep05-Map3D-On", offset: 2.5, note: "3D map: on towards Southampton (foreshadows k23)" },
   { line: "p03", from: T("p03"), kind: "comp", comp: "Ep05-Title", note: "Title card: British Airways 5390, 10 June 1990" },
-  { line: "p03", from: W("p03", "It was given"), kind: "comp", comp: "Ep05-Sentence-Redacted", note: "The warning, redacted: one sentence, given once" },
+  { line: "p03", from: W("p03", "It was given"), kind: "comp", comp: "Ep05-Sentence-Redacted", props: () => ({ slideAt: 0.1, pulseAt: 0.9 }), note: "The warning, redacted: one sentence, given once" },
 
   // ===== STRAPS OFF (s01) =====
   { line: "s01", from: T("s01"), kind: "media", key: "M02", desc: "G-BJRT at Birmingham, July 1989 (Rob Hodgkins, CC BY-SA 2.0)", credit: "Photo: Rob Hodgkins · CC BY-SA 2.0", caption: "The aircraft, G-BJRT · Birmingham · 1989", kb: { from: [1.0, 0.5, 0.5], to: [1.06, 0.5, 0.5] }, note: "Real photo M02 + stamp BIRMINGHAM · SUNDAY 10 JUNE 1990" },

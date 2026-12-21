@@ -156,16 +156,45 @@ export const Strip: React.FC<{ text: string; slideAt: number; pulseAt: number | 
   const pulse = pulseAt === null ? 0 : Math.max(0, 1 - Math.abs(t - pulseAt - 0.08) / 0.34);
   const rev = revealAt === null ? 0 : span(frame, fps, revealAt, revealAt + revealSeconds, easeInOut);
   const barL = 46 + (W - 92) * rev;
+  const words = text.split(" ");
+  // The sentence is set once in real type; the redacted copy paints each WORD black, so it reads as a censored quote.
+  const line = (redact: boolean): React.CSSProperties => ({ position: "absolute", left: 0, right: 0, top: 0, height: H, display: "flex", alignItems: "center", justifyContent: "center", gap: 14, fontFamily: DISPLAY_FONT, fontWeight: 700, fontSize: 56, color: E5.paperInk, letterSpacing: 0.5, whiteSpace: "nowrap", clipPath: redact ? `inset(0 0 0 ${barL}px)` : `inset(0 ${W - barL}px 0 0)` });
+  const quote = (ch: string) => <span style={{ fontSize: 84, lineHeight: "56px", color: E5.paperInk, opacity: 0.55, transform: "translateY(14px)" }}>{ch}</span>;
+  const said = pulseAt === null ? 0 : span(frame, fps, pulseAt, pulseAt + 0.7, ease);
+  const BARS = 44;
   return (
     <div style={{ position: "absolute", left: 960 - W / 2, top: y, width: W, height: H, ...reveal(inn, 46, 6), scale: String(1 + 0.03 * pulse) }}>
       <div style={{ position: "absolute", left: 0, right: 0, top: -58, textAlign: "center", ...caps(30, E5.iceDim, 10), textShadow: "0 2px 8px rgba(0,0,0,0.9)" }}>The warning · one sentence</div>
       <div style={{ position: "absolute", inset: 0, background: `linear-gradient(180deg, #F1EBDB, ${E5.paper} 60%, #D6CDB6)`, boxShadow: `0 22px 60px rgba(0,0,0,0.65)${pulse > 0 ? `, 0 0 ${60 * pulse}px ${E5.amber}` : ""}`, borderRadius: 3 }} />
-      <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: H, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: DISPLAY_FONT, fontWeight: 700, fontSize: 62, color: E5.paperInk, letterSpacing: 0.5, whiteSpace: "nowrap", clipPath: `inset(0 ${W - barL}px 0 0)` }}>{text}</div>
+      <div style={line(false)}>
+        {quote("“")}
+        {words.map((w, i) => <span key={i} style={{ padding: "4px 3px" }}>{w}</span>)}
+        {quote("”")}
+      </div>
       {rev < 1 ? (
         <>
-          <div style={{ position: "absolute", left: barL, right: 46, top: 28, bottom: 28, backgroundColor: "#0A0B0D", borderRadius: 2 }} />
+          <div style={line(true)}>
+            {quote("“")}
+            {words.map((w, i) => <span key={i} style={{ color: "transparent", backgroundColor: "#0A0B0D", borderRadius: 3, padding: "4px 3px" }}>{w}</span>)}
+            {quote("”")}
+          </div>
           {rev > 0 ? <div style={{ position: "absolute", left: barL - 10, width: 20, top: 16, bottom: 16, background: `radial-gradient(ellipse at center, #FFE2B0 0%, ${E5.amber} 40%, rgba(242,163,58,0) 75%)`, filter: "blur(2px)", opacity: 0.6 + 0.4 * random(`burn-${frame}`) }} /> : null}
         </>
+      ) : null}
+      {pulseAt !== null && said > 0 ? (
+        // "Given. Once.": a voice passes under the sentence one time and goes flat.
+        <div style={{ position: "absolute", left: 0, right: 0, top: H + 30, height: 44, display: "flex", alignItems: "center", justifyContent: "center", gap: 26 }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 4, height: 44 }}>
+            {Array.from({ length: BARS }, (_, i) => {
+              const x = i / (BARS - 1);
+              const on = x <= said;
+              const env = Math.sin(Math.PI * x) ** 0.7;
+              const h = on ? 6 + 34 * env * (0.35 + 0.65 * random(`said-${i}`)) : 4;
+              return <div key={i} style={{ width: 5, height: h, borderRadius: 3, backgroundColor: E5.ice, opacity: on ? 0.9 - 0.35 * Math.min(1, Math.max(0, (t - pulseAt - 1.0) / 0.8)) : 0.25 }} />;
+            })}
+          </div>
+          <div style={{ ...caps(30, E5.ice, 8), opacity: span(frame, fps, pulseAt + 0.45, pulseAt + 0.9, ease), textShadow: "0 2px 8px rgba(0,0,0,0.9)" }}>Said once</div>
+        </div>
       ) : null}
     </div>
   );
