@@ -369,7 +369,7 @@ export const SHOTS: ShotPlan[] = [
   { line: "e04", from: W("e04", "He is holding"), kind: "clip", master: "10_STORE_COUNTER_a", in: 0, out: 2.5, note: "Callback (planned #104b): the wrong bolt on the counter (10_a 0-2.5)" },
   { line: "e05", from: T("e05"), kind: "clip", master: "17_STORE_POV_a", note: "Your point of view across the counter (17_a)" },
   { line: "e05", from: W("e05", "The job will carry"), kind: "comp", comp: "Ep05-Sentence-Redacted", props: () => ({ slideAt: 0.2, pulseAt: 1.2 }), note: "#113 callback: the warning, redacted again, as in the title" },
-  { line: "e06-z01", from: T("e06"), kind: "card", component: "Comment04", ground: "black", props: () => ({ lines: [{ text: "Do you say it again?", at: 0.3, small: false }, { text: "Tell us in the comments.", at: 2.0, small: true }], scrim: 0 }), note: "Question card" },
+  { line: "e06-z01", from: T("e06"), kind: "card", component: "Comment04", ground: "black", props: () => ({ lines: [{ text: "You told him the bolt is wrong. He is your senior, and he has decided.", at: 0.2, small: true }, { text: "Do you say it again?", at: 0.5, small: false }, { text: "Would you push back a second time? Tell us in the comments.", at: 2.0, small: true }], scrim: 0 }), note: "Question card" },
   { line: "end", from: T("z01", "e", 0.8), kind: "card", component: "EndScreen", ground: "black", props: () => ({ brand: "DECISION ALTITUDE", leftLabel: "Watch next", rightLabel: "Recommended for you", rightTitle: "", showGuides: false }), note: "End screen, 20 s" },
 ];
 

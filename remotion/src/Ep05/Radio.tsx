@@ -158,6 +158,7 @@ export const Strip: React.FC<{ text: string; slideAt: number; pulseAt: number | 
   const barL = 46 + (W - 92) * rev;
   return (
     <div style={{ position: "absolute", left: 960 - W / 2, top: y, width: W, height: H, ...reveal(inn, 46, 6), scale: String(1 + 0.03 * pulse) }}>
+      <div style={{ position: "absolute", left: 0, right: 0, top: -58, textAlign: "center", ...caps(30, E5.iceDim, 10), textShadow: "0 2px 8px rgba(0,0,0,0.9)" }}>The warning · one sentence</div>
       <div style={{ position: "absolute", inset: 0, background: `linear-gradient(180deg, #F1EBDB, ${E5.paper} 60%, #D6CDB6)`, boxShadow: `0 22px 60px rgba(0,0,0,0.65)${pulse > 0 ? `, 0 0 ${60 * pulse}px ${E5.amber}` : ""}`, borderRadius: 3 }} />
       <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: H, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: DISPLAY_FONT, fontWeight: 700, fontSize: 62, color: E5.paperInk, letterSpacing: 0.5, whiteSpace: "nowrap", clipPath: `inset(0 ${W - barL}px 0 0)` }}>{text}</div>
       {rev < 1 ? (
