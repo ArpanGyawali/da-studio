@@ -1,0 +1,30 @@
+# Ep05 Shorts: NEW narration lines (id|text). Same voice as the episode (VoxCPM2, bm_daniel reference, 20 steps, cfg 2.0).
+# Every fact is already in script.md v4 (fact-checked): the line each one rests on is in shorts.md.
+# Render: voice/make_shorts_voice.ps1. Numbers are written as words for the voice; captions restore digits.
+s1a|The captain of this jet is outside it. At seventeen thousand feet.
+s1b|His windscreen has just blown out, and taken him with it.
+s1c|Only his legs are still inside. The cabin crew have hold of him.
+s1d|Eighty-seven people are on board. And the only pilot left is the co-pilot.
+s1e|They hold on, as the co-pilot takes the jet down. Then, on the way down,
+s1f|Twenty-two minutes after the bang, they are on a runway. He lived. Five months later, he was flying again.
+s1g|And it all began with one bolt, two-thirds of a millimetre too thin.
+s2a|One sentence might have kept this captain inside his aircraft.
+s2b|It was said the day before, at about four in the morning, in an aircraft parts store.
+s2c|Now you are the storeman.
+s3a|Look at these two bolts. One is thinner than the other. By two-thirds of a millimetre.
+s3b|In nineteen ninety, an engineer fitted eighty-four of the thin ones around a jet's windscreen.
+s3c|But they were slipping. And from where he stood, he could not see it.
+s3d|A day later, that jet climbed to seventeen thousand feet, with eighty-seven people on board.
+s3e|The windscreen blew out. And the captain went out with it.
+s3f|The crew held on to him, and the co-pilot landed. Everyone lived.
+s3g|Then the airlines checked other jets of the same type. Four were flying with wrong bolts in a windscreen.
+s4a|Two men are holding on to their captain. Only his legs are inside the aircraft.
+s4b|The windscreen blew out at seventeen thousand feet. The wind has bent him back across the roof.
+s4c|The men holding him believe he is dead. And their arms are giving out.
+s4d|One of them is a steward called Nigel Ogden.
+s4e|For twenty-two minutes. Until the aircraft is on the ground.
+s4f|And the man they thought was dead was flying again five months later.
+s5a|This co-pilot is flying a passenger jet alone. His captain is outside the window.
+s5b|For about five minutes, he cannot hear the radio over the wind. And the nearest airport is one he does not know.
+s5c|The runway is shorter than he asked for. And the aircraft is over its landing weight.
+s5d|All eighty-seven people on board lived. Including the captain.
