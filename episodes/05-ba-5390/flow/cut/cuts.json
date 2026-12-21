@@ -24,6 +24,9 @@
     {"out": "AI_CLIP_16_LANDING_a.mp4", "source": "AI_CLIP_16_LANDING.mp4", "in": 0.0, "out_t": 2.3, "crop": null, "hflip": false, "speed": 0.5, "shots": "#95, Rewind"},
     {"out": "AI_CLIP_17_STORE_POV_a.mp4", "source": "AI_CLIP_17_STORE_POV.mp4", "in": 0.0, "out_t": 10.0, "crop": null, "hflip": false, "speed": 0.67, "shots": "#112; #113 has no hand-closing footage"},
     {"out": "AI_CLIP_18_RUNWAY_FRAME_a.mp4", "source": "AI_CLIP_18_RUNWAY_FRAME.mp4", "in": 0.0, "out_t": 8.0, "crop": null, "hflip": false, "speed": 0.9, "shots": "#94 (add a slow 100->112 % push so the runway grows)"},
+    {"out": "AI_CLIP_19_DOORWAY_a.mp4", "source": "clip1.mp4", "in": 0.5, "out_t": 8.0, "crop": null, "hflip": false, "speed": 1.0, "shots": "c06 (replaces the first ankles use): crew braced in the broken cockpit doorway, backs to camera"},
+    {"out": "AI_CLIP_20_STRAP_IN_a.mp4", "source": "clip2.mp4", "in": 1.4, "out_t": 6.0, "crop": null, "hflip": false, "speed": 0.8, "shots": "k07 (replaces the wide still): the steward straps in; from 1.4 s so no chin is in frame"},
+    {"out": "AI_CLIP_21_ARMS_a.mp4", "source": "clip3.mp4", "in": 3.5, "out_t": 8.0, "crop": null, "hflip": false, "speed": 1.0, "shots": "k19 (replaces the ankles callback): from behind, arms straining"},
     {"out": "AI_CLIP_T2_FIELD_a.mp4", "source": "AI_CLIP_T2_FIELD.mp4", "in": 0.0, "out_t": 5.0, "crop": null, "hflip": false, "speed": 1.0, "shots": "#100 (3 s)"}
   ],
   "not_cut": [

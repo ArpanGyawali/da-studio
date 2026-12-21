@@ -56,7 +56,7 @@
    "start": 14.32,
    "end": 17.44,
    "kind": "clip",
-   "label": "07_ANKLES_a 0.0+ @0.70",
+   "label": "19_DOORWAY_a 0.6+ @1.00",
    "recon": false
   },
   {
@@ -856,8 +856,8 @@
    "line": "k07",
    "start": 517.28,
    "end": 523.03,
-   "kind": "still",
-   "label": "still byjv6byjv6by",
+   "kind": "clip",
+   "label": "20_STRAP_IN_a 0.0+ @0.80",
    "recon": true
   },
   {
@@ -938,7 +938,7 @@
    "start": 591.05,
    "end": 593.61,
    "kind": "clip",
-   "label": "07_ANKLES_a 0.0+ @0.80",
+   "label": "21_ARMS_a 0.0+ @1.00",
    "recon": true
   },
   {
