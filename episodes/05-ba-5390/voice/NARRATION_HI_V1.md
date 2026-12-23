@@ -1,4 +1,13 @@
-# Ep05 Hindi dub v1: result (24 Dec 2026)
+# Ep05 Hindi dub: result (24 Dec 2026)
+
+## Update: v2, after the 7 shorter lines
+The creator approved the 7 shorter lines below; they were re-rendered on the laptop (2 takes each, all clean by the
+word check) and the track was fitted again: **`voice/ep05_hi_v2.wav`** (not committed), same length as the English.
+No line needs shortening any more; 112 lines play as recorded, 35 are sped up (10% at most).
+Fit per line: `fit_hi_v2.csv`. s04 (the age) got two more takes; the check still hears "49" on all four, so it
+needs a human ear. Nobody has listened to the track yet.
+
+## v1 (before the shorter lines)
 
 Rendered on Spartan (VoxCPM2, hi_expr_6, seeds 3007 and 3011; 151 of 151 lines each). Trimmed, picked by the Hindi
 word check, and fitted to the English timeline (`timeline_en_v1.csv`) on the laptop.
