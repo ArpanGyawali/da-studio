@@ -40,10 +40,18 @@ Files are in `footage/` (git-ignored), downloaded 24 Dec 2026.
 | `nara_sotu/sotu_1982-01-26_nara26123591.mp4` (46 min, 720x480; Skutnik tribute 40:33 to 41:29, camera stays on Reagan) | https://catalog.archives.gov/id/26123591 | NARA: use unrestricted | Ronald Reagan Presidential Library |
 | `nara/skutnik_nancy_reagan_276563399.jpg` (`skutnik_17152258.jpg` is the same frame) | https://catalog.archives.gov/id/276563399 | NARA: use unrestricted | Courtesy Ronald Reagan Presidential Library |
 | `nara/navy_DN-SN-83-03148.jpg` (divers and raft under the bridge) | https://catalog.archives.gov/id/6370184 | NARA: use unrestricted | U.S. Department of Defense / National Archives |
+| `commons/usace_7227` to `usace_7251` (25 salvage photos, January 1982, all viewed 24 Dec). Best: 7239 colour tail lift, 7237 military helicopter and bridge (**not Eagle 1**), 7236, 7230, 7244, 7241 | Page and photographer per file: `footage/commons/_downloaded.csv`; Commons copies of the USACE Digital Library | Public domain (US Army) | Office of History, HQ, U.S. Army Corps of Engineers |
+| `commons/navy_*` (5 Navy dive photos, all viewed). `a040cd` shows a man with a radio, not the diver its archive caption describes: do not use that caption | same list | Public domain (US DoD) | U.S. Department of Defense / National Archives |
+| `commons/US_Coast_Guard_Cutter_Capstan...jpg` (392x251: small on screen only) | https://commons.wikimedia.org/wiki/File:US_Coast_Guard_Cutter_Capstan_at_site_of_Air_Florida_crash_(Potomac_River,_January_1982).jpg | Public domain | U.S. Coast Guard |
+| `commons/Air_Florida_Flight90_NTSB_diagram.jpg` (480x707: redraw) | https://commons.wikimedia.org/wiki/File:Air_Florida_Flight90_NTSB_diagram.jpg | Public domain | NTSB |
+| `commons/1982_01_Washington_*` (snow: White House 019, Capitol 010; others still downloading). Caption "January 1982", never "that day" | same list | CC BY-SA 3.0 | Rainer Halama, CC BY-SA 3.0 |
 | `faa/NTSB_AAR-82-08.pdf` | https://www.faa.gov/sites/faa.gov/files/AAR82-08.pdf | US government work; not the Figure 3 photo or App. H | NTSB, AAR-82/08 |
 | `pexels/deicing_35687869.mp4` (modern private jet: stock only) | https://www.pexels.com/video/aircraft-deicing-procedure-on-snow-covered-runway-35687869/ | Pexels licence | Stock: Joerg Mangelsen / Pexels |
 | `pexels/river_ice_aerial_10482548.mp4` (a modern city skyline: crop to the ice) | https://www.pexels.com/video/aerial-view-on-ice-on-river-10482548/ | Pexels licence | Stock: Joerg Schlagheck / Pexels |
 | `pexels/river_ice_3881877.mp4` (rocky, not like the Potomac: texture only) | https://www.pexels.com/video/footage-of-the-river-covered-with-ice-3881877/ | Pexels licence | Stock: Iliana232 / Pexels |
+
+Picture cautions: no remains or injury seen in the Army and Navy sets. Avoid 7243 (tight close-up of the torn cabin). 7250 shows
+a tent whose purpose is not stated: do not describe it. These are recovery pictures from the days after the crash, never the rescue.
 
 ## Description block (paste into YouTube description)
 Written after the fact-check.
