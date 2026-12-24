@@ -18,8 +18,10 @@ Read `CLAUDE.md` and `docs/NEXT_EPISODE_START_HERE.md` in the repo first. Episod
 - **The creator's parts:** approves narration wording (English and Hindi); generates AI stills and clips in
   Flow / Nano Banana from your prompts; runs GPU jobs on Spartan from a kit you package; drags video files into
   YouTube Studio and Meta; signs in. Everything else is yours.
-- **YouTube's rules are the limit**, house rules are defaults (`CLAUDE.md`, Tone and safety). Be bold in pictures and
-  titles; never gore, a real person's face from AI, or anything passed off as real footage.
+- **YouTube's rules are the only hard limit** (`CLAUDE.md`, "How strict these rules are"). Every other rule is a
+  default: bend it when that makes the video better, and note it in `HANDOVER.md`. Be bold in pictures and titles;
+  never gore, a real person's face from AI, media we have no right to, or anything passed off as real footage.
+- **Search for real footage starts early** (`da-footage`, during research): what really exists shapes the script.
 - **One story lives 7 to 8 days**: long video, then Shorts and Reels every other day, a poll, then the next story.
 - **Git:** exe `E:\Arpan_yt_extra\tools\git\cmd\git.exe`. Never commit `remotion/package-lock.json`. Video and audio
   masters are git-ignored. Commit small and often with plain messages.
@@ -32,7 +34,8 @@ Read `CLAUDE.md` and `docs/NEXT_EPISODE_START_HERE.md` in the repo first. Episod
 | 2 | Research | `story-dossier`, `lens-finder` | `dossier.md`, `sources.md`, `research/` | nothing |
 | 3 | Script | `script-writer` | `script.md` (line ids) | reads, approves wording |
 | 4 | Fact-check | `fact-check` | `factcheck.md`, no `[VERIFY]` left | nothing |
-| 5 | Shots | `da-shots` | `shots.md` | nothing |
+| 5 | Real media | `da-footage` | `visuals/FOOTAGE_FOUND.md`, rows in `sources.md` | says yes to the download list |
+| 5b | Shots | `da-shots` | `shots.md` | nothing |
 | 6 | Voice | `da-narration` | `voice/` takes, `timeline_en_v1.csv` | runs Spartan kit, listens |
 | 7 | AI clips | `da-ai-clips` | `flow/AI_CLIPS_PROMPTS.md`, reviewed cuts | generates stills and clips |
 | 8 | Edit | `da-edit` | Remotion composition, check video, 1080p master | watches the opening |

@@ -6,7 +6,7 @@
 what the creator does in each, and the lessons from episodes 01 to 05. Saying "start a new episode" in a fresh
 session loads it. The full set, in pipeline order:
 
-`topic-scout` → `story-dossier` + `lens-finder` → `script-writer` → `fact-check` → `da-shots` → `da-narration` →
+`topic-scout` → `story-dossier` + `lens-finder` → `script-writer` → `fact-check` → `da-footage` → `da-shots` → `da-narration` →
 `da-ai-clips` → `da-edit` → `da-sound` → `da-packaging` → `da-hindi` → `shorts-cutter` → `da-captions-kit` →
 `da-publish` → `post-mortem`.
 

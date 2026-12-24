@@ -2,6 +2,24 @@
 
 This repo produces a YouTube documentary channel about real survival and disaster stories, Himalaya first. The creator lives in Kathmandu. Audience (updated 3 Nov 2026): global — episodes carry a Hindi dub and Nepali subtitles, so South Asia and younger viewers matter too. Priority stays the high-paying markets: US, UK, Canada, Australia, often 35+, often watching on TV. Design for both TV and small phone screens; on-screen English kept simple (no idioms) so non-native speakers follow.
 
+## How strict these rules are (creator, 24 Dec 2026)
+**YouTube's rules are the only hard limit.** Everything else in this file and in the playbook is a default that
+exists to make better videos: when a bolder choice makes the video better and YouTube allows it, take it, and note
+the choice in the episode's `HANDOVER.md`. Numbers given as guides (clip counts, word counts, people-photo counts,
+B&W treatment, lengths, "never" on style points) may be exceeded for a reason. Do not ask permission to bend a
+default; do say what you did.
+
+What stays fixed, because YouTube enforces it or because the channel's facts depend on it:
+- **Copyright:** only media we have the right to use (see the `da-footage` skill for the tiers and the one risky
+  tier that needs the creator's say).
+- **Graphic content:** no gore, visible injury or dead bodies; no real victims in thumbnails.
+- **Deception:** nothing presented as real footage, a real photo or a real recording when it is not; no AI face of a
+  real, identifiable person; titles and thumbnails show something that happened; realistic AI scenes disclosed as
+  altered content.
+- **Facts:** every number, date, name and quote traces to a source; unnamed people stay unnamed; recollections are
+  labelled. This is not a YouTube rule; it is the channel.
+- **Narration wording** is approved by the creator.
+
 ## The promise
 Real people, impossible situations, and the decision that decided everything. Every episode must deliver on that line.
 
@@ -81,7 +99,7 @@ Production work happens on Spartan (University of Melbourne HPC). Use the conda 
 Voice (4 Dec 2026): full-episode VoxCPM2 renders run on Spartan GPUs (gpu-h100 when it has idle nodes; the A100 partitions are often full) in a separate conda env `/data/gpfs/projects/punim0406/envs/voxcpm` (exception to the node22 rule: VoxCPM2 needs torch 2.8, which could break node22), weights in `punim0406/hf_cache_da`. Scripts set `PYTHONNOUSERSITE=1` (a stale torch in ~/.local shadowed the env). Setup and job scripts: `scripts/voxcpm/spartan/`. The creator's Windows laptop (RTX 3060 6 GB, shared with other jobs: check the GPU is free first) runs voice tests, single-line fixes, take picking, assembly and dub fitting, and also holds a clone of this repo.
 
 ## Workflow (per episode)
-Start with the `da-episode` skill (the orchestrator; updated 24 Dec 2026). Pipeline: topic-scout → story-dossier + lens-finder → script-writer → (creator approves wording) → fact-check → da-shots → da-narration → da-ai-clips → da-edit → da-sound → da-packaging → da-hindi → shorts-cutter → da-captions-kit → da-publish → post-mortem (48 h, day 7 and day 28: `publish/analytics.md`; its 3 changes feed the next script). After changing any skill, run `scripts/install_skills.ps1` so sessions started outside this repo see it.
+Start with the `da-episode` skill (the orchestrator; updated 24 Dec 2026). Pipeline: topic-scout → story-dossier + lens-finder → script-writer → (creator approves wording) → fact-check → da-footage → da-shots → da-narration → da-ai-clips → da-edit → da-sound → da-packaging → da-hindi → shorts-cutter → da-captions-kit → da-publish → post-mortem (48 h, day 7 and day 28: `publish/analytics.md`; its 3 changes feed the next script). After changing any skill, run `scripts/install_skills.ps1` so sessions started outside this repo see it.
 
 ## Token budget (decided 10 Nov 2026)
 The creator is on a capped plan. Follow the orchestrate skill §3 (/data/gpfs/projects/punim0401/Arpan/.claude/skills/orchestrate): fresh agents with a short handover for each new phase; resume an agent only when absolutely necessary (tiny fix to its own in-flight work, at most 2–3 times); batch fixes; narrow reads; results to files with capped summaries; spot-check verification; few images; re-render/re-record only what changed; state the cost before big multi-agent jobs; mechanical work (renders, file ops, conversions, caption timing, checks) on Sonnet, judgement work on Opus. A fresh Claude session per episode phase, with memory as the handover.
