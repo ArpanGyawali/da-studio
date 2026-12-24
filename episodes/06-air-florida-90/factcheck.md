@@ -1,13 +1,13 @@
 # Fact-check: Air Florida Flight 90
 
-24 Dec 2026, on script draft v2 (135 spoken lines).
+24 Dec 2026, on script draft v2 (135 spoken lines; 137 after the last edits).
 
 **Verdict: the facts are clear, with no open `[VERIFY]`. Not yet ready to record: the creator still has to approve the wording.**
 Any line changed after today is checked again.
 
 | Result | Count |
 | --- | --- |
-| Supported, or narrative that fits the sources | 135 |
+| Supported, or narrative that fits the sources | 137 |
 | Disputed, and now hedged in the words or on screen | 6 points (below) |
 | Wrong and still in the script | 0 |
 
@@ -22,9 +22,10 @@ the NTSB report; the pilot-speech study (R4) from its own PDF; then a second, in
 | t05 | first officer "had two" | "two, with this airline" | S1 pp.11, 66 |
 | t09 | anti-ice check told after the wing ice | "soon after the engines started" | S1 p.107 (15:38), p.114 (15:47) |
 | s02 | all six hold on to the tail | "most of them hold on to the wreckage" | S1 p.22: one was held up by the vest |
-| w18 to w23 | Felch lifted out before Tirado | Tirado and Skutnik first, then Felch | S10, S12 |
-| w24 | "That is five" (only four shown) | names the earlier passenger | S10, S12 |
+| w20 to w25 | Felch lifted out before Tirado | Tirado and Skutnik first, then Felch | S10, S12 |
+| w18, w26 | "That is five" (only four shown) | w18 counts the earlier passenger, so "That is five" adds up | S10, S12 |
 | r04 | "less than fourteen minutes" to the last return | "all five rescues had taken about thirteen minutes" | S1 p.22: 16:22 to 16:35 |
+| n06 | "the man in the picture had a grey beard" | "that passenger had a grey beard" | S8 says it of Williams, not of the photo. No source says why the crew did not mention it |
 
 ## Disputed points and how the film handles them
 1. **The two passes** (o08 to o12, w09 to w14): S10 and S12 agree on two; one 1982 report says five; the NTSB says nothing. Handled:

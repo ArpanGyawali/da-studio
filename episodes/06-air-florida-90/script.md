@@ -175,15 +175,17 @@ temperature. After the source check, the lines on how many people the helicopter
 > **w15** `7:24` Stiley takes the rope. He is holding on to a young woman, Priscilla Tirado. A third passenger is on a second line. (S10)
 > **w16** The helicopter pulls them towards the bank. And their hands give up. (S10; S1, p.21)
 > **w17** Both women fall back into the water. (S10)
-> **w18** `7:42` The ring is lowered to Priscilla Tirado. Her hands cannot hold it. The bank is only metres away. (S12)
-> **w19** A young office worker, Lenny Skutnik, has been watching. He takes off his coat and boots, and swims. (S9)
+> **w18** Stiley makes it to the bank. So have the flight attendant, and one other passenger. (S10, S12)
+> **w19** Three are out. Three are not. (S1, S10, S12)
+> **w20** `7:42` The ring is lowered to Priscilla Tirado. Her hands cannot hold it. The bank is only metres away. (S12)
+> **w21** A young office worker, Lenny Skutnik, has been watching. He takes off his coat and boots, and swims. (S9)
 [Sound: under water, then air]
-> **w20** He brings her out. (S1, p.22; S9)
-> **w21** `8:02` For the other woman, Usher goes down, until the river is over his skids. He did not know it until Windsor told him. (S11)
-> **w22** Windsor climbs out onto one of them. He takes hold of a woman, and pulls her up. (S1, p.22; S10)
-> **w23** "The only thing securing him to that helicopter", Usher said, "was his helmet mike cord." (S10)
+> **w22** He brings her out. (S1, p.22; S9)
+> **w23** `8:02` For the other woman, Usher goes down, until the river is over his skids. He did not know it until Windsor told him. (S11)
+> **w24** Windsor climbs out onto one of them. He takes hold of her, and pulls her up. (S1, p.22; S10)
+> **w25** "The only thing securing him to that helicopter", Usher said, "was his helmet mike cord." (S10)
 [BEAT 1.5 s: the cord, stretched]
-> **w24** `8:16` With another passenger, brought in earlier, that is five. (S1, p.22; S10)
+> **w26** `8:16` That is five. (S1, p.22)
 
 ### The last trip
 [DROP MUSIC] [ROOM: rotor only]
@@ -218,7 +220,7 @@ temperature. After the source check, the lines on how many people the helicopter
 > **n04** Nine days after the crash, Don Usher was shown that passenger's photograph. (S8)
 [HOLD 1.5 s: a blank photograph, face down, on a table]
 > **n05** He could not say it was him. (S8)
-> **n06** The man in the picture had a grey beard. The crew had never mentioned a beard. (S8)
+> **n06** That passenger had a grey beard. The crew had never mentioned a beard. (S8)
 > **n07** `10:20` And from his hospital bed, Joe Stiley said something that did not fit the story. (S6)
 > **n08** He had not seen a man pass the rope again and again. (S7)
 > **n09** He had seen a man who could not get out. He remembered his words: "I'm strapped in and I can't move." (S6)
@@ -252,7 +254,7 @@ temperature. After the source check, the lines on how many people the helicopter
 > **a01** `12:26` After the crash, the airport got a boat that can work in ice. The Park Police got a real rescue net. (S1, p.79)
 > **a02** Priscilla Tirado lived. Her husband and her baby son did not. (S9)
 > **a03** Gene Windsor died in 2014. Don Usher was still telling the story in 2025. (S9, S13)
-> **a04** `12:42` And the part of the bridge that the jet struck has a new name. It is called Arland Williams. (S16; S1, p.10)
+> **a04** `12:42` And the part of the bridge that the jet struck now carries a name: Arland Williams. (S16; S1, p.10)
 
 ## Close
 <!-- CREATOR REWRITE: close (e01-e04) -->
