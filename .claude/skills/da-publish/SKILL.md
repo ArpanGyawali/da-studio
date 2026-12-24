@@ -30,7 +30,7 @@ already settles.
   only makes sense to someone who knows the story is rewritten before scheduling (tell the creator the new titles; do
   not wait for a reply unless they object).
 - **Reels have no title:** the first caption line is the hook. Instagram links are not tappable: write
-  "Full story: Decision Altitude on YouTube (link in bio)". Keep the reconstruction/AI line, the source line and the
+  "Full story on our YouTube channel: Decision Altitude (channel link in bio)". Keep the reconstruction/AI line, the source line and the
   music credit in every caption.
 
 ## The one thing only the creator can do
@@ -90,12 +90,17 @@ can only be added once the item is live, so for scheduled items do it at the nex
 Post as the channel/Page itself, one comment per item, never on other people's content. Use the question from that
 Short's own script; do not reuse one question on every item.
 
-- **YouTube Short** (links in Shorts comments are not tappable, so point to the linked video too):
-  `<the Short's question>` / `Full story: tap the video linked under the title, or https://youtu.be/<id>` /
-  `Subscribe for the next decision.` Then pin it.
-- **Facebook Reel** (links are tappable): `<question>` / `Full video here: https://youtu.be/<id>` / `Follow for more.`
-- **Instagram Reel** (links are not tappable): `<question>` / `Full story on YouTube: Decision Altitude, link in bio.` /
-  `Follow for more.` Pin it. Check the bio link points to the current episode; if not, tell the creator.
+Wording set by the creator (24 Dec 2026): one or two fitting emojis per comment (never more), SUBSCRIBE and FOLLOW in
+capitals, no video link on YouTube Shorts.
+
+- **YouTube Short** (no link: the related video under the title is the tappable route):
+  `<the Short's question> 👇` / `Full story: tap the video linked under the title ✈️` /
+  `SUBSCRIBE for the next decision.` Then pin it.
+- **Facebook Reel** (links are tappable): `<question> 👇` / `Full video here: https://youtu.be/<id> ✈️` /
+  `FOLLOW for more.`
+- **Instagram Reel** (links are not tappable; the bio holds the CHANNEL link, not a video link):
+  `<question> 👇` / `Full video on our YouTube channel: Decision Altitude. Channel link in bio ✈️` /
+  `FOLLOW for more.` Pin it.
 - **Long video:** the pinned comment text is in the publishing guide, section 6.4.
 
 Read the comment back after posting (present, pinned, not held for review). If it is held, report it.
