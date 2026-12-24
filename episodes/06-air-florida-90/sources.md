@@ -1,0 +1,37 @@
+# Sources: Air Florida Flight 90
+
+Checked 24 Dec 2026. "Twice" = opened by two separate readers. Re-read every quote on its live page or page image before use.
+
+## Facts
+| ID | Source | URL | Type (primary/secondary) | Used for |
+| --- | --- | --- | --- | --- |
+| S1 | NTSB-AAR-82-8, 10 Aug 1982 (scan; OCR plus page images) | https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR8208.pdf | Primary | Flight, cockpit words, survival, cause |
+| S4 | Medal ceremony, 6 Jun 1983 (twice) | https://www.reaganlibrary.gov/research/speeches/60683a | Primary | Coast Guard citation |
+| S5 | UPI, 17 Jan 1982 (twice) | https://www.upi.com/Archives/1982/01/17/Man-who-gave-his-life-for-others-is-unknown/6333380091600/ | Contemporary press | Unknown man, five offers |
+| S6 | UPI, 19 Jan 1982 (twice) | https://www.upi.com/Archives/1982/01/19/While-divers-hope-to-recover-all-bodies-from-the/6689380264400/ | Press, eyewitness | Stiley: strapped in |
+| S7 | UPI, 22 Jan 1982, Stiley (twice) | https://www.upi.com/Archives/1982/01/22/Joseph-Stiley-one-of-five-survivors-of-the-Air/3336380523600/ | Press, eyewitness | Stiley's letter and doubt |
+| S8 | UPI, 22 Jan 1982, medical evidence (twice) | https://www.upi.com/Archives/1982/01/22/Medical-evidence-mounted-Friday-that-a-46-year-old-government-employee/3976380523600/ | Contemporary press | Usher and the photo; cause of death |
+| S9 | Other press and later items | links in `research/human_side.md` | Mixed | People, Olian, Skutnik |
+| S10 | EAA, 19 May 2016, with Usher (twice) | https://www.eaa.org/eaa/news-and-publications/eaa-news-and-aviation-news/news/05-19-2016-rescue-over-the-potomac | Participant, later | Order of rescues, flying |
+| S11 | Carnegie Hero Fund panel, 31 May 2017 | https://www.carnegiehero.org/carnegie-hero-witness-to-history/ | Participant, later | Skids in the water |
+| S12 | Carnegie Hero Fund, 40th anniversary (twice) | https://www.carnegiehero.org/from-the-archives-40th-anniversary-of-the-rescue-on-the-potomac/ | Secondary | Two passes; Olian |
+| S13 | News4Jax, 11 Feb 2025, Usher | https://www.news4jax.com/news/local/2025/02/11/in-1982-a-flight-headed-to-florida-crashed-into-the-potomac-river-don-usher-recounts-the-heroism-that-followed/ | Participant, later | Weather (calls the jet a 727: wrong) |
+| S14 | NBC News, 26 Nov 2007 | https://www.nbcnews.com/health/health-news/hidden-cost-heroism-flna1c9463744 | Secondary | Fear of water |
+
+S2 and S3 are not used.
+
+## Research for the lens
+| ID | Study / report | URL | Finding used |
+| --- | --- | --- | --- |
+| R1 | Rand and Epstein 2014, PLOS ONE | https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0109687 | 51 statements, 312 raters; 92.2 % rated on the intuitive side; still true with at least 60 s to act. Limits: remembered accounts, interview bias |
+| R2 | Fischer and Orasanu 1999 [VERIFY: not readable yet] | https://bpb-us-e1.wpmucdn.com/sites.gatech.edu/dist/d/917/files/2018/10/Fischer_Orasanu-AIAA99.pdf | First officers hint, captains command |
+| R3 | Goguen and Linde 1983, NASA CR-3741 [VERIFY: abstract only] | https://ntrs.nasa.gov/citations/19840007067 | Softened speech in accident transcripts |
+
+## Images and footage (licence + credit line)
+See `visuals/FOOTAGE_FOUND.md`. Nothing is cleared until it has a row here.
+
+| File | Source URL | Licence | Credit line to show |
+| --- | --- | --- | --- |
+
+## Description block (paste into YouTube description)
+Written after the fact-check.

@@ -1,0 +1,29 @@
+# Episode 06 handover (Air Florida Flight 90)
+
+Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retention.md`, then this folder.
+
+## State (24 Dec 2026)
+- Topic locked by the creator, 24 Dec 2026. Phases 2 (research) and 5 (footage rights) started.
+- Nothing downloaded for the film. No permission requests sent.
+
+## Decisions
+- **Launch target: 12 January 2027, 21:45 Nepal time (11:00 in Washington)**, the day before the 45th anniversary.
+- **Angle (proposed): the river, not the cockpit.** Big aviation channels explain why it crashed. We open in the ice with
+  the rope; Arland Williams' act is the heart; pilot Don Usher is the proposed eyes of the film (creator to confirm). The cockpit warning is the other decision point.
+- **Never say he "chose to die" or give a firm number of passes.** Best-supported: passed the rope on twice; he may have been trapped by a seat belt.
+- Working title, not final: *He Had the Rope in His Hands. He Gave It Away.* Supported by S4, S10 and S12, except that "in his hands" still needs a source.
+- Third aviation story in a row: opening, pictures and thumbnail must not look like episodes 04 and 05.
+
+## Working schedule (targets, not promises)
+| Date | Done by then |
+|---|---|
+| 26 Dec | Dossier, sources, lens, footage list; creator's yes on downloads |
+| 28 Dec | Script to the creator; fact-check; packaging started |
+| 31 Dec | Wording approved; narration kit to Spartan; AI stills and clips prompts out |
+| 5 Jan | Voice and clips back; first full edit |
+| 9 Jan | Final edit, mix, thumbnails, Hindi, captions |
+| 11 Jan | Uploaded and scheduled |
+| 12 Jan | Live |
+
+## Open items
+- See "Disputed or uncertain facts" in `dossier.md`.
