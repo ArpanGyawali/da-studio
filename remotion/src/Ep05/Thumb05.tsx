@@ -1,6 +1,10 @@
 import React from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
+import { loadFont as loadDevanagari } from "@remotion/google-fonts/NotoSansDevanagari";
 import { DATA_FONT } from "../brand/theme";
+
+// Hindi-text thumbnails: Noto Sans Devanagari Black (the project's Devanagari face, heaviest weight).
+const { fontFamily: DEVANAGARI } = loadDevanagari("normal", { weights: ["900"], subsets: ["devanagari", "latin"] });
 
 // Episode 05 thumbnails (1280 x 720 stills), built to the playbook's thumbnail rules 1-11: real or
 // clearly illustrative image, 0-4 words with the number, bright, a film grade (teal shadows, warm
@@ -26,20 +30,23 @@ export type Thumb05Props = {
   cue?: { x: number; y: number; rx: number; ry: number }; // A: the ring, in plate pixels
   wordsAt?: [number, number];
   size?: number;
+  deva?: boolean; // plate variants: the words are Hindi (Devanagari face, no negative tracking, room for matras)
 };
 
 const WHITE = "#F7FAFC";
 const YELLOW = "#FFC531";
 const S = "episodes/05/stills/";
 
-const Word: React.FC<{ text: string; size: number; color?: string; stroke?: number; spacing?: number }> = ({ text, size, color = WHITE, stroke = 3, spacing = -3 }) => (
+const Word: React.FC<{ text: string; size: number; color?: string; stroke?: number; spacing?: number; deva?: boolean }> = ({ text, size, color = WHITE, stroke = 3, spacing = -3, deva }) => (
   <div
+    lang={deva ? "hi" : undefined}
     style={{
-      fontFamily: DATA_FONT,
+      fontFamily: deva ? DEVANAGARI : DATA_FONT,
       fontWeight: 900,
       fontSize: size,
-      lineHeight: 0.9,
-      letterSpacing: spacing,
+      // Devanagari: tracking breaks the head line and the conjuncts, and the matras need the full line box
+      lineHeight: deva ? 1.22 : 0.9,
+      letterSpacing: deva ? 0 : spacing,
       color,
       WebkitTextStroke: `${stroke}px rgba(0,0,0,0.88)`,
       paintOrder: "stroke fill",
@@ -420,8 +427,8 @@ const Plate: React.FC<Thumb05Props & { plateProps: PlateProps }> = (p) => {
       </svg>
       {q.words ? (
         <div style={{ position: "absolute", left: q.words.align === "left" ? q.words.x : undefined, right: q.words.align === "right" ? 1280 - q.words.x : undefined, top: q.words.y, display: "flex", flexDirection: "column", alignItems: q.words.align === "left" ? "flex-start" : "flex-end" }}>
-          <Word text={p.lines[0]} size={q.words.size} color={q.words.lines === 1 ? YELLOW : WHITE} stroke={5} spacing={-5} />
-          {q.words.lines > 1 ? <div style={{ marginTop: -8 }}><Word text={p.lines[1]} size={q.words.size * 1.12} color={YELLOW} stroke={5} spacing={-6} /></div> : null}
+          <Word text={p.lines[0]} size={q.words.size} color={q.words.lines === 1 ? YELLOW : WHITE} stroke={5} spacing={-5} deva={p.deva} />
+          {q.words.lines > 1 ? <div style={{ marginTop: p.deva ? -q.words.size * 0.2 : -8 }}><Word text={p.lines[1]} size={q.words.size * 1.12} color={YELLOW} stroke={5} spacing={-6} deva={p.deva} /></div> : null}
         </div>
       ) : null}
       {q.tag ? (

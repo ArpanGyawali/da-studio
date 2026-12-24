@@ -156,6 +156,8 @@ Render (laptop, seconds): `node scripts/render-ep05.mjs thumbs` with `OUT` set a
 | `Thumb05-D2-17000ft.jpg` | `Thumb05-D2-17000ft` | 17,000 FT | Same plate, one amber line bottom left |
 | `Thumb05-D3-NoText.jpg` | `Thumb05-D3-NoText` | (none) | Same plate, no words |
 | `Thumb05-E1-DontLetGo.jpg` | `Thumb05-E1-DontLetGo` | DON'T LET GO | The creator's plate `flow/stills/THUMB_outside_close.jpg`: the man bent back over the cockpit roof, forearm across his face, hands gripping him from the window. Cropped so he and the windows fill the left two-thirds; warmer, punchier; words in the sky top right |
+| `Thumb05-D1-HI.jpg` | `Thumb05-D1-HI` | कैप्टन / बाहर हैं | Hindi-text version of D1: same plate, grade and layout, only the words. Noto Sans Devanagari Black (the project's Devanagari face, weight 900) with the same stroke and shadow; no tracking, taller line box for the matras |
+| `Thumb05-E1-HI.jpg` | `Thumb05-E1-HI` | छोड़ना / मत | Hindi-text version of E1, same treatment |
 | `Thumb05-E2-22Minutes.jpg` | `Thumb05-E2-22Minutes` | 22 MINUTES | Same as E1 (08:33 to the landing at about 08:55) |
 | (parked) | `Thumb05-C-DontLetGo` | DON'T LET GO | The drawn version. Not shipped. See below |
 

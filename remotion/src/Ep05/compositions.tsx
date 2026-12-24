@@ -89,6 +89,9 @@ export const Ep05Compositions: React.FC = () => {
         <Still id="Thumb05-D3-NoText" component={Thumb05} width={1280} height={720} defaultProps={{ variant: "plate" as const, lines: [""], plateProps: { ...D_PLATE, words: null } }} />
         {/* E: outside close, THUMB_outside_close plate. Man and windows left two-thirds, type in the sky. */}
         <Still id="Thumb05-E1-DontLetGo" component={Thumb05} width={1280} height={720} defaultProps={{ variant: "plate" as const, lines: ["DON'T", "LET GO"], plateProps: { ...E_PLATE, words: { x: 1250, y: 24, align: "right" as const, size: 118, lines: 2 } } }} />
+        {/* Hindi-text versions of the two test thumbnails: same plate, grade and layout, only the words. */}
+        <Still id="Thumb05-D1-HI" component={Thumb05} width={1280} height={720} defaultProps={{ variant: "plate" as const, deva: true, lines: ["कैप्टन", "बाहर हैं"], plateProps: { ...D_PLATE, words: { x: 34, y: 376, align: "left" as const, size: 130, lines: 2 } } }} />
+        <Still id="Thumb05-E1-HI" component={Thumb05} width={1280} height={720} defaultProps={{ variant: "plate" as const, deva: true, lines: ["छोड़ना", "मत"], plateProps: { ...E_PLATE, words: { x: 1250, y: 18, align: "right" as const, size: 146, lines: 2 } } }} />
         <Still id="Thumb05-E2-22Minutes" component={Thumb05} width={1280} height={720} defaultProps={{ variant: "plate" as const, lines: ["22", "MINUTES"], plateProps: { ...E_PLATE, words: { x: 1250, y: 14, align: "right" as const, size: 128, lines: 2 } } }} />
         {/* C (drawn) is parked */}
         <Still id="Thumb05-C-DontLetGo" component={Thumb05} width={1280} height={720} defaultProps={{ variant: "seat" as const, lines: ["DON'T", "LET GO"], plate: null as string | null }} />
