@@ -34,7 +34,7 @@ Every episode stops 1–2 times (decided 26 Nov 2026: story first; one strong le
 
 ## Episode structure (7 beats)
 1. Cold open inside the event the thumbnail shows (≤30 s, no logo, no black, no card, no "welcome back"). It leaves one question a stranger can take a side on, and gives away neither the outcome nor the cause. The first big event lands by 1:15; there is no stop-and-restart at the title. Rules and the data behind them (24 Dec 2026): the script-writer skill, "The first two minutes", and `docs/opening_retention.md`. Targets: 80 % at 0:30, 70 % at 1:00, 60 % at 2:00.
-2. Setup: who, where, why (2–3 min)
+2. Setup: who, where, why, told inside the action and cut to what the next scene needs (no calm 2–3 minute block before the first event)
 3. Decision point 1 + lens break (the lens can sit at either decision point)
 4. The turn: weather, mechanics or the body fails
 5. Decision point 2 (+ a second lens break only if it truly fits)
