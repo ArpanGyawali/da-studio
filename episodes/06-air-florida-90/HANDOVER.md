@@ -27,3 +27,9 @@ Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retent
 
 ## Open items
 - See "Disputed or uncertain facts" in `dossier.md`.
+
+## Footage status (24 Dec 2026)
+- Search done: `visuals/FOOTAGE_FOUND.md`. Proposed download list is its section 9; **waiting for the creator's yes**. Nothing downloaded.
+- No free film of the rescue found. Rescue stills (Charles Pereira): rights unconfirmed, do not use yet.
+- Drafts to U.S. Park Police and The Citadel: `visuals/PERMISSION_REQUESTS.md`. Not sent.
+- Second research sweep started 24 Dec; output `research/gap_search.md`.
