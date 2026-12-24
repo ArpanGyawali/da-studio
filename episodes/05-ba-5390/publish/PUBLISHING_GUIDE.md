@@ -23,9 +23,13 @@ Every text to paste is in **§6** at the end.
 | 3 | Subtitles | `E:\Arpan_yt_extra\da-studio\episodes\05-ba-5390\edit\captions_en.srt` (English, 212 cues) | Made 21 Dec by `edit/build_captions.py` from the narration script and its timeline. Each cue starts with its narration part; inside a long part the split is by character position, so a cue can be a few tenths of a second early or late. Max 2 lines × 44 characters. Upload in §2.2. |
 | 4 | Text | this file, §6 | |
 
-**No Hindi track for this episode yet.** The Hindi script exists (`voice/lines_hi.txt`) but it has not been recorded or
-mixed. The film's title card does not promise Hindi, so the video can go out in English. A Hindi dub track can be added
-later without re-uploading (Studio → Languages).
+**Hindi audio track (24 Dec):** `edit\final\ep05_ba5390_hi_audio.m4a` (AAC 320 kb/s, 48 kHz stereo, 14:26.70, the
+same length as the master to the sample; -14.0 LUFS, peak -1.4 dBFS). Add it in Studio → the video → Languages →
+Add language → Hindi → Audio → Add. It is the same mix as the English (`sound/mix05.py` with `MIX_LANG=hi`): the same
+music, effects and radio treatment on the same lines, every cue on the same time; only the narration is swapped
+(`voice/ep05_hi_v2.wav`). Uncompressed copy: `sound\bulk\mix\ep05_mix_hi_v1.wav`. Nobody has listened to the Hindi
+mix yet, and line s04 (the co-pilot's age) still needs a human ear (`voice/NARRATION_HI_V1.md`). Hindi title,
+description and thumbnail are not made yet.
 
 ### 1.2 Rights and disclosure (tick each)
 - [ ] **AI disclosure:** AI narrator voice, realistic Google Flow (Veo) reconstructions that show people (no readable
@@ -285,7 +289,7 @@ A captain was sucked halfway out of his jet at 17,000 ft. His crew held on to a 
 - Credits: the three Commons photos are the only third-party pictures in the cut (`../sources.md`, licences confirmed
   on the file pages). All maps are drawn in code.
 - Music: the six tracks listed are the ones `sound/mix05.py` places; Anabasis I was downloaded but is not used.
-- Not done for this episode: Hindi audio and Hindi texts; a full start-to-finish watch of the 1080p file by anyone but
+- Not done for this episode: Hindi title, description and thumbnail (the Hindi audio track is ready, see the top); a full start-to-finish watch of the 1080p file by anyone but
   the creator.
 
 ---

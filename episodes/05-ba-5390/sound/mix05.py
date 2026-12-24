@@ -40,6 +40,51 @@ TL = {r["id"]: (float(r["start"]), float(r["end"])) for r in csv.DictReader(open
 TEXT = dict(l.rstrip("\n").split("|", 1) for l in open(EP / "voice/lines_en.txt", encoding="utf8") if "|" in l)
 
 
+# Language of the narration. MIX_LANG=hi swaps only the voice (voice/ep05_hi_v2.wav, fitted to the English line
+# starts): every cue stays on the English timeline, so the Hindi mix is in sync with the same picture. Only what
+# follows the spoken words themselves (radio treatment, radio static and squelch, ducking) uses the Hindi line times.
+LANG = os.environ.get("MIX_LANG", "en")
+if LANG == "hi":
+    VOICE_FILE, OUT_NAME, REPORT, CUE_SHEET = "voice/ep05_hi_v2.wav", "ep05_mix_hi_v1.wav", "mix_report_hi.txt", "cue_sheet_hi.csv"
+    VTL = {r["id"]: (float(r["dub_start"]), float(r["dub_start"]) + float(r["dub_len"])) for r in csv.DictReader(open(EP / "voice/fit_hi_v2.csv", encoding="utf8"))}
+    VTEXT = dict(l.rstrip("\n").split("|", 1) for l in open(EP / "voice/lines_hi.txt", encoding="utf-8-sig") if "|" in l and not l.startswith("#"))
+    K09_QUOTE = "\"आपको मेरी आवाज़ कैसी आ रही है?\""
+    assert set(VTL) == set(TL), sorted(set(VTL) ^ set(TL))
+else:
+    VOICE_FILE, OUT_NAME, REPORT, CUE_SHEET = "voice/ep05_en_v1.wav", "ep05_mix_v1.wav", "mix_report.txt", "cue_sheet.csv"
+    VTL, VTEXT, K09_QUOTE = TL, TEXT, "How do you read?"
+
+
+def VPH(i, words, edge="s", off=0.0):
+    """Like PH, on the narration actually used (its own line times and text)."""
+    t = VTEXT[i]
+    k = t.index(words) + (len(words) if edge == "e" else 0)
+    s, e = VTL[i]
+    return s + (e - s) * k / len(t) + off
+
+
+def snap_pause(v, t, lo, hi, reach=0.9):
+    """Move an estimated phrase edge to the middle of the nearest pause in the voice (within reach s), if there is one."""
+    a, b = int(max(lo, t - reach) * SR), int(min(hi, t + reach) * SR)
+    w = int(0.02 * SR)
+    seg = np.abs(v[a:b])
+    if len(seg) < 4 * w:
+        return t
+    env = uniform_filter1d(seg, w)[::w]
+    quiet = env < 0.06 * np.max(np.abs(v[int(lo * SR): int(hi * SR)]))
+    best, run = None, None
+    for k, q in enumerate(list(quiet) + [False]):
+        if q and run is None:
+            run = k
+        elif not q and run is not None:
+            if k - run >= 6:  # a pause of at least 0.12 s
+                mid = (a + (run + k) / 2 * w) / SR
+                if best is None or abs(mid - t) < abs(best - t):
+                    best = mid
+            run = None
+    return t if best is None else best
+
+
 def T(i, edge="s", off=0.0):
     return TL[i][0 if edge == "s" else 1] + off
 
@@ -112,13 +157,22 @@ def put(bus, x, t, cid, name, level, why):
 
 # ---------- narration ----------
 print("narration ...")
-v, sr = sf.read(EP / "voice/ep05_en_v1.wav", dtype="float64")
+v, sr = sf.read(EP / VOICE_FILE, dtype="float64")
 assert sr == SR
+if v.ndim == 2:
+    v = v.mean(axis=1)
 v = signal.sosfiltfilt(signal.butter(2, 60, "hp", fs=SR, output="sos"), v)
-RADIO = [("c05", None), ("d02", None), ("k16", None), ("d04", None), ("d15", None), ("k09", ("How do you read?",))]
+RADIO = [("c05", None), ("d02", None), ("k16", None), ("d04", None), ("d15", None), ("k09", (K09_QUOTE,))]
 radio_spans = []
 for i, part in RADIO:
-    s, e = (TL[i][0] - 0.03, TL[i][1] + 0.05) if part is None else (PH(i, part[0], "s", -0.25), PH(i, part[0], "e", 0.35))
+    if part is None:
+        s, e = VTL[i][0] - 0.03, VTL[i][1] + 0.05
+    elif LANG == "en":
+        s, e = PH(i, part[0], "s", -0.25), PH(i, part[0], "e", 0.35)
+    else:  # the quoted words sit between two pauses of the line: find them in the audio
+        s = snap_pause(v, VPH(i, part[0], "s"), *VTL[i]) - 0.05
+        e = snap_pause(v, VPH(i, part[0], "e"), *VTL[i]) + 0.05
+        print(f"  radio quote in {i}: {s:.2f}-{e:.2f} (line {VTL[i][0]:.2f}-{VTL[i][1]:.2f}, by text {VPH(i, part[0], 's'):.2f}-{VPH(i, part[0], 'e'):.2f})")
     v = radio_filter.treat(v, SR, max(0, s), e)
     radio_spans.append((i, max(0, s), e))
 v *= db(VOICE_LUFS - pyln.Meter(SR).integrated_loudness(v))
@@ -128,7 +182,7 @@ del v
 
 # speaking mask (1 while a line is spoken), smoothed: drives the ducking
 mask = np.zeros(N, np.float32)
-for s, e in TL.values():
+for s, e in VTL.values():
     mask[int(max(0, s - 0.12) * SR): int((e + 0.18) * SR)] = 1
 mask = uniform_filter1d(mask, int(0.35 * SR))
 radio_mask = np.zeros(N, np.float32)
@@ -300,8 +354,9 @@ hit("SX06c", "tool_metal_03.flac", T("n29", "s", 1.2), -24, "stretched across th
 hit("SX08", "paper_slide_02.flac", PH("n33", "signs", "s", 0.2), -20, "signed off")
 
 # the end
-G1 = (T("e02", "e", 0.05), T("e02", "e", 0.45))
-G4 = (T("e06", "e", 0.05), T("e06", "e", 3.05))
+# a gate never opens on a word: in Hindi these two lines end about 0.2 s after the English ones
+G1 = (max(T("e02", "e"), VTL["e02"][1]) + 0.05, T("e02", "e", 0.45))
+G4 = (max(T("e06", "e"), VTL["e06"][1]) + 0.05, T("e06", "e", 3.05))
 hit("ST02", "rewind_05.flac", G1[1], -14, "back to the stores", dur=T("e03", "s") - G1[1] - 0.1, fout=0.3)
 hit("SX22", "hangar_door_01.flac", T("e03", "s", -0.8), -22, "the stores, again", fout=2.0, dur=5.0)
 fx *= db(-3 * mask)[:, None]
@@ -355,9 +410,9 @@ def pk(x, a, b):
 
 
 OUT.mkdir(parents=True, exist_ok=True)
-sf.write(OUT / "ep05_mix_v1.wav", mix, SR, subtype="PCM_24")
+sf.write(OUT / OUT_NAME, mix, SR, subtype="PCM_24")
 rep = [
-    f"ep05_mix_v1.wav  {N / SR:.1f} s",
+    f"{OUT_NAME}  {N / SR:.1f} s",
     f"integrated loudness {L:.2f} LUFS (target {MASTER_LUFS}); true peak {tp:.2f} dBTP (limit -1.0)",
     "stems before the master (LUFS): " + ", ".join(f"{k} {val:.1f}" for k, val in stems.items()),
     f"voice vs (music+beds+fx) in the flight, k03-k13: voice {win_lufs(voice, T('k03'), T('k13', 'e')):.1f}, rest {win_lufs(music + beds + fx, T('k03'), T('k13', 'e')):.1f} LUFS",
@@ -367,8 +422,8 @@ rep = [
     "gates (peak dBFS, -180 = digital zero): " + ", ".join(f"{n} {pk(mix, a + 0.01, b - 0.01):.0f}" for a, b, n in dead[:2]) + f", G4 before the click {pk(mix, G4[0] + 0.01, T('e06', 'e', 1.15)):.0f}",
     f"cues: {len(CUES)}; clicks: {sum(c['id'].startswith('CL-') and not c['id'].endswith('2') for c in CUES)}",
 ]
-(HERE / "mix_report.txt").write_text("\n".join(rep) + "\n", encoding="utf8")
-with open(HERE / "cue_sheet.csv", "w", newline="", encoding="utf8") as fh:
+(HERE / REPORT).write_text("\n".join(rep) + "\n", encoding="utf8")
+with open(HERE / CUE_SHEET, "w", newline="", encoding="utf8") as fh:
     w = csv.DictWriter(fh, fieldnames=["id", "file", "start", "end", "level", "why"])
     w.writeheader()
     w.writerows(sorted(CUES, key=lambda c: c["start"]))

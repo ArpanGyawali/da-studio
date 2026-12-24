@@ -1,0 +1,86 @@
+id,file,start,end,level,why
+A01,wind_cockpit_high_01.flac,0.0,22.98,-25 LUFS,"wind preview, cut dead on the last word"
+A01h,nature-blizzard-howl-0729.wav,0.0,22.98,-29 LUFS,howl on the preview
+R1o,radio_squelch_open_01.flac,0.1,0.47,-16 dBFS pk,radio card c05: open
+R1s,radio_static_bed_01.flac,0.22,5.57,-22 under the words,radio card c05
+R1c,radio_squelch_close_01.flac,5.52,5.85,-16 dBFS pk,radio card c05: close
+CL-a,click-appliance-toggle-single-on-click-2453.wav,23.33,23.48,-5 dBFS pk,click (a): in silence after 'They do not let go'
+F01,ep04_air_floor_04.flac,23.98,866.7,-52 LUFS,air floor: never dead air outside the gates
+CL-b,click-appliance-toggle-single-on-click-2453.wav,32.88,33.02,-7 dBFS pk,click (b): the 84th dot
+MUS1,sb_shemovedmountains.mp3,35.57,124.47,-27 LUFS,the people on board; the calm before
+CL-c,click-appliance-toggle-single-on-click-2453.wav,54.73,54.88,-7 dBFS pk,click (c): 'Once.'
+F02,foley-airplane-cabin-cruise-0842.wav,78.96,131.73,-35 LUFS,"the cabin before the bang (vidIQ library, the creator's pick)"
+F02b,cabin_jet_01.flac,78.96,131.73,-40 LUFS,stereo width under the mono cabin loop
+SX01,cutlery_01.flac,98.3,102.51,-24 dBFS pk,breakfast
+SX02,bang_01.flac,131.73,133.33,-1 dBFS pk,THE BANG: the loudest sound in the film
+SX02c,ep04_sub_hit_soft_01.flac,131.73,136.73,-8 dBFS pk,weight under the bang
+SX02b,boom-explosive-impact-01.wav,131.77,133.58,-3 dBFS pk,"sharp front edge on the bang (vidIQ library), lined up with its peak"
+SX04,decomp_rush_01.flac,131.81,134.01,-6 dBFS pk,the air leaves
+A02,wind_cockpit_high_01.flac,131.93,233.38,-20 LUFS,the window is gone; pulled down over x18
+SX04b,wind_gust_tear_01.flac,131.93,133.33,-8 dBFS pk,tear
+A02h,nature-blizzard-howl-0729.wav,131.98,195.52,-25 LUFS,howl from the bang to the dive
+SX03,trolley_rattle_01.flac,132.23,134.81,-14 dBFS pk,cabin rattle
+A03d,wind_cold_thin_01.flac,152.56,157.68,-30 LUFS,minus seventeen
+SX05,ap_tone_01.flac,178.64,179.51,-16 dBFS pk,"autopilot disconnect (generated tone, not a recording)"
+MUS3,sb_decoherence.mp3,193.22,232.38,-25 LUFS,the dive; nobody knows why
+MUS4,sb_intervention_nomelody.mp3,233.38,303.98,-28 LUFS,"the hangar night, no theme yet"
+A04,roomtone_hangar_01.flac,233.38,304.18,-40 LUFS,hangar
+SX06,tool_metal_01.flac,257.57,259.65,-24 dBFS pk,work going on
+SX07,paper_slide_01.flac,285.93,286.45,-22 dBFS pk,the manual
+SX06b,tool_metal_02.flac,295.93,298.01,-24 dBFS pk,old bolts out
+SX09,bolt_drawer_01.flac,302.39,304.4,-18 dBFS pk,the drawer
+A05,roomtone_store_01.flac,304.18,322.79,-36 LUFS,the stores: no music
+A05b,strip_light_01.flac,304.18,322.79,-42 LUFS,strip light
+MUS5,sb_intervention.mp3,322.79,477.22,-27 LUFS,he trusts his own bolt; runs to the next night
+A04b,roomtone_hangar_01.flac,322.79,476.72,-42 LUFS,hangar
+SX10,van_drive_01.flac,345.57,350.35,-20 dBFS pk,across the airfield
+A06,roomtone_store_01.flac,349.55,370.26,-40 LUFS,"second store, nobody in it"
+SX11,carousel_drawer_01.flac,350.35,353.99,-20 dBFS pk,the carousel
+SX12,bolt_fingers_01.flac,359.92,362.12,-18 dBFS pk,rolled between the fingers
+SX16,speedbrace_01.flac,371.71,375.21,-20 dBFS pk,eighty-four go in
+SX17,bolt_cloth_01.flac,373.7,374.2,-20 dBFS pk,old bolts put back
+SX14,bolt_turn_01.flac,378.3,379.6,-14 dBFS pk,they turn
+CL-d,click-appliance-toggle-single-on-click-2453.wav,381.21,381.36,-5 dBFS pk,click (d): 'tighten'
+SX15,thread_ride_01.flac,386.74,388.24,-12 dBFS pk,the thread rides over
+CL-e,click-appliance-toggle-single-on-click-2453.wav,387.99,388.14,-6 dBFS pk,"click (e): the wrong double click, first"
+CL-e2,click-appliance-toggle-single-on-click-2453.wav,388.16,388.34,-9 dBFS pk,"click (e): second, lower and softer: it has slipped"
+SX06c,tool_metal_03.flac,392.29,394.37,-24 dBFS pk,stretched across the nose
+SX08,paper_slide_02.flac,422.16,422.76,-20 dBFS pk,signed off
+A03a,wind_cockpit_high_01.flac,482.32,495.63,-21 LUFS,hard cut back to the cockpit
+A03h,nature-blizzard-howl-0729.wav,482.32,495.72,-27 LUFS,howl on the hard cut back
+A03b,wind_cockpit_mid_01.flac,489.63,626.29,-23 LUFS,"slower, lower"
+MUS7,Katabasis_I.mp3,495.42,556.97,-24 LUFS,arms failing; low strings under the wind
+A08,radar_room_01.flac,527.2,541.13,-36 LUFS,the controller's room
+R6o,radio_squelch_open_03.flac,529.09,529.5,-16 dBFS pk,radio card k09: open
+R6s,radio_static_bed_01.flac,529.21,531.39,-22 under the words,radio card k09
+R6c,radio_squelch_close_03.flac,531.34,531.72,-16 dBFS pk,radio card k09: close
+R2o,radio_squelch_open_02.flac,556.62,557.03,-16 dBFS pk,radio card d02: open
+R2s,radio_static_bed_01.flac,556.74,560.8,-22 under the words,radio card d02
+R2c,radio_squelch_close_02.flac,560.75,561.02,-16 dBFS pk,radio card d02: close
+R3o,radio_squelch_open_03.flac,566.12,566.53,-16 dBFS pk,radio card k16: open
+R3s,radio_static_bed_01.flac,566.24,572.66,-22 under the words,radio card k16
+R3c,radio_squelch_close_03.flac,572.61,572.99,-16 dBFS pk,radio card k16: close
+MUS8,Katabasis_I.mp3,580.93,635.63,-24 LUFS,they keep holding
+A03c,wind_cockpit_low_01.flac,620.29,695.63,-24 LUFS,approach; ends with the reverse thrust
+SX18,cloth_snap_01.flac,648.01,648.51,-12 dBFS pk,the legs move
+SX18b,cloth_snap_02.flac,648.39,648.89,-14 dBFS pk,again
+MUS10,Permafrost.mp3,650.11,668.58,-24 LUFS,he is alive
+SX19,gear_clunks_01.flac,658.77,661.55,-12 dBFS pk,gear down
+R4o,radio_squelch_open_01.flac,668.43,668.8,-16 dBFS pk,radio card d04: open
+R4s,radio_static_bed_01.flac,668.55,673.0,-22 under the words,radio card d04
+R4c,radio_squelch_close_01.flac,672.95,673.28,-16 dBFS pk,radio card d04: close
+R5x,radio_crackle_01.flac,673.05,674.65,-22 dBFS pk,empty channel after 'all the help I can get'
+P1,pulse_low_01.flac,674.75,678.75,-12 dBFS pk,distance call pulse
+P2,pulse_low_01.flac,677.38,681.38,-12 dBFS pk,distance call pulse
+P3,pulse_low_01.flac,679.8,683.8,-12 dBFS pk,distance call pulse
+SX20,tyres_touch_01.flac,689.13,696.13,-7 dBFS pk,wheels touch
+SX21,reverse_thrust_01.flac,691.03,700.03,-11 dBFS pk,reverse thrust
+R5o,radio_squelch_open_02.flac,696.38,696.79,-16 dBFS pk,radio card d15: open
+R5s,radio_static_bed_01.flac,696.5,699.81,-22 under the words,radio card d15
+R5c,radio_squelch_close_02.flac,699.76,700.03,-16 dBFS pk,radio card d15: close
+MUS11,TheLongDark.mp3,701.64,799.75,-27 LUFS,aftermath
+ST02,rewind_05.flac,816.65,819.2,-14 dBFS pk,back to the stores
+SX22,hangar_door_01.flac,818.5,823.5,-22 dBFS pk,"the stores, again"
+A11,roomtone_store_01.flac,818.7,839.49,-36 LUFS,"the stores, close"
+CL-f,click-appliance-toggle-single-on-click-2453.wav,840.69,840.84,-5 dBFS pk,click (f): inside the last silence
+MUS12,sb_shemovedmountains.mp3,842.79,866.69,-24 LUFS,end screen: the first music returns and ends on its own
