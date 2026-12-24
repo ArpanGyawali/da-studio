@@ -4,7 +4,7 @@ Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retent
 
 ## State (24 Dec 2026)
 - Topic locked by the creator, 24 Dec 2026. Phases 2 (research) and 5 (footage rights) started.
-- Nothing downloaded for the film. No permission requests sent.
+- Footage downloads started 24 Dec 2026. No permission requests sent.
 
 ## Decisions
 - **Launch target: 12 January 2027, 21:45 Nepal time (11:00 in Washington)**, the day before the 45th anniversary.
@@ -29,7 +29,7 @@ Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retent
 - See "Disputed or uncertain facts" in `dossier.md`.
 
 ## Footage status (24 Dec 2026)
-- Search done: `visuals/FOOTAGE_FOUND.md`. Proposed download list is its section 9; **waiting for the creator's yes**. Nothing downloaded.
+- Search done: `visuals/FOOTAGE_FOUND.md`. Creator approved the section 9 list on 24 Dec 2026 and said not to ask again about downloads. Files go in `footage/` (git-ignored). National Archives, FAA and Pexels done; the Army Corps site has a bot check, so its photos come from Wikimedia Commons, which limits speed (list and checksums: `footage/commons/_downloaded.csv`).
 - No free film of the rescue found. Rescue stills (Charles Pereira): rights unconfirmed, do not use yet.
 - Drafts to U.S. Park Police and The Citadel: `visuals/PERMISSION_REQUESTS.md`. Not sent.
 - Second research sweep done and merged. Open: watch the pilot's short museum interviews (links in `research/gap_search.md`), and two small recent videos on the same story.

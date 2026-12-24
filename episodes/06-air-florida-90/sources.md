@@ -33,8 +33,17 @@ S2 and S3 are not used.
 ## Images and footage (licence + credit line)
 See `visuals/FOOTAGE_FOUND.md`. Nothing is cleared until it has a row here.
 
+Files are in `footage/` (git-ignored), downloaded 24 Dec 2026.
+
 | File | Source URL | Licence | Credit line to show |
 | --- | --- | --- | --- |
+| `nara_sotu/sotu_1982-01-26_nara26123591.mp4` (46 min, 720x480; Skutnik tribute 40:33 to 41:29, camera stays on Reagan) | https://catalog.archives.gov/id/26123591 | NARA: use unrestricted | Ronald Reagan Presidential Library |
+| `nara/skutnik_nancy_reagan_276563399.jpg` (`skutnik_17152258.jpg` is the same frame) | https://catalog.archives.gov/id/276563399 | NARA: use unrestricted | Courtesy Ronald Reagan Presidential Library |
+| `nara/navy_DN-SN-83-03148.jpg` (divers and raft under the bridge) | https://catalog.archives.gov/id/6370184 | NARA: use unrestricted | U.S. Department of Defense / National Archives |
+| `faa/NTSB_AAR-82-08.pdf` | https://www.faa.gov/sites/faa.gov/files/AAR82-08.pdf | US government work; not the Figure 3 photo or App. H | NTSB, AAR-82/08 |
+| `pexels/deicing_35687869.mp4` (modern private jet: stock only) | https://www.pexels.com/video/aircraft-deicing-procedure-on-snow-covered-runway-35687869/ | Pexels licence | Stock: Joerg Mangelsen / Pexels |
+| `pexels/river_ice_aerial_10482548.mp4` (a modern city skyline: crop to the ice) | https://www.pexels.com/video/aerial-view-on-ice-on-river-10482548/ | Pexels licence | Stock: Joerg Schlagheck / Pexels |
+| `pexels/river_ice_3881877.mp4` (rocky, not like the Potomac: texture only) | https://www.pexels.com/video/footage-of-the-river-covered-with-ice-3881877/ | Pexels licence | Stock: Iliana232 / Pexels |
 
 ## Description block (paste into YouTube description)
 Written after the fact-check.
