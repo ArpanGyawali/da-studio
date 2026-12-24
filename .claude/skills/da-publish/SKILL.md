@@ -15,9 +15,12 @@ already settles.
   SCHEDULE; never "Publish now". The creator moves times later if they want.
 - **Model:** do the browser work with a subagent on **Sonnet** (`Agent`, `model: "sonnet"`, general-purpose). The main
   session only briefs, checks the read-back and reports. One subagent for YouTube, one for Meta, each in its own tabs.
-- **Times:** 21:45 Nepal time (UTC+5:45) for videos and Shorts. Shorts: first one on the first evening that is at least
-  2 hours away, then one every third day. Each Reel goes out the same evening as its Short. Community poll: the day
-  after Short 1.
+- **Cadence (creator, 24 Dec 2026):** one story runs 7 to 8 days from the long video's launch, then the channel moves
+  on. Shorts go out every other day (daily is fine when there are more than four), all inside that window. The
+  community poll goes on a day with no Short. Each Reel goes out at the same moment as its Short.
+- **Times are being tested, so vary them** (Nepal time, UTC+5:45): rotate 13:15, 01:15 (just after midnight) and
+  22:45 across the Shorts, with 21:45 as the baseline for the long video and the first Short. Never give every item
+  the same slot. Log each item's slot in `analytics.md` so results can be compared. Mind AM/PM when entering 01:15.
 - **Every upload:** Altered or synthetic content = Yes · not made for kids · category Entertainment · tags field empty
   on Shorts · related video on each Short = the long episode · AI label on wherever Meta offers it.
 - **Texts come from the episode's kit**, never invented: `episodes/NN-slug/publish/PUBLISHING_GUIDE.md` (long video,
@@ -79,6 +82,23 @@ upload tool. Sign-in, 2FA and any terms dialog are the creator's; never type in 
 - Poll stickers on Shorts and Instagram Story polls are phone-app only: list them as the creator's to add.
 - A Studio thumbnail test may be running: do not change a title or thumbnail that is part of a running test without
   asking.
+
+## Comments ("comment on this Short / Reel")
+
+When the creator says to comment on an item, that is the approval: post it and pin it, no further question. A comment
+can only be added once the item is live, so for scheduled items do it at the next session after the publish time.
+Post as the channel/Page itself, one comment per item, never on other people's content. Use the question from that
+Short's own script; do not reuse one question on every item.
+
+- **YouTube Short** (links in Shorts comments are not tappable, so point to the linked video too):
+  `<the Short's question>` / `Full story: tap the video linked under the title, or https://youtu.be/<id>` /
+  `Subscribe for the next decision.` Then pin it.
+- **Facebook Reel** (links are tappable): `<question>` / `Full video here: https://youtu.be/<id>` / `Follow for more.`
+- **Instagram Reel** (links are not tappable): `<question>` / `Full story on YouTube: Decision Altitude, link in bio.` /
+  `Follow for more.` Pin it. Check the bio link points to the current episode; if not, tell the creator.
+- **Long video:** the pinned comment text is in the publishing guide, section 6.4.
+
+Read the comment back after posting (present, pinned, not held for review). If it is held, report it.
 
 ## Reviewing after publishing
 
