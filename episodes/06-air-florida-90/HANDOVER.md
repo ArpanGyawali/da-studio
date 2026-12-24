@@ -33,3 +33,8 @@ Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retent
 - No free film of the rescue found. Rescue stills (Charles Pereira): rights unconfirmed, do not use yet.
 - Drafts to U.S. Park Police and The Citadel: `visuals/PERMISSION_REQUESTS.md`. Not sent.
 - Second research sweep done and merged. Open: watch the pilot's short museum interviews (links in `research/gap_search.md`), and two small recent videos on the same story.
+
+## Script status (24 Dec 2026)
+- All approved downloads are in (58 Commons files checked against their checksums).
+- `script.md` draft v1: about 1,850 spoken words, 12 to 13 minutes. **Waiting for the creator's read.** Then the formal fact-check, then shots.
+- Opening A chosen after the cold-viewer test. Recommended title changed: the old working title answers the opening question.

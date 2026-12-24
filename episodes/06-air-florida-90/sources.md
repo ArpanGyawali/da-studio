@@ -19,8 +19,12 @@ Checked 24 Dec 2026. "Twice" = opened by two separate readers. Re-read every quo
 | S14 | NBC News, 26 Nov 2007 | https://www.nbcnews.com/health/health-news/hidden-cost-heroism-flna1c9463744 | Secondary | Fear of water |
 | S15 | The Citadel, 12 Jan 2021, quoting Gene Windsor on video | https://today.citadel.edu/remembering-air-florida-flight-90-hero-arland-williams-jr-citadel-class-of-1957/ | Participant (video date unknown) | Pinned; passing the rope |
 | S16 | National Capital Planning Commission | https://www.ncpc.gov/news/item/271/1/ | Official | Bridge span name |
+| S17 | UPI, 19 Jan 1982, Bert Hamilton | https://www.upi.com/Archives/1982/01/19/One-of-five-survivors-of-the-Air-Florida-plane/6159380264400/ | Press, eyewitness | Second survivor on the man in the water |
+| S18 | ABC News, "Survivors Remember Flight 90" (dated 2002 and 2006 on the page) | https://abcnews.com/amp/GMA/story?id=125881&page=1 | Secondary | Mother's letter, Coast Guard investigation |
+| S19 | Time, 25 Jan 1982, essay | https://content.time.com/time/subscriber/article/0,33009,925257,00.html | Contemporary press | Usher and Windsor on the rope; Windsor's words |
+| S21 | State of the Union, 26 Jan 1982, video | https://catalog.archives.gov/id/26123591 | Primary | Tribute at 40:33 to 41:29 (heard and transcribed 24 Dec 2026) |
 
-S2 and S3 are not used.
+S2, S3 and S20 are not used.
 
 ## Research for the lens
 | ID | Study / report | URL | Finding used |
@@ -44,11 +48,13 @@ Files are in `footage/` (git-ignored), downloaded 24 Dec 2026.
 | `commons/navy_*` (5 Navy dive photos, all viewed). `a040cd` shows a man with a radio, not the diver its archive caption describes: do not use that caption | same list | Public domain (US DoD) | U.S. Department of Defense / National Archives |
 | `commons/US_Coast_Guard_Cutter_Capstan...jpg` (392x251: small on screen only) | https://commons.wikimedia.org/wiki/File:US_Coast_Guard_Cutter_Capstan_at_site_of_Air_Florida_crash_(Potomac_River,_January_1982).jpg | Public domain | U.S. Coast Guard |
 | `commons/Air_Florida_Flight90_NTSB_diagram.jpg` (480x707: redraw) | https://commons.wikimedia.org/wiki/File:Air_Florida_Flight90_NTSB_diagram.jpg | Public domain | NTSB |
-| `commons/1982_01_Washington_*` (snow: White House 019, Capitol 010; others still downloading). Caption "January 1982", never "that day" | same list | CC BY-SA 3.0 | Rainer Halama, CC BY-SA 3.0 |
+| `commons/1982_01_Washington_*` (snow: White House 019, White House 013, Capitol 010, 014, 032, Jefferson Memorial 015). Caption "January 1982", never "that day" | same list | CC BY-SA 3.0 | Rainer Halama, CC BY-SA 3.0 |
 | `faa/NTSB_AAR-82-08.pdf` | https://www.faa.gov/sites/faa.gov/files/AAR82-08.pdf | US government work; not the Figure 3 photo or App. H | NTSB, AAR-82/08 |
 | `pexels/deicing_35687869.mp4` (modern private jet: stock only) | https://www.pexels.com/video/aircraft-deicing-procedure-on-snow-covered-runway-35687869/ | Pexels licence | Stock: Joerg Mangelsen / Pexels |
 | `pexels/river_ice_aerial_10482548.mp4` (a modern city skyline: crop to the ice) | https://www.pexels.com/video/aerial-view-on-ice-on-river-10482548/ | Pexels licence | Stock: Joerg Schlagheck / Pexels |
 | `pexels/river_ice_3881877.mp4` (rocky, not like the Potomac: texture only) | https://www.pexels.com/video/footage-of-the-river-covered-with-ice-3881877/ | Pexels licence | Stock: Iliana232 / Pexels |
+
+**On hold, do not use:** `commons/Air_Florida_Boeing_737_222_N9021U.jpg` carries an Airliners.net banner and "Copyright Michael Bernhard"; the CC BY-SA claim on Commons is not proven. `commons/Gold_Lifesaving_Medal_Barfuss` shows an unrelated family. Medal picture: `commons/GoldLife.gif` (public domain, tiny: redraw).
 
 Picture cautions: no remains or injury seen in the Army and Navy sets. Avoid 7243 (tight close-up of the torn cabin). 7250 shows
 a tent whose purpose is not stated: do not describe it. These are recovery pictures from the days after the crash, never the rescue.
