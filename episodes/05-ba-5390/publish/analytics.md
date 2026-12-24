@@ -1,4 +1,22 @@
-# Analytics: episode NN
+# Analytics: episode 05
+
+## Published and scheduled (as reported by the publishing subagents, 24 Dec 2026)
+
+Long video: https://youtu.be/o_eR8s51bvU, public 23 Dec 2026. Thumbnail test running (thumbnail only).
+Title was saved with a typo ("T     hey"); the creator to fix.
+
+All times 21:45 Nepal time. Reels go to Facebook (Decision Altitude) and Instagram (decisionaltitudetv).
+
+| Item | Date | YouTube | Title |
+|---|---|---|---|
+| Short/Reel 1 Outside | 24 Dec 2026 | https://youtube.com/shorts/37rYH3meLV0 | Captain Sucked Out of the Cockpit at 17,000 ft. Do You Let Go? |
+| Short/Reel 2 Never Let Go (v2 cut) | 27 Dec 2026 | https://youtube.com/shorts/BhXKIkX3z_A | They Were Holding a Dead Man Out of a Jet. Then Something Moved |
+| Short/Reel 3 Talk Me Down | 30 Dec 2026 | https://youtube.com/shorts/Fvu2byYlXBM | His Captain Is Hanging Out the Window. He Has to Land Alone |
+| Short/Reel 4 Say It Again | 2 Jan 2027 | https://youtube.com/shorts/qPx4g6syk-U | A Pilot Was Sucked Out of His Jet. One Man Knew the Bolts Were Wrong |
+| Community poll "Do you say it again?" | 25 Dec 2026 | scheduled post | |
+
+Not done: poll stickers on Shorts 1 and 4 (phone app); Shorts not in a playlist; Meta offered no AI label on Reels;
+no Instagram launch post for the long video was seen in Business Suite; Hindi track and texts not yet added in Studio.
 
 Filled from YouTube Studio. Leave a cell blank if unknown; never estimate. Checkpoints: day 7 and day 28 after the long video went live.
 
