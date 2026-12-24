@@ -33,7 +33,7 @@ Real people, impossible situations, and the decision that decided everything. Ev
 Every episode stops 1–2 times (decided 26 Nov 2026: story first; one strong lens is enough) to explain the human behaviour behind a decision (summit fever, sunk cost, plan continuation bias, hypoxia and judgement, availability heuristic, normalisation of risk). Each lens point must cite real research: a peer-reviewed paper, an official safety report, or a book by a recognised researcher on their own work (e.g. Kahneman, Reason). No pop-psychology without a source.
 
 ## Episode structure (7 beats)
-1. Cold open on the decision (≤30 s, no logo, no "welcome back")
+1. Cold open inside the event the thumbnail shows (≤30 s, no logo, no black, no card, no "welcome back"). It leaves one question a stranger can take a side on, and gives away neither the outcome nor the cause. The first big event lands by 1:15; there is no stop-and-restart at the title. Rules and the data behind them (24 Dec 2026): the script-writer skill, "The first two minutes", and `docs/opening_retention.md`. Targets: 80 % at 0:30, 70 % at 1:00, 60 % at 2:00.
 2. Setup: who, where, why (2–3 min)
 3. Decision point 1 + lens break (the lens can sit at either decision point)
 4. The turn: weather, mechanics or the body fails

@@ -27,3 +27,12 @@ Goal: every episode teaches the next one from real data, not from guesses.
 - Relative, not absolute: a small channel's numbers swing. Compare like with like (same day count, same traffic source).
 - A single episode is a hint; a pattern across 2–3 episodes is a rule candidate.
 - Keep it under one page.
+
+## The opening comes first (creator, 24 Dec 2026)
+
+Before anything else, read the retention curve at 0:10, 0:30, 1:00 and 2:00 and compare with the targets (80 % at
+0:30, 70 % at 1:00, 60 % at 2:00) and with the table in `docs/opening_retention.md`. Add the episode's column to that
+table. For every drop of more than 5 points inside 15 seconds, name the script line and the picture on screen, and say
+which of the opening rules (script-writer skill, "The first two minutes") it broke. Split by traffic source: Browse
+viewers leave earliest and show whether the first frame matched the thumbnail. At least one of the three changes for
+the next episode must be about the first two minutes until the targets are met twice in a row.

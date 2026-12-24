@@ -104,3 +104,13 @@ links with `ln -s`. Create the logs folder. Outputs go to `/data/gpfs/projects/p
 - A line has no picture that fits and needs a new AI clip or still (give the prompt).
 - A fact would have to be drawn that the sources do not record.
 - A photo's licence is unclear on its file page.
+
+## The first two minutes (creator, 24 Dec 2026)
+
+Most viewers who leave do so between 0:10 and 1:00 (`docs/opening_retention.md`). The edit is the last place to catch
+it. Before any check video goes to the creator:
+- Frame 0 is the thumbnail's moment, moving, with sound and music already running. Not black, a card or a dim room.
+- No shot over 3 s in the first 30 s, none over 4 s before 2:00. The title rides over moving picture, 1.5 s at most.
+- No still photo, document or map held alone before the first big event, which lands by 1:15.
+- Watch the first two minutes with the sound off, then with the picture off. Each must hold on its own.
+- Cut a 2-minute check video first and send that before building the rest.

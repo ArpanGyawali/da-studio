@@ -19,8 +19,12 @@ from it. Worked example: `episodes/05-ba-5390/shots.md` (125 rows) and the later
   a deliberate callback. Spend them on the high-tension beats.
 - **Graphics:** one idea each, at most three labels, readable in under 3 s. Animate information (where, how far, how
   many, how small). A graphic replaces a weak shot; it is not added on top. 3D is welcome when it explains better.
-- **Pacing:** a picture from frame 0; no shot over 3.5 s before the title; later, no still held without movement.
-  A pause in the narration earns its place only if the picture moves during it.
+- **The first two minutes decide the video** (`docs/opening_retention.md`; rules in the script-writer skill). Frame 0
+  is the thumbnail's moment, moving, never black, a card or a dim room. No shot over 3 s in the first 30 s, none over
+  4 s before 2:00. The title rides over moving picture for at most 1.5 s. No still photograph, document or map held
+  alone before the first big event; real photos come after it. The strongest clips are spent here, not saved.
+- **Pacing after that:** no still held without movement. A pause in the narration earns its place only if the
+  picture moves during it.
 - **Tags:** "Reconstruction" on every AI shot; attribution where a line is a recollection; disputed facts shown as
   such. No on-screen photo credits except where the licence asks (credits go in the description and pinned comment).
 - **People:** never a recognisable real face from AI; anonymous framing (hands, backs, silhouettes); a living person

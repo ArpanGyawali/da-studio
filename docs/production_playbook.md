@@ -136,3 +136,9 @@ Why: ep01-03 thumbnails (dark AI scenes, 8-11 words, title repeating the thumbna
     not clip-art (forked lightning with core, glow and lit cloud); distracting real-photo backgrounds (flags, press rooms)
     sunk into the scene's tones. Reference: `remotion/src/Ep04/Thumb04.tsx` (`bright`, `cinema`, `CinemaGrade`,
     `RealBolt`) and ep04 `visuals/Thumb04-A3-1Alive92-cinema.png`, `Thumb04-C3-Alone11Days-cinema.png`.
+
+## The opening (24 Dec 2026: overrides §1 "Promise line" and §2 where they conflict)
+The promise line and the title card caused a stop-and-restart that viewers used as an exit (`docs/opening_retention.md`).
+From episode 06: the line before the title is the question itself, the title rides over moving picture for at most
+1.5 s, there is no "This is the story of…", and no spoken disclaimer or subscribe line in the first three minutes.
+Full rules: the script-writer skill, "The first two minutes".

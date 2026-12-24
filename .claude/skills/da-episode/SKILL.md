@@ -63,8 +63,10 @@ timeline and switches to the real one when the voice is back. Do not wait for on
 ## Quality bar (the creator's own words: "the best out there")
 
 - Every minute must earn its place: nothing in the film that is not interesting or needed.
-- The first five seconds carry a picture and a line that a stranger cannot scroll past; no shot over 3.5 s before the
-  title.
+- **The first two minutes decide the video** (`docs/opening_retention.md`): retention at one minute fell with every
+  episode. Open inside the thumbnail's moment, leave one question a stranger can take a side on, give away neither
+  the outcome nor the cause, first big event by 1:15, no stop-and-restart at the title. The script-writer skill has
+  the rules and the cold-viewer test; run that test before the creator reads the script.
 - The title and thumbnail are judged as hard as the film: episode 04 got 1.7 % CTR, and that is the number to beat.
 - Before saying "done", look at it: stills for graphics, 8+ frames for clips, a watched check video for the edit.
 
