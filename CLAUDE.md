@@ -73,7 +73,7 @@ Standing production decisions live in `docs/production_playbook.md`: read it bef
 - `data/` — raw datasets (Himalayan Database exports, accident data). `data/raw/` is gitignored.
 - `scripts/` — Python helpers (pageviews, YouTube search stats, charts); `scripts/voxcpm/` = the narration pipeline (English + Hindi)
 - `remotion/` — Remotion project for maps, timelines, charts and captions
-- `.claude/skills/` — the six production skills
+- `.claude/skills/` — the production skills, one per phase (`da-episode` lists them)
 
 ## Where this runs
 Production work happens on Spartan (University of Melbourne HPC). Use the conda env `node22` for both Python (3.11) and Node; no venv. Install Python packages with pip in that env and pin them in `requirements.txt`. Remotion renders headless on Spartan. ffmpeg is not installed yet. `/tmp` is node-local: anything that must persist goes in this repo on GPFS.
@@ -81,7 +81,7 @@ Production work happens on Spartan (University of Melbourne HPC). Use the conda 
 Voice (4 Dec 2026): full-episode VoxCPM2 renders run on Spartan GPUs (gpu-h100 when it has idle nodes; the A100 partitions are often full) in a separate conda env `/data/gpfs/projects/punim0406/envs/voxcpm` (exception to the node22 rule: VoxCPM2 needs torch 2.8, which could break node22), weights in `punim0406/hf_cache_da`. Scripts set `PYTHONNOUSERSITE=1` (a stale torch in ~/.local shadowed the env). Setup and job scripts: `scripts/voxcpm/spartan/`. The creator's Windows laptop (RTX 3060 6 GB, shared with other jobs: check the GPU is free first) runs voice tests, single-line fixes, take picking, assembly and dub fitting, and also holds a clone of this repo.
 
 ## Workflow (per episode)
-topic-scout → story-dossier → lens-finder → script-writer → (creator rewrite) → fact-check → record → visuals → edit → shorts-cutter → publish → post-mortem (day 7 and day 28: `publish/analytics.md`; its 3 changes feed the next script)
+Start with the `da-episode` skill (the orchestrator; updated 24 Dec 2026). Pipeline: topic-scout → story-dossier + lens-finder → script-writer → (creator approves wording) → fact-check → da-shots → da-narration → da-ai-clips → da-edit → da-sound → da-packaging → da-hindi → shorts-cutter → da-captions-kit → da-publish → post-mortem (48 h, day 7 and day 28: `publish/analytics.md`; its 3 changes feed the next script). After changing any skill, run `scripts/install_skills.ps1` so sessions started outside this repo see it.
 
 ## Token budget (decided 10 Nov 2026)
 The creator is on a capped plan. Follow the orchestrate skill §3 (/data/gpfs/projects/punim0401/Arpan/.claude/skills/orchestrate): fresh agents with a short handover for each new phase; resume an agent only when absolutely necessary (tiny fix to its own in-flight work, at most 2–3 times); batch fixes; narrow reads; results to files with capped summaries; spot-check verification; few images; re-render/re-record only what changed; state the cost before big multi-agent jobs; mechanical work (renders, file ops, conversions, caption timing, checks) on Sonnet, judgement work on Opus. A fresh Claude session per episode phase, with memory as the handover.

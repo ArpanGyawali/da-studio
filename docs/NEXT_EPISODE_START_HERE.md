@@ -1,4 +1,38 @@
-# Next episode: start here (written 14 Dec 2026, after episode 04)
+# Next episode: start here
+
+## Update, 24 Dec 2026 (after episode 05, British Airways 5390)
+
+**Start with the `da-episode` skill.** It is the orchestrator: it lists the fifteen phases, which skill runs each,
+what the creator does in each, and the lessons from episodes 01 to 05. Saying "start a new episode" in a fresh
+session loads it. The full set, in pipeline order:
+
+`topic-scout` → `story-dossier` + `lens-finder` → `script-writer` → `fact-check` → `da-shots` → `da-narration` →
+`da-ai-clips` → `da-edit` → `da-sound` → `da-packaging` → `da-hindi` → `shorts-cutter` → `da-captions-kit` →
+`da-publish` → `post-mortem`.
+
+The skills live in `.claude/skills/` in this repo. Sessions usually start in another folder, so run
+`scripts/install_skills.ps1` once after pulling: it copies them to the user's skills folder, where every session
+sees them. Run it again whenever a skill changes.
+
+What episode 05 changed, in short (details are in the skills):
+- **Topic is open**; the next story is chosen on its merits (`topic-scout`).
+- **Bolder pictures:** YouTube's rules are the limit. A living person in danger may be shown, in AI clips and on
+  the thumbnail.
+- **AI clips:** a checked still first, then a video prompt with directed camera movement; judge from 8+ frames.
+- **Narration and other long GPU jobs:** packaged as a kit, run by the creator on Spartan.
+- **Shorts:** four, written as Shorts with their own scripts and mixes; titles lead with the danger.
+- **One story lives 7 to 8 days:** Shorts and Reels every other day at varied times (13:15, 01:15, 22:45 Nepal time),
+  a poll on a day between, then the next story.
+- **Publishing is done for the creator** through the built-in browser by Sonnet subagents; the creator only drops the
+  video files in and signs in.
+- Episode 05 loose ends: thumbnail test result (day 7 to 14), 48 h / day 7 / day 28 analytics, pinned comments on the
+  Shorts and Reels after each goes live, Hindi track and texts in Studio, the title typo on the long video.
+
+The rest of this page is the hand-over written after episode 04. It still holds where the skills do not say otherwise.
+
+---
+
+# (14 Dec 2026, after episode 04)
 
 This page hands everything learned on episodes 01–04 to the session that starts episode 05 from scratch. Read it first,
 then the files in §1 in that order. The creator likes Claude to **check, analyse and decide**, explain the result
