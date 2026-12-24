@@ -1,0 +1,28 @@
+id,where,current,proposed,on_screen,verdict
+o04,after,,BEAT 0.4,title rides over the moving river,set for the picture
+o11,after,BEAT 1,BEAT 1,see script.md cue,keep: the picture moves
+o13,inside,PAUSE,PAUSE,,keep: recorded in two parts
+o16,after,,BEAT 0.6,sting; cut into the take-off roll,set for the picture
+c08,after,BEAT 1,BEAT 1,see script.md cue,keep: the picture moves
+c11,after,BEAT 1,BEAT 1,see script.md cue,keep: the picture moves
+c12,after,HOLD 1.5,HOLD 1.5,see script.md cue,keep: the picture moves
+t11,after,HOLD 1.5,HOLD 1.5,see script.md cue,keep: the picture moves
+f05,after,HOLD 2,HOLD 2,see script.md cue,keep: the picture moves
+f07,after,,BEAT 1,ice closes; mid-roll point,set for the picture
+s06,after,BEAT 1.5,BEAT 1.5,see script.md cue,keep: the picture moves
+s15,inside,PAUSE,PAUSE,,keep: recorded in two parts
+s15,after,,BEAT 0.8,rotor grows; mid-roll point,set for the picture
+w04,after,BEAT 1,BEAT 1,see script.md cue,keep: the picture moves
+w25,after,BEAT 1.5,BEAT 1.5,see script.md cue,keep: the picture moves
+r01,after,HOLD 3,HOLD 3,see script.md cue,keep: the picture moves
+r02,after,BEAT 2,BEAT 2,see script.md cue,keep: the picture moves
+r03,after,HOLD 3,HOLD 3,see script.md cue,keep: the picture moves
+r05,after,,BEAT 1,empty river; music out,set for the picture
+g05,after,BEAT 1.5,BEAT 1.5,see script.md cue,keep: the picture moves
+g07,after,HOLD 2,HOLD 2,"74 lights: 73 go grey, one stays; mid-roll point",set for the picture
+n04,after,HOLD 1.5,HOLD 1.5,see script.md cue,keep: the picture moves
+n10,after,BEAT 1.5,BEAT 1.5,see script.md cue,keep: the picture moves
+n17,after,BEAT 2,BEAT 2,see script.md cue,keep: the picture moves
+n21,after,,BEAT 1,the rope leaves the hand,set for the picture
+a04,after,,HOLD 2.5,"the Rewind, no words under it",set for the picture
+e04,after,BEAT 3,BEAT 3,see script.md cue,keep: the picture moves

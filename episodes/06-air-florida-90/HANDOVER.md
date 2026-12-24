@@ -39,3 +39,6 @@ Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retent
 - `script.md` draft v1: about 1,850 spoken words, 12 to 13 minutes. **Waiting for the creator's read.** Then the formal fact-check, then shots.
 - Opening A chosen after the cold-viewer test. Recommended title changed: the old working title answers the opening question.
 - **24 Dec, later:** `script.md` is now v2 (outside review applied, full fact-check in `factcheck.md`, line ids renumbered with no gaps). No spoken subscribe line in this episode. Waiting for the creator's wording approval, then shots, voice kit and AI prompts.
+- **24 Dec, wording approved by the creator.** Voice kit built (`SPARTAN_NARRATION.md`; 139 pieces). `shots.md` drafted: edit
+  `shots_rows.txt`, then run `build_shots.py` (re-run with the real timeline after the voice is back).
+- Open choice: VoxCPM2 on Spartan (the channel's voice so far) or Gemini 3.8 Flash TTS (`voice/gemini_tts.py`, not run yet: no key).

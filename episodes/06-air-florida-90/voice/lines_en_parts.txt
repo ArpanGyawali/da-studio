@@ -1,0 +1,139 @@
+o01|A rope drops into the ice, right beside you.
+o02|You are in a frozen river, and this rope is your way out.
+o03|But there are six of you in the water.
+o04|Do you take it, or do you pass it on?
+o05|This is Washington, in January nineteen eighty-two, and all six people are real.
+o06|The water is just above freezing. Within minutes, their hands stop working.
+o07|One helicopter has come for them. It cannot take everyone at once. It has to go to the bank, and come back.
+o08|The rope reaches a man in the wreckage.
+o09|He gets it. And he hands it to a woman beside him.
+o10|The helicopter pulls her to the bank. It turns around, and comes back.
+o11|The rope comes down again.
+o12|And he hands it on again.
+o13.1|The pilot turns back once more.
+o13.2|There is still a man in the river.
+o14|Half an hour earlier, all six were sitting on a passenger jet.
+o15|And before it left the ground, one of its two pilots looked at his instruments.
+o16|He said: "That's not right."
+c01|The jet is already rolling. Seventy-nine people are on board, on their way to Florida.
+c02|The first officer is flying. The captain sits beside him.
+c03|The main engine gauge says they have all the power they need.
+c04|But the jet is gaining speed too slowly. Something does not fit.
+c05|"That don't seem right, does it? Ah, that's not right."
+c06|The captain answers: "Yes it is. There's eighty."
+c07|Eighty knots. They can still stop.
+c08|"Naw, I don't think that's right."
+c09|Nine seconds go by. "Ah, maybe it is."
+c10|One hundred and twenty knots. The investigators believe that even now, they could have stopped.
+c11|"I don't know."
+c12|Eight seconds later, the captain calls the speed where the decision is over. They are going.
+c13|The investigators counted four times that he said something was not right. So why did nobody stop?
+c14|Years later, researchers asked airline pilots what they would say to stop a mistake.
+c15|Captains mostly gave orders. First officers most often gave hints, even when the danger was high.
+c16|He did see it. He did say it. The report calls him astute. But only the captain could reject the take-off.
+t01|And why did the gauge say one thing, and the jet another? That answer starts forty-nine minutes earlier, in the snow.
+t02|The jet was already almost an hour late. Snow had closed the airport.
+t03|Workers had just cleared the snow from its wings. But then it had to wait, and the snow kept falling.
+t04|By the time it took off, it had been in that snow for forty-nine minutes.
+t05|The captain was used to warmer places. He had been in command for only eight take-offs or landings in weather like this. The first officer had two, with this airline.
+t06|They could see it building up. The first officer looked out at his wing. "This one's got about a quarter to half an inch on it, all the way."
+t07|The captain had moved up close behind another jet, to use the heat of its exhaust.
+t08|The company's own manual said to stay further back.
+t09|And there was something else. Soon after the engines started, the first officer read out one more item. "Anti-ice."
+t10|The captain's answer was one word. Investigators sent the tape to the FBI, to be sure of it.
+t11|"Off."
+f01|Three seconds after the wheels leave the runway, the control column begins to shake. It is a warning that the wings are about to stop flying.
+f02|"Forward, forward," says the captain. "Come on, forward. Just barely climb."
+f03|The river is below them. In front of them is a bridge, with traffic on it.
+f04|"Larry, we're going down, Larry."
+f05|"I know it."
+f06|This was Air Florida Flight ninety. It flew for about twenty-four seconds.
+f07|It hit seven vehicles on the bridge. Four people died there. Then it went through the ice.
+s01|The jet is broken, and most of it is under the water. But there are people on the surface.
+s02|Six people have come up, all from the back of the aircraft. Most of them hold on to the wreckage.
+s03|One is Joe Stiley. He is a pilot himself, and he is badly hurt.
+s04|One is a flight attendant, twenty-two years old. She finds a life vest. It is the only one they can reach.
+s05|The packet will not open. So they tear it, with their teeth.
+s06|And she does not put it on. She gives it to the woman who is hurt the most.
+s07|She has given away her own chance. She will not be the last.
+s08|On the bank, a sheet-metal worker called Roger Olian ties himself to a line, and walks into the ice.
+s09|He pulls himself forward between the slabs of ice. He gets to within a few metres. Then he can go no further.
+s10|He reaches nobody. But Stiley said later that watching him showed him what to do: hold on.
+s11|The fire boat cannot break through. The airport has a rescue boat, but nobody has ever tested it on ice.
+s12|And one of the six is still in the wreckage. He is a man with a moustache, and he is losing his hair. For days, that is almost all anyone will know about him.
+s13|Stiley said he talked with him for about twenty minutes.
+s14|What the man told him would start an argument. We will come to it.
+s15.1|Nobody on that riverbank can reach them.
+s15.2|Then they hear a helicopter.
+w01|Don Usher is thirty-one. He flies for the Park Police. He and his paramedic, Gene Windsor, were talking about shutting down for the day.
+w02|Then the phone rang. He remembers the words: "I know this sounds weird, but are you guys available to fly?"
+w03|He can see about four hundred metres. His helicopter has no protection against ice. It carries no proper equipment for a water rescue.
+w04|He can say no.
+w05|He flies, he said later, "looking between my feet", to keep the ground in sight.
+w06|Twenty-one minutes after the crash, he is above the river.
+w07|Windsor has ropes, a strap, and a ring made for a swimming pool.
+w08|They begin to lower the rope. It reaches the man in the wreckage.
+w09|You have seen what he does.
+w10|By the accounts we have, he gives it to the flight attendant. She has already given away her vest.
+w11|Days later, she had no memory of who passed it to her.
+w12|Usher takes her to the bank, and comes back.
+w13|Again it reaches the man. This time, the same accounts say, he passes it to Joe Stiley.
+w14|Usher and Windsor told a reporter that each time, he passed it on. Windsor said: "I've never seen one with that commitment."
+w15|Stiley takes the rope. He is holding on to a young woman, Priscilla Tirado. A third passenger is on a second line.
+w16|The helicopter pulls them towards the bank. And their hands give up.
+w17|Both women fall back into the water.
+w18|Stiley makes it to the bank. So have the flight attendant, and one other passenger.
+w19|Three are out. Three are not.
+w20|The ring is lowered to Priscilla Tirado. Her hands cannot hold it. The bank is only metres away.
+w21|A young office worker, Lenny Skutnik, has been watching. He takes off his coat and boots, and swims.
+w22|He brings her out.
+w23|For the other woman, Usher goes down, until the river is over his skids. He did not know it until Windsor told him.
+w24|Windsor climbs out onto one of them. He takes hold of her, and pulls her up.
+w25|"The only thing securing him to that helicopter", Usher said, "was his helmet mike cord."
+w26|That is five.
+r01|Usher turns back for the man in the wreckage.
+r02|The wreckage has moved.
+r03|And he is gone.
+r04|All five rescues had taken about thirteen minutes.
+r05|And nobody on that helicopter knew his name.
+g01|For days, divers worked under that ice. And slowly, the tape and the engines explained what the first officer had seen.
+g02|Each engine has a small probe at the front. With the anti-ice off, it had blocked with ice.
+g03|So the main gauge was wrong. It showed full take-off power. About a quarter of that power was missing.
+g04|The other gauges were telling the truth. They all read low.
+g05|"That's not right." He was right.
+g06|Seventy-eight people died. The report says the rescue made no difference to seventy-three of those who died on the aircraft.
+g07|But on the aircraft, seventy-four people died.
+n01|Within days, the whole country was talking about him. Nobody could say for certain who he was.
+n02|The helicopter crew described him. Middle-aged, losing his hair, with a moustache.
+n03|The examiners found one passenger who had drowned, with no other injury that should have killed him.
+n04|Nine days after the crash, Don Usher was shown that passenger's photograph.
+n05|He could not say it was him.
+n06|That passenger had a grey beard. The crew had never mentioned a beard.
+n07|And from his hospital bed, Joe Stiley said something that did not fit the story.
+n08|He had not seen a man pass the rope again and again.
+n09|He had seen a man who could not get out. He remembered his words: "I'm strapped in and I can't move."
+n10|But even Stiley said the two of them had worked to pass a line to somebody else.
+n11|So was he a hero, or was he trapped?
+n12|Thirteen days after the crash, the President stood up in front of Congress. He praised the rescuers. He praised Lenny Skutnik.
+n13|In that tribute, he did not mention the man with the rope.
+n14|But one mother wrote to the President. She asked for her son to be recognised.
+n15|The Coast Guard investigated. And in June nineteen eighty-three, at the White House, the man was officially given a name.
+n16|Arland Williams. He was forty-six. He worked for the Federal Reserve, checking banks. He had a son and a daughter.
+n17|A woman who had known him since school said he had been afraid of water all his life.
+n18|The citation agrees with Stiley. The man was "trapped in his seat by a jammed seat belt."
+n19|And it agrees with the crew. He refused the rope, and passed it to the others.
+n20|So both stories may be true. Perhaps he could not get free, and the rope could not have saved him.
+n21|But it seems he could have held on to it, and made the helicopter wait. He let it go, to people who could still get out.
+l01|We want to know what goes on in a mind like that.
+l02|Researchers studied the words of fifty-one people who had been given medals for risking their lives.
+l03|Ninety-two percent of those accounts sounded more like instinct than a decision.
+l04|Even when there had been a minute to think, they still sounded that way.
+l05|That is how heroes remember it. It is not a recording of their minds. And this man never got to tell us.
+a01|After the crash, the airport got a boat that can work in ice. The Park Police got a real rescue net.
+a02|Priscilla Tirado lived. Her husband and her baby son did not.
+a03|Gene Windsor died in twenty fourteen. Don Usher was still telling the story in twenty twenty-five.
+a04|And the part of the bridge that the jet struck now carries a name: Arland Williams.
+e01|A rope drops into the ice, right beside you.
+e02|There are six of you in the water. You may not know their names. They may not know yours.
+e03|Your hands are about to stop working.
+e04|Do you pass it on?
