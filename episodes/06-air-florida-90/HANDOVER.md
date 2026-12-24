@@ -10,8 +10,8 @@ Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retent
 - **Launch target: 12 January 2027, 21:45 Nepal time (11:00 in Washington)**, the day before the 45th anniversary.
 - **Angle (proposed): the river, not the cockpit.** Big aviation channels explain why it crashed. We open in the ice with
   the rope; Arland Williams' act is the heart; pilot Don Usher is the proposed eyes of the film (creator to confirm). The cockpit warning is the other decision point.
-- **Never say he "chose to die" or give a firm number of passes.** Best-supported: passed the rope on twice; he may have been trapped by a seat belt.
-- Working title, not final: *He Had the Rope in His Hands. He Gave It Away.* Supported by S4, S10 and S12, except that "in his hands" still needs a source.
+- **Never say he "chose to die" or give a firm number of passes.** Say "more than once"; crew and survivor accounts say he could not get out.
+- Working title, not final: *He Had the Rope in His Hands. He Gave It Away.* Defensible: the crew's accounts have him getting the line and passing it on. No participant says "hands".
 - Third aviation story in a row: opening, pictures and thumbnail must not look like episodes 04 and 05.
 
 ## Working schedule (targets, not promises)
@@ -32,4 +32,4 @@ Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retent
 - Search done: `visuals/FOOTAGE_FOUND.md`. Proposed download list is its section 9; **waiting for the creator's yes**. Nothing downloaded.
 - No free film of the rescue found. Rescue stills (Charles Pereira): rights unconfirmed, do not use yet.
 - Drafts to U.S. Park Police and The Citadel: `visuals/PERMISSION_REQUESTS.md`. Not sent.
-- Second research sweep started 24 Dec; output `research/gap_search.md`.
+- Second research sweep done and merged. Open: watch the pilot's short museum interviews (links in `research/gap_search.md`), and two small recent videos on the same story.

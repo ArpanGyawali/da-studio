@@ -17,15 +17,18 @@ Checked 24 Dec 2026. "Twice" = opened by two separate readers. Re-read every quo
 | S12 | Carnegie Hero Fund, 40th anniversary (twice) | https://www.carnegiehero.org/from-the-archives-40th-anniversary-of-the-rescue-on-the-potomac/ | Secondary | Two passes; Olian |
 | S13 | News4Jax, 11 Feb 2025, Usher | https://www.news4jax.com/news/local/2025/02/11/in-1982-a-flight-headed-to-florida-crashed-into-the-potomac-river-don-usher-recounts-the-heroism-that-followed/ | Participant, later | Weather (calls the jet a 727: wrong) |
 | S14 | NBC News, 26 Nov 2007 | https://www.nbcnews.com/health/health-news/hidden-cost-heroism-flna1c9463744 | Secondary | Fear of water |
+| S15 | The Citadel, 12 Jan 2021, quoting Gene Windsor on video | https://today.citadel.edu/remembering-air-florida-flight-90-hero-arland-williams-jr-citadel-class-of-1957/ | Participant (video date unknown) | Pinned; passing the rope |
+| S16 | National Capital Planning Commission | https://www.ncpc.gov/news/item/271/1/ | Official | Bridge span name |
 
 S2 and S3 are not used.
 
 ## Research for the lens
 | ID | Study / report | URL | Finding used |
 | --- | --- | --- | --- |
-| R1 | Rand and Epstein 2014, PLOS ONE | https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0109687 | 51 statements, 312 raters; 92.2 % rated on the intuitive side; still true with at least 60 s to act. Limits: remembered accounts, interview bias |
+| R1 | Rand and Epstein 2014, PLOS ONE | https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0109687 | 51 statements, 312 raters; 92.2 % rated on the intuitive side; separately, statements from cases with at least 60 s to act still rated more intuitive than deliberate ones. Limits: remembered accounts, interview bias |
 | R2 | Fischer and Orasanu 1999 [VERIFY: not readable yet] | https://bpb-us-e1.wpmucdn.com/sites.gatech.edu/dist/d/917/files/2018/10/Fischer_Orasanu-AIAA99.pdf | First officers hint, captains command |
 | R3 | Goguen and Linde 1983, NASA CR-3741 [VERIFY: abstract only] | https://ntrs.nasa.gov/citations/19840007067 | Softened speech in accident transcripts |
+| R4 | Fischer and Orasanu 2000, Error-Challenging Strategies | https://c14750.wpmucdn.com/917/files/2018/10/Fischer_Orasanu-Error-Challenging-Strategies-2000.pdf | 157 pilots, written scenarios: captains mostly commands (54 %), first officers mostly hints (38 %). Uses Flight 90 as its example |
 
 ## Images and footage (licence + credit line)
 See `visuals/FOOTAGE_FOUND.md`. Nothing is cleared until it has a row here.

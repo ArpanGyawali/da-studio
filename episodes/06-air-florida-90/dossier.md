@@ -1,7 +1,7 @@
 # Dossier: Air Florida Flight 90, the man in the water
 
 Written 24 Dec 2026. Details and page numbers: `research/ntsb_report_notes.md` (S1) and `research/human_side.md`.
-Status: first pass. The second gap sweep has not been run.
+Status: second sweep done and merged (`research/gap_search.md`, 24 Dec 2026).
 
 ## One-line story
 A jet falls into a frozen river in Washington. Six people reach the surface; a helicopter with makeshift ropes can take
@@ -69,8 +69,8 @@ Third voice: Kelly Duncan, the flight attendant who gave away the only life vest
 | 78 | Dead: 74 aboard, 4 on the bridge | S1 p.10 |
 
 ## Decision points
-1. **The rope (heart of the film).** Six in the water, one helicopter with improvised ropes. The man passes it on, twice by
-   the best-supported accounts. Known then: cold, hands failing, boats cannot reach them. He drowned.
+1. **The rope (heart of the film).** Six in the water, one helicopter with improvised ropes. The man passes it on, more
+   than once (no participant gave a number). Known then: cold, hands failing, boats cannot reach them. He drowned.
    *Say "passed it on", never "chose to die": he may have been trapped.*
 2. **"That's not right."** The first officer sees it, says it, softens it. The captain carries on. Stopping was possible.
 3. **Fly or not.** Usher and Windsor, no proper water-rescue gear, very low visibility (S10).
@@ -102,20 +102,20 @@ Third voice: Kelly Duncan, the flight attendant who gave away the only life vest
 **Chosen: instinct in extreme altruism (R1).** Draft, about 40 s:
 > "Afterwards, people asked how anyone could decide that. Researchers once collected statements from people honoured by the
 > Carnegie Hero Fund for risking their lives, and asked about three hundred readers: does this sound reasoned, or
-> instinctive? Ninety-two percent of the statements landed on the side of instinct, even when there had been a minute or more
-> to act. That is what heroes said later, not a recording of their minds. And this man never got to tell us."
+> instinctive? Ninety-two percent sounded more like instinct. Even people with a minute to think sounded that way. That is what heroes said later, not a recording of their minds. And this man never got to tell us."
 
-**Alternative: softened warnings (R2, R3), for decision 2.** Not usable yet: the papers were not readable. Only the NTSB's
-own words are verified: the first officer's comments "were not assertive" (S1 p.68).
+**Alternative: softened warnings (R4), for decision 2.** Now usable. Draft: "Years later, researchers asked airline pilots
+what they would say. Captains mostly gave orders. First officers mostly hinted, even when the danger was high." The paper uses
+Flight 90 as its example. Limits: written answers, not real flights; never say "hints don't work".
 
 ## Disputed or uncertain facts
-- **How many passes:** twice (S12; S10, built on Usher), five offers (S5, reporter's statement), "repeatedly" (Reagan's
+- **How many passes:** no participant gave a number. Twice (S12, S10: later writers), five offers (S5, reporter's statement), "repeatedly" (Reagan's
   remarks, S4), no number (citation, S4). Narration: "passed it on, more than once".
-- **Trapped or free:** jammed seat belt (citation, S4); strapped in (Stiley, S6); escaped the cabin (S1 p.77).
-- **Identity:** strong but circumstantial. No confirmed eyewitness identification found.
-- **First ashore:** Hamilton (S10) or Duncan (S12). Do not number the runs on screen until settled.
+- **Trapped or free:** jammed seat belt (citation, S4); strapped in (Stiley, S6); "still partially inside" (Usher, S10); pinned (Windsor, S15); escaped the cabin (S1 p.77). Safe line: "He was still in the wreckage. Those closest said he could not get out."
+- **Identity:** strong but circumstantial. No confirmed eyewitness identification found. UPI noted that Williams had a gray beard the crew had not mentioned (S8). Any drawn or AI image of the man stays distant or from behind.
+- **First ashore:** Hamilton (Usher, S10) or Duncan (Hero Fund records, S12). Never say "first".
 - **His injuries:** "only minor superficial injuries" (S1 p.21) or a broken arm and leg (S8).
-- **Which bridge span was renamed** for Williams: sources differ.
+- **Bridge: settled.** The northbound span, the one the jet struck, now carries his name (S16; S1 p.10).
 - **"Could not swim":** one later article only. Use "feared water", attributed.
 
 ## Respect and sensitivity notes

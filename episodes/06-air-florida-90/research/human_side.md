@@ -70,7 +70,7 @@ The relative timing of the Felch lift and the Skutnik swim is not settled by the
 | Version | Source |
 |---|---|
 | Twice | (U-0114) UPI, 14 Jan 1982; the Washington Post's early report, as summarised by (Wiki-AW) (second-hand) |
-| Three times | (Citadel), attributing it to Windsor [L] |
+| Three times | (Citadel), the video's narrator, not Windsor [L] |
 | Five times, gone when the helicopter returned a sixth time | (U-0117) UPI, 17 Jan 1982 [P, the reporter's own statement; not attributed to the crew] |
 | Five times | (Monroe) 2017 [L] |
 | "Repeatedly" / each time it was lowered | (Time-Essay), 25 Jan 1982; (Time-News) [P] |
