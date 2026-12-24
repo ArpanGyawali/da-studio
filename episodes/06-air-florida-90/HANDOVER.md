@@ -38,3 +38,4 @@ Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retent
 - All approved downloads are in (58 Commons files checked against their checksums).
 - `script.md` draft v1: about 1,850 spoken words, 12 to 13 minutes. **Waiting for the creator's read.** Then the formal fact-check, then shots.
 - Opening A chosen after the cold-viewer test. Recommended title changed: the old working title answers the opening question.
+- **24 Dec, later:** `script.md` is now v2 (outside review applied, full fact-check in `factcheck.md`, line ids renumbered with no gaps). No spoken subscribe line in this episode. Waiting for the creator's wording approval, then shots, voice kit and AI prompts.

@@ -23,6 +23,7 @@ Checked 24 Dec 2026. "Twice" = opened by two separate readers. Re-read every quo
 | S18 | ABC News, "Survivors Remember Flight 90" (dated 2002 and 2006 on the page) | https://abcnews.com/amp/GMA/story?id=125881&page=1 | Secondary | Mother's letter, Coast Guard investigation |
 | S19 | Time, 25 Jan 1982, essay | https://content.time.com/time/subscriber/article/0,33009,925257,00.html | Contemporary press | Usher and Windsor on the rope; Windsor's words |
 | S21 | State of the Union, 26 Jan 1982, video | https://catalog.archives.gov/id/26123591 | Primary | Tribute at 40:33 to 41:29 (heard and transcribed 24 Dec 2026) |
+| S22 | UPI, 19 Jan 1982, Kelly Duncan | https://www.upi.com/Archives/1982/01/19/Kelly-Duncan-the-only-crew-member-to-survive-the/8011380264400/ | Contemporary press | No memory of who passed her the rope |
 
 S2, S3 and S20 are not used.
 
