@@ -124,4 +124,5 @@ Short is built to go viral on its own, and the long video gains from the reach, 
   his own eyes.").
 - **Order of work for a rebuild:** scripts approved by the creator → fact-check → narration renders the new lines →
   graphics builds pictures against estimated timings meanwhile → takes dropped in → frame 1 shown to the creator at
-  phone size → creator drags the files in → publishing agent swaps them into the scheduled slots.
+  phone size → creator drags the files in → publishing agent swaps them into the scheduled slots.- **End mark on every Short** (creator, 25 Dec 2026): over the last 2.5 to 3 s of moving picture, a bold "WATCH THE FULL FILM" tab with a bouncing down arrow (pointing to YouTube's linked-video line, lower-left) and a red SUBSCRIBE pill. Never a separate still end card: that is where people swipe, and it breaks the loop. Keep it clear of the bottom 22 % and right 15 % of the frame (YouTube's own buttons) and of the captions. Same place every time.
+- **Short is fine:** 25 to 30 s with a loop holds a higher share of viewers to the end than 45 s, and that share is what the feed rewards.
