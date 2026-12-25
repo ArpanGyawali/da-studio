@@ -251,3 +251,20 @@ Note: 87 is everyone on board including him; fact-check "eighty-seven people beh
 Fact-check of the fourth pass (25 Dec): `FACTCHECK_PASS4.md`. B1, B3 and C1 above carry the corrected wording the
 creator approved on 25 Dec; the notes under B and C describe the wording before the fix. Voice ids: `fa1`–`fa8`,
 `fb1`–`fb6`, `fc1`, `fc2`, `fc7` in `voice/lines_shorts.txt`.
+
+### What was built (25 Dec 2026)
+
+| File (`visuals/renders/shorts/`) | Length | Frame 1 | Real item |
+|---|---|---|---|
+| `Ep05-Short-A-HesAlive.mp4` | 25.7 s | the vertical roof clip, enhanced; HE IS STILL ALIVE | photo of G-BJRT (M02) under the stamp |
+| `Ep05-Short-B-TheBolt.mp4` | 28.3 s | the AAIB bolt photo above, the roof clip below; THIS BOLT DID THIS | AAIB bolt photo (M01) |
+| `Ep05-Short-C-Alone.mp4` | 27.5 s | the hand on the window; HIS CAPTAIN IS OUTSIDE | M02 under the stamp; official transcript text |
+
+- **Openings:** the creator asked to keep the original opening pictures and enhance them (25 Dec), and chose the hand
+  on the window for C. `make_plates.py` makes the enhanced clips and the two moving stills. The roof clip is 480 px wide
+  at source: it is cleaner, not truly high resolution.
+- **Stamp:** only over a real photograph marked REAL PHOTO, never over an AI shot.
+- **End line:** in A it sits on the 22 minutes, not on "flying again", which does not come from the report.
+- **Loop:** A has no tail and cuts straight back to frame 1.
+- **Credit for the upload text of A and C:** Photo: Rob Hodgkins, CC BY-SA 2.0.
+- Spec entries `a_hesalive`, `b_thebolt`, `c_alone` in `shorts_spec.json` (`"hit": true`).

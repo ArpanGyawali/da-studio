@@ -13,7 +13,7 @@ import { GrainV } from "../Shorts/media";
 import { fitSize, FONT } from "../ShortsEp02/cards";
 import { CAP_W, V, Z } from "../ShortsEp02/layout";
 import { ReconChip } from "../ShortsEp02/media";
-import type { Ep05ShortTimeline, Grade05, Over05, Pic05 } from "./types";
+import type { Ep05ShortTimeline, Grade05, Half05, Over05, Pic05 } from "./types";
 
 // One vertical Short of episode 05. Unlike the Ep04 Shorts (windows of the long film's edit list), these are written
 // as Shorts: shorts/build_shorts.py lays narration lines end to end and gives every line its own pictures, so the
@@ -37,6 +37,16 @@ const STILLS: Record<string, string> = {
   counter: "Gemini_Generated_Image_ee6e0c1a7dec86e9.jpeg",
   holdSide: "Gemini_Generated_Image_pkuysapkuysapkuy.jpeg",
   aerial: "CLIP01_still.jpg",
+};
+const PLATES: Record<string, { w: number; h: number }> = {
+  ROOF_VERTICAL_HQ: { w: 1188, h: 2098 },
+  CAPTAIN_INSIDE_HQ: { w: 1188, h: 2110 },
+  ROOF: { w: 1188, h: 2112 },
+  INSIDE: { w: 1188, h: 2112 },
+};
+const PHOTOS: Record<string, { file: string; w: number; h: number }> = {
+  M01: { file: "stills/M01_aaib_bolt_heads.jpg", w: 883, h: 674 },
+  M02: { file: "photos/M02.jpg", w: 3781, h: 2395 },
 };
 const GRADE: Record<Grade05, string | undefined> = {
   none: undefined,
@@ -82,8 +92,66 @@ const Inner: React.FC<{ p: Pic05 }> = ({ p }) => {
   return <AbsoluteFill style={{ backgroundColor: "#000" }} />;
 };
 
+// A plate or a real photo at a chosen crop; fills the width of its box.
+const Cropped: React.FC<{ h: Half05; rate?: number }> = ({ h, rate = 1 }) => {
+  const { fps } = useVideoConfig();
+  const src = h.plate ? PLATES[h.plate] : h.photo ? PHOTOS[h.photo] : undefined;
+  if (!src) throw new Error(`Ep05 Short: unknown plate or photo ${h.plate ?? h.photo}`);
+  const k = V.W / h.crop[2];
+  return (
+    <div style={{ position: "absolute", left: -h.crop[0] * k, top: -h.crop[1] * k, width: src.w * k, height: src.h * k }}>
+      {h.plate ? (
+        <ClipVideo src={staticFile(`episodes/05/flow/cut/PLATE_${h.plate}.mp4`)} trimBefore={Math.round((h.in ?? 0) * fps)} playbackRate={rate} />
+      ) : (
+        <Img src={staticFile(`episodes/05/${PHOTOS[h.photo as string].file}`)} style={{ width: "100%", height: "100%" }} />
+      )}
+    </div>
+  );
+};
+
+// Hand-held shake: a jolt at the cut that settles into a small tremble. Frame 0 sits still, so frame 1 stays sharp.
+const useShake = (px: number): string => {
+  const frame = useCurrentFrame();
+  if (!px) return "0px 0px";
+  const amp = px * (1 + 2.6 * Math.exp(-frame / 6)) * Math.min(1, frame / 2);
+  const n = (a: number, b: number, c: number) => 0.55 * Math.sin(frame * a) + 0.3 * Math.sin(frame * b + 1.3) + 0.15 * Math.sin(frame * c + 2.1);
+  return `${(amp * n(1.13, 2.31, 0.37)).toFixed(2)}px ${(amp * n(1.47, 2.73, 0.29)).toFixed(2)}px`;
+};
+
+const BoxView: React.FC<{ p: Pic05 }> = ({ p }) => {
+  const frame = useCurrentFrame();
+  const { durationInFrames } = useVideoConfig();
+  const shake = useShake(p.shake ?? 0);
+  const push = p.push ?? [1.04, 1.1];
+  const s = interpolate(frame, [0, durationInFrames], [push[0], push[1]], clamp) * (p.zoom ?? 1);
+  if ("split" in p) {
+    return (
+      <AbsoluteFill style={{ backgroundColor: "#000" }}>
+        {p.split.map((h, i) => (
+          <div key={i} style={{ position: "absolute", left: 0, width: V.W, top: i ? p.at : 0, height: i ? V.H - p.at : p.at, overflow: "hidden" }}>
+            <div style={{ position: "absolute", inset: 0, scale: String(s), translate: shake, transformOrigin: "50% 50%" }}>
+              <Cropped h={h} />
+            </div>
+          </div>
+        ))}
+        <div style={{ position: "absolute", left: 0, width: V.W, top: p.at - 5, height: 10, backgroundColor: "#F4F7FA" }} />
+      </AbsoluteFill>
+    );
+  }
+  const h: Half05 = "plate" in p ? { plate: p.plate, in: p.in, crop: p.crop ?? [0, 0, PLATES[p.plate].w] } : "photo" in p ? { photo: p.photo, crop: p.crop ?? [0, 0, PHOTOS[p.photo].w] } : { crop: [0, 0, 1] };
+  return (
+    <AbsoluteFill style={{ overflow: "hidden", backgroundColor: "#000" }}>
+      <AbsoluteFill style={{ scale: String(s), translate: shake, transformOrigin: `${(p.x ?? 0.5) * 100}% 45%`, filter: GRADE[p.grade ?? "none"] }}>
+        <Cropped h={h} rate={"plate" in p ? p.rate : 1} />
+      </AbsoluteFill>
+    </AbsoluteFill>
+  );
+};
+
 // One picture, framed for the vertical frame, with a slow push around its focus.
-const PicView: React.FC<{ p: Pic05 }> = ({ p }) => {
+const PicView: React.FC<{ p: Pic05 }> = ({ p }) => ("plate" in p || "photo" in p || "split" in p ? <BoxView p={p} /> : <FilmView p={p} />);
+
+const FilmView: React.FC<{ p: Pic05 }> = ({ p }) => {
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
   const isComp = "comp" in p;
@@ -136,11 +204,11 @@ const PicView: React.FC<{ p: Pic05 }> = ({ p }) => {
   );
 };
 
-const Scrims: React.FC = () => (
+const Scrims: React.FC<{ hit?: boolean }> = ({ hit }) => (
   <AbsoluteFill
     style={{
       pointerEvents: "none",
-      background: `linear-gradient(180deg, rgba(4,7,12,0.72) 0px, rgba(4,7,12,0.45) ${Z.pinTop + Z.pinH + 40}px, rgba(4,7,12,0) 640px, rgba(4,7,12,0) 1000px, rgba(4,7,12,0.32) 1200px, rgba(4,7,12,0.5) 1340px, rgba(4,7,12,0.74) ${V.H}px)`,
+      background: hit ? "linear-gradient(180deg, rgba(4,7,12,0.42) 0px, rgba(4,7,12,0.12) 420px, rgba(4,7,12,0) 640px, rgba(4,7,12,0) 1180px, rgba(4,7,12,0.55) 1920px)" : `linear-gradient(180deg, rgba(4,7,12,0.72) 0px, rgba(4,7,12,0.45) ${Z.pinTop + Z.pinH + 40}px, rgba(4,7,12,0) 640px, rgba(4,7,12,0) 1000px, rgba(4,7,12,0.32) 1200px, rgba(4,7,12,0.5) 1340px, rgba(4,7,12,0.74) ${V.H}px)`,
     }}
   />
 );
@@ -210,13 +278,89 @@ const Question: React.FC<{ q: string; options?: string[] }> = ({ q, options }) =
   );
 };
 
+// "Own hit" overlays ---------------------------------------------------------------------------------------------
+const Title: React.FC<{ lines: string[]; y: number }> = ({ lines, y }) => {
+  const frame = useCurrentFrame();
+  const { fps, durationInFrames } = useVideoConfig();
+  const s = interpolate(frame, [0, 0.18 * fps], [1.05, 1], { ...clamp, easing: easeOut });
+  const out = interpolate(frame, [durationInFrames - 3, durationInFrames], [1, 0], clamp);
+  return (
+    <div style={{ position: "absolute", left: 0, width: V.W, top: y, textAlign: "center", opacity: out, scale: String(s), transformOrigin: "50% 50%" }}>
+      {lines.map((l) => (
+        <div key={l} style={{ fontFamily: FONT, fontWeight: 900, fontSize: Math.min(210, fitSize([l], 900, 910, 210, -2)), lineHeight: 0.98, letterSpacing: -2, whiteSpace: "nowrap", color: "#FFFFFF", WebkitTextStroke: "14px #05080D", paintOrder: "stroke fill", textShadow: "0 10px 34px rgba(0,0,0,0.75)" }}>
+          {l}
+        </div>
+      ))}
+    </div>
+  );
+};
+
+const Stamp: React.FC<{ y?: number }> = ({ y = 420 }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const k = interpolate(frame, [0, 0.13 * fps], [0, 1], { ...clamp, easing: easeOut });
+  const row: React.CSSProperties = { fontFamily: FONT, fontWeight: 900, whiteSpace: "nowrap", color: "#FFFFFF", lineHeight: 1.06 };
+  return (
+    <div style={{ position: "absolute", left: 0, width: V.W, top: y, display: "flex", justifyContent: "center", opacity: k, scale: String(interpolate(k, [0, 1], [1.5, 1])), rotate: "-3deg" }}>
+      <div style={{ background: "#C8102E", border: "8px solid #FFFFFF", borderRadius: 14, padding: "14px 40px 22px", textAlign: "center", boxShadow: "0 18px 50px rgba(0,0,0,0.6)" }}>
+        <div style={{ ...row, fontSize: 142, letterSpacing: -1 }}>TRUE STORY</div>
+        <div style={{ ...row, fontSize: 52, letterSpacing: 1 }}>BRITISH AIRWAYS FLIGHT 5390</div>
+        <div style={{ ...row, fontSize: 52, letterSpacing: 5 }}>10 JUNE 1990</div>
+      </div>
+    </div>
+  );
+};
+
+const RealLabel: React.FC<{ text: string; y?: number }> = ({ text, y = 205 }) => (
+  <div style={{ position: "absolute", left: Z.left, top: y, display: "flex", alignItems: "center", gap: 16, padding: "7px 20px 9px 10px", borderRadius: 12, background: "rgba(244,247,250,0.96)", fontFamily: FONT, whiteSpace: "nowrap", color: "#0A121C" }}>
+    <span style={{ background: "#0A121C", color: "#FFFFFF", borderRadius: 8, padding: "3px 14px 5px", fontWeight: 900, fontSize: 36 }}>REAL PHOTO</span>
+    <span style={{ fontWeight: 700, fontSize: 31 }}>{text}</span>
+  </div>
+);
+
+const EndLine: React.FC<{ text: string }> = ({ text }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const k = interpolate(frame, [0, 0.2 * fps], [0, 1], { ...clamp, easing: easeOut });
+  return (
+    <div style={{ position: "absolute", left: 0, width: V.W, top: 290, display: "flex", justifyContent: "center", opacity: k }}>
+      <div style={{ borderRadius: 16, background: "rgba(244,247,250,0.96)", padding: "14px 34px 18px", fontFamily: FONT, fontWeight: 800, fontSize: 50, whiteSpace: "nowrap", color: "#0A121C" }}>{text}</div>
+    </div>
+  );
+};
+
+// The report's own transcript wording on paper; the words between * * are the ones the narrator reads.
+const Transcript: React.FC<{ text: string; who: string }> = ({ text, who }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const k = interpolate(frame, [0, 0.2 * fps], [0, 1], { ...clamp, easing: easeOut });
+  return (
+    <div style={{ position: "absolute", left: 64, width: 952, top: 440, opacity: k, translate: `0px ${interpolate(k, [0, 1], [40, 0])}px`, rotate: "-1deg", background: "#ECE6DA", borderRadius: 8, padding: "34px 44px 42px", boxShadow: "0 24px 70px rgba(0,0,0,0.7)", color: "#1D2733" }}>
+      <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 42, letterSpacing: 1, whiteSpace: "nowrap" }}>OFFICIAL RADIO TRANSCRIPT</div>
+      <div style={{ fontFamily: FONT, fontWeight: 700, fontSize: 32, marginTop: 6, paddingBottom: 18, borderBottom: "3px solid rgba(29,39,51,0.4)", opacity: 0.8, whiteSpace: "nowrap" }}>{who} · read by the narrator</div>
+      <div style={{ fontFamily: "'Courier New', Courier, monospace", fontWeight: 700, fontSize: 56, lineHeight: 1.24, marginTop: 24 }}>
+        {text.split("*").map((s, i) => (
+          <span key={i} style={i % 2 ? { background: "rgba(143,195,232,0.75)" } : { opacity: 0.55 }}>{s}</span>
+        ))}
+      </div>
+    </div>
+  );
+};
+
 const OverView: React.FC<{ o: Over05 }> = ({ o }) => {
   if ("big" in o) return <Big text={o.big} />;
   if ("count" in o) return <Count n={o.count} unit={o.unit} />;
   if ("tag" in o) return <TagLine text={o.tag} />;
+  if ("title" in o) return <Title lines={o.title} y={o.y} />;
+  if ("stamp" in o) return <Stamp y={o.y} />;
+  if ("real" in o) return <RealLabel text={o.real} y={o.y} />;
+  if ("end" in o) return <EndLine text={o.end} />;
+  if ("transcript" in o) return <Transcript text={o.transcript} who={o.who} />;
   if ("question" in o) return <Question q={o.question} options={o.options} />;
   return null;
 };
+
+const picName = (p: Pic05) => ("clip" in p ? p.clip : "still" in p ? p.still : "comp" in p ? p.comp : "plate" in p ? p.plate : "photo" in p ? p.photo : "split" in p ? "split" : "black");
 
 const Content: React.FC<{ tl: Ep05ShortTimeline }> = ({ tl }) => {
   const { fps } = useVideoConfig();
@@ -224,18 +368,25 @@ const Content: React.FC<{ tl: Ep05ShortTimeline }> = ({ tl }) => {
   return (
     <AbsoluteFill>
       {tl.pics.map((p, i) => (
-        <Sequence key={i} from={f(p.t0)} durationInFrames={Math.max(1, f(p.t0 + p.dur) - f(p.t0))} name={`pic ${i + 1} · ${"clip" in p ? p.clip : "still" in p ? p.still : "comp" in p ? p.comp : "black"}`}>
+        <Sequence key={i} from={f(p.t0)} durationInFrames={Math.max(1, f(p.t0 + p.dur) - f(p.t0))} name={`pic ${i + 1} · ${picName(p)}`}>
           <PicView p={p} />
         </Sequence>
       ))}
-      <Scrims />
+      <Scrims hit={tl.hit} />
       <Vignette strength={0.3} force />
       <GrainV opacity={0.04} />
       {tl.recon.map(([a, b], i) => (
         <Sequence key={`r${i}`} from={f(a)} durationInFrames={Math.max(1, f(b) - f(a))} name="Reconstruction">
-          <ReconChip />
+          <ReconChip top={tl.hit ? 205 : undefined} />
         </Sequence>
       ))}
+      {tl.pics.map((p, i) =>
+        "split" in p ? (
+          <Sequence key={`s${i}`} from={f(p.t0)} durationInFrames={Math.max(1, f(p.t0 + p.dur) - f(p.t0))} name="Reconstruction (lower half)">
+            <ReconChip top={p.at + 232} />
+          </Sequence>
+        ) : null,
+      )}
     </AbsoluteFill>
   );
 };
@@ -281,11 +432,11 @@ const Captions: React.FC<{ tl: Ep05ShortTimeline; hide: [number, number][] }> = 
             key={i}
             style={{
               display: "inline-block",
-              marginRight: i < g.words.length - 1 ? "0.24em" : 0,
+              marginRight: i < g.words.length - 1 ? (tl.hit ? "0.27em" : "0.24em") : 0,
               color: radio || w.q ? "#CFE6F7" : "#F7F9FB",
               opacity: i <= cur ? 1 : 0.45,
               fontStyle: radio || w.q ? "italic" : "normal",
-              scale: i === cur ? "1.06" : "1",
+              scale: i === cur && !tl.hit ? "1.06" : "1",
             }}
           >
             {w.w}
@@ -335,7 +486,7 @@ export const Ep05Short: React.FC<Ep05ShortProps> = ({ timeline: tl, mute = false
           </Sequence>
         ))}
         <Captions tl={tl} hide={hide} />
-        <PinnedBar tl={tl} t={t} />
+        {tl.hit ? null : <PinnedBar tl={tl} t={t} />}
         {tl.loop && frame >= loopFrom ? (
           <AbsoluteFill style={{ opacity: interpolate(frame, [loopFrom, durationInFrames], [0, 1], clamp) }}>
             <Freeze frame={0}>

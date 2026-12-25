@@ -122,6 +122,114 @@
         {"v": "ep:e05", "gap": 1.0, "pics": [{"still": "palm", "x": 0.5, "zoom": 1.15, "ai": true}]},
         {"v": "ep:e06", "pics": [{"clip": "22_ROOF_VERTICAL_a", "in": 3.2, "mode": "vert", "x": 0.55, "push": [1.0, 1.03], "grade": "dark"}], "over": [{"question": "Do you say it again?", "options": ["SAY IT AGAIN", "LEAVE IT"], "at": -0.1}]}
       ]
+    },
+    {
+      "id": "Ep05-Short-A-HesAlive",
+      "slug": "a_hesalive",
+      "hit": true, "ceiling": -2.2,
+      "tail": 0.0,
+      "gap": 0.16,
+      "music": [
+        {"file": "Katabasis_I.mp3", "offset": 232.0, "from": 0.2, "to": "end", "lufs": -21, "fi": 1.0, "fo": 0.05}
+      ],
+      "beds": [
+        {"src": "wind_cockpit_high_01.flac", "fi": 0.02, "lufs": -21, "from": 0, "to": "b5e+0.4", "fo": 0.6},
+        {"src": "nature-blizzard-howl-0729.wav", "lib": "vidiq", "fi": 0.02, "lufs": -26, "from": 0, "to": "b5e+0.4", "fo": 0.6},
+        {"src": "wind_cockpit_high_01.flac", "fi": 0.02, "lufs": -21, "from": "b7s", "to": "end", "fo": 0.02}
+      ],
+      "fx": [
+        {"src": "wind_gust_tear_01.flac", "at": 0.0, "peak": -5, "fo": 0.8},
+        {"src": "ep04_sub_hit_soft_01.flac", "at": 0.0, "peak": -7},
+        {"src": "boom-explosive-impact-01.wav", "lib": "vidiq", "at": "b0v+2.0", "peak": -7},
+        {"src": "bang_01.flac", "at": "b1v-0.05", "peak": -4},
+        {"src": "ep04_sub_hit_soft_01.flac", "at": "b3v", "peak": -10},
+        {"src": "ep04_sub_hit_soft_01.flac", "at": "b4v-0.05", "peak": -8},
+        {"src": "ep04_sub_hit_soft_01.flac", "at": "b5v+0.9", "peak": -9},
+        {"src": "wind_gust_tear_01.flac", "at": "b7s", "peak": -7, "fo": 0.8}
+      ],
+      "beats": [
+        {"v": "new:fa1", "pre": 0.12, "pics": [{"plate": "ROOF_VERTICAL_HQ", "in": 1.0, "shake": 4, "push": [1.03, 1.12], "x": 0.55, "dur": 2.12}, {"photo": "M02", "crop": [330, 40, 1310], "push": [1.0, 1.05]}], "over": [{"title": ["HE IS", "STILL ALIVE"], "y": 300, "at": -0.12, "dur": 2.12}, {"stamp": true, "at": 2.0, "y": 330}, {"real": "Rob Hodgkins \u00b7 CC BY-SA 2.0", "at": 2.0}]},
+        {"v": "new:fa2", "pics": [{"clip": "04_MIST_a", "in": 0.6, "x": 0.5, "dur": 2.2}, {"plate": "ROOF", "shake": 5, "push": [1.02, 1.14]}], "over": [{"big": "17,000 FT", "at": 0.9, "dur": 1.4}]},
+        {"v": "new:fa3", "pics": [{"plate": "ROOF_VERTICAL_HQ", "in": 4.8, "shake": 4, "push": [1.03, 1.12], "x": 0.55, "dur": 2.1, "crop": [250, 700, 780]}, {"clip": "07_ANKLES_a", "in": 0.0, "rate": 0.7, "x": 0.62}], "over": [{"big": "\u221217 \u00b0C", "at": 0.3, "dur": 1.7}]},
+        {"v": "new:fa4", "pics": [{"still": "holdWide", "x": 0.72, "zoom": 1.05, "ai": true, "dur": 1.9}, {"clip": "21_ARMS_a", "in": 0.0, "rate": 0.7, "x": 0.38}], "over": [{"tag": "AS THE STEWARD RECALLED IT IN 2005", "dur": 5.0}]},
+        {"v": "ep:k21", "words": "quote", "pre": 0.12, "gap": 0.4, "pics": [{"still": "anklesClose", "x": 0.5, "zoom": 1.1, "push": [1.0, 1.14], "ai": true}]},
+        {"v": "new:fa6", "pics": [{"still": "holdSide", "x": 0.5, "zoom": 1.05, "ai": true, "dur": 2.2}, {"still": "overRunway", "x": 0.4, "zoom": 1.05, "ai": true}], "over": [{"count": "22", "unit": "MINUTES", "at": 0.7, "dur": 1.5}, {"end": "From the official accident report", "at": 2.2}]},
+        {"v": "new:fa7", "pre": 0.1, "pics": [{"still": "captainBack", "x": 0.32, "zoom": 1.05, "grade": "warm", "ai": true}]},
+        {"v": "new:fa8", "gap": 0.0, "pics": [{"plate": "ROOF", "in": 2.6, "shake": 5, "push": [1.16, 1.04]}]}
+      ]
+    },
+    {
+      "id": "Ep05-Short-B-TheBolt",
+      "slug": "b_thebolt",
+      "hit": true, "ceiling": -2.2,
+      "tail": 0.7,
+      "gap": 0.18,
+      "music": [
+        {"file": "sb_intervention_nomelody.mp3", "offset": 22.0, "from": 0.2, "to": "end", "lufs": -21, "fi": 1.0, "fo": 0.3}
+      ],
+      "beds": [
+        {"src": "wind_cockpit_high_01.flac", "fi": 0.02, "lufs": -23, "from": 0, "to": 2.1, "fo": 0.05},
+        {"src": "wind_cockpit_high_01.flac", "fi": 0.02, "lufs": -19, "from": "b3s", "to": "b3e+0.1", "fo": 0.08},
+        {"src": "roomtone_store_01.flac", "from": "b4s", "to": "b4e", "lufs": -34, "fi": 0.2, "fo": 0.3},
+        {"src": "wind_cockpit_high_01.flac", "fi": 0.02, "lufs": -23, "from": "b5v+1.2", "to": "end", "fo": 0.05}
+      ],
+      "fx": [
+        {"src": "bang_01.flac", "at": 0.0, "peak": -5},
+        {"src": "ep04_sub_hit_soft_01.flac", "at": 0.0, "peak": -8},
+        {"src": "boom-explosive-impact-01.wav", "lib": "vidiq", "at": 2.1, "peak": -8},
+        {"src": "ep04_sub_hit_soft_01.flac", "at": "b1v", "peak": -10},
+        {"src": "ep04_sub_hit_soft_01.flac", "at": "b1v+2.2", "peak": -9},
+        {"src": "bolt_fingers_01.flac", "at": "b2v+2.0", "peak": -15, "dur": 2.0, "fo": 0.4},
+        {"src": "bang_01.flac", "at": "b3e-0.5", "peak": -3},
+        {"src": "boom-explosive-impact-01.wav", "lib": "vidiq", "at": "b3e-0.46", "peak": -5},
+        {"src": "click-appliance-toggle-single-on-click-2453.wav", "lib": "vidiq", "at": "b4e+0.05", "peak": -6}
+      ],
+      "beats": [
+        {"v": "new:fb1", "pre": 0.12, "pics": [{"split": [{"photo": "M01", "crop": [187, 128, 440]}, {"plate": "ROOF_VERTICAL_HQ", "in": 1.0, "crop": [0, 620, 1188]}], "at": 860, "push": [1.0, 1.06], "shake": 2, "dur": 2.1}, {"photo": "M01", "crop": [165, 40, 356], "push": [1.0, 1.08], "x": 0.6, "dur": 2.3}, {"plate": "ROOF", "shake": 5, "push": [1.02, 1.12]}], "over": [{"title": ["THIS BOLT", "DID THIS"], "y": 655, "at": -0.12, "dur": 2.1}, {"real": "AAIB \u00b7 1990", "at": -0.12, "dur": 4.4}, {"stamp": true, "at": 1.98, "dur": 2.3, "y": 1010}]},
+        {"v": "new:fb2", "pics": [{"clip": "13_NOSE_PLATFORM_a", "in": 0.0, "x": 0.5, "dur": 2.3}, {"comp": "Ep05-BoltPhoto-Gap", "mode": "fit", "zoom": 1.5, "x": 0.5, "offset": 0.7}], "over": [{"count": "90", "unit": "BOLTS", "at": 0.0, "dur": 2.1}, {"big": "84 TOO THIN", "at": 2.3}, {"real": "AAIB \u00b7 1990", "at": 2.3}]},
+        {"v": "new:fb3", "pics": [{"clip": "09_HANGAR_NIGHT_a", "in": 0.0, "x": 0.72, "dur": 1.7}, {"clip": "11_PIER_CAROUSEL_a", "in": 1.0, "x": 0.6, "dur": 1.7}, {"clip": "12_BOLTS_FINGERS_a", "in": 1.0, "x": 0.5}], "over": [{"big": "4 A.M.", "at": 1.7, "dur": 1.6}]},
+        {"v": "new:fb4", "gap": 0.4, "pics": [{"still": "aerial", "x": 0.5, "zoom": 1.05, "ai": true, "dur": 1.2}, {"clip": "04_MIST_a", "in": 0.4, "x": 0.5}], "over": [{"big": "17,000 FT", "at": 0.0, "dur": 1.4}]},
+        {"v": "new:fb5", "gap": 0.4, "pics": [{"clip": "17_STORE_POV_a", "in": 0.0, "x": 0.5, "dur": 2.5}, {"still": "counter", "x": 0.9, "zoom": 1.15, "ai": true, "dur": 2.0}, {"still": "palm", "x": 0.5, "zoom": 1.15, "ai": true}]},
+        {"v": "new:fb6", "gap": 0.1, "pics": [{"clip": "10_STORE_COUNTER_a", "in": 0.0, "x": 0.42, "dur": 1.3}, {"plate": "ROOF_VERTICAL_HQ", "in": 3.2, "shake": 4, "push": [1.03, 1.12], "x": 0.55, "grade": "dim"}], "over": [{"end": "From the official accident report", "at": 0.0}, {"question": "Would you have said it twice?", "at": 1.2}]}
+      ]
+    },
+    {
+      "id": "Ep05-Short-C-Alone",
+      "slug": "c_alone",
+      "hit": true, "ceiling": -2.2,
+      "tail": 0.6,
+      "gap": 0.18,
+      "music": [
+        {"file": "sb_decoherence.mp3", "offset": 131.0, "from": 0.2, "to": "b6v-0.1", "lufs": -21, "fi": 1.0, "fo": 0.8},
+        {"file": "sb_shemovedmountains.mp3", "offset": 62.0, "from": "b7v-0.4", "to": "end", "lufs": -21, "fi": 0.8, "fo": 0.3}
+      ],
+      "beds": [
+        {"src": "wind_cockpit_mid_01.flac", "from": 0, "to": "b6v+0.5", "lufs": -21, "fi": 0.02, "fo": 0.6},
+        {"src": "radio_static_bed_01.flac", "from": "b2v-0.1", "to": "b3e+0.1", "lufs": -30, "fi": 0.05, "fo": 0.1}
+      ],
+      "fx": [
+        {"src": "wind_gust_tear_01.flac", "at": 0.0, "peak": -5, "fo": 0.8},
+        {"src": "ep04_sub_hit_soft_01.flac", "at": 0.0, "peak": -7},
+        {"src": "boom-explosive-impact-01.wav", "lib": "vidiq", "at": 2.7, "peak": -8},
+        {"src": "radio_squelch_open_02.flac", "at": "b2v-0.22", "peak": -16},
+        {"src": "radio_squelch_close_02.flac", "at": "b3e+0.03", "peak": -16},
+        {"src": "pulse_low_01.flac", "at": "b4v-0.05", "peak": -7, "dur": 1.4, "fo": 0.5},
+        {"src": "pulse_low_01.flac", "at": "b5v-0.05", "peak": -6, "dur": 1.4, "fo": 0.5},
+        {"src": "tyres_touch_01.flac", "at": "b6v+0.45", "peak": -6, "fo": 0.6},
+        {"src": "reverse_thrust_01.flac", "at": "b6v+1.0", "peak": -13, "dur": 2.6, "fo": 1.4},
+        {"src": "ep04_sub_hit_soft_01.flac", "at": "b8e-0.5", "peak": -8}
+      ],
+      "beats": [
+        {"v": "new:fc1", "pre": 0.12, "pics": [{"plate": "INSIDE", "shake": 5, "push": [1.0, 1.08], "dur": 1.6}, {"plate": "CAPTAIN_INSIDE_HQ", "in": 0.0, "shake": 4, "push": [1.0, 1.05], "dur": 1.1}, {"photo": "M02", "crop": [330, 40, 1310], "push": [1.0, 1.05]}], "over": [{"title": ["HIS CAPTAIN", "IS OUTSIDE"], "y": 262, "at": -0.12, "dur": 2.7}, {"stamp": true, "at": 2.58, "y": 330}, {"real": "Rob Hodgkins \u00b7 CC BY-SA 2.0", "at": 2.58}]},
+        {"v": "new:fc2", "pics": [{"clip": "05_SEAT_EMPTY_a", "in": 0.0, "x": 0.1, "dur": 2.2}, {"plate": "CAPTAIN_INSIDE_HQ", "in": 3.4, "shake": 4, "push": [1.04, 1.12]}], "over": [{"big": "5 MINUTES", "at": 0.2, "dur": 1.8}]},
+        {"v": "ep:d02", "words": "quote", "radio": true, "pre": 0.25, "gap": 0.3, "pics": [{"still": "runwaySeat", "x": 0.25, "zoom": 1.05, "ai": true, "grade": "dim"}], "over": [{"transcript": "\u2026*I am not familiar with* er er *Southampton* I request you shepherd me on to the runway please", "who": "Flight 5390 \u00b7 08:44", "at": -0.2}]},
+        {"v": "ep:d04", "radio": true, "pre": 0.2, "gap": 0.35, "pics": [{"clip": "06_THROTTLES_b", "in": 0.0, "x": 0.66, "grade": "dim", "dur": 2.1}, {"clip": "05_SEAT_EMPTY_b", "in": 0.5, "x": 0.12, "grade": "dim"}], "over": [{"transcript": "*talk me me down all the way I need all the help I can get*", "who": "Flight 5390 \u00b7 about 08:50", "at": -0.2}]},
+        {"v": "ep:d11.1", "gap": 0.35, "pics": [{"clip": "18_RUNWAY_FRAME_a", "in": 0.0, "rate": 0.8, "x": 0.2, "push": [1.0, 1.1]}], "over": [{"count": "3", "unit": "MILES", "at": -0.05}]},
+        {"v": "ep:d11.2", "gap": 0.4, "pics": [{"still": "runwaySeat", "x": 0.25, "zoom": 1.3, "push": [1.0, 1.16], "ai": true}]},
+        {"v": "ep:d13", "words": [0, 3], "gap": 0.7, "pics": [{"clip": "16_LANDING_a", "in": 0.0, "rate": 0.8, "mode": "fit", "zoom": 1.9, "x": 0.38}]},
+        {"v": "ep:d15", "words": "quote", "radio": true, "gap": 0.45, "pics": [{"still": "overRunway", "x": 0.4, "zoom": 1.05, "ai": true}], "over": [{"tag": "RADIO TRANSCRIPT \u00b7 READ BY THE NARRATOR", "at": -0.1}]},
+        {"v": "new:fc7", "gap": 0.2, "pics": [{"plate": "ROOF_VERTICAL_HQ", "in": 3.0, "shake": 4, "push": [1.03, 1.12], "x": 0.55, "dur": 1.75}, {"still": "captainBack", "x": 0.32, "zoom": 1.05, "grade": "warm", "ai": true}], "over": [{"end": "From the official accident report", "at": 0.0}, {"big": "HE LIVED", "at": 1.75}]}
+      ]
     }
   ]
 }

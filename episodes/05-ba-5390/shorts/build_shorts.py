@@ -5,6 +5,10 @@ narration line plus the pictures that run under it.
   v     "new:<id>"  a line recorded for the Shorts (voice/lines_shorts.txt; takes in the laptop voice kit)
         "ep:<part>" a line of the episode narration (voice/ep05_en_v1.wav, cut by voice/timeline_en_v1.parts.csv)
   radio true = the narrator through sound/radio_filter.py (official transcript lines only; never a recording)
+  words part of the line only: "quote" (the quoted words) or [first, last+1] (word numbers in the script text)
+  hit true (on the Short) = "own hit" style: no pinned bar, hard-cut loop, tail may be 0
+  pics may also be {plate} (an enhanced opener), {photo} (a real photograph) or {split} (two stacked)
+  ESTIMATE=1: a line with no take yet becomes silence of the likely length, so pictures can be built first
   pre / gap  silence before / after the line (s). pics: [{clip|still|comp|black, dur?}], none = the last picture goes on.
   over  overlays, timed from the line's first word: {big|count|tag|stamp|question, at, dur}
   fx    effects: {src, at, peak|lufs, dur, fo, rate}; `at` is an anchor.
@@ -57,7 +61,7 @@ DIGITS = [
     ("seventeen thousand feet", "17,000 feet"), ("eighty-seven", "87"), ("eighty-four", "84"), ("twenty-two", "22"),
     ("nineteen ninety", "1990"), ("thirty-three", "33"), ("sixteen", "16"), ("five months", "5 months"),
     ("seven miles", "7 miles"), ("three miles", "3 miles"), ("four in the morning", "4 in the morning"),
-    ("minus seventeen degrees", "minus 17 degrees"), ("ninety bolts", "90 bolts"), ("fifteen years", "15 years"),
+    ("minus seventeen degrees", "minus 17 degrees"), ("minus seventeen", "minus 17"), ("ninety bolts", "90 bolts"), ("fifteen years", "15 years"),
 ]
 
 
@@ -203,6 +207,11 @@ def voice_line(key: str) -> tuple[np.ndarray, list[dict], str]:
             tmp.unlink()
             if best is None or err < best[0]:
                 best = (err, m, ws, seed)
+        if best is None and os.environ.get("ESTIMATE") == "1":
+            st = text.split()
+            print(f"  ESTIMATED {lid}: no take yet")
+            m = np.random.default_rng(1).normal(0, 1e-3, int((len(st) / 2.7 + 0.2) * SR))
+            return m, [{"w": w, "s": 0.05 + i / 2.7, "e": 0.05 + (i + 0.9) / 2.7} for i, w in enumerate(st)], text
         if best is None:
             raise SystemExit(f"no take of {lid} in {KIT}: run voice/make_shorts_voice.ps1")
         err, m, ws, pick = best
@@ -211,6 +220,25 @@ def voice_line(key: str) -> tuple[np.ndarray, list[dict], str]:
         sf.write(wav, m, SR, subtype="PCM_24")
     wj.write_text(json.dumps({"text": text, "pick": pick, "words": ws}, ensure_ascii=False), encoding="utf-8")
     return m, ws, text
+
+
+def part_of_line(m, heard, text, want):
+    """Only some words of a line: "quote" or [a, b). Cuts in the pause before the first and after the last word."""
+    st = text.split()
+    a, b = (next(i for i, w in enumerate(st) if w.startswith('"')), len(st)) if want == "quote" else want
+    if len(heard) != len(st):
+        raise SystemExit(f"cannot cut {text!r}: heard {[w['w'] for w in heard]}")
+    lo = 0.0 if a == 0 else (heard[a - 1]["e"] + heard[a]["s"]) / 2
+    hi = len(m) / SR if b == len(st) else (heard[b - 1]["e"] + heard[b]["s"]) / 2
+    # the quietest 10 ms within 0.15 s of each cut, so no word is clipped
+    env = uniform_filter1d(np.abs(m), int(0.01 * SR))
+    def quiet(x):
+        i, r = int(x * SR), int(0.15 * SR)
+        return max(0, i - r) + int(np.argmin(env[max(0, i - r): i + r]))
+    i0, i1 = (0 if a == 0 else quiet(lo)), (len(m) if b == len(st) else quiet(hi))
+    y = trim(m[i0:i1])
+    off = i0 / SR + max(0.0, (np.argmax(uniform_filter1d(np.abs(m[i0:i1]), int(0.01 * SR)) > 0.012 * env[i0:i1].max() + 1e-4) / SR) - 0.03)
+    return y, [{**w, "s": max(0.0, w["s"] - off), "e": w["e"] - off} for w in heard[a:b]], " ".join(st[a:b])
 
 
 def caption_words(text: str, heard: list[dict], dur: float) -> list[dict]:
@@ -296,6 +324,8 @@ def build(sh: dict) -> None:
         pre, gap = b.get("pre", 0.0), b.get("gap", SPEC.get("gap", 0.22))
         if b.get("v"):
             m, heard, text = voice_line(b["v"])
+            if b.get("words"):
+                m, heard, text = part_of_line(m, heard, text, b["words"])
             if b.get("radio") == "quote":  # only the quoted words go through the radio
                 qi = next(i for i, w in enumerate(text.split()) if w.startswith('"'))
                 q0 = heard[min(qi, len(heard) - 1)]["s"] - 0.06 if len(heard) == len(text.split()) else 0.0
@@ -381,10 +411,11 @@ def build(sh: dict) -> None:
 
     mix = music + beds + fx + voice[:, None].astype(np.float32)
     k = int(tail * 0.75 * SR)
-    mix[-k:] *= (np.linspace(1, 0, k, dtype=np.float32) ** 1.3)[:, None]
+    if k and not sh.get("hit"):
+        mix[-k:] *= (np.linspace(1, 0, k, dtype=np.float32) ** 1.3)[:, None]
     for _ in range(3):
         mix *= db(MASTER_LUFS - METER.integrated_loudness(mix.astype(np.float64)))
-        mix = limit(mix, CEILING_DB)
+        mix = limit(mix, sh.get("ceiling", CEILING_DB))
     L = METER.integrated_loudness(mix.astype(np.float64))
     tp = 20 * np.log10(np.max(np.abs(signal.resample_poly(mix.astype(np.float64), 4, 1, axis=0))))
     rest = lufs(music + beds + fx)
@@ -412,7 +443,7 @@ def build(sh: dict) -> None:
             a = bt["v"] + o.get("at", 0.0)
             overs.append({**o, "t0": round(a, 3), "dur": round(o.get("dur", (bt["end"] - a) + (tail if last else 0)), 3)})
     for p in pics:
-        if p.get("recon", "clip" in p or p.get("ai")):
+        if p.get("recon", "clip" in p or "plate" in p or p.get("ai")):
             if recon and abs(recon[-1][1] - p["t0"]) < 0.01:
                 recon[-1][1] = round(p["t0"] + p["dur"], 3)
             else:
@@ -420,9 +451,9 @@ def build(sh: dict) -> None:
 
     tl = {
         "id": sh["id"], "slug": sh["slug"], "fps": FPS, "duration": round(total, 3),
-        "context": sh["context"], "pinned": {"text": sh["pinned"], "endText": sh.get("endText", "Full story: tap the video link \u2193"), "endAt": round(total - tail + 0.2, 3)},
+        "context": sh.get("context", ""), "pinned": {"text": sh.get("pinned", ""), "endText": sh.get("endText", "Full story: tap the video link \u2193"), "endAt": round(total - tail + 0.2, 3)},
         "poll": sh.get("poll"), "pics": pics, "overs": overs, "captions": group_captions(sorted(words, key=lambda w: w["s"])),
-        "recon": recon, "audio": f"episodes/05/shorts_audio/{sh['slug']}.wav", "loop": True,
+        "recon": recon, "audio": f"episodes/05/shorts_audio/{sh['slug']}.wav", "loop": not sh.get("hit", False), "hit": bool(sh.get("hit")),
     }
     (HERE / "timelines").mkdir(exist_ok=True)
     (HERE / "timelines" / f"{sh['slug']}.json").write_text(json.dumps(tl, ensure_ascii=False, indent=1), encoding="utf-8")
