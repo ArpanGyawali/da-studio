@@ -268,3 +268,6 @@ creator approved on 25 Dec; the notes under B and C describe the wording before 
 - **Loop:** A has no tail and cuts straight back to frame 1.
 - **Credit for the upload text of A and C:** Photo: Rob Hodgkins, CC BY-SA 2.0.
 - Spec entries `a_hesalive`, `b_thebolt`, `c_alone` in `shorts_spec.json` (`"hit": true`).
+- **End mark (creator, 25 Dec):** WATCH THE FULL FILM (second line "True story · Flight 5390"), a bouncing arrow and a
+  SUBSCRIBE pill, over the moving picture for the last 3 to 4.5 s, same place in every Short (y 1236-1490). Captions
+  move up above it. Set the long film as the Short's Related video, or the arrow points at nothing.

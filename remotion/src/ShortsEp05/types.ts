@@ -33,6 +33,7 @@ export type Over05 = { t0: number; dur: number } & (
   | { stamp: true; y?: number } // TRUE STORY stamp: only over a real photograph
   | { real: string; y?: number } // "REAL PHOTO" label with its credit
   | { end: string } // source line at the end
+  | { endmark: string } // the channel's end mark: full-film tab (its second line) + SUBSCRIBE, over the moving picture
   | { transcript: string; who: string } // official transcript text; *...* = the words being read
 );
 

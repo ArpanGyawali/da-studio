@@ -154,7 +154,7 @@
         {"v": "new:fa4", "pics": [{"still": "holdWide", "x": 0.72, "zoom": 1.05, "ai": true, "dur": 1.9}, {"clip": "21_ARMS_a", "in": 0.0, "rate": 0.7, "x": 0.38}], "over": [{"tag": "AS THE STEWARD RECALLED IT IN 2005", "dur": 5.0}]},
         {"v": "ep:k21", "words": "quote", "pre": 0.12, "gap": 0.4, "pics": [{"still": "anklesClose", "x": 0.5, "zoom": 1.1, "push": [1.0, 1.14], "ai": true}]},
         {"v": "new:fa6", "pics": [{"still": "holdSide", "x": 0.5, "zoom": 1.05, "ai": true, "dur": 2.2}, {"still": "overRunway", "x": 0.4, "zoom": 1.05, "ai": true}], "over": [{"count": "22", "unit": "MINUTES", "at": 0.7, "dur": 1.5}, {"end": "From the official accident report", "at": 2.2}]},
-        {"v": "new:fa7", "pre": 0.1, "pics": [{"still": "captainBack", "x": 0.32, "zoom": 1.05, "grade": "warm", "ai": true}]},
+        {"v": "new:fa7", "pre": 0.1, "pics": [{"still": "captainBack", "x": 0.32, "zoom": 1.05, "grade": "warm", "ai": true}], "over": [{"endmark": "True story \u00b7 Flight 5390", "at": 0.0, "dur": 6}]},
         {"v": "new:fa8", "gap": 0.0, "pics": [{"plate": "ROOF", "in": 2.6, "shake": 5, "push": [1.16, 1.04]}]}
       ]
     },
@@ -190,7 +190,7 @@
         {"v": "new:fb3", "pics": [{"clip": "09_HANGAR_NIGHT_a", "in": 0.0, "x": 0.72, "dur": 1.7}, {"clip": "11_PIER_CAROUSEL_a", "in": 1.0, "x": 0.6, "dur": 1.7}, {"clip": "12_BOLTS_FINGERS_a", "in": 1.0, "x": 0.5}], "over": [{"big": "4 A.M.", "at": 1.7, "dur": 1.6}]},
         {"v": "new:fb4", "gap": 0.4, "pics": [{"still": "aerial", "x": 0.5, "zoom": 1.05, "ai": true, "dur": 1.2}, {"clip": "04_MIST_a", "in": 0.4, "x": 0.5}], "over": [{"big": "17,000 FT", "at": 0.0, "dur": 1.4}]},
         {"v": "new:fb5", "gap": 0.4, "pics": [{"clip": "17_STORE_POV_a", "in": 0.0, "x": 0.5, "dur": 2.5}, {"still": "counter", "x": 0.9, "zoom": 1.15, "ai": true, "dur": 2.0}, {"still": "palm", "x": 0.5, "zoom": 1.15, "ai": true}]},
-        {"v": "new:fb6", "gap": 0.1, "pics": [{"clip": "10_STORE_COUNTER_a", "in": 0.0, "x": 0.42, "dur": 1.3}, {"plate": "ROOF_VERTICAL_HQ", "in": 3.2, "shake": 4, "push": [1.03, 1.12], "x": 0.55, "grade": "dim"}], "over": [{"end": "From the official accident report", "at": 0.0}, {"question": "Would you have said it twice?", "at": 1.2}]}
+        {"v": "new:fb6", "gap": 0.1, "pics": [{"clip": "10_STORE_COUNTER_a", "in": 0.0, "x": 0.42, "dur": 1.3}, {"plate": "ROOF_VERTICAL_HQ", "in": 3.2, "shake": 4, "push": [1.03, 1.12], "x": 0.55, "grade": "dim"}], "over": [{"end": "From the official accident report", "at": 0.0}, {"question": "Would you have said it twice?", "at": 1.2}, {"endmark": "True story \u00b7 Flight 5390", "at": 1.25, "dur": 6}]}
       ]
     },
     {
@@ -228,7 +228,7 @@
         {"v": "ep:d11.2", "gap": 0.4, "pics": [{"still": "runwaySeat", "x": 0.25, "zoom": 1.3, "push": [1.0, 1.16], "ai": true}]},
         {"v": "ep:d13", "words": [0, 3], "gap": 0.7, "pics": [{"clip": "16_LANDING_a", "in": 0.0, "rate": 0.8, "mode": "fit", "zoom": 1.9, "x": 0.38}]},
         {"v": "ep:d15", "words": "quote", "radio": true, "gap": 0.45, "pics": [{"still": "overRunway", "x": 0.4, "zoom": 1.05, "ai": true}], "over": [{"tag": "RADIO TRANSCRIPT \u00b7 READ BY THE NARRATOR", "at": -0.1}]},
-        {"v": "new:fc7", "gap": 0.2, "pics": [{"plate": "ROOF_VERTICAL_HQ", "in": 3.0, "shake": 4, "push": [1.03, 1.12], "x": 0.55, "dur": 1.75}, {"still": "captainBack", "x": 0.32, "zoom": 1.05, "grade": "warm", "ai": true}], "over": [{"end": "From the official accident report", "at": 0.0}, {"big": "HE LIVED", "at": 1.75}]}
+        {"v": "new:fc7", "gap": 0.2, "pics": [{"plate": "ROOF_VERTICAL_HQ", "in": 3.0, "shake": 4, "push": [1.03, 1.12], "x": 0.55, "dur": 1.75}, {"still": "captainBack", "x": 0.32, "zoom": 1.05, "grade": "warm", "ai": true}], "over": [{"end": "From the official accident report", "at": 0.0}, {"big": "HE LIVED", "at": 1.75}, {"endmark": "True story \u00b7 Flight 5390", "at": 0.0, "dur": 6}]}
       ]
     }
   ]

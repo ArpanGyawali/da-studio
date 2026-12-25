@@ -329,6 +329,32 @@ const EndLine: React.FC<{ text: string }> = ({ text }) => {
   );
 };
 
+// The channel's end mark, same place in every Short: y 1236-1490, above YouTube's title rows (bottom 22 %) and left of
+// its buttons. The arrow points down to the lower left, where YouTube shows the linked video. Captions move up over it.
+const ENDMARK_TOP = 1236;
+const EndMark: React.FC<{ sub: string }> = ({ sub }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = frame / fps;
+  const k = interpolate(t, [0, 0.25], [0, 1], { ...clamp, easing: easeOut });
+  const bounce = Math.abs(Math.sin(t * Math.PI * 1.7)) * 16;
+  const pulse = interpolate(t, [0.9, 1.08, 1.35], [1, 1.09, 1], clamp);
+  return (
+    <div style={{ position: "absolute", left: Z.left, width: CAP_W - 14, top: ENDMARK_TOP, opacity: k, translate: `0px ${interpolate(k, [0, 1], [36, 0])}px`, fontFamily: FONT, whiteSpace: "nowrap" }}>
+      <div style={{ height: 144, borderRadius: 22, background: "#F4F7FA", boxShadow: "0 14px 40px rgba(0,0,0,0.6)", display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "center", color: "#0A121C" }}>
+        <div style={{ fontWeight: 900, fontSize: 68, lineHeight: 1.05, letterSpacing: -1 }}>WATCH THE FULL FILM</div>
+        <div style={{ fontWeight: 700, fontSize: 36, lineHeight: 1.2 }}>{sub}</div>
+      </div>
+      <div style={{ position: "absolute", left: 0, top: 156, width: "100%", height: 98, display: "flex", alignItems: "center", gap: 34 }}>
+        <svg width={104} height={98} viewBox="0 0 104 98" style={{ marginLeft: 40, overflow: "visible", filter: "drop-shadow(0 4px 10px rgba(0,0,0,0.8))" }}>
+          <path d="M36 0H68V36H96L52 80L8 36H36Z" transform={`translate(0 ${bounce})`} fill="#FFFFFF" stroke="#05080D" strokeWidth={5} strokeLinejoin="round" />
+        </svg>
+        <div style={{ height: 92, borderRadius: 46, background: "#E3141E", color: "#FFFFFF", padding: "0 54px", display: "flex", alignItems: "center", fontWeight: 900, fontSize: 56, letterSpacing: 1, scale: String(pulse), boxShadow: "0 10px 30px rgba(0,0,0,0.55)" }}>SUBSCRIBE</div>
+      </div>
+    </div>
+  );
+};
+
 // The report's own transcript wording on paper; the words between * * are the ones the narrator reads.
 const Transcript: React.FC<{ text: string; who: string }> = ({ text, who }) => {
   const frame = useCurrentFrame();
@@ -355,6 +381,7 @@ const OverView: React.FC<{ o: Over05 }> = ({ o }) => {
   if ("stamp" in o) return <Stamp y={o.y} />;
   if ("real" in o) return <RealLabel text={o.real} y={o.y} />;
   if ("end" in o) return <EndLine text={o.end} />;
+  if ("endmark" in o) return <EndMark sub={o.endmark} />;
   if ("transcript" in o) return <Transcript text={o.transcript} who={o.who} />;
   if ("question" in o) return <Question q={o.question} options={o.options} />;
   return null;
@@ -400,6 +427,8 @@ const Captions: React.FC<{ tl: Ep05ShortTimeline; hide: [number, number][] }> = 
   if (hide.some(([a, b]) => t >= a && t < b)) return null;
   const g = tl.captions.find((x) => t >= x.s && t < x.e);
   if (!g) return null;
+  const mark = tl.overs.find((o) => "endmark" in o);
+  const capBottom = mark && g.s >= mark.t0 - 0.1 ? ENDMARK_TOP - 30 : CAP_BOTTOM; // above the end mark
   const pop = interpolate(t - g.s, [0, 0.09], [0, 1], { ...clamp, easing: easeOut });
   let cur = -1;
   g.words.forEach((w, i) => {
@@ -407,7 +436,7 @@ const Captions: React.FC<{ tl: Ep05ShortTimeline; hide: [number, number][] }> = 
   });
   const radio = !!g.radio;
   return (
-    <div style={{ position: "absolute", left: Z.left, width: CAP_W, bottom: V.H - CAP_BOTTOM, display: "flex", justifyContent: "center", pointerEvents: "none" }}>
+    <div style={{ position: "absolute", left: Z.left, width: CAP_W, bottom: V.H - capBottom, display: "flex", justifyContent: "center", pointerEvents: "none" }}>
       <div
         style={{
           maxWidth: CAP_W,
