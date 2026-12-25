@@ -54,3 +54,4 @@ fc7|And the captain on the roof? He lived.
 fb1|This bolt is two-thirds of a millimetre too thin. It is about to throw a pilot halfway out of his jet.
 fb3|They were chosen the day before, at about four in the morning, matched by eye.
 fc1|His captain is outside the window. He has eighty-seven people on board, and nobody to help.
+fb4b|At seventeen thousand feet, the bolts give way, and the windscreen blows out.

@@ -271,3 +271,5 @@ creator approved on 25 Dec; the notes under B and C describe the wording before 
 - **End mark (creator, 25 Dec):** WATCH THE FULL FILM (second line "True story · Flight 5390"), a bouncing arrow and a
   SUBSCRIBE pill, over the moving picture for the last 3 to 4.5 s, same place in every Short (y 1236-1490). Captions
   move up above it. Set the long film as the Short's Related video, or the arrow points at nothing.
+- **Never the same words twice on screen (25 Dec):** an overlay's `says` in the spec takes those words out of the
+  captions. The last 3 s carry only the big words or question and the end mark; the report line comes earlier.

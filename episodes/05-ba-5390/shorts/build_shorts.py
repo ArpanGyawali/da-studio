@@ -11,6 +11,8 @@ narration line plus the pictures that run under it.
   ESTIMATE=1: a line with no take yet becomes silence of the likely length, so pictures can be built first
   pre / gap  silence before / after the line (s). pics: [{clip|still|comp|black, dur?}], none = the last picture goes on.
   over  overlays, timed from the line's first word: {big|count|tag|stamp|question, at, dur}
+        says "words" = the caption words this overlay already shows ("*" = the whole line): they leave the captions, and
+        the overlay stays up while they are spoken. Never the same words twice on screen.
   fx    effects: {src, at, peak|lufs, dur, fo, rate}; `at` is an anchor.
 Anchors: a number (s), or "b<N>s" beat start, "b<N>v" first word, "b<N>e" last word, with an optional +/- offset
 ("b4e+0.3"). Music, beds and gates use the same anchors.
@@ -441,6 +443,20 @@ def build(sh: dict) -> None:
             pt += d
         for o in b.get("over", []):
             a = bt["v"] + o.get("at", 0.0)
+            says = o.pop("says", None) if (o := dict(o)) else None
+            if says:
+                line = [w for w in words if w["beat"] == bi]
+                want = sum((norm(w["w"]) for w in line), []) if says == "*" else norm(says)
+                n = next(((i, j) for i in range(len(line)) for j in range(i + 1, len(line) + 1)
+                          if sum((norm(w["w"]) for w in line[i:j]), []) == want), None)
+                if n is None:
+                    raise SystemExit(f"{sh['id']} beat {bi}: overlay says {says!r}, not in the line")
+                gone = line[n[0]:n[1]]
+                end = a + o.get("dur", (bt["end"] - a) + (tail if last else 0))
+                a = min(a, gone[0]["s"] - 0.05)
+                a = max(a, 0.0)
+                o["dur"] = max(end, gone[-1]["e"] + 0.15) - a
+                words = [w for w in words if not any(w is g for g in gone)]
             overs.append({**o, "t0": round(a, 3), "dur": round(o.get("dur", (bt["end"] - a) + (tail if last else 0)), 3)})
     for p in pics:
         if p.get("recon", "clip" in p or "plate" in p or p.get("ai")):

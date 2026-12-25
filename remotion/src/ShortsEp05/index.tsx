@@ -24,7 +24,7 @@ export const ShortsEp05Compositions: React.FC = () => (
         width={V.W}
         height={V.H}
         fps={t.fps}
-        durationInFrames={Math.ceil(t.duration * t.fps)}
+        durationInFrames={Math.round(t.duration * t.fps)}
         defaultProps={{ timeline: t, mute: false }}
       />
     ))}
