@@ -203,3 +203,47 @@ picture mode `vert`), not a crop of the 16:9 clip. Two limits:
   windscreen. The shot carries the Reconstruction tag.
 
 A second new clip (`flow/hf_20261221_114203_….mp4`) is not used: the aircraft has engines under the wings.
+
+---
+
+## Fourth pass, 25 Dec 2026: three Shorts rebuilt as their own hits (wording approved by the creator, 25 Dec)
+
+Why: ① got 10 views in 14 hours with 60 % swiped away. New rules in the shorts-cutter skill ("A Short is its own
+hit, not a trailer"): payoff given, sharp first frame, idea inside 1.5 s, a twist, a loop, 25 to 40 s, and a bold
+true-story stamp in the first 3 seconds: **TRUE STORY · 10 JUNE 1990 · BRITISH AIRWAYS FLIGHT 5390**, one real item
+on screen (the AAIB bolt photograph, the real aircraft photograph, or the official transcript), and "From the
+official accident report" at the end. AI shots keep "Reconstruction".
+
+② stays as published/scheduled (the cliffhanger kind), as the comparison.
+
+### A. He's alive (replaces ①; new file `Ep05-Short-A-HesAlive.mp4`)
+1. (new) The man on the roof of this jet is alive. Nobody holding him knows it.
+2. (new) His windscreen blew out at seventeen thousand feet, and took him with it.
+3. (new) It is minus seventeen out there. His crew have him by the legs.
+4. (new) They believe he is dead. One says they will have to let him go.   [label: "As the steward recalled it in 2005"] (S15)
+5. (existing k21) "I'll never do that."   [same label]
+6. (new) They hold on for twenty-two minutes, all the way to the runway. (S1)
+7. (existing a04, second sentence, or new) Five months later, he was flying again. (S1, S7, S8, S15)
+8. (new, loop) Because the man on the roof of this jet…   [cut to frame 1]
+
+### B. The bolt (replaces ④; new file `Ep05-Short-B-TheBolt.mp4`)
+1. (new) This bolt is two-thirds of a millimetre too thin. It is about to throw a pilot out of his jet.
+2. (new) Ninety bolts hold his windscreen. Eighty-four are this one.
+3. (new) They were fitted two nights ago, at four in the morning, matched by eye.
+4. (new) At seventeen thousand feet, they let go.
+5. (new) One man told the engineer it was the wrong bolt. The engineer heard him. But he trusted his own eyes.
+6. (new) He was told once. Would you have said it twice?
+Real item: the AAIB photograph of the bolt heads, as frame 1 or inside the first 3 s. Fact-check line 1 ("throw a
+pilot out": he went half out; keep "out of his seat"/"out of his jet" only if fact-check passes it) and line 3
+("matched by eye", "about four in the morning").
+
+### C. Alone (replaces ③, cut to about 35 s; new file `Ep05-Short-C-Alone.mp4`)
+1. (new) His captain is outside the window. He has eighty-seven people behind him, and nobody to help.
+2. (existing/new) For about five minutes, he cannot hear the radio over the wind.
+3. (existing) "I am not familiar with Southampton."
+4. (existing) "Talk me down all the way. I need all the help I can get."   [official transcript on screen = the real item]
+5. (existing) Three miles. / He can see the runway. / The wheels touch.
+6. (existing) "Fantastic approach."
+7. (new twist) And the captain on the roof? He lived.
+Note: 87 is everyone on board including him; fact-check "eighty-seven people behind him" (may need "eighty-six" or
+"eighty-seven people on board").
