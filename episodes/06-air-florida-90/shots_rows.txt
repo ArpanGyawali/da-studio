@@ -1,47 +1,51 @@
 # id | type | asset | what is on screen | words on screen
-# types: A = AI clip (Reconstruction tag) · R = real photo, film or document · G = graphic · times are added by build_shots.py
-o01 | A | AI_01_ROPE_HITS_ICE | FRAME 0. A rope end and float ring slam onto broken ice at arm's length; rotor wash blows spray at the lens |
-o02 | A | AI_02_HAND_REACHES | From the water: one bare wet hand reaches past the ice edge for the rope. No face |
-o02 | G | RG_ROPE_DOWN | From the water looking up: the rope as a white line to a small dark helicopter |
-o03 | A | AI_03_SIX_FROM_ABOVE | Straight down from the air: black water in white ice, a torn piece of wreck, six small dark shapes, a helicopter shadow sliding over |
-o04 | A | AI_04_ROPE_SWINGS | The rope swings just above the water, close, low sun behind. TITLE rides here, 1.5 s, picture never stops | FLIGHT 90
+# types: A = AI clip (Reconstruction tag) · R = real photo, film or document · M = 3D model scene (tag: Model) · G = flat graphic · times are added by build_shots.py
+o01 | A | AI_01_ROPE_HITS_ICE | FRAME 0. A rope end and float ring slam onto broken ice at arm's length; spray hits the lens |
+o01 | A | AI_02_HAND_REACHES | From the water: one bare wet hand shoots out for it. No face |
+o02 | M | RIVER_UP | From the water, looking up: the rope climbs to a small dark helicopter in the snow |
+o02 | A | AI_02_HAND_REACHES | Later part: the fingertips touch the ring |
+o03 | M | RIVER_REVEAL | The camera rises off your light and turns: one light, three, SIX around a broken wreck |
+o03 | M | RIVER_HERO | The whole scene in one frame for the first time |
+o04 | A | AI_04_ROPE_SWINGS | The ring swings up to the lens and hangs there, waiting for an answer |
+o04 | A | AI_04_ROPE_SWINGS | It swings away. TITLE rides here, 1.5 s, picture never stops | FLIGHT 90
 o05 | A | AI_06_HELI_LOW | A small helicopter very low over the frozen river in snow, city bridge soft behind |
 o05 | G | RG_PLACE | Same shot, place stamp only | WASHINGTON · JANUARY 1982
 o06 | A | AI_05_HANDS_NUMB | Two hands on an ice edge; the fingers stop closing |
 o06 | G | RG_HAND_CLOCK | Outline hand, fingers dim one after another beside a running clock | MINUTES
 o07 | A | AI_06_HELI_LOW | Later part of the clip: it holds against the wind |
-o07 | G | RG_SHUTTLE | From above: helicopter mark goes river to bank and back, six marks waiting. The marks have no names |
+o07 | M | RIVER_TOP | Straight down: the helicopter crosses to the bank, and has to come all the way back |
+o07 | M | RIVER_TOP | Same move, closer: the lights in the water wait |
 o08 | A | AI_07_ROPE_TO_WRECK | The rope reaches hands and a wet sleeve among torn metal. No face | BASED ON THE RESCUERS' ACCOUNTS
 o09 | A | AI_08_HAND_OFF | The hands pass the ring across the gap to a second pair of hands |
 o09 | A | AI_08_HAND_OFF | Closer: his fingers open, hers close |
 o10 | A | AI_09_TOWED | From behind and above: a figure on a line is drawn through slush towards the bank |
 o10 | A | AI_10_HELI_TURNS | The helicopter tilts, turns and comes back towards us through the snow |
-o11 | G | RG_ROPE_DOWN | The rope alone falls through the frame, drawn, white on dark water; it stops and swings in the beat |
+o11 | M | RIVER_UP | The rope falls out of the white, straight at us; it stops and swings in the beat |
 o12 | A | AI_11_HAND_OFF_2 | From behind the man's shoulder: he pushes the ring away towards someone else |
 o13 | A | AI_10_HELI_TURNS | Later part: it comes back low, straight at us |
-o13 | G | RG_SHUTTLE | From above: the helicopter mark turns back; in the pause one mark in the river pulses. No count shown yet |
-o14 | A | AI_12_JET_IN_SNOW | A plain white 1980s twin-jet standing in heavy snow, engines running. No logo, no letters |
-o14 | G | RG_SEATS | Rows of small seat lights in the dark; six near the back are warm |
-o15 | G | RG_GAUGE | A round engine gauge out of the dark; the needle swings up and stops |
-o15 | G | RG_TWO_SEATS | Two pilot seats from behind, drawn; the right-hand one leans in |
+o13 | M | RIVER_LAST_LIGHT | In the pause: one light beside the wreck, alone in the frame. No count shown |
+o14 | M | CABIN_LIGHTS | MATCH CUT: that same light, same place in the frame, is now a seat light in a dark cabin. The camera pulls back: rows and rows of them, six near the tail burning warmer |
+o14 | M | JET_SNOW | Outside: a plain white jet in heavy snow, windows glowing. No logo, no letters |
+o15 | M | CABIN_LIGHTS | The camera flies up the aisle, through the cockpit door |
+o15 | M | GAUGE | It stops on one round dial. The needle swings up and stops |
 o16 | G | RG_TRANSCRIPT | One line only, sting underneath, then a hard cut | "That's not right." · OFFICIAL COCKPIT TRANSCRIPT
 c01 | A | AI_13_TAKEOFF_ROLL | Low beside the wheels: slush sprays, runway lights go by |
-c01 | G | RG_RUNWAY | Runway from the side, jet moving, clock running from 0. This strip stays for the whole chapter | 79 ON BOARD
+c01 | M | RUNWAY | From above and behind: the jet on the white runway, a clock running from 0 | 79 ON BOARD
 c02 | G | RG_TWO_SEATS | Plan of the cockpit: two seats, names once | CAPTAIN Larry Wheaton · FIRST OFFICER Roger Pettit
 c02 | A | AI_13_TAKEOFF_ROLL | Slush streams back past the lens |
-c03 | G | RG_GAUGE | Needle on the target mark | 2.04
-c03 | G | RG_RUNWAY | Same moment on the strip: the jet is barely moving |
-c04 | G | RG_RUNWAY | Two jets on the strip: where it should be, where it is. The real one is behind |
+c03 | M | GAUGE | The needle sits exactly on the target mark | 2.04
+c03 | M | RUNWAY | Smash to outside: the jet is barely moving |
+c04 | M | RUNWAY | A clear glass jet pulls out of the real one and races ahead: that is where it should be |
 c04 | A | AI_13_TAKEOFF_ROLL | A runway light goes by, too slowly |
 c05 | G | RG_TRANSCRIPT | Lines build on the voice, times beside them; needle still lit behind | 16:00:02 · 16:00:05
 c06 | G | RG_TRANSCRIPT | The captain's answer lands to the right | 16:00:09
-c07 | G | RG_RUNWAY | Speed 80. A green stopping line reaches well inside the runway | 80 KNOTS · CAN STOP
+c07 | M | RUNWAY | A green line shoots out in front of the wheels: they stop here. There is plenty of runway | 80 KNOTS · CAN STOP
 c08 | G | RG_TRANSCRIPT | Line lands; the strip keeps running in the beat | 16:00:10
 c09 | A | AI_13_TAKEOFF_ROLL | Later part of the clip: lights faster, nine quick ticks |
-c10 | G | RG_RUNWAY | Speed 120. The stopping line is shorter but still inside | 120 KNOTS · STILL CAN
+c10 | M | RUNWAY | The green line now ends close to the edge | 120 KNOTS · STILL CAN
 c11 | G | RG_TRANSCRIPT | Three words alone. Music gone | "I don't know." · 16:00:23
-c12 | G | RG_RUNWAY | The stopping line closes: grey |
-c12 | A | AI_14_NOSE_LIFTS | From behind: the jet lifts into white and is swallowed. Hold |
+c12 | M | RUNWAY | The green line slides off the end of the runway and goes out |
+c12 | M | RUNWAY | From behind: the nose lifts, and the jet is swallowed by white. Hold |
 c13 | G | RG_FOUR_TIMES | The four lines come back, stacked, one tick each | 4 TIMES
 c14 | G | RG_TWO_SEATS | The same two seats, now empty outlines, repeated in rows like a class | Fischer & Orasanu, 2000
 c15 | G | RG_ORDER_HINT | Left seat sends a straight arrow, right seat sends a curved one | ORDERS · HINTS
@@ -51,94 +55,94 @@ t01 | G | RG_CLOCK_BACK | Clock runs back from 15:59 to 15:10; snow falls upward
 t02 | R | halama_jefferson_015 | Jefferson Memorial and the frozen water, slow drift |
 t02 | G | RG_BOARD | A plain departure board: due 14:15, clock passing 15:10 | 14:15
 t03 | R | pexels_deicing | Spray over a wing, cropped so no modern aircraft shape shows. Stock, tagged | ILLUSTRATION
-t03 | A | AI_15_WING_SNOW | Fresh flakes land on a clean dark wing and stay |
-t04 | G | RG_WING_LAYER | Wing from the side; a white layer grows as the counter runs | 49 MIN
+t03 | M | WING | Fresh flakes land on a clean dark wing, and stay |
+t04 | M | WING | Along the wing at eye height: the snow line climbs as the counter runs, like a tide | 49 MIN
 t05 | G | RG_EIGHT_TWO | Snowflake tally: eight marks, then two | 8 · 2
-t06 | A | AI_15_WING_SNOW | Later part of the clip, wider: the wing is white |
+t06 | M | WING | From the cockpit window, along the wing: white, all the way |
 t06 | G | RG_TRANSCRIPT | The line builds; an inch scale fills to between a quarter and a half | 15:47:46
-t07 | G | RG_EXHAUST | From above: the jet noses up behind another; warm air blows over its wings, snow melts, runs, freezes again |
-t08 | G | RG_EXHAUST | A manual line slides in; the gap between the two jets stretches to where it should be | KEEP A GREATER DISTANCE
+t07 | M | EXHAUST | Behind another jet: warm air ripples over the wing, the snow melts, runs back, and freezes into ridges |
+t08 | M | EXHAUST | The camera cranes up: the two jets are far too close. The gap opens to where it should be | KEEP A GREATER DISTANCE
 t09 | G | RG_CHECKLIST | A checklist, items ticking by, stops on one | ANTI-ICE
 t10 | R | ntsb_appendix_g | The real FBI page from the report, one phrase lit | FBI REPORT, 1982
-t11 | G | RG_SWITCH | One switch, one word. Nothing else moves but frost at the edge. Music gone | OFF
+t11 | M | SWITCH | One switch, one word. Frost creeps in from the edge of the frame. Music gone | OFF
 f01 | G | RG_CONTROL_SHAKE | The control column drawn from the side, shaking; it does not stop until f05 | STALL WARNING
-f01 | A | AI_14_NOSE_LIFTS | Last seconds of the clip: grey shape, nose too high, sinking |
+f01 | M | JET_SNOW | A grey shape in the white, nose too high, sinking |
 f02 | G | RG_TRANSCRIPT | ALL five calls with their times, including "We only want five hundred" | 16:00:45 to 16:00:55
-f03 | G | RG_RIVER_MAP | Map from the report: runway, river, bridge; the jet's line crosses the water | 24 SECONDS
+f03 | M | RIVER_FLIGHT | From the jet's own path: snow, then black water below, then a line of lamps ahead: a bridge | 24 SECONDS
 f04 | G | RG_TRANSCRIPT | The line alone, frame trembling | 16:01:00
 f05 | G | RG_TRANSCRIPT | Three words. Cut to white, no sound. No impact is shown | 16:01:01
-f06 | G | RG_WHITE | White slowly becomes snow over ice | AIR FLORIDA FLIGHT 90 · 13 JANUARY 1982
-f07 | G | RG_BRIDGE_PLAN | Plan of the bridge: seven vehicle marks, a gap in the rail; no crash shown | 7 VEHICLES · 4 PEOPLE
+f06 | M | CABIN_LIGHTS | In the white: 79 small lights appear, and go out like breath on glass. Six stay | AIR FLORIDA FLIGHT 90 · 13 JANUARY 1982
+f07 | M | RIVER_BRIDGE | Slow along the bridge: a gap in the rail, snow falling through it. No crash shown | 7 VEHICLES · 4 PEOPLE
 f07 | R | usace_7241 | The real river ice, cropped so no boats show, days later. Ice sound closes | THE RIVER, JANUARY 1982
-s01 | G | RG_TAIL | Drawn from the bank: a broken tail stands out of the ice in falling snow |
-s01 | A | AI_03_SIX_FROM_ABOVE | Unused opening seconds, higher: the shapes are tiny |
-s02 | G | RG_CABIN | Side cutaway of the jet; only the tail rows stay lit; six marks come out | 6
-s03 | G | RG_SIX | Six plain marks around the wreck; one gets a name | JOE STILEY, PASSENGER
-s04 | G | RG_SIX | Second mark lights | KELLY DUNCAN, FLIGHT ATTENDANT
+s01 | M | RIVER_HERO | No helicopter now. Only the tail, the snow, and silence |
+s01 | M | RIVER_LOW | At water height: a light comes up, breathing |
+s02 | M | RIVER_REVEAL | One after another, six lights come up around the wreck |
+s03 | M | RIVER_LOW | One light burns next to a piece of metal; it gets a name | JOE STILEY, PASSENGER
+s04 | M | RIVER_LOW | Second light | KELLY DUNCAN, FLIGHT ATTENDANT
 s05 | A | AI_16_VEST_PACKET | Stiff wet fingers fail on a sealed plastic packet; it is pulled up towards the mouth, face out of frame |
-s06 | G | RG_VEST | A yellow vest moves from one mark to another, then fills with air in the beat |
-s07 | G | RG_SIX | The mark that gave it stays lit a little warmer |
+s06 | M | RIVER_LOW | She pushes the yellow vest across the black water; her own light drops a little, the other one grows. It fills with air in the beat |
+s07 | M | RIVER_LOW | Hold on the light that gave it away |
 s08 | A | AI_17_MAN_ON_LINE | From behind: a man with a line round him walks into slabs of ice | ROGER OLIAN
 s09 | A | AI_17_MAN_ON_LINE | Later part: he drags himself between two slabs; the line goes tight |
-s10 | G | RG_SIX | From above: his mark stops short of the six. One mark holds tighter |
+s10 | M | RIVER_TOP | From above: his light on its thin line stops just short. One light in the water flares |
 s11 | G | RG_BOATS | Fire boat meets ice and stops; the airport boat slides sideways | NEVER TESTED ON ICE
-s12 | G | RG_SIX | One mark sits inside the wreck outline, not beside it. No name | ?
+s12 | M | RIVER_LOW | The camera goes round the torn edge: one light is not beside the wreck, it is INSIDE it. No name | ?
 s12 | G | RG_DESCRIPTION | An empty portrait frame: two words arrive, nothing else | MOUSTACHE · BALDING
-s13 | G | RG_SIX | A thin line joins that mark and Stiley's; a clock counts | 20 MIN · AS STILEY TOLD IT
-s14 | G | RG_SIX | The line between them flickers |
+s13 | M | RIVER_LOW | Two lights near each other in the dark; a clock counts | 20 MIN · AS STILEY TOLD IT
+s14 | M | RIVER_LOW | Closer on the light inside. It flickers. It knows something we do not |
 s15 | R | usace_7241 | The same ice, a different crop, still and grey. Second and last use | THE RIVER, JANUARY 1982
-s15 | G | RG_SNOW_SOUND | Falling snow starts to bend: rotor wash before we see anything |
+s15 | M | RIVER_HERO | In the pause the falling snow starts to blow sideways. The water shivers. Then the searchlight |
 w01 | A | AI_18_ROTOR_STARTS | A small helicopter on a snowy pad, blades still, one figure walking away from it | DON USHER, 31 · GENE WINDSOR, 41
 w02 | G | RG_PHONE | A 1980s desk phone, ringing; the words build | AS USHER REMEMBERS IT
 w03 | G | RG_VISIBILITY | From the cockpit height: a circle of sight closes in to 400 m; three empty boxes tick by | 400 M
 w04 | A | AI_18_ROTOR_STARTS | Later part: in the beat the blades begin to turn |
-w05 | A | AI_19_BETWEEN_FEET | Looking down between two boots through a curved window; white ground slides by |
-w06 | G | RG_RIVER_MAP | Same map: helicopter mark arrives over the river | 21 MIN AFTER
+w05 | M | RIVER_FLIGHT | Looking down between two boots through a curved window; white ground slides by |
+w06 | M | RIVER_FLIGHT | Low over the ice, following the river, until six lights come out of the snow | 21 MIN AFTER
 w07 | G | RG_KIT | Three objects laid out: rope, strap, pool ring; a knot ties them together |
-w08 | G | RG_SIX | The rope mark drops to the one inside the wreck |
+w08 | M | RIVER_HERO | The rope comes down past the others, to the light inside the wreck |
 w09 | A | AI_08_HAND_OFF | CALLBACK to the opening, two seconds, slower |
-w10 | G | RG_PASS | The rope mark goes from him to the flight attendant; a small yellow vest shows what she gave | BASED ON THE RESCUERS' ACCOUNTS
-w11 | G | RG_PASS | Her mark again: the line back to the one who gave her the rope is blank |
-w12 | G | RG_SHUTTLE | Her mark reaches the bank and turns warm; the helicopter mark comes back |
-w13 | G | RG_PASS | The rope mark goes from him to Stiley |
+w10 | M | RIVER_LOW | THE PASS: the ring crosses the gap. His light drops a little, hers grows. A small yellow vest shows what she gave | BASED ON THE RESCUERS' ACCOUNTS
+w11 | M | RIVER_LOW | Her light pulls away; behind it his is out of focus, already hard to see |
+w12 | M | RIVER_TOP | From above: one light reaches the bank and turns gold. The helicopter comes back |
+w13 | M | RIVER_LOW | THE PASS again, from behind his light: the ring goes to Stiley. His own light is lower now |
 w14 | G | RG_QUOTE | The words alone over dark water | "I've never seen one with that commitment." · GENE WINDSOR, TIME, 1982
-w15 | G | RG_THREE_ON_LINES | From above: two marks on one line, one on the other |
+w15 | M | RIVER_TOP | Three lights leave the wreck together, two of them on one line |
 w16 | A | AI_09_TOWED | Later part: slabs, spray, the line jerking |
-w17 | G | RG_THREE_ON_LINES | Two marks drop off, one after the other |
-w18 | G | RG_SCORE | Bank side: three warm marks |
-w19 | G | RG_SCORE | Three on the bank, three in the water. Hold still | 3 · 3
+w17 | M | RIVER_TOP | The line snaps straight: two lights are left behind in the black, one, then the other |
+w18 | M | RIVER_BANK | On the snow: three gold lights |
+w19 | M | RIVER_TOP | The widest view so far. Hold still | 3 · 3
 w20 | A | AI_20_RING_SLIPS | A float ring in slush; stiff hands touch it and it slides away. No face |
 w21 | A | AI_21_COAT_AND_WATER | A coat drops on snow; a man in shirtsleeves goes into the water, from behind | LENNY SKUTNIK, 28
 w22 | R | skutnik_with_nancy_reagan | The real man, thirteen days later, slow push | LENNY SKUTNIK, 26 JANUARY 1982
-w23 | A | AI_22_SKIDS_UNDER | Helicopter skids sink under grey water |
+w23 | M | RIVER_LOW | At water height: the skids come down, touch, and go under |
 w24 | A | AI_23_ON_THE_SKID | From behind: a man stands on the skid, bends, hands under someone's arms. Faces hidden |
 w25 | A | AI_24_CORD | Very close: a thin curled helmet cord pulls straight. Hold on it in the beat | AS USHER TOLD IT, 2016
-w26 | G | RG_SCORE | Five warm marks on the bank; one left in the water | 5
-r01 | A | AI_25_EMPTY_ICE | Low and slow over ice and black water, looking. Three seconds with no words |
-r02 | G | RG_SIX | The wreck outline has turned. The mark is not there |
+w26 | M | RIVER_BANK | Five gold lights. Behind them, far out, one small orange one | 5
+r01 | M | RIVER_FLIGHT | Low and slow over ice and black water, searchlight sweeping, looking. Three seconds with no words |
+r02 | M | RIVER_HERO | The hero frame from the opening, same camera. The wreck has rolled. The light is not there |
 r03 | A | AI_04_ROPE_SWINGS | CALLBACK: the empty rope over the water, no music, held |
-r04 | G | RG_SHUTTLE | The whole rescue from above, run again in four seconds | 13 MINUTES
-r05 | A | AI_25_EMPTY_ICE | Last seconds of the clip: the helicopter shadow leaves the ice |
+r04 | M | RIVER_TOP | The whole rescue again from above in four seconds, light by light; it ends on black water | 13 MINUTES
+r05 | M | RIVER_BANK | The empty rope is pulled up out of the frame |
 g01 | R | navy_dive_team_1976e6 | Real divers in a raft on the ice | NAVY DIVERS, JANUARY 1982
 g01 | R | usace_7237 | Real military helicopter searching by the bridge (not Eagle One, days later) | THE SEARCH, JANUARY 1982
 g01 | R | usace_7239 | The real tail lifted at dusk, slow tilt | THE RECOVERY, JANUARY 1982
-g02 | G | RG_PROBE | Cutaway of the engine nose; a small tube; ice closes it |
-g03 | G | RG_GAUGE | Needle on 2.04; a ghost needle drops to the truth | SHOWN 2.04 · REAL 1.70
-g04 | G | RG_FOUR_GAUGES | Four smaller gauges light up, all low |
+g02 | M | PROBE | Into the engine's mouth to a tube as thin as a pencil; ice grows over the hole until it shuts |
+g03 | M | GAUGE | The same dial as the opening. Now a ghost needle falls out of the needle: this is the truth | SHOWN 2.04 · REAL 1.70
+g04 | M | GAUGE | Pull back: four small dials beside it. All of them had been low the whole time |
 g05 | G | RG_TRANSCRIPT | The line from the opening, now steady | "That's not right."
-g06 | G | RG_LIGHTS | 78 lights; four on the bridge, 74 below; 73 dim | 78
-g07 | G | RG_LIGHTS | One of the 74 stays lit through the hold | 74 - 73 = 1
+g06 | M | CABIN_LIGHTS | The cabin lights again; most go grey, gently, row by row | 78
+g07 | M | CABIN_LIGHTS | One is still burning. The camera goes to it and stays | 74 - 73 = 1
 n01 | R | usace_7230 | Real divers and raft, slow pull back | THE SEARCH, JANUARY 1982
 n01 | G | RG_NEWSPAPER | Plain type on newsprint, no real front page: the word "unknown" repeats |
 n02 | G | RG_DESCRIPTION | Three words appear one by one where a portrait should be; the portrait stays empty | MIDDLE-AGED · BALDING · MOUSTACHE
-n03 | G | RG_LIGHTS | The one light again |
+n03 | M | CABIN_LIGHTS | That one light |
 n04 | G | RG_PHOTO_DOWN | A photograph face down on a table, a hand nearby. It is never turned over |
 n05 | G | RG_PHOTO_DOWN | The hand draws back |
 n06 | G | RG_DESCRIPTION | The three words, and a fourth that does not match | GREY BEARD
 n07 | G | RG_HOSPITAL | A hospital window, snow outside, from behind a bed rail |
-n08 | G | RG_PASS | The rope passes from the opening replay, then one line crosses out "again and again" |
+n08 | M | RIVER_LOW | THE PASS, replayed; it freezes before the ring leaves his side |
 n09 | G | RG_QUOTE | The words alone | "I'm strapped in and I can't move." · AS JOE STILEY REMEMBERED IT, UPI, 1982
-n10 | G | RG_PASS | Two marks together push a line towards a third |
+n10 | M | RIVER_LOW | It runs again another way: two lights push a line together towards a third |
 n11 | G | RG_TWO_WORDS | Two words, neither brighter | HERO · TRAPPED
 n12 | R | sotu_1982 | Real film: the President at the podium, 40:33 on, framed as film | 26 JANUARY 1982
 n12 | R | skutnik_with_nancy_reagan | The real gallery photograph, second and last use |
@@ -146,12 +150,12 @@ n13 | R | sotu_1982 | The applause goes on; slow push into an empty part of the 
 n14 | G | RG_LETTER | An envelope, handwritten address to the White House, no name shown |
 n15 | R | halama_whitehouse_019 | The White House in snow | WASHINGTON, JANUARY 1982
 n15 | G | RG_MEDAL | The Gold Lifesaving Medal, redrawn, turning to its blank back | JUNE 1983
-n16 | G | RG_NAME | The name is set on the empty portrait frame, letter by letter. No photograph | ARLAND D. WILLIAMS JR. · 46
+n16 | M | RIVER_LAST_LIGHT | On the black water where it went out, the sixth light comes back on. His name sets beside it, letter by letter | ARLAND D. WILLIAMS JR. · 46
 n17 | R | river_ice_aerial | Still dark water between ice, cropped to the ice. Two seconds of nothing | ILLUSTRATION
 n18 | G | RG_QUOTE | The citation's words, one phrase lit | COAST GUARD CITATION, 6 JUNE 1983
 n19 | G | RG_QUOTE | The next phrase lit | "passed it on"
-n20 | G | RG_TWO_WORDS | The two words from n11 move together and overlap |
-n21 | G | RG_LAST_PASS | One drawn hand holds the rope. It opens. The rope leaves the frame in the beat |
+n20 | M | RIVER_LOW | Both versions of the pass on top of each other. They fit |
+n21 | M | RIVER_LAST_LIGHT | The ring rests against his light. Then it moves off, and leaves the frame in the beat |
 l01 | G | RG_HANDS_CHAIN | A rope moves through several pairs of drawn hands |
 l02 | G | RG_FIFTY_ONE | 51 small medals fill the frame | Rand & Epstein, 2014
 l03 | G | RG_FIFTY_ONE | 47 of the 51 turn warm | 92% · INSTINCT
@@ -161,9 +165,9 @@ a01 | R | usace_7244 | Real recovery picture, wide |
 a01 | G | RG_KIT | The pool ring from w07 is replaced by a proper net | A RESCUE NET
 a02 | R | pexels_river_ice | Water moving under ice. Nothing else on screen. No names, no picture of the family | ILLUSTRATION
 a03 | A | AI_10_HELI_TURNS | Unused first seconds: the helicopter goes away into snow |
-a04 | G | RG_RIVER_MAP | The same map in calm colours; the bridge line lights and takes a name | ARLAND D. WILLIAMS JR. MEMORIAL BRIDGE
+a04 | M | RIVER_BRIDGE | Along the same bridge, calm; the lamps come on one by one, and the last one is warm | ARLAND D. WILLIAMS JR. MEMORIAL BRIDGE
 a04 | G | RG_REWIND | THE REWIND, 3 s, no words: medal, empty rope, skids, white, gauge, rope on ice |
 e01 | A | AI_01_ROPE_HITS_ICE | CALLBACK: frame 0 again, slower |
-e02 | A | AI_03_SIX_FROM_ABOVE | CALLBACK: the six shapes from above |
+e02 | M | RIVER_REVEAL | CALLBACK: six lights again, but you are one of them |
 e03 | A | AI_02_HAND_REACHES | CALLBACK: the hand, open, not yet on the rope |
-e04 | G | RG_QUESTION | The rope swings, still. Then the question. Then the memorial card, 5 s, silent, then the end screen | DO YOU PASS IT ON?
+e04 | A | AI_04_ROPE_SWINGS | CALLBACK: the ring hangs in front of the lens, as at o04. Then the question. Then the memorial card, 5 s, silent, then the end screen | DO YOU PASS IT ON?

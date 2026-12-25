@@ -44,3 +44,7 @@ Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retent
 - **25 Dec: the creator chose Gemini 3.8 Flash TTS, voice Algenib** (tested against Charon, Gacrux and the current voice). Two takes of
   every line with `voice/gemini_tts.py`, then `pick_ep06.py` and `assemble_ep06.py`. Watch the exact cockpit quotes: it dropped "Ah" once.
   The Spartan kit is a spare. Waiting for `GEMINI_API_KEY` in `da-studio/.env`; the creator checks the plan's terms for monetised use.
+- **25 Dec, waiting for the creator's paid Gemini key.** Then: `gemini_passages.py record`, two takes, `cut`, `pick_ep06.py`, `assemble_ep06.py`.
+  Check first that the passages sound like one person; listen to the cockpit quotes.
+- **25 Dec, picture plan rebuilt.** Blender 3D sets carry the film (`visuals/blender/river.py` is the first), "lights are lives" is the silent
+  storyline, AI clips are cut to 18 (`flow/AI_CLIPS_PROMPTS.md`). Laptop renders are tests only; full frames go to Spartan.

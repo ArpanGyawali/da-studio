@@ -32,7 +32,7 @@ for i in ids:
 tot = sum(kinds.values())
 head = (H / "shots_head.md").read_text(encoding="utf-8")
 led = ["", "## Ledger", "", "| asset | rows |", "| --- | --- |"] + [f"| {a} | {c} |" for a, c in sorted(uses.items())]
-mix = f"**{n} rows, {mmss(tot)}** (from `{tl_file.name}`). Real {100*kinds['R']/tot:.0f} %, graphics {100*kinds['G']/tot:.0f} %, AI {100*kinds['A']/tot:.0f} %. AI clips: {len([a for a in uses if a.startswith('AI_')])}."
+mix = f"**{n} rows, {mmss(tot)}** (from `{tl_file.name}`). Real {100*kinds['R']/tot:.0f} %, 3D model {100*kinds['M']/tot:.0f} %, flat graphics {100*kinds['G']/tot:.0f} %, AI {100*kinds['A']/tot:.0f} %. AI clips: {len([a for a in uses if a.startswith('AI_')])}."
 warn = "**Rows to cut inside, because they hold too long:** " + (", ".join(long) or "none") + "."
 (H / "shots.md").write_text(head.replace("{{MIX}}", mix).replace("{{LONG}}", warn) + "\n".join(body + led) + "\n", encoding="utf-8", newline="\n")
 print(mix); print(warn)
