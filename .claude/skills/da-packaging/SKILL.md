@@ -59,3 +59,14 @@ Rules in force: `docs/production_playbook.md`, "Thumbnails and titles" 1 to 11. 
 
 - Choosing the lead title and the test order (give a recommendation).
 - A picture is more brutal than the last one published.
+
+## Say it is a true story, and which one (creator, 25 Dec 2026)
+
+AI-looking pictures make strangers assume the story is invented and scroll past. So the package itself must say it
+is real:
+- **Title:** carries a real anchor: "True Story", the flight, ship or place name, or the year. The searched name
+  ("Flight 5390") also brings search traffic. The hook still comes first, inside the first 40 characters.
+- **Thumbnail:** a small bold stamp such as "TRUE STORY · 1990" in a corner, in the same place every episode so it
+  becomes the channel's mark. It counts outside the 0-3 hook words. It says the story is true; it never says or
+  implies the picture is a real photograph.
+- Where a strong real photograph exists and we have the rights, test a version built on it against the AI still.
