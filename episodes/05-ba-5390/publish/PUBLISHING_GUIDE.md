@@ -333,3 +333,7 @@ for the long video.
 | ④ Say it again |  |  |  |  |  |  |
 
 A Short under ~50 % "viewed" means the next one gets a new opening before it goes up.
+
+## Update 25 Dec 2026: true-story packaging (approved by the creator)
+- New long-video title: `A Pilot Was Sucked Halfway Out at 17,000 ft | True Story, Flight 5390` (replaces the live title, which has a typo inside "They").
+- Stamped thumbnails for the test: `visuals/thumbs/Thumb05-D1-TrueStory.jpg` and `Thumb05-E1-TrueStory.jpg` (copies in the desktop folder `upload_ep05`). Changing them restarts Test & compare.
