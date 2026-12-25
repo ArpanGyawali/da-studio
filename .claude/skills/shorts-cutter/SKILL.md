@@ -85,3 +85,27 @@ Worked example: episode 05, `episodes/05-ba-5390/shorts/` (`shorts_spec.json` â†
 - The plan (which moments, how many, the endings) is ready: before any recording or building.
 - A key image needs a vertical clip (give the 9:16 prompt).
 - A new line states something the sources do not carry word for word.
+
+## A Short is its own hit, not a trailer (creator, 25 Dec 2026: overrides anything above that conflicts)
+
+Why: episode 05's first Short got 10 views in 14 hours with 60 % swiped away. The feed only spreads a Short that
+people stay on and replay; almost nobody leaves the feed for a long video because a Short withheld its ending. So a
+Short is built to go viral on its own, and the long video gains from the reach, not from a tease.
+
+- **Give the payoff.** Every Short tells a whole small story with its own ending and its own twist. No cliffhanger
+  that sends people elsewhere for the answer. The long video is offered as "there is more", never as the answer.
+- **One bold idea per Short,** each a different angle on the story: the whole event in 30 seconds; the tiny cause;
+  the impossible task; the myth everyone believes. Not four cuts of the same scene.
+- **Frame one is the best picture we own, and it is sharp.** Never an enlarged low-resolution clip. Use the strongest
+  still or clip of the episode (thumbnail stills included, with movement added), with 3 to 5 huge words on it.
+- **The idea lands inside 1.5 seconds,** in the first spoken sentence and on screen. No scene-setting, date or place.
+- **Something changes every 2 to 3 seconds:** a new shot, a number, a word, a sound.
+- **A twist after the midpoint** that turns what the viewer believed, and a last line that surprises.
+- **The end loops:** the final line or picture leads back into the first, so a replay feels natural.
+- **25 to 40 seconds.** Cut every line that is not danger, number or turn.
+- **Facts stay exact,** recollections labelled on screen, "Reconstruction" on AI shots, nothing passed off as a real
+  photo. Bold is not loose with the truth.
+- **Judge by the feed's own number:** "stayed to watch" versus "swiped away" at 24 h. Under 60 % stayed means the
+  next Short gets a new first two seconds before it goes out. Log each Short's figure in `analytics.md`.
+- A Short that fails may be replaced: build the new version, publish it as a new Short, then make the old one
+  private. Do not delete before the new one is live.
