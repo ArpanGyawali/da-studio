@@ -41,4 +41,6 @@ Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retent
 - **24 Dec, later:** `script.md` is now v2 (outside review applied, full fact-check in `factcheck.md`, line ids renumbered with no gaps). No spoken subscribe line in this episode. Waiting for the creator's wording approval, then shots, voice kit and AI prompts.
 - **24 Dec, wording approved by the creator.** Voice kit built (`SPARTAN_NARRATION.md`; 139 pieces). `shots.md` drafted: edit
   `shots_rows.txt`, then run `build_shots.py` (re-run with the real timeline after the voice is back).
-- Open choice: VoxCPM2 on Spartan (the channel's voice so far) or Gemini 3.8 Flash TTS (`voice/gemini_tts.py`, not run yet: no key).
+- **25 Dec: the creator chose Gemini 3.8 Flash TTS, voice Algenib** (tested against Charon, Gacrux and the current voice). Two takes of
+  every line with `voice/gemini_tts.py`, then `pick_ep06.py` and `assemble_ep06.py`. Watch the exact cockpit quotes: it dropped "Ah" once.
+  The Spartan kit is a spare. Waiting for `GEMINI_API_KEY` in `da-studio/.env`; the creator checks the plan's terms for monetised use.
