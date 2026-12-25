@@ -227,9 +227,9 @@ official accident report" at the end. AI shots keep "Reconstruction".
 8. (new, loop) Because the man on the roof of this jet…   [cut to frame 1]
 
 ### B. The bolt (replaces ④; new file `Ep05-Short-B-TheBolt.mp4`)
-1. (new) This bolt is two-thirds of a millimetre too thin. It is about to throw a pilot out of his jet.
+1. (new) This bolt is two-thirds of a millimetre too thin. It is about to throw a pilot halfway out of his jet.
 2. (new) Ninety bolts hold his windscreen. Eighty-four are this one.
-3. (new) They were fitted two nights ago, at four in the morning, matched by eye.
+3. (new) They were chosen the day before, at about four in the morning, matched by eye.
 4. (new) At seventeen thousand feet, they let go.
 5. (new) One man told the engineer it was the wrong bolt. The engineer heard him. But he trusted his own eyes.
 6. (new) He was told once. Would you have said it twice?
@@ -238,7 +238,7 @@ pilot out": he went half out; keep "out of his seat"/"out of his jet" only if fa
 ("matched by eye", "about four in the morning").
 
 ### C. Alone (replaces ③, cut to about 35 s; new file `Ep05-Short-C-Alone.mp4`)
-1. (new) His captain is outside the window. He has eighty-seven people behind him, and nobody to help.
+1. (new) His captain is outside the window. He has eighty-seven people on board, and nobody to help.
 2. (existing/new) For about five minutes, he cannot hear the radio over the wind.
 3. (existing) "I am not familiar with Southampton."
 4. (existing) "Talk me down all the way. I need all the help I can get."   [official transcript on screen = the real item]
@@ -247,3 +247,7 @@ pilot out": he went half out; keep "out of his seat"/"out of his jet" only if fa
 7. (new twist) And the captain on the roof? He lived.
 Note: 87 is everyone on board including him; fact-check "eighty-seven people behind him" (may need "eighty-six" or
 "eighty-seven people on board").
+
+Fact-check of the fourth pass (25 Dec): `FACTCHECK_PASS4.md`. B1, B3 and C1 above carry the corrected wording the
+creator approved on 25 Dec; the notes under B and C describe the wording before the fix. Voice ids: `fa1`–`fa8`,
+`fb1`–`fb6`, `fc1`, `fc2`, `fc7` in `voice/lines_shorts.txt`.

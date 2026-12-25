@@ -37,7 +37,7 @@ s6b|The engineer who fitted them went to the parts store first, at about four in
 s6c|And you know this windscreen takes a different bolt. So you tell him.
 s4g|They hold on, as the co-pilot takes the jet down. Then, on the way down, something moves in the steward's hands.
 # Added 25 Dec 2026 (fourth pass: Shorts A, B, C; wording approved by the creator 25 Dec; fact-check in shorts/FACTCHECK_PASS4.md).
-# Three takes each (seeds 3007, 3011, 3019). fb1, fb3 and fc1 are held until their wording is confirmed.
+# Three takes each (seeds 3007, 3011, 3019). fb1, fb3 and fc1: wording corrected after the fact-check, approved by the creator 25 Dec.
 fa1|The man on the roof of this jet is alive. Nobody holding him knows it.
 fa2|His windscreen blew out at seventeen thousand feet, and took him with it.
 fa3|It is minus seventeen out there. His crew have him by the legs.
@@ -51,3 +51,6 @@ fb5|One man told the engineer it was the wrong bolt. The engineer heard him. But
 fb6|He was told once. Would you have said it twice?
 fc2|For about five minutes, he cannot hear the radio over the wind.
 fc7|And the captain on the roof? He lived.
+fb1|This bolt is two-thirds of a millimetre too thin. It is about to throw a pilot halfway out of his jet.
+fb3|They were chosen the day before, at about four in the morning, matched by eye.
+fc1|His captain is outside the window. He has eighty-seven people on board, and nobody to help.
