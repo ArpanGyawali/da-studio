@@ -16,7 +16,9 @@ def args(shots):
     ap.add_argument("out"); ap.add_argument("--shot", choices=list(shots), required=True); ap.add_argument("--still", type=float, default=-1)
     ap.add_argument("--w", type=int, default=960); ap.add_argument("--samples", type=int, default=32); ap.add_argument("--threads", type=int, default=0)
     ap.add_argument("--step", type=int, default=1); ap.add_argument("--first", type=int, default=0); ap.add_argument("--last", type=int, default=10 ** 6)
-    ap.add_argument("--gpu", action="store_true"); return ap.parse_args(sys.argv[sys.argv.index("--") + 1:])
+    ap.add_argument("--gpu", action="store_true"); ap.add_argument("--secs", type=float, default=0); a = ap.parse_args(sys.argv[sys.argv.index("--") + 1:])
+    if a.secs: shots[a.shot] = a.secs   # a longer or shorter version of the same shot
+    return a
 
 
 def reset(seed=90):
@@ -82,7 +84,7 @@ def line(name, pts, r, m, parent=None):
 def light(kind, loc, energy, color, parent=None, **k):
     d = bpy.data.lights.new(kind, kind); d.energy = energy; d.color = color
     for a, v in k.items(): setattr(d, a, v)
-    o = link(bpy.data.objects.new(kind, d), parent); o.location = loc; o.visible_camera = False; o.visible_glossy = kind == "SPOT"; return o
+    o = link(bpy.data.objects.new(kind, d), parent); o.location = loc; o.visible_camera = False; o.visible_transmission = False; o.visible_glossy = kind == "SPOT"; return o
 
 
 def aim(o, tgt): o.rotation_euler = (Vector(tgt) - Vector(o.location)).to_track_quat("-Z", "Y").to_euler()
@@ -93,7 +95,33 @@ def person(p, m, parent=None, r=.17, energy=60):
     e = empty("life", parent); e.location = p; prim("uv_sphere", m, parent=e, radius=r); light("POINT", (0, 0, r * 2.6), energy, (1, .5, .2), e, shadow_soft_size=r * 1.5); return e
 
 
-def snow(m, box, n, secs, wind=(.5, -.25, -1.), speed=3.2, avoid=()):
+def glow(e, secs, fn, base=None):
+    """Brightness of a person's light over time: 1 = normal, 0 = out."""
+    lamp = next(c for c in e.children if c.type == "LIGHT"); en = base or lamp.data.energy
+    for f in range(int(secs * FPS) + 2):
+        s = max(.001, fn(f / FPS)); e.scale = (s ** .5,) * 3; e.keyframe_insert("scale", frame=f); lamp.data.energy = en * s; lamp.data.keyframe_insert("energy", frame=f)
+
+
+def stretch(m, r, secs, a, b, parent=None):
+    """A straight rope of radius r between two moving points a(t) and b(t)."""
+    o = prim("cylinder", m, radius=1, depth=1, vertices=10); o.rotation_mode = "QUATERNION"
+    if parent: o.parent = parent
+    for f in range(int(secs * FPS) + 2):
+        p, q = Vector(a(f / FPS)), Vector(b(f / FPS)); d = q - p; o.location = (p + q) / 2; o.rotation_quaternion = d.to_track_quat("Z", "Y"); o.scale = (r, r, max(d.length, .001))
+        for c in ("location", "rotation_quaternion", "scale"): o.keyframe_insert(c, frame=f)
+    return o
+
+
+def step(t, t0, t1): return ease(min(1, max(0, (t - t0) / (t1 - t0))))
+
+
+def sheet(name, m, nx, ny, at, parent=None):
+    """A grid surface: at(u, v) gives the point for u, v in 0..1."""
+    V = [at(i / nx, j / ny) for i in range(nx + 1) for j in range(ny + 1)]; k = ny + 1
+    return obj(name, V, [(i * k + j, (i + 1) * k + j, (i + 1) * k + j + 1, i * k + j + 1) for i in range(nx) for j in range(ny)], m, True, parent)
+
+
+def snow(m, box, n, secs, wind=(.5, -.25, -1.), speed=3.2, avoid=(), gust=None):
     """Falling flakes: one mesh, moved as a whole. The box is made taller up-wind so it never runs out during the shot."""
     v = Vector(wind).normalized() * speed; (x0, x1), (y0, y1), (z0, z1) = box; ex = v * secs; V, F = [], []
     n = int(n * (z1 - z0 + abs(ex.z)) / (z1 - z0))
@@ -103,6 +131,8 @@ def snow(m, box, n, secs, wind=(.5, -.25, -1.), speed=3.2, avoid=()):
         s = random.uniform(.014, .038); st = v.normalized() * s * random.uniform(1.1, 2.2); k = len(V)
         V += [p + st, p + Vector((s, 0, 0)), p + Vector((0, s, 0)), p + Vector((-s, -s, 0)), p - st]; F += [(k, k + 1, k + 2), (k, k + 2, k + 3), (k, k + 3, k + 1), (k + 4, k + 2, k + 1), (k + 4, k + 3, k + 2), (k + 4, k + 1, k + 3)]
     o = obj("snow", V, F, m); f = int(secs * FPS) + 2
+    if gust:   # gust(t) = extra sideways metres
+        move(o, secs, lambda t: v * t + Vector(gust(t))); return o
     o.keyframe_insert("location", frame=0); o.location = v * f / FPS; o.keyframe_insert("location", frame=f); linear(o); return o
 
 
@@ -156,7 +186,7 @@ def helicopter(body, dark, blur, parent=None, secs=5.):
     r.keyframe_insert("rotation_euler", frame=0); r.rotation_euler = (0, 0, 41 * secs); r.keyframe_insert("rotation_euler", frame=int(secs * FPS)); linear(r); return h
 
 
-def airliner(skin, metal, glass, parent=None, windows=True):
+def airliner(skin, metal, glass, parent=None, windows=True, rear=False):
     """A plain 1980s twin-jet, engines under the wings, about 30 m long. Nose along +Y, wheels at z = 0. No markings."""
     j = empty("jet", parent); prof = [(-15, .16, 1.15), (-13, .62, .95), (-10, 1.25, .5), (-7, 1.72, .12), (-5, 1.88, 0), (9, 1.88, 0), (11.5, 1.80, -.03), (13, 1.5, -.14), (14.2, 1.02, -.3), (15, .5, -.45), (15.3, .05, -.5)]
     V, F, n = [], [], 32
@@ -167,7 +197,9 @@ def airliner(skin, metal, glass, parent=None, windows=True):
         o = obj(name, p, [(0, 1, 2, 3)], m, parent=j); s = o.modifiers.new("s", "SOLIDIFY"); s.thickness = th; s.offset = 0; b = o.modifiers.new("b", "BEVEL"); b.width = th * .45; b.segments = 3
     for s in (1, -1):
         plate("wing", [(1.4 * s, 4.6, 2.05), (1.4 * s, -2.4, 2.05), (14.2 * s, -4.3, 3.25), (14.2 * s, -2.6, 3.25)], .34, metal); plate("stab", [(.5 * s, -10.6, 3.95), (.5 * s, -13.9, 3.95), (5.4 * s, -15.2, 4.4), (5.4 * s, -13.8, 4.4)], .2, metal)
-        prim("cylinder", metal, None, (math.pi / 2, 0, 0), j, radius=.58, depth=5.6, location=(4.85 * s, .6, 1.62)); prim("cylinder", glass, None, (math.pi / 2, 0, 0), j, radius=.47, depth=.05, location=(4.85 * s, 3.42, 1.62))
+        ex, ey, ez = (2.35 * s, -8.6, 3.6) if rear else (4.85 * s, .6, 1.62)   # rear: a jet with its engines at the tail
+        prim("cylinder", metal, None, (math.pi / 2, 0, 0), j, radius=.58, depth=5.6, location=(ex, ey, ez))
+        for e in (2.82, -2.82): prim("cylinder", glass, None, (math.pi / 2, 0, 0), j, radius=.47, depth=.05, location=(ex, ey + e, ez))
         for y in (-.2, .75): prim("cylinder", glass, None, (0, math.pi / 2, 0), j, radius=.5, depth=.6, location=(2.6 * s, y - 1.2, .5))
         prim("cylinder", glass, None, (0, math.pi / 2, 0), j, radius=.3, depth=.2, location=(.2 * s, 10.6, .3)); prim("cylinder", metal, None, None, j, radius=.1, depth=1.8, location=(2.6 * s, -.9, 1.3))
     prim("cylinder", metal, None, None, j, radius=.08, depth=1.6, location=(0, 10.6, .9))
@@ -176,7 +208,7 @@ def airliner(skin, metal, glass, parent=None, windows=True):
         lit = mat("cabinlight", (1, .72, .42), emit=5)
         for s in (1, -1):
             for k in range(26): prim("cube", lit, (.03, .24, .34), None, j, size=1, location=(1.845 * s, 9.4 - k * .74, 3.5))
-        prim("cube", glass, (1.7, .5, .42), (.75, 0, 0), j, size=1, location=(0, 13.35, 3.85))
+        prim("cube", glass, (1.7, .5, .42), (.62, 0, 0), j, size=1, location=(0, 13.25, 4.0))
     return j
 
 

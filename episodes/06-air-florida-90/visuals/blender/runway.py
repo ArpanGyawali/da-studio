@@ -1,13 +1,13 @@
 """The take-off run as a model: plain jet, white runway, and two ideas drawn in light.
 Glass jet = where it should be. Green line = where they could still stop. Tag: "Model, not to scale" (the runway is shortened).
-Shots: roll (c01), ghost (c04), stop80 (c07), stop120 (c10), stopoff (c12), lift (c12).
+Shots: roll (c01), slow (c03), ghost (c04), stop80 (c07), stop120 (c10), stopoff (c12), lift (c12).
 Facts: S1 p.65 (could have stopped, even at 120 knots), p.81 (slow acceleration). Text and speed numbers are added in Remotion.
 """
 import math, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from kit import *
 
-SHOTS = {"roll": 4.0, "ghost": 3.6, "stop80": 3.6, "stop120": 3.4, "stopoff": 2.6, "lift": 4.0}
+SHOTS = {"roll": 4.2, "slow": 3.2, "ghost": 3.6, "stop80": 4.0, "stop120": 7.8, "stopoff": 5.0, "lift": 5.2}
 a = args(SHOTS); secs = SHOTS[a.shot]; reset()
 SNOW = mat("snow", (.86, .90, .95), .9, bump=.6, bump_scale=.25); TAR = mat("slush", (.13, .15, .18), .32, bump=.35, bump_scale=.7); MARK = mat("mark", (.62, .66, .70), .7)
 SKIN = mat("skin", (.80, .82, .84), .35, .1); METAL = mat("metal", (.42, .46, .50), .3, .7); DARK = mat("dark", (.012, .014, .018), .35)
@@ -21,7 +21,7 @@ for k in range(30):
     for s in (1, -1): prim("uv_sphere", EDGE, radius=.2, segments=12, ring_count=8, location=(24.2 * s, -190 + k * 28, .5))
 for k in range(17): prim("uv_sphere", RED, radius=.26, segments=12, ring_count=8, location=(-24 + 3 * k, END + 1, .5))
 
-START, V0, ACC = {"roll": (0, 2, 5), "ghost": (70, 20, 2.2), "stop80": (180, 30, 2.5), "stop120": (330, 42, 2.5), "stopoff": (430, 50, 2.5), "lift": (520, 54, 2.0)}[a.shot]
+START, V0, ACC = {"roll": (0, 2, 5), "slow": (30, 2.0, .9), "ghost": (70, 20, 2.2), "stop80": (180, 30, 2.5), "stop120": (120, 42, 2.5), "stopoff": (300, 48, 2.5), "lift": (520, 54, 2.0)}[a.shot]
 y = lambda t: START + V0 * t + ACC * t * t / 2
 jet = airliner(SKIN, METAL, DARK)
 up = (lambda t: max(0, t - .7) ** 2 * .9) if a.shot == "lift" else (lambda t: 0)
@@ -48,8 +48,10 @@ if STOP:   # the green line: from the nose to where they would come to rest; it 
     bar = obj("line", [(-1.3, 0, .05), (1.3, 0, .05), (1.3, 1, .05), (-1.3, 1, .05)], [(0, 1, 2, 3)], GREEN); gate = prim("cube", GREEN, (34, .8, .06), size=1, location=(0, STOP, .06))
     if a.shot == "stopoff":   # it slides past the end lights and goes dark
         node = GREEN.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
-        for f, v in ((0, 7), (int(1.5 * FPS), 7), (int(2.0 * FPS), 0)): node.default_value = v; node.keyframe_insert("default_value", frame=f)
-        move(gate, secs, lambda t: (0, 600 + 130 * min(1, t / 1.6), .06)); far = lambda t: 600 + 130 * min(1, t / 1.6)
+        for f, v in ((0, 7), (int(2.6 * FPS), 7), (int(3.4 * FPS), 0)): node.default_value = v; node.keyframe_insert("default_value", frame=f)
+        move(gate, secs, lambda t: (0, 600 + 130 * min(1, t / 3.0), .06)); far = lambda t: 600 + 130 * min(1, t / 3.0)
+    elif a.shot == "stop120":   # the stopping point runs ahead of them, and still ends before the edge
+        far = lambda t: 470 + 134 * min(1, t / 7.0); move(gate, secs, lambda t: (0, far(t), .06))
     else: far = lambda t: STOP
     for f in range(int(secs * FPS) + 2):
         t = f / FPS; y0 = y(t) + 16; bar.location = (0, y0, 0); bar.scale = (1, max(.01, (far(t) - y0) * ease(min(1, t / .55))), 1); bar.keyframe_insert("location", frame=f); bar.keyframe_insert("scale", frame=f)
@@ -60,7 +62,7 @@ snow(FLAKE, ((-45, 45), (lo, hi), (.2, 30)), int(15000 * (hi - lo) / 250), secs,
 world((.30, .38, .48), .62, .0050, ((0, 350, 28), (420, 1300, 60)))
 su = light("SUN", (0, 0, 50), 1.1, (.80, .88, 1), angle=.5); su.rotation_euler = (.7, .25, 0)
 CAM = {   # offsets from the jet: (camera), (target), lens
-    "roll": (lambda t: (-9 + 2 * t, y(t) - 34 + 2.2 * t, 4.2 + 1.2 * t), lambda t: (0, y(t) + 12, 3.2), 30), "ghost": (lambda t: (27 - 2 * t, y(t) - 22 + 5 * t, 6.5 + t), lambda t: (0, y(t) + 9 + 4 * t, 2.6), 28),
+    "roll": (lambda t: (-9 + 2 * t, y(t) - 34 + 2.2 * t, 4.2 + 1.2 * t), lambda t: (0, y(t) + 12, 3.2), 30), "slow": (lambda t: (15, y(t) + 9 - .3 * t, 1.1), lambda t: (0, y(t) + 1.5, 2.6), 24), "ghost": (lambda t: (27 - 2 * t, y(t) - 22 + 5 * t, 6.5 + t), lambda t: (0, y(t) + 9 + 4 * t, 2.6), 28),
     "stop80": (lambda t: (-12, y(t) - 40, 12 + 2.5 * t), lambda t: (0, y(t) + 48, 0), 28), "stop120": (lambda t: (12, y(t) - 40, 13 + 1.5 * t), lambda t: (0, y(t) + 52, 0), 28),
     "stopoff": (lambda t: (0, y(t) - 34, 15), lambda t: (0, y(t) + 60, 0), 30), "lift": (lambda t: (-5, y(0) - 30 + 38 * t, 2.2), lambda t: (0, y(t) + 4, 4 + up(t) * .9), 40)}[a.shot]
 camera(secs, CAM[0], CAM[1], CAM[2], 0, None, .10)

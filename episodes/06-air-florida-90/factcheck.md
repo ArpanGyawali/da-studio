@@ -2,7 +2,7 @@
 
 24 Dec 2026, on script draft v2 (135 spoken lines; 137 after the last edits).
 
-**Verdict: the facts are clear, with no open `[VERIFY]`. Not yet ready to record: the creator still has to approve the wording.**
+**Verdict: the facts are clear, with no open `[VERIFY]`. The creator approved the wording on 24 Dec 2026: ready to record.**
 Any line changed after today is checked again.
 
 | Result | Count |

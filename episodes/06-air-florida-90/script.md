@@ -1,6 +1,6 @@
 # Script: Air Florida Flight 90, 13 January 1982: the man who passed the rope
 
-Status: **draft v2** (24 Dec 2026, after an outside review and a full fact-check: `factcheck.md`). Not creator-approved. Times are estimates; re-time from the voice.
+Status: **draft v2** (24 Dec 2026, after an outside review and a full fact-check: `factcheck.md`). **Wording approved by the creator, 24 Dec 2026.** Times are estimates; re-time from the voice.
 
 Hook type: **you are in it, with one choice** (second person). Not used before: ep01 decision, ep02 her own voice, ep03 single
 number, ep04 sensory, ep05 object then cost.
