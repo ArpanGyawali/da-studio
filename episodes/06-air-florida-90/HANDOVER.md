@@ -49,7 +49,7 @@ Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retent
 - **25 Dec, picture plan rebuilt.** Blender 3D sets carry the film (`visuals/blender/river.py` is the first), "lights are lives" is the silent
   storyline, AI clips are cut to 18 (`flow/AI_CLIPS_PROMPTS.md`). Laptop renders are tests only; full frames go to Spartan.
 - **25 Dec, all 3D scenes built** (creator approved the moving test). 66 shots in `visuals/blender/`: `river`, `rescue`, `cabin`, `gauge`, `runway`,
-  `wing`, `jets`, `detail` (shared: `kit.py`, `riverset.py`). In `shots_rows.txt` every 3D row names its shot: `3D_<file>_<shot>`. Each shot was checked
-  as small stills only; nobody has seen the new ones move. Lengths have spare seconds; `--secs` makes a longer one if the real voice needs it.
+  `wing`, `jets`, `detail` (shared: `kit.py`, `riverset.py`). In `shots_rows.txt` every 3D row names its shot: `3D_<file>_<shot>`. Most were checked
+  as one small still; not looked at since their last change: river hero/reveal/gone/rescue, cabin goout/one, gauge rise/truth, runway roll/stopoff/lift, rescue snap/bank1. Nobody has seen the new ones move. Lengths have spare seconds; `--secs` makes a longer one if the real voice needs it.
   Full frames: `visuals/blender/spartan/README.md` (kit folder `Decision Altitude/spartan_3d_ep06`, made by the files there). **Blender on Spartan is untested: run the test job first.**
 - Facts kept in the pictures: who was taken out first is disputed, so no shot shows the other passenger leaving; the exhaust shot says "may have".
