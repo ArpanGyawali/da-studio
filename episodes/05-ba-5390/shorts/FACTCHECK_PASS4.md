@@ -34,3 +34,28 @@ fault. If it is in a published Short, it is a known small error; do not reuse it
 
 A3 note: the temperature is the report's figure for 18,000 ft and the script says "about"; keep "−17 °C" on screen
 without a claim of exactness.
+
+## Picked takes (25 Dec 2026)
+Three takes per line (seeds 3007, 3011, 3019), trimmed; all 48 takes were word-perfect by the word check, so the
+quickest take of each line was picked. Files: `voice/picks/new_<id>.wav` (not in git) and `voice/words/new_<id>.json`.
+
+| File | Seed | Length | Short · line |
+| --- | --- | --- | --- |
+| new_fa1.wav | 3019 | 3.85 s | A1 |
+| new_fa2.wav | 3019 | 4.15 s | A2 |
+| new_fa3.wav | 3019 | 3.62 s | A3 |
+| new_fa4.wav | 3019 | 3.37 s | A4 |
+| new_fa6.wav | 3007 | 3.58 s | A6 |
+| new_fa7.wav | 3011 | 2.49 s | A7 |
+| new_fa8.wav | 3007 | 1.75 s | A8 (loop; listen: must trail off. Spare: seed 3019, 1.94 s) |
+| new_fb1.wav | 3019 | 6.10 s | B1 |
+| new_fb2.wav | 3007 | 3.75 s | B2 |
+| new_fb3.wav | 3011 | 4.78 s | B3 |
+| new_fb4.wav | 3007 | 2.53 s | B4 |
+| new_fb5.wav | 3019 | 5.50 s | B5 |
+| new_fb6.wav | 3007 | 3.30 s | B6 |
+| new_fc1.wav | 3019 | 5.62 s | C1 |
+| new_fc2.wav | 3011 | 3.30 s | C2 |
+| new_fc7.wav | 3019 | 2.73 s | C7 |
+
+New speech: A 22.8 s, B 26.0 s, C 11.7 s (C also uses existing episode takes). Nobody has listened to these yet.
