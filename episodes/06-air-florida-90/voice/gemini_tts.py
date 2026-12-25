@@ -9,6 +9,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("out"); ap.add_argument("--voice", default="Algenib"); ap.add_argument("--only", default="")
 ap.add_argument("--model", default="gemini-3.8-flash-tts")
 ap.add_argument("--style", default="", help="replaces the chapter style below")
+ap.add_argument("--lines", default="", help="lines file; gemini_passages.py passes its own")
 a = ap.parse_args()
 # One base for the whole film, a few words per chapter: a changed style moved the pitch by two semitones in the test.
 BASE = "Low, close and grave documentary narrator, unhurried, never theatrical"
@@ -16,8 +17,8 @@ MOOD = {"o": "controlled urgency", "c": "tension held underneath", "t": "quiet d
         "w": "quiet urgency", "r": "slower and softer, restrained sadness", "g": "clear and steady", "n": "thoughtful, restrained",
         "l": "clear and thoughtful", "a": "gentle and plain", "e": "slow and direct, to one person"}
 QUOTES = {"c05", "c06", "c08", "c09", "c11", "t06", "t11", "f02", "f04", "f05", "g05", "n09"}   # real people's words
-def style_for(pid):
-    q = "; read the quoted words plainly, like a transcript, without acting" if pid.split(".")[0] in QUOTES else ""
+def style_for(pid, text):
+    q = "; read the quoted words plainly, like a transcript, without acting" if pid.split(".")[0] in QUOTES or ("-" in pid and '"' in text) else ""
     return a.style or f"{BASE}; {MOOD[pid[0]]}{q}"
 key = os.environ.get("GEMINI_API_KEY", "")
 env = HERE.parents[2] / ".env"
@@ -29,7 +30,7 @@ if not key:
     sys.exit("No GEMINI_API_KEY in the environment or in da-studio/.env")
 only = {x for x in a.only.split(",") if x}
 out = pathlib.Path(a.out); out.mkdir(parents=True, exist_ok=True)
-for line in (HERE / "lines_en_parts.txt").read_text(encoding="utf-8").splitlines():
+for line in (pathlib.Path(a.lines) if a.lines else HERE / "lines_en_parts.txt").read_text(encoding="utf-8").splitlines():
     if "|" not in line:
         continue
     pid, text = line.split("|", 1)
@@ -38,7 +39,7 @@ for line in (HERE / "lines_en_parts.txt").read_text(encoding="utf-8").splitlines
         continue
     body = {"model": a.model,
             "input": [{"type": "user_input", "content": [{"type": "text", "text": text,
-                       "annotations": [{"type": "speech_metadata", "style": style_for(pid)}]}]}],
+                       "annotations": [{"type": "speech_metadata", "style": style_for(pid, text)}]}]}],
             "response_format": {"type": "audio"}, "generation_config": {"speech_config": [{"voice": a.voice}]}}
     req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/interactions", json.dumps(body).encode(),
                                  {"Content-Type": "application/json", "x-goog-api-key": key})
