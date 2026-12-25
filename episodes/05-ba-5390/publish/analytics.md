@@ -15,6 +15,20 @@ Times are Nepal time (slots varied on purpose to test them). Reels go to Faceboo
 | Short/Reel 4 Say It Again | 30 Dec 2026, 22:45 | https://youtube.com/shorts/qPx4g6syk-U | A Pilot Was Sucked Out of His Jet. One Man Knew the Bolts Were Wrong |
 | Community poll "Do you say it again?" | 25 Dec 2026, 21:45 | scheduled post | |
 
+### Shorts swapped, 25 Dec 2026 (approved by the creator)
+
+Fourth-pass Shorts A, C and B took the slots of old Shorts 2, 3 and 4. Nepal time; each Reel goes out with its Short.
+
+| Item | Date | YouTube | Title |
+|---|---|---|---|
+| Short/Reel A He's alive | 26 Dec 2026, 13:15 | https://youtube.com/shorts/s4XMIm_Px2o | He Was Sucked Out of a Jet at 17,000 ft. His Crew Thought He Was Dead |
+| Short/Reel C Alone | 28 Dec 2026, 01:15 | https://youtube.com/shorts/6tp00D1j9fE | His Captain Is Hanging Outside the Jet. He Has to Land It Alone |
+| Short/Reel B The bolt | 30 Dec 2026, 22:45 | https://youtube.com/shorts/rLbY3AZh4qo | Wrong Bolts Blew a Pilot Halfway Out of His Jet at 17,000 ft |
+
+Old Shorts 2, 3 and 4 (table above) never went out: Private on YouTube, moved to Drafts on Meta (Meta still lists them
+under Scheduled as "Failed to publish"; do not press Publish now or Reschedule). Old Short 1 (37rYH3meLV0) is still
+public: set it to Private once A is live. Reel 1 stays up.
+
 Not done: poll stickers on Shorts 1 and 4 (phone app); Shorts not in a playlist; Meta offered no AI label on Reels;
 no Instagram launch post for the long video was seen in Business Suite; Hindi track and texts not yet added in Studio.
 
