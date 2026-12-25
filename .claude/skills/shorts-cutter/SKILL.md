@@ -108,4 +108,11 @@ Short is built to go viral on its own, and the long video gains from the reach, 
 - **Judge by the feed's own number:** "stayed to watch" versus "swiped away" at 24 h. Under 60 % stayed means the
   next Short gets a new first two seconds before it goes out. Log each Short's figure in `analytics.md`.
 - A Short that fails may be replaced: build the new version, publish it as a new Short, then make the old one
-  private. Do not delete before the new one is live.
+  private. Do not delete before the new one is live.- **Prove it is real, in bold, inside the first 3 seconds** (creator, 25 Dec 2026): a stamp such as
+  "TRUE STORY · 10 JUNE 1990 · BRITISH AIRWAYS FLIGHT 5390" on every Short, so nobody takes it for made-up AI
+  content. Back it with at least one real item on screen for a second or more (a real photograph, the report's own
+  picture, a line of the official transcript) labelled as real, and name the source at the end ("From the official
+  accident report"). AI shots still carry "Reconstruction"; the stamp never sits on an AI shot in a way that makes
+  it look like a real photograph.
+- **Never sharpen a twist by blaming a real person beyond the record.** "He didn't care" is not in any report; "he
+  was told, and trusted his own eyes" is. The true version is usually the stronger line.
