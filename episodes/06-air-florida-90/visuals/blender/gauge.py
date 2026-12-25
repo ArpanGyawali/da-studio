@@ -25,7 +25,7 @@ def needle(m, z):
 nd = needle(NEED, .075); prim("cylinder", RIM, radius=.085, depth=.05, location=(0, 0, .09))
 jit = lambda t: .0016 * math.sin(t * 47) + .0012 * math.sin(t * 71)
 def rise(t):
-    u = min(1, max(0, (t - .35) / 1.15)); s = 1 - math.exp(-5.2 * u) * math.cos(9 * u); return (0, 0, ang(1.05 + (2.04 - 1.05) * (s if u < 1 else 1)) + jit(t))
+    u = min(1, max(0, (t - .35) / 1.15)); s = 1 - math.exp(-9.5 * u) * math.cos(9 * u); return (0, 0, ang(1.05 + (2.04 - 1.05) * (s if u < 1 else 1)) + jit(t))
 if a.shot == "rise": move(nd, secs, rise, "rotation_euler")
 else:
     move(nd, secs, lambda t: (0, 0, ang(2.04) + jit(t)), "rotation_euler"); gh = needle(TRUE, .060)

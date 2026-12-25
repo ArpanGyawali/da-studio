@@ -101,7 +101,7 @@ so = light("SPOT", H + Vector((.6, 0, -1.1)), 15000, (.86, .93, 1), rig, spot_si
 ringp = Vector((-.2, -.1, 1.3)); line("rope", [tuple(H + Vector((.2, .9, -.7))), (H.x + .4, H.y + .9, 9.5), (-1.4, .9, 5), tuple(ringp + Vector((0, 0, .45)))], .035, ROPE, rig)
 prim("torus", RING, rot=(1.0, .3, 0), parent=rig, major_radius=.40, minor_radius=.10, location=ringp)
 sway = lambda t: Vector((.22 * math.sin(1.3 * t), .18 * math.sin(1.7 * t + 1), .16 * math.sin(2.2 * t)))
-over = Vector((-35, 5, 1))
+over = Vector((-29, 5, 1))
 def fly(t):
     if a.shot == "top": return over * ease(min(1, max(0, (t - .4) / 1.7))) * (1 - ease(min(1, max(0, (t - 2.7) / 1.9)))) + sway(t)
     if a.shot == "rescue": return over * max([0] + [math.sin(math.pi * min(1, max(0, (t - w0 + .1) / (w1 - w0 + .6)))) for w0, w1 in set(ways.values())]) + sway(t)
