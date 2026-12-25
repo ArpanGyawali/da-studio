@@ -273,3 +273,44 @@ creator approved on 25 Dec; the notes under B and C describe the wording before 
   move up above it. Set the long film as the Short's Related video, or the arrow points at nothing.
 - **Never the same words twice on screen (25 Dec):** an overlay's `says` in the spec takes those words out of the
   captions. The last 3 s carry only the big words or question and the end mark; the report line comes earlier.
+
+### Upload texts and slots, fourth pass (25 Dec 2026)
+
+The creator approved on 25 Dec: A, C and B take the slots of old Shorts 2, 3 and 4 (Shorts and Reels, Nepal time);
+all four old Shorts go to private (not deleted; Short 1 only once A is live); the three old scheduled Reels are
+cancelled and Reel 1 stays. Swap each old item only after its replacement is scheduled.
+
+**A, 26 Dec 13:15:** `He Was Sucked Out of a Jet at 17,000 ft. His Crew Thought He Was Dead`
+```
+10 June 1990. The windscreen blows out at 17,000 feet and takes the captain with it. His crew hold him by the legs for 22 minutes, sure he is dead.
+Full story: https://youtu.be/o_eR8s51bvU
+
+Reconstruction. Scenes are AI-generated; no real footage of the event is used. The aircraft photograph is real. The quoted words are the steward's own later account, not the official report.
+Source: UK AAIB Aircraft Accident Report 1/92.
+Photo: Rob Hodgkins, CC BY-SA 2.0.
+Music by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au
+#aviation #survival #shorts
+```
+
+**C, 28 Dec 01:15:** `His Captain Is Hanging Outside the Jet. He Has to Land It Alone`
+```
+His captain is outside the window. For about five minutes he cannot hear the radio. The nearest airport is one he does not know.
+Full story: https://youtu.be/o_eR8s51bvU
+
+Reconstruction. Scenes are AI-generated; no real footage or real radio recording is used. The aircraft photograph is real. Radio lines are from the official transcript, read by the narrator.
+Source: UK AAIB Aircraft Accident Report 1/92.
+Photo: Rob Hodgkins, CC BY-SA 2.0.
+Music by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au
+#aviation #pilot #shorts
+```
+
+**B, 30 Dec 22:45:** `Wrong Bolts Blew a Pilot Halfway Out of His Jet at 17,000 ft`
+```
+90 bolts held the windscreen. 84 were too thin. One man said it was the wrong bolt. He said it once. Would you have said it twice?
+Full story: https://youtu.be/o_eR8s51bvU
+
+Reconstruction. Scenes are AI-generated; no real footage of the event is used. The bolt photograph is from the official report.
+Source: UK AAIB Aircraft Accident Report 1/92.
+Music by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au
+#aviation #humanfactors #shorts
+```
