@@ -115,4 +115,13 @@ Short is built to go viral on its own, and the long video gains from the reach, 
   accident report"). AI shots still carry "Reconstruction"; the stamp never sits on an AI shot in a way that makes
   it look like a real photograph.
 - **Never sharpen a twist by blaming a real person beyond the record.** "He didn't care" is not in any report; "he
-  was told, and trusted his own eyes" is. The true version is usually the stronger line.
+  was told, and trusted his own eyes" is. The true version is usually the stronger line.- **Three Shorts by default,** a fourth only when it has its own bold idea (creator, 25 Dec 2026).
+- **Fact-check every new line before it is rendered.** Hooks drift when they are sharpened. Ep05's fourth pass
+  failed three: "throw a pilot out of his jet" (he went halfway out), "fitted two nights ago at four" (chosen about
+  27 hours before, at about four), "eighty-seven people behind him" (87 was everyone on board). The true wording was
+  as strong or stronger each time.
+- **Wording for a twist:** "but" carries the turn, "then" only the order ("The engineer heard him. But he trusted
+  his own eyes.").
+- **Order of work for a rebuild:** scripts approved by the creator → fact-check → narration renders the new lines →
+  graphics builds pictures against estimated timings meanwhile → takes dropped in → frame 1 shown to the creator at
+  phone size → creator drags the files in → publishing agent swaps them into the scheduled slots.

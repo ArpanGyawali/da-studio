@@ -69,4 +69,14 @@ is real:
 - **Thumbnail:** a small bold stamp such as "TRUE STORY · 1990" in a corner, in the same place every episode so it
   becomes the channel's mark. It counts outside the 0-3 hook words. It says the story is true; it never says or
   implies the picture is a real photograph.
-- Where a strong real photograph exists and we have the rights, test a version built on it against the AI still.
+- Where a strong real photograph exists and we have the rights, test a version built on it against the AI still.- **The stamp names the event, not the year:** "TRUE STORY · FLIGHT 5390" beats "TRUE STORY · 1990". A flight number,
+  ship or place can be looked up; a year only says "old". Two parts at most, or it is unreadable at phone size.
+  White bold capitals on a red box, top-left, clear of the hook words and of the bottom-right time badge.
+- **No company name on an AI picture** (airline, operator, shipping line): the number does the job without implying
+  the picture is theirs or real. The full name belongs in the title, description and narration.
+- **Sky and background carry the contrast** (ep05, creator's own regrade): a pale flat sky lost the white aircraft
+  and shirt; a dark storm sky with warm light made the subject jump. Check the subject against its background at
+  320 px before judging the text.
+- **Test two different pictures,** not two texts on one picture (ep05: outside on the roof against inside the
+  cockpit), each with the same stamp. Changing title or thumbnails restarts Test & compare; do it early.
+- A stamp tool exists: the ep05 script draws it scaled to any image width (see `visuals/thumbs/` for the result).
