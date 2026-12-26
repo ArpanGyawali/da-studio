@@ -4,6 +4,7 @@
 
 **1. Copy the kit and get Blender (once).** In PowerShell on the laptop:
 
+    ssh gagan-spartan "mkdir -p /data/projects/punim0406/std/da/da_render/ep06"
     scp -r "E:\Arpan_yt_extra\Decision Altitude\spartan_3d_ep06" gagan-spartan:/data/projects/punim0406/std/da/da_render/ep06/
 
 Then on Spartan (`ssh gagan-spartan`):
