@@ -55,3 +55,6 @@ Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retent
 - Facts kept in the pictures: who was taken out first is disputed, so no shot shows the other passenger leaving; the exhaust shot says "may have".
 - **26 Dec, laptop graphics card:** Blender 5.3 cannot use it, because the NVIDIA driver (546.30) is too old; it falls back to the processor without saying so (over 100 s
   for a 1080p frame, on battery). All tests so far were processor renders. After a driver update, time real frames again before choosing laptop or Spartan.
+- **26 Dec, later: driver updated to 621.47, the laptop card works.** Noise clean-up moved to the card too. 1080p at 48 samples: 5 to 11 s a frame, the exhaust shot 20 s or more
+  (six shots timed, a few frames each); all 13,380 frames are about 30 h. 32 and 96 samples looked the same side by side. Run `visuals/blender/render_laptop.ps1`: it resumes,
+  does the opening first and writes to `Decision Altitude/ep06_3d`. The Spartan kit is now the spare.

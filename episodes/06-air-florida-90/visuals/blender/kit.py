@@ -222,7 +222,7 @@ def finish(a, secs, exposure=.25, bounces=5, blur=True, contrast="AgX - Medium H
             g = [d for d in pr.devices if d.type == t]
             if g:
                 for d in pr.devices: d.use = d.type == t
-                c.device = "GPU"; break
+                c.device = "GPU"; c.denoising_use_gpu = True; break
         print("DEVICE", c.device, pr.compute_device_type, flush=True)
     if a.threads: r.threads_mode = "FIXED"; r.threads = a.threads
     r.use_motion_blur = blur; r.motion_blur_shutter = .5; r.use_persistent_data = True; r.resolution_x = a.w; r.resolution_y = a.w * 9 // 16
