@@ -17,7 +17,7 @@ Then on Spartan (`ssh gagan-spartan`):
     sbatch test_3d.slurm
     cat logs/ep06_3d_test_*.out
 
-It must say `DEVICE GPU`, `ENCODED` and `TEST FINISHED`. If it lists missing libraries, send that list to Claude.
+It must say `GPU REALLY USED`, `ENCODED` and `TEST FINISHED`. If it lists missing libraries, send that list to Claude.
 
 **3. Full render, only after the test is good.**
 

@@ -216,14 +216,14 @@ def finish(a, secs, exposure=.25, bounces=5, blur=True, contrast="AgX - Medium H
     r = S.render; r.engine = "CYCLES"; c = S.cycles; c.samples = a.samples; c.use_denoising = True; c.max_bounces = bounces; c.volume_bounces = 0; c.transparent_max_bounces = 12; c.sample_clamp_indirect = 4; c.device = "CPU"
     if a.gpu:
         pr = bpy.context.preferences.addons["cycles"].preferences
-        for t in ("OPTIX", "CUDA"):
+        for t in os.environ.get("CYCLES_GPU", "OPTIX,CUDA").split(","):   # CYCLES_GPU=CUDA for an older driver
             try: pr.compute_device_type = t; pr.get_devices()
             except TypeError: continue
             g = [d for d in pr.devices if d.type == t]
             if g:
                 for d in pr.devices: d.use = d.type == t
                 c.device = "GPU"; break
-        print("DEVICE", c.device)
+        print("DEVICE", c.device, pr.compute_device_type, flush=True)
     if a.threads: r.threads_mode = "FIXED"; r.threads = a.threads
     r.use_motion_blur = blur; r.motion_blur_shutter = .5; r.use_persistent_data = True; r.resolution_x = a.w; r.resolution_y = a.w * 9 // 16
     S.view_settings.view_transform = "AgX"; S.view_settings.look = contrast; S.view_settings.exposure = exposure; r.image_settings.file_format = "PNG"

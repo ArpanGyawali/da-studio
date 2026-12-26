@@ -53,3 +53,5 @@ Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retent
   as one small still; not looked at since their last change: river hero/reveal/gone/rescue, cabin goout/one, gauge rise/truth, runway roll/stopoff/lift, rescue snap/bank1. Nobody has seen the new ones move. Lengths have spare seconds; `--secs` makes a longer one if the real voice needs it.
   Full frames: `visuals/blender/spartan/README.md` (kit folder `Decision Altitude/spartan_3d_ep06`, made by the files there). **Blender on Spartan is untested: run the test job first.**
 - Facts kept in the pictures: who was taken out first is disputed, so no shot shows the other passenger leaving; the exhaust shot says "may have".
+- **26 Dec, laptop graphics card:** Blender 5.3 cannot use it, because the NVIDIA driver (546.30) is too old; it falls back to the processor without saying so (over 100 s
+  for a 1080p frame, on battery). All tests so far were processor renders. After a driver update, time real frames again before choosing laptop or Spartan.
