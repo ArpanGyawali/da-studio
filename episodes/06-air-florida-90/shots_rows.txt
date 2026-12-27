@@ -95,7 +95,7 @@ s13 | M | 3D_rescue_talk | Two lights near each other in the dark; a clock count
 s14 | M | 3D_rescue_flicker | Closer on the light inside. It flickers. It knows something we do not |
 s15 | R | clip_cbs_bank | REAL FILM: people stand helpless on the snowy bank | 13 JANUARY 1982 · CBS NEWS
 s15 | M | 3D_rescue_arrive | In the pause the falling snow starts to blow sideways. The water shivers. Then the searchlight |
-w01 | A | AI_18_ROTOR_STARTS | A small helicopter on a snowy pad, blades still, one figure walking away from it | DON USHER, 31 · GENE WINDSOR, 41
+w01 | A | AI_18_ROTOR_STARTS | A small helicopter on a snowy pad, blades still, a man with a white helmet stands looking at it | DON USHER, 31 · GENE WINDSOR, 41
 w02 | G | RG_PHONE | A 1980s desk phone, ringing; the words build | AS USHER REMEMBERS IT
 w03 | G | RG_VISIBILITY | From the cockpit height: a circle of sight closes in to 400 m; three empty boxes tick by | 400 M
 w04 | A | AI_18_ROTOR_STARTS | Later part: in the beat the blades begin to turn |

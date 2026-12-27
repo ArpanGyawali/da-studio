@@ -13,6 +13,6 @@
 | AI_13_TAKEOFF_ROLL | 720p, 10 s | Very good | 0.0 to 10.0 s | Slush is a little brown: grade it greyer |
 | AI_16_VEST_PACKET | 720p | Good in two parts | 0.0 to 3.2 s and 6.9 to 8.0 s | 3.7 to 6.4 s: the packet vanishes, then closes again |
 | AI_17_MAN_ON_LINE | 720p, 12 s | Very good | 0.0 to 8.8 s | Loose rope end at 9.6 s |
-| AI_18_ROTOR_STARTS | 720p | **Make again** | none | Large military helicopter with wheels and five blades; the real one was a small Bell on skids with two |
+| AI_18_ROTOR_STARTS (take 2) | 720p, 12 s | Very good | 0.0 to 3.2 s blades still; 3.2 to 10.4 s they start | After 10.4 s the skids look off the ground: stop before that |
 | AI_20_RING_SLIPS | 720p | Excellent | 0.5 to 5.5 s | Bystanders and buildings look modern and too sharp: soften the background |
 | AI_24_CORD | 720p | Very good | 2.7 to 8.0 s | Earlier his helmet is dark (the real one was white) and the river has rapids |

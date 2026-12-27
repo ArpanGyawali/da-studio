@@ -1,6 +1,6 @@
 # AI clips: prompt sheet (Episode 06, Air Florida 90)
 
-27 Dec 2026. **Only clip 9 is still to make.** 9 clips planned (was 18), only for what no camera caught:** hands, the rope seen from the water, the passing of the ring, and
+27 Dec 2026. **All 12 clips are made (27 Dec); nothing left to make.** 9 clips planned (was 18), only for what no camera caught:** hands, the rope seen from the water, the passing of the ring, and
 the still helicopter. Real 1982 film, 3D shots and graphics cover the rest.
 
 ## How to work

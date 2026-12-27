@@ -171,7 +171,7 @@ run it again with the real timeline and every time below updates.
 
 | # | time | line | s | type | asset | on screen | words on screen |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 96 | 6:54.7 | **w01** Don Usher is thirty-one. He flies… | 10.5 | A | AI_18_ROTOR_STARTS | A small helicopter on a snowy pad, blades still, one figure walking away from it | DON USHER, 31 · GENE WINDSOR, 41 |
+| 96 | 6:54.7 | **w01** Don Usher is thirty-one. He flies… | 10.5 | A | AI_18_ROTOR_STARTS | A small helicopter on a snowy pad, blades still, a man with a white helmet stands looking at it | DON USHER, 31 · GENE WINDSOR, 41 |
 | 97 | 7:05.2 | **w02** Then the phone rang. He remembers… | 8.3 | G | RG_PHONE | A 1980s desk phone, ringing; the words build | AS USHER REMEMBERS IT |
 | 98 | 7:13.5 | **w03** He can see about four hundred… | 9.8 | G | RG_VISIBILITY | From the cockpit height: a circle of sight closes in to 400 m; three empty boxes tick by | 400 M |
 | 99 | 7:23.3 | **w04** He can say no.… | 3.2 | A | AI_18_ROTOR_STARTS | Later part: in the beat the blades begin to turn |  |
