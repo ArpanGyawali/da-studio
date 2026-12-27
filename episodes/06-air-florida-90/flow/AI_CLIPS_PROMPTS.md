@@ -8,6 +8,9 @@ unless I ask (Spare A comes back if we cannot get the Don Usher interview).
 1. **Still first.** Paste the STILL prompt into Nano Banana or Flow, 16:9, make 4. Keep one that passes "Accept if".
    Save it in `flow/stills/` as `CLIPnn_still.png`. Send me the stills before making videos: I check hands, scale and period.
 2. **Then video.** Flow, frames to video, your still as the first frame, paste the VIDEO prompt, 8 s, best model, 3 takes.
+   **The camera must move (creator, 27 Dec 2026).** Every video prompt has one planned move. Judge a take on it: does it feel like a feature film?
+   Reject a take where the camera only stands still, zooms digitally, or drifts through solid things. If hands go wrong in a take with a big move,
+   delete the words after "Camera move:" up to the next full stop, write "a slow push in", and try again.
 3. Save the best take in `flow/` with the file name in the heading. Unsure between two? Keep both.
 4. **Work top down.** The first six carry the opening, which decides the video.
 
@@ -29,7 +32,7 @@ Accept if: the ring is large and sharp, spray comes at the lens, the bridge is o
 
 VIDEO:
 ```text
-Full-frame documentary footage, no border, no on-screen text. The white ring drops in from the top of the frame and hits the ice hard at arm's length. Ice shards and freezing spray burst over the lens; water runs down the glass. The camera is at water level, bobbing and jolting like someone floating. Helicopter wash whips the snow sideways and drives ripples across the black water. The rope snaps tight, the ring skids and spins towards the camera, and stops just out of reach. Handheld, urgent, shallow focus on the ring. Audio: heavy rotor beat, wind, the crack of ice. No voices, no music.
+Full-frame documentary footage, no border, no on-screen text. The white ring drops in from the top of the frame and hits the ice hard at arm's length. Ice shards and freezing spray burst over the lens; water runs down the glass. Camera move: at water level, it is knocked backwards by the blast, then surges forward again, skimming low over the black water and broken ice towards the ring, which spins and stops just out of reach. Helicopter wash whips the snow sideways and drives ripples past the lens. The rope snaps tight. Photographed like a big-budget feature film: one continuous take, natural light, deep contrast, shallow focus, real weight and momentum in the camera. Audio: heavy rotor beat, wind, the crack of ice. No voices, no music.
 ```
 
 ## 2. AI_02_HAND_REACHES · the choice
@@ -41,7 +44,7 @@ Accept if: one hand, five fingers, a clear gap to the ring.
 
 VIDEO:
 ```text
-Full-frame documentary footage, no border, no on-screen text. First person, at water level. The hand lunges for the white ring, falls short, slaps the ice and slides back. The camera dips, water washes over the lower half of the lens, then it rises again. The hand reaches once more, trembling hard, and the fingertips touch the wet ring. Rotor wash blasts snow and spray across the frame. Camera pitching with the water, focus locked on the fingers. Exactly one hand. Audio: rotor beat, wind, water. No voices, no music.
+Full-frame documentary footage, no border, no on-screen text. First person, at water level. The hand lunges for the white ring, falls short, slaps the ice and slides back. Camera move: it drives forward with the lunge, sinks until black water covers the lower half of the lens, then rises and pushes in close along the arm, over the knuckles, to the fingertips as they touch the wet ring. Focus travels from the hand to the ring. Rotor wash blasts snow and spray across the frame. The hand trembles hard. Exactly one hand. Photographed like a big-budget feature film: one continuous take, natural light, deep contrast, shallow focus, real weight and momentum in the camera. Audio: rotor beat, wind, water. No voices, no music.
 ```
 
 ## 3. AI_04_ROPE_SWINGS · "Do you take it, or do you pass it on?"
@@ -51,7 +54,7 @@ Full-frame documentary footage, no border, no on-screen text. A full-size weathe
 ```
 VIDEO:
 ```text
-Full-frame documentary footage, no border, no on-screen text. The white ring swings slowly towards the camera until it almost touches the lens, hangs there for a long second, dripping, then swings away again. Its rope creaks and turns. Snow blows past it. The camera drifts forward very slowly, as if someone is deciding. The low sun flares through the middle of the ring. Audio: distant rotor, wind, single drops of water. No voices, no music.
+Full-frame documentary footage, no border, no on-screen text. The white ring swings slowly towards the camera until it almost touches the lens, hangs there for a long second, dripping, then swings away again. Camera move: a slow, smooth quarter circle around the hanging ring while creeping closer, so the low sun slides behind it and flares through its centre, and the bridge drifts past far out of focus. Snow falls close to the lens. The rope creaks and turns. Photographed like a big-budget feature film: one continuous take, natural light, deep contrast, shallow focus, real weight and momentum in the camera. Audio: distant rotor, wind, single drops of water. No voices, no music.
 ```
 
 ## 4. AI_08_HAND_OFF · the heart of the film
@@ -63,7 +66,7 @@ Accept if: exactly four hands, it is clear who gives and who takes, no face.
 
 VIDEO:
 ```text
-Full-frame documentary footage, no border, no on-screen text. The man's hands push the white ring across the gap with real effort, shaking with cold. The woman's hands grab it and pull it in. For a moment all four hands are on the ring. Then his fingers open, one after another, and let go. The rope snaps tight and drags the ring and her hands out of the right side of the frame; his empty hands stay, sinking back towards the metal. The camera pushes in on his hands. Exactly four hands, no faces. Audio: rotor beat, wind, water. No voices, no music.
+Full-frame documentary footage, no border, no on-screen text. The man's hands push the white ring across the gap with real effort, shaking with cold. The woman's hands grab it and pull it in. For a moment all four hands are on the ring. Then his fingers open, one after another, and let go. The rope snaps tight and drags the ring and her hands out of the right side of the frame. Camera move: it glides sideways with the ring from his hands to hers, just above the water; when she is pulled away it does not follow, but slides back and pushes in slowly on his empty hands sinking towards the metal. Exactly four hands, no faces. Photographed like a big-budget feature film: one continuous take, natural light, deep contrast, shallow focus, real weight and momentum in the camera. Audio: rotor beat, wind, water. No voices, no music.
 ```
 If it fails twice: tell me. I build this one in Blender with lights instead.
 
@@ -74,7 +77,7 @@ Full-frame documentary footage, no border, no on-screen text. Seen from behind a
 ```
 VIDEO:
 ```text
-Full-frame documentary footage, no border, no on-screen text. The ring swings in through the snow under a harsh searchlight. The hand misses it, misses again, then catches it and pulls it hard against the torn metal. The rope tightens. The camera, handheld over his shoulder, pushes in on the hand closing round the ring. The searchlight shakes, spray blows across. His head never enters the frame. Audio: rotor beat, metal groaning, wind. No voices, no music.
+Full-frame documentary footage, no border, no on-screen text. The ring swings in through the snow under a harsh searchlight. The hand misses it, misses again, then catches it and pulls it hard against the torn metal. The rope tightens. Camera move: it starts behind the jagged metal edge, rises over it and over his shoulder to reveal the ring and the open river, then pushes in fast on the hand as it closes round the ring. The searchlight sweeps across the lens, spray blows through the beam. His head never enters the frame. Photographed like a big-budget feature film: one continuous take, natural light, deep contrast, shallow focus, real weight and momentum in the camera. Audio: rotor beat, metal groaning, wind. No voices, no music.
 ```
 
 ## 6. AI_05_HANDS_NUMB
@@ -84,7 +87,7 @@ Full-frame documentary footage, no border, no on-screen text. Close view: two ba
 ```
 VIDEO:
 ```text
-Full-frame documentary footage, no border, no on-screen text. The hands hold the ice edge, shaking hard. Slowly the shaking stops. One finger lifts and does not come back down, then a second. The left hand slides back a few centimetres, leaving a wet track on the ice. Snow settles on the skin and does not melt at once. Very slow push in. Audio: wind, small waves against ice. No voices, no music.
+Full-frame documentary footage, no border, no on-screen text. The hands hold the ice edge, shaking hard. Slowly the shaking stops. One finger lifts and does not come back down, then a second. The left hand slides back a few centimetres, leaving a wet track on the ice. Snow settles on the skin and does not melt at once. Camera move: a very slow macro slide along the ice edge, from one hand across the knuckles to the other, sinking gently until it is level with the black water. Focus follows the fingers. Exactly two hands. Photographed like a big-budget feature film: one continuous take, natural light, deep contrast, shallow focus, real weight and momentum in the camera. Audio: wind, small waves against ice. No voices, no music.
 ```
 
 ## 7. AI_20_RING_SLIPS
@@ -94,7 +97,7 @@ Full-frame documentary footage, no border, no on-screen text. Close view at wate
 ```
 VIDEO:
 ```text
-Full-frame documentary footage, no border, no on-screen text. The stiff hands try to close on the ring and cannot; the fingers do not obey. The ring turns, slides out from under them and drifts away through the slush. The hands follow it for a moment, then drop under the surface. Slow push in on the space between the hands and the ring. Exactly two hands, no face. Audio: water, muffled rotor. No voices, no music.
+Full-frame documentary footage, no border, no on-screen text. The stiff hands try to close on the ring and cannot; the fingers do not obey. The ring turns, slides out from under them and drifts away through the slush. Camera move: it starts close on the hands, then travels away with the ring, low over the water, while the hands fall behind and go out of focus; at the end the focus pulls back to the hands, now small and far away, as they drop under the surface. Exactly two hands, no face. Photographed like a big-budget feature film: one continuous take, natural light, deep contrast, shallow focus, real weight and momentum in the camera. Audio: water, muffled rotor. No voices, no music.
 ```
 
 ## 8. AI_16_VEST_PACKET
@@ -104,7 +107,7 @@ Full-frame documentary footage, no border, no on-screen text. Close view at wate
 ```
 VIDEO:
 ```text
-Full-frame documentary footage, no border, no on-screen text. The numb fingers pull, slip and claw at the plastic. It stretches and will not open. The packet is lifted quickly up out of the top of the frame, there is a sharp tug, and it comes back down torn, the yellow vest bursting out of it. Handheld, close, desperate. Two hands, no face. Audio: plastic squeaking, a rip, fast breathing, wind. No words, no music.
+Full-frame documentary footage, no border, no on-screen text. The numb fingers pull, slip and claw at the plastic. It stretches and will not open. The packet is lifted quickly up out of the top of the frame, there is a sharp tug, and it comes back down torn, the yellow vest bursting out of it. Camera move: it circles tightly around the hands at water level, bobbing with the river, and pushes in closer with every failed pull; when the packet tears it jolts back and the yellow fills the frame. Two hands, no face. Photographed like a big-budget feature film: one continuous take, natural light, deep contrast, shallow focus, real weight and momentum in the camera. Audio: plastic squeaking, a rip, fast breathing, wind. No words, no music.
 ```
 
 ## 9. AI_18_ROTOR_STARTS · "He can say no."
@@ -114,7 +117,7 @@ Full-frame documentary footage, no border, no on-screen text. A small 1970s ligh
 ```
 VIDEO:
 ```text
-Full-frame documentary footage, no border, no on-screen text. For three seconds nothing moves but the falling snow: the man stands and looks at the helicopter. Then he walks towards it. Snow slides off a rotor blade; the blade starts to turn, slowly, then faster, throwing snow in a widening circle until the whole frame is white. The camera follows close behind his shoulder. Audio: wind, footsteps, a turbine whine building. No voices, no music.
+Full-frame documentary footage, no border, no on-screen text. For the first three seconds the rotor blades do not move: only snow falls, and the man stands and looks at the helicopter. Then he walks towards it. Snow slides off a rotor blade; the blade starts to turn, slowly, then faster, throwing snow in a widening circle until the whole frame is white. Camera move: a long, slow glide from low behind his back, passing his shoulder and the white helmet at his side, to reveal the whole helicopter alone on the pad; it keeps moving forward, low and steady, under the turning blades as they speed up. No face. Photographed like a big-budget feature film: one continuous take, natural light, deep contrast, shallow focus, real weight and momentum in the camera. Audio: wind, footsteps, a turbine whine building. No voices, no music.
 ```
 Reject if: the blades turn before 3 s.
 
