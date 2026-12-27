@@ -212,7 +212,24 @@ def airliner(skin, metal, glass, parent=None, windows=True, rear=False):
     return j
 
 
-def finish(a, secs, exposure=.25, bounces=5, blur=True, contrast="AgX - Medium High Contrast"):
+def clear_lens(secs, r, inside=0.):
+    """Drop every flake that comes within r metres of the lens at any frame (or nearer than `inside` in front of it: indoors). The others do not move."""
+    import numpy as np
+    def track(o, prop, n):
+        c = {f.array_index: f for f in curves(o) if f.data_path == prop} if o.animation_data else {}; v = getattr(o, prop)
+        return lambda f: [c[i].evaluate(f) if i in c else v[i] for i in range(n)]
+    cam = S.camera; cl, cq = track(cam, "location", 3), track(cam, "rotation_quaternion", 4)
+    for o in [x for x in S.objects if x.name.startswith("snow") and x.type == "MESH"]:
+        V = np.array([v.co for v in o.data.vertices]).reshape(-1, 5, 3); mid = V.mean(axis=1); ol = track(o, "location", 3); bad = np.zeros(len(mid), bool)
+        for f in range(int(secs * FPS) + 2):
+            e = mid + np.array(ol(f)) - np.array(cl(f)); dist = np.linalg.norm(e, axis=1); bad |= dist < r
+            if inside: ahead = e @ np.array(Quaternion(cq(f)) @ Vector((0, 0, -1))); bad |= (ahead > -.3) & (ahead < inside) & (dist < 4)
+        K = V[~bad]; m = o.data.materials[0]; me = bpy.data.meshes.new("snow"); b = ((0, 1, 2), (0, 2, 3), (0, 3, 1), (4, 2, 1), (4, 3, 2), (4, 1, 3))
+        me.from_pydata(K.reshape(-1, 3).tolist(), [], [tuple(5 * k + i for i in q) for k in range(len(K)) for q in b]); me.materials.append(m); o.data = me; print("SNOW", len(V), "removed", int(bad.sum()), flush=True)
+
+
+def finish(a, secs, exposure=.25, bounces=5, blur=True, contrast="AgX - Medium High Contrast", lens_clear=1.3, inside=0.):
+    if lens_clear: clear_lens(secs, lens_clear, inside)
     r = S.render; r.engine = "CYCLES"; c = S.cycles; c.samples = a.samples; c.use_denoising = True; c.max_bounces = bounces; c.volume_bounces = 0; c.transparent_max_bounces = 12; c.sample_clamp_indirect = 4; c.device = "CPU"
     if a.gpu:
         pr = bpy.context.preferences.addons["cycles"].preferences

@@ -58,3 +58,6 @@ Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retent
 - **26 Dec, later: driver updated to 621.47, the laptop card works.** Noise clean-up moved to the card too. 1080p at 48 samples: 5 to 11 s a frame, the exhaust shot 20 s or more
   (six shots timed, a few frames each); all 13,380 frames are about 30 h. 32 and 96 samples looked the same side by side. Run `visuals/blender/render_laptop.ps1`: it resumes,
   does the opening first and writes to `Decision Altitude/ep06_3d`. **The creator chose Spartan for the full render** (26 Dec); the laptop script is the spare.
+- **27 Dec, full 3D render on Spartan:** 46 of 66 videos are in `Decision Altitude/ep06_3d`, each looked at from 8 frames. Shots 46 to 65 are rendering (the shared disk stopped
+  accepting files once). Fixed: snow inside the cockpit (`wing_window`, all frames) and flakes at the lens (`wing_tide`, `rescue_inside`, `rescue_silence`, a few frames):
+  tasks 24, 25, 34 and 42 must be rendered again with the new `kit.py`. Trim in the edit: the last seconds of `runway_lift` and the still start and end of `gauge_all`.

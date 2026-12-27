@@ -69,4 +69,4 @@ if s == "window":        # the inside of the cockpit side window, fixed to the c
     for k in range(n):
         t = 2 * math.pi * k / n; c, q = math.cos(t), math.sin(t); f = (abs(c) ** 5 + abs(q) ** 5) ** (-1 / 5); V += [(.46 * f * c + .05 * f * q, .24 * f * q, -1), (.52 * f * c + .05 * f * q, .30 * f * q, -.90), (3 * c, 3 * q, -.88)]
     obj("frame", V, [q for k in range(n) for q in ((3 * k, 3 * ((k + 1) % n), 3 * ((k + 1) % n) + 1, 3 * k + 1), (3 * k + 1, 3 * ((k + 1) % n) + 1, 3 * ((k + 1) % n) + 2, 3 * k + 2))], FR, True, co); light("POINT", (-.3, -.5, -.35), .8, (1, .75, .5), co)
-finish(a, secs, exposure=.1 if s != "flakes" else .3, bounces=14 if s == "exhaust" else 5)
+finish(a, secs, exposure=.1 if s != "flakes" else .3, bounces=14 if s == "exhaust" else 5, lens_clear=1.3 if s != "flakes" else 0, inside=1.15 if s == "window" else 0)

@@ -51,4 +51,4 @@ else:
     light("AREA", (-2.4, -3.0, 2.6), 160, (.74, .86, 1), size=1.6); aim(bpy.data.objects["AREA"], (0, .6, 0)); light("POINT", (.35, -.25, .25), 1.6, (1, .80, .60), shadow_soft_size=.05); light("POINT", (.5, 1.1, -.4), 14, (.5, .72, 1)); world((.20, .27, .36), .45)
     L = [(0, (1.15, -3.3, .45)), (3.6, (.10, -.02, .055)), (9.4, (.062, .125, .036))]; T = [(0, (0, .8, 0)), (3.6, (0, .32, 0)), (9.4, (0, .30, 0))]
     snow(SN, ((-2, 2), (-3.4, -.4), (-1.6, 1.8)), 500, secs, wind=(0, 1, -.15), speed=.5, avoid=[(Vector((1.15, -3.3, .45)), .9)])
-    camera(secs, lambda t: path(L, t), lambda t: path(T, t), 35, 5.6, lambda t: path([(0, (0, .5, 0)), (3.4, (0, .30, 0))], t)); finish(a, secs, exposure=.35)
+    camera(secs, lambda t: path(L, t), lambda t: path(T, t), 35, 5.6, lambda t: path([(0, (0, .5, 0)), (3.4, (0, .30, 0))], t)); finish(a, secs, exposure=.35, lens_clear=0)
