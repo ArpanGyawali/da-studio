@@ -5,6 +5,7 @@ import { clamp, DATA_FONT, DISPLAY_FONT } from "../brand/theme";
 import { caps, lerp, useT } from "../Ep05/kit";
 import { ramp, reveal } from "../Ep04/style";
 import { Big06, C6, Circle06, FrostClock, NineTicks, Place06, SpeedGap, Title06, Transcript06, TwoSeats } from "../Ep06/Graphics06";
+import * as B06 from "../Ep06/Graphics06b";
 import { ClipVideo } from "../Episode/shots";
 import { END_AT, FPS, type Grade, type KB, makeCtx, parse, type Pic, PLAN, type Row } from "./plan06";
 
@@ -44,7 +45,7 @@ export const metadata06: CalculateMetadataFunction<Props06> = async ({ props }) 
     }
     const where = `#${i + 1} ${p.line}`;
     if (L <= 0) throw new Error(`${where}: ends before it starts`);
-    if (L < 0.9) audit.push(`${where}: only ${L.toFixed(2)} s`);
+    if (L < 0.9 && !p.quick) audit.push(`${where}: only ${L.toFixed(2)} s`);
     if (start < 30 ? L > 3.05 : start < 120 && L > 4.05) audit.push(`${where}: ${L.toFixed(2)} s is over the limit`);
     if ("in" in pic && !("freeze" in pic && pic.freeze !== undefined)) {
       const need = L * ("rate" in pic ? pic.rate ?? 1 : 1), have = pic.out - pic.in;
@@ -77,7 +78,7 @@ const Said06: React.FC<{ text: string; time: string; at: number }> = ({ text: s,
   );
 };
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-const OVER: Record<string, React.FC<any>> = { Title06, Place06, FrostClock, Big06, Circle06, NineTicks, Transcript06, TwoSeats, SpeedGap, Said06 };
+const OVER: Record<string, React.FC<any>> = { Title06, Place06, FrostClock, Big06, Circle06, NineTicks, Transcript06, TwoSeats, SpeedGap, Said06, ...B06 };
 
 // Scale about a point of the picture, never showing an edge.
 const Frame: React.FC<{ kb?: KB; shake: number; children: React.ReactNode }> = ({ kb = [[1, 0.5, 0.5], [1.045, 0.5, 0.5]], shake, children }) => {
@@ -98,7 +99,7 @@ const Picture: React.FC<{ s: Shot }> = ({ s }) => {
   if (p.kind === "gfx") return null;
   if (p.kind === "photo")
     return (
-      <Frame kb={p.kb} shake={0}><Img src={staticFile(`${B}photos/${p.file}`)} style={{ width: "100%", height: "100%", objectFit: "cover", filter: "saturate(0.55) brightness(0.9)" }} /></Frame>
+      <Frame kb={p.kb} shake={0}><Img src={staticFile(`${B}photos/${p.file}`)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: p.pos, filter: "saturate(0.55) brightness(0.9)" }} /></Frame>
     );
   const dir = p.kind === "ai" ? "flow/" : p.kind === "real" ? "clips/" : p.ring ? "ring/" : "d3/";
   const v = <ClipVideo src={staticFile(`${B}${dir}${p.clip}.mp4`)} trimBefore={Math.round(p.in * FPS)} playbackRate={p.kind === "real" ? 1 : p.rate ?? 1} />;

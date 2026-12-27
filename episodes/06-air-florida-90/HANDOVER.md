@@ -74,3 +74,5 @@ Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retent
 - Graphics made: title, place stamp, frost and minute dial, two seats, speed gap, nine ticks, transcript with the take-off strip. Each quote and time follows NTSB Appendix F ("Ah, maybe it is" is 16:00:19).
 - The 3D ring is recoloured white for seven shots (`visuals/ring_white.py`); no new Spartan render needed.
 - The creator's five news and interview videos are in `footage/Youtube/`; the opening's five real clips are cut and in place. Current check copy: `edit/check/ep06_open_v2.mp4`. WTTG (fireboat, s11) is not there yet.
+- **Later the same evening: the whole film is cut** (202 shots, 14:48 estimated, picture only). Check copy: `edit/check/ep06_full_v1.mp4` (not in git, no sound). Every new shot was
+  looked at as a still and the film as one frame a second; nobody has watched it playing. Left for the edit: the end screen, retiming when the voice arrives, the full-size render.

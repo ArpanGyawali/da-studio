@@ -9,7 +9,7 @@ import { easeInOut, ramp, reveal, span, TEXT_SHADOW } from "../Ep04/style";
 // One accent: LIGHT, the warm white of "lights are lives" in the 3D. Green = can still stop. Red only when it is gone.
 export const C6 = { light: "#FFE3BC", glow: "rgba(255,205,140,0.55)", ice: COLORS.ice, dim: COLORS.iceDim, slate: COLORS.slate, line: "#6E8299", ground: "#070C14", green: "#8FE3B0", red: COLORS.red, ghost: "#9FD6F2" };
 
-const soft = "0 2px 10px rgba(0,0,0,0.9), 0 0 34px rgba(4,8,14,0.75)";
+export const soft = "0 2px 10px rgba(0,0,0,0.9), 0 0 34px rgba(4,8,14,0.75)";
 
 // Falling snow over a graphic, so no card is ever still. Three depths.
 export const Snow: React.FC<{ n?: number; opacity?: number; wind?: number }> = ({ n = 70, opacity = 0.55, wind = 0.35 }) => {
@@ -28,7 +28,7 @@ export const Snow: React.FC<{ n?: number; opacity?: number; wind?: number }> = (
   );
 };
 
-const Night: React.FC<{ children?: React.ReactNode }> = ({ children }) => (
+export const Night: React.FC<{ children?: React.ReactNode }> = ({ children }) => (
   <AbsoluteFill style={{ background: "radial-gradient(ellipse 100% 90% at 50% 38%, #16243A 0%, #0B1422 46%, #05080E 100%)", overflow: "hidden" }}>
     <Snow n={46} opacity={0.3} />
     {children}
@@ -248,7 +248,7 @@ export const Transcript06: React.FC<{ said: Said[]; from: string; to: string; ma
 // ---------------------------------------------------------------------------
 // The cockpit from above: two seats. Captain on the left, first officer on the right.
 // ---------------------------------------------------------------------------
-const Seat: React.FC<{ x: number; lit: number }> = ({ x, lit }) => (
+export const Seat: React.FC<{ x: number; lit: number }> = ({ x, lit }) => (
   <g transform={`translate(${x} 640)`}>
     <ellipse cx={0} cy={20} rx={250} ry={230} fill="url(#seatglow)" opacity={lit} />
     <rect x={-88} y={-60} width={176} height={150} rx={34} fill={lit > 0.5 ? "#3A3F4A" : "#1C2735"} stroke={C6.ice} strokeWidth={5} />

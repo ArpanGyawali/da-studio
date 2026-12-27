@@ -1,4 +1,4 @@
-﻿"""Recolour the orange float ring to off-white (the real ring was white). Orange pixels only; the round lights are near white already.
+﻿"""Recolour the orange float ring to off-white (the real ring was white). Orange pixels only; the round lights are near white already, and yellow (the vest) is left alone.
 python -I ring_white.py SRC_DIR OUT_DIR name [name ...]"""
 import av, sys, numpy as np, pathlib
 S, O = map(pathlib.Path, sys.argv[1:3])
@@ -12,6 +12,7 @@ for n in sys.argv[3:]:
         r, g, b = a[..., 0], a[..., 1], a[..., 2]
         mx, mn = r, np.minimum(g, b); sat = (mx - mn) / np.maximum(mx, 1e-3)
         m = step(sat, .16, .34) * step(r, .30, .50) * step(r - g, .04, .10) * (g >= b)
+        m *= 1 - step((g - b) / np.maximum(r - b, 1e-3), .60, .74)  # yellow (the life vest) stays yellow
         lum = .55 * r + .35 * g + .1 * b
         tgt = np.stack([lum * .97, lum * .975, lum * .98], -1)
         a = a + (tgt - a) * m[..., None]
