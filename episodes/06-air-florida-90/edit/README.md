@@ -13,8 +13,9 @@ Built so far: the opening, o01 to c12 (49 shots, 2:21 on estimated timing). The 
 and an audit (shot over 3 s in the first 30 s, over 4 s before 2:00, clip too short). Run it again when the voice arrives.
 
 **Real film.** A `real` shot plays `visuals/clips/<name>.mp4` when that file is there, and its replacement when it is not. In the check copy the strip
-says "stand-in: real film goes here". Names and seconds: `visuals/FOOTAGE_FOUND.md` section 10. Still to cut for the opening:
-`clip_cbs_heli_front`, `clip_cbs_heli_bridge`, `clip_wjla_on_the_line`, `clip_wusa_hover`, `clip_cbs_heli_turn`.
+says "stand-in: real film goes here". Names and seconds: `visuals/FOOTAGE_FOUND.md` section 10. All five of the opening are in.
+Cut them again with `visuals/cut_real.py` (reads `footage/Youtube/`). Old 4:3 film is shown whole, with the same film dark and out of focus where
+its black bars were (`edges` in the plan). The station's own marks stay on the picture.
 
 **The white ring.** The real ring was white, the 3D one is orange. `visuals/ring_white.py` recolours it; results in `visuals/ring/` (not in git), used
 where the plan says `ring: true`. Done: river_up, river_reveal, river_hero, river_top, river_fall, rescue_pass2, rescue_away1. Later chapters need the same.

@@ -56,8 +56,8 @@ export const Place06: React.FC<{ place: string; date: string; at?: number }> = (
   const o = ramp(frame, fps, at + 0.15, 0.5);
   return (
     <AbsoluteFill>
-      <AbsoluteFill style={{ background: "linear-gradient(90deg, rgba(3,7,13,0.72) 0%, rgba(3,7,13,0.2) 48%, rgba(0,0,0,0) 70%)" }} />
-      <div style={{ position: "absolute", left: 150, top: 390 }}>
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse 46% 30% at 24% 69%, rgba(3,7,13,0.78) 0%, rgba(3,7,13,0.5) 45%, rgba(3,7,13,0) 100%)" }} />
+      <div style={{ position: "absolute", left: 130, top: 620 }}>
         <div style={{ position: "absolute", left: 0, top: 0, width: 5, height: 262 * l, background: C6.light, boxShadow: `0 0 18px ${C6.glow}` }} />
         <div style={{ marginLeft: 44, fontFamily: DISPLAY_FONT, fontWeight: 700, fontSize: 150, lineHeight: 1.05, color: "#fff", textShadow: soft, ...reveal(o) }}>{place}</div>
         <div style={{ marginLeft: 50, marginTop: 24, ...caps(52, C6.light, 9), textShadow: soft, ...reveal(ramp(frame, fps, at + 0.45, 0.5)) }}>{date}</div>

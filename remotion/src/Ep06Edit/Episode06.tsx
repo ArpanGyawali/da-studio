@@ -46,8 +46,8 @@ export const metadata06: CalculateMetadataFunction<Props06> = async ({ props }) 
     if (L <= 0) throw new Error(`${where}: ends before it starts`);
     if (L < 0.9) audit.push(`${where}: only ${L.toFixed(2)} s`);
     if (start < 30 ? L > 3.05 : start < 120 && L > 4.05) audit.push(`${where}: ${L.toFixed(2)} s is over the limit`);
-    if ("in" in pic && !("freeze" in pic && pic.freeze !== undefined) && pic.kind !== "real") {
-      const need = L * (pic.rate ?? 1), have = pic.out - pic.in;
+    if ("in" in pic && !("freeze" in pic && pic.freeze !== undefined)) {
+      const need = L * ("rate" in pic ? pic.rate ?? 1 : 1), have = pic.out - pic.in;
       if (need > have + 0.02) audit.push(`${where}: ${pic.clip} needs ${need.toFixed(2)} s, has ${have.toFixed(2)}`);
     }
     shots.push({ row: i + 1, line: p.line, start, end, pic, missing, tag: p.tag, shake: p.shake ?? 0, over: (p.over ?? []).map((o) => ({ c: o.c, p: o.p ? o.p(x, { start, end }) : {} })) });
@@ -102,6 +102,17 @@ const Picture: React.FC<{ s: Shot }> = ({ s }) => {
     );
   const dir = p.kind === "ai" ? "flow/" : p.kind === "real" ? "clips/" : p.ring ? "ring/" : "d3/";
   const v = <ClipVideo src={staticFile(`${B}${dir}${p.clip}.mp4`)} trimBefore={Math.round(p.in * FPS)} playbackRate={p.kind === "real" ? 1 : p.rate ?? 1} />;
+  // Real film is shown whole and untouched; only the black bars beside old 4:3 pictures are filled, with the same film, dark and out of focus.
+  if (p.kind === "real" && p.edges) {
+    const [l, r] = p.edges;
+    const c = (l + r) / 2, s0 = 1.12 / (r - l);
+    return (
+      <AbsoluteFill style={{ background: "#05080D", overflow: "hidden" }}>
+        <AbsoluteFill style={{ transformOrigin: "0 0", transform: `translate(${(0.5 - c * s0) * 100}%, ${(0.5 - 0.5 * s0) * 100}%) scale(${s0})`, filter: "blur(26px) brightness(0.42) saturate(0.8)" }}>{v}</AbsoluteFill>
+        <AbsoluteFill style={{ clipPath: `inset(0 ${(1 - r) * 100}% 0 ${l * 100}%)`, transform: `translateX(${(0.5 - c) * 100}%)` }}>{v}</AbsoluteFill>
+      </AbsoluteFill>
+    );
+  }
   const still = p.kind === "d3" && p.freeze !== undefined;
   return (
     <Frame kb={p.kind === "real" ? [[1, 0.5, 0.5]] : p.kb} shake={s.shake}>
@@ -110,10 +121,10 @@ const Picture: React.FC<{ s: Shot }> = ({ s }) => {
   );
 };
 
-const Corner: React.FC<{ text: string; hold: number }> = ({ text: s, hold }) => {
+const Corner: React.FC<{ text: string; hold: number; right?: boolean }> = ({ text: s, hold, right }) => {
   const { t } = useT();
   const o = interpolate(t, [0, 0.12, hold - 0.3, hold], [0, 1, 1, 0], clamp);
-  return <div style={{ position: "absolute", left: 90, bottom: 62, padding: "8px 18px 9px", background: "rgba(4,8,14,0.5)", borderLeft: `3px solid ${C6.ice}`, fontFamily: DATA_FONT, fontWeight: 400, fontSize: 30, color: C6.ice, opacity: o }}>{s}</div>;
+  return <div style={{ position: "absolute", ...(right ? { right: 60 } : { left: 90 }), bottom: 62, padding: "8px 18px 9px", background: "rgba(4,8,14,0.5)", borderLeft: `3px solid ${C6.ice}`, fontFamily: DATA_FONT, fontWeight: 400, fontSize: 30, color: C6.ice, opacity: o }}>{s}</div>;
 };
 const tagOf = (s: Shot) => s.tag ?? (s.pic.kind === "ai" ? "Reconstruction" : s.pic.kind === "d3" && s.pic.freeze === undefined ? "Model, not to scale" : s.pic.kind === "real" ? s.pic.credit : s.pic.kind === "photo" ? s.pic.caption : "");
 
@@ -151,7 +162,7 @@ export const Episode06: React.FC<Props06> = ({ cut, check }) => {
                   const C = OVER[o.c];
                   return <C key={k} {...o.p} />;
                 })}
-                {show ? <Corner text={tag} hold={L} /> : null}
+                {show ? <Corner text={tag} hold={L} right={s.pic.kind === "real"} /> : null}
               </Sequence>
             );
           })}

@@ -194,13 +194,16 @@ Not to download until cleared: any Pereira frame, the SDASM rescue view, the N62
 
 ## 10. Real clips chosen for the cut (27 Dec 2026, creator's new footage rule)
 All are the owner's own upload, looked at frame by frame in the browser, not yet as full playback. All are standard licence (not free): tier 3.
-**Not downloaded.** Save as `visuals/clips/<name>.mp4`, a second or two longer at each end.
+**Downloaded by the creator (27 Dec 2026):** five of the six videos are in `footage/Youtube/`; the WTTG one is missing (line s11 keeps RG_BOATS until it comes).
+`visuals/cut_real.py` cuts every clip into `visuals/clips/` (30 fps, no sound, picture untouched); the exact seconds are in that file and replace the ones below.
+Two clips changed place in the opening: o10 now ends on `clip_wusa_turn`, and o13 uses `clip_cbs_heli_bridge`, so `clip_cbs_heli_turn` stays free for later.
+`clip_wusa_hover` and `clip_cbs_line_down` come from the same moment of film: use only one of them, or a different part.
 
 | clip | owner, named on screen | link | seconds | line | if it is claimed, use |
 | --- | --- | --- | --- | --- | --- |
 | clip_cbs_heli_front | CBS News | https://www.youtube.com/watch?v=ft8ixxLgmao | 3:28 to 3:32 | o05 | 3D_river_up |
-| clip_cbs_heli_bridge | CBS News | https://www.youtube.com/watch?v=ft8ixxLgmao | 4:36 to 4:39 | o07 | 3D_river_top |
-| clip_cbs_heli_turn | CBS News | https://www.youtube.com/watch?v=ft8ixxLgmao | 3:32 to 3:36 | o13 | 3D_river_fall |
+| clip_cbs_heli_bridge | CBS News | https://www.youtube.com/watch?v=ft8ixxLgmao | 4:35 to 4:39 | o13 | 3D_river_top |
+| clip_cbs_heli_turn | CBS News | https://www.youtube.com/watch?v=ft8ixxLgmao | 3:32 to 3:37 | later | 3D_river_fall |
 | clip_cbs_bank | CBS News | https://www.youtube.com/watch?v=ft8ixxLgmao | 2:42 to 2:45 | s15 | usace_7241 |
 | clip_cbs_line_down | CBS News | https://www.youtube.com/watch?v=ft8ixxLgmao | 2:36 to 2:40 | w16 | 3D_rescue_three |
 | clip_cbs_empty_ring | CBS News | https://www.youtube.com/watch?v=ft8ixxLgmao | 2:48 to 2:50 | r03 | AI_04 callback |
@@ -210,8 +213,8 @@ All are the owner's own upload, looked at frame by frame in the browser, not yet
 | clip_wjla_skids | same | https://www.youtube.com/watch?v=WN1xbBdg0L4 | 0:26 to 0:29 | w23 | 3D_rescue_skids |
 | clip_wjla_skutnik_swims | same | https://www.youtube.com/watch?v=WN1xbBdg0L4 | 0:57 to 1:02 | w21 | 3D_rescue_wide3 |
 | clip_wjla_skutnik_reaches | same | https://www.youtube.com/watch?v=WN1xbBdg0L4 | 1:06 to 1:09 | w22 | skutnik_with_nancy_reagan |
-| clip_wusa_hover | WUSA9 | https://www.youtube.com/watch?v=nSAzXt4hLpI | 2:16 to 2:19 | o10 | 3D_river_top |
-| clip_wusa_low | WUSA9 | https://www.youtube.com/watch?v=nSAzXt4hLpI | 1:39 to 1:42 | w06 | 3D_rescue_low |
+| clip_wusa_hover | WUSA9 | https://www.youtube.com/watch?v=nSAzXt4hLpI | 2:15 to 2:19 | o07 | 3D_river_top |
+| clip_wusa_turn | WUSA9 | https://www.youtube.com/watch?v=nSAzXt4hLpI | 1:38 to 1:42 | o10 (w06 now needs another picture) | 3D_river_top |
 | clip_wttg_fireboat | FOX 5 / WTTG | https://www.youtube.com/watch?v=WeInY75t5dw | 4:24 to 4:27 | s11 | RG_BOATS |
 | clip_usher_cord | National Law Enforcement Museum, 2017 | https://www.youtube.com/watch?v=NwC-K2AgZwQ | 0:11 to 0:19 | w25 | AI_24 (spare A) |
 | clip_cbs_waters_edge | CBS News | https://www.youtube.com/watch?v=ft8ixxLgmao | 3:14 to 3:18 | s08 | usace_7241 |

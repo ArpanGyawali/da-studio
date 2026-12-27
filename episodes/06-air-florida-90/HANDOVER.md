@@ -73,4 +73,4 @@ Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retent
   narration text under the picture). Waiting for the creator's view of it before the rest is built.
 - Graphics made: title, place stamp, frost and minute dial, two seats, speed gap, nine ticks, transcript with the take-off strip. Each quote and time follows NTSB Appendix F ("Ah, maybe it is" is 16:00:19).
 - The 3D ring is recoloured white for seven shots (`visuals/ring_white.py`); no new Spartan render needed.
-- Five real clips of the opening still play their stand-ins until the files are in `visuals/clips/`.
+- The creator's five news and interview videos are in `footage/Youtube/`; the opening's five real clips are cut and in place. Current check copy: `edit/check/ep06_open_v2.mp4`. WTTG (fireboat, s11) is not there yet.

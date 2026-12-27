@@ -9,7 +9,7 @@ export type KB = [number, number, number][];
 export type Pic =
   | { kind: "ai"; clip: string; in: number; out: number; rate?: number; grade?: Grade; kb?: KB }
   | { kind: "d3"; clip: string; in: number; out: number; rate?: number; grade?: Grade; kb?: KB; ring?: boolean; freeze?: number }
-  | { kind: "real"; clip: string; in: number; out: number; credit: string; instead: Pic } // until the file is in visuals/clips, `instead` plays
+  | { kind: "real"; clip: string; in: number; out: number; credit: string; edges?: [number, number]; instead: Pic } // until the file is in visuals/clips, `instead` plays
   | { kind: "photo"; file: string; kb: KB; caption: string }
   | { kind: "gfx" };
 export type Over = { c: string; p?: (x: Ctx, s: { start: number; end: number }) => Record<string, unknown> };
@@ -39,7 +39,7 @@ const gaugeHeld: Pic = { kind: "d3", clip: "gauge_rise", in: 3.7, out: 3.75, fre
 const M = (x: Ctx, s: { start: number }, list: [string, string, string][]) => list.map(([time, line, ph]) => ({ time, at: line ? x.W(line, ph) - s.start : -1 }));
 
 export const PLAN: ShotPlan[] = [
-  // ---- 1. The rope ----
+  // ---- 1. The rope ----  (old 4:3 film: `edges` = where its picture starts and ends across the frame)
   { line: "o01", at: () => 0, pic: { kind: "ai", clip: "AI_01_ROPE_HITS_ICE", in: 0, out: 4.2, kb: [[1.12, 0.47, 0.55], [1.04, 0.48, 0.53]] }, shake: 1 },
   { line: "o01", at: (x) => x.W("o01", "right beside", -0.1), pic: { kind: "ai", clip: "AI_02_HAND_REACHES", in: 0, out: 2.2 } },
   { line: "o02", at: (x) => x.T("o02", -0.05), pic: { kind: "d3", clip: "river_up", in: 0, out: 3.2, ring: true } },
@@ -48,21 +48,21 @@ export const PLAN: ShotPlan[] = [
   { line: "o03", at: (x) => x.T("o03", 2.5), pic: { kind: "d3", clip: "river_hero", in: 0.5, out: 4, ring: true, kb: [[1.75, 0.5, 0.83], [1.6, 0.5, 0.8]] } },
   { line: "o04", at: (x) => x.T("o04", -0.1), pic: { kind: "ai", clip: "AI_04_ROPE_SWINGS", in: 2.2, out: 5.2, grade: "cool" } },
   { line: "o04", at: (x) => x.W("o04", "pass it on", -0.05), pic: { kind: "ai", clip: "AI_04_ROPE_SWINGS", in: 5.3, out: 8, grade: "cool" }, over: [{ c: "Title06", p: () => ({ text: "FLIGHT 90", at: 0.35, hold: 1.5 }) }] },
-  { line: "o05", at: (x) => x.T("o05", -0.1), pic: { kind: "real", clip: "clip_cbs_heli_front", in: 0.5, out: 4, credit: "13 January 1982 · CBS News", instead: { kind: "photo", file: "White_House019_ps.jpg", kb: [[1.04, 0.5, 0.5], [1.16, 0.55, 0.42]], caption: "Washington, January 1982" } }, over: [{ c: "Place06", p: () => ({ place: "Washington", date: "January 1982" }) }] },
+  { line: "o05", at: (x) => x.T("o05", -0.1), pic: { kind: "real", clip: "clip_cbs_heli_front", in: 0.2, out: 3.7, edges: [0.129, 0.858], credit: "Real film, 13 January 1982 · CBS News", instead: { kind: "photo", file: "White_House019_ps.jpg", kb: [[1.04, 0.5, 0.5], [1.16, 0.55, 0.42]], caption: "Washington, January 1982" } }, over: [{ c: "Place06", p: () => ({ place: "Washington", date: "January 1982" }) }] },
   { line: "o05", at: (x) => x.W("o05", "and all six", -0.55), pic: { kind: "d3", clip: "river_hero", in: 0, out: 4, ring: true, kb: [[1.0, 0.5, 0.5], [1.14, 0.52, 0.62]] } },
   { line: "o06", at: (x) => x.T("o06", -0.1), pic: { kind: "ai", clip: "AI_05_HANDS_NUMB", in: 1.2, out: 5 } },
   { line: "o06", at: (x) => x.W("o06", "Within", 0.15), pic: { kind: "ai", clip: "AI_05_HANDS_NUMB", in: 6.4, out: 10, kb: [[1.0, 0.5, 0.5], [1.08, 0.45, 0.55]] }, over: [{ c: "FrostClock" }] },
-  { line: "o07", at: (x) => x.T("o07", -0.1), pic: { kind: "real", clip: "clip_cbs_heli_bridge", in: 0.3, out: 3.5, credit: "13 January 1982 · CBS News", instead: { kind: "d3", clip: "river_hero", in: 0, out: 4, ring: true, kb: [[1.9, 0.36, 0.24], [1.5, 0.42, 0.34]] } } },
+  { line: "o07", at: (x) => x.T("o07", -0.1), pic: { kind: "real", clip: "clip_wusa_hover", in: 0.1, out: 3.7, edges: [0.138, 0.868], credit: "Real film, January 1982 · WUSA9", instead: { kind: "d3", clip: "river_hero", in: 0, out: 4, ring: true, kb: [[1.9, 0.36, 0.24], [1.5, 0.42, 0.34]] } } },
   { line: "o07", at: (x) => x.W("o07", "It cannot", -0.05), pic: { kind: "d3", clip: "river_top", in: 0.0, out: 3.7, ring: true, kb: [[1.0, 0.5, 0.5], [1.06, 0.45, 0.5]] } },
   { line: "o07", at: (x) => x.W("o07", "and come back", -1.2), pic: { kind: "d3", clip: "river_top", in: 2.6, out: 5, rate: 0.8, ring: true, kb: [[1.7, 0.62, 0.56], [1.95, 0.7, 0.56]] } },
   { line: "o08", at: (x) => x.T("o08", -0.1), pic: { kind: "ai", clip: "AI_07_ROPE_TO_WRECK", in: 2.0, out: 4.95, rate: 0.8 }, tag: "Reconstruction, based on the rescuers’ accounts" },
   { line: "o09", at: (x) => x.T("o09", -0.05), pic: { kind: "ai", clip: "AI_08_HAND_OFF", in: 0.2, out: 3.3 } },
   { line: "o09", at: (x) => x.W("o09", "to a woman", -0.2), pic: { kind: "ai", clip: "AI_08_HAND_OFF", in: 3.2, out: 7.9, kb: [[1.22, 0.42, 0.5], [1.32, 0.3, 0.48]] } },
-  { line: "o10", at: (x) => x.T("o10", -0.1), pic: { kind: "real", clip: "clip_wjla_on_the_line", in: 0.2, out: 3.6, credit: "13 January 1982 · Chester Panzer / WJLA", instead: { kind: "d3", clip: "rescue_away1", in: 0.4, out: 5, ring: true } } },
-  { line: "o10", at: (x) => x.W("o10", "It turns", -0.1), pic: { kind: "real", clip: "clip_wusa_hover", in: 0.2, out: 3.6, credit: "January 1982 · WUSA9", instead: { kind: "d3", clip: "river_top", in: 1.9, out: 5, ring: true, kb: [[1.5, 0.3, 0.42], [1.35, 0.55, 0.5]] } } },
+  { line: "o10", at: (x) => x.T("o10", -0.1), pic: { kind: "real", clip: "clip_wjla_on_the_line", in: 0.1, out: 3.7, credit: "Real film, 13 January 1982 · Chester Panzer / WJLA", instead: { kind: "d3", clip: "rescue_away1", in: 0.4, out: 5, ring: true } } },
+  { line: "o10", at: (x) => x.W("o10", "It turns", -0.1), pic: { kind: "real", clip: "clip_wusa_turn", in: 0.2, out: 3.8, edges: [0.138, 0.868], credit: "Real film, January 1982 · WUSA9", instead: { kind: "d3", clip: "river_top", in: 1.9, out: 5, ring: true, kb: [[1.5, 0.3, 0.42], [1.35, 0.55, 0.5]] } } },
   { line: "o11", at: (x) => x.T("o11", -0.1), pic: { kind: "d3", clip: "river_fall", in: 0, out: 4.4, rate: 1.2, ring: true } },
   { line: "o12", at: (x) => x.T("o12", -0.1), pic: { kind: "d3", clip: "rescue_pass2", in: 2.4, out: 8.5, rate: 1.25, ring: true } },
-  { line: "o13", at: (x) => x.T("o13", -0.1), pic: { kind: "real", clip: "clip_cbs_heli_turn", in: 0.2, out: 3.9, credit: "13 January 1982 · CBS News", instead: { kind: "d3", clip: "rescue_search", in: 0.5, out: 5 } } },
+  { line: "o13", at: (x) => x.T("o13", -0.1), pic: { kind: "real", clip: "clip_cbs_heli_bridge", in: 0.1, out: 3.8, edges: [0.129, 0.858], credit: "Real film, 13 January 1982 · CBS News", instead: { kind: "d3", clip: "rescue_search", in: 0.5, out: 5 } } },
   { line: "o13", at: (x) => x.W("o13", "There is", -0.1), pic: { kind: "d3", clip: "rescue_silence", in: 0.3, out: 4 } },
   { line: "o13", at: (x) => x.G("o13", -2.45), pic: { kind: "d3", clip: "river_lastlight", in: 0, out: 2.4 } },
   { line: "o14", at: (x) => x.G("o13", -0.05), pic: { kind: "d3", clip: "cabin_pull", in: 0, out: 3.2 } },
