@@ -214,16 +214,14 @@ All are the owner's own upload, looked at frame by frame in the browser, not yet
 | clip_wusa_low | WUSA9 | https://www.youtube.com/watch?v=nSAzXt4hLpI | 1:39 to 1:42 | w06 | 3D_rescue_low |
 | clip_wttg_fireboat | FOX 5 / WTTG | https://www.youtube.com/watch?v=WeInY75t5dw | 4:24 to 4:27 | s11 | RG_BOATS |
 | clip_usher_cord | National Law Enforcement Museum, 2017 | https://www.youtube.com/watch?v=NwC-K2AgZwQ | 0:11 to 0:19 | w25 | AI_24 (spare A) |
-| clip_jp_roll_start | Just Planes (company) | https://www.youtube.com/watch?v=JLWLJD6ARfQ | 13:28 to 13:32 | c01 | 3D_runway_slow |
-| clip_jp_roll_fast | same | https://www.youtube.com/watch?v=JLWLJD6ARfQ | 13:58 to 14:03 | c09 | 3D_runway_stop80 |
 | clip_cbs_waters_edge | CBS News | https://www.youtube.com/watch?v=ft8ixxLgmao | 3:14 to 3:18 | s08 | usace_7241 |
-| clip_wttg_ice_slabs | FOX 5 / WTTG | https://www.youtube.com/watch?v=WeInY75t5dw | 2:57 to 3:01 | s09 | usace_7241 |
 | clip_usher_story | same | https://www.youtube.com/watch?v=1xdW4DHMdBU | 0:06 to 0:12 | a03 | 3D_jets_bridge_calm |
 
 **Highest claim risk:** the WJLA film (Chester Panzer's famous pictures, widely licensed), then CBS. The WJLA clips add up to about 22 s of a 134 s
 video, so shorten them first if anything has to go. **Left out on purpose:** 0:32 to 0:56, 1:15 to 1:17 and 1:53 to 2:10 of the WJLA film (a survivor's face, close, in distress).
 
 **Good spares**
+- Boeing 737-200 winter take-off through the windscreen, Just Planes https://www.youtube.com/watch?v=JLWLJD6ARfQ 13:28 to 14:03, and WTTG river ice at 2:57: replaced by AI_13 and AI_17.
 - CBS 5:56 to 8:36: a man interviewed in a hospital bed. Could be Joe Stiley for n07. **Not identified: listen first.**
 - WUSA9 https://www.youtube.com/watch?v=VJXsuiXn3Ew : Joe Stiley himself, older; the snow in the streets at 0:29 (date not confirmed).
 - Cambridge University https://www.youtube.com/watch?v=UqBmdZ-BNig : smoke over a wing as the flow breaks away, 0:44 to 1:08. Very clear if we want one real picture of a stall.

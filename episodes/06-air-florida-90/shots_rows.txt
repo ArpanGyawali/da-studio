@@ -29,7 +29,7 @@ o14 | M | 3D_jets_parked | Outside: a plain white jet in heavy snow, windows glo
 o15 | M | 3D_cabin_aisle | The camera flies up the aisle, through the cockpit door |
 o15 | M | 3D_gauge_rise | It stops on one round dial. The needle swings up and stops |
 o16 | G | RG_TRANSCRIPT | One line only, sting underneath, then a hard cut | "That's not right." · OFFICIAL COCKPIT TRANSCRIPT
-c01 | R | clip_jp_roll_start | REAL FILM, same type of jet: through the windscreen, a wet runway with snow at its edges starts to move | BOEING 737-200, A WINTER TAKE-OFF · JUST PLANES
+c01 | A | AI_13_TAKEOFF_ROLL | Low beside the wheels: slush sprays, runway lights go by |
 c01 | M | 3D_runway_roll | From above and behind: the jet on the white runway, a clock running from 0 | 79 ON BOARD
 c02 | G | RG_TWO_SEATS | Plan of the cockpit: two seats, names once | CAPTAIN Larry Wheaton · FIRST OFFICER Roger Pettit
 c02 | G | RG_TWO_SEATS | Closer: the captain's seat lights up beside the first officer's |
@@ -41,7 +41,7 @@ c05 | G | RG_TRANSCRIPT | Lines build on the voice, times beside them; needle st
 c06 | G | RG_TRANSCRIPT | The captain's answer lands to the right | 16:00:09
 c07 | M | 3D_runway_stop80 | A green line shoots out in front of the wheels: they stop here. There is plenty of runway | 80 KNOTS · CAN STOP
 c08 | G | RG_TRANSCRIPT | Line lands; the strip keeps running in the beat | 16:00:10
-c09 | R | clip_jp_roll_fast | REAL FILM, same type of jet: the runway rushes at the windscreen, nine quick ticks | BOEING 737-200, A WINTER TAKE-OFF · JUST PLANES
+c09 | A | AI_13_TAKEOFF_ROLL | Later part of the clip: faster, slush streaking, nine quick ticks |
 c10 | M | 3D_runway_stop120 | The green line now ends close to the edge | 120 KNOTS · STILL CAN
 c11 | G | RG_TRANSCRIPT | Three words alone. Music gone | "I don't know." · 16:00:23
 c12 | M | 3D_runway_stopoff | The green line slides off the end of the runway and goes out |
@@ -82,9 +82,9 @@ s04 | M | 3D_rescue_crew | Second light | KELLY DUNCAN, FLIGHT ATTENDANT
 s05 | A | AI_16_VEST_PACKET | Stiff wet fingers fail on a sealed plastic packet; it is pulled up towards the mouth, face out of frame |
 s06 | M | 3D_rescue_vest | She pushes the yellow vest across the black water; her own light drops a little, the other one grows. It fills with air in the beat |
 s07 | M | 3D_rescue_gave | Hold on the light that gave it away |
+s08 | A | AI_17_MAN_ON_LINE | From behind: a man with a line round him walks into slabs of ice | ROGER OLIAN
 s08 | R | clip_cbs_waters_edge | REAL FILM: people at the edge of the ice. Nobody is pointed out as Olian | 13 JANUARY 1982 · CBS NEWS
-s08 | G | RG_OLIAN_LINE | A small mark on the bank ties on a line and starts out across the ice | ROGER OLIAN
-s09 | R | clip_wttg_ice_slabs | REAL FILM: the slabs he had to cross, close | THE RIVER, JANUARY 1982 · WTTG
+s09 | A | AI_17_MAN_ON_LINE | Later part: a slab tips under him; he pulls himself on to the next one |
 s09 | G | RG_OLIAN_LINE | The mark moves slab by slab; the line pulls tight just short of the wreck | A FEW METRES
 s10 | M | 3D_rescue_olian | From above: his light on its thin line stops just short. One light in the water flares |
 s11 | R | clip_wttg_fireboat | REAL FILM: the fire boat among the ice | THE FIRE BOAT, JANUARY 1982 · WTTG
@@ -124,6 +124,7 @@ w23 | M | 3D_rescue_skids | At water height: the skids come down, touch, and go 
 w23 | R | clip_wjla_skids | REAL FILM: the real skids at the water | 13 JANUARY 1982 · CHESTER PANZER / WJLA
 w24 | R | clip_wjla_windsor_skid | REAL FILM: Windsor on the skid, bending, lifting her | GENE WINDSOR · CHESTER PANZER / WJLA
 w25 | R | clip_usher_cord | The real Don Usher, telling this story on camera; picture only, our voice | DON USHER, 2017 · NATIONAL LAW ENFORCEMENT MUSEUM
+w25 | A | AI_24_CORD | Very close: the curled helmet cord pulls straight. Hold on it in the beat | AS USHER TOLD IT, 2016
 w26 | M | 3D_rescue_bank5 | Five gold lights. Behind them, far out, one small orange one | 5
 r01 | M | 3D_rescue_search | Low and slow over ice and black water, searchlight sweeping, looking. Three seconds with no words |
 r02 | M | 3D_river_gone | The hero frame from the opening, same camera. The wreck has rolled. The light is not there |

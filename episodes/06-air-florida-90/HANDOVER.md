@@ -64,6 +64,6 @@ Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retent
 
 ## 27 Dec 2026, footage rule and real clips
 - New footage rule from the creator (`CLAUDE.md`, `da-footage`): short real clips, broadcasts included, are allowed by default under our narration.
-- 21 real clips placed in the shot list; seconds, owners and replacements in `visuals/FOOTAGE_FOUND.md` section 10. The files are not here yet: `visuals/clips/`.
-- AI sheet cut from 18 to 9 clips (creator's choice, rotor kept) and renumbered; 4 spare prompts at the bottom. New graphics to build: RG_OLIAN_LINE, RG_SPEED_GAP. The ring is now white and full size, as in the real film. The 3D ring is still orange.
+- 18 real clips placed in the shot list; seconds, owners and replacements in `visuals/FOOTAGE_FOUND.md` section 10. The files are not here yet: `visuals/clips/`.
+- AI sheet cut from 18 to 9 clips (creator's choice, rotor kept) and renumbered; 4 spare prompts at the bottom. New graphics to build: RG_OLIAN_LINE, RG_SPEED_GAP. **Update, same day:** 12 AI clips made, 11 usable (`flow/CLIP_REVIEW.md`); AI_18 must be made again; AI_13, AI_17 and AI_24 are back in the shot list. The ring is now white and full size, as in the real film. The 3D ring is still orange.
 - Not checked: exact in and out points in playback, and who the man in the CBS hospital bed is.

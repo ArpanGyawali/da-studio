@@ -3,7 +3,7 @@
 Made by `build_shots.py` from `shots_rows.txt` (24 Dec 2026, script v2). **Edit the rows file, not this one.** After the voice is back,
 run it again with the real timeline and every time below updates.
 
-**178 rows, 14:43.3** (from `timeline_estimate.csv`). Real 19 %, 3D model 42 %, flat graphics 32 %, AI 7 %. AI clips: 9.
+**179 rows, 14:43.3** (from `timeline_estimate.csv`). Real 17 %, 3D model 42 %, flat graphics 31 %, AI 10 %. AI clips: 12.
 
 **Rows to cut inside, because they hold too long:** c05 4.7 s.
 
@@ -85,7 +85,7 @@ run it again with the real timeline and every time below updates.
 
 | # | time | line | s | type | asset | on screen | words on screen |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 30 | 1:21.7 | **c01** The jet is already rolling. Seventy-nine… | 3.4 | R | clip_jp_roll_start | REAL FILM, same type of jet: through the windscreen, a wet runway with snow at its edges starts to move | BOEING 737-200, A WINTER TAKE-OFF · JUST PLANES |
+| 30 | 1:21.7 | **c01** The jet is already rolling. Seventy-nine… | 3.4 | A | AI_13_TAKEOFF_ROLL | Low beside the wheels: slush sprays, runway lights go by |  |
 | 31 | 1:25.2 | **c01** ″ | 3.4 | M | 3D_runway_roll | From above and behind: the jet on the white runway, a clock running from 0 | 79 ON BOARD |
 | 32 | 1:28.6 | **c02** The first officer is flying. The… | 2.3 | G | RG_TWO_SEATS | Plan of the cockpit: two seats, names once | CAPTAIN Larry Wheaton · FIRST OFFICER Roger Pettit |
 | 33 | 1:30.9 | **c02** ″ | 2.3 | G | RG_TWO_SEATS | Closer: the captain's seat lights up beside the first officer's |  |
@@ -97,7 +97,7 @@ run it again with the real timeline and every time below updates.
 | 39 | 1:48.5 | **c06** The captain answers: "Yes it is.… | 4.0 | G | RG_TRANSCRIPT | The captain's answer lands to the right | 16:00:09 |
 | 40 | 1:52.4 | **c07** Eighty knots. They can still stop.… | 3.2 | M | 3D_runway_stop80 | A green line shoots out in front of the wheels: they stop here. There is plenty of runway | 80 KNOTS · CAN STOP |
 | 41 | 1:55.7 | **c08** "Naw, I don't think that's right."… | 3.9 | G | RG_TRANSCRIPT | Line lands; the strip keeps running in the beat | 16:00:10 |
-| 42 | 1:59.5 | **c09** Nine seconds go by. "Ah, maybe… | 4.0 | R | clip_jp_roll_fast | REAL FILM, same type of jet: the runway rushes at the windscreen, nine quick ticks | BOEING 737-200, A WINTER TAKE-OFF · JUST PLANES |
+| 42 | 1:59.5 | **c09** Nine seconds go by. "Ah, maybe… | 4.0 | A | AI_13_TAKEOFF_ROLL | Later part of the clip: faster, slush streaking, nine quick ticks |  |
 | 43 | 2:03.5 | **c10** One hundred and twenty knots. The… | 6.5 | M | 3D_runway_stop120 | The green line now ends close to the edge | 120 KNOTS · STILL CAN |
 | 44 | 2:10.0 | **c11** "I don't know."… | 2.8 | G | RG_TRANSCRIPT | Three words alone. Music gone | "I don't know." · 16:00:23 |
 | 45 | 2:12.8 | **c12** Eight seconds later, the captain calls… | 4.2 | M | 3D_runway_stopoff | The green line slides off the end of the runway and goes out |  |
@@ -153,9 +153,9 @@ run it again with the real timeline and every time below updates.
 | 80 | 5:29.7 | **s05** The packet will not open. So… | 5.4 | A | AI_16_VEST_PACKET | Stiff wet fingers fail on a sealed plastic packet; it is pulled up towards the mouth, face out of frame |  |
 | 81 | 5:35.1 | **s06** And she does not put it… | 9.1 | M | 3D_rescue_vest | She pushes the yellow vest across the black water; her own light drops a little, the other one grows. It fills with air in the beat |  |
 | 82 | 5:44.2 | **s07** She has given away her own… | 5.8 | M | 3D_rescue_gave | Hold on the light that gave it away |  |
-| 83 | 5:50.0 | **s08** On the bank, a sheet-metal worker… | 4.0 | R | clip_cbs_waters_edge | REAL FILM: people at the edge of the ice. Nobody is pointed out as Olian | 13 JANUARY 1982 · CBS NEWS |
-| 84 | 5:54.0 | **s08** ″ | 4.0 | G | RG_OLIAN_LINE | A small mark on the bank ties on a line and starts out across the ice | ROGER OLIAN |
-| 85 | 5:58.0 | **s09** He pulls himself forward between the… | 4.7 | R | clip_wttg_ice_slabs | REAL FILM: the slabs he had to cross, close | THE RIVER, JANUARY 1982 · WTTG |
+| 83 | 5:50.0 | **s08** On the bank, a sheet-metal worker… | 4.0 | A | AI_17_MAN_ON_LINE | From behind: a man with a line round him walks into slabs of ice | ROGER OLIAN |
+| 84 | 5:54.0 | **s08** ″ | 4.0 | R | clip_cbs_waters_edge | REAL FILM: people at the edge of the ice. Nobody is pointed out as Olian | 13 JANUARY 1982 · CBS NEWS |
+| 85 | 5:58.0 | **s09** He pulls himself forward between the… | 4.7 | A | AI_17_MAN_ON_LINE | Later part: a slab tips under him; he pulls himself on to the next one |  |
 | 86 | 6:02.7 | **s09** ″ | 4.7 | G | RG_OLIAN_LINE | The mark moves slab by slab; the line pulls tight just short of the wreck | A FEW METRES |
 | 87 | 6:07.4 | **s10** He reaches nobody. But Stiley said… | 7.2 | M | 3D_rescue_olian | From above: his light on its thin line stops just short. One light in the water flares |  |
 | 88 | 6:14.6 | **s11** The fire boat cannot break through.… | 4.2 | R | clip_wttg_fireboat | REAL FILM: the fire boat among the ice | THE FIRE BOAT, JANUARY 1982 · WTTG |
@@ -199,91 +199,92 @@ run it again with the real timeline and every time below updates.
 | 121 | 9:10.2 | **w23** For the other woman, Usher goes… | 4.7 | M | 3D_rescue_skids | At water height: the skids come down, touch, and go under |  |
 | 122 | 9:14.9 | **w23** ″ | 4.7 | R | clip_wjla_skids | REAL FILM: the real skids at the water | 13 JANUARY 1982 · CHESTER PANZER / WJLA |
 | 123 | 9:19.6 | **w24** Windsor climbs out onto one of… | 6.9 | R | clip_wjla_windsor_skid | REAL FILM: Windsor on the skid, bending, lifting her | GENE WINDSOR · CHESTER PANZER / WJLA |
-| 124 | 9:26.4 | **w25** "The only thing securing him to… | 7.6 | R | clip_usher_cord | The real Don Usher, telling this story on camera; picture only, our voice | DON USHER, 2017 · NATIONAL LAW ENFORCEMENT MUSEUM |
-| 125 | 9:34.1 | **w26** That is five.… | 1.8 | M | 3D_rescue_bank5 | Five gold lights. Behind them, far out, one small orange one | 5 |
+| 124 | 9:26.4 | **w25** "The only thing securing him to… | 3.8 | R | clip_usher_cord | The real Don Usher, telling this story on camera; picture only, our voice | DON USHER, 2017 · NATIONAL LAW ENFORCEMENT MUSEUM |
+| 125 | 9:30.3 | **w25** ″ | 3.8 | A | AI_24_CORD | Very close: the curled helmet cord pulls straight. Hold on it in the beat | AS USHER TOLD IT, 2016 |
+| 126 | 9:34.1 | **w26** That is five.… | 1.8 | M | 3D_rescue_bank5 | Five gold lights. Behind them, far out, one small orange one | 5 |
 
 ## 6b. The last trip
 
 | # | time | line | s | type | asset | on screen | words on screen |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 126 | 9:35.9 | **r01** Usher turns back for the man… | 7.0 | M | 3D_rescue_search | Low and slow over ice and black water, searchlight sweeping, looking. Three seconds with no words |  |
-| 127 | 9:42.9 | **r02** The wreckage has moved.… | 4.1 | M | 3D_river_gone | The hero frame from the opening, same camera. The wreck has rolled. The light is not there |  |
-| 128 | 9:47.0 | **r03** And he is gone.… | 5.2 | R | clip_cbs_empty_ring | REAL FILM: a white ring alone in the empty river. No music, held | THE RIVER, 13 JANUARY 1982 · CBS NEWS |
-| 129 | 9:52.2 | **r04** All five rescues had taken about… | 3.6 | M | 3D_river_rescue | The whole rescue again from above in four seconds, light by light; it ends on black water | 13 MINUTES |
-| 130 | 9:55.8 | **r05** And nobody on that helicopter knew… | 4.6 | M | 3D_rescue_pullup | The empty rope is pulled up out of the frame |  |
+| 127 | 9:35.9 | **r01** Usher turns back for the man… | 7.0 | M | 3D_rescue_search | Low and slow over ice and black water, searchlight sweeping, looking. Three seconds with no words |  |
+| 128 | 9:42.9 | **r02** The wreckage has moved.… | 4.1 | M | 3D_river_gone | The hero frame from the opening, same camera. The wreck has rolled. The light is not there |  |
+| 129 | 9:47.0 | **r03** And he is gone.… | 5.2 | R | clip_cbs_empty_ring | REAL FILM: a white ring alone in the empty river. No music, held | THE RIVER, 13 JANUARY 1982 · CBS NEWS |
+| 130 | 9:52.2 | **r04** All five rescues had taken about… | 3.6 | M | 3D_river_rescue | The whole rescue again from above in four seconds, light by light; it ends on black water | 13 MINUTES |
+| 131 | 9:55.8 | **r05** And nobody on that helicopter knew… | 4.6 | M | 3D_rescue_pullup | The empty rope is pulled up out of the frame |  |
 
 ## 7. The gauge
 
 | # | time | line | s | type | asset | on screen | words on screen |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 131 | 10:00.4 | **g01** For days, divers worked under that… | 2.9 | R | navy_dive_team_1976e6 | Real divers in a raft on the ice | NAVY DIVERS, JANUARY 1982 |
-| 132 | 10:03.3 | **g01** ″ | 2.9 | R | usace_7237 | Real military helicopter searching by the bridge (not Eagle One, days later) | THE SEARCH, JANUARY 1982 |
-| 133 | 10:06.2 | **g01** ″ | 2.9 | R | usace_7239 | The real tail lifted at dusk, slow tilt | THE RECOVERY, JANUARY 1982 |
-| 134 | 10:09.1 | **g02** Each engine has a small probe… | 8.0 | M | 3D_detail_probe | Into the engine's mouth to a tube as thin as a pencil; ice grows over the hole until it shuts |  |
-| 135 | 10:17.0 | **g03** So the main gauge was wrong.… | 8.7 | M | 3D_gauge_truth | The same dial as the opening. Now a ghost needle falls out of the needle: this is the truth | SHOWN 2.04 · REAL 1.70 |
-| 136 | 10:25.7 | **g04** The other gauges were telling the… | 5.0 | M | 3D_gauge_all | Pull back: four small dials beside it. All of them had been low the whole time |  |
-| 137 | 10:30.8 | **g05** "That's not right." He was right.… | 4.7 | G | RG_TRANSCRIPT | The line from the opening, now steady | "That's not right." |
-| 138 | 10:35.5 | **g06** Seventy-eight people died. The report says… | 9.0 | M | 3D_cabin_oneleft | The cabin lights again; most go grey, gently, row by row | 78 |
-| 139 | 10:44.5 | **g07** But on the aircraft, seventy-four people… | 5.6 | M | 3D_cabin_oneleft | One is still burning. The camera goes to it and stays | 74 - 73 = 1 |
+| 132 | 10:00.4 | **g01** For days, divers worked under that… | 2.9 | R | navy_dive_team_1976e6 | Real divers in a raft on the ice | NAVY DIVERS, JANUARY 1982 |
+| 133 | 10:03.3 | **g01** ″ | 2.9 | R | usace_7237 | Real military helicopter searching by the bridge (not Eagle One, days later) | THE SEARCH, JANUARY 1982 |
+| 134 | 10:06.2 | **g01** ″ | 2.9 | R | usace_7239 | The real tail lifted at dusk, slow tilt | THE RECOVERY, JANUARY 1982 |
+| 135 | 10:09.1 | **g02** Each engine has a small probe… | 8.0 | M | 3D_detail_probe | Into the engine's mouth to a tube as thin as a pencil; ice grows over the hole until it shuts |  |
+| 136 | 10:17.0 | **g03** So the main gauge was wrong.… | 8.7 | M | 3D_gauge_truth | The same dial as the opening. Now a ghost needle falls out of the needle: this is the truth | SHOWN 2.04 · REAL 1.70 |
+| 137 | 10:25.7 | **g04** The other gauges were telling the… | 5.0 | M | 3D_gauge_all | Pull back: four small dials beside it. All of them had been low the whole time |  |
+| 138 | 10:30.8 | **g05** "That's not right." He was right.… | 4.7 | G | RG_TRANSCRIPT | The line from the opening, now steady | "That's not right." |
+| 139 | 10:35.5 | **g06** Seventy-eight people died. The report says… | 9.0 | M | 3D_cabin_oneleft | The cabin lights again; most go grey, gently, row by row | 78 |
+| 140 | 10:44.5 | **g07** But on the aircraft, seventy-four people… | 5.6 | M | 3D_cabin_oneleft | One is still burning. The camera goes to it and stays | 74 - 73 = 1 |
 
 ## 8. The man nobody could name
 
 | # | time | line | s | type | asset | on screen | words on screen |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 140 | 10:50.1 | **n01** Within days, the whole country was… | 3.6 | R | usace_7230 | Real divers and raft, slow pull back | THE SEARCH, JANUARY 1982 |
-| 141 | 10:53.8 | **n01** ″ | 3.6 | G | RG_NEWSPAPER | Plain type on newsprint, no real front page: the word "unknown" repeats |  |
-| 142 | 10:57.4 | **n02** The helicopter crew described him. Middle-aged,… | 5.8 | G | RG_DESCRIPTION | Three words appear one by one where a portrait should be; the portrait stays empty | MIDDLE-AGED · BALDING · MOUSTACHE |
-| 143 | 11:03.1 | **n03** The examiners found one passenger who… | 6.9 | M | 3D_cabin_one | That one light |  |
-| 144 | 11:10.0 | **n04** Nine days after the crash, Don… | 6.6 | G | RG_PHOTO_DOWN | A photograph face down on a table, a hand nearby. It is never turned over |  |
-| 145 | 11:16.6 | **n05** He could not say it was… | 3.2 | G | RG_PHOTO_DOWN | The hand draws back |  |
-| 146 | 11:19.8 | **n06** That passenger had a grey beard.… | 5.8 | G | RG_DESCRIPTION | The three words, and a fourth that does not match | GREY BEARD |
-| 147 | 11:25.6 | **n07** And from his hospital bed, Joe… | 6.2 | G | RG_HOSPITAL | A hospital window, snow outside, from behind a bed rail |  |
-| 148 | 11:31.8 | **n08** He had not seen a man… | 5.1 | M | 3D_rescue_pass1 | THE PASS, replayed; it freezes before the ring leaves his side |  |
-| 149 | 11:36.8 | **n09** He had seen a man who… | 8.7 | G | RG_QUOTE | The words alone | "I'm strapped in and I can't move." · AS JOE STILEY REMEMBERED IT, UPI, 1982 |
-| 150 | 11:45.5 | **n10** But even Stiley said the two… | 8.4 | M | 3D_rescue_pass3 | It runs again another way: two lights push a line together towards a third |  |
-| 151 | 11:53.9 | **n11** So was he a hero, or… | 4.0 | G | RG_TWO_WORDS | Two words, neither brighter | HERO · TRAPPED |
-| 152 | 11:57.9 | **n12** Thirteen days after the crash, the… | 4.5 | R | sotu_1982 | Real film: the President at the podium, 40:33 on, framed as film | 26 JANUARY 1982 |
-| 153 | 12:02.4 | **n12** ″ | 4.5 | R | skutnik_with_nancy_reagan | The real gallery photograph, second and last use |  |
-| 154 | 12:06.9 | **n13** In that tribute, he did not… | 5.1 | R | sotu_1982 | The applause goes on; slow push into an empty part of the frame |  |
-| 155 | 12:12.0 | **n14** But one mother wrote to the… | 6.5 | G | RG_LETTER | An envelope, handwritten address to the White House, no name shown |  |
-| 156 | 12:18.5 | **n15** The Coast Guard investigated. And in… | 4.3 | R | halama_whitehouse_019 | The White House in snow | WASHINGTON, JANUARY 1982 |
-| 157 | 12:22.8 | **n15** ″ | 4.3 | G | RG_MEDAL | The Gold Lifesaving Medal, redrawn, turning to its blank back | JUNE 1983 |
-| 158 | 12:27.2 | **n16** Arland Williams. He was forty-six. He… | 9.4 | M | 3D_rescue_rekindle | On the black water where it went out, the sixth light comes back on. His name sets beside it, letter by letter | ARLAND D. WILLIAMS JR. · 46 |
-| 159 | 12:36.6 | **n17** A woman who had known him… | 9.2 | R | river_ice_aerial | Still dark water between ice, cropped to the ice. Two seconds of nothing | ILLUSTRATION |
-| 160 | 12:45.8 | **n18** The citation agrees with Stiley. The… | 7.2 | G | RG_QUOTE | The citation's words, one phrase lit | COAST GUARD CITATION, 6 JUNE 1983 |
-| 161 | 12:53.0 | **n19** And it agrees with the crew.… | 6.9 | G | RG_QUOTE | The next phrase lit | "passed it on" |
-| 162 | 12:59.9 | **n20** So both stories may be true.… | 8.3 | M | 3D_rescue_pass1 | Both versions of the pass on top of each other. They fit |  |
-| 163 | 13:08.2 | **n21** But it seems he could have… | 11.5 | M | 3D_rescue_ringrest | The ring rests against his light. Then it moves off, and leaves the frame in the beat |  |
+| 141 | 10:50.1 | **n01** Within days, the whole country was… | 3.6 | R | usace_7230 | Real divers and raft, slow pull back | THE SEARCH, JANUARY 1982 |
+| 142 | 10:53.8 | **n01** ″ | 3.6 | G | RG_NEWSPAPER | Plain type on newsprint, no real front page: the word "unknown" repeats |  |
+| 143 | 10:57.4 | **n02** The helicopter crew described him. Middle-aged,… | 5.8 | G | RG_DESCRIPTION | Three words appear one by one where a portrait should be; the portrait stays empty | MIDDLE-AGED · BALDING · MOUSTACHE |
+| 144 | 11:03.1 | **n03** The examiners found one passenger who… | 6.9 | M | 3D_cabin_one | That one light |  |
+| 145 | 11:10.0 | **n04** Nine days after the crash, Don… | 6.6 | G | RG_PHOTO_DOWN | A photograph face down on a table, a hand nearby. It is never turned over |  |
+| 146 | 11:16.6 | **n05** He could not say it was… | 3.2 | G | RG_PHOTO_DOWN | The hand draws back |  |
+| 147 | 11:19.8 | **n06** That passenger had a grey beard.… | 5.8 | G | RG_DESCRIPTION | The three words, and a fourth that does not match | GREY BEARD |
+| 148 | 11:25.6 | **n07** And from his hospital bed, Joe… | 6.2 | G | RG_HOSPITAL | A hospital window, snow outside, from behind a bed rail |  |
+| 149 | 11:31.8 | **n08** He had not seen a man… | 5.1 | M | 3D_rescue_pass1 | THE PASS, replayed; it freezes before the ring leaves his side |  |
+| 150 | 11:36.8 | **n09** He had seen a man who… | 8.7 | G | RG_QUOTE | The words alone | "I'm strapped in and I can't move." · AS JOE STILEY REMEMBERED IT, UPI, 1982 |
+| 151 | 11:45.5 | **n10** But even Stiley said the two… | 8.4 | M | 3D_rescue_pass3 | It runs again another way: two lights push a line together towards a third |  |
+| 152 | 11:53.9 | **n11** So was he a hero, or… | 4.0 | G | RG_TWO_WORDS | Two words, neither brighter | HERO · TRAPPED |
+| 153 | 11:57.9 | **n12** Thirteen days after the crash, the… | 4.5 | R | sotu_1982 | Real film: the President at the podium, 40:33 on, framed as film | 26 JANUARY 1982 |
+| 154 | 12:02.4 | **n12** ″ | 4.5 | R | skutnik_with_nancy_reagan | The real gallery photograph, second and last use |  |
+| 155 | 12:06.9 | **n13** In that tribute, he did not… | 5.1 | R | sotu_1982 | The applause goes on; slow push into an empty part of the frame |  |
+| 156 | 12:12.0 | **n14** But one mother wrote to the… | 6.5 | G | RG_LETTER | An envelope, handwritten address to the White House, no name shown |  |
+| 157 | 12:18.5 | **n15** The Coast Guard investigated. And in… | 4.3 | R | halama_whitehouse_019 | The White House in snow | WASHINGTON, JANUARY 1982 |
+| 158 | 12:22.8 | **n15** ″ | 4.3 | G | RG_MEDAL | The Gold Lifesaving Medal, redrawn, turning to its blank back | JUNE 1983 |
+| 159 | 12:27.2 | **n16** Arland Williams. He was forty-six. He… | 9.4 | M | 3D_rescue_rekindle | On the black water where it went out, the sixth light comes back on. His name sets beside it, letter by letter | ARLAND D. WILLIAMS JR. · 46 |
+| 160 | 12:36.6 | **n17** A woman who had known him… | 9.2 | R | river_ice_aerial | Still dark water between ice, cropped to the ice. Two seconds of nothing | ILLUSTRATION |
+| 161 | 12:45.8 | **n18** The citation agrees with Stiley. The… | 7.2 | G | RG_QUOTE | The citation's words, one phrase lit | COAST GUARD CITATION, 6 JUNE 1983 |
+| 162 | 12:53.0 | **n19** And it agrees with the crew.… | 6.9 | G | RG_QUOTE | The next phrase lit | "passed it on" |
+| 163 | 12:59.9 | **n20** So both stories may be true.… | 8.3 | M | 3D_rescue_pass1 | Both versions of the pass on top of each other. They fit |  |
+| 164 | 13:08.2 | **n21** But it seems he could have… | 11.5 | M | 3D_rescue_ringrest | The ring rests against his light. Then it moves off, and leaves the frame in the beat |  |
 
 ## 8b. The lens
 
 | # | time | line | s | type | asset | on screen | words on screen |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 164 | 13:19.7 | **l01** We want to know what goes… | 5.1 | G | RG_HANDS_CHAIN | A rope moves through several pairs of drawn hands |  |
-| 165 | 13:24.8 | **l02** Researchers studied the words of fifty-one… | 6.9 | G | RG_FIFTY_ONE | 51 small medals fill the frame | Rand & Epstein, 2014 |
-| 166 | 13:31.7 | **l03** Ninety-two percent of those accounts sounded… | 5.4 | G | RG_FIFTY_ONE | 47 of the 51 turn warm | 92% · INSTINCT |
-| 167 | 13:37.1 | **l04** Even when there had been a… | 5.8 | G | RG_FIFTY_ONE | A one-minute clock beside them; the colours do not change |  |
-| 168 | 13:42.9 | **l05** That is how heroes remember it.… | 9.4 | G | RG_FIFTY_ONE | They fade; one empty place stays |  |
+| 165 | 13:19.7 | **l01** We want to know what goes… | 5.1 | G | RG_HANDS_CHAIN | A rope moves through several pairs of drawn hands |  |
+| 166 | 13:24.8 | **l02** Researchers studied the words of fifty-one… | 6.9 | G | RG_FIFTY_ONE | 51 small medals fill the frame | Rand & Epstein, 2014 |
+| 167 | 13:31.7 | **l03** Ninety-two percent of those accounts sounded… | 5.4 | G | RG_FIFTY_ONE | 47 of the 51 turn warm | 92% · INSTINCT |
+| 168 | 13:37.1 | **l04** Even when there had been a… | 5.8 | G | RG_FIFTY_ONE | A one-minute clock beside them; the colours do not change |  |
+| 169 | 13:42.9 | **l05** That is how heroes remember it.… | 9.4 | G | RG_FIFTY_ONE | They fade; one empty place stays |  |
 
 ## 9. What stayed
 
 | # | time | line | s | type | asset | on screen | words on screen |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 169 | 13:52.3 | **a01** After the crash, the airport got… | 4.3 | R | usace_7244 | Real recovery picture, wide |  |
-| 170 | 13:56.6 | **a01** ″ | 4.3 | G | RG_KIT | The pool ring from w07 is replaced by a proper net | A RESCUE NET |
-| 171 | 14:01.0 | **a02** Priscilla Tirado lived. Her husband and… | 5.0 | R | pexels_river_ice | Water moving under ice. Nothing else on screen. No names, no picture of the family | ILLUSTRATION |
-| 172 | 14:06.0 | **a03** Gene Windsor died in twenty fourteen.… | 7.2 | R | clip_usher_story | The real Don Usher, older, still telling it | DON USHER, 2017 · NATIONAL LAW ENFORCEMENT MUSEUM |
-| 173 | 14:13.3 | **a04** And the part of the bridge… | 4.5 | M | 3D_jets_bridge_calm | Along the same bridge, calm; the lamps come on one by one, and the last one is warm | ARLAND D. WILLIAMS JR. MEMORIAL BRIDGE |
-| 174 | 14:17.8 | **a04** ″ | 4.5 | G | RG_REWIND | THE REWIND, 3 s, no words: medal, empty rope, skids, white, gauge, rope on ice |  |
+| 170 | 13:52.3 | **a01** After the crash, the airport got… | 4.3 | R | usace_7244 | Real recovery picture, wide |  |
+| 171 | 13:56.6 | **a01** ″ | 4.3 | G | RG_KIT | The pool ring from w07 is replaced by a proper net | A RESCUE NET |
+| 172 | 14:01.0 | **a02** Priscilla Tirado lived. Her husband and… | 5.0 | R | pexels_river_ice | Water moving under ice. Nothing else on screen. No names, no picture of the family | ILLUSTRATION |
+| 173 | 14:06.0 | **a03** Gene Windsor died in twenty fourteen.… | 7.2 | R | clip_usher_story | The real Don Usher, older, still telling it | DON USHER, 2017 · NATIONAL LAW ENFORCEMENT MUSEUM |
+| 174 | 14:13.3 | **a04** And the part of the bridge… | 4.5 | M | 3D_jets_bridge_calm | Along the same bridge, calm; the lamps come on one by one, and the last one is warm | ARLAND D. WILLIAMS JR. MEMORIAL BRIDGE |
+| 175 | 14:17.8 | **a04** ″ | 4.5 | G | RG_REWIND | THE REWIND, 3 s, no words: medal, empty rope, skids, white, gauge, rope on ice |  |
 
 ## Close
 
 | # | time | line | s | type | asset | on screen | words on screen |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 175 | 14:22.3 | **e01** A rope drops into the ice,… | 4.0 | A | AI_01_ROPE_HITS_ICE | CALLBACK: frame 0 again, slower |  |
-| 176 | 14:26.2 | **e02** There are six of you in… | 8.3 | M | 3D_rescue_among | CALLBACK: six lights again, but you are one of them |  |
-| 177 | 14:34.6 | **e03** Your hands are about to stop… | 3.2 | A | AI_02_HAND_REACHES | CALLBACK: the hand, open, not yet on the rope |  |
-| 178 | 14:37.8 | **e04** Do you pass it on?… | 5.5 | A | AI_04_ROPE_SWINGS | CALLBACK: the ring hangs in front of the lens, as at o04. Then the question. Then the memorial card, 5 s, silent, then the end screen | DO YOU PASS IT ON? |
+| 176 | 14:22.3 | **e01** A rope drops into the ice,… | 4.0 | A | AI_01_ROPE_HITS_ICE | CALLBACK: frame 0 again, slower |  |
+| 177 | 14:26.2 | **e02** There are six of you in… | 8.3 | M | 3D_rescue_among | CALLBACK: six lights again, but you are one of them |  |
+| 178 | 14:34.6 | **e03** Your hands are about to stop… | 3.2 | A | AI_02_HAND_REACHES | CALLBACK: the hand, open, not yet on the rope |  |
+| 179 | 14:37.8 | **e04** Do you pass it on?… | 5.5 | A | AI_04_ROPE_SWINGS | CALLBACK: the ring hangs in front of the lens, as at o04. Then the question. Then the memorial card, 5 s, silent, then the end screen | DO YOU PASS IT ON? |
 
 ## Ledger
 
@@ -361,9 +362,12 @@ run it again with the real timeline and every time below updates.
 | AI_05_HANDS_NUMB | 1 |
 | AI_07_ROPE_TO_WRECK | 1 |
 | AI_08_HAND_OFF | 3 |
+| AI_13_TAKEOFF_ROLL | 2 |
 | AI_16_VEST_PACKET | 1 |
+| AI_17_MAN_ON_LINE | 2 |
 | AI_18_ROTOR_STARTS | 2 |
 | AI_20_RING_SLIPS | 1 |
+| AI_24_CORD | 1 |
 | RG_BOARD | 1 |
 | RG_BOATS | 1 |
 | RG_CHECKLIST | 1 |
@@ -380,7 +384,7 @@ run it again with the real timeline and every time below updates.
 | RG_LETTER | 1 |
 | RG_MEDAL | 1 |
 | RG_NEWSPAPER | 1 |
-| RG_OLIAN_LINE | 2 |
+| RG_OLIAN_LINE | 1 |
 | RG_ORDER_HINT | 1 |
 | RG_PHONE | 1 |
 | RG_PHOTO_DOWN | 2 |
@@ -399,8 +403,6 @@ run it again with the real timeline and every time below updates.
 | clip_cbs_heli_turn | 1 |
 | clip_cbs_line_down | 1 |
 | clip_cbs_waters_edge | 1 |
-| clip_jp_roll_fast | 1 |
-| clip_jp_roll_start | 1 |
 | clip_usher_cord | 1 |
 | clip_usher_story | 1 |
 | clip_wjla_carried | 1 |
@@ -410,7 +412,6 @@ run it again with the real timeline and every time below updates.
 | clip_wjla_skutnik_swims | 1 |
 | clip_wjla_windsor_skid | 1 |
 | clip_wttg_fireboat | 1 |
-| clip_wttg_ice_slabs | 1 |
 | clip_wusa_hover | 1 |
 | clip_wusa_low | 1 |
 | halama_capitol_010 | 1 |

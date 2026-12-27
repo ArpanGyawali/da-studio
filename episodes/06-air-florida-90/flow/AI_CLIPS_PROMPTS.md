@@ -1,8 +1,7 @@
 # AI clips: prompt sheet (Episode 06, Air Florida 90)
 
-27 Dec 2026. **9 clips to make (was 18), only for what no camera caught:** hands, the rope seen from the water, the passing of the ring, and
-the still helicopter. Real 1982 film, 3D shots and graphics cover the rest. Four more prompts sit at the bottom as spares: do not make them
-unless I ask (Spare A comes back if we cannot get the Don Usher interview).
+27 Dec 2026. **Only clip 9 is still to make.** 9 clips planned (was 18), only for what no camera caught:** hands, the rope seen from the water, the passing of the ring, and
+the still helicopter. Real 1982 film, 3D shots and graphics cover the rest.
 
 ## How to work
 1. **Still first.** Paste the STILL prompt into Nano Banana or Flow, 16:9, make 4. Keep one that passes "Accept if".
@@ -124,15 +123,17 @@ Full-frame documentary footage, no border, no on-screen text. The numb fingers p
 ```
 
 ## 9. AI_18_ROTOR_STARTS · "He can say no."
-STILL:
+Take 1 gave a large military helicopter with wheels. The real one was a small blue and white Bell 206L LongRanger: skids, two blades.
+STILL (best with a reference picture: any side photo of a Bell 206L LongRanger):
 ```text
-Full-frame documentary footage, no border, no on-screen text. A small 1970s light helicopter with skids, plain dark blue and white, no markings, stands on a snow-covered concrete pad in heavy snowfall. Its two rotor blades droop, still, with snow on them. In the foreground, out of focus, the back of a man in a dark flight jacket holding a white helmet at his side. The sky is a blank wall of white. Dim afternoon light. 35mm lens. No face.
+Full-frame documentary footage, no border, no on-screen text. A small civilian Bell 206L LongRanger helicopter, seven seats, dark blue and white, no letters or markings, stands on a snow-covered concrete pad in heavy snowfall. It rests on two thin metal skids, no wheels. It has exactly two long main rotor blades, one pointing forward and one pointing back, drooping and still, with snow on them. Slim tail boom, rounded nose, large side windows. It is only as tall as a delivery van. In the foreground at the left edge, soft and out of focus, the shoulder of a man in a dark blue flight suit with a white helmet at his side. Blank white sky, dim grey winter afternoon daylight. 35mm lens. No face.
 ```
+Accept if: skids, two blades, small, blue and white. If any one is wrong, do not make the video.
+
 VIDEO:
 ```text
-Full-frame documentary footage, no border, no on-screen text. For the first three seconds the rotor blades do not move: only snow falls, and the man stands and looks at the helicopter. Then he walks towards it. Snow slides off a rotor blade; the blade starts to turn, slowly, then faster, throwing snow in a widening circle until the whole frame is white. Camera move: a long, slow glide from low behind his back, passing his shoulder and the white helmet at his side, to reveal the whole helicopter alone on the pad; it keeps moving forward, low and steady, under the turning blades as they speed up. No face. Photographed like a big-budget feature film: one continuous take, natural light, deep contrast, shallow focus, real weight and momentum in the camera. Audio: wind, footsteps, a turbine whine building. No voices, no music.
+Full-frame documentary footage, no border, no on-screen text. For the first three seconds the two rotor blades do not move: only snow falls, and the man stands and looks at the small helicopter. Then snow slides off one blade, and the two blades begin to turn, slowly, then faster, throwing snow in a widening circle until the frame is almost white. Camera move: a long, slow glide from behind the man's shoulder, past the white helmet, towards the nose of the helicopter, low over the snow, never stopping. The helicopter stays small, stays on its skids and does not change shape. No face. Photographed like a big-budget feature film: one continuous take, natural light, deep contrast, shallow focus. Audio: wind, a turbine whine building, rotor blades. No voices, no music.
 ```
-Reject if: the blades turn before 3 s.
 
 ---
 
@@ -142,43 +143,5 @@ stop: I build it another way.
 
 ---
 
-## Spares (do not make these unless I ask)
-
-### Spare A: AI_24_CORD · all that holds him
-STILL:
-```text
-Full-frame documentary footage, no border, no on-screen text. Macro shot, 100mm lens: a thin black curly helmet cord, plugged into a small grey metal socket on a helicopter cabin wall, stretched almost straight across the frame. Drops of water on the coils. Behind it, far out of focus, white water and a dark shape leaning out of an open door. Cold light.
-```
-VIDEO:
-```text
-Full-frame documentary footage, no border, no on-screen text. The curly cord pulls tighter and tighter; the coils open until it is nearly a straight line. It trembles. Water runs along it and drips off. The plug shifts one millimetre in its socket. The camera creeps along the cord towards the plug and stops there. Audio: rotor vibration, a faint creak. No voices, no music.
-```
-
-### Spare B: AI_17_MAN_ON_LINE
-STILL:
-```text
-Full-frame documentary footage, no border, no on-screen text. From behind, on a snowy riverbank: a broad-shouldered man in a work jacket and jeans, with an improvised line of knotted rope and cables tied round his waist, wades chest-deep into black water between slabs of ice. The line runs back past the camera to people outside the frame. Far ahead, almost lost in the snow, a dark broken shape in the river. Dusk, heavy snow. 35mm lens. No face.
-```
-VIDEO:
-```text
-Full-frame documentary footage, no border, no on-screen text. The man, always from behind, drives himself forward: he climbs onto a slab, it tips and drops him back into the water, he comes up and pulls himself on to the next one. The line jerks and drags behind him. Handheld from the bank, the camera wading in after him until water touches the lens. Then the line snaps tight and stops him. He reaches forward with one arm. Audio: ice cracking, splashing, wind. No voices, no music.
-```
-
-### Spare C: AI_11_HAND_OFF_2 · he does it again
-STILL: use the last clean frame of the clip 5 (AI_07) video (same sleeve, same metal). If that fails, use the clip 5 still.
-
-VIDEO:
-```text
-Full-frame documentary footage, no border, no on-screen text. Continue this exact scene. The hand holds the white ring against the torn metal. It stays there for two long seconds; the fingers tighten. Then the arm straightens and pushes the ring away from him, out over the black water, towards someone outside the frame, and lets go. The rope pulls the ring away fast. The hand stays in the air, empty, then lowers. Handheld, slow push in on the empty hand. No head, no face. Audio: rotor beat, wind. No voices, no music.
-```
-Reject if: the push starts before 2 s. The pause is the whole point.
-
-### Spare D: AI_13_TAKEOFF_ROLL
-STILL:
-```text
-Full-frame documentary footage, no border, no on-screen text. Camera fixed 40 cm above a slushy runway beside the main wheels of a 1980s twin-engine jet airliner, looking forward. The two black tyres throw a wall of grey slush. White edge lights line the runway and vanish into heavy snow after 200 metres. Plain bare metal and white paint, no letters. Cold flat afternoon light. 20mm lens.
-```
-VIDEO:
-```text
-Full-frame documentary footage, no border, no on-screen text. The wheels roll through slush, heavily, too slowly at first. Edge lights pass one by one, then a little faster. Slush hammers the lens and is blown off. The camera shakes harder and harder with the runway. The wheels never leave the ground. Audio: engines straining, slush hammering metal. No voices, no music.
-```
+## Spares
+A (cord), B (man on the line) and D (take-off roll) are made and are in the film. C (second hand-off) is not needed.
