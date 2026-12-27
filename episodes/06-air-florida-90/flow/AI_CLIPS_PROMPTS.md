@@ -1,15 +1,15 @@
 # AI clips: prompt sheet (Episode 06, Air Florida 90)
 
-27 Dec 2026. **13 clips (was 18), only for what no camera caught:** hands, the rope seen from the water, the passing of the ring.
-Five were dropped because real 1982 film shows the moment: the helicopter low over the ice, its turn, the person on the line, Lenny Skutnik in
-the water, and the crewman on the skid. The jet, the wing, the maps and the river from above are built in Blender, so they are not here.
+27 Dec 2026. **9 clips to make (was 18), only for what no camera caught:** hands, the rope seen from the water, the passing of the ring, and
+the still helicopter. Real 1982 film, 3D shots and graphics cover the rest. Four more prompts sit at the bottom as spares: do not make them
+unless I ask (Spare A comes back if we cannot get the Don Usher interview).
 
 ## How to work
 1. **Still first.** Paste the STILL prompt into Nano Banana or Flow, 16:9, make 4. Keep one that passes "Accept if".
    Save it in `flow/stills/` as `CLIPnn_still.png`. Send me the stills before making videos: I check hands, scale and period.
 2. **Then video.** Flow, frames to video, your still as the first frame, paste the VIDEO prompt, 8 s, best model, 3 takes.
 3. Save the best take in `flow/` with the file name in the heading. Unsure between two? Keep both.
-4. **Work top down.** The first seven carry the opening, which decide the video.
+4. **Work top down.** The first six carry the opening, which decides the video.
 
 **Reject any take:** a readable face · blood or a wound · text, logo or letters · extra fingers, hands or limbs · a modern helicopter,
 phone or bright modern rescue suit · clean blue tropical water · a calm, pretty river.
@@ -77,16 +77,7 @@ VIDEO:
 Full-frame documentary footage, no border, no on-screen text. The ring swings in through the snow under a harsh searchlight. The hand misses it, misses again, then catches it and pulls it hard against the torn metal. The rope tightens. The camera, handheld over his shoulder, pushes in on the hand closing round the ring. The searchlight shakes, spray blows across. His head never enters the frame. Audio: rotor beat, metal groaning, wind. No voices, no music.
 ```
 
-## 6. AI_11_HAND_OFF_2 · he does it again
-STILL: use the last clean frame of the clip 5 video (same sleeve, same metal). If that fails, use the clip 5 still.
-
-VIDEO:
-```text
-Full-frame documentary footage, no border, no on-screen text. Continue this exact scene. The hand holds the white ring against the torn metal. It stays there for two long seconds; the fingers tighten. Then the arm straightens and pushes the ring away from him, out over the black water, towards someone outside the frame, and lets go. The rope pulls the ring away fast. The hand stays in the air, empty, then lowers. Handheld, slow push in on the empty hand. No head, no face. Audio: rotor beat, wind. No voices, no music.
-```
-Reject if: the push starts before 2 s. The pause is the whole point.
-
-## 7. AI_05_HANDS_NUMB
+## 6. AI_05_HANDS_NUMB
 STILL:
 ```text
 Full-frame documentary footage, no border, no on-screen text. Close view: two bare adult hands, pale and reddened by cold, grip the edge of a thick plate of river ice. Water is freezing on the soaked sleeves. Exactly two hands, ten fingers. Black water below, snow falling on the knuckles. 85mm lens. No face, no blood.
@@ -96,7 +87,7 @@ VIDEO:
 Full-frame documentary footage, no border, no on-screen text. The hands hold the ice edge, shaking hard. Slowly the shaking stops. One finger lifts and does not come back down, then a second. The left hand slides back a few centimetres, leaving a wet track on the ice. Snow settles on the skin and does not melt at once. Very slow push in. Audio: wind, small waves against ice. No voices, no music.
 ```
 
-## 8. AI_20_RING_SLIPS
+## 7. AI_20_RING_SLIPS
 STILL:
 ```text
 Full-frame documentary footage, no border, no on-screen text. Close view at water level: a full-size weathered white life ring, no lettering, floats in grey slush. A woman's pale bare hands, stiff with cold, fingers half bent, rest against it but cannot close round it. Soaked dark red knitted sleeve. Exactly two hands. Black water, small ice pieces, falling snow. 85mm lens. No face, no blood.
@@ -106,7 +97,7 @@ VIDEO:
 Full-frame documentary footage, no border, no on-screen text. The stiff hands try to close on the ring and cannot; the fingers do not obey. The ring turns, slides out from under them and drifts away through the slush. The hands follow it for a moment, then drop under the surface. Slow push in on the space between the hands and the ring. Exactly two hands, no face. Audio: water, muffled rotor. No voices, no music.
 ```
 
-## 9. AI_16_VEST_PACKET
+## 8. AI_16_VEST_PACKET
 STILL:
 ```text
 Full-frame documentary footage, no border, no on-screen text. Close view at water level: stiff, pale, wet hands pull at a sealed clear plastic packet with a folded yellow life vest inside. The plastic is stretched white but will not tear. Exactly two hands. Black water, ice, falling snow. The yellow is the only strong colour. 85mm lens. No face, no readable print on the packet.
@@ -116,17 +107,7 @@ VIDEO:
 Full-frame documentary footage, no border, no on-screen text. The numb fingers pull, slip and claw at the plastic. It stretches and will not open. The packet is lifted quickly up out of the top of the frame, there is a sharp tug, and it comes back down torn, the yellow vest bursting out of it. Handheld, close, desperate. Two hands, no face. Audio: plastic squeaking, a rip, fast breathing, wind. No words, no music.
 ```
 
-## 10. AI_17_MAN_ON_LINE
-STILL:
-```text
-Full-frame documentary footage, no border, no on-screen text. From behind, on a snowy riverbank: a broad-shouldered man in a work jacket and jeans, with an improvised line of knotted rope and cables tied round his waist, wades chest-deep into black water between slabs of ice. The line runs back past the camera to people outside the frame. Far ahead, almost lost in the snow, a dark broken shape in the river. Dusk, heavy snow. 35mm lens. No face.
-```
-VIDEO:
-```text
-Full-frame documentary footage, no border, no on-screen text. The man, always from behind, drives himself forward: he climbs onto a slab, it tips and drops him back into the water, he comes up and pulls himself on to the next one. The line jerks and drags behind him. Handheld from the bank, the camera wading in after him until water touches the lens. Then the line snaps tight and stops him. He reaches forward with one arm. Audio: ice cracking, splashing, wind. No voices, no music.
-```
-
-## 11. AI_18_ROTOR_STARTS · "He can say no."
+## 9. AI_18_ROTOR_STARTS · "He can say no."
 STILL:
 ```text
 Full-frame documentary footage, no border, no on-screen text. A small 1970s light helicopter with skids, plain dark blue and white, no markings, stands on a snow-covered concrete pad in heavy snowfall. Its two rotor blades droop, still, with snow on them. In the foreground, out of focus, the back of a man in a dark flight jacket holding a white helmet at his side. The sky is a blank wall of white. Dim afternoon light. 35mm lens. No face.
@@ -137,7 +118,17 @@ Full-frame documentary footage, no border, no on-screen text. For three seconds 
 ```
 Reject if: the blades turn before 3 s.
 
-## 12. AI_24_CORD · all that holds him
+---
+
+## After you send them
+I check at least 8 frames of every clip, trim the good part, and tell you at once if one should be made again. If something fails twice,
+stop: I build it another way.
+
+---
+
+## Spares (do not make these unless I ask)
+
+### Spare A: AI_24_CORD · all that holds him
 STILL:
 ```text
 Full-frame documentary footage, no border, no on-screen text. Macro shot, 100mm lens: a thin black curly helmet cord, plugged into a small grey metal socket on a helicopter cabin wall, stretched almost straight across the frame. Drops of water on the coils. Behind it, far out of focus, white water and a dark shape leaning out of an open door. Cold light.
@@ -147,7 +138,26 @@ VIDEO:
 Full-frame documentary footage, no border, no on-screen text. The curly cord pulls tighter and tighter; the coils open until it is nearly a straight line. It trembles. Water runs along it and drips off. The plug shifts one millimetre in its socket. The camera creeps along the cord towards the plug and stops there. Audio: rotor vibration, a faint creak. No voices, no music.
 ```
 
-## 13. AI_13_TAKEOFF_ROLL
+### Spare B: AI_17_MAN_ON_LINE
+STILL:
+```text
+Full-frame documentary footage, no border, no on-screen text. From behind, on a snowy riverbank: a broad-shouldered man in a work jacket and jeans, with an improvised line of knotted rope and cables tied round his waist, wades chest-deep into black water between slabs of ice. The line runs back past the camera to people outside the frame. Far ahead, almost lost in the snow, a dark broken shape in the river. Dusk, heavy snow. 35mm lens. No face.
+```
+VIDEO:
+```text
+Full-frame documentary footage, no border, no on-screen text. The man, always from behind, drives himself forward: he climbs onto a slab, it tips and drops him back into the water, he comes up and pulls himself on to the next one. The line jerks and drags behind him. Handheld from the bank, the camera wading in after him until water touches the lens. Then the line snaps tight and stops him. He reaches forward with one arm. Audio: ice cracking, splashing, wind. No voices, no music.
+```
+
+### Spare C: AI_11_HAND_OFF_2 · he does it again
+STILL: use the last clean frame of the clip 5 (AI_07) video (same sleeve, same metal). If that fails, use the clip 5 still.
+
+VIDEO:
+```text
+Full-frame documentary footage, no border, no on-screen text. Continue this exact scene. The hand holds the white ring against the torn metal. It stays there for two long seconds; the fingers tighten. Then the arm straightens and pushes the ring away from him, out over the black water, towards someone outside the frame, and lets go. The rope pulls the ring away fast. The hand stays in the air, empty, then lowers. Handheld, slow push in on the empty hand. No head, no face. Audio: rotor beat, wind. No voices, no music.
+```
+Reject if: the push starts before 2 s. The pause is the whole point.
+
+### Spare D: AI_13_TAKEOFF_ROLL
 STILL:
 ```text
 Full-frame documentary footage, no border, no on-screen text. Camera fixed 40 cm above a slushy runway beside the main wheels of a 1980s twin-engine jet airliner, looking forward. The two black tyres throw a wall of grey slush. White edge lights line the runway and vanish into heavy snow after 200 metres. Plain bare metal and white paint, no letters. Cold flat afternoon light. 20mm lens.
@@ -156,9 +166,3 @@ VIDEO:
 ```text
 Full-frame documentary footage, no border, no on-screen text. The wheels roll through slush, heavily, too slowly at first. Edge lights pass one by one, then a little faster. Slush hammers the lens and is blown off. The camera shakes harder and harder with the runway. The wheels never leave the ground. Audio: engines straining, slush hammering metal. No voices, no music.
 ```
-
----
-
-## After you send them
-I check at least 8 frames of every clip, trim the good part, and tell you at once if one should be made again. If something fails twice,
-stop: I build it another way.

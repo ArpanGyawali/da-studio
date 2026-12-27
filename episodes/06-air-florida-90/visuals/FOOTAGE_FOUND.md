@@ -213,7 +213,11 @@ All are the owner's own upload, looked at frame by frame in the browser, not yet
 | clip_wusa_hover | WUSA9 | https://www.youtube.com/watch?v=nSAzXt4hLpI | 2:16 to 2:19 | o10 | 3D_river_top |
 | clip_wusa_low | WUSA9 | https://www.youtube.com/watch?v=nSAzXt4hLpI | 1:39 to 1:42 | w06 | 3D_rescue_low |
 | clip_wttg_fireboat | FOX 5 / WTTG | https://www.youtube.com/watch?v=WeInY75t5dw | 4:24 to 4:27 | s11 | RG_BOATS |
-| clip_usher_cord | National Law Enforcement Museum, 2017 | https://www.youtube.com/watch?v=NwC-K2AgZwQ | 0:11 to 0:18 | w25 | AI_24_CORD |
+| clip_usher_cord | National Law Enforcement Museum, 2017 | https://www.youtube.com/watch?v=NwC-K2AgZwQ | 0:11 to 0:19 | w25 | AI_24 (spare A) |
+| clip_jp_roll_start | Just Planes (company) | https://www.youtube.com/watch?v=JLWLJD6ARfQ | 13:28 to 13:32 | c01 | 3D_runway_slow |
+| clip_jp_roll_fast | same | https://www.youtube.com/watch?v=JLWLJD6ARfQ | 13:58 to 14:03 | c09 | 3D_runway_stop80 |
+| clip_cbs_waters_edge | CBS News | https://www.youtube.com/watch?v=ft8ixxLgmao | 3:14 to 3:18 | s08 | usace_7241 |
+| clip_wttg_ice_slabs | FOX 5 / WTTG | https://www.youtube.com/watch?v=WeInY75t5dw | 2:57 to 3:01 | s09 | usace_7241 |
 | clip_usher_story | same | https://www.youtube.com/watch?v=1xdW4DHMdBU | 0:06 to 0:12 | a03 | 3D_jets_bridge_calm |
 
 **Highest claim risk:** the WJLA film (Chester Panzer's famous pictures, widely licensed), then CBS. The WJLA clips add up to about 22 s of a 134 s
@@ -225,7 +229,7 @@ video, so shorten them first if anything has to go. **Left out on purpose:** 0:3
 - Cambridge University https://www.youtube.com/watch?v=UqBmdZ-BNig : smoke over a wing as the flow breaks away, 0:44 to 1:08. Very clear if we want one real picture of a stall.
 - Cold Water Boot Camp https://www.youtube.com/watch?v=lERB21G8ND0 : real cold-water tests, modern red gear, so only as a labelled test.
 - National Airport filmed in 1981 https://www.youtube.com/watch?v=hzb-m9qA09g : summer light, no Boeing 737 seen in the frames checked.
-- Boeing 737-200 cockpit in winter https://www.youtube.com/watch?v=JLWLJD6ARfQ (Just Planes) and a snowy wing at de-icing https://www.youtube.com/watch?v=5K-yUU2fvrY : right mood, modern crew and wing.
+- A snowy wing at de-icing https://www.youtube.com/watch?v=5K-yUU2fvrY : right mood, modern wing.
 - NASA (free): engine ice time-lapse, `SIDRM Ice Build-up Time-lapse` on images.nasa.gov, for the engine probe scene.
 
 **Skipped:** AP Archive (agency, logo, 240p); the 1981 Air Florida advert (almost all text); TV documentaries, the 1984 film and other creators' videos.

@@ -21,7 +21,7 @@ o09 | A | AI_08_HAND_OFF | Closer: his fingers open, hers close |
 o10 | R | clip_wjla_on_the_line | REAL FILM: a person hangs on the line and is carried over the ice. Far off, not named | 13 JANUARY 1982 · CHESTER PANZER / WJLA
 o10 | R | clip_wusa_hover | REAL FILM: the helicopter hovers over the broken ice | JANUARY 1982 · WUSA9
 o11 | M | 3D_river_fall | The rope falls out of the white, straight at us; it stops and swings in the beat |
-o12 | A | AI_11_HAND_OFF_2 | From behind the man's shoulder: he pushes the ring away towards someone else |
+o12 | M | 3D_rescue_pass2 | Middle of the shot, from behind his light: the ring leaves him again, towards someone else
 o13 | R | clip_cbs_heli_turn | REAL FILM: it swings round over the river | 13 JANUARY 1982 · CBS NEWS
 o13 | M | 3D_river_lastlight | In the pause: one light beside the wreck, alone in the frame. No count shown |
 o14 | M | 3D_cabin_pull | MATCH CUT: that same light, same place in the frame, is now a seat light in a dark cabin. The camera pulls back: rows and rows of them, six near the tail burning warmer |
@@ -29,19 +29,19 @@ o14 | M | 3D_jets_parked | Outside: a plain white jet in heavy snow, windows glo
 o15 | M | 3D_cabin_aisle | The camera flies up the aisle, through the cockpit door |
 o15 | M | 3D_gauge_rise | It stops on one round dial. The needle swings up and stops |
 o16 | G | RG_TRANSCRIPT | One line only, sting underneath, then a hard cut | "That's not right." · OFFICIAL COCKPIT TRANSCRIPT
-c01 | A | AI_13_TAKEOFF_ROLL | Low beside the wheels: slush sprays, runway lights go by |
+c01 | R | clip_jp_roll_start | REAL FILM, same type of jet: through the windscreen, a wet runway with snow at its edges starts to move | BOEING 737-200, A WINTER TAKE-OFF · JUST PLANES
 c01 | M | 3D_runway_roll | From above and behind: the jet on the white runway, a clock running from 0 | 79 ON BOARD
 c02 | G | RG_TWO_SEATS | Plan of the cockpit: two seats, names once | CAPTAIN Larry Wheaton · FIRST OFFICER Roger Pettit
-c02 | A | AI_13_TAKEOFF_ROLL | Slush streams back past the lens |
+c02 | G | RG_TWO_SEATS | Closer: the captain's seat lights up beside the first officer's |
 c03 | M | 3D_gauge_rise | The needle sits exactly on the target mark | 2.04
 c03 | M | 3D_runway_slow | Smash to outside: the jet is barely moving |
 c04 | M | 3D_runway_ghost | A clear glass jet pulls out of the real one and races ahead: that is where it should be |
-c04 | A | AI_13_TAKEOFF_ROLL | A runway light goes by, too slowly |
+c04 | G | RG_SPEED_GAP | Two thin bars race: where the speed should be, and where it is. The gap opens |
 c05 | G | RG_TRANSCRIPT | Lines build on the voice, times beside them; needle still lit behind | 16:00:02 · 16:00:05
 c06 | G | RG_TRANSCRIPT | The captain's answer lands to the right | 16:00:09
 c07 | M | 3D_runway_stop80 | A green line shoots out in front of the wheels: they stop here. There is plenty of runway | 80 KNOTS · CAN STOP
 c08 | G | RG_TRANSCRIPT | Line lands; the strip keeps running in the beat | 16:00:10
-c09 | A | AI_13_TAKEOFF_ROLL | Later part of the clip: lights faster, nine quick ticks |
+c09 | R | clip_jp_roll_fast | REAL FILM, same type of jet: the runway rushes at the windscreen, nine quick ticks | BOEING 737-200, A WINTER TAKE-OFF · JUST PLANES
 c10 | M | 3D_runway_stop120 | The green line now ends close to the edge | 120 KNOTS · STILL CAN
 c11 | G | RG_TRANSCRIPT | Three words alone. Music gone | "I don't know." · 16:00:23
 c12 | M | 3D_runway_stopoff | The green line slides off the end of the runway and goes out |
@@ -82,8 +82,10 @@ s04 | M | 3D_rescue_crew | Second light | KELLY DUNCAN, FLIGHT ATTENDANT
 s05 | A | AI_16_VEST_PACKET | Stiff wet fingers fail on a sealed plastic packet; it is pulled up towards the mouth, face out of frame |
 s06 | M | 3D_rescue_vest | She pushes the yellow vest across the black water; her own light drops a little, the other one grows. It fills with air in the beat |
 s07 | M | 3D_rescue_gave | Hold on the light that gave it away |
-s08 | A | AI_17_MAN_ON_LINE | From behind: a man with a line round him walks into slabs of ice | ROGER OLIAN
-s09 | A | AI_17_MAN_ON_LINE | Later part: he drags himself between two slabs; the line goes tight |
+s08 | R | clip_cbs_waters_edge | REAL FILM: people at the edge of the ice. Nobody is pointed out as Olian | 13 JANUARY 1982 · CBS NEWS
+s08 | G | RG_OLIAN_LINE | A small mark on the bank ties on a line and starts out across the ice | ROGER OLIAN
+s09 | R | clip_wttg_ice_slabs | REAL FILM: the slabs he had to cross, close | THE RIVER, JANUARY 1982 · WTTG
+s09 | G | RG_OLIAN_LINE | The mark moves slab by slab; the line pulls tight just short of the wreck | A FEW METRES
 s10 | M | 3D_rescue_olian | From above: his light on its thin line stops just short. One light in the water flares |
 s11 | R | clip_wttg_fireboat | REAL FILM: the fire boat among the ice | THE FIRE BOAT, JANUARY 1982 · WTTG
 s11 | G | RG_BOATS | Fire boat meets ice and stops; the airport boat slides sideways | NEVER TESTED ON ICE
@@ -122,7 +124,6 @@ w23 | M | 3D_rescue_skids | At water height: the skids come down, touch, and go 
 w23 | R | clip_wjla_skids | REAL FILM: the real skids at the water | 13 JANUARY 1982 · CHESTER PANZER / WJLA
 w24 | R | clip_wjla_windsor_skid | REAL FILM: Windsor on the skid, bending, lifting her | GENE WINDSOR · CHESTER PANZER / WJLA
 w25 | R | clip_usher_cord | The real Don Usher, telling this story on camera; picture only, our voice | DON USHER, 2017 · NATIONAL LAW ENFORCEMENT MUSEUM
-w25 | A | AI_24_CORD | Very close: a thin curled helmet cord pulls straight. Hold on it in the beat | AS USHER TOLD IT, 2016
 w26 | M | 3D_rescue_bank5 | Five gold lights. Behind them, far out, one small orange one | 5
 r01 | M | 3D_rescue_search | Low and slow over ice and black water, searchlight sweeping, looking. Three seconds with no words |
 r02 | M | 3D_river_gone | The hero frame from the opening, same camera. The wreck has rolled. The light is not there |
