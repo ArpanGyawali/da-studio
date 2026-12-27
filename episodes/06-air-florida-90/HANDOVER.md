@@ -60,7 +60,7 @@ Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retent
   does the opening first and writes to `Decision Altitude/ep06_3d`. **The creator chose Spartan for the full render** (26 Dec); the laptop script is the spare.
 - **27 Dec, full 3D render on Spartan:** 46 of 66 videos are in `Decision Altitude/ep06_3d`, each looked at from 8 frames. Shots 46 to 65 are rendering (the shared disk stopped
   accepting files once). Fixed: snow inside the cockpit (`wing_window`, all frames) and flakes at the lens (`wing_tide`, `rescue_inside`, `rescue_silence`, a few frames):
-  tasks 24, 25, 34 and 42 must be rendered again with the new `kit.py`. Trim in the edit: the last seconds of `runway_lift` and the still start and end of `gauge_all`.
+  tasks 24, 25, 34 and 42 must be rendered again with the new `kit.py`. **Update, 13:30: all 66 videos are in `ep06_3d`** (the last 20 checked from 8 frames each, good). Those four came back unchanged: finished frames are skipped, so copy the new `kit.py` over and delete their `frames/` folders on Spartan before `sbatch --array=24,25,34,42 render_3d.slurm`. Trim in the edit: the last seconds of `runway_lift` and the still start and end of `gauge_all`.
 
 ## 27 Dec 2026, footage rule and real clips
 - New footage rule from the creator (`CLAUDE.md`, `da-footage`): short real clips, broadcasts included, are allowed by default under our narration.
