@@ -67,3 +67,10 @@ Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retent
 - 18 real clips placed in the shot list; seconds, owners and replacements in `visuals/FOOTAGE_FOUND.md` section 10. The files are not here yet: `visuals/clips/`.
 - AI sheet cut from 18 to 9 clips (creator's choice, rotor kept) and renumbered; 4 spare prompts at the bottom. New graphics to build: RG_OLIAN_LINE, RG_SPEED_GAP. **Update, same day:** all 12 AI clips made and usable, some trimmed (`flow/CLIP_REVIEW.md`); AI_13, AI_17 and AI_24 are back in the shot list. The ring is now white and full size, as in the real film. The 3D ring is still orange.
 - Not checked: exact in and out points in playback, and who the man in the CBS hospital bed is.
+
+## 27 Dec 2026, evening: the edit has started
+- The opening (o01 to c12, 49 shots, 2:21 on estimated timing) is cut in `remotion/src/Ep06Edit/`; how it works: `edit/README.md`. Check copy: `edit/check/ep06_open_v1.mp4` (not in git, no sound,
+  narration text under the picture). Waiting for the creator's view of it before the rest is built.
+- Graphics made: title, place stamp, frost and minute dial, two seats, speed gap, nine ticks, transcript with the take-off strip. Each quote and time follows NTSB Appendix F ("Ah, maybe it is" is 16:00:19).
+- The 3D ring is recoloured white for seven shots (`visuals/ring_white.py`); no new Spartan render needed.
+- Five real clips of the opening still play their stand-ins until the files are in `visuals/clips/`.

@@ -75,3 +75,10 @@ remotion/public/episodes/05/edit
 remotion/public/episodes/05/photos/
 # short real clips used under the footage rule (never in git)
 episodes/*/visuals/clips/
+
+# Episode 06 edit: links to local media, never committed
+remotion/public/episodes/06/
+episodes/*/visuals/ring/
+episodes/06-air-florida-90/edit/previews/
+remotion/.pub06
+episodes/06-air-florida-90/edit/check/
