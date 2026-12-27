@@ -1,5 +1,5 @@
 # id | type | asset | what is on screen | words on screen
-# types: A = AI clip (Reconstruction tag) · R = real photo, film or document · M = 3D model scene (tag: Model) · G = flat graphic · times are added by build_shots.py
+# types: A = AI clip (Reconstruction tag) · R = real photo, film or document (clip_ = short clip, see visuals/FOOTAGE_FOUND.md section 10) · M = 3D model scene (tag: Model) · G = flat graphic · times are added by build_shots.py
 o01 | A | AI_01_ROPE_HITS_ICE | FRAME 0. A rope end and float ring slam onto broken ice at arm's length; spray hits the lens |
 o01 | A | AI_02_HAND_REACHES | From the water: one bare wet hand shoots out for it. No face |
 o02 | M | 3D_river_up | From the water, looking up: the rope climbs to a small dark helicopter in the snow |
@@ -8,21 +8,21 @@ o03 | M | 3D_river_reveal | The camera rises off your light and turns: one light
 o03 | M | 3D_river_hero | The whole scene in one frame for the first time |
 o04 | A | AI_04_ROPE_SWINGS | The ring swings up to the lens and hangs there, waiting for an answer |
 o04 | A | AI_04_ROPE_SWINGS | It swings away. TITLE rides here, 1.5 s, picture never stops | FLIGHT 90
-o05 | A | AI_06_HELI_LOW | A small helicopter very low over the frozen river in snow, city bridge soft behind |
-o05 | G | RG_PLACE | Same shot, place stamp only | WASHINGTON · JANUARY 1982
+o05 | R | clip_cbs_heli_front | REAL FILM: the helicopter low over the ice, nose to us, its light on the water | 13 JANUARY 1982 · CBS NEWS
+o05 | G | RG_PLACE | Same real shot, place stamp only | WASHINGTON · JANUARY 1982
 o06 | A | AI_05_HANDS_NUMB | Two hands on an ice edge; the fingers stop closing |
 o06 | G | RG_HAND_CLOCK | Outline hand, fingers dim one after another beside a running clock | MINUTES
-o07 | A | AI_06_HELI_LOW | Later part of the clip: it holds against the wind |
+o07 | R | clip_cbs_heli_bridge | REAL FILM: the helicopter works beside the bridge | 13 JANUARY 1982 · CBS NEWS
 o07 | M | 3D_river_top | Straight down: the helicopter crosses to the bank, and has to come all the way back |
 o07 | M | 3D_river_top | Same move, closer: the lights in the water wait |
 o08 | A | AI_07_ROPE_TO_WRECK | The rope reaches hands and a wet sleeve among torn metal. No face | BASED ON THE RESCUERS' ACCOUNTS
 o09 | A | AI_08_HAND_OFF | The hands pass the ring across the gap to a second pair of hands |
 o09 | A | AI_08_HAND_OFF | Closer: his fingers open, hers close |
-o10 | A | AI_09_TOWED | From behind and above: a figure on a line is drawn through slush towards the bank |
-o10 | A | AI_10_HELI_TURNS | The helicopter tilts, turns and comes back towards us through the snow |
+o10 | R | clip_wjla_on_the_line | REAL FILM: a person hangs on the line and is carried over the ice. Far off, not named | 13 JANUARY 1982 · CHESTER PANZER / WJLA
+o10 | R | clip_wusa_hover | REAL FILM: the helicopter hovers over the broken ice | JANUARY 1982 · WUSA9
 o11 | M | 3D_river_fall | The rope falls out of the white, straight at us; it stops and swings in the beat |
 o12 | A | AI_11_HAND_OFF_2 | From behind the man's shoulder: he pushes the ring away towards someone else |
-o13 | A | AI_10_HELI_TURNS | Later part: it comes back low, straight at us |
+o13 | R | clip_cbs_heli_turn | REAL FILM: it swings round over the river | 13 JANUARY 1982 · CBS NEWS
 o13 | M | 3D_river_lastlight | In the pause: one light beside the wreck, alone in the frame. No count shown |
 o14 | M | 3D_cabin_pull | MATCH CUT: that same light, same place in the frame, is now a seat light in a dark cabin. The camera pulls back: rows and rows of them, six near the tail burning warmer |
 o14 | M | 3D_jets_parked | Outside: a plain white jet in heavy snow, windows glowing. No logo, no letters |
@@ -85,12 +85,13 @@ s07 | M | 3D_rescue_gave | Hold on the light that gave it away |
 s08 | A | AI_17_MAN_ON_LINE | From behind: a man with a line round him walks into slabs of ice | ROGER OLIAN
 s09 | A | AI_17_MAN_ON_LINE | Later part: he drags himself between two slabs; the line goes tight |
 s10 | M | 3D_rescue_olian | From above: his light on its thin line stops just short. One light in the water flares |
+s11 | R | clip_wttg_fireboat | REAL FILM: the fire boat among the ice | THE FIRE BOAT, JANUARY 1982 · WTTG
 s11 | G | RG_BOATS | Fire boat meets ice and stops; the airport boat slides sideways | NEVER TESTED ON ICE
 s12 | M | 3D_rescue_inside | The camera goes round the torn edge: one light is not beside the wreck, it is INSIDE it. No name | ?
 s12 | G | RG_DESCRIPTION | An empty portrait frame: two words arrive, nothing else | MOUSTACHE · BALDING
 s13 | M | 3D_rescue_talk | Two lights near each other in the dark; a clock counts | 20 MIN · AS STILEY TOLD IT
 s14 | M | 3D_rescue_flicker | Closer on the light inside. It flickers. It knows something we do not |
-s15 | R | usace_7241 | The same ice, a different crop, still and grey. Second and last use | THE RIVER, JANUARY 1982
+s15 | R | clip_cbs_bank | REAL FILM: people stand helpless on the snowy bank | 13 JANUARY 1982 · CBS NEWS
 s15 | M | 3D_rescue_arrive | In the pause the falling snow starts to blow sideways. The water shivers. Then the searchlight |
 w01 | A | AI_18_ROTOR_STARTS | A small helicopter on a snowy pad, blades still, one figure walking away from it | DON USHER, 31 · GENE WINDSOR, 41
 w02 | G | RG_PHONE | A 1980s desk phone, ringing; the words build | AS USHER REMEMBERS IT
@@ -98,29 +99,34 @@ w03 | G | RG_VISIBILITY | From the cockpit height: a circle of sight closes in t
 w04 | A | AI_18_ROTOR_STARTS | Later part: in the beat the blades begin to turn |
 w05 | M | 3D_rescue_boots | Looking down between two boots through a curved window; white ground slides by |
 w06 | M | 3D_rescue_low | Low over the ice, following the river, until six lights come out of the snow | 21 MIN AFTER
+w06 | R | clip_wusa_low | REAL FILM: the drawing becomes the real helicopter, low over the ice | JANUARY 1982 · WUSA9
 w07 | G | RG_KIT | Three objects laid out: rope, strap, pool ring; a knot ties them together |
 w08 | M | 3D_rescue_ropein | The rope comes down past the others, to the light inside the wreck |
 w09 | A | AI_08_HAND_OFF | CALLBACK to the opening, two seconds, slower |
 w10 | M | 3D_rescue_pass1 | THE PASS: the ring crosses the gap. His light drops a little, hers grows. A small yellow vest shows what she gave | BASED ON THE RESCUERS' ACCOUNTS
 w11 | M | 3D_rescue_away1 | Her light pulls away; behind it his is out of focus, already hard to see |
+w12 | R | clip_wjla_carried | REAL FILM: later seconds of the person on the line, going past the bridge | 13 JANUARY 1982 · CHESTER PANZER / WJLA
 w12 | M | 3D_rescue_bank1 | From above: one light reaches the bank and turns gold. The helicopter comes back |
 w13 | M | 3D_rescue_pass2 | THE PASS again, from behind his light: the ring goes to Stiley. His own light is lower now |
 w14 | G | RG_QUOTE | The words alone over dark water | "I've never seen one with that commitment." · GENE WINDSOR, TIME, 1982
 w15 | M | 3D_rescue_three | Three lights leave the wreck together, two of them on one line |
-w16 | A | AI_09_TOWED | Later part: slabs, spray, the line jerking |
+w16 | R | clip_cbs_line_down | REAL FILM: wide, the helicopter with its line down to the water | 13 JANUARY 1982 · CBS NEWS
 w17 | M | 3D_rescue_snap | The line snaps straight: two lights are left behind in the black, one, then the other |
 w18 | M | 3D_rescue_bank3 | On the snow: three gold lights |
 w19 | M | 3D_rescue_wide3 | The widest view so far. Hold still | 3 · 3
 w20 | A | AI_20_RING_SLIPS | A float ring in slush; stiff hands touch it and it slides away. No face |
-w21 | A | AI_21_COAT_AND_WATER | A coat drops on snow; a man in shirtsleeves goes into the water, from behind | LENNY SKUTNIK, 28
+w21 | R | clip_wjla_skutnik_swims | REAL FILM: he swims out through the freezing water | LENNY SKUTNIK, 28 · CHESTER PANZER / WJLA
+w22 | R | clip_wjla_skutnik_reaches | REAL FILM: he reaches her. Wide part only, no close-up | 13 JANUARY 1982 · CHESTER PANZER / WJLA
 w22 | R | skutnik_with_nancy_reagan | The real man, thirteen days later, slow push | LENNY SKUTNIK, 26 JANUARY 1982
 w23 | M | 3D_rescue_skids | At water height: the skids come down, touch, and go under |
-w24 | A | AI_23_ON_THE_SKID | From behind: a man stands on the skid, bends, hands under someone's arms. Faces hidden |
+w23 | R | clip_wjla_skids | REAL FILM: the real skids at the water | 13 JANUARY 1982 · CHESTER PANZER / WJLA
+w24 | R | clip_wjla_windsor_skid | REAL FILM: Windsor on the skid, bending, lifting her | GENE WINDSOR · CHESTER PANZER / WJLA
+w25 | R | clip_usher_cord | The real Don Usher, telling this story on camera; picture only, our voice | DON USHER, 2017 · NATIONAL LAW ENFORCEMENT MUSEUM
 w25 | A | AI_24_CORD | Very close: a thin curled helmet cord pulls straight. Hold on it in the beat | AS USHER TOLD IT, 2016
 w26 | M | 3D_rescue_bank5 | Five gold lights. Behind them, far out, one small orange one | 5
 r01 | M | 3D_rescue_search | Low and slow over ice and black water, searchlight sweeping, looking. Three seconds with no words |
 r02 | M | 3D_river_gone | The hero frame from the opening, same camera. The wreck has rolled. The light is not there |
-r03 | A | AI_04_ROPE_SWINGS | CALLBACK: the empty rope over the water, no music, held |
+r03 | R | clip_cbs_empty_ring | REAL FILM: a white ring alone in the empty river. No music, held | THE RIVER, 13 JANUARY 1982 · CBS NEWS
 r04 | M | 3D_river_rescue | The whole rescue again from above in four seconds, light by light; it ends on black water | 13 MINUTES
 r05 | M | 3D_rescue_pullup | The empty rope is pulled up out of the frame |
 g01 | R | navy_dive_team_1976e6 | Real divers in a raft on the ice | NAVY DIVERS, JANUARY 1982
@@ -164,7 +170,7 @@ l05 | G | RG_FIFTY_ONE | They fade; one empty place stays |
 a01 | R | usace_7244 | Real recovery picture, wide |
 a01 | G | RG_KIT | The pool ring from w07 is replaced by a proper net | A RESCUE NET
 a02 | R | pexels_river_ice | Water moving under ice. Nothing else on screen. No names, no picture of the family | ILLUSTRATION
-a03 | A | AI_10_HELI_TURNS | Unused first seconds: the helicopter goes away into snow |
+a03 | R | clip_usher_story | The real Don Usher, older, still telling it | DON USHER, 2017 · NATIONAL LAW ENFORCEMENT MUSEUM
 a04 | M | 3D_jets_bridge_calm | Along the same bridge, calm; the lamps come on one by one, and the last one is warm | ARLAND D. WILLIAMS JR. MEMORIAL BRIDGE
 a04 | G | RG_REWIND | THE REWIND, 3 s, no words: medal, empty rope, skids, white, gauge, rope on ice |
 e01 | A | AI_01_ROPE_HITS_ICE | CALLBACK: frame 0 again, slower |

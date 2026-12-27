@@ -61,3 +61,9 @@ Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retent
 - **27 Dec, full 3D render on Spartan:** 46 of 66 videos are in `Decision Altitude/ep06_3d`, each looked at from 8 frames. Shots 46 to 65 are rendering (the shared disk stopped
   accepting files once). Fixed: snow inside the cockpit (`wing_window`, all frames) and flakes at the lens (`wing_tide`, `rescue_inside`, `rescue_silence`, a few frames):
   tasks 24, 25, 34 and 42 must be rendered again with the new `kit.py`. Trim in the edit: the last seconds of `runway_lift` and the still start and end of `gauge_all`.
+
+## 27 Dec 2026, footage rule and real clips
+- New footage rule from the creator (`CLAUDE.md`, `da-footage`): short real clips, broadcasts included, are allowed by default under our narration.
+- 17 real clips placed in the shot list; seconds, owners and replacements in `visuals/FOOTAGE_FOUND.md` section 10. The files are not here yet: `visuals/clips/`.
+- AI sheet cut from 18 to 13 clips and renumbered. The ring is now white and full size, as in the real film. The 3D ring is still orange.
+- Not checked: exact in and out points in playback, and who the man in the CBS hospital bed is.

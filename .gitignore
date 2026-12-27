@@ -73,3 +73,5 @@ remotion/public/episodes/05/flow
 remotion/public/episodes/05/voice
 remotion/public/episodes/05/edit
 remotion/public/episodes/05/photos/
+# short real clips used under the footage rule (never in git)
+episodes/*/visuals/clips/

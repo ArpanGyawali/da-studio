@@ -84,7 +84,7 @@ sheets C6035 and C6036 (Michael Evans, Commons, public domain).
 
 **Rescue video: no free route found. No government-held copy found** (National Archives moving images search: nothing;
 DVIDS video search: nothing; NTSB investigation page lists a docket and a video section but no footage was visible;
-FAA and Coast Guard: none found). Treat as tier 4 without a licence, tier 3 at the very most.
+FAA and Coast Guard: none found). Tier 3 since 27 Dec 2026, see the note below the table.
 
 | Footage | Likely owner | Route |
 | --- | --- | --- |
@@ -98,7 +98,11 @@ FAA and Coast Guard: none found). Treat as tier 4 without a licence, tier 3 at t
 
 A YouTube Creative Commons search for the crash showed no original footage, only text-to-speech and unrelated videos.
 A few seconds of news video under narration is the only tier 3 case worth weighing (the helicopter at the bridge,
-nothing showing faces in the water). It can be claimed or blocked by Content ID. Creator's call; default is no.
+nothing showing faces in the water). It can be claimed or blocked by Content ID.
+
+**Settled 27 Dec 2026: yes.** The creator allows broadcast footage, used as it is: a few seconds at a time, under narration that
+explains it, station named on screen, logo left in. The stations still own it, so a claim or block is possible: every clip needs a
+replacement ready (the 3D shot of the same moment). The distress rule in section 0 still holds.
 
 | Other tier 3 / UNCONFIRMED stills | Problem |
 | --- | --- |
@@ -187,3 +191,42 @@ Not to download until cleared: any Pereira frame, the SDASM rescue view, the N62
 1. U.S. Park Police / NPS (settles the rescue stills). Send first: a reply may be slow against a 12 January target.
 2. The Citadel (portrait of Arland Williams).
 3. National Law Enforcement Museum (Eagle One, and any cleared rescue pictures).
+
+## 10. Real clips chosen for the cut (27 Dec 2026, creator's new footage rule)
+All are the owner's own upload, looked at frame by frame in the browser, not yet as full playback. All are standard licence (not free): tier 3.
+**Not downloaded.** Save as `visuals/clips/<name>.mp4`, a second or two longer at each end.
+
+| clip | owner, named on screen | link | seconds | line | if it is claimed, use |
+| --- | --- | --- | --- | --- | --- |
+| clip_cbs_heli_front | CBS News | https://www.youtube.com/watch?v=ft8ixxLgmao | 3:28 to 3:32 | o05 | 3D_river_up |
+| clip_cbs_heli_bridge | CBS News | https://www.youtube.com/watch?v=ft8ixxLgmao | 4:36 to 4:39 | o07 | 3D_river_top |
+| clip_cbs_heli_turn | CBS News | https://www.youtube.com/watch?v=ft8ixxLgmao | 3:32 to 3:36 | o13 | 3D_river_fall |
+| clip_cbs_bank | CBS News | https://www.youtube.com/watch?v=ft8ixxLgmao | 2:42 to 2:45 | s15 | usace_7241 |
+| clip_cbs_line_down | CBS News | https://www.youtube.com/watch?v=ft8ixxLgmao | 2:36 to 2:40 | w16 | 3D_rescue_three |
+| clip_cbs_empty_ring | CBS News | https://www.youtube.com/watch?v=ft8ixxLgmao | 2:48 to 2:50 | r03 | AI_04 callback |
+| clip_wjla_on_the_line | ABC 7 / WJLA, filmed by Chester Panzer | https://www.youtube.com/watch?v=WN1xbBdg0L4 | 0:03 to 0:06 | o10 | 3D_rescue_away1 |
+| clip_wjla_carried | same | https://www.youtube.com/watch?v=WN1xbBdg0L4 | 0:07 to 0:10 | w12 | 3D_rescue_bank1 |
+| clip_wjla_windsor_skid | same | https://www.youtube.com/watch?v=WN1xbBdg0L4 | 0:18 to 0:23 | w24 | 3D_rescue_skids |
+| clip_wjla_skids | same | https://www.youtube.com/watch?v=WN1xbBdg0L4 | 0:26 to 0:29 | w23 | 3D_rescue_skids |
+| clip_wjla_skutnik_swims | same | https://www.youtube.com/watch?v=WN1xbBdg0L4 | 0:57 to 1:02 | w21 | 3D_rescue_wide3 |
+| clip_wjla_skutnik_reaches | same | https://www.youtube.com/watch?v=WN1xbBdg0L4 | 1:06 to 1:09 | w22 | skutnik_with_nancy_reagan |
+| clip_wusa_hover | WUSA9 | https://www.youtube.com/watch?v=nSAzXt4hLpI | 2:16 to 2:19 | o10 | 3D_river_top |
+| clip_wusa_low | WUSA9 | https://www.youtube.com/watch?v=nSAzXt4hLpI | 1:39 to 1:42 | w06 | 3D_rescue_low |
+| clip_wttg_fireboat | FOX 5 / WTTG | https://www.youtube.com/watch?v=WeInY75t5dw | 4:24 to 4:27 | s11 | RG_BOATS |
+| clip_usher_cord | National Law Enforcement Museum, 2017 | https://www.youtube.com/watch?v=NwC-K2AgZwQ | 0:11 to 0:18 | w25 | AI_24_CORD |
+| clip_usher_story | same | https://www.youtube.com/watch?v=1xdW4DHMdBU | 0:06 to 0:12 | a03 | 3D_jets_bridge_calm |
+
+**Highest claim risk:** the WJLA film (Chester Panzer's famous pictures, widely licensed), then CBS. The WJLA clips add up to about 22 s of a 134 s
+video, so shorten them first if anything has to go. **Left out on purpose:** 0:32 to 0:56, 1:15 to 1:17 and 1:53 to 2:10 of the WJLA film (a survivor's face, close, in distress).
+
+**Good spares**
+- CBS 5:56 to 8:36: a man interviewed in a hospital bed. Could be Joe Stiley for n07. **Not identified: listen first.**
+- WUSA9 https://www.youtube.com/watch?v=VJXsuiXn3Ew : Joe Stiley himself, older; the snow in the streets at 0:29 (date not confirmed).
+- Cambridge University https://www.youtube.com/watch?v=UqBmdZ-BNig : smoke over a wing as the flow breaks away, 0:44 to 1:08. Very clear if we want one real picture of a stall.
+- Cold Water Boot Camp https://www.youtube.com/watch?v=lERB21G8ND0 : real cold-water tests, modern red gear, so only as a labelled test.
+- National Airport filmed in 1981 https://www.youtube.com/watch?v=hzb-m9qA09g : summer light, no Boeing 737 seen in the frames checked.
+- Boeing 737-200 cockpit in winter https://www.youtube.com/watch?v=JLWLJD6ARfQ (Just Planes) and a snowy wing at de-icing https://www.youtube.com/watch?v=5K-yUU2fvrY : right mood, modern crew and wing.
+- NASA (free): engine ice time-lapse, `SIDRM Ice Build-up Time-lapse` on images.nasa.gov, for the engine probe scene.
+
+**Skipped:** AP Archive (agency, logo, 240p); the 1981 Air Florida advert (almost all text); TV documentaries, the 1984 film and other creators' videos.
+**Seen in the real film, now used in our prompts:** the ring is white and full size; Windsor wears blue, a yellow vest and a white helmet; Skutnik a light blue shirt.

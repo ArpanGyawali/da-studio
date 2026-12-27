@@ -11,8 +11,10 @@ run it again with the real timeline and every time below updates.
 (`visuals/blender/`), tagged "Model" · G = flat graphic.
 
 ## Rules for this film
-- **No faces.** Real people are plain marks, hands or backs. The man in the river has no face and no name until n16.
-- **The rescue was never filmed for free use,** so no real picture is ever shown as the rescue. Recovery pictures say "January 1982".
+- **No faces in anything we make.** Real people are plain marks, hands or backs there; real film shows them only from a distance, or in interviews. The man in the river has no face and no name until n16.
+- **Real rescue film is now used (creator, 27 Dec 2026):** a few seconds at a time, untouched, under narration that explains it, station named on
+  screen the whole time. No close-up of anyone in distress. Each has a replacement ready (`visuals/FOOTAGE_FOUND.md` section 10). Recovery pictures
+  say "January 1982". An AI or 3D shot is never cut so that it could pass as this film: the tag stays on.
 - **No impact, no injury, nobody dying.** The crash is a cut to white. The empty rope is the only picture of his death.
 - **No airline name or logo on AI aircraft.** The one 737 photo is on hold for rights.
 - **Lights are lives.** Each person in the river is one warm light; on the bank it turns gold. Never explained aloud. When the man
