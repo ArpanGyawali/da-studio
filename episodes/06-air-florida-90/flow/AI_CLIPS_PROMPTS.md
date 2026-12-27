@@ -91,13 +91,18 @@ Full-frame documentary footage, no border, no on-screen text. The hands hold the
 ```
 
 ## 7. AI_20_RING_SLIPS
+Changed 27 Dec: Flow blocked the first version, probably because hands sinking under water look like someone drowning. Nobody sinks now.
 STILL:
 ```text
-Full-frame documentary footage, no border, no on-screen text. Close view at water level: a full-size weathered white life ring, no lettering, floats in grey slush. A woman's pale bare hands, stiff with cold, fingers half bent, rest against it but cannot close round it. Soaked dark red knitted sleeve. Exactly two hands. Black water, small ice pieces, falling snow. 85mm lens. No face, no blood.
+Full-frame documentary footage, no border, no on-screen text. Close view at water level: a full-size weathered white life ring, no lettering, on a pale rope, floats in grey slush beside a thick plate of river ice. Two adult hands in soaked dark red knitted sleeves rest on the ice, fingertips just touching the ring. Exactly two hands. Dark water, small ice pieces, falling snow, soft winter dusk light. 85mm lens, shallow focus on the ring. Only hands and sleeves are visible.
 ```
 VIDEO:
 ```text
-Full-frame documentary footage, no border, no on-screen text. The stiff hands try to close on the ring and cannot; the fingers do not obey. The ring turns, slides out from under them and drifts away through the slush. Camera move: it starts close on the hands, then travels away with the ring, low over the water, while the hands fall behind and go out of focus; at the end the focus pulls back to the hands, now small and far away, as they drop under the surface. Exactly two hands, no face. Photographed like a big-budget feature film: one continuous take, natural light, deep contrast, shallow focus, real weight and momentum in the camera. Audio: water, muffled rotor. No voices, no music.
+Full-frame documentary footage, no border, no on-screen text. The fingertips brush the wet white ring. It turns, slides out of reach and drifts away through the slush on its pale rope. The hands stay resting on the ice. Camera move: it starts close on the fingertips, then travels away with the ring, low over the water, as the hands become small and soft in the background. The ring turns slowly in the current, snow landing on it. Photographed like a big-budget feature film: one continuous take, natural light, deep contrast, shallow focus. Audio: water, wind, a distant helicopter. No voices, no music.
+```
+If this is blocked too, make it with no hands (text to video, no still):
+```text
+Full-frame documentary footage, no border, no on-screen text. A full-size weathered white life ring, no lettering, on a pale rope, drifts alone through grey slush and broken ice on a wide winter river at dusk. Camera move: low over the water, it follows close behind the ring, then slows and lets it drift away into the falling snow. Photographed like a big-budget feature film: one continuous take, natural light, deep contrast, shallow focus on the ring. Audio: water, wind, a distant helicopter. No people, no voices, no music.
 ```
 
 ## 8. AI_16_VEST_PACKET
