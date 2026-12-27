@@ -71,13 +71,15 @@ Full-frame documentary footage, no border, no on-screen text. The man's hands pu
 If it fails twice: tell me. I build this one in Blender with lights instead.
 
 ## 5. AI_07_ROPE_TO_WRECK · the rope finds him
-STILL:
+Take 1 (27 Dec) is only good for 3.5 to 4.9 s: it is full night, the helicopter is a big modern one, part of his face shows, and he stands
+as if on a dock. The new version never shows the helicopter and matches clip 4.
+STILL (attach a frame from the end of the clip 4 video, 7 s, as the reference picture):
 ```text
-Full-frame documentary footage, no border, no on-screen text. Seen from behind and above a man's shoulder in a soaked dark suit jacket, half hidden behind a jagged edge of torn pale sheet metal standing out of black icy water. A full-size weathered white life ring, no lettering, on a pale rope hangs one metre in front of him. One bare hand is raised towards it. Only his shoulder, sleeve and hand are visible, no head. Broken ice, heavy snow, hard white searchlight from above, cold dusk. 35mm lens.
+Full-frame documentary footage, no border, no on-screen text. Same place, same torn pale metal, same dark wool sleeve and same hand as the reference picture, same flat grey winter afternoon daylight. Very low, at water level, looking past the jagged metal edge: one bare hand stretches out over dark water and broken ice towards a full-size weathered white life ring, no lettering, on a pale rope, hanging half a metre beyond the fingertips. Only the hand and forearm are visible. Snow falling, 50mm lens, shallow focus. No sky, no aircraft.
 ```
 VIDEO:
 ```text
-Full-frame documentary footage, no border, no on-screen text. The ring swings in through the snow under a harsh searchlight. The hand misses it, misses again, then catches it and pulls it hard against the torn metal. The rope tightens. Camera move: it starts behind the jagged metal edge, rises over it and over his shoulder to reveal the ring and the open river, then pushes in fast on the hand as it closes round the ring. The searchlight sweeps across the lens, spray blows through the beam. His head never enters the frame. Photographed like a big-budget feature film: one continuous take, natural light, deep contrast, shallow focus, real weight and momentum in the camera. Audio: rotor beat, metal groaning, wind. No voices, no music.
+Full-frame documentary footage, no border, no on-screen text. The white ring swings in on its rope through the blowing snow. The fingertips brush it and miss. It swings back; the hand catches it and pulls it hard against the torn metal, and the rope goes tight. Camera move: low over the water, it slides out from behind the jagged metal edge to reveal the ring, then pushes in fast to the hand as it closes on the ring. Only the hand and forearm are ever visible. Wind from above drives ripples and snow across the water. Flat grey winter afternoon daylight. Photographed like a big-budget feature film: one continuous take, natural light, deep contrast, shallow focus. Audio: helicopter rotor overhead, wind, metal creaking. No voices, no music.
 ```
 
 ## 6. AI_05_HANDS_NUMB
