@@ -20,7 +20,16 @@ QUOTES = {"c05", "c06", "c08", "c09", "c11", "t06", "t11", "f02", "f04", "f05", 
 def style_for(pid, text):
     q = "; read the quoted words plainly, like a transcript, without acting" if pid.split(".")[0] in QUOTES or ("-" in pid and '"' in text) else ""
     return a.style or f"{BASE}; {MOOD[pid[0]]}{q}"
-key = os.environ.get("GEMINI_API_KEY", "")
+key = os.environ.get("GEMINI_PAID_KEY", "")
+if not key and os.name == "nt":   # the creator's Windows user variable; a program opened before it was set does not see it
+    import winreg
+    try:
+        with winreg.OpenKey(winreg.HKEY_CURRENT_USER, "Environment") as k:
+            key = winreg.QueryValueEx(k, "GEMINI_PAID_KEY")[0].strip()
+    except OSError:
+        pass
+print("key:", "paid" if key else "GEMINI_API_KEY (free)", flush=True)
+key = key or os.environ.get("GEMINI_API_KEY", "")
 env = HERE.parents[2] / ".env"
 if not key and env.exists():
     for l in env.read_text(encoding="utf-8-sig").splitlines():
