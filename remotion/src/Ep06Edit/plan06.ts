@@ -95,7 +95,7 @@ export const PLAN: ShotPlan[] = [
   { line: "o15", at: (x) => x.T("o15", 2.45), pic: { kind: "d3", clip: "gauge_rise", in: 0, out: 3.8 } },
   { line: "o16", at: (x) => x.T("o16", -0.15), pic: gaugeHeld, over: [{ c: "Transcript06", p: (x, s) => ({ said: [{ who: "FO", time: "16:00:05", text: "That's not right.", at: x.W("o16", '"That') - s.start }], strip: false, source: true, size: 172, from: "15:59:58", to: "16:00:05" }) }] },
   // Title card, 4 s, over moving picture: the cold open ends here
-  { line: "o16", at: (x) => x.G("o16", -4.1), pic: F("stock_ice_aerial", 8, 12, "", RIVER), tag: "", over: [ov("TitleCard06", () => ({ title: "Flight 90", date: "13 January 1982" }))] },
+  { line: "o16", at: (x) => x.G("o16", -4.1), pic: F("stock_ice_aerial", 8, 12, "", RIVER), tag: "", over: [ov("TitleCard06", () => ({ title: "Flight 90", date: "13 January 1982", alsoIn: "हिंदी" }))] },
   // ---- 2. That's not right ----
   { line: "c01", at: (x) => x.G("o16", -0.1), pic: { kind: "ai", clip: "AI_13_TAKEOFF_ROLL", in: 0, out: 4.2, grade: "slush" }, shake: 0.5 },
   { line: "c01", at: (x) => x.W("c01", "Seventy", 0.75), pic: { kind: "d3", clip: "runway_roll", in: 0, out: 4.2, rate: 1 }, over: [{ c: "Big06", p: () => ({ text: "79", sub: "on board", at: 0.0, size: 210, y: 130 }) }] },

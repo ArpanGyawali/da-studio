@@ -13,7 +13,7 @@ The 45th anniversary is 13 January: at 21:45 Nepal time the story has the whole 
 | Thumbnails | main `visuals\thumbs\Thumb06-H-InTheWreck.jpg`; test `visuals\thumbs\Thumb06-G-RefusedHelp.jpg` and `visuals\thumbs\Thumb06-F-6CameUpAlive.jpg` (1920x1080, each under 2 MB) | H final; G is a draft (built from a pasted copy); F ready |
 | English subtitles | `edit\captions_en.srt` (201 cues) | made from the measured time of each word; valid while the film stays 13:51.6 |
 | Hindi sound | `edit\final\ep06_airflorida90_hi_audio.m4a` (13:51.6, −14.1 LUFS, 33 MB) | recorded from the approved wording, checked by measurement; nobody has listened yet |
-| Hindi subtitles and texts | `edit\captions_hi.srt` (157 cues), `publish\HINDI_TEXTS.md` | title and description wait for the creator's approval |
+| Hindi subtitles and texts | `edit\captions_hi.srt` (157 cues), `publish\HINDI_TEXTS.md` | title (the first one) and description approved by the creator, 29 Dec 2026 |
 | Shorts | none | after the film is approved |
 
 **Rights: read this before publishing**
@@ -32,6 +32,7 @@ The 45th anniversary is 13 January: at 21:45 Nepal time the story has the whole 
 5. Show more: paid promotion off · **Altered content: Yes** · tags (5.3) · language English · location Washington, D.C. · category Entertainment · comments on.
 6. **End screen from 13:31.6 to the end (20 s):** left box "choose specific video" (episode 05), right box "best for viewer", subscribe in the circle. No cards.
 7. Subtitles: English, Upload file, **With timing**, `captions_en.srt`. Auto-dubbing off.
+   **Hindi (required: the title card says "Also available in हिंदी").** Languages, the video, Add language, Hindi: Dub, Add, `ep06_airflorida90_hi_audio.m4a`; title and description from `HINDI_TEXTS.md`; subtitles `captions_hi.srt`, With timing. Publish each. **The film must not go public without the Hindi sound.** No Dub button? Stop and tell Claude: the line comes off the card.
 8. Wait for **Checks**. Save as **Unlisted**.
 9. Watch it all once on a phone. Look hardest at 1:11 (title card), 4:20 (white screen, silence), 10:27 to 11:37 (the real photos), 13:08 to 13:31 (the ending).
 10. Visibility, Schedule: **12 Jan 2027, 21:45, Kathmandu time**.
@@ -181,5 +182,5 @@ Options: `Keep it` / `Pass it on` / `I honestly don't know`
 ## 6. Still open
 - Thumbnail G: a clean, full-size picture from Gemini with exactly five people behind the man.
 - One full watch of the final film, with sound, by a person.
-- Hindi: one full listen, and approval of the title and description. Shorts, and the upload folder.
+- Hindi: one full listen. Shorts, and the upload folder.
 - If the film's length changes by even a second: rebuild the subtitles, and check the chapters and the end screen time again.

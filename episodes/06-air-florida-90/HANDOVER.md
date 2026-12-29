@@ -105,4 +105,5 @@ Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retent
 
 ## Hindi (29 Dec 2026)
 Wording approved, recorded once in Algenib, fitted and mixed. Details: `voice/NARRATION_HI_V1.md`. Files: `edit/final/ep06_airflorida90_hi_audio.m4a` (for YouTube), `edit/final/ep06_airflorida90_HINDI_watch_copy.mp4` (only for watching; do not upload), `edit/captions_hi.srt`.
-Open: the creator listens once; `publish/HINDI_TEXTS.md` needs approval. Next: the list of Shorts with a hook for each and a schedule (as many as are strong).
+Title card says "Also available in हिंदी" (1:13 to 1:15, creator's wish): the Hindi sound must be on YouTube before the film goes public. Hindi title and description approved.
+Open: the creator listens once. Next: the list of Shorts with a hook for each and a schedule (as many as are strong).

@@ -1,6 +1,6 @@
 # Episode 06: Hindi texts for YouTube
 
-Draft, 29 Dec 2026. **Waiting for the creator's approval.** Same facts as `PUBLISHING_GUIDE.md` section 5, nothing added.
+**Approved by the creator, 29 Dec 2026** (title 1 and the description). Same facts as `PUBLISHING_GUIDE.md` section 5, nothing added.
 Subtitles: `../edit/captions_hi.srt`.
 
 ## 1. Title (the pick first)

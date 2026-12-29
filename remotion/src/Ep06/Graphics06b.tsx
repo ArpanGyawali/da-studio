@@ -1,5 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Img, interpolate, random, staticFile } from "remotion";
+import { loadFont as loadDevanagari } from "@remotion/google-fonts/NotoSansDevanagari";
 import { clamp, DATA_FONT, DISPLAY_FONT } from "../brand/theme";
 import { caps, lerp, useT } from "../Ep05/kit";
 import { easeInOut, ramp, reveal, span } from "../Ep04/style";
@@ -860,7 +861,9 @@ export const OlianLine: React.FC = () => {
 };
 
 // ---------------------------------------------------------------- title card, his face, and the close
-export const TitleCard06: React.FC<{ title: string; date: string }> = ({ title, date }) => {
+const { fontFamily: DEVA } = loadDevanagari("normal", { weights: ["700"], subsets: ["devanagari", "latin"] });
+// `alsoIn`: the language of the second sound track, in its own script. It sits apart, so the card does not move.
+export const TitleCard06: React.FC<{ title: string; date: string; alsoIn?: string }> = ({ title, date, alsoIn }) => {
   const { t, frame, fps, secs } = useT();
   const o = interpolate(t, [secs - 0.35, secs], [1, 0], clamp), l = span(frame, fps, 0.1, 0.9), sp = lerp(8, 20, t / secs);
   return (
@@ -876,6 +879,12 @@ export const TitleCard06: React.FC<{ title: string; date: string }> = ({ title, 
         <div style={{ ...caps(34, C6.light, 11), marginTop: 20, textShadow: soft, ...reveal(ramp(frame, fps, 0.45, 0.4)) }}>presents</div>
         <div style={{ ...serif(250), fontWeight: 900, lineHeight: 1.1, marginTop: 30, letterSpacing: sp, marginRight: -sp, whiteSpace: "nowrap", ...reveal(ramp(frame, fps, 0.85, 0.5)) }}>{title}</div>
         <div style={{ ...caps(44, C6.light, 9), marginTop: 26, textShadow: soft, ...reveal(ramp(frame, fps, 1.3, 0.5)) }}>{date}</div>
+        {alsoIn ? (
+          <div style={{ position: "absolute", left: 0, right: 0, bottom: 104, display: "flex", justifyContent: "center", alignItems: "baseline", gap: 18, textShadow: soft, ...reveal(ramp(frame, fps, 1.7, 0.4)) }}>
+            <span style={{ fontFamily: DATA_FONT, fontWeight: 600, fontSize: 40, color: "#fff" }}>Also available in</span>
+            <span style={{ fontFamily: DEVA, fontWeight: 700, fontSize: 54, color: C6.light }}>{alsoIn}</span>
+          </div>
+        ) : null}
       </AbsoluteFill>
     </AbsoluteFill>
   );
