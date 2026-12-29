@@ -1,5 +1,5 @@
-// Episode 06 cut.   node scripts/render-ep06.mjs info | stills <dir> [rows 1,2,5-9] [at 0..1] | check <out.mp4> [from s] [to s]
-// check = the review copy with the narration text under the picture (no sound yet). Env: SCALE, CONCURRENCY, CRF.
+// Episode 06 cut.   node scripts/render-ep06.mjs info | stills <dir> [rows 1,2,5-9] [at 0..1] | check <out.mp4> [from s] [to s] | full <out.mp4> [from s] [to s]
+// check = the review copy with the narration text under the picture (no sound yet). full = the master picture, 1920x1080, video only; the mix is joined on afterwards. Env: SCALE, CONCURRENCY, CRF.
 import { bundle } from "@remotion/bundler";
 import { openBrowser, renderMedia, renderStill, selectComposition } from "@remotion/renderer";
 import fs from "node:fs";
@@ -37,13 +37,14 @@ if (mode === "info") {
     }
   }));
   await puppeteerInstance.close({ silent: true });
-} else if (mode === "check") {
+} else if (mode === "check" || mode === "full") {
+  const full = mode === "full";
   const [out, a = "0", b = String(cut.seconds)] = args;
   fs.mkdirSync(path.dirname(out), { recursive: true });
   let last = -1;
   await renderMedia({
-    composition, serveUrl, outputLocation: out, muted: true, codec: "h264", crf: Number(process.env.CRF ?? 20), x264Preset: "fast", pixelFormat: "yuv420p", colorSpace: "bt709", imageFormat: "jpeg", jpegQuality: 90,
-    scale: Number(process.env.SCALE ?? 2 / 3), concurrency: Number(process.env.CONCURRENCY ?? 6), timeoutInMilliseconds: 120000,
+    composition, serveUrl, outputLocation: out, muted: true, codec: "h264", crf: Number(process.env.CRF ?? (full ? 17 : 20)), x264Preset: full ? "medium" : "fast", pixelFormat: "yuv420p", colorSpace: "bt709", imageFormat: "jpeg", jpegQuality: full ? 95 : 90,
+    scale: full ? 1 : Number(process.env.SCALE ?? 2 / 3), concurrency: Number(process.env.CONCURRENCY ?? 6), timeoutInMilliseconds: 120000,
     frameRange: [Math.round(Number(a) * 30), Math.min(composition.durationInFrames, Math.round(Number(b) * 30)) - 1],
     onProgress: ({ progress: p }) => { const k = Math.floor(p * 10); if (k > last) { last = k; log(`${k * 10}%`); } },
   });
