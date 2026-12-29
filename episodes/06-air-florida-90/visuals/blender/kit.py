@@ -16,7 +16,7 @@ def args(shots):
     ap.add_argument("out"); ap.add_argument("--shot", choices=list(shots), required=True); ap.add_argument("--still", type=float, default=-1)
     ap.add_argument("--w", type=int, default=960); ap.add_argument("--samples", type=int, default=32); ap.add_argument("--threads", type=int, default=0)
     ap.add_argument("--step", type=int, default=1); ap.add_argument("--first", type=int, default=0); ap.add_argument("--last", type=int, default=10 ** 6)
-    ap.add_argument("--gpu", action="store_true"); ap.add_argument("--secs", type=float, default=0); a = ap.parse_args(sys.argv[sys.argv.index("--") + 1:])
+    ap.add_argument("--gpu", action="store_true"); ap.add_argument("--secs", type=float, default=0); ap.add_argument("--h", type=int, default=0); ap.add_argument("--zoom", type=float, default=1.); a = ap.parse_args(sys.argv[sys.argv.index("--") + 1:])
     if a.secs: shots[a.shot] = a.secs   # a longer or shorter version of the same shot
     return a
 
@@ -242,7 +242,8 @@ def finish(a, secs, exposure=.25, bounces=5, blur=True, contrast="AgX - Medium H
                 c.device = "GPU"; c.denoising_use_gpu = True; break
         print("DEVICE", c.device, pr.compute_device_type, flush=True)
     if a.threads: r.threads_mode = "FIXED"; r.threads = a.threads
-    r.use_motion_blur = blur; r.motion_blur_shutter = .5; r.use_persistent_data = True; r.resolution_x = a.w; r.resolution_y = a.w * 9 // 16
+    r.use_motion_blur = blur; r.motion_blur_shutter = .5; r.use_persistent_data = True; r.resolution_x = a.w; r.resolution_y = a.h or a.w * 9 // 16
+    if a.zoom != 1: S.camera.data.lens *= a.zoom   # tall Shorts: --w 1080 --h 1920; the lens width then counts for the height
     S.view_settings.view_transform = "AgX"; S.view_settings.look = contrast; S.view_settings.exposure = exposure; r.image_settings.file_format = "PNG"
     if a.still >= 0:
         S.frame_set(int(a.still * FPS)); r.filepath = a.out; bpy.ops.render.render(write_still=True); print("DONE", a.out); return

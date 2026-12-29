@@ -9,7 +9,7 @@ from kit import *
 SHOTS = {"silence": 5.0, "rise": 5.0, "appear": 10.0, "stiley": 7.4, "crew": 11.4, "vest": 11.0, "gave": 7.0, "olian": 8.8, "inside": 8.4, "talk": 5.4, "flicker": 7.6, "arrive": 4.8,   # s01 s02 s03 s04 s06 s07 s10 s12 s13 s14 s15
          "boots": 7.6, "low": 5.8, "ropein": 7.0, "pass1": 9.8, "away1": 6.2, "bank1": 5.0, "pass2": 8.8, "three": 11.4, "snap": 4.2, "wide3": 4.2, "bank3": 8.0, "skids": 11.4, "bank5": 3.0,   # w05 w06 w08 w10 w11 w12 w13 w15 w17 w19 w18 w23 w26
          "search": 8.6, "pullup": 5.8, "descent": 8.4, "pass3": 10.2, "rekindle": 11.4, "ringrest": 14.0, "among": 10.2,   # r01 r05 f03 n10 n16 n21 (among: spare)
-         "yourope": 5.0, "names": 6.4, "cold": 3.4, "askring": 5.0}   # the close: e01 e02 e03 e04
+         "yourope": 5.0, "names": 6.4, "cold": 3.4, "askring": 5.0, "lowone": 5.8}   # the close: e01 e02 e03 e04
 a = args(SHOTS); secs = SHOTS[a.shot]; s = a.shot; reset()
 from riverset import *
 Z = build(gone=s in ("search", "pullup", "rekindle"), wreck=s != "descent"); WARM = Z.WARM; RING = Z.RING; ROPE = Z.ROPE
@@ -129,7 +129,8 @@ elif s in ("search", "pullup"):
 elif s == "descent":
     for k in range(6): amp[k] = K(0)
     cam = lambda t: path([(0, (-6, -150, 50))], t) + Vector((.9 * t, 23.5 * t, -36 * step(t, .4, 8.6))); tgt = lambda t: Vector(cam(t)) + Vector((2, 60, -34 + 27 * step(t, 2.2, 6.6))); fstop = 0; lens = 22; shake = .35; roll = lambda t: -.16 * step(t, 1, 5) + .05 * math.sin(2.3 * t); box = ((-40, 40), (-160, 80), (.5, 50)); flakes = 15000
-elif s == "low":
+elif s in ("low", "lowone"):   # lowone (Shorts): the helicopter comes back and one light is left
+    if s == "lowone": off(1, 2, 3, 4, 5); amp[0] = lambda t: 2.2 * breathe(t); pos[0] = lambda t: Vector((-2.7, -2.3, .34)) + bob(0, t)   # in front of the opening, so it is seen from the air
     cam = lambda t: path([(0, (-13, -92, 7.5)), (5.6, (-3.5, -25, 4.0))], t); tgt = lambda t: path([(0, (-4, -40, 2.0)), (5.6, (0, 1, 1.6))], t); fstop = 0; lens = 24; shake = .12; roll = lambda t: .07 * math.sin(1.1 * t); box = ((-45, 45), (-105, 40), (.5, 22)); flakes = 9000
 elif s == "boots":
     for k in range(6): amp[k] = K(0)
