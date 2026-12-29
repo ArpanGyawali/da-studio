@@ -11,7 +11,7 @@ const { fontFamily: ANTON } = loadAnton("normal", { weights: ["400"], subsets: [
 const { fontFamily: DEVA } = loadDevanagari("normal", { weights: ["900"], subsets: ["devanagari", "latin"] });
 
 export type Line06 = { text: string; x: number; y: number; size: number; color?: string };
-export type Thumb06Props = { plate: "A" | "B" | "C" | "E"; lines: Line06[]; stamp?: string | null; shade?: string; deva?: boolean };
+export type Thumb06Props = { plate: "A" | "B" | "C" | "E" | "G" | "H"; lines: Line06[]; stamp?: string | null; shade?: string; deva?: boolean };
 
 const FRONT: Record<string, React.ReactNode> = {
   // ring and rope of plate A, in 1920 x 1080 pixels
@@ -68,6 +68,10 @@ const left = "linear-gradient(90deg, rgba(2,8,15,0.74) 0%, rgba(2,8,15,0.45) 30%
 export const THUMBS06: { id: string; props: Thumb06Props }[] = [
   { id: "Thumb06-A-KeepIt", props: { plate: "A", shade: top, lines: [{ text: "KEEP IT?", x: 430, y: 114, size: 334 }] } },
   { id: "Thumb06-B-4Warnings", props: { plate: "B", shade: left, lines: [{ text: "4", x: 46, y: 118, size: 640, color: Y }, { text: "WARNINGS", x: 46, y: 778, size: 232 }] } },
+  { id: "Thumb06-F-6CameUpAlive", props: { plate: "B", shade: left, lines: [{ text: "6", x: 46, y: 116, size: 470, color: Y }, { text: "CAME UP", x: 46, y: 590, size: 222 }, { text: "ALIVE", x: 46, y: 806, size: 222 }] } },
+  { id: "Thumb06-G-RefusedHelp", props: { plate: "G", shade: "radial-gradient(ellipse 58% 72% at 12% 30%, rgba(2,8,15,0.62) 0%, rgba(2,8,15,0) 100%)", lines: [{ text: "6 IN THE ICE", x: 42, y: 126, size: 158 }, { text: "1 REFUSED", x: 40, y: 282, size: 236, color: Y }, { text: "HELP", x: 40, y: 506, size: 236, color: Y }] } },
+  { id: "Thumb06-G2-RefusedHelp-Short", props: { plate: "G", shade: "radial-gradient(ellipse 58% 72% at 12% 30%, rgba(2,8,15,0.62) 0%, rgba(2,8,15,0) 100%)", lines: [{ text: "1 REFUSED", x: 40, y: 196, size: 236, color: "#FBFCFD" }, { text: "HELP", x: 40, y: 420, size: 270, color: Y }] } },
+  { id: "Thumb06-H-InTheWreck", props: { plate: "H", shade: "radial-gradient(ellipse 50% 66% at 12% 28%, rgba(2,8,15,0.66) 0%, rgba(2,8,15,0) 100%)", lines: [{ text: "6 IN THE ICE", x: 42, y: 122, size: 158 }, { text: "1 REFUSED", x: 40, y: 268, size: 200, color: Y }, { text: "HELP", x: 40, y: 456, size: 200, color: Y }] } },
   { id: "Thumb06-C-CantHoldOn", props: { plate: "C", shade: "radial-gradient(ellipse 52% 50% at 16% 22%, rgba(2,8,15,0.8) 0%, rgba(2,8,15,0) 100%)", lines: [{ text: "CAN'T", x: 44, y: 134, size: 204 }, { text: "HOLD ON", x: 44, y: 322, size: 204 }] } },
   { id: "Thumb06-E-KeepIt-Ring", props: { plate: "E", shade: left, lines: [{ text: "KEEP", x: 44, y: 130, size: 262 }, { text: "IT?", x: 44, y: 368, size: 262, color: Y }] } },
   { id: "Thumb06-A-NoText", props: { plate: "A", lines: [] } },

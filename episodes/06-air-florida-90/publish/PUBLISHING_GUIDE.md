@@ -10,7 +10,7 @@ The 45th anniversary is 13 January: at 21:45 Nepal time the story has the whole 
 | What | File | State |
 | --- | --- | --- |
 | Film | not made yet: full-size render, then the sound joined on. **Never** upload a file from `edit\check\` | waiting for the four ending shots, then the final render |
-| Thumbnails | `visuals\thumbs\Thumb06-A-KeepIt.jpg`, `Thumb06-B-4Warnings.jpg`, `Thumb06-C-CantHoldOn.jpg` (1920x1080, each under 1 MB) | made; the creator has not picked yet |
+| Thumbnails | main `visuals\thumbs\Thumb06-H-InTheWreck.jpg`; test `visuals\thumbs\Thumb06-G-RefusedHelp.jpg` and `visuals\thumbs\Thumb06-F-6CameUpAlive.jpg` (1920x1080, each under 2 MB) | H final; G is a draft (built from a pasted copy); F ready |
 | English subtitles | `edit\captions_en.srt` (201 cues) | made from the measured time of each word; valid while the film stays 13:51.6 |
 | Hindi track, Hindi texts | none | needs the creator's approval of the wording first |
 | Shorts | none | after the film is approved |
@@ -25,8 +25,8 @@ The 45th anniversary is 13 January: at 21:45 Nepal time the story has the whole 
 
 ## 2. Upload, 11 January (YouTube Studio)
 1. Create, Upload videos, the final film.
-2. Title (5.1), description (5.2). Thumbnail: `Thumb06-A-KeepIt.jpg`.
-3. **Test & compare, Thumbnail only:** A, B and C. Leave it alone for up to 14 days.
+2. Title (5.1), description (5.2). Thumbnail: `Thumb06-H-InTheWreck.jpg`.
+3. **Test & compare, Thumbnail only:** H, G and F. Leave it alone for up to 14 days.
 4. Playlist "Decision Altitude". Not made for kids. No age restriction.
 5. Show more: paid promotion off · **Altered content: Yes** · tags (5.3) · language English · location Washington, D.C. · category Entertainment · comments on.
 6. **End screen from 13:31.6 to the end (20 s):** left box "choose specific video" (episode 05), right box "best for viewer", subscribe in the circle. No cards.
@@ -54,17 +54,17 @@ The 45th anniversary is 13 January: at 21:45 Nepal time the story has the whole 
 ## 4. Titles
 | | Title | Characters | Use |
 | --- | --- | --- | --- |
-| 1 | 6 People in a Frozen River. You Have the Rope \| Air Florida Flight 90 | 69 | **Recommended.** Puts the viewer in the water, and never says what he did |
-| 2 | A Jet Hit a Bridge. 6 Came Up Alive in the Ice \| Air Florida Flight 90 | 70 | Clearest to a stranger; the title to test second |
-| 3 | He Said "That's Not Right." They Took Off Anyway \| Air Florida Flight 90 | 72 | The cockpit angle; pairs badly with thumbnail B |
+| 1 | The Plane Crash Passenger Who Gave Away the Rescue Rope \| Flight 90 | 67 | **Chosen by the creator, 29 Dec 2026** |
+| 2 | The Plane Crash Passenger Who Gave Away His Own Rescue \| Flight 90 | 66 | Backup |
+| 3 | A Jet Fell Into a Frozen River. One Man Gave Away the Rope \| Flight 90 | 70 | Backup |
 
-Dropped: "56 Seconds Later, the Jet Hit a Bridge" (the number is not in our fact-check) and "He Gave It Away" (gives away the answer).
+Never write "6 survived": six came up alive, **five** survived. Never "sacrificed his life": it gives away the ending, and no source proves he chose to die.
 
 ## 5. Texts to paste
 
 ### 5.1 Title
 ```
-6 People in a Frozen River. You Have the Rope | Air Florida Flight 90
+The Plane Crash Passenger Who Gave Away the Rescue Rope | Flight 90
 ```
 
 ### 5.2 Description
@@ -178,7 +178,7 @@ The rope is in your hands. Five others are in the water. What do you do?
 Options: `Keep it` / `Pass it on` / `I honestly don't know`
 
 ## 6. Still open
-- The creator picks the title and the thumbnails.
+- Thumbnail G: a clean, full-size picture from Gemini with exactly five people behind the man.
 - Full-size film, and one full watch with sound by a person. Nobody has done either yet.
 - Hindi, Shorts, and the upload folder.
 - If the film's length changes by even a second: rebuild the subtitles, and check the chapters and the end screen time again.

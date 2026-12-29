@@ -99,5 +99,5 @@ Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retent
 
 ## 29 Dec 2026, late: packaging
 - Publish sheet: `publish/PUBLISHING_GUIDE.md`. Subtitles: `edit/captions_en.srt` (made by `edit/build_captions.py`; rebuild if the voice timing moves).
-- Thumbnails: `visuals/thumbs/Thumb06-*.jpg` (plates `make_plates.py`, words `remotion/src/Ep06/Thumb06.tsx`, render `remotion/scripts/render-ep06-thumbs.mjs`). Recommended test: A, B, C. **The creator has not picked yet.**
+- Thumbnails: `visuals/thumbs/Thumb06-*.jpg` (plates `make_plates.py`, words `remotion/src/Ep06/Thumb06.tsx`, render `remotion/scripts/render-ep06-thumbs.mjs`). Title chosen by the creator: "The Plane Crash Passenger Who Gave Away the Rescue Rope | Flight 90". Main thumbnail H (plate `make_plate_H.py`), test against G and F; A, B, C, E are older options.
 - The four ending shots are rendering on Spartan at full quality (started by the creator, 29 Dec).
