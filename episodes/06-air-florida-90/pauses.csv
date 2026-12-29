@@ -2,7 +2,7 @@ id,where,current,proposed,on_screen,verdict
 o04,after,,BEAT 0.4,title rides over the moving river,set for the picture
 o11,after,BEAT 1,BEAT 1,see script.md cue,keep: the picture moves
 o13,inside,PAUSE,PAUSE,,keep: recorded in two parts
-o16,after,,BEAT 0.6,sting; cut into the take-off roll,set for the picture
+o16,after,,BEAT 4.4,title card over the icy river,set for the picture
 c08,after,BEAT 1,BEAT 1,see script.md cue,keep: the picture moves
 c11,after,BEAT 1,BEAT 1,see script.md cue,keep: the picture moves
 c12,after,HOLD 1.5,HOLD 1.5,see script.md cue,keep: the picture moves
@@ -22,6 +22,7 @@ g05,after,BEAT 1.5,BEAT 1.5,see script.md cue,keep: the picture moves
 g07,after,HOLD 2,HOLD 2,"74 lights: 73 go grey, one stays; mid-roll point",set for the picture
 n04,after,HOLD 1.5,HOLD 1.5,see script.md cue,keep: the picture moves
 n10,after,BEAT 1.5,BEAT 1.5,see script.md cue,keep: the picture moves
+n16,after,,BEAT 1.4,his face,set for the picture
 n17,after,BEAT 2,BEAT 2,see script.md cue,keep: the picture moves
 n21,after,,BEAT 1,the rope leaves the hand,set for the picture
 a04,after,,HOLD 2.5,"the Rewind, no words under it",set for the picture

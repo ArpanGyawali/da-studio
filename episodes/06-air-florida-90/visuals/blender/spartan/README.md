@@ -1,6 +1,6 @@
 # Episode 06: 3D shots on Spartan
 
-66 shots, 13380 frames at 1920x1080. Do step 1 and 2 first and send Claude the test output before starting the full render.
+70 shots, 13974 frames (the last four, the new ending, were added on 29 Dec 2026) at 1920x1080. Do step 1 and 2 first and send Claude the test output before starting the full render.
 
 **1. Copy the kit and get Blender (once).** In PowerShell on the laptop:
 
@@ -28,7 +28,7 @@ It must say `GPU REALLY USED`, `ENCODED` and `TEST FINISHED`. If it lists missin
 
     bash check_and_pack.sh
 
-It must say `66 of 66 shots ready`. If not, it prints the exact command to run again.
+It must say `70 of 70 shots ready`. If not, it prints the exact command to run again.
 
 **5. Copy back, on the laptop:**
 

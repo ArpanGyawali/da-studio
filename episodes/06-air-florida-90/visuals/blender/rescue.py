@@ -8,7 +8,8 @@ from kit import *
 
 SHOTS = {"silence": 5.0, "rise": 5.0, "appear": 10.0, "stiley": 7.4, "crew": 11.4, "vest": 11.0, "gave": 7.0, "olian": 8.8, "inside": 8.4, "talk": 5.4, "flicker": 7.6, "arrive": 4.8,   # s01 s02 s03 s04 s06 s07 s10 s12 s13 s14 s15
          "boots": 7.6, "low": 5.8, "ropein": 7.0, "pass1": 9.8, "away1": 6.2, "bank1": 5.0, "pass2": 8.8, "three": 11.4, "snap": 4.2, "wide3": 4.2, "bank3": 8.0, "skids": 11.4, "bank5": 3.0,   # w05 w06 w08 w10 w11 w12 w13 w15 w17 w19 w18 w23 w26
-         "search": 8.6, "pullup": 5.8, "descent": 8.4, "pass3": 10.2, "rekindle": 11.4, "ringrest": 14.0, "among": 10.2}   # r01 r05 f03 n10 n16 n21 e02
+         "search": 8.6, "pullup": 5.8, "descent": 8.4, "pass3": 10.2, "rekindle": 11.4, "ringrest": 14.0, "among": 10.2,   # r01 r05 f03 n10 n16 n21 (among: spare)
+         "yourope": 5.0, "names": 6.4, "cold": 3.4, "askring": 5.0}   # the close: e01 e02 e03 e04
 a = args(SHOTS); secs = SHOTS[a.shot]; s = a.shot; reset()
 from riverset import *
 Z = build(gone=s in ("search", "pullup", "rekindle"), wreck=s != "descent"); WARM = Z.WARM; RING = Z.RING; ROPE = Z.ROPE
@@ -138,11 +139,33 @@ elif s == "rekindle":
 elif s == "among":       # you are light 2: your own glow lies on the water in front of you
     off(2); eye = lambda t: Vector((-1.6, -4.6, .42)) + bob(2, t) * 1.6; me = light("POINT", (0, 0, 0), 16, (1, .5, .2), shadow_soft_size=.3); move(me, secs, lambda t: eye(t) + Vector((0, .5, -.05))); cam = eye; tgt = lambda t: path([(0, (-7.5, 1.0, .5)), (4.6, (-.6, .6, .75)), (9.6, (6.2, -1.6, .5))], t); fstop = 4; lens = 20; focus = lambda t: P[0]; shake = .06; roll = lambda t: .07 * math.sin(1.5 * t)
 
+# The close. The six in a row: 1 Duncan, 2 Stiley, 4 Tirado, 5 Felch, 3 Hamilton, 0 Williams (his place becomes "you")
+if s in ("yourope", "names", "cold", "askring"):
+    ROW = {1: (-7.0, -2.6), 2: (-4.4, -5.0), 4: (-1.7, -2.6), 5: (1.0, -5.0), 3: (3.6, -2.6), 0: (6.2, -4.7)}
+    for k, (x, y) in ROW.items(): pos[k] = lambda t, k=k, x=x, y=y: Vector((x, y, .28)) + bob(k, t); amp[k] = lambda t, k=k: breathe(t, k)
+    U = Vector((*ROW[0], .28))
+    if s == "yourope":   # from your eyes: it comes down out of the light and lands beside you
+        off(0); eye = lambda t: U + Vector((0, 0, .16)) + bob(2, t) * 1.5; me = light("POINT", (0, 0, 0), 16, (1, .5, .2), shadow_soft_size=.3); move(me, secs, lambda t: eye(t) + Vector((0, .4, -.05)))
+        heli = lambda t: U + Vector((-3.2 + .2 * math.sin(1.3 * t), 7.5, 11.5 + .15 * math.sin(2.2 * t))); land = U + Vector((-.95, 1.75, -.10))
+        ring = lambda t: path([(0, U + Vector((-2.3, 5.2, 7.0))), (1.9, land)], t) + Vector((.22 * math.sin(3 * t) * (1 - step(t, 1.3, 1.9)), 0, .07 * math.sin(5 * (t - 1.9)) * math.exp(-1.2 * (t - 1.9)) if t > 1.9 else 0))
+        cam = eye; tgt = lambda t: path([(0, U + Vector((-2.4, 6, 5.6))), (2.0, land + Vector((-.25, .4, .32))), (5, land + Vector((-.7, .6, .36)))], t); lens = 22; fstop = 4; focus = ring; shake = .05; roll = lambda t: .06 * math.sin(1.5 * t)
+    elif s == "names":
+        cam = lambda t: path([(0, (-.7, -18.6, 3.3)), (6.4, (.1, -16.4, 2.9))], t); tgt = lambda t: (-.3, -2, .95); lens = 30; fstop = 0
+    elif s == "cold":
+        amp[0] = lambda t: 1.1 - .85 * step(t, .3, 3.2) + .10 * noise.noise(Vector((t * 5, 0, 0))); cam = lambda t: U + path([(0, (2.3, -2.5, .42)), (3.4, (1.5, -1.65, .22))], t); tgt = lambda t: U + Vector((-.35, .15, .10)); focus = lambda t: U; fstop = 1.6; lens = 32
+    else:                # it hangs between your light and the next one
+        amp[0] = lambda t: .75 * breathe(t); heli = lambda t: Vector((3.6, -1.2, 12)); ring = lambda t: Vector((4.95, -4.3, .98)) + Vector((.16 * math.sin(1.5 * t), .10 * math.sin(1.1 * t + 1), .03 * math.sin(2.1 * t))); ringrot = lambda t: (math.pi / 2 + .10 * math.sin(1.3 * t), .06 * math.sin(1.7 * t), .55 + .30 * math.sin(.8 * t))
+        cam = lambda t: path([(0, (6.6, -9.0, 1.25)), (5, (6.0, -8.0, 1.12))], t); tgt = lambda t: (4.75, -3.4, .62); focus = ring; fstop = 2.0; lens = 34
+
 far_up = s in ("bank1", "three", "snap", "wide3", "olian"); size = .24 if s == "wide3" else .17 if far_up else .12   # seen from high up the lights are drawn larger
+YOU = None
+if s == "cold":         # your own light goes out slowly: its glow falls, not only its size
+    YOU = mat("you", (1, .42, .10), emit=11); em = YOU.node_tree.nodes.get("Principled BSDF").inputs["Emission Strength"]
+    for f in range(int(secs * FPS) + 2): em.default_value = 11 * max(.03, amp[0](f / FPS) - .22); em.keyframe_insert("default_value", frame=f)
 for k in range(6):
     if all(amp[k](secs * i / 8) == 0 for i in range(9)): continue
     g = gold.get(k)
-    if not g or any(g(secs * i / 40) < 1 for i in range(41)): e = person((0, 0, 0), WARM, r=size); move(e, secs, pos[k]); glow(e, secs, lambda t, k=k: amp[k](t) * (1 - g(t) if g else 1), 60)
+    if not g or any(g(secs * i / 40) < 1 for i in range(41)): e = person((0, 0, 0), YOU if YOU and k == 0 else WARM, r=size); move(e, secs, pos[k]); glow(e, secs, lambda t, k=k: amp[k](t) * (1 - g(t) if g else 1), 60)
     if g: e = person((0, 0, 0), GOLD, r=size * 1.2); move(e, secs, pos[k]); glow(e, secs, lambda t, k=k: amp[k](t) * g(t), 16 if far_up else 45)
 if s == "olian":
     for fn, m, am in extra: e = person((0, 0, 0), m, r=.13); e.children[1 if e.children[1].type == "LIGHT" else 0].data.color = (.85, .92, 1); move(e, secs, fn); glow(e, secs, am, 60)
@@ -153,7 +176,7 @@ if heli:
     so = light("SPOT", (0, 0, 0), 15000, (.86, .93, 1), spot_size=.62, spot_blend=.5); so.rotation_mode = "QUATERNION"; lens_at = lambda t: heli(t) + Vector((.9, -.2, -1.2)); move(so, secs, lens_at); move(so, secs, lambda t: (spot[1](t) - lens_at(t)).to_track_quat("-Z", "Y"), "rotation_quaternion")
     for f in range(int(secs * FPS) + 2): so.data.energy = 15000 * spot[0](f / FPS); so.data.keyframe_insert("energy", frame=f)
 if ring:
-    rg = prim("torus", RING, major_radius=.40, minor_radius=.10); move(rg, secs, ring); move(rg, secs, ringrot, "rotation_euler"); lines.append((lambda t: heli(t) + Vector((.2, .9, -.7)), lambda t: Vector(ring(t)) + Vector((0, 0, .38)), ROPE, .025))
+    rg = prim("torus", RING, major_radius=.40, minor_radius=.10); move(rg, secs, ring); move(rg, secs, ringrot, "rotation_euler"); lines.append((lambda t: heli(t) + Vector((.2, .9, -.7)), lambda t: Vector(ring(t)) + Vector((0, 0, .38)), ROPE, .014 if s in ("yourope", "askring") else .025))
 for l_a, l_b, l_m, l_r in lines: stretch(l_m, l_r, secs, l_a, l_b)
 if vest:   # a small yellow vest: two pads and a collar; it swells when it fills with air
     v = empty("vest"); v.rotation_euler = (.12, -.08, .6)
@@ -163,6 +186,12 @@ if vest:   # a small yellow vest: two pads and a collar; it swells when it fills
 near = [(Vector(cam(secs * i / 5)), 1.6 if s in ("descent", "low", "search") else 3.0) for i in range(6)]
 snow(Z.FLAKE, box, flakes, secs, avoid=near, gust=gust); air(.0075 if s != "descent" else .0085)
 co = camera(secs, cam, tgt, lens, fstop, focus, shake, roll)
+if s == "names":         # where each light sits on screen (1920x1080), for the name labels in the edit
+    import json
+    from bpy_extras.object_utils import world_to_camera_view as w2c
+    S = bpy.context.scene; S.render.resolution_x, S.render.resolution_y = 1920, 1080; at = []
+    for f in range(0, int(secs * FPS) + 1, 6): S.frame_set(f); at.append([[round(v.x * 1920), round((1 - v.y) * 1080)] for v in (w2c(S, co, pos[k](f / FPS)) for k in (1, 2, 4, 5, 3, 0))])
+    open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "names_at.json"), "w").write(json.dumps(at)); print("NAMES", at[0], at[-1])
 if s == "boots":         # the pilot's view: two boots on pedals, a curved window below
     LEA = mat("boot", (.115, .070, .042), .38, bump=.25, bump_scale=9); LACE = mat("lace", (.42, .36, .28), .8); SOLE = mat("sole", (.012, .011, .010), .8); CLOTH = mat("cloth", (.055, .075, .105), .95, bump=.6, bump_scale=14); FR = mat("frame", (.02, .023, .027), .5)
     for x in (-.30, .30):

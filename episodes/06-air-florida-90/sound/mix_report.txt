@@ -1,6 +1,6 @@
-ep06_mix_v1.wav 826.33 s
+ep06_mix_v1.wav 831.57 s
 integrated -14.04 LUFS (target -14); true peak -1.35 dBTP (limit -1)
-voice over everything else, dB above 200 Hz, closest lines: f05 9.9, f03 11.8, f04 12.2, c09 12.4, w02 12.6, c08 12.9, w22 12.9, c10 13.2, w17 13.6, c03 13.8; median 19.5
+voice over everything else, dB above 200 Hz, closest lines: f05 9.9, c09 11.8, f03 11.8, f04 12.2, c08 12.3, c10 12.4, w02 12.6, w22 12.9, c03 13.0, w17 13.6; median 19.5
 silences, peak dBFS (-180 = digital zero): white, after 'I know it' -180 (2.1 s), he is gone -179 (1.7 s), before 'Off' -120 (0.0 s), memorial -180 (4.9 s)
-loudest seconds: [(-2.4, 797), (-2.4, 796), (-2.4, 795), (-2.4, 794), (-2.4, 790)]
-cues: 86
+loudest seconds: [(-2.4, 802), (-2.4, 800), (-2.4, 799), (-2.4, 795), (-2.4, 794)]
+cues: 87

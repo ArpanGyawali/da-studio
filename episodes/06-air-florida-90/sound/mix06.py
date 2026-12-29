@@ -88,10 +88,11 @@ music, beds, fx = (np.zeros((N, 2), np.float32) for _ in range(3))
 # ---------- music ----------
 WHITE = S("f05", -.1) + 1.5  # the picture goes white here
 REWIND = G("a04", -3.1)
+TITLE = G("o16", -4.1)  # the title card
 KAT, DEC, NOM, DARK, PERM, SHE, ANA = "Katabasis_I", "sb_decoherence", "sb_intervention_nomelody", "TheLongDark", "Permafrost", "sb_shemovedmountains", "Anabasis_I"
 MUSIC = [  # id, track, source offset, start, end, LUFS before ducking, fade in, fade out, why
     ("M01", KAT, 40, 0.0, G("o13", .1), -24, .03, 1.2, "the rope: tension from the first frame"),
-    ("M02", DEC, 130, S("c01", -.3), S("c11", -.12), -24, 1.5, .10, "the take-off run; cut dead before 'I don't know'"),
+    ("M02", DEC, 126, TITLE, S("c11", -.12), -23, .15, .10, "title card and the take-off run; cut dead before 'I don't know'"),
     ("M03", NOM, 20, S("c13", -.4), E("c16", .8), -28, 2.0, 2.0, "why nobody stopped"),
     ("M04", DARK, 0, W("t01", "That answer", -.2), S("t11", -.15), -26, 2.0, .10, "the snow; cut dead before 'Off'"),
     ("M05", DEC, 350, S("f01", -.2), WHITE, -24, 1.5, .01, "twenty-four seconds"),
@@ -132,6 +133,7 @@ bed("J01", "cabin_jet_01", S("o14", -.3), S("c01", 1.0), -34, .8, 1.5, "on the j
 bed("J02", "jet_roar_01", S("c01", -.6), JET_END, -23, 1.5, 1.6, "the take-off run", [(S("c01"), -4), (S("c10"), 0), (S("c11"), -5), (S("c12"), 1), (E("c12"), 2)])
 bed("J03", "jet_roar_01", S("f01", -.8), WHITE, -23, .8, .005, "barely flying", [(S("f01"), 0), (S("f03"), -2), (WHITE, 3)])
 bed("W01", "wind_cold_thin_01", 0.0, G("o13"), -36, .3, 1.5, "ice wind")
+bed("W08", "wind_cold_thin_01", TITLE, S("c01"), -30, .3, .8, "title card, over the river")
 bed("W02", "wind_cold_thin_01", W("t01", "in the snow", -1.5), S("t11", -.1), -36, 2.0, .1, "forty-nine minutes of snow")
 bed("W03", "wind_cold_thin_01", S("s01", -1.2), S("w01"), -33, 1.5, 3.0, "over the ice: small sounds only")
 bed("W04", "wind_cold_thin_01", S("w05"), GONE, -37, 2.0, .6, "ice wind")
@@ -162,10 +164,9 @@ def hit(cid, f, t, peak, why, fout=0.0, dur=None):
 
 hit("X01", "splash_01", .03, -9, "the ring hits the ice: first frame")
 hit("X02", "rope_creak_01", S("o04", .1), -20, "the rope swings")
-hit("X03", "ep04_sub_hit_soft_01", W("o04", "pass it on", .3), -10, "title")
 hit("X04", "splash_03", W("o11", "down again", .5), -16, "the rope, again")
 hit("X05", "ice_groan_01", E("o13", -.2), -18, "one man left")
-hit("X06", "ep04_sub_hit_soft_01", E("o16", .15), -11, "that's not right")
+hit("X06", "ep04_sub_hit_soft_01", TITLE, -7, "title card")
 AH, T0 = W("c09", '"Ah'), G("c08", -.1)
 for k in range(9): hit(f"T{k + 1}", "tick_01", T0 + (AH - T0) * k / 9, -17, "nine seconds")
 hit("X07", "ep04_sub_hit_soft_01", E("c11", .1), -10, "I don't know")
@@ -186,7 +187,7 @@ hit("X28", "frost_01", W("g02", "it had blocked", -.6), -20, "the probe ices ove
 hit("X29", "ep04_sub_hit_soft_01", E("g05", .2), -12, "he was right")
 hit("X30", "paper_slide_01", S("n04", 1.6), -20, "the photograph"); hit("X31", "paper_slide_02", S("n05", 1.1), -20, "pushed away"); hit("X32", "paper_slide_01", S("n14", .3), -22, "the letter")
 hit("X33", "rewind_05", REWIND, -12, "the Rewind, back to the rope", .25, 3.0)
-hit("X34", "splash_01", S("e01", -.05), -10, "the ring hits the ice"); hit("X35", "rope_creak_01", E("e04", 1.2), -17, "the rope swings; nobody answers")
+hit("X34", "splash_03", W("e01", "into the", .2), -16, "the ring comes down"); hit("X36", "frost_01", S("e03", -.1), -20, "the cold", .6, 2.8); hit("X35", "rope_creak_01", E("e04", 1.2), -17, "the rope swings; nobody answers")
 fx *= db(-3 * mask)[:, None]
 
 # ---------- silences: digital zero ----------

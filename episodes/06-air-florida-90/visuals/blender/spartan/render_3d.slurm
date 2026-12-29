@@ -6,7 +6,7 @@
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=32G
 #SBATCH --time=04:00:00
-#SBATCH --array=0-65%8
+#SBATCH --array=0-69%8
 #SBATCH --output=logs/%x_%A_%a.out
 set -eo pipefail
 # One task per shot, eight at a time. Finished frames are skipped, so it is safe to submit again.

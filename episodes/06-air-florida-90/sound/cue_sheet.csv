@@ -3,85 +3,86 @@ M01,Katabasis_I,0.0,60.08,-24 LUFS,the rope: tension from the first frame
 R01,rotor_near_01,0.0,59.78,-25 LUFS,first sound of the film
 W01,wind_cold_thin_01,0.0,59.98,-36 LUFS,ice wind
 I01,river_ice_01,0.0,59.98,-34 LUFS,water between the slabs
-F01,ep04_air_floor_04,0.0,801.35,-52 LUFS,air floor: never dead air outside the silences
+F01,ep04_air_floor_04,0.0,806.55,-52 LUFS,air floor: never dead air outside the silences
 X01,splash_01,0.03,1.93,-9 dBFS pk,the ring hits the ice: first frame
 X02,rope_creak_01,11.7,13.5,-20 dBFS pk,the rope swings
-X03,ep04_sub_hit_soft_01,13.44,18.44,-10 dBFS pk,title
 X04,splash_03,48.97,50.57,-16 dBFS pk,"the rope, again"
 X05,ice_groan_01,59.18,61.78,-18 dBFS pk,one man left
-J01,cabin_jet_01,59.68,72.94,-34 LUFS,"on the jet, engines idling"
-X06,ep04_sub_hit_soft_01,70.89,75.89,-11 dBFS pk,that's not right
-J02,jet_roar_01,71.34,125.47,-23 LUFS,the take-off run
-M02,sb_decoherence,71.64,114.88,-24 LUFS,the take-off run; cut dead before 'I don't know'
-B01,runway_bumps_01,71.64,122.62,-29 LUFS,"wheels on the runway, until they lift"
-T1,tick_01,105.11,105.31,-17 dBFS pk,nine seconds
-T2,tick_01,105.3,105.5,-17 dBFS pk,nine seconds
-T3,tick_01,105.48,105.68,-17 dBFS pk,nine seconds
-T4,tick_01,105.67,105.87,-17 dBFS pk,nine seconds
-T5,tick_01,105.86,106.06,-17 dBFS pk,nine seconds
-T6,tick_01,106.04,106.24,-17 dBFS pk,nine seconds
-T7,tick_01,106.23,106.43,-17 dBFS pk,nine seconds
-T8,tick_01,106.42,106.62,-17 dBFS pk,nine seconds
-T9,tick_01,106.6,106.8,-17 dBFS pk,nine seconds
-X07,ep04_sub_hit_soft_01,115.92,120.92,-10 dBFS pk,I don't know
-M03,sb_intervention_nomelody,125.77,157.54,-28 LUFS,why nobody stopped
-M04,TheLongDark,162.84,230.52,-26 LUFS,the snow; cut dead before 'Off'
-X08,rewind_05,163.34,166.34,-22 dBFS pk,the clock runs back
-W02,wind_cold_thin_01,164.5,230.57,-36 LUFS,forty-nine minutes of snow
-X09,flap_board_01,167.91,169.21,-21 dBFS pk,departure board
-X10,flap_board_01,171.78,173.08,-19 dBFS pk,airport closed
-X11,ice_groan_02,183.21,185.81,-24 dBFS pk,snow on the wing
-X12,click_01,231.47,231.69,-7 dBFS pk,"the switch, alone in silence"
-J03,jet_roar_01,232.59,260.33,-23 LUFS,barely flying
-M05,sb_decoherence,233.19,260.33,-24 LUFS,twenty-four seconds
-K01,column_shake_01,236.99,243.56,-27 LUFS,the control column shakes
-K02,column_shake_01,250.13,260.33,-31 LUFS,and does not stop
-W03,wind_cold_thin_01,275.14,378.7,-33 LUFS,over the ice: small sounds only
-I02,river_ice_01,275.14,378.7,-30 LUFS,water between the slabs
-X13a,ice_groan_01,285.39,287.99,-21 dBFS pk,ice moving
-X14,plastic_tear_01,305.53,307.73,-15 dBFS pk,the packet
-M06,Katabasis_I,314.28,371.5,-26 LUFS,low pulse: she will not be the last
-X13b,ice_groan_02,330.12,332.72,-21 dBFS pk,ice moving
-X15,rope_creak_01,334.8,336.6,-18 dBFS pk,Olian's line is at its end
-X13c,ice_groan_03,354.38,356.98,-21 dBFS pk,ice moving
-R02,rotor_far_01,374.87,380.7,-27 LUFS,'then they hear a helicopter'
-P01,roomtone_store_01,379.2,404.79,-39 LUFS,the hangar office
-X16,phone_ring_01,388.53,393.13,-15 dBFS pk,the phone
-X17,rotor_start_01,406.0,412.0,-13 dBFS pk,he goes
-M07,Katabasis_I,406.95,455.43,-25 LUFS,over the river
-R03,rotor_near_01,407.25,531.52,-27 LUFS,"Eagle One over the river, until he is gone"
-W04,wind_cold_thin_01,407.55,531.52,-37 LUFS,ice wind
-I03,river_ice_01,421.9,531.52,-34 LUFS,water between the slabs
-X18,splash_01,423.64,425.54,-17 dBFS pk,the ring lands
-M08,sb_decoherence,454.33,519.12,-23 LUFS,"faster: one line, three people"
-X19,rope_creak_01,456.33,458.13,-17 dBFS pk,three people on two lines
-X20,line_snap_01,467.89,468.89,-9 dBFS pk,the hold is lost
-X21,splash_02,468.24,470.44,-9 dBFS pk,back into the water
-X22,splash_01,468.79,470.69,-11 dBFS pk,both of them
-X23,splash_03,483.46,485.06,-14 dBFS pk,she goes under
-U01,underwater_01,483.56,487.96,-29 LUFS,"under water, then air"
-X24,splash_02,493.18,495.38,-9 dBFS pk,Skutnik goes in
-X25,splash_03,500.0,501.6,-16 dBFS pk,skids in the water
-X26,rope_creak_01,514.07,515.87,-14 dBFS pk,the cord takes weight
-X27,ice_groan_03,524.67,527.27,-15 dBFS pk,the wreckage has moved
-W05,wind_cold_thin_01,534.17,546.57,-34 LUFS,after he is gone
-I04,river_ice_01,534.17,544.57,-32 LUFS,water between the slabs
-M09,Permafrost,543.97,571.55,-27 LUFS,"cold: under the ice, the gauge"
-X28,frost_01,557.37,561.37,-20 dBFS pk,the probe ices over
-X29,ep04_sub_hit_soft_01,574.0,579.0,-12 dBFS pk,he was right
-M10,sb_intervention_nomelody,589.08,652.74,-29 LUFS,thin: the man nobody could name
-P02,roomtone_store_01,609.19,628.78,-40 LUFS,a table; a hospital room
-X30,paper_slide_01,611.09,611.61,-20 dBFS pk,the photograph
-X31,paper_slide_02,617.21,617.81,-20 dBFS pk,pushed away
-M11,sb_shemovedmountains,665.17,724.5,-26 LUFS,"warm, very low: his name"
-X32,paper_slide_01,665.77,666.29,-22 dBFS pk,the letter
-W06,wind_cold_thin_01,693.36,724.5,-38 LUFS,still water
-M12,sb_intervention_nomelody,729.14,753.74,-31 LUFS,"the lens, barely there"
-M13,Anabasis_I,753.64,780.1,-26 LUFS,what stayed
-X33,rewind_05,780.1,783.1,-12 dBFS pk,"the Rewind, back to the rope"
-R04,rotor_far_01,782.9,798.65,-27 LUFS,back at the rope
-W07,wind_cold_thin_01,782.9,801.35,-34 LUFS,the river again
-I05,river_ice_01,782.9,801.35,-31 LUFS,water between the slabs
-X34,splash_01,783.15,785.05,-10 dBFS pk,the ring hits the ice
-X35,rope_creak_01,798.95,800.75,-17 dBFS pk,the rope swings; nobody answers
-M14,sb_shemovedmountains,806.35,826.33,-24 LUFS,end screen
+J01,cabin_jet_01,59.68,76.74,-34 LUFS,"on the jet, engines idling"
+M02,sb_decoherence,71.64,118.68,-23 LUFS,title card and the take-off run; cut dead before 'I don't know'
+W08,wind_cold_thin_01,71.64,75.74,-30 LUFS,"title card, over the river"
+X06,ep04_sub_hit_soft_01,71.64,76.64,-7 dBFS pk,title card
+J02,jet_roar_01,75.14,129.27,-23 LUFS,the take-off run
+B01,runway_bumps_01,75.44,126.42,-29 LUFS,"wheels on the runway, until they lift"
+T1,tick_01,108.91,109.11,-17 dBFS pk,nine seconds
+T2,tick_01,109.1,109.3,-17 dBFS pk,nine seconds
+T3,tick_01,109.28,109.48,-17 dBFS pk,nine seconds
+T4,tick_01,109.47,109.67,-17 dBFS pk,nine seconds
+T5,tick_01,109.66,109.86,-17 dBFS pk,nine seconds
+T6,tick_01,109.84,110.04,-17 dBFS pk,nine seconds
+T7,tick_01,110.03,110.23,-17 dBFS pk,nine seconds
+T8,tick_01,110.22,110.42,-17 dBFS pk,nine seconds
+T9,tick_01,110.4,110.6,-17 dBFS pk,nine seconds
+X07,ep04_sub_hit_soft_01,119.72,124.72,-10 dBFS pk,I don't know
+M03,sb_intervention_nomelody,129.57,161.34,-28 LUFS,why nobody stopped
+M04,TheLongDark,166.64,234.32,-26 LUFS,the snow; cut dead before 'Off'
+X08,rewind_05,167.14,170.14,-22 dBFS pk,the clock runs back
+W02,wind_cold_thin_01,168.3,234.37,-36 LUFS,forty-nine minutes of snow
+X09,flap_board_01,171.71,173.01,-21 dBFS pk,departure board
+X10,flap_board_01,175.58,176.88,-19 dBFS pk,airport closed
+X11,ice_groan_02,187.01,189.61,-24 dBFS pk,snow on the wing
+X12,click_01,235.27,235.49,-7 dBFS pk,"the switch, alone in silence"
+J03,jet_roar_01,236.39,264.13,-23 LUFS,barely flying
+M05,sb_decoherence,236.99,264.13,-24 LUFS,twenty-four seconds
+K01,column_shake_01,240.79,247.36,-27 LUFS,the control column shakes
+K02,column_shake_01,253.93,264.13,-31 LUFS,and does not stop
+W03,wind_cold_thin_01,278.94,382.5,-33 LUFS,over the ice: small sounds only
+I02,river_ice_01,278.94,382.5,-30 LUFS,water between the slabs
+X13a,ice_groan_01,289.19,291.79,-21 dBFS pk,ice moving
+X14,plastic_tear_01,309.33,311.53,-15 dBFS pk,the packet
+M06,Katabasis_I,318.08,375.3,-26 LUFS,low pulse: she will not be the last
+X13b,ice_groan_02,333.92,336.52,-21 dBFS pk,ice moving
+X15,rope_creak_01,338.6,340.4,-18 dBFS pk,Olian's line is at its end
+X13c,ice_groan_03,358.18,360.78,-21 dBFS pk,ice moving
+R02,rotor_far_01,378.67,384.5,-27 LUFS,'then they hear a helicopter'
+P01,roomtone_store_01,383.0,408.59,-39 LUFS,the hangar office
+X16,phone_ring_01,392.33,396.93,-15 dBFS pk,the phone
+X17,rotor_start_01,409.8,415.8,-13 dBFS pk,he goes
+M07,Katabasis_I,410.75,459.23,-25 LUFS,over the river
+R03,rotor_near_01,411.05,535.32,-27 LUFS,"Eagle One over the river, until he is gone"
+W04,wind_cold_thin_01,411.35,535.32,-37 LUFS,ice wind
+I03,river_ice_01,425.7,535.32,-34 LUFS,water between the slabs
+X18,splash_01,427.44,429.34,-17 dBFS pk,the ring lands
+M08,sb_decoherence,458.13,522.92,-23 LUFS,"faster: one line, three people"
+X19,rope_creak_01,460.13,461.93,-17 dBFS pk,three people on two lines
+X20,line_snap_01,471.69,472.69,-9 dBFS pk,the hold is lost
+X21,splash_02,472.04,474.24,-9 dBFS pk,back into the water
+X22,splash_01,472.59,474.49,-11 dBFS pk,both of them
+X23,splash_03,487.26,488.86,-14 dBFS pk,she goes under
+U01,underwater_01,487.36,491.76,-29 LUFS,"under water, then air"
+X24,splash_02,496.98,499.18,-9 dBFS pk,Skutnik goes in
+X25,splash_03,503.8,505.4,-16 dBFS pk,skids in the water
+X26,rope_creak_01,517.87,519.67,-14 dBFS pk,the cord takes weight
+X27,ice_groan_03,528.47,531.07,-15 dBFS pk,the wreckage has moved
+W05,wind_cold_thin_01,537.97,550.37,-34 LUFS,after he is gone
+I04,river_ice_01,537.97,548.37,-32 LUFS,water between the slabs
+M09,Permafrost,547.77,575.35,-27 LUFS,"cold: under the ice, the gauge"
+X28,frost_01,561.17,565.17,-20 dBFS pk,the probe ices over
+X29,ep04_sub_hit_soft_01,577.8,582.8,-12 dBFS pk,he was right
+M10,sb_intervention_nomelody,592.88,656.54,-29 LUFS,thin: the man nobody could name
+P02,roomtone_store_01,612.99,632.58,-40 LUFS,a table; a hospital room
+X30,paper_slide_01,614.89,615.41,-20 dBFS pk,the photograph
+X31,paper_slide_02,621.01,621.61,-20 dBFS pk,pushed away
+M11,sb_shemovedmountains,668.97,729.7,-26 LUFS,"warm, very low: his name"
+X32,paper_slide_01,669.57,670.09,-22 dBFS pk,the letter
+W06,wind_cold_thin_01,698.56,729.7,-38 LUFS,still water
+M12,sb_intervention_nomelody,734.34,758.94,-31 LUFS,"the lens, barely there"
+M13,Anabasis_I,758.84,785.3,-26 LUFS,what stayed
+X33,rewind_05,785.3,788.3,-12 dBFS pk,"the Rewind, back to the rope"
+R04,rotor_far_01,788.1,803.85,-27 LUFS,back at the rope
+W07,wind_cold_thin_01,788.1,806.55,-34 LUFS,the river again
+I05,river_ice_01,788.1,806.55,-31 LUFS,water between the slabs
+X34,splash_03,790.22,791.82,-16 dBFS pk,the ring comes down
+X36,frost_01,798.94,801.74,-20 dBFS pk,the cold
+X35,rope_creak_01,804.15,805.95,-17 dBFS pk,the rope swings; nobody answers
+M14,sb_shemovedmountains,811.55,831.54,-24 LUFS,end screen

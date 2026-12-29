@@ -217,6 +217,7 @@ Two clips changed place in the opening: o10 now ends on `clip_wusa_turn`, and o1
 | clip_wusa_turn | WUSA9 | https://www.youtube.com/watch?v=nSAzXt4hLpI | 1:38 to 1:42 | o10 (w06 now needs another picture) | 3D_river_top |
 | clip_wttg_fireboat | FOX 5 / WTTG | https://www.youtube.com/watch?v=WeInY75t5dw | 4:24 to 4:27 | s11 | RG_BOATS |
 | clip_usher_cord | National Law Enforcement Museum, 2017 | https://www.youtube.com/watch?v=NwC-K2AgZwQ | 0:11 to 0:19 | w25 | AI_24 (spare A) |
+| clip_cbs_stiley | CBS News | https://www.youtube.com/watch?v=ft8ixxLgmao | 5:52 to 6:00 | n07 | 3D_rescue_stiley, held |
 | clip_cbs_waters_edge | CBS News | https://www.youtube.com/watch?v=ft8ixxLgmao | 3:14 to 3:18 | s08 | usace_7241 |
 | clip_usher_story | same | https://www.youtube.com/watch?v=1xdW4DHMdBU | 0:06 to 0:12 | a03 | 3D_jets_bridge_calm |
 
@@ -225,7 +226,7 @@ video, so shorten them first if anything has to go. **Left out on purpose:** 0:3
 
 **Good spares**
 - Boeing 737-200 winter take-off through the windscreen, Just Planes https://www.youtube.com/watch?v=JLWLJD6ARfQ 13:28 to 14:03, and WTTG river ice at 2:57: replaced by AI_13 and AI_17.
-- CBS 5:56 to 8:36: a man interviewed in a hospital bed. Could be Joe Stiley for n07. **Not identified: listen first.**
+- CBS 5:52 to 8:41: **Joe Stiley**, named on air and on screen (29 Dec 2026). Used at n07. At 3:12 only Gene Windsor's voice is heard, over the skid rescue.
 - WUSA9 https://www.youtube.com/watch?v=VJXsuiXn3Ew : Joe Stiley himself, older; the snow in the streets at 0:29 (date not confirmed).
 - Cambridge University https://www.youtube.com/watch?v=UqBmdZ-BNig : smoke over a wing as the flow breaks away, 0:44 to 1:08. Very clear if we want one real picture of a stall.
 - Cold Water Boot Camp https://www.youtube.com/watch?v=lERB21G8ND0 : real cold-water tests, modern red gear, so only as a labelled test.
@@ -235,3 +236,7 @@ video, so shorten them first if anything has to go. **Left out on purpose:** 0:3
 
 **Skipped:** AP Archive (agency, logo, 240p); the 1981 Air Florida advert (almost all text); TV documentaries, the 1984 film and other creators' videos.
 **Seen in the real film, now used in our prompts:** the ring is white and full size; Windsor wears blue, a yellow vest and a white helmet; Skutnik a light blue shirt.
+
+## 11. Faces of the others (searched 29 Dec 2026)
+- **In the film:** Arland Williams (two portraits), his family with the President, the helicopter crews at the White House, Joe Stiley, Lenny Skutnik, Don Usher (museum interview, already in).
+- **Not in, no picture we can clear:** Roger Olian (the Carnegie Hero Fund portrait is "All rights reserved"), Priscilla Tirado (Getty), Kelly Duncan, Nikki Felch and Bert Hamilton (nothing free found). Gene Windsor alone: only the Carnegie portrait.

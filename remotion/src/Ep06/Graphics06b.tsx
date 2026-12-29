@@ -4,6 +4,7 @@ import { clamp, DATA_FONT, DISPLAY_FONT } from "../brand/theme";
 import { caps, lerp, useT } from "../Ep05/kit";
 import { easeInOut, ramp, reveal, span } from "../Ep04/style";
 import { C6, Night, Seat, Snow, soft, TakeoffStrip } from "./Graphics06";
+import NAMES_AT from "../../../episodes/06-air-florida-90/visuals/blender/names_at.json";
 
 // Episode 06 flat graphics for everything after the take-off. Same rules as Graphics06.tsx: one idea each, times in
 // seconds from the shot's start, official or attributed words only.
@@ -732,7 +733,7 @@ export const NameSet: React.FC<{ at: number; subAt: number }> = ({ at, subAt }) 
     <AbsoluteFill>
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(3,7,13,0.6) 0%, rgba(3,7,13,0) 50%)", opacity: ramp(frame, fps, at, 0.8) }} />
       <div style={{ position: "absolute", left: 0, right: 0, top: 170, textAlign: "center" }}>
-        <div style={{ ...serif(142, "#FFF6E6"), textShadow: `${soft}, 0 0 60px ${C6.glow}` }}>{"Arland D. Williams Jr.".split("").map((c, i) => <span key={i} style={{ opacity: interpolate(t, [at + i * 0.07, at + i * 0.07 + 0.35], [0, 1], clamp), whiteSpace: "pre" }}>{c}</span>)}</div>
+        <div style={{ ...serif(142, "#FFF6E6"), textShadow: `${soft}, 0 0 60px ${C6.glow}` }}>{"Arland D. Williams Jr.".split("").map((c, i) => <span key={i} style={{ opacity: interpolate(t, [at + i * 0.04, at + i * 0.04 + 0.3], [0, 1], clamp), whiteSpace: "pre" }}>{c}</span>)}</div>
         <div style={{ ...caps(46, C6.light, 9), marginTop: 26, ...reveal(ramp(frame, fps, subAt, 0.5)) }}>46 years old</div>
       </div>
     </AbsoluteFill>
@@ -856,4 +857,88 @@ export const OlianLine: React.FC = () => {
       <div style={{ position: "absolute", right: 130, bottom: 130, ...serif(110), ...reveal(gap) }}>A few metres short</div>
     </AbsoluteFill>
   );
+};
+
+// ---------------------------------------------------------------- title card, his face, and the close
+export const TitleCard06: React.FC<{ title: string; date: string }> = ({ title, date }) => {
+  const { t, frame, fps, secs } = useT();
+  const o = interpolate(t, [secs - 0.35, secs], [1, 0], clamp), l = span(frame, fps, 0.1, 0.9), sp = lerp(8, 20, t / secs);
+  return (
+    <AbsoluteFill>
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse 80% 70% at 50% 50%, rgba(3,7,13,0.74) 0%, rgba(3,7,13,0.5) 55%, rgba(3,7,13,0.78) 100%)" }} />
+      <Snow n={80} opacity={0.6} />
+      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", opacity: o }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 34, ...reveal(ramp(frame, fps, 0.1, 0.45)) }}>
+          <div style={{ width: 190 * l, height: 3, background: C6.light }} />
+          <div style={{ ...caps(50, "#fff", 13), textShadow: soft, whiteSpace: "nowrap" }}>Decision Altitude</div>
+          <div style={{ width: 190 * l, height: 3, background: C6.light }} />
+        </div>
+        <div style={{ ...caps(34, C6.light, 11), marginTop: 20, textShadow: soft, ...reveal(ramp(frame, fps, 0.45, 0.4)) }}>presents</div>
+        <div style={{ ...serif(250), fontWeight: 900, lineHeight: 1.1, marginTop: 30, letterSpacing: sp, marginRight: -sp, whiteSpace: "nowrap", ...reveal(ramp(frame, fps, 0.85, 0.5)) }}>{title}</div>
+        <div style={{ ...caps(44, C6.light, 9), marginTop: 26, textShadow: soft, ...reveal(ramp(frame, fps, 1.3, 0.5)) }}>{date}</div>
+      </AbsoluteFill>
+    </AbsoluteFill>
+  );
+};
+
+// His real, unaltered picture, in the light that came back. `full`: a wide picture with room for the name on its left.
+export const Face06: React.FC<{ file: string; name: string; note: string; full?: boolean }> = ({ file, name, note, full }) => {
+  const { t, frame, fps, secs } = useT();
+  const u = t / secs, o = ramp(frame, fps, 0, 0.7), src = staticFile(`episodes/06/photos/${file}`);
+  const mask = "radial-gradient(ellipse 50% 50% at 50% 47%, #000 62%, rgba(0,0,0,0) 100%)";
+  return (
+    <AbsoluteFill style={{ background: "radial-gradient(ellipse 60% 80% at 68% 46%, #3A2F24 0%, #15161B 52%, #05080E 100%)", overflow: "hidden" }}>
+      {full ? (
+        <AbsoluteFill style={{ opacity: o, transform: `scale(${lerp(1, 1.06, u)})`, transformOrigin: "56% 0%" }}><Img src={src} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 0%" }} /></AbsoluteFill>
+      ) : (
+        <div style={{ position: "absolute", left: 960, top: 30, width: 800, height: 1040, opacity: o, transform: `scale(${lerp(1, 1.07, u)})`, transformOrigin: "50% 40%", WebkitMaskImage: mask, maskImage: mask }}><Img src={src} style={{ width: "100%", height: "100%", objectFit: "cover", filter: "sepia(0.28) brightness(0.96)" }} /></div>
+      )}
+      <AbsoluteFill style={{ background: "linear-gradient(90deg, rgba(8,8,12,0.82) 0%, rgba(8,8,12,0.45) 34%, rgba(8,8,12,0) 52%)" }} />
+      <Snow n={26} opacity={0.22} wind={0.1} />
+      <div style={{ position: "absolute", left: 120, top: 400, width: 720 }}>
+        <div style={{ ...serif(92, "#FFF6E6"), whiteSpace: "pre-line", ...reveal(ramp(frame, fps, 0.25, 0.5)) }}>{name}</div>
+        <div style={{ ...caps(32, C6.light, 4), marginTop: 28, textShadow: soft, ...reveal(ramp(frame, fps, 0.6, 0.5)) }}>{note}</div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+// A strip of the real negatives' contact sheet, drawn across the frame. x: which part (0..1) is in the middle at the start and the end.
+export const Strip06: React.FC<{ file: string; w: number; h: number; tall?: number; x: [number, number] }> = ({ file, w, h, tall = 720, x }) => {
+  const { t, frame, fps, secs } = useT();
+  const W = (w * tall) / h, c = lerp(x[0], x[1], easeInOut(Math.min(1, t / secs)));
+  return (
+    <AbsoluteFill style={{ background: "radial-gradient(ellipse 80% 80% at 50% 45%, #1B1E24 0%, #06080C 100%)", overflow: "hidden" }}>
+      <Img src={staticFile(`episodes/06/photos/${file}`)} style={{ position: "absolute", left: 960 - c * W, top: 150, width: W, height: tall, opacity: ramp(frame, fps, 0, 0.25), boxShadow: "0 30px 90px rgba(0,0,0,0.8)" }} />
+    </AbsoluteFill>
+  );
+};
+
+// The close: the six lights carry the names we have learned; then the names go, and his place becomes "You".
+// Where each light sits on screen comes from the 3D scene (visuals/blender/names_at.json, every 6th frame).
+const SIX = ["Kelly Duncan", "Joe Stiley", "Priscilla Tirado", "Nikki Felch", "Bert Hamilton", "Arland Williams"];
+export const SixNames: React.FC<{ hideAt: number; youAt: number }> = ({ hideAt, youAt }) => {
+  const { t, frame, fps } = useT();
+  const k = Math.min(NAMES_AT.length - 1.001, frame / 6), a = NAMES_AT[Math.floor(k)], b = NAMES_AT[Math.floor(k) + 1];
+  return (
+    <AbsoluteFill>
+      {SIX.map((n, i) => {
+        const me = i === 5, x = lerp(a[i][0], b[i][0], k % 1), y = lerp(a[i][1], b[i][1], k % 1), off = me ? youAt - 0.45 : hideAt + i * 0.09;
+        const o = ramp(frame, fps, 0.15 + i * 0.2, 0.3) * interpolate(t, [off, off + 0.45], [1, 0], clamp);
+        const at: React.CSSProperties = { position: "absolute", left: Math.min(x, 1740) - 300, top: y - 92, width: 600, textAlign: "center", whiteSpace: "nowrap", textShadow: soft };
+        return (
+          <React.Fragment key={n}>
+            <div style={{ ...at, ...serif(40, "#FFF6E6"), opacity: o, filter: `blur(${(1 - o) * 5}px)` }}>{n}</div>
+            {me ? <div style={{ ...at, top: y - 118, ...serif(66, C6.light), fontWeight: 900, opacity: ramp(frame, fps, youAt, 0.4) }}>You</div> : null}
+          </React.Fragment>
+        );
+      })}
+    </AbsoluteFill>
+  );
+};
+
+export const Cold06: React.FC = () => {
+  const { t, secs } = useT();
+  const u = t / secs;
+  return <AbsoluteFill style={{ background: `radial-gradient(ellipse ${lerp(110, 60, u)}% ${lerp(110, 62, u)}% at 57% 54%, rgba(225,238,248,0) 46%, rgba(208,228,244,${lerp(0.05, 0.62, u)}) 100%)` }} />;
 };

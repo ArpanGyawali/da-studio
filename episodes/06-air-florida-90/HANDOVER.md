@@ -88,3 +88,11 @@ Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retent
 - Sound v1: `sound/SOUND_PLAN.md`, `make_sfx06.py`, `mix06.py`. Master -14.0 LUFS, true peak under -1 dBTP, voice in sync to 0 ms, silences at digital zero.
 - Current check copy: `edit/check/ep06_full_v3_sound.mp4` (960x600, not in git). **Nobody has listened to the voice or the mix, or watched the film playing.**
 - Still to do: creator's notes, title and thumbnails, captions, Hindi, Shorts, final render on Spartan.
+
+## 29 Dec 2026, night: check copy v4 (creator's notes: his face, a title card, a different ending, photos of the others)
+- **Title card** after o16 (about 1:11.6, 4 s, over the moving river): "Decision Altitude presents / Flight 90 / 13 January 1982". The old "FLIGHT 90" flash at 0:13 is gone.
+- **His face:** n16 name, then the older portrait (**not cleared, creator's decision**, see `sources.md`), then his family with the President (6 June 1983); n17 opens on the 1957 yearbook portrait.
+- **Others:** Joe Stiley's real interview at n07 (replaces the drawn hospital); the helicopter crews at n12.
+- **Ending:** same words, all pictures new, in 3D: `rescue_yourope`, `rescue_names` (six real names, then "You"), `rescue_cold`, `rescue_askring`. Names sit by `visuals/blender/names_at.json`, written by the "names" shot.
+- **Voice:** no new recording. Silence added after o16 (+3.8 s) and n16 (+1.4 s); the older track is `voice/ep06_en_v1_before_title.wav` (not in git).
+- **Before the final render:** the four ending shots exist only as a small draft on the laptop. Render them on Spartan at full quality (rows 66 to 69 of `spartan/shots.txt`), then run `visuals/ring_white.py` on `rescue_yourope` and `rescue_askring`.

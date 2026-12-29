@@ -64,3 +64,7 @@ rescue pass3 306
 rescue rekindle 342
 rescue ringrest 420
 rescue among 306
+rescue yourope 150
+rescue names 192
+rescue cold 102
+rescue askring 150

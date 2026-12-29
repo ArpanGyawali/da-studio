@@ -11,7 +11,7 @@ C = {  # name: (video, from, to) in seconds
     "clip_wusa_turn": (WUSA, 98.0, 101.8), "clip_cbs_heli_bridge": (CBS, 275.2, 279.0),
     # later chapters
     "clip_cbs_heli_bridge2": (CBS, 279.0, 281.0), "clip_cbs_line_down": (CBS, 156.5, 160.2), "clip_cbs_bank": (CBS, 160.7, 164.5), "clip_cbs_empty_ring": (CBS, 168.0, 171.8),
-    "clip_cbs_waters_edge": (CBS, 193.0, 197.6), "clip_cbs_heli_turn": (CBS, 212.3, 216.9), "clip_wjla_carried": (WJLA, 8.0, 11.0),
+    "clip_cbs_stiley": (CBS, 352.4, 360.4), "clip_cbs_waters_edge": (CBS, 193.0, 197.6), "clip_cbs_heli_turn": (CBS, 212.3, 216.9), "clip_wjla_carried": (WJLA, 8.0, 11.0),
     "clip_wjla_windsor_skid": (WJLA, 18.0, 23.5), "clip_wjla_skids": (WJLA, 26.0, 29.4), "clip_wjla_skutnik_swims": (WJLA, 56.8, 62.0), "clip_wjla_skutnik_reaches": (WJLA, 62.0, 66.0),
     "clip_usher_cord": (CORD, 11.0, 19.0), "clip_usher_story": (STORY, 6.4, 12.4),
 }
