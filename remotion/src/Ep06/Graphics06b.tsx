@@ -828,8 +828,8 @@ export const Ask06: React.FC<{ text: string; at: number }> = ({ text, at }) => {
   const o = ramp(frame, fps, at, 0.7);
   return (
     <AbsoluteFill>
-      <AbsoluteFill style={{ opacity: o, background: "radial-gradient(ellipse 75% 46% at 50% 50%, rgba(3,7,13,0.72) 0%, rgba(3,7,13,0.2) 100%)" }} />
-      <div style={{ position: "absolute", left: 0, right: 0, top: 450, textAlign: "center", ...serif(168), ...reveal(o) }}>{text}</div>
+      <AbsoluteFill style={{ opacity: o, background: "linear-gradient(0deg, rgba(3,7,13,0.9) 0%, rgba(3,7,13,0.62) 26%, rgba(3,7,13,0) 50%)" }} />
+      <div style={{ position: "absolute", left: 0, right: 0, bottom: 110, textAlign: "center", ...serif(150), ...reveal(o) }}>{text}</div>
     </AbsoluteFill>
   );
 };
@@ -925,7 +925,7 @@ export const SixNames: React.FC<{ hideAt: number; youAt: number }> = ({ hideAt, 
       {SIX.map((n, i) => {
         const me = i === 5, x = lerp(a[i][0], b[i][0], k % 1), y = lerp(a[i][1], b[i][1], k % 1), off = me ? youAt - 0.45 : hideAt + i * 0.09;
         const o = ramp(frame, fps, 0.15 + i * 0.2, 0.3) * interpolate(t, [off, off + 0.45], [1, 0], clamp);
-        const at: React.CSSProperties = { position: "absolute", left: Math.min(x, 1740) - 300, top: y - 92, width: 600, textAlign: "center", whiteSpace: "nowrap", textShadow: soft };
+        const at: React.CSSProperties = { position: "absolute", left: Math.min(x, me && t > youAt - 0.05 ? 1840 : 1740) - 300, top: y - 92, width: 600, textAlign: "center", whiteSpace: "nowrap", textShadow: soft };
         return (
           <React.Fragment key={n}>
             <div style={{ ...at, ...serif(40, "#FFF6E6"), opacity: o, filter: `blur(${(1 - o) * 5}px)` }}>{n}</div>

@@ -14,7 +14,7 @@ SR = 48000
 GEN, OUT = HERE / "bulk/sfx_gen", HERE / "bulk/mix"
 E5 = REPO / "episodes/05-ba-5390/sound/bulk"; GEN5, MUS = E5 / "sfx_gen", E5 / "music_lib"
 FFMPEG = os.environ.get("FFMPEG", str(REPO / "remotion/node_modules/@remotion/compositor-win32-x64-msvc/ffmpeg.exe"))
-VOICE_LUFS, MASTER_LUFS, CEILING_DB = -16.0, -14.0, -2.4
+VOICE_LUFS, MASTER_LUFS, CEILING_DB = -16.0, -14.0, -3.1
 
 rd = lambda p: csv.DictReader(open(EP / "voice" / p, encoding="utf8"))
 TL = {r["id"]: (float(r["start"]), float(r["end"]), float(r["gap_after"])) for r in rd("timeline_en_v1.csv")}
