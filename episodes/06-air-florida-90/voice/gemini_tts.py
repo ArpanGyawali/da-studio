@@ -10,10 +10,11 @@ ap = argparse.ArgumentParser()
 ap.add_argument("out"); ap.add_argument("--voice", default="Algenib"); ap.add_argument("--only", default="")
 ap.add_argument("--model", default="gemini-3.8-flash-tts")
 ap.add_argument("--style", default="", help="replaces the chapter style below")
+ap.add_argument("--base", default="", help="replaces the shared base below, keeps the chapter moods")
 ap.add_argument("--lines", default="", help="lines file; gemini_passages.py passes its own")
 a = ap.parse_args()
 # One base for the whole film, a few words per chapter: a changed style moved the pitch by two semitones in the test.
-BASE = "Low, close and grave documentary narrator, unhurried, never theatrical"
+BASE = a.base or "Low, close and grave documentary narrator, unhurried, never theatrical"
 MOOD = {"o": "controlled urgency", "c": "tension held underneath", "t": "quiet dread", "f": "tense and spare", "s": "quiet urgency",
         "w": "quiet urgency", "r": "slower and softer, restrained sadness", "g": "clear and steady", "n": "thoughtful, restrained",
         "l": "clear and thoughtful", "a": "gentle and plain", "e": "slow and direct, to one person"}

@@ -102,3 +102,7 @@ Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retent
 - Thumbnails: `visuals/thumbs/Thumb06-*.jpg` (plates `make_plates.py`, words `remotion/src/Ep06/Thumb06.tsx`, render `remotion/scripts/render-ep06-thumbs.mjs`). Title chosen by the creator: "The Plane Crash Passenger Who Gave Away the Rescue Rope | Flight 90". Main thumbnail H (plate `make_plate_H.py`), test against G and F; A, B, C, E are older options.
 - The four ending shots are back from Spartan at full quality (29 Dec), checked and installed in `ep06_3d` and `visuals/ring`; the old drafts are in `ep06_3d/drafts_29dec`.
 - **Final film: `edit/final/ep06_airflorida90_final_1080.mp4`** (29 Dec, not in git): 24,947 frames, 13:51.6, −14.1 LUFS, peak −2.0 dBFS, voice in sync, silences at digital zero. Rendered on the laptop in 47 minutes with `node scripts/render-ep06.mjs full <out.mp4>` in six parts (`edit/final/parts`), mix joined on afterwards. Waiting for the creator to watch it all.
+
+## Hindi (29 Dec 2026)
+Wording approved, recorded once in Algenib, fitted and mixed. Details: `voice/NARRATION_HI_V1.md`. Files: `edit/final/ep06_airflorida90_hi_audio.m4a` (for YouTube), `edit/final/ep06_airflorida90_HINDI_watch_copy.mp4` (only for watching; do not upload), `edit/captions_hi.srt`.
+Open: the creator listens once; `publish/HINDI_TEXTS.md` needs approval. Next: the list of Shorts with a hook for each and a schedule (as many as are strong).

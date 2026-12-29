@@ -23,8 +23,14 @@ WORDS = {}
 for r in rd("words_en_v1.csv"): WORDS.setdefault(r["id"], []).append((int(r["char"]), float(r["start"])))
 
 
+# MIX_LANG=hi swaps only the voice. Every line starts on its English time, so starts and spoken-word cues stay with the
+# picture; a cue on the END of a line waits for whichever language ends later.
+LANG = os.environ.get("MIX_LANG", "en"); SUF = "" if LANG == "en" else f"_{LANG}"
+VTL = {i: (s, e) for i, (s, e, _) in TL.items()} if LANG == "en" else {r["id"]: (float(r["dub_start"]), float(r["dub_start"]) + float(r["dub_len"])) for r in rd(f"fit_{LANG}_v1.csv")}
+
+
 def S(i, off=0.0): return TL[i][0] + off
-def E(i, off=0.0): return TL[i][1] + off
+def E(i, off=0.0): return max(TL[i][1], VTL[i][1]) + off
 def G(i, off=0.0): return TL[i][1] + TL[i][2] + off
 
 
@@ -75,13 +81,13 @@ def put(bus, x, t, cid, name, level, why):
 
 
 # ---------- narration ----------
-v, sr = sf.read(EP / "voice/ep06_en_v1.wav", dtype="float64"); v = v if v.ndim == 1 else v.mean(1)
+v, sr = sf.read(EP / f"voice/ep06_{LANG}_v1.wav", dtype="float64"); v = v if v.ndim == 1 else v.mean(1)
 if sr != SR: v = signal.resample_poly(v, SR, sr)
 v = signal.sosfiltfilt(signal.butter(2, 60, "hp", fs=SR, output="sos"), v)
 v *= db(VOICE_LUFS - meter.integrated_loudness(v))
 voice = np.zeros(N, np.float32); voice[:min(N, len(v))] = v[:N]; del v
 mask = np.zeros(N, np.float32)
-for s, e, _ in TL.values(): mask[int(max(0, s - .12) * SR): int((e + .18) * SR)] = 1
+for s, e in VTL.values(): mask[int(max(0, s - .12) * SR): int((e + .18) * SR)] = 1
 mask = uniform_filter1d(mask, int(.35 * SR))
 music, beds, fx = (np.zeros((N, 2), np.float32) for _ in range(3))
 
@@ -211,21 +217,21 @@ for _ in range(3): mix = limit(mix * db(MASTER_LUFS - meter.integrated_loudness(
 L = meter.integrated_loudness(mix.astype(np.float64))
 tp = 20 * np.log10(max(np.abs(signal.resample_poly(mix[i:i + 60 * SR], 4, 1, axis=0)).max() for i in range(0, N, 60 * SR)))
 OUT.mkdir(parents=True, exist_ok=True)
-sf.write(OUT / "ep06_mix_v1.wav", mix, SR, subtype="PCM_24"); sf.write(OUT / "ep06_rest_v1.wav", np.clip(rest, -1, 1), SR, subtype="PCM_16")
+sf.write(OUT / f"ep06_mix{SUF}_v1.wav", mix, SR, subtype="PCM_24"); sf.write(OUT / f"ep06_rest{SUF}_v1.wav", np.clip(rest, -1, 1), SR, subtype="PCM_16")
 
 pk = lambda x, a, b: 20 * np.log10(np.abs(x[int(a * SR):int(b * SR)]).max() + 1e-9)
 gap = []
-for i, (s, e, _) in TL.items():  # voice against everything else, line by line
+for i, (s, e) in VTL.items():  # voice against everything else, line by line
     q = voice[int(s * SR):int(e * SR)]; r = rest[int(s * SR):int(e * SR)].mean(1); lv = lambda z: 10 * np.log10((signal.sosfilt(signal.butter(2, 200, "hp", fs=SR, output="sos"), z) ** 2).mean() + 1e-12)
     gap.append((round(lv(q) - lv(r), 1), i))
 gap.sort()
 peaks = sorted(((round(pk(mix, t, t + 1), 1), t) for t in range(int(END) - 1)), reverse=True)[:5]
-rep = [f"ep06_mix_v1.wav {N / SR:.2f} s", f"integrated {L:.2f} LUFS (target -14); true peak {tp:.2f} dBTP (limit -1)",
+rep = [f"ep06_mix{SUF}_v1.wav {N / SR:.2f} s", f"integrated {L:.2f} LUFS (target -14); true peak {tp:.2f} dBTP (limit -1)",
        "voice over everything else, dB above 200 Hz, closest lines: " + ", ".join(f"{i} {g}" for g, i in gap[:10]) + f"; median {gap[len(gap) // 2][0]}",
        "silences, peak dBFS (-180 = digital zero): " + ", ".join(f"{n} {pk(mix, a + .005, b - .005):.0f} ({b - a:.1f} s)" for n, a, b in GATES),
        f"loudest seconds: {peaks}", f"cues: {len(CUES)}"]
-(HERE / "mix_report.txt").write_text("\n".join(rep) + "\n", encoding="utf8")
-with open(HERE / "cue_sheet.csv", "w", newline="", encoding="utf8") as fh:
+(HERE / f"mix_report{SUF}.txt").write_text("\n".join(rep) + "\n", encoding="utf8")
+with open(HERE / f"cue_sheet{SUF}.csv", "w", newline="", encoding="utf8") as fh:
     w = csv.DictWriter(fh, fieldnames=["id", "file", "start", "end", "level", "why"]); w.writeheader(); w.writerows(sorted(CUES, key=lambda c: c["start"]))
 print("\n".join(rep))
 # level of the background through the film (LUFS-like, 10 s steps)

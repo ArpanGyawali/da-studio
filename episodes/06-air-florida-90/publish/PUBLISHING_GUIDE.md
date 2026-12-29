@@ -12,7 +12,8 @@ The 45th anniversary is 13 January: at 21:45 Nepal time the story has the whole 
 | Film | `edit\final\ep06_airflorida90_final_1080.mp4` (1920x1080, 30 fps, 13:51.6, 873 MB, −14.1 LUFS, peak −2.0 dBFS; measured 29 Dec 2026). **Never** upload a file from `edit\check\` | rendered and checked by measurement; nobody has watched it all with sound yet |
 | Thumbnails | main `visuals\thumbs\Thumb06-H-InTheWreck.jpg`; test `visuals\thumbs\Thumb06-G-RefusedHelp.jpg` and `visuals\thumbs\Thumb06-F-6CameUpAlive.jpg` (1920x1080, each under 2 MB) | H final; G is a draft (built from a pasted copy); F ready |
 | English subtitles | `edit\captions_en.srt` (201 cues) | made from the measured time of each word; valid while the film stays 13:51.6 |
-| Hindi track, Hindi texts | none | needs the creator's approval of the wording first |
+| Hindi sound | `edit\final\ep06_airflorida90_hi_audio.m4a` (13:51.6, −14.1 LUFS, 33 MB) | recorded from the approved wording, checked by measurement; nobody has listened yet |
+| Hindi subtitles and texts | `edit\captions_hi.srt` (157 cues), `publish\HINDI_TEXTS.md` | title and description wait for the creator's approval |
 | Shorts | none | after the film is approved |
 
 **Rights: read this before publishing**
@@ -180,5 +181,5 @@ Options: `Keep it` / `Pass it on` / `I honestly don't know`
 ## 6. Still open
 - Thumbnail G: a clean, full-size picture from Gemini with exactly five people behind the man.
 - One full watch of the final film, with sound, by a person.
-- Hindi, Shorts, and the upload folder.
+- Hindi: one full listen, and approval of the title and description. Shorts, and the upload folder.
 - If the film's length changes by even a second: rebuild the subtitles, and check the chapters and the end screen time again.
