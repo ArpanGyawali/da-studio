@@ -96,3 +96,8 @@ Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retent
 - **Ending:** same words, all pictures new, in 3D: `rescue_yourope`, `rescue_names` (six real names, then "You"), `rescue_cold`, `rescue_askring`. Names sit by `visuals/blender/names_at.json`, written by the "names" shot.
 - **Voice:** no new recording. Silence added after o16 (+3.8 s) and n16 (+1.4 s); the older track is `voice/ep06_en_v1_before_title.wav` (not in git).
 - **Before the final render:** the four ending shots exist only as a small draft on the laptop. Render them on Spartan at full quality (rows 66 to 69 of `spartan/shots.txt`), then run `visuals/ring_white.py` on `rescue_yourope` and `rescue_askring`.
+
+## 29 Dec 2026, late: packaging
+- Publish sheet: `publish/PUBLISHING_GUIDE.md`. Subtitles: `edit/captions_en.srt` (made by `edit/build_captions.py`; rebuild if the voice timing moves).
+- Thumbnails: `visuals/thumbs/Thumb06-*.jpg` (plates `make_plates.py`, words `remotion/src/Ep06/Thumb06.tsx`, render `remotion/scripts/render-ep06-thumbs.mjs`). Recommended test: A, B, C. **The creator has not picked yet.**
+- The four ending shots are rendering on Spartan at full quality (started by the creator, 29 Dec).

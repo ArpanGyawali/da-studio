@@ -20,7 +20,7 @@ the crew identified him; that he could not swim. Do not use the 1957 yearbook po
    It does not say what he did. Description line 1: Air Florida Flight 90.
 2. **He Had the Rope in His Hands. He Gave It Away.** (46) · strong, but it answers the opening question, and a small channel
    used a close title in October.
-3. **"That's Not Right." 56 Seconds Later, the Jet Hit a Bridge** (59) · the cockpit angle, for Test & Compare.
+3. ~~"That's Not Right." 56 Seconds Later, the Jet Hit a Bridge~~ · dropped 29 Dec 2026: the "56 seconds" is not in the fact-check. Current titles and thumbnails: `publish/PUBLISHING_GUIDE.md`.
 
 ## Thumbnails (three really different ideas)
 1. **The rope.** AI image of an object and a place: a rope end and a float ring on broken ice, helicopter shadow, low sun, bridge
