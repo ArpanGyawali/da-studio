@@ -62,6 +62,7 @@ const held = (clip: string, at: number, grade: Grade = "dark", ring = false): Pi
 const ov = (c: string, p?: Over["p"]): Over => ({ c, p });
 const RIVER = P("usace_7241", `The river, ${USACE}`, [[1.12, 0.5, 0.6], [1.24, 0.45, 0.66]]);
 
+const MEMORIAL = 5; // seconds the memorial card is up after the question
 export const PLAN: ShotPlan[] = [
   // ---- 1. The rope ----  (old 4:3 film: `edges` = where its picture starts and ends across the frame)
   { line: "o01", at: () => 0, pic: { kind: "ai", clip: "AI_01_ROPE_HITS_ICE", in: 0, out: 4.2, kb: [[1.12, 0.47, 0.55], [1.04, 0.48, 0.53]] }, shake: 1 },
@@ -271,6 +272,7 @@ export const PLAN: ShotPlan[] = [
   { line: "e03", at: (x) => x.T("e03", -0.1), pic: A("AI_02_HAND_REACHES", 0, 2.7, { rate: 0.8 }) },
   { line: "e04", at: (x) => x.T("e04", -0.1), pic: A("AI_04_ROPE_SWINGS", 2.2, 8, { grade: "cool" }), over: [ov("Ask06", () => ({ text: "Do you pass it on?", at: 1.9 }))] },
   { line: "e04", at: (x) => x.G("e04", -0.1), pic: { kind: "gfx" }, over: [ov("Memorial")] },
+  // End screen: 20 s, no spoken line (nothing is sold beside the memorial)
+  { line: "e04", at: (x) => x.G("e04", MEMORIAL), pic: { kind: "gfx" }, over: [ov("EndScreen", () => ({ brand: "DECISION ALTITUDE", leftLabel: "Watch next", rightLabel: "Recommended for you", rightTitle: "", showGuides: false }))] },
 ];
-// The memorial card runs 5 s after the question; the end screen comes after it.
-export const END_AT = (x: Ctx) => x.G("e04", 5);
+export const END_AT = (x: Ctx) => x.G("e04", MEMORIAL + 20);

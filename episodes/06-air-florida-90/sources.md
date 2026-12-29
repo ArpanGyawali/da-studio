@@ -60,5 +60,12 @@ Files are in `footage/` (git-ignored), downloaded 24 Dec 2026.
 Picture cautions: no remains or injury seen in the Army and Navy sets. Avoid 7243 (tight close-up of the torn cabin). 7250 shows
 a tent whose purpose is not stated: do not describe it. These are recovery pictures from the days after the crash, never the rescue.
 
+## Music (licence + credit line)
+Scott Buckley, www.scottbuckley.com.au, **CC BY 4.0** (licence read 21 Dec 2026 for episode 05; the same files are used). The credit must be in the video description:
+
+Music by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au
+Tracks: The Weight of Air: Katabasis I, Decoherence, Intervention, The Long Dark, Permafrost, She Moved Mountains, The Weight of Air: Anabasis I.
+
+All sound effects are made by the channel (`sound/make_sfx06.py` and episode 05's `make_sfx.py`).
 ## Description block (paste into YouTube description)
 Written after the fact-check.

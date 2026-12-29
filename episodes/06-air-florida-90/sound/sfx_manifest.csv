@@ -1,0 +1,22 @@
+file,seconds,rms_db,what
+rotor_near_01.flac,24.0,-21.1,"helicopter close, loop"
+rotor_far_01.flac,24.0,-17.0,"helicopter far off, loop"
+rotor_start_01.flac,9.0,-23.8,rotor starting to turn
+river_ice_01.flac,30.0,-24.7,"dark water lapping between ice slabs, loop"
+ice_groan_01.flac,2.6,-24.5,ice moving
+ice_groan_02.flac,2.6,-26.0,ice moving
+ice_groan_03.flac,2.6,-26.0,ice moving
+splash_01.flac,1.9,-30.2,something drops into cold water
+splash_02.flac,2.2,-29.2,something drops into cold water
+splash_03.flac,1.6,-28.9,something drops into cold water
+underwater_01.flac,8.0,-19.9,under the surface
+jet_roar_01.flac,30.0,-19.9,"old narrow jet at power, heard from the cabin, loop"
+runway_bumps_01.flac,40.0,-28.4,"wheels over runway joints, getting faster"
+column_shake_01.flac,12.0,-19.4,"the control column shaking (made, not the real warning)"
+phone_ring_01.flac,4.6,-18.5,"desk phone with a bell, one ring"
+flap_board_01.flac,1.3,-29.9,airport flap board turning
+tick_01.flac,0.2,-31.7,one soft tick
+plastic_tear_01.flac,2.2,-35.9,"a plastic packet pulled at, then torn"
+line_snap_01.flac,1.0,-30.8,a loaded rope lets go
+rope_creak_01.flac,1.8,-25.2,a rope takes weight
+frost_01.flac,4.0,-41.7,ice closing over a small hole

@@ -82,3 +82,9 @@ Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retent
 - Narration v1 is done: `voice/NARRATION_EN_V1.md` (length, checks, lines to listen to first). Track 13:21, film 13:26.
 - The cut now uses the real time of every word (`voice/words_en_v1.csv`). Two shots that no longer fitted were removed; audit clean.
 - Still to build: end screen, sound, title and thumbnails, captions, Hindi, Shorts. Final render on Spartan.
+
+## 29 Dec 2026, later: end screen and sound
+- End screen added after the memorial (20 s, no spoken line). Film 13:46.4, 24,791 frames, audit clean.
+- Sound v1: `sound/SOUND_PLAN.md`, `make_sfx06.py`, `mix06.py`. Master -14.0 LUFS, true peak under -1 dBTP, voice in sync to 0 ms, silences at digital zero.
+- Current check copy: `edit/check/ep06_full_v3_sound.mp4` (960x600, not in git). **Nobody has listened to the voice or the mix, or watched the film playing.**
+- Still to do: creator's notes, title and thumbnails, captions, Hindi, Shorts, final render on Spartan.

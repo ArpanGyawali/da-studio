@@ -7,6 +7,7 @@ import { ramp, reveal } from "../Ep04/style";
 import { Big06, C6, Circle06, FrostClock, NineTicks, Place06, SpeedGap, Title06, Transcript06, TwoSeats } from "../Ep06/Graphics06";
 import * as B06 from "../Ep06/Graphics06b";
 import { ClipVideo } from "../Episode/shots";
+import { EndScreen } from "../Extras/Extras";
 import { END_AT, FPS, type Grade, type KB, makeCtx, parse, parseWords, type Pic, PLAN, type Row } from "./plan06";
 
 // Episode 06 cut. "Ep06-Episode" is the picture; "Ep06-Check" adds a strip under it with the narration text, for review
@@ -79,7 +80,7 @@ const Said06: React.FC<{ text: string; time: string; at: number }> = ({ text: s,
   );
 };
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-const OVER: Record<string, React.FC<any>> = { Title06, Place06, FrostClock, Big06, Circle06, NineTicks, Transcript06, TwoSeats, SpeedGap, Said06, ...B06 };
+const OVER: Record<string, React.FC<any>> = { Title06, Place06, FrostClock, Big06, Circle06, NineTicks, Transcript06, TwoSeats, SpeedGap, Said06, EndScreen, ...B06 };
 
 // Scale about a point of the picture, never showing an edge.
 const Frame: React.FC<{ kb?: KB; shake: number; children: React.ReactNode }> = ({ kb = [[1, 0.5, 0.5], [1.045, 0.5, 0.5]], shake, children }) => {
