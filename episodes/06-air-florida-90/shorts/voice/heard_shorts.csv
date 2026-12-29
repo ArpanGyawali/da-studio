@@ -1,0 +1,53 @@
+id,voice,seconds,script,heard,check
+s1-01,N,5.04,The rope is in his hands. It can save his life. He gives it away.,The rope is in his hands. It can save his life. He gives it away.,ok
+s1-02,N,6.55,A jet has crashed into a frozen river. Six people came up alive. There is one helicopter.,a jet has crashed into a frozen river. Six people came up alive. There is one helicopter.,ok
+s1-03,N,2.6,"In this water, hands soon stop working.","In this water, hands soon stop working.",ok
+s1-04,N,3.28,"He hands the rope to a woman, and she is pulled to the bank.","He hands the rope to a woman, and she is pulled to the bank.",ok
+s1-05,N,3.31,The helicopter comes back. The rope reaches him again.,The helicopter comes back. The rope reaches him again.,ok
+s1-06,N,1.86,"And again, he gives it away.","And again, he gives it away.",ok
+s1-07,N,6.88,Five people reach the bank. Now there is only him. The pilot turns back.,"Five people reach the bank. Now, there is only him. The pilot turns back.",ok
+s1-08,N,0.66,He is gone.,He is gone.,ok
+s1-09,N,2.29,Nobody in that helicopter knew his name.,Nobody in that helicopter knew his name.,ok
+s1-10,N,3.46,Now the rope is in your hands. Do you pass it on?,Now the rope is in your hands. Do you pass it on?,ok
+s2-01,N,4.85,He is standing outside a helicopter. And he is not tied on.,He is standing outside a helicopter and he is not tied on.,ok
+s2-02,N,4.34,"Below him, a woman is freezing in the river. She has already lost the rope.","Below him, a woman is freezing in the river. She has already lost the rope.",ok
+s2-03,N,4.52,There is only one way left. The pilot has to put the helicopter almost in the water.,There is only one way left. The pilot has to put the helicopter almost in the water.,ok
+s2-04,N,2.91,"The skid slides past, right beside her head.","The skid slides past, right beside her head.",ok
+s2-05,N,2.11,He reaches down. He has her.,He reaches down. He has her.,ok
+s2-06,N,2.57,Then the pilot hears this in his headset.,"Then, the pilot hears this in his headset.",ok
+s2-07,N,2.51,The helicopter's skids are in the river.,The helicopter skids are in the river.,READ
+s2-08,N,4.6,"He holds her on his own boot, and they fly for the bank. She lived.","He holds her on his own boot, and they fly for the bank. She lived.",ok
+s2-09,N,1.7,And what was holding him?,And what was holding him?,ok
+s3-01,N,6.45,"In fifty-nine seconds, this jet will hit a bridge. And one of its pilots can see that something is wrong.","In 59 seconds, this jet will hit a bridge. And one of its pilots can see that something is wrong.",READ
+s3-02,CO-PILOT,1.2,"Ah, that's not right.",That's not right.,READ
+s3-03,CAPTAIN,1.98,Yes it is. There's eighty.,"Yes, it is. There's 80.",READ
+s3-04,CO-PILOT,1.2,"Naw, I don't think that's right.","No, I don't think that's right.",READ
+s3-05,CO-PILOT,2.27,"Ah, maybe it is.","Ah, maybe it is.",ok
+s3-06,N,3.75,Forty seconds. Investigators believed they could still have stopped.,Forty seconds. Investigators believe they could still have stopped.,READ
+s3-07,CO-PILOT,0.54,I don't know.,I don't know.,ok
+s3-08,N,0.74,They take off.,They take off.,ok
+s3-09,N,6.74,He was right. Ice had blocked a probe in each engine. The gauge said full power. About a quarter of it was missing.,He was right. Ice had blocked a probe in each engine. The gauge said full power. About a quarter of it was missing.,ok
+s3-10,N,4.4,"One system keeps that ice away. Before take-off, he had read it out.","One system keeps that ice away. Before takeoff, he had read it out.",ok
+s3-11,CO-PILOT,0.85,Anti-ice.,Any eyes?,READ
+s3-12,CAPTAIN,0.35,Off.,off.,ok
+s3-13,N,2.12,He had voiced his doubt four times.,He had voiced his doubt four times.,ok
+s4-01,N,3.98,She is a few metres from the bank. And her hands have stopped working.,"She is a few meters from the bank, and her hands have stopped working.",READ
+s4-02,N,3.22,The helicopter brings her the ring. She cannot hold it.,The helicopter brings her the ring. She cannot hold it.,ok
+s4-03,N,5.16,"On the bank, people are watching. One of them is not a rescuer. He works in an office.","On the bank, people are watching, one of them is not a rescuer, he works in an office.",ok
+s4-04,N,2.11,His coat comes off. His boots come off.,"His coat comes off, his boots come off.",ok
+s4-05,N,0.95,And he goes in.,and he goes in.,ok
+s4-06,N,2.13,The water is one degree above freezing.,The water is one degree above freezing.,ok
+s4-07,N,2.95,He reaches her. He brings her out alive.,"He reaches her. He brings her out, alive.",ok
+s4-08,N,3.68,"Thirteen days later, the President tells the whole country his name.","13 days later, the president tells the whole country his name.",READ
+s4-09,N,3.21,And what did the office worker say? I was glad to do it.,And what did the office workers say? I was glad to do it.,READ
+s5-01,N,4.01,Six people in a frozen river. One life vest they can reach.,"Six people in a frozen river, one life vest they can reach.",ok
+s5-02,N,2.75,The flight attendant finds it. She is twenty-two.,The flight attendant finds it. She is twenty-two.,ok
+s5-03,N,3.54,But the packet will not open. And their hands no longer work.,"But the packet will not open, and their hands no longer work.",ok
+s5-04,N,2.3,So they tear it open. With their teeth.,so they tear it open with their teeth.,ok
+s5-05,N,2.17,It fills with air. She could keep it.,It fills with air. She could keep it.,ok
+s5-06,N,2.84,She gives it away. To the woman who is hurt the most.,She gives it away to the woman who was hurt the most.,READ
+s5-07,N,2.18,Now she has only the wreck to hold.,Now she has only the wreck to hold.,ok
+s5-08,N,3.52,Then a helicopter comes. The rope reaches a man beside her.,Then our helicopter comes. The rope reaches a man beside her.,READ
+s5-09,N,1.16,And he gives it to her.,and he gives it to her.,ok
+s5-10,N,4.17,"Both women lived. Days later, she could not say who had given her the rope.","Both women lived. Days later, she could not say who had given her the rope.",ok
+s5-11,N,4.38,She gave a stranger her vest. A stranger gave her his rope.,"She gave a stranger her vest, a stranger gave her his rope.",ok
