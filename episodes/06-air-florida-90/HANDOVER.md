@@ -76,3 +76,9 @@ Read first: `CLAUDE.md`, `docs/NEXT_EPISODE_START_HERE.md`, `docs/opening_retent
 - The creator's five news and interview videos are in `footage/Youtube/`; the opening's five real clips are cut and in place. Current check copy: `edit/check/ep06_open_v2.mp4`. WTTG (fireboat, s11) is not there yet.
 - **Later the same evening: the whole film is cut** (202 shots, 14:48 estimated, picture only). Check copy: `edit/check/ep06_full_v1.mp4` (not in git, no sound). Every new shot was
   looked at as a still and the film as one frame a second; nobody has watched it playing. Left for the edit: the end screen, retiming when the voice arrives, the full-size render.
+
+## 29 Dec 2026, the voice is recorded and the film is fitted to it
+- Paid key: Windows user variable `GEMINI_PAID_KEY`. **Credit rule: record once, re-record only what fails a check** (`CLAUDE.md`).
+- Narration v1 is done: `voice/NARRATION_EN_V1.md` (length, checks, lines to listen to first). Track 13:21, film 13:26.
+- The cut now uses the real time of every word (`voice/words_en_v1.csv`). Two shots that no longer fitted were removed; audit clean.
+- Still to build: end screen, sound, title and thumbnails, captions, Hindi, Shorts. Final render on Spartan.

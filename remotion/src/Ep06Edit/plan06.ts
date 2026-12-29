@@ -25,12 +25,24 @@ export const parse = (csv: string) => {
   }
   return rows;
 };
-export const makeCtx = (rows: Record<string, Row>, text: Record<string, string>): Ctx => ({
+// voice/words_en_v1.csv: when each word is really spoken (word_times.py)
+export type Words = Record<string, [number, number][]>; // line -> [character, seconds]
+export const parseWords = (csv: string) => {
+  const w: Words = {};
+  for (const l of csv.replace(/\r/g, "").trim().split("\n").slice(1)) {
+    const [id, c, t] = l.split(",");
+    (w[id] ??= []).push([+c, +t]);
+  }
+  return w;
+};
+export const makeCtx = (rows: Record<string, Row>, text: Record<string, string>, words: Words = {}): Ctx => ({
   T: (id, off = 0) => rows[id].start + off,
   G: (id, off = 0) => rows[id].end + rows[id].gap + off,
   W: (id, p, off = 0) => {
     const k = text[id].indexOf(p);
     if (k < 0) throw new Error(`"${p}" is not in ${id}`);
+    const m = words[id]?.filter(([c]) => c <= k + 1).pop();
+    if (m) return m[1] + off;
     return rows[id].start + ((rows[id].end - rows[id].start) * k) / text[id].length + off;
   },
 });
@@ -57,11 +69,11 @@ export const PLAN: ShotPlan[] = [
   { line: "o02", at: (x) => x.T("o02", -0.05), pic: { kind: "d3", clip: "river_up", in: 0, out: 3.2, ring: true } },
   { line: "o02", at: (x) => x.W("o02", "and this rope", 0.25), pic: { kind: "ai", clip: "AI_02_HAND_REACHES", in: 2.4, out: 5.25, kb: [[1, 0.5, 0.5], [1.1, 0.5, 0.6]] } },
   { line: "o03", at: (x) => x.T("o03", -0.1), pic: { kind: "d3", clip: "river_reveal", in: 0, out: 4.6, rate: 1.75, ring: true } },
-  { line: "o03", at: (x) => x.T("o03", 2.5), pic: { kind: "d3", clip: "river_hero", in: 0.5, out: 4, ring: true, kb: [[1.75, 0.5, 0.83], [1.6, 0.5, 0.8]] } },
   { line: "o04", at: (x) => x.T("o04", -0.1), pic: { kind: "ai", clip: "AI_04_ROPE_SWINGS", in: 2.2, out: 5.2, grade: "cool" } },
-  { line: "o04", at: (x) => x.W("o04", "pass it on", -0.05), pic: { kind: "ai", clip: "AI_04_ROPE_SWINGS", in: 5.3, out: 8, grade: "cool" }, over: [{ c: "Title06", p: () => ({ text: "FLIGHT 90", at: 0.35, hold: 1.5 }) }] },
+  { line: "o04", at: (x) => x.W("o04", "pass it on", -0.05), pic: { kind: "ai", clip: "AI_04_ROPE_SWINGS", in: 5.3, out: 8, grade: "cool" }, over: [{ c: "Title06", p: () => ({ text: "FLIGHT 90", at: 0.35, hold: 1.3 }) }] },
   { line: "o05", at: (x) => x.T("o05", -0.1), pic: { kind: "real", clip: "clip_cbs_heli_front", in: 0.2, out: 3.7, edges: [0.129, 0.858], credit: "Real film, 13 January 1982 · CBS News", instead: { kind: "photo", file: "White_House019_ps.jpg", kb: [[1.04, 0.5, 0.5], [1.16, 0.55, 0.42]], caption: "Washington, January 1982" } }, over: [{ c: "Place06", p: () => ({ place: "Washington", date: "January 1982" }) }] },
   { line: "o05", at: (x) => x.W("o05", "and all six", -0.55), pic: { kind: "d3", clip: "river_hero", in: 0, out: 4, ring: true, kb: [[1.0, 0.5, 0.5], [1.14, 0.52, 0.62]] } },
+  { line: "o05", at: (x) => x.W("o05", "people", -0.05), pic: { kind: "d3", clip: "river_hero", in: 0.5, out: 4, ring: true, kb: [[1.75, 0.5, 0.83], [1.6, 0.5, 0.8]] } },
   { line: "o06", at: (x) => x.T("o06", -0.1), pic: { kind: "ai", clip: "AI_05_HANDS_NUMB", in: 1.2, out: 5 } },
   { line: "o06", at: (x) => x.W("o06", "Within", 0.15), pic: { kind: "ai", clip: "AI_05_HANDS_NUMB", in: 6.4, out: 10, kb: [[1.0, 0.5, 0.5], [1.08, 0.45, 0.55]] }, over: [{ c: "FrostClock" }] },
   { line: "o07", at: (x) => x.T("o07", -0.1), pic: { kind: "real", clip: "clip_wusa_hover", in: 0.1, out: 3.7, edges: [0.138, 0.868], credit: "Real film, January 1982 · WUSA9", instead: { kind: "d3", clip: "river_hero", in: 0, out: 4, ring: true, kb: [[1.9, 0.36, 0.24], [1.5, 0.42, 0.34]] } } },
@@ -75,8 +87,7 @@ export const PLAN: ShotPlan[] = [
   { line: "o11", at: (x) => x.T("o11", -0.1), pic: { kind: "d3", clip: "river_fall", in: 0, out: 4.4, rate: 1.2, ring: true } },
   { line: "o12", at: (x) => x.T("o12", -0.1), pic: { kind: "d3", clip: "rescue_pass2", in: 2.4, out: 8.5, rate: 1.25, ring: true } },
   { line: "o13", at: (x) => x.T("o13", -0.1), pic: { kind: "real", clip: "clip_cbs_heli_bridge", in: 0.1, out: 3.8, edges: [0.129, 0.858], credit: "Real film, 13 January 1982 · CBS News", instead: { kind: "d3", clip: "rescue_search", in: 0.5, out: 5 } } },
-  { line: "o13", at: (x) => x.W("o13", "There is", -0.1), pic: { kind: "d3", clip: "rescue_silence", in: 0.3, out: 4 } },
-  { line: "o13", at: (x) => x.G("o13", -2.45), pic: { kind: "d3", clip: "river_lastlight", in: 0, out: 2.4 } },
+  { line: "o13", at: (x) => x.W("o13", "There is", -0.1), pic: { kind: "d3", clip: "river_lastlight", in: 0, out: 2.4, rate: 0.85 } },
   { line: "o14", at: (x) => x.G("o13", -0.05), pic: { kind: "d3", clip: "cabin_pull", in: 0, out: 3.2 } },
   { line: "o14", at: (x) => x.W("o14", "on a passenger", -0.15), pic: { kind: "d3", clip: "jets_parked", in: 0, out: 3.2 } },
   { line: "o15", at: (x) => x.T("o15", -0.1), pic: { kind: "d3", clip: "cabin_aisle", in: 0, out: 2.6 } },
@@ -101,8 +112,8 @@ export const PLAN: ShotPlan[] = [
   { line: "c10", at: (x) => x.W("c10", "believe that even", -0.1), pic: { kind: "d3", clip: "runway_stop120", in: 4.4, out: 7.8, rate: 0.9, kb: [[1.7, 0.5, 0.34], [1.9, 0.52, 0.36]] } },
   { line: "c11", at: (x) => x.T("c11", -0.15), pic: { ...gaugeHeld, grade: "dark" } as Pic, over: [{ c: "Transcript06", p: (x, s) => ({ said: [{ who: "FO", time: "16:00:23", text: "I don't know.", at: 0.15 }], marks: M(x, s, [["16:00:02", "", ""], ["16:00:05", "", ""], ["16:00:10", "", ""], ["16:00:23", "c11", '"I don']]), from: "16:00:22", to: "16:00:25", size: 200, quiet: true }) }] },
   { line: "c12", at: (x) => x.G("c11", -0.1), pic: { kind: "d3", clip: "runway_stopoff", in: 0.6, out: 5, rate: 1 } },
-  { line: "c12", at: (x) => x.W("c12", "is over", -0.5), pic: { kind: "d3", clip: "runway_lift", in: 0, out: 4.6, rate: 1 } },
-  { line: "c13", at: (x) => x.T("c13", -0.1), pic: { kind: "gfx" }, over: [ov("FourTimes", (x, s) => ({ at: [0.7, 1.5, 2.3, 3.1], askAt: x.W("c13", "So why") - s.start }))] },
+  { line: "c12", at: (x) => x.W("c12", "is over", -0.5), pic: { kind: "d3", clip: "runway_lift", in: 0, out: 4.6, rate: 0.9 } },
+  { line: "c13", at: (x) => x.T("c13", -0.1), pic: { kind: "gfx" }, over: [ov("FourTimes", (x, s) => ({ at: [0, 0.6, 1.2, 1.8].map((d) => x.W("c13", "four") - s.start + d), askAt: x.W("c13", "So why") - s.start }))] },
   { line: "c14", at: (x) => x.T("c14", -0.1), pic: { kind: "gfx" }, over: [ov("Cockpits")], tag: "Study: Fischer and Orasanu, 2000" },
   { line: "c15", at: (x) => x.T("c15", -0.1), pic: { kind: "gfx" }, over: [ov("OrderHint", (x, s) => ({ orderAt: x.W("c15", "gave orders") - s.start, hintAt: x.W("c15", "gave hints") - s.start }))] },
   { line: "c16", at: (x) => x.T("c16", -0.1), pic: { ...gaugeHeld, kb: [[1.0, 0.5, 0.5], [1.16, 0.6, 0.42]] } as Pic, over: [ov("Transcript06", () => ({ said: [{ who: "FO", time: "16:00:05", text: "That's not right.", at: 0.2 }], strip: false, size: 172, from: "15:59:58", to: "16:00:05" }))] },
@@ -112,7 +123,6 @@ export const PLAN: ShotPlan[] = [
   { line: "t01", at: (x) => x.W("t01", "and the jet", -0.1), pic: D("runway_ghost", 0.6, 3.6) },
   { line: "t01", at: (x) => x.W("t01", "That answer", -0.1), pic: { kind: "gfx" }, over: [ov("ClockBack")] },
   { line: "t02", at: (x) => x.T("t02", -0.1), pic: { kind: "gfx" }, over: [ov("Board", (x, s) => ({ lateAt: x.W("t02", "late") - s.start, closedAt: x.W("t02", "Snow") - s.start }))] },
-  { line: "t02", at: (x) => x.W("t02", "Snow", 1.2), pic: P("capitol010", HALAMA, [[1.02, 0.5, 0.45], [1.12, 0.5, 0.55]]) },
   { line: "t03", at: (x) => x.T("t03", -0.1), pic: F("stock_deicing", 0, 6, "Illustration", D("wing_flakes", 0, 5)) },
   { line: "t03", at: (x) => x.W("t03", "But then", -0.1), pic: D("wing_flakes", 0, 5) },
   { line: "t04", at: (x) => x.T("t04", -0.1), pic: D("wing_tide", 0, 7.8, { rate: 1.1 }), over: [ov("Big06", (x, s) => ({ text: "49 minutes", at: x.W("t04", "forty-nine") - s.start, y: 120, size: 150 }))] },
@@ -130,7 +140,7 @@ export const PLAN: ShotPlan[] = [
   { line: "f01", at: (x) => x.T("f01", -0.1), pic: D("runway_lift", 1.6, 5.2) },
   { line: "f01", at: (x) => x.W("f01", "the control", -0.7), pic: { kind: "gfx" }, over: [ov("ControlShake", () => ({ at: 0.5 }))] },
   { line: "f01", at: (x) => x.W("f01", "It is a warning", -0.1), pic: D("jets_stall", 0.6, 6.4) },
-  { line: "f02", at: (x) => x.T("f02", -0.1), pic: held("jets_stall", 5.4), over: [ov("Calls06", (x, s) => ({ at: [0.1, 1.7, x.W("f02", "Come on") - s.start, x.W("f02", "Just") - s.start - 0.5, x.W("f02", "Just") - s.start] }))] },
+  { line: "f02", at: (x) => x.T("f02", -0.1), pic: held("jets_stall", 5.4), over: [ov("Calls06", (x, s) => ({ at: [0.1, x.W("f02", "forward") - s.start, x.W("f02", "Come on") - s.start, x.W("f02", "Just") - s.start - 0.5, x.W("f02", "Just") - s.start] }))] },
   { line: "f03", at: (x) => x.T("f03", -0.1), pic: D("rescue_descent", 0.8, 8.4), shake: 0.6 },
   { line: "f04", at: (x) => x.T("f04", -0.1), pic: { kind: "gfx" }, over: [ov("LastWords", () => ({ who: "First officer", time: "16:01:00", text: "Larry, we're going down, Larry." }))] },
   { line: "f05", at: (x) => x.T("f05", -0.1), pic: { kind: "gfx" }, over: [ov("LastWords", () => ({ who: "Captain", time: "16:01:01", text: "I know it.", whiteAt: 1.5 }))] },
@@ -144,7 +154,7 @@ export const PLAN: ShotPlan[] = [
   { line: "s03", at: (x) => x.T("s03", -0.1), pic: D("rescue_stiley", 0, 7.4), over: [ov("Name06", () => ({ name: "Joe Stiley", role: "Passenger", at: 0.5 }))] },
   { line: "s04", at: (x) => x.T("s04", -0.1), pic: D("rescue_crew", 0, 11.4, { rate: 1.1 }), over: [ov("Name06", () => ({ name: "Kelly Duncan", role: "Flight attendant, 22", at: 0.5 }))] },
   { line: "s05", at: (x) => x.T("s05", -0.1), pic: A("AI_16_VEST_PACKET", 0, 3.2, { rate: 0.8 }) },
-  { line: "s05", at: (x) => x.T("s05", 3.9), pic: A("AI_16_VEST_PACKET", 6.8, 8, { rate: 0.8 }) },
+  { line: "s05", at: (x) => x.T("s05", 2.9), pic: A("AI_16_VEST_PACKET", 6.8, 8, { rate: 0.8 }) },
   { line: "s06", at: (x) => x.T("s06", -0.1), pic: D("rescue_vest", 0.6, 11, { rate: 1.1 }) },
   { line: "s07", at: (x) => x.T("s07", -0.1), pic: D("rescue_gave", 0.6, 7) },
   { line: "s08", at: (x) => x.T("s08", -0.1), pic: A("AI_17_MAN_ON_LINE", 0, 4.2), over: [ov("Name06", () => ({ name: "Roger Olian", role: "Sheet-metal worker", at: 0.9 }))] },
@@ -162,12 +172,12 @@ export const PLAN: ShotPlan[] = [
   { line: "s15", at: (x) => x.T("s15", -0.1), pic: F("clip_cbs_bank", 0.1, 3.8, CBS, RIVER, cbs) },
   { line: "s15", at: (x) => x.T("s15", 3.5), pic: D("rescue_arrive", 0.4, 4.8) },
   // ---- 6. Eagle One ----
-  { line: "w01", at: (x) => x.T("w01", -0.1), pic: A("AI_18_ROTOR_STARTS", 0, 3.2, { rate: 0.8 }), over: [ov("Name06", () => ({ name: "Don Usher", role: "Pilot, 31", at: 0.3 }))] },
+  { line: "w01", at: (x) => x.T("w01", -0.1), pic: A("AI_18_ROTOR_STARTS", 0, 4.1, { rate: 0.8 }), over: [ov("Name06", () => ({ name: "Don Usher", role: "Pilot, 31", at: 0.3 }))] },
   { line: "w01", at: (x) => x.W("w01", "He and his", -0.1), pic: A("AI_18_ROTOR_STARTS", 0, 3.2, { rate: 0.8, kb: [[1.45, 0.5, 0.5], [1.55, 0.45, 0.5]] }), over: [ov("Name06", () => ({ name: "Gene Windsor", role: "Paramedic, 41", at: 0.6 }))] },
   { line: "w01", at: (x) => x.W("w01", "were talking", -0.1), pic: P("The_Mall020_ps", HALAMA, [[1.04, 0.5, 0.5], [1.12, 0.55, 0.5]]) },
   { line: "w02", at: (x) => x.T("w02", -0.1), pic: { kind: "gfx" }, over: [ov("Phone", (x, s) => ({ text: "I know this sounds weird, but are you guys available to fly?", at: x.W("w02", '"I know') - s.start, who: "As Usher remembers it" }))] },
   { line: "w03", at: (x) => x.T("w03", -0.1), pic: { kind: "gfx" }, over: [ov("Visibility", (x, s) => ({ iceAt: x.W("w03", "no protection") - s.start, gearAt: x.W("w03", "no proper") - s.start }))] },
-  { line: "w04", at: (x) => x.T("w04", -0.1), pic: A("AI_18_ROTOR_STARTS", 3.3, 10.4) },
+  { line: "w04", at: (x) => x.T("w04", -0.1), pic: A("AI_18_ROTOR_STARTS", 5.0, 10.4) },
   { line: "w05", at: (x) => x.T("w05", -0.1), pic: D("rescue_boots", 0.6, 7.6) },
   { line: "w06", at: (x) => x.T("w06", -0.1), pic: D("rescue_low", 2.6, 5.8), over: [ov("Big06", () => ({ text: "21 minutes", sub: "After the crash", at: 0.15, y: 120, size: 140 }))] },
   { line: "w06", at: (x) => x.G("w06", -2.3), pic: F("clip_cbs_heli_turn", 0.3, 4.6, CBS, D("rescue_low", 0, 2.4), cbs) },
@@ -177,18 +187,18 @@ export const PLAN: ShotPlan[] = [
   { line: "w10", at: (x) => x.T("w10", -0.1), pic: D("rescue_pass1", 1.2, 9.8, { ring: true }), tag: GIVEN },
   { line: "w11", at: (x) => x.T("w11", -0.1), pic: D("rescue_away1", 0.4, 6.2, { ring: true }) },
   { line: "w12", at: (x) => x.T("w12", -0.1), pic: F("clip_wjla_carried", 0.2, 3, WJLA, D("rescue_away1", 2, 6, { ring: true })) },
-  { line: "w12", at: (x) => x.T("w12", 1.9), pic: D("rescue_bank1", 0.4, 5) },
+  { line: "w12", at: (x) => x.T("w12", 1.9), pic: D("rescue_bank1", 0.4, 5, { ring: true }) },
   { line: "w13", at: (x) => x.T("w13", -0.1), pic: D("rescue_pass2", 0.8, 8.8, { ring: true }), tag: GIVEN },
   { line: "w14", at: (x) => x.T("w14", -0.1), pic: D("river_top", 0, 5, { ring: true, rate: 0.95 }) },
   { line: "w14", at: (x) => x.W("w14", "Windsor said", -0.1), pic: held("river_top", 4.9, "dark", true), over: [ov("Quote06", (x, s) => ({ text: "I've never seen one with that commitment.", who: "Gene Windsor, in Time, 1982", at: x.W("w14", '"I') - s.start, size: 124, dark: 0.45 }))] },
   { line: "w15", at: (x) => x.T("w15", -0.1), pic: D("rescue_three", 0.6, 11.4, { rate: 1.1 }) },
   { line: "w16", at: (x) => x.T("w16", -0.1), pic: F("clip_cbs_line_down", 0.1, 3.7, CBS, D("rescue_three", 7, 11.4), cbs) },
-  { line: "w16", at: (x) => x.W("w16", "And their", -0.1), pic: A("AI_05_HANDS_NUMB", 2.6, 5, { kb: [[1.25, 0.45, 0.55], [1.35, 0.45, 0.55]] }) },
+  { line: "w16", at: (x) => x.W("w16", "And their", -0.1), pic: A("AI_05_HANDS_NUMB", 2.6, 5, { rate: 0.9, kb: [[1.25, 0.45, 0.55], [1.35, 0.45, 0.55]] }) },
   { line: "w17", at: (x) => x.T("w17", -0.1), pic: D("rescue_snap", 0.6, 4.2), shake: 0.8 },
   { line: "w18", at: (x) => x.T("w18", -0.1), pic: D("rescue_bank3", 0.6, 8) },
   { line: "w19", at: (x) => x.T("w19", -0.1), pic: D("rescue_wide3", 0.4, 4.2), over: [ov("Pair06", (x, s) => ({ a: ["3", "out"], b: ["3", "not"], aAt: 0.1, bAt: x.W("w19", "Three are not") - s.start }))] },
   { line: "w20", at: (x) => x.T("w20", -0.1), pic: A("AI_20_RING_SLIPS", 0.5, 5.5, { rate: 0.85 }) },
-  { line: "w20", at: (x) => x.W("w20", "The bank", -0.1), pic: D("rescue_bank1", 1.8, 5, { kb: [[1.2, 0.5, 0.5], [1.32, 0.5, 0.5]] }) },
+  { line: "w20", at: (x) => x.W("w20", "The bank", -0.1), pic: D("rescue_bank1", 1.8, 5, { ring: true, kb: [[1.2, 0.5, 0.5], [1.32, 0.5, 0.5]] }) },
   { line: "w21", at: (x) => x.T("w21", -0.1), pic: P("skutnik", "Lenny Skutnik, 26 January 1982 · White House photograph", [[1.7, 0.42, 0.64], [2.3, 0.4, 0.66]]) },
   { line: "w21", at: (x) => x.G("w21", -3.55), pic: F("clip_wjla_skutnik_swims", 1.7, 5.2, WJLA, D("rescue_wide3", 0, 4)) },
   { line: "w22", at: (x) => x.T("w22", -0.1), pic: F("clip_wjla_skutnik_reaches", 0.1, 4, WJLA, D("rescue_bank3", 2, 6)) },
@@ -202,7 +212,7 @@ export const PLAN: ShotPlan[] = [
   { line: "r01", at: (x) => x.T("r01", -0.1), pic: D("rescue_search", 0.4, 8.6) },
   { line: "r02", at: (x) => x.T("r02", -0.1), pic: D("river_gone", 0.4, 5, { ring: true }) },
   { line: "r03", at: (x) => x.T("r03", -0.1), pic: F("clip_cbs_empty_ring", 0, 3.8, CBS, A("AI_04_ROPE_SWINGS", 2.2, 8, { grade: "cool" }), cbs) },
-  { line: "r04", at: (x) => x.T("r03", 3.65), pic: D("river_rescue", 0, 5, { rate: 0.95 }), over: [ov("Big06", (x, s) => ({ text: "13 minutes", at: x.W("r04", "thirteen") - s.start, y: 120, size: 140 }))] },
+  { line: "r04", at: (x) => x.T("r03", 3.65), pic: D("river_rescue", 0, 5, { ring: true, rate: 0.9 }), over: [ov("Big06", (x, s) => ({ text: "13 minutes", at: x.W("r04", "thirteen") - s.start, y: 120, size: 140 }))] },
   { line: "r05", at: (x) => x.T("r05", -0.1), pic: D("rescue_pullup", 0.6, 5.8, { ring: true, rate: 0.8 }) },
   // ---- 7. The gauge ----
   { line: "g01", at: (x) => x.T("g01", -0.1), pic: P("navy1976e6", "Navy divers, January 1982 · U.S. Department of Defense", [[1.02, 0.5, 0.5], [1.12, 0.55, 0.5]]) },

@@ -7,7 +7,7 @@ import { ramp, reveal } from "../Ep04/style";
 import { Big06, C6, Circle06, FrostClock, NineTicks, Place06, SpeedGap, Title06, Transcript06, TwoSeats } from "../Ep06/Graphics06";
 import * as B06 from "../Ep06/Graphics06b";
 import { ClipVideo } from "../Episode/shots";
-import { END_AT, FPS, type Grade, type KB, makeCtx, parse, type Pic, PLAN, type Row } from "./plan06";
+import { END_AT, FPS, type Grade, type KB, makeCtx, parse, parseWords, type Pic, PLAN, type Row } from "./plan06";
 
 // Episode 06 cut. "Ep06-Episode" is the picture; "Ep06-Check" adds a strip under it with the narration text, for review
 // copies made before the voice exists. Media: public/episodes/06 (links; see episodes/06-air-florida-90/edit/README.md).
@@ -26,7 +26,8 @@ export const metadata06: CalculateMetadataFunction<Props06> = async ({ props }) 
   const real = isCsv(await text(B + "voice/timeline_en_v1.csv"));
   const rows = parse((real ?? isCsv(await text(B + "voice/timeline_estimate.csv")))!);
   const words = Object.fromEntries((await text(B + "voice/lines_en.txt"))!.replace(/\r/g, "").split("\n").filter((l) => l.includes("|")).map((l) => [l.slice(0, l.indexOf("|")).trim(), l.slice(l.indexOf("|") + 1).trim()]));
-  const x = makeCtx(rows, words);
+  const spoken = real ? await text(B + "voice/words_en_v1.csv") : null;
+  const x = makeCtx(rows, words, isCsv(spoken) ? parseWords(spoken!) : {});
   const f = (s: number) => Math.round(s * FPS) / FPS;
   const starts = PLAN.map((p) => f(p.at(x)));
   const stop = f(END_AT(x));
@@ -44,7 +45,7 @@ export const metadata06: CalculateMetadataFunction<Props06> = async ({ props }) 
       }
     }
     const where = `#${i + 1} ${p.line}`;
-    if (L <= 0) throw new Error(`${where}: ends before it starts`);
+    if (L <= 0) audit.push(`${where}: ends before it starts (${L.toFixed(2)} s)`);
     if (L < 0.9 && !p.quick) audit.push(`${where}: only ${L.toFixed(2)} s`);
     if (start < 30 ? L > 3.05 : start < 120 && L > 4.05) audit.push(`${where}: ${L.toFixed(2)} s is over the limit`);
     if ("in" in pic && !("freeze" in pic && pic.freeze !== undefined)) {

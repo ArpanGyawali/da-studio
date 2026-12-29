@@ -1,0 +1,23 @@
+139 parts picked from 2 take folders; parts where every take has word errors: 10
+
+c09  script: Nine seconds go by. "Ah, maybe it is."
+    ep06_gem_a: 1 errors, heard: Nine seconds go by.  Ugh, maybe it is.
+    ep06_gem_b: 1 errors, heard: Nine seconds go by.  Maybe it is.
+t09  script: And there was something else. Soon after the engines started, the first officer read out one more item. "Anti-ice."
+    ep06_gem_a: 1 errors, heard: and there was something else.  Soon after the engine started,  the first officer read out one more item, anti-ice.
+s06  script: And she does not put it on. She gives it to the woman who is hurt the most.
+    ep06_gem_a: 1 errors, heard: and she does not put it on. She gives it to the woman who was hurt the most.
+s11  script: The fire boat cannot break through. The airport has a rescue boat, but nobody has ever tested it on ice.
+    ep06_gem_a: 2 errors, heard: The fireboat cannot break through. The airport has a rescue boat, but nobody has ever tested it on ice.
+w15  script: Stiley takes the rope. He is holding on to a young woman, Priscilla Tirado. A third passenger is on a second line.
+    ep06_gem_a: 2 errors, heard: Stylie takes the rope.  He's holding on to a young woman, Priscilla Tirado.  A third passenger is on a second line.
+w25  script: "The only thing securing him to that helicopter", Usher said, "was his helmet mike cord."
+    ep06_gem_a: 1 errors, heard: But the only thing securing him to that helicopter, Usher said, was his helmet mic cord.
+n14  script: But one mother wrote to the President. She asked for her son to be recognised.
+    ep06_gem_a: 1 errors, heard: But one mother wrote to the president.  She asked for her son to be recognized.
+n16  script: Arland Williams. He was forty-six. He worked for the Federal Reserve, checking banks. He had a son and a daughter.
+    ep06_gem_a: 1 errors, heard: Arlen Williams, he was 46.  He worked for the Federal Reserve, checking banks.  He had a son and a daughter.
+n18  script: The citation agrees with Stiley. The man was "trapped in his seat by a jammed seat belt."
+    ep06_gem_a: 3 errors, heard: The citation agrees with Stiley.  The man was, quote, trapped in his seat  by a jammed seatbelt.
+a03  script: Gene Windsor died in twenty fourteen. Don Usher was still telling the story in twenty twenty-five.
+    ep06_gem_a: 5 errors, heard: Jean Windsor died in 2014.  Don Usher was still telling the story in 2025.

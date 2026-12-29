@@ -1,5 +1,6 @@
 """Render narration lines with Gemini TTS, as an alternative to VoxCPM2. One wav per part, same names as the Spartan kit,
-so pick_ep06.py and assemble_ep06.py work on either. The key is read from GEMINI_API_KEY or da-studio/.env, never printed.
+so pick_ep06.py and assemble_ep06.py work on either. The key is read from GEMINI_PAID_KEY (Windows
+user variable), else GEMINI_API_KEY or da-studio/.env (free), never printed. Record once; use --only for lines that fail a check.
 Usage: python gemini_tts.py OUT_DIR --voice Algenib [--only o01,o02] [--style "..."] [--model gemini-3.8-flash-tts]
 Request shape: https://aistudio.google.com/docs/speech-generation (read 24 Dec 2026). Existing files are skipped.
 """
