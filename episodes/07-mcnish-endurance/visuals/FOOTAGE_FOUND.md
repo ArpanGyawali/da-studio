@@ -1,6 +1,6 @@
 # Footage found: Harry McNish and the Endurance
 
-List only. **Nothing has been downloaded and nobody has been contacted.** Licences were read on each item's own page on **30 December 2026**.
+**Nobody has been contacted.** The free pictures were downloaded on 30 December 2026 into `footage/` (kept out of git); see part 8. Licences were read on each item's own page on **30 December 2026**.
 Tiers follow the da-footage skill: 1 free to use, 2 written yes, 3 short clip at our risk, 4 not usable.
 "Commons:" means `https://commons.wikimedia.org/wiki/File:` plus the name given (spaces as underscores).
 
@@ -31,11 +31,11 @@ Nobody photographed the refusal, the voyage, or the letter. There, we draw, map,
 | 11 | Ocean Camp | Commons: Ocean Camp established on the ice, Weddell Sea (4792720221).jpg | National Maritime Museum: no known copyright restrictions | 1 | b01, b02 |
 | 12 | Shackleton and Hurley at Patience Camp (1,536 x 2,048) | Commons: Hurley shackleton at camp.jpg | Public domain in the USA; published in *South*, 1919 | 1 | m10, p01 |
 | 13 | Farewell to the James Caird, 24 April 1916 | Commons: Elephant Island party waving goodbye to James Caird state library nsw a423041h.jpg | PD-Australia and USA; State Library of NSW | 1 | e16 to e18 |
-| 14 | Launching the James Caird | Commons: LaunchingTheJamesCaird2.jpg (1,332 px); also *South*, image 055 | Public domain in the USA; published 1919 | 1 | e16, e17 |
+| 14 | Launching the James Caird | Commons: LaunchingTheJamesCaird2.jpg (1,332 px); also *South*, leaf 244 of the scan in part 8. **Not image 055 on Project Gutenberg: the book calls that one "The Stancomb-Wills", a different boat** | Public domain in the USA; published 1919 | 1 | e16, e17 |
 | 15 | The Chilean ship Yelcho and the marooned men, 1916 | Commons: Relieving of marooned men by Chilean tug Yelcho, 1916 - photographer Frank Hurley (8725114142).jpg | PD-Australia and USA; State Library of NSW | 1 | l15 |
 | 16 | The boats on Elephant Island | Commons: Boats of Endurance drawn up on the beach of Elephant Isle (2).jpg | PD-Australia and USA | 1 | e01 |
 | 17 | The men left on Elephant Island | Commons: Elephant island party.jpg | PD-Australia; source is a society website | 1 | e03, l15 |
-| 18 | "In Sight of our Goal: Nearing South Georgia" and the landing: **drawings**, not photos | Commons: InSightOfOurGoal-NearingSouthGeorgia.jpg; LandingSGeorgia.jpg (1919) | Public domain in the USA; probably by George Marston, who died in 1940 | 1 | v01 to v10, caption "Drawing, 1919" |
+| 18 | "In Sight of our Goal: Nearing South Georgia" and the landing: **drawings**, not photos | Commons: InSightOfOurGoal-NearingSouthGeorgia.jpg; LandingSGeorgia.jpg (1919). The book credits the landing as "Composite drawing and photograph" | Public domain in the USA; probably by George Marston, who died in 1940 | 1 | v01 to v10, caption "Drawing, 1919" |
 | 19 | The grave, and the bronze cat on it (2,592 x 3,872) | Commons: Harry McNeish Gravestone.jpg, and Harry McNeish Gravestone cat.jpg | Any use, with credit to "Nigel Cross" | 1 | w10, w11, cat Short |
 | 20 | The real James Caird today, at Dulwich College | Commons: The James Caird (15947298659).jpg (David Stanley, **CC BY 2.0**); Shackleton's boat. Wellcome M0000981.jpg (**CC BY 4.0**) | as stated | 1 | v12, d08 |
 | 21 | Shackleton, portrait (3,355 px) | Commons: Shack-endurance.png | PD-Australia; US tag missing | 1, check | o08 |
@@ -74,6 +74,30 @@ Nobody photographed the refusal, the voyage, or the letter. There, we draw, map,
 ## 6. Permission requests worth sending (the creator sends these; nothing is sent)
 1. Alexander Turnbull Library: one page of McNish's diary, 28 November 1915, the cat entry.
 2. Irish Polar Institute, or Jarlath Cunnane: one photo of the medal.
+
+## 8. Large pages from the 1919 book (downloaded 30 December 2026)
+Source: *South* (1919), scanned from a Cornell University Library copy, https://archive.org/details/cu31924032382529 . Published 1919, so public domain in the USA. The UK point above still applies to Hurley. **These are the best copies we have of most pictures** (about 2,400 px, against 500 px on Project Gutenberg).
+Files: `footage/south1919/leafNNN.jpg`. Turn them 90 degrees clockwise. Each has a small library stamp in one corner: frame the picture without that corner.
+
+| Leaf | The book's caption | Serves |
+| --- | --- | --- |
+| 165 | Relaying the *James Caird* (Hurley) | o05, m12, thumbnail 2 |
+| 139 | The wreckage lies around in dismal confusion. **"Wild taking a last look at the ship before she sank"** (Hurley) | o10, t08. The man is Frank Wild, not McNish |
+| 77, 88, 97 | The rising sun; Pylon Avenue; ice pressure approaching the ship | t01, t02 |
+| 96 | The pups | c03 |
+| 145, 152, 153 | Ocean Camp; the look-out at Ocean Camp; the camp on the move | b01, b02, f02 |
+| 164 | The emergency sledges packed | f01 |
+| 144 | The first attempt to reach land: a **picture by Marston** | spare for f02 |
+| 173 | "Loneliness": Patience Camp | m06, p01 |
+| 205 | Sailing south again: "from a **drawing** by G. Marston" | p06 |
+| 220, 221, 226 | First landing on Elephant Island; the boats on the beach; the first drink and hot food | p07, e01 |
+| 244 | Launching the *James Caird* (Hurley) | e17 |
+| 245 | The *Stancomb-Wills* | **do not use as the James Caird** |
+| 262, 263 | In sight of our goal (drawing); Landing on South Georgia (**composite**) | v07, v10 |
+| 279, 289, 296 | The cliffs we descended; a typical view; Shackleton's rough memory map | l01, l13, l14 |
+| 306, 323, 329 | The *Yelcho*; the hut; Marooned on Elephant Island | l15 |
+
+Still to find: an old free photo of the Wellington wharves (w01).
 
 ## Before any item goes in
 Look at each picture at full size. Drop any that shows a dead animal. Check the caption against a library copy. Never circle or name a man as McNish unless a library caption does.

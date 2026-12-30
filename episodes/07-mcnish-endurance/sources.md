@@ -50,7 +50,7 @@ Wikipedia ("Harry McNish") was used only as a map to sources. No line rests on i
 | R1 | Klein, N. & O'Brien, E. (2016), "The Tipping Point of Moral Change", *Social Cognition* 34(2), 149. DOI 10.1521/soco.2016.34.2.149 | Read through the University of Chicago release, https://www.sciencedaily.com/releases/2016/07/160712142757.htm, and the Association for Psychological Science summary of 28 July 2016. The paper is paywalled and was not read | 201 people, an office worker called Barbara: a few weeks of bad behaviour convinced them she had changed; good behaviour took many more weeks |
 
 ## Images and footage
-See `visuals/FOOTAGE_FOUND.md`. Nothing is downloaded yet.
+See `visuals/FOOTAGE_FOUND.md`. The free pictures were downloaded on 30 December 2026 into `footage/` (not in git). The best copies come from a library scan of *South* (S2): https://archive.org/details/cu31924032382529 , published 1919, public domain in the USA.
 
 ## Description block (paste into YouTube description)
 Sources:

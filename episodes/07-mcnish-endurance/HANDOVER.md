@@ -1,6 +1,6 @@
 # Handover: episode 07, Harry McNish
 
-**State, 30 December 2026:** research, footage list, script v3 (16:56, revised after an outside review) and fact-check are done. **The creator approved the wording on 30 December 2026.** Production has started. Nothing is recorded, rendered, downloaded or published yet.
+**State, 30 December 2026:** research, footage list, script v3 (16:56, revised after an outside review) and fact-check are done. **The creator approved the wording on 30 December 2026.** Production has started. The shot list, the voice files, the AI prompt sheet and the free photos are ready. Nothing is recorded, rendered or published yet.
 Target: Tuesday 5 January 2027. It may slip to 7 or 8 January if it is not good enough by the 4th.
 
 ## Decisions
@@ -14,5 +14,17 @@ Target: Tuesday 5 January 2027. It may slip to 7 or 8 January if it is not good 
 2. The creator decides on the UK copyright risk for Hurley's photos (`visuals/FOOTAGE_FOUND.md`).
 3. A person could check the four items in `research/gap_search.md`. None blocks recording.
 
-## After approval
-`shots.md` and `shorts/shorts.md` do not exist yet for this episode. Then narration, AI clips and packaging side by side.
+## Where things are
+| Part | File | State |
+| --- | --- | --- |
+| Shots | `shots.md`, made by `build_shots.py` from `shots_rows.txt` | Every line has a picture; 23 AI clips. Times are estimates until the voice is back |
+| AI clips | `flow/AI_CLIPS_PROMPTS.md` | The creator makes the stills first, top down. The first eight carry the opening |
+| Voice | `voice/` and `pauses.csv` | 138 lines in 20 passages for Gemini (voice Algenib). **Not sent.** It costs money: ask the creator first |
+| Photos | `footage/` (not in git), list in `visuals/FOOTAGE_FOUND.md` part 8 | Best copies are the 1919 book scans |
+
+## Next
+1. Record the voice once (after a yes), check it, build the real timeline, run `build_shots.py` again.
+2. Judge the AI stills as they arrive.
+3. Build the graphics and the 3D boat (one model, used in 14 % of the film). Laptop renders wait for the other sessions.
+4. Thumbnails: number 1 comes from AI clip 1's still.
+5. `shorts/shorts.md` is not written yet. The cat Short is planned for 3 January.

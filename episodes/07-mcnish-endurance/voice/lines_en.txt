@@ -1,0 +1,138 @@
+o01|On a frozen sea near Antarctica, a line of men is dragging a wooden boat across the ice. And one of them stops.
+o02|He says ice this rough could wreck it. The order is to keep going.
+o03|He says no.
+o04|Which of them is right?
+o05|There are twenty-eight men out here. Their ship sank five weeks ago, and nobody on land knows where they are.
+o07|They have two boats with them, each about a ton. When the ice ends, those boats are the only way home.
+o08|The leader, Ernest Shackleton, wants to get closer to land before the ice breaks up under them.
+o09|The man who has stopped is the ship's carpenter, Harry McNish. And now he says something more dangerous.
+o10|He signed on to serve on a ship. The ship is gone. So nobody can give him orders any more.
+o11|If the others agree with him, Shackleton is not leading anyone.
+o12|But Shackleton cannot simply get rid of him. This is the man who mends the boats.
+o13|Somebody goes to fetch Shackleton.
+m01|What can he do? There is no prison here. And he cannot leave this man behind.
+m02|By his biographer's account, Shackleton says nothing. He walks away. And he comes back with a sheet of paper.
+m03|He calls everyone together. And he reads the contract out loud.
+m04|There was an unusual line in it. Every man had agreed "to perform any duty on board, in the boats or on the shore".
+m05|And this, Shackleton says, is the shore.
+m06|The carpenter is standing on a frozen sea, a long way from any land. But on paper, he has just gone ashore.
+m07|McNish gives way. The boats move again.
+m12|Today, Shackleton has won. But within four months, he will need this man again, more than ever.
+m10|Shackleton has to keep every one of these men alive. He cannot do that if each one makes his own plan.
+m11|But McNish is forty-one, and in pain. Every pull hurts.
+m14|To see why Shackleton will need him, go back nine weeks.
+t01|It is October nineteen fifteen. The ship is still afloat, and the ice is breaking in.
+t02|She is called Endurance. Shackleton had come to cross Antarctica, but his ship has been stuck here for nine months.
+t03|On the twenty-fourth of October, the ice twists her stern. Water starts to pour in.
+t04|McNish goes below, and starts to build a wall across the ship, to hold the sea back.
+t05|Thomas Orde-Lees, one of the crew, wrote that he worked "like a trojan", for forty-eight hours without stopping.
+t06|And Orde-Lees was no friend of his. He had also called him "a perfect pig in every way".
+t07|For a while, the wall holds. But the ice keeps coming.
+t08|On the twenty-seventh, Shackleton orders everyone off the ship.
+c01|And McNish has a cat.
+c02|The crew call her Mrs Chippy, although she is really a male.
+c03|Shackleton has to decide which animals they can afford to feed.
+c04|He writes: "We could not undertake the maintenance of weaklings under the new conditions."
+c05|Within days, four of the pups and the carpenter's cat are shot.
+c06|A month later, McNish writes: "I was hurt, but I knew it was impossible to take her with us."
+c07|Remember that sentence. Fifteen years later, a visitor will hear him say something very different.
+b01|McNish goes on working. He has wanted to build a new ship out of the wreck, and sail everyone home. Shackleton has said no.
+b02|Shackleton puts his hopes in the boats. When the ice opens, they will have to live in the open sea.
+b03|McNish has a saw, a hammer, a chisel, and an adze, which is an axe for shaping wood.
+b04|With wood from the wreck, he raises the sides of the biggest boat by about a foot.
+b05|They have no proper filler for the gaps. So they use lamp wick, and the expedition artist's oil paints.
+b06|The boat is called the James Caird. And nobody on the ice can know how much will depend on her.
+f01|By late December, Shackleton believes the ice is rotting. He decides to march west, towards land.
+f02|Eighteen men drag one boat forward, then walk back for the other. They sink in over their knees.
+f03|After a few days of this, McNish says no. Two days after he gives way, the march stops anyway. The ice ahead is too broken to cross.
+f05|In seven days they have moved about twelve kilometres. At that speed, Shackleton worked out, land was more than three hundred days away. They had food for forty-two.
+f06|The next day, McNish is mending one of the boats. He writes that "she has all opened up" from the ice.
+f07|So the ice was hurting the boats, as he had said. But that did not end the matter.
+m08|That week, Orde-Lees called him "grossly insubordinate".
+m09|In his book, Shackleton left the refusal out. But in his private diary, there is one line.
+f08|One printed copy says: "I shall never forgive him."
+f09|Another says: "I shall never forget him."
+f10|We have not seen the page itself. But one of those words is a door closing. The other could mean almost anything.
+p01|They call the new camp Patience. They will live there for more than three months.
+p02|In January, to save food, twenty-seven dogs are shot on one day. McNish calls it one of the saddest things since they left home.
+p04|By March he is angry again. But this time, he only tells his diary.
+p05|"One dare not say so," he writes, "as we are more like prisoners than anything else."
+p06|In April, the ice finally opens. After six days in the boats, they reach Elephant Island.
+p07|It is the first solid ground under their feet in sixteen months.
+p08|But nobody lives here. And nobody will think of looking here.
+e01|Shackleton decides to go for help himself, in the James Caird.
+e02|He will try to reach the whaling stations on South Georgia. That is eight hundred miles away, across some of the worst seas in the world.
+e03|Six men will go. Twenty-two will stay, and wait.
+e04|He asks for volunteers, and many step forward. He can only take five.
+e05|And one man on this beach once refused his orders. Does that man get a place?
+e06|Shackleton walks through the blizzard to look at the boat. Then he calls the carpenter over, and asks if he can make her safer.
+e08|Shackleton wrote down what happened next: "He first inquired if he was to go with me, and seemed quite pleased when I said 'Yes.'"
+e09|Cambridge's polar institute gives another reason for taking him. In the boat, Shackleton could keep him under control. Both may be true.
+e10|McNish has almost nothing to work with. He takes the runners from the sledges, the lids from the food boxes, and a roll of canvas.
+e11|The canvas is frozen stiff. They thaw it over a fire of blubber, and pull the needle through with pincers.
+e12|He fixes the mast of one of the other boats along the bottom of this one, so that the waves will not break her back.
+e13|And he builds a deck. It is only canvas, stretched over lids and runners.
+e14|Shackleton says it makes the boat look safe. But he has an uneasy feeling that it is like stage scenery. It looks solid, and it is not.
+e16|McNish finishes at ten in the morning, on the twenty-fourth of April. They push the boat out that same day.
+e17|The surf nearly turns her over, and throws McNish into the sea.
+e18|They pull him out. He borrows some dry clothes. And he goes.
+v01|Six men are in an open boat, less than seven metres long.
+v02|The deck leaks. The nails were too short, and the water gets in at a dozen places.
+v03|Then the spray begins to freeze. By the sixth day there is so much ice on her that she moves like a log.
+v04|They crawl out on the canvas, and chip it off. One slip with the axe, and it goes straight through the deck.
+v05|It is midnight, after eleven days at sea. Shackleton is steering. He sees a line of clear sky, and calls to the others.
+v06|Then he sees that it is not the sky. It is the top of a wave.
+v07|It is the biggest he has seen in twenty-six years at sea. It lifts the boat, throws her forward, and half fills her with water.
+v08|They throw the water out with anything they can hold. For ten minutes, they do not know if she will live.
+v09|She lives.
+v10|After about sixteen days at sea, all six of them reach a beach on South Georgia.
+v11|Shackleton later wrote about McNish in that boat: "The carpenter was suffering particularly, but he showed grit and spirit."
+v12|And about the deck that looked like stage scenery, he wrote: "We certainly could not have lived through the voyage without it."
+s01|Every episode, we follow one decision to its end. If you want the next one, subscribe. Because the hardest decision in this story has not been made yet.
+l01|They have landed on the wrong side. The whaling stations are across the island, behind mountains that no one is known to have crossed.
+l02|Now McNish takes his own work apart. He cuts off the sides he had added, so that six weak men can move the boat.
+l03|Then he fixes screws from the boat through the soles of the climbers' boots, so that they will grip the ice.
+l04|Shackleton will cross the mountains with Frank Worsley, the ship's captain, and Tom Crean. The other three will stay with the boat.
+l05|Before he goes, Shackleton writes a letter.
+l06|"I am about to try and reach Husvik, on the east coast of this island, for relief for our party."
+l07|"I am leaving you in charge of this party."
+l08|The letter is addressed to Harry McNish.
+l09|If Shackleton does not come back, McNish is told to wait until winter is over, and then try to sail for the other coast himself.
+l10|On the ice, he had refused to take orders. Less than five months later, Shackleton left him in command.
+l11|In his book, Shackleton told it differently. He did not say that he had left McNish in charge. He wrote that Timothy McCarthy had to stay, to look after McNish and Vincent.
+l12|They leave in the middle of the night, under a full moon. McNish walks with them for about two hundred yards. Shackleton wrote: "He could do no more."
+l13|Thirty-six hours later, three men walk into a whaling station.
+l14|A ship goes round to fetch the others. Shackleton sees how thin McNish has become. "The rescue came just in time for him," he wrote.
+l15|The men on Elephant Island wait for more than four months. Shackleton needs four attempts to reach them. All twenty-two are alive.
+l16|Everyone who was on that ice came off it alive. All twenty-eight.
+l17|But that was only half of the expedition. On the other side of Antarctica, Shackleton had sent a second group, to leave food for his crossing. Three of them died: Arnold Spencer-Smith, Aeneas Mackintosh and Victor Hayward.
+d01|Back in Britain, there is a medal for this. It is called the Polar Medal, and it comes from the King. Shackleton can recommend who should get it.
+d02|Four of the men who were on the ice are left out.
+d03|John Vincent. Ernest Holness. William Stephenson.
+d04|And Harry McNish.
+d05|Shackleton's letter is kept in Britain's National Archives. Above the four names, it says: "Not recommended."
+d06|Why? We looked for a reason in Shackleton's own words, and we did not find one.
+d07|Cambridge's polar institute says it was the refusal on the ice.
+d08|There is a case for Shackleton. If that refusal had spread, he could have lost control of the whole camp. One of his relatives, Jonathan Shackleton, said that McNish's work was vital, "but he threatened unity".
+d09|And there is a case for McNish. Alexander Macklin was a doctor on the ship, and he did get the medal. He wrote that "no-one more deserved recognition than the old carpenter".
+r01|On one side of the scales, there is one refusal. On the other, there is everything he built.
+r02|Two researchers in Chicago asked people how long it takes to decide that someone has really changed.
+r04|For the worse, a few weeks were enough. For the better, people wanted to see many more weeks.
+r05|That does not tell us what was in Shackleton's mind. But it may tell us something about our own.
+w01|McNish moved to New Zealand, and worked on the docks in Wellington, until he was injured.
+w02|He had no money. Sometimes he slept in a shed on the wharf, under a tarpaulin.
+w04|Near the end, in a home for the poor, a visitor found him repeating one sentence.
+w06|"Shackleton killed my cat."
+w07|But this is the same man who wrote, on the ice: "I knew it was impossible to take her with us."
+w08|Perhaps the pain grew with the years. Perhaps the story did. We cannot know.
+w09|Harry McNish died in September nineteen thirty. A warship, HMS Dunedin, was in the harbour, and her sailors helped to bury him with full naval honours.
+w10|Then, for almost thirty years, nothing marked his grave.
+w11|Now there is a stone. And lying on top of it, there is a cat, made of bronze.
+w12|And in January two thousand and twenty-six, in Ireland, a group of polar sailors gave out a medal of their own, for the first time.
+w13|They gave it to Harry McNish. A relative of his came to receive it.
+w14|It is not the King's medal. We found no sign that he has ever been given that one.
+z01|So go back to the ice, to the moment when he stops.
+z02|He is in pain. He is partly right. And he is putting everyone in danger.
+z03|Four months later, he builds the deck that all their lives depend on.
+z04|Shackleton saw both of those things. And then he had to write a list.
+z05|He defied you. Then he helped to save you. Does he get the medal?

@@ -1,0 +1,25 @@
+id,where,current,proposed,on_screen,verdict
+o04,after,,BEAT 0.4,title rides over the moving picture,set for the picture
+o10,after,BEAT 1,BEAT 1,see script.md cue,keep: the picture moves
+m01,after,BEAT 2,BEAT 2,see script.md cue,keep: the picture moves
+m05,after,HOLD 1.5,HOLD 1.5,see script.md cue,keep: the picture moves
+m07,after,BEAT 1,BEAT 1,see script.md cue,keep: the picture moves
+t06,after,BEAT 1,BEAT 1,see script.md cue,keep: the picture moves
+c05,after,HOLD 1.5,HOLD 1.5,see script.md cue,keep: the picture moves
+f09,after,HOLD 2,HOLD 2,see script.md cue,keep: the picture moves
+p07,after,BEAT 1,BEAT 1,see script.md cue,keep: the picture moves
+e08,after,HOLD 1.5,HOLD 1.5,see script.md cue,keep: the picture moves
+v06,after,BEAT 1,BEAT 1,see script.md cue,keep: the picture moves
+v08,after,HOLD 2,HOLD 2,see script.md cue,keep: the picture moves
+v12,after,HOLD 2,HOLD 2,see script.md cue,keep: the picture moves
+l06,after,BEAT 1,BEAT 1,see script.md cue,keep: the picture moves
+l07,after,HOLD 2,HOLD 2,see script.md cue,keep: the picture moves
+l12,after,BEAT 1,BEAT 1,see script.md cue,keep: the picture moves
+l15,after,HOLD 2,HOLD 2,see script.md cue,keep: the picture moves
+l17,after,HOLD 2,HOLD 2,see script.md cue,keep: the picture moves
+d03,after,BEAT 2,BEAT 2,see script.md cue,keep: the picture moves
+w06,after,HOLD 2,HOLD 2,see script.md cue,keep: the picture moves
+w11,after,BEAT 1,BEAT 1,see script.md cue,keep: the picture moves
+w14,after,,HOLD 3,"the Rewind, no words under it",set for the picture
+z04,after,BEAT 1,BEAT 1,see script.md cue,keep: the picture moves
+z05,after,HOLD 4,HOLD 4,"the empty line on the list; then the memorial card, 5 s, added in the edit",set for the picture
