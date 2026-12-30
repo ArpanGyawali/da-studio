@@ -1,7 +1,7 @@
 # Shot list: Harry McNish, Endurance
 
-Made by `build_shots.py` from `shots_rows.txt` (30 Dec 2026, script v3, approved). **Edit the rows file, not this one.** After the voice is back,
-run it again with the real timeline and every time below updates.
+Made by `build_shots.py` from `shots_rows.txt` (30 Dec 2026, script v3, approved). **Edit the rows file, not this one.** Times come from
+the recorded voice (`voice/timeline_en_v1.csv`); run it again after any change to the track.
 
 {{MIX}}
 

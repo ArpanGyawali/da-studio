@@ -14,17 +14,9 @@ RADIO = {"o03", "o04", "m05", "l08", "v09", "d04", "w06"}
 lines_file, out, dirs = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2]), [pathlib.Path(d) for d in sys.argv[3:]]
 out.mkdir(parents=True, exist_ok=True)
 lines = [l.split("|", 1) for l in lines_file.read_text(encoding="utf-8-sig").splitlines() if l and not l.startswith("#")]
-SAME = {"atcheson": "atchison", "acheson": "atchison", "atchinson": "atchison", "alistair": "alastair", "alister": "alastair",
-        "alasdair": "alastair", "ogdon": "ogden", "per": "percent", "cent": "", "ok": "okay", "metres": "meters",
-        "kilometres": "kilometers", "millimetre": "millimeter", "aeroplane": "airplane", "tyres": "tires",
-        "programme": "program", "mayday": "mayday", "didcott": "didcot", "8ds": "eight ds", "takeoff": "take off",
-        "copilot": "co pilot", "halfway": "half way", "airfield": "air field", "storeman": "store man",
-        "windscreen": "wind screen", "signoff": "sign off", "firefighters": "fire fighters", "frostbite": "frost bite",
-        "overtime": "over time", "tonnes": "tons", "tonne": "ton", "onto": "on to", "km": "kilometers",
-        "kilometer": "kilometers", "catalog": "catalogue", "countryside": "country side", "doorway": "door way", "minus": "minus",
-        "naw": "no", "nah": "no", "stylie": "stiley", "styley": "stiley", "stile": "stiley", "olean": "olian",
-        "moustache": "mustache", "grey": "gray", "mic": "mike", "riverbank": "river bank",
-        "takeoffs": "take offs"}
+SAME = {"macnish": "mcnish", "mcneish": "mcnish", "mcnisch": "mcnish", "mcnich": "mcnish", "mcknish": "mcnish", "leeds": "lees",
+        "metres": "meters", "kilometres": "kilometers", "harbour": "harbor", "honours": "honors", "enquired": "inquired",
+        "onto": "on to", "ok": "okay", "per": "percent", "adz": "adze"}
 ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
 TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
 
