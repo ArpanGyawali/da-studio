@@ -222,7 +222,7 @@ def short2():
     s.beds = [("rotor_near_01", 0, q, -24, .01, .2, [(0, 2), (P[1], -3), (P[2], -6), (P[6], -4), (P[8], 3), (P[12], 2), (q, -12)]), ("rotor_far_01", q - .1, S("s2-07"), -36, .1, .1, None),
               ("rotor_near_01", S("s2-07", -.15), s.end, -25, .02, .02, [(S("s2-07", -.15), 4), (P[16], 2), (P[18], -4), (P[19], -14), (c, -12), (s.end, 2)]), ("river_ice_01", 0, s.end, -31, .01, .02, None), ("wind_gust_tear_01", 0, q, -34, .01, .3, None)]
     s.hits = [("ep04_sub_hit_soft_01", 0, -6, None), ("ep04_sub_hit_soft_01", b, -8, None), ("ice_groan_01", P[4], -14, None), ("wind_gust_tear_01", P[6], -12, 1.6), ("splash_02", P[8] + .1, -14, None), ("splash_01", P[10] + .3, -11, None),
-              ("cloth_snap_01", P[11], -9, None), ("splash_01", P[14], -7, None), ("splash_03", P[15] + .4, -14, None), ("ep04_sub_hit_soft_01", P[18], -9, None), ("rope_creak_01", c + .1, -13, None), ("ep04_sub_hit_soft_01", c, -6, None)]
+              ("cloth_snap_01", P[11] + .5, -13, None), ("splash_01", P[14], -7, None), ("splash_03", P[15] + .4, -14, None), ("ep04_sub_hit_soft_01", P[18], -9, None), ("rope_creak_01", c + .1, -13, None), ("ep04_sub_hit_soft_01", c, -6, None)]
     return s
 
 
@@ -351,7 +351,7 @@ def short5():
     s.pic(W("s5-10", "Days", -.15), **wj("carried", .2, x=.6, y=.5))
     s.pic(W("s5-10", "who", -.1), **ai("AI_04_ROPE_SWINGS", 0, x=.5))
     s.pic(S("s5-11", -.15), **m3("rescue_gave", 5.2, .44, zoom=1.35))
-    s.pic(S("s5-11", 2.05), **ai("AI_02_HAND_REACHES", 4.7, x=.48))
+    s.pic(S("s5-11", 2.24), **ai("AI_02_HAND_REACHES", 4.7, x=.48))
     P = labels(s)
     s.over(0, P[1], title=["SIX PEOPLE", "ONE VEST"], y=300)
     s.over(P[1], P[2], stamp=["TRUE STORY", "FLIGHT 90 · 1982"], y=380)

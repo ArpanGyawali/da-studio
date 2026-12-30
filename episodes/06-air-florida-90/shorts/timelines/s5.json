@@ -201,15 +201,15 @@
    "tag": "Model, not to scale",
    "in": 5.2,
    "zoom": 1.35,
-   "dur": 2.2
+   "dur": 2.3667
   },
   {
-   "t0": 35.0333,
+   "t0": 35.2,
    "clip": "flow/AI_02_HAND_REACHES.mp4",
    "tag": "Reconstruction",
    "in": 4.7,
    "x": 0.48,
-   "dur": 2.9
+   "dur": 2.7333
   }
  ],
  "overs": [
@@ -289,19 +289,19 @@
   },
   {
    "t0": 32.933,
-   "dur": 2.1,
+   "dur": 2.267,
    "big": "HER VEST",
    "y": 300
   },
   {
-   "t0": 35.083,
-   "dur": 2.85,
+   "t0": 35.25,
+   "dur": 2.683,
    "big": "HIS ROPE",
    "y": 345
   },
   {
-   "t0": 35.033,
-   "dur": 2.9,
+   "t0": 35.2,
+   "dur": 2.733,
    "note": "Sources: official report, survivors’ accounts"
   },
   {
