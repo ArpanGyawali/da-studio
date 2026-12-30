@@ -7,11 +7,11 @@ H = pathlib.Path(__file__).resolve().parent; D = pathlib.Path(sys.argv[1]); only
 out = H / "words_shorts.csv"; keep = [r for r in csv.DictReader(open(out, encoding="utf8"))] if out.exists() else []
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 m = WhisperModel("medium.en", device="cpu", compute_type="int8", cpu_threads=6); new = []
-for l in (H / "lines_shorts.txt").read_text("utf-8").splitlines():
+for l in "\n".join((H / x).read_text("utf-8") for x in ("lines_shorts.txt", "lines_real.txt")).splitlines():
     if l.count("|") < 2: continue
     i, _, text = l.split("|", 2)
-    if only and i[1] not in only: continue
-    f = D / "lines" / f"{i}.wav"; W = text.split(); n = sf.info(f).duration
+    if only and i[1] not in only and i not in only: continue
+    f = D / ("real" if "real" in i else "lines") / f"{i}.wav"; W = text.split(); n = sf.info(f).duration
     seg, _ = m.transcribe(str(f), beam_size=5, word_timestamps=True, condition_on_previous_text=False, initial_prompt=text)
     G = [w for s in seg for w in s.words]; T = [None] * len(W)
     for a, b, k in difflib.SequenceMatcher(None, [norm(w) for w in W], [norm(g.word) for g in G], autojunk=False).get_matching_blocks():

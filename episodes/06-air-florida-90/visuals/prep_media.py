@@ -1,4 +1,4 @@
-﻿"""Photos and stock film for the edit. python -I prep_media.py photos | film
+"""Photos and stock film for the edit. python -I prep_media.py photos | film
 photos: footage/** -> remotion/public/episodes/06/photos (2400 px wide). film: stock and public-domain film -> visuals/clips."""
 import av, pathlib, sys
 from fractions import Fraction
@@ -10,12 +10,13 @@ PHOTOS = {"commons/1982_01_Washington_Capitol010_ps.jpg": "capitol010", "commons
           **{f"commons/usace_{n}.jpg": f"usace_{n[:4]}" for n in ("7230_divers_and_raft", "7236_diver_on_boat_stern", "7237_helicopter_search", "7239_tail_section_lift", "7241_bridge_with_boats_in_ice", "7244_tail_lowered_to_barge", "7251_divers_in_raft")}, "nara/skutnik_nancy_reagan_276563399.jpg": "skutnik"}
 # name: file, from, to, crop (x, y, w, h as fractions; None = 4:3 picture centred in 16:9)
 FILM = {"stock_deicing": ("pexels/deicing_35687869.mp4", 0, 6, (.12, .505, .36, .36)), "stock_ice_aerial": ("pexels/river_ice_aerial_10482548.mp4", 2, 14, (.28, .52, .46, .46)), "stock_ice": ("pexels/river_ice_3881877.mp4", 1, 8, (.2, .3, .62, .62)),
-        "sotu_tribute": ("nara_sotu/sotu_1982-01-26_nara26123591.mp4", 2441, 2447, None), "sotu_wide": ("nara_sotu/sotu_1982-01-26_nara26123591.mp4", 2486, 2496, None)}
+        "sotu_tribute": ("nara_sotu/sotu_1982-01-26_nara26123591.mp4", 2441, 2447, None), "sotu_skutnik": ("nara_sotu/sotu_1982-01-26_nara26123591.mp4", 2456, 2465.2, None), "sotu_wide": ("nara_sotu/sotu_1982-01-26_nara26123591.mp4", 2486, 2496, None)}
 if "photos" in sys.argv:
     for a, b in PHOTOS.items():
         i = Image.open(F / a); i.draft("RGB", (4000, 3000)); i = i.convert("RGB"); i.thumbnail((4000, 3400) if b == "skutnik" else (2400, 3400)); i.save(O / f"{b}.jpg", quality=90); print(b, i.size)
 if "film" in sys.argv:
     for n, (f, a, b, crop) in FILM.items():
+        if len(sys.argv) > 2 and n not in sys.argv: continue
         ic = av.open(str(F / f)); v = ic.streams.video[0]; v.thread_type = "AUTO"; ic.seek(int(a * 1e6))
         oc = av.open(str(C / f"{n}.mp4"), "w"); s = oc.add_stream("libx264", rate=30); s.width, s.height, s.pix_fmt = (1920, 1080, "yuv420p") if crop else (1280, 720, "yuv420p"); s.options = {"crf": "15", "preset": "fast"}; s.gop_size = 15
         k, total = 0, round((b - a) * 30)

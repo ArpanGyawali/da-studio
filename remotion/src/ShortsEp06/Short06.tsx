@@ -7,6 +7,10 @@ import { GrainV } from "../Shorts/media";
 import { fitSize, FONT } from "../ShortsEp02/cards";
 import { V, Z } from "../ShortsEp02/layout";
 import s1 from "../../../episodes/06-air-florida-90/shorts/timelines/s1.json";
+import s2 from "../../../episodes/06-air-florida-90/shorts/timelines/s2.json";
+import s3 from "../../../episodes/06-air-florida-90/shorts/timelines/s3.json";
+import s4 from "../../../episodes/06-air-florida-90/shorts/timelines/s4.json";
+import s5 from "../../../episodes/06-air-florida-90/shorts/timelines/s5.json";
 
 // Episode 06 Shorts (1080x1920, 30 fps). Timelines come from episodes/06-air-florida-90/shorts/build_shorts06.py.
 // Zones, top to bottom: labels y 205-285, big words y 300-720, captions up to y 1490, end mark y 1236-1490 at the end.
@@ -28,8 +32,12 @@ type Pic = {
   real?: boolean; // 1982 film: the 4:3 picture inside a 16:9 clip, whole, over a blurred copy
   band?: number; // a tall band instead of the full height, for pictures that need more width
   tag?: string;
+  wide?: boolean; // 1982 film or interview that fills its 16:9 clip: a tall band over a blurred copy
+  plain?: boolean; // no colour correction
+  dy?: number; // moves a band down
+  flat?: string; // a plain colour
 };
-type Over = { t0: number; dur: number; title?: string[]; y?: number; stamp?: string[]; real?: string; src?: string; count?: string; unit?: string; big?: string; note?: string; end?: string; endmark?: string };
+type Over = { t0: number; dur: number; title?: string[]; y?: number; stamp?: string[]; real?: string; src?: string; count?: string; unit?: string; big?: string; note?: string; end?: string; endmark?: string; who?: string; clock?: [number, number][] };
 type Cap = { s: number; e: number; words: { w: string; s: number; e: number }[] };
 export type Timeline06 = { id: string; fps: number; duration: number; pics: Pic[]; overs: Over[]; captions: Cap[]; audio: string };
 
@@ -44,8 +52,8 @@ const Media: React.FC<{ p: Pic }> = ({ p }) =>
   p.photo ? <Img src={staticFile(`episodes/06/${p.photo}`)} style={{ width: "100%", height: "100%" }} /> : <ClipVideo src={staticFile(`episodes/06/${p.clip}`)} trimBefore={f30(p.in ?? 0)} />;
 
 // a w x h source scaled by k, its focus point kept inside the box
-const Box: React.FC<{ p: Pic; w: number; h: number; k: number; bw: number; bh: number; x: number; y: number }> = ({ p, w, h, k, bw, bh, x, y }) => (
-  <div style={{ position: "absolute", width: w * k, height: h * k, left: Math.min(0, Math.max(bw - w * k, bw / 2 - w * k * x)), top: Math.min(0, Math.max(bh - h * k, bh / 2 - h * k * y)) }}>
+const Box: React.FC<{ p: Pic; w: number; h: number; k: number; bw: number; bh: number; x: number; y: number; edges?: [number, number] }> = ({ p, w, h, k, bw, bh, x, y, edges = [0, 1] }) => (
+  <div style={{ position: "absolute", width: w * k, height: h * k, left: Math.min(-w * k * edges[0], Math.max(bw - w * k * edges[1], bw / 2 - w * k * x)), top: Math.min(0, Math.max(bh - h * k, bh / 2 - h * k * y)) }}>
     <Media p={p} />
   </div>
 );
@@ -59,11 +67,12 @@ const PicView: React.FC<{ p: Pic }> = ({ p }) => {
   const y = p.y ?? 0.5;
   const [w, h] = p.vert ? [1080, 1920] : [p.w ?? 1920, p.h ?? 1080];
   const cover = Math.max(V.W / w, V.H / h) * (p.zoom ?? 1);
-  if (p.real || p.band) {
+  if (p.flat) return <AbsoluteFill style={{ backgroundColor: p.flat }} />;
+  if (p.real || p.band || p.wide) {
     const r = REAL[1] - REAL[0];
-    const bh = p.real ? 835 : 1080 * 0.5625 * (p.band as number);
-    const k = p.real ? 835 / 1080 : bh / 1080;
-    const top = p.real ? 540 : 960 - bh / 2 - 20;
+    const bh = p.real ? 835 : p.wide ? 960 : 1080 * 0.5625 * (p.band as number);
+    const k = (bh / 1080) * (p.zoom ?? 1);
+    const top = p.real ? 540 : p.wide ? 470 : 960 - bh / 2 - 20 + (p.dy ?? 0);
     const cx = p.real ? REAL[0] + r * x : x;
     return (
       <AbsoluteFill style={{ overflow: "hidden", backgroundColor: "#05080D" }}>
@@ -71,8 +80,8 @@ const PicView: React.FC<{ p: Pic }> = ({ p }) => {
           <Box p={p} w={w} h={h} k={cover * 1.05} bw={V.W} bh={V.H} x={cx} y={0.5} />
         </AbsoluteFill>
         <div style={{ position: "absolute", left: 0, top, width: V.W, height: bh, overflow: "hidden", boxShadow: "0 0 80px rgba(0,0,0,0.8)" }}>
-          <AbsoluteFill style={{ scale: String(s), filter: p.real ? "saturate(0.72) hue-rotate(-14deg) contrast(1.06)" : undefined }}>
-            <Box p={p} w={w} h={h} k={k} bw={V.W} bh={bh} x={cx} y={y} />
+          <AbsoluteFill style={{ scale: String(s), filter: p.real && !p.plain ? "saturate(0.72) hue-rotate(-14deg) contrast(1.06)" : undefined }}>
+            <Box p={p} w={w} h={h} k={k} bw={V.W} bh={bh} x={cx} y={y} edges={p.real ? REAL : undefined} />
           </AbsoluteFill>
         </div>
       </AbsoluteFill>
@@ -153,6 +162,25 @@ const Note: React.FC<{ text: string }> = ({ text }) => (
   <div style={{ position: "absolute", left: Z.left, top: 268, padding: "5px 18px 8px", borderRadius: 12, background: "rgba(244,247,250,0.94)", fontFamily: FONT, fontWeight: 800, fontSize: 36, color: "#0A121C", whiteSpace: "nowrap" }}>{text}</div>
 );
 
+// the clock of Short 3: seconds to the impact, 0:59 down to 0:00
+const Clock: React.FC<{ keys: [number, number][]; unit?: string; y: number }> = ({ keys, unit, y }) => {
+  const t = useCurrentFrame() / 30;
+  const v = Math.floor(keys.length > 1 ? interpolate(t, keys.map((k) => k[0]), keys.map((k) => k[1]), clamp) : keys[0][1]);
+  return (
+    <div style={{ position: "absolute", left: 0, width: V.W, top: y, display: "flex", flexDirection: "column", alignItems: "center" }}>
+      <div style={{ ...heavy, fontVariantNumeric: "tabular-nums", fontSize: 270, lineHeight: 0.98, letterSpacing: -4, color: "#FF2B2B", padding: "0 44px 10px", borderRadius: 30, background: "rgba(5,8,13,0.86)", textShadow: "0 0 46px rgba(255,43,43,0.55)" }}>{`0:${String(v).padStart(2, "0")}`}</div>
+      {unit ? <div style={{ ...heavy, fontSize: 104, lineHeight: 1.1, letterSpacing: -1, marginTop: 14, WebkitTextStroke: "11px #05080D", textShadow: SHADOW }}>{unit}</div> : null}
+    </div>
+  );
+};
+
+// who is speaking, for the lines of the cockpit transcript; sits above the caption
+const Who: React.FC<{ text: string }> = ({ text }) => (
+  <div style={{ position: "absolute", left: Z.left, width: 854, top: 1160, display: "flex", justifyContent: "center" }}>
+    <div style={{ ...heavy, fontSize: 60, letterSpacing: 3, padding: "4px 34px 10px", borderRadius: 16, color: "#05080D", background: text === "CAPTAIN" ? "#8FC3E8" : WARM }}>{text}</div>
+  </div>
+);
+
 const EndLine: React.FC<{ text: string }> = ({ text }) => {
   const k = useIn(0.2);
   return (
@@ -191,6 +219,8 @@ const OverView: React.FC<{ o: Over }> = ({ o }) => (
     {o.real ? <Real text={o.real} src={o.src ?? ""} /> : null}
     {o.count ? <Count n={o.count} unit={o.unit} /> : null}
     {o.big ? <Big text={o.big} y={o.y ?? 330} /> : null}
+    {o.clock ? <Clock keys={o.clock} unit={o.unit} y={o.y ?? 300} /> : null}
+    {o.who ? <Who text={o.who} /> : null}
     {o.note ? <Note text={o.note} /> : null}
     {o.end ? <EndLine text={o.end} /> : null}
     {o.endmark ? <EndMark sub={o.endmark} /> : null}
@@ -239,7 +269,7 @@ export const Short06: React.FC<{ timeline: Timeline06 }> = ({ timeline: tl }) =>
   </EpisodeFinishContext.Provider>
 );
 
-const SHORTS = [s1] as unknown as Timeline06[];
+const SHORTS = [s1, s2, s3, s4, s5] as unknown as Timeline06[];
 
 export const ShortsEp06: React.FC = () => (
   <>

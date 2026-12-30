@@ -1,4 +1,4 @@
-﻿"""Cut the short real clips from the full videos in footage/Youtube into visuals/clips (30 fps, no sound, picture untouched).
+"""Cut the short real clips from the full videos in footage/Youtube into visuals/clips (30 fps, no sound, picture untouched).
 python -I cut_real.py [name ...]     prints the picture's left and right edge (old 4:3 film has black bars)"""
 import av, glob, pathlib, sys
 import numpy as np
@@ -14,6 +14,7 @@ C = {  # name: (video, from, to) in seconds
     "clip_cbs_stiley": (CBS, 352.4, 360.4), "clip_cbs_waters_edge": (CBS, 193.0, 197.6), "clip_cbs_heli_turn": (CBS, 212.3, 216.9), "clip_wjla_carried": (WJLA, 8.0, 11.0),
     "clip_wjla_windsor_skid": (WJLA, 18.0, 23.5), "clip_wjla_skids": (WJLA, 26.0, 29.4), "clip_wjla_skutnik_swims": (WJLA, 56.8, 62.0), "clip_wjla_skutnik_reaches": (WJLA, 62.0, 66.0),
     "clip_usher_cord": (CORD, 11.0, 19.0), "clip_usher_story": (STORY, 6.4, 12.4),
+    "clip_usher_feet": (STORY, 54.3, 57.3), "clip_usher_tied": (STORY, 17.2, 22.2),  # Shorts, in step with s2-real1 (54.69) and s2-real2 (17.59)
 }
 for n in sys.argv[1:] or C:
     key, a, b = C[n]
