@@ -17,12 +17,14 @@ All pages below were opened and read on 30 December 2026 unless a row says other
 | S10 | Afloat.ie, 1 February 2026, on the first Irish Polar Medal | https://afloat.ie/resources/classes-and-associations/irish-polar-institute/item/70185-scotsman-harry-chippy-mcnish-who-was-passed-over-for-royal-award-by-shackleton-wins-first-irish-polar-medal | Secondary | Given "last Friday": 30 January 2026 |
 | S11 | Afloat.ie, 14 December 2025, and *The Irish Voice* | https://afloat.ie/resources/classes-and-associations/irish-polar-institute/item/69710-irish-polar-institute-honour-for-shackleton-s-forgotten-carpenter-mcnish ; https://www.theirishvoice.com/post/irish-polar-institute-honour-harry-mcnish | Secondary | The dinner date, and who received it |
 | S12 | Cool Antarctica, crew list on its McNish page | https://www.coolantarctica.com/Antarctica%20fact%20file/History/biography/mcnish_henry.php | Tertiary | Only the first names of Ernest Holness and William Stephenson |
+| S13 | Andrew Leachman, "Harry McNish: An insight into Shackleton's Carpenter", New Zealand Antarctic Society | http://www.antarctic.org.nz/pages/journal/articles/art33.php (site gone; read at https://web.archive.org/web/20070929221623/http://www.antarctic.org.nz/pages/journal/articles/art33.php) | Secondary, strong | The medal letter and its reference (National Archives, Kew, ADM 1/8495/178); Dr Macklin's words |
+| S14 | Scott Polar Research Institute (Cambridge), biography of Macklin | https://www.spri.cam.ac.uk/museum/shackleton/biographies/Macklin,_Alexander_Hepburne/ | Secondary, strong | He was one of the two surgeons, and got the Polar Medal in silver |
 
 Wikipedia ("Harry McNish") was used only as a map to sources. No line rests on it.
 
 ### Not opened, so not cited
 - NZHistory, Papers Past (1930 newspapers), Library of Congress, National Library of Scotland and Noonans refuse automated visits. We did not work round that.
-- Books not checked: Caroline Alexander, *The Endurance* (1998, p. 211, Dr Macklin's "grave injustice"); Huntford; Fisher & Fisher; Thomson.
+- Books not checked: Caroline Alexander, *The Endurance* (1998, p. 211). The Internet Archive refuses a search inside it; Huntford; Fisher & Fisher; Thomson.
 - Shackleton's own diary page. Only published versions were read, and they disagree.
 
 ### Where accounts differ, and what the script uses
@@ -38,6 +40,8 @@ Wikipedia ("Harry McNish") was used only as a map to sources. No line rests on i
 | Length of the boat | S3: 22 ft 6 in (6.9 m). S2: 20 ft | "less than seven metres" |
 | His age | S2: "over fifty". Born 1874, so 41 | "forty-one" |
 | Threat to shoot him | S7, from a 1998 book. Not in S1, S2, S3 or the Orde-Lees entry | Left out |
+| Dr Macklin on the medal | S13 (dated 1919): "of all the men in the party no-one more deserved recognition than the old carpenter". Wikipedia and a 2019 theatre review add "grave injustice", and name no letter, date or reader | Only the S13 words, with no date |
+| The refusal in the ship's log | S13: McNish was "logged", and Shackleton later cancelled the entry after his work on the boat escape. Only in S13 and Wikipedia | Not used. A possible extra line |
 | Which boats were taken on the march | S1, S2, S3: two. S7: three | Two |
 
 ## Research for the lens
@@ -55,5 +59,6 @@ Sources:
 - Scott Polar Research Institute, University of Cambridge: biography of Henry McNish
 - James Caird Society Journal No 4
 - PBS NOVA, *Shackleton's Voyage of Endurance* (transcript); TheJournal.ie, 27 December 2015
+- Andrew Leachman, "Harry McNish: An insight into Shackleton's Carpenter", New Zealand Antarctic Society
 - NZ Herald, 16 January 2006; Afloat.ie, 1 February 2026
 - Klein & O'Brien (2016), "The Tipping Point of Moral Change", *Social Cognition*

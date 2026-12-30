@@ -61,7 +61,7 @@ Nobody photographed the refusal, the voyage, or the letter. There, we draw, map,
 | McNish's diary (Alexander Turnbull Library, Wellington) | The transcript is online. A picture of a page would need the library's permission: tier 2. Until then, set the words in our own type |
 | Shackleton's letter of 16 May 1916 | Text only, in the diary transcript. Our own letter graphic, never presented as the original |
 | The ship's articles | The clause is quoted by Cambridge. Our own graphic |
-| The medal letter | Only its two words are quoted, by a newspaper. Our own graphic, labelled "Reconstruction" |
+| The medal letter | National Archives, Kew, ADM 1/8495/178, on expedition notepaper, with four names (S13). We have not seen a picture of it. A copy would have to be ordered, and may cost money: the creator's decision. Until then, our own graphic, labelled "Reconstruction" |
 | Newspapers, June 1916: "Sir E. Shackleton Safe" | Commons has The Times and The Manchester Guardian, 2 June 1916. Rights not read yet |
 
 ## 5. What does not exist, as far as we found

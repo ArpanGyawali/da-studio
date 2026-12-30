@@ -1,4 +1,24 @@
-# Fact-check: Harry McNish, script v2
+# Fact-check: Harry McNish, script v3
+
+## Update, 30 December 2026: script v3
+An outside review of v2 asked for changes. A second independent reader then checked 32 lines, every changed line included: **32 supported, 0 overstated, 0 wrong.**
+After that check, the writer changed these lines alone, against the same sources: m14, t01, t02, m09, f08, f09, e12, l04, l11, l17, d08, r02, r04.
+
+| Line | Change | Evidence |
+| --- | --- | --- |
+| m08, m09 | Moved from chapter 2 to chapter 4, and shortened | S1, S2, S13 |
+| t01, t02 | The year, 1915, and the aim of the expedition are now spoken | S2 |
+| l11 | Now says that Shackleton's book does not say he left McNish in charge | S2, searched for "in charge" and "McCarthy" |
+| d05 | Was one newspaper's two words. Now the letter itself, at the National Archives (ADM 1/8495/178), as described by Andrew Leachman. We have not seen it | S13 |
+| d08 | Shackleton's case made stronger. "Could have lost control" is our own reasoning, and is worded as a possibility | S7 |
+| d09 | Dr Macklin replaces Caroline Alexander. Exact words: "no-one more deserved recognition than the old carpenter" | S13; his medal, S14 |
+| r01 to r04 | Shorter. The study tested weeks of changed behaviour, not one mistake against a life's work, so the film does not say that | R1 |
+
+**"Grave injustice" is still not used.** It is on Wikipedia and in a theatre review, but not in the article that Wikipedia cites and that we could open. Wikipedia also cites Alexander, p. 211, which we have not read.
+
+---
+
+# Earlier check: script v2
 
 30 December 2026. An independent reader (a separate agent that had not written the script) checked every spoken line of draft v1 against the source texts. Draft v2 has the fixes.
 
@@ -42,5 +62,6 @@ Limit: the independent check was made on v1. After it, lines were fixed, shorten
 
 ## Optional, not done
 - Show the longer diary line on screen: "...forgive him in this strain & stress" (S4).
-- Swap in the Macklin line (d09 spare) if someone checks Alexander, p. 211.
+- Add "grave injustice" to d09 if someone checks Alexander, p. 211.
+- Possible extra line: the refusal was written in the ship's log, and Shackleton later cancelled the entry (S13).
 - Read the lens paper itself (R1). We read two official summaries.

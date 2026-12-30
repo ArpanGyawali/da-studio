@@ -17,7 +17,7 @@
 | Naval service, Scott's expedition | Claimed in the 1930 papers, not supported by anything found. Left out |
 
 ## Needs a person (sites or books we could not open)
-1. **Caroline Alexander, *The Endurance* (1998), p. 211:** Dr Macklin's "grave injustice". If the wording is right, the spare line d09 can go in. It is stronger than the line we have.
+1. **Caroline Alexander, *The Endurance* (1998), p. 211:** Dr Macklin's "grave injustice". **Partly answered on 30 December:** another line from the same statement is in S13 and is now in the film. The words "grave injustice" themselves are still not confirmed.
 2. **Papers Past**, Taranaki Daily News 26, 27 and 29 September 1930, and Otago Witness 7 October 1930: the funeral as reported at the time.
 3. **Shackleton's diary** (Scott Polar Research Institute): the "forgive" or "forget" page.
 4. Huntford's notes for the date, 27 December.
