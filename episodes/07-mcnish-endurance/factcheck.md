@@ -1,0 +1,46 @@
+# Fact-check: Harry McNish, script v2
+
+30 December 2026. An independent reader (a separate agent that had not written the script) checked every spoken line of draft v1 against the source texts. Draft v2 has the fixes.
+
+## Verdict
+**No known errors and no `[VERIFY]` left. Ready to record once the creator approves the wording.**
+Limit: the independent check was made on v1. After it, lines were fixed, shortened and moved. The writer checked those changes against the same source texts; nobody else has.
+
+## Counts (draft v1, 174 lines, openings B and C included)
+| Result | Lines |
+| --- | --- |
+| Supported | 163 |
+| Overstated or disputed, no hedge | 8 |
+| Wrong | 3 |
+
+## Errors found and fixed (line ids as in v2)
+| Line | Was | Now | Evidence |
+| --- | --- | --- | --- |
+| ob03 | "Five places are filled" (nobody recorded that order) | "The leader has to choose his crew." Shackleton named McNish, McCarthy and Vincent together | S2 |
+| d09 | Quoted Caroline Alexander as saying "very wrong" | Quotes only "central to the success"; "She thinks Shackleton was wrong" is outside the quotation marks. Her words: "very wrongly in my view" | S7 |
+| f03 | Cited S8 for the march stopping two days later | S2 added | S1, S2 |
+| t06 | "Orde-Lees could not stand him" | "no friend of his". Orde-Lees also wrote that they got on "pretty well" | S1 |
+| o02 | "His leader says keep going" | "The order is to keep going". He refused Worsley to the face, and Worsley sent for Shackleton | S1, S4 |
+| f07 | "He was right about the damage" | "The ice was hurting the boats, as he had said". The boat was mended in about a day | S1 |
+| l11 | Only the letter was told | Added: *South* says McCarthy had to look after the other two | S2 |
+| oc06 | "McNish does not argue" | Cut. No source | S1, S3 |
+| z04 | "Somebody handed him a list" | "He had to write a list" | S8 |
+| w09 | "A British warship" | "A warship, HMS Dunedin" | S5 |
+| ob07 | "He refused Shackleton" | "He was given an order, and he refused it" | S1, S4 |
+| l15 | "Four and a half months" | "More than four months" | S2 |
+
+## Disputed points and how the film handles them
+| Point | Handling |
+| --- | --- |
+| "Forgive" or "forget" | Both shown (f08, f09). The film says we have not seen the page |
+| What happened when Shackleton came | "By his biographer's account" (m02) |
+| Why he took McNish in the boat | Both reasons given, "both may be true" (e09) |
+| Why he left him off the list | "We did not find one" in his own words (d06). Cambridge's explanation is attributed (d07) |
+| Late-life cat story | Told as one visitor's account, set against his own diary (w04 to w08) |
+| "Everyone survived" | Only "everyone who was on that ice", followed at once by the three Ross Sea dead (l16, l17) |
+| Shooting threat; Macklin's "grave injustice"; "pauper" | Left out |
+
+## Optional, not done
+- Show the longer diary line on screen: "...forgive him in this strain & stress" (S4).
+- Swap in the Macklin line (d09 spare) if someone checks Alexander, p. 211.
+- Read the lens paper itself (R1). We read two official summaries.
