@@ -60,10 +60,10 @@
   },
   {
    "t0": 7.8667,
-   "clip": "d3/river_reveal.mp4",
-   "x": 0.42,
+   "clip": "d3/tall_reveal.mp4",
+   "vert": true,
    "tag": "Model, not to scale",
-   "in": 1.2,
+   "in": 0.0,
    "dur": 2.1333
   },
   {
@@ -101,10 +101,10 @@
   },
   {
    "t0": 16.7333,
-   "clip": "d3/rescue_away1.mp4",
-   "x": 0.45,
+   "clip": "d3/tall_away1.mp4",
+   "vert": true,
    "tag": "Model, not to scale",
-   "in": 1.6,
+   "in": 0.5,
    "dur": 1.3
   },
   {
@@ -117,50 +117,50 @@
   },
   {
    "t0": 19.9333,
-   "clip": "d3/rescue_ropein.mp4",
-   "x": 0.45,
+   "clip": "d3/tall_ropein.mp4",
+   "vert": true,
    "tag": "Model, not to scale",
-   "in": 3.4,
+   "in": 0.0,
    "dur": 1.6
   },
   {
    "t0": 21.5333,
-   "clip": "d3/rescue_pass2.mp4",
-   "x": 0.3,
+   "clip": "d3/tall_pass2.mp4",
+   "vert": true,
    "tag": "Model, not to scale",
-   "in": 3.1,
+   "in": 0.2,
    "dur": 2.0334
   },
   {
    "t0": 23.5667,
-   "clip": "d3/rescue_bank5.mp4",
-   "x": 0.5,
+   "clip": "d3/tall_bank5.mp4",
+   "vert": true,
    "tag": "Model, not to scale",
-   "in": 0.3,
+   "in": 0.0,
    "dur": 2.6666
   },
   {
    "t0": 26.2333,
-   "clip": "d3/rescue_ringrest.mp4",
-   "x": 0.55,
+   "clip": "d3/tall_ringrest.mp4",
+   "vert": true,
    "tag": "Model, not to scale",
-   "in": 11,
+   "in": 0.0,
    "dur": 2.9334
   },
   {
    "t0": 29.1667,
-   "clip": "d3/rescue_low.mp4",
-   "x": 0.5,
+   "clip": "d3/tall_lowone.mp4",
+   "vert": true,
    "tag": "Model, not to scale",
-   "in": 2.2,
+   "in": 0.0,
    "dur": 1.4333
   },
   {
    "t0": 30.6,
-   "clip": "d3/river_gone.mp4",
-   "x": 0.3,
+   "clip": "d3/tall_gone.mp4",
+   "vert": true,
    "tag": "Model, not to scale",
-   "in": 0.8,
+   "in": 0.0,
    "dur": 1.0333
   },
   {
@@ -181,10 +181,10 @@
   },
   {
    "t0": 35.3333,
-   "clip": "d3/rescue_yourope.mp4",
-   "x": 0.5,
+   "clip": "d3/tall_yourope.mp4",
+   "vert": true,
    "tag": "Model, not to scale",
-   "in": 0,
+   "in": 0.0,
    "dur": 4.0
   }
  ],

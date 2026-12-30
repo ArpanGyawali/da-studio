@@ -14,7 +14,7 @@ The 45th anniversary is 13 January: at 21:45 Nepal time the story has the whole 
 | English subtitles | `edit\captions_en.srt` (201 cues) | made from the measured time of each word; valid while the film stays 13:51.6 |
 | Hindi sound | `edit\final\ep06_airflorida90_hi_audio.m4a` (13:51.6, −14.1 LUFS, 33 MB) | recorded from the approved wording, checked by measurement; nobody has listened yet |
 | Hindi subtitles and texts | `edit\captions_hi.srt` (157 cues), `publish\HINDI_TEXTS.md` | title (the first one) and description approved by the creator, 29 Dec 2026 |
-| Shorts | none | after the film is approved |
+| Shorts | five files in `visuals\renders\shorts\`, texts in `shorts\shorts.md` | rendered 31 Dec 2026, checked by measurement and frames; nobody has watched them with sound yet |
 
 **Rights: read this before publishing**
 - [ ] **Atlanta Fed portrait (about 11:25):** used without permission, by the creator's decision. If they object, swap to the yearbook portrait.
@@ -42,7 +42,9 @@ The 45th anniversary is 13 January: at 21:45 Nepal time the story has the whole 
 - **22:00:** Facebook (5.5), Instagram post and Story with a link (5.6), Threads, X and WhatsApp (5.7). AI label on where there is one.
 - **13 January, about 21:00 Nepal time:** community post 5.8. This is the anniversary, so keep the tone quiet: no "watch now".
 - **14 January:** poll 5.9.
-- Shorts run every other day inside the first week; dates and texts are added here when they exist.
+- **Shorts** (titles, descriptions, pinned comments: `shorts\shorts.md`). Upload each unlisted a day early and wait for Checks. Related video: this film. Altered content: Yes. Same day as a Facebook and Instagram Reel.
+  Wed 13 Jan 22:45 The rope · Fri 15 Jan 21:45 The cord · Sun 17 Jan 22:45 The warning · Tue 19 Jan 21:45 The office worker · Thu 21 Jan 22:45 The vest.
+  The man with the rope is never named in a Short's title, text or comments.
 - Answer comments that night and for 3 days. Do not touch the title or thumbnails while the test runs.
 
 **Likely comments, and the sourced answers**
@@ -182,5 +184,5 @@ Options: `Keep it` / `Pass it on` / `I honestly don't know`
 ## 6. Still open
 - Thumbnail G: a clean, full-size picture from Gemini with exactly five people behind the man.
 - One full watch of the final film, with sound, by a person.
-- Hindi: one full listen. Shorts, and the upload folder.
+- Hindi: one full listen. The five Shorts: one watch each, with sound. The upload folder.
 - If the film's length changes by even a second: rebuild the subtitles, and check the chapters and the end screen time again.
