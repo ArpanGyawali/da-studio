@@ -1,6 +1,6 @@
 # Handover: episode 07, Harry McNish
 
-**State, 30 December 2026:** research, footage list, script v3 (16:56, revised after an outside review) and fact-check are done. **Waiting for the creator to approve the wording in `script.md`.** Nothing is recorded, rendered, downloaded or published.
+**State, 30 December 2026:** research, footage list, script v3 (16:56, revised after an outside review) and fact-check are done. **The creator approved the wording on 30 December 2026.** Production has started. Nothing is recorded, rendered, downloaded or published yet.
 Target: Tuesday 5 January 2027. It may slip to 7 or 8 January if it is not good enough by the 4th.
 
 ## Decisions
@@ -11,7 +11,6 @@ Target: Tuesday 5 January 2027. It may slip to 7 or 8 January if it is not good 
 - Never say the whole expedition survived. Three Ross Sea men died.
 
 ## Open
-1. The creator approves the wording, and rewrites the opening and the close if they want to.
 2. The creator decides on the UK copyright risk for Hurley's photos (`visuals/FOOTAGE_FOUND.md`).
 3. A person could check the four items in `research/gap_search.md`. None blocks recording.
 

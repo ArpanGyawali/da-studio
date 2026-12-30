@@ -1,6 +1,6 @@
 # Script: Shackleton gave the order. One man said no. (Harry McNish, Endurance, 1915 to 2026)
 
-Status: **draft v3** (30 Dec 2026, after an outside review of v2; changes listed in `factcheck.md`). **Waiting for the creator's approval of the wording.** Nothing recorded.
+Status: **draft v3** (30 Dec 2026, after an outside review of v2; changes listed in `factcheck.md`). **Wording approved by the creator, 30 Dec 2026. Locked: any new or changed line needs a new yes.** Nothing recorded yet.
 Times are estimates at 145 words a minute, plus the marked pauses. **Running time: about 16:56** (2350 spoken words).
 
 Hook type: **a standoff between two people who may both be right.** Not used before: ep01 decision, ep02 her own voice, ep03 single
@@ -59,7 +59,7 @@ Line ids with gaps are lines that were cut. Do not renumber.
 
 ## 1. The man who stopped · cold open
 <!-- CREATOR REWRITE: cold open -->
-[First frame = the thumbnail, moving: a rope harness goes slack against the snow. Wind, ropes creaking, music from second zero. Tag: Reconstruction]
+[First frame = thumbnail 1, moving: low and close on the dark, scarred bow of the boat; one big mittened hand lets a taut rope drop. Deep blue polar sky, low gold sun. Wind, ropes creaking, music from second zero. Tag: Reconstruction]
 > **o01** `0:00` On a frozen sea near Antarctica, a line of men is dragging a wooden boat across the ice. And one of them stops. (S2, S4)
 > **o02** He says ice this rough could wreck it. The order is to keep going. (S4)
 > **o03** `0:15` He says no. (S4)
@@ -93,7 +93,7 @@ Line ids with gaps are lines that were cut. Do not renumber.
 [MUSIC IN: tension, low]
 [Real: Shackleton at camp]
 > **m10** `2:08` Shackleton has to keep every one of these men alive. He cannot do that if each one makes his own plan.
-> **m11** But McNish is forty-one, and he is ill. Every pull hurts. (S1, S8)
+> **m11** But McNish is forty-one, and in pain. Every pull hurts. (S1, S8)
 > **m14** `2:21` To see why Shackleton will need him, go back nine weeks. (S2)
 
 ## 3. Forty-eight hours
