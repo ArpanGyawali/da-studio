@@ -82,3 +82,14 @@ Winner and why:
 1.
 2.
 3.
+
+## 31 Dec 2026: new Shorts, first numbers, and the comment round
+| Short | Live | Views | Stayed | Swiped |
+|---|---|---|---|---|
+| A He's alive | 26 Dec | 169 | 48.2 % | 51.8 % |
+| C Alone | 28 Dec | 934 | 32.3 % | 67.7 % |
+| B The bolt | 30 Dec | 120 | 30.1 % | 69.9 % |
+| old 1 Do You Let Go? | 24 Dec | 23 | 33.3 % | 66.7 % |
+
+Reach is far higher than the old Shorts (10 to 23 views), but all three are under the 60 % stayed target. A (opens on the claim "he is alive") holds best; C got the most reach with the hand-on-window frame.
+Comment round (YouTube): 4 replies and 1 heart; 14 own comments pinned (4 ep05, 10 older); 10 Shorts already had one. Facebook: see next entry. Old Short 1 is still public.
