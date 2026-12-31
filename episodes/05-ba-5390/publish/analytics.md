@@ -93,3 +93,4 @@ Winner and why:
 
 Reach is far higher than the old Shorts (10 to 23 views), but all three are under the 60 % stayed target. A (opens on the claim "he is alive") holds best; C got the most reach with the hand-on-window frame.
 Comment round (YouTube): 4 replies and 1 heart; 14 own comments pinned (4 ep05, 10 older); 10 Shorts already had one. Facebook: see next entry. Old Short 1 is still public.
+Comment round (Facebook, 31 Dec): 2 replies (one edited to the creator's wording); 14 Reels given our own comment (4 ep05, 7 K2, 2 Manaslu, 1 Everest); 13 skipped, already commented. Two older Reels have a Page comment without a link: "She Said It Was Too Dangerous" (13 Nov) and "He Made the Rule". Instagram untouched.

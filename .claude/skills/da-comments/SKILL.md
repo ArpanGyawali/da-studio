@@ -100,3 +100,6 @@ up three times, it goes in the next episode's script or description.
 - Opening the Facebook comments inbox clears its "new" badge, so the creator no longer sees it as new. Say so.
 - Old Reels moved to Drafts still show as "Failed to publish" in the Scheduled list. Never comment on or republish.
 - A reply drafted to tease the film blamed the engineer. Invite, do not accuse.
+- Business Suite's inbox does not list Reels that have no comments, so own comments on Facebook are posted from facebook.com. That site may be acting as another Page or profile: the agent must check it is posting as "Decision Altitude" before every comment, switch if needed, switch back at the end, and say so in its report.
+- "Copy reel ID" overwrites the creator's clipboard. Read ids from the address bar instead.
+- If a wording change arrives after a reply went out, edit the Page's own reply (it shows "Edited").
