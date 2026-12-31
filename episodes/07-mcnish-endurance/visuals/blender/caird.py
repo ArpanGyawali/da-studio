@@ -23,6 +23,34 @@ def grain(name, base, dark, scale=(1.2, 14, 14), rough=.75, amount=.5, worn=None
     n.links.new(col, b.inputs["Base Color"]); bp = n.nodes.new("ShaderNodeBump"); bp.inputs["Strength"].default_value = .35; bp.inputs["Distance"].default_value = .01; n.links.new(f, bp.inputs["Height"]); n.links.new(bp.outputs[0], b.inputs["Normal"]); return m
 
 
+def fine(m, d):
+    """kit.mat makes bumps 25 cm deep, right for the sea; small things need far less."""
+    for n in m.node_tree.nodes:
+        if n.type == "BUMP": n.inputs["Distance"].default_value = d
+    return m
+
+
+def frosted(m, lo=.52, hi=.60, scale=1.7, color=(.74, .79, .85)):
+    """Snow caught in patches on a surface: part of the material, so it cannot float above it."""
+    n = m.node_tree; b = n.nodes["Principled BSDF"]; tc = n.nodes.new("ShaderNodeTexCoord"); t = n.nodes.new("ShaderNodeTexNoise"); t.inputs["Scale"].default_value = scale; t.inputs["Detail"].default_value = 10; t.inputs["Roughness"].default_value = .68; r = n.nodes.new("ShaderNodeValToRGB"); e = r.color_ramp.elements; e[0].position, e[1].position = lo, hi
+    x = n.nodes.new("ShaderNodeMix"); x.data_type = "RGBA"; I = b.inputs["Base Color"]; n.links.new(tc.outputs["Object"], t.inputs["Vector"]); n.links.new(t.outputs["Fac"], r.inputs[0]); n.links.new(r.outputs[0], x.inputs[0]); x.inputs[7].default_value = (*color, 1)
+    if I.is_linked: n.links.new(I.links[0].from_socket, x.inputs[6])
+    else: x.inputs[6].default_value = I.default_value
+    n.links.new(x.outputs[2], I); return m
+
+
+def stones():
+    """A shingle beach: round stones of mixed greys, with old snow lying in patches."""
+    m = K.mat("shingle", (.1, .1, .1), .8); n = m.node_tree; b = n.nodes["Principled BSDF"]; tc = n.nodes.new("ShaderNodeTexCoord"); last = None; cols = []
+    for sc, depth in ((3.2, .10), (9.5, .035)):
+        v = n.nodes.new("ShaderNodeTexVoronoi"); v.inputs["Scale"].default_value = sc; n.links.new(tc.outputs["Object"], v.inputs["Vector"]); sp = n.nodes.new("ShaderNodeSeparateColor"); n.links.new(v.outputs["Color"], sp.inputs[0]); cols.append(sp.outputs[0])
+        u = n.nodes.new("ShaderNodeBump"); u.invert = True; u.inputs["Strength"].default_value = .8; u.inputs["Distance"].default_value = depth; n.links.new(v.outputs["Distance"], u.inputs["Height"])
+        if last: n.links.new(last, u.inputs["Normal"])
+        last = u.outputs["Normal"]
+    a = n.nodes.new("ShaderNodeMath"); a.operation = "MULTIPLY_ADD"; a.inputs[1].default_value = .4; md = n.nodes.new("ShaderNodeMath"); md.operation = "MULTIPLY"; md.inputs[1].default_value = .6; n.links.new(cols[0], a.inputs[0]); n.links.new(cols[1], md.inputs[0]); n.links.new(md.outputs[0], a.inputs[2])
+    r = n.nodes.new("ShaderNodeValToRGB"); e = r.color_ramp.elements; e[0].position, e[1].position = .15, .85; e[0].color, e[1].color = (.022, .024, .028, 1), (.150, .148, .142, 1); n.links.new(a.outputs[0], r.inputs[0]); n.links.new(r.outputs[0], b.inputs["Base Color"]); n.links.new(last, b.inputs["Normal"]); return frosted(m, .54, .62, .55, (.56, .61, .68))
+
+
 PAINT = lambda: grain("paint", (.50, .52, .50), (.36, .38, .37), rough=.6, worn=(.20, .13, .075))
 NEW = lambda: grain("newwood", (.46, .29, .14), (.24, .13, .055))
 OLD = lambda: grain("oldwood", (.26, .17, .10), (.12, .075, .042))
@@ -51,7 +79,7 @@ def strake(name, m, v0, v1, up0=0., up1=0., side=1, parent=None, inset=0., n=64,
     o = K.obj(name, P, F if side < 0 else [f[::-1] for f in F], m, True, parent); d = o.modifiers.new("s", "SOLIDIFY"); d.thickness = th; d.offset = -1; b = o.modifiers.new("b", "BEVEL"); b.width = .004; b.segments = 2; return o
 
 
-def boat(raised=True, parent=None, name="boat", gear=True, shell=True, gap=.0035, skin=None):
+def boat(raised=True, parent=None, name="boat", gear=True, shell=True, gap=.0035, skin=None, floor=False):
     e = K.empty(name, parent); paint, new, old, dark = skin or PAINT(), skin or NEW(), OLD(), DARK(); N = 10
     for sd in (1, -1):
         for k in range(N): strake(f"plank{k}", paint, k / N + gap, (k + 1) / N - gap, side=sd, parent=e)
@@ -67,9 +95,12 @@ def boat(raised=True, parent=None, name="boat", gear=True, shell=True, gap=.0035
         K.line("post", [Vector((sg * L2 * f, 0, z)) for f, z in ((.93, .02), (.985, .12), (1.015, .5), (1.05, 1.24 + (RAISE if raised else 0)), (1.06, 1.36 + (RAISE if raised else 0)))], .05, old, e)
     K.prim("cube", old, (L2 * 1.88, .07, .10), None, e, size=1, location=(0, 0, -.02))
     for s in (-.62, -.22, .2, .6): K.prim("cube", old, (.24, 2 * beam(s) * .95, .035), None, e, size=1, location=(s * L2, 0, .66 + .2 * s * s))
+    if floor:   # bottom boards, above the waterline: without them the sea shows inside the boat
+        def side(s, z=.58): return max([point(s, v / 60).y for v in range(61) if point(s, v / 60).z <= z] or [.01])
+        K.sheet("floor", old, 40, 8, lambda u, v: Vector(((-.93 + 1.86 * u) * L2, (v * 2 - 1) * side(-.93 + 1.86 * u), .58)), e)
     if gear:   # masts, oars and a rolled sail lying in her
         for y, l, r in ((.18, 4.6, .05), (-.12, 3.9, .042), (.42, 4.2, .026), (-.42, 4.2, .026), (-.5, 4.1, .026)): K.prim("cylinder", old, None, (0, math.pi / 2, random.uniform(-.03, .03)), e, radius=r, depth=l, location=(random.uniform(-.2, .2), y, .78 + r))
-        K.prim("cylinder", K.mat("canvas", (.42, .38, .30), .95, bump=.5, bump_scale=9), None, (0, math.pi / 2, .06), e, radius=.13, depth=2.3, location=(.3, .05, .97))
+        K.prim("cylinder", fine(K.mat("canvas", (.42, .38, .30), .95, bump=.6, bump_scale=9), .05), None, (0, math.pi / 2, .06), e, radius=.13, depth=2.3, location=(.3, .05, .97))
     return e
 
 
@@ -88,12 +119,28 @@ def sledge(parent):
 SNOW = lambda: K.mat("snow", (.80, .85, .92), .72, bump=.35, bump_scale=3.2)
 
 
+def figure(parent=None, at=(0, 0, 0), turn=0., legs=False, walk=None, coat=(.085, .070, .052)):
+    """A person in a long hooded coat, seen from far off: one solid outline from hem to hood, no face. Looks along +X. walk = seconds of walking."""
+    m = fine(K.mat("coat", coat, .9, bump=.6, bump_scale=9), .03); hide = K.mat("shade", (.008, .008, .009), 1); e = K.empty("figure", parent); e.location = at; e.rotation_euler = (0, 0, turn)
+    R = [(.40, .20, .25, 0), (.70, .18, .225, 0), (.95, .165, .205, 0), (1.16, .165, .235, .01), (1.30, .155, .245, .01), (1.385, .125, .185, .02), (1.44, .105, .115, .03), (1.52, .125, .115, .045), (1.61, .130, .118, .045), (1.69, .105, .095, .03), (1.745, .055, .05, .01), (1.76, .004, .004, 0)]; n = 20
+    V = [Vector((x + rx * (1 + .05 * math.sin(q * 5 + z * 7) * (z < 1.3)) * math.cos(q), ry * (1 + .05 * math.sin(q * 5 + z * 7) * (z < 1.3)) * math.sin(q), z)) for z, rx, ry, x in R for q in [2 * math.pi * k / n for k in range(n)]]
+    o = K.obj("body", V, [(i * n + k, i * n + (k + 1) % n, (i + 1) * n + (k + 1) % n, (i + 1) * n + k) for i in range(len(R) - 1) for k in range(n)], m, True, e); s = o.modifiers.new("s", "SUBSURF"); s.levels = s.render_levels = 1
+    K.prim("uv_sphere", hide, (.05, .072, .088), None, e, radius=1, location=(.135, 0, 1.565))
+    for sd in (1, -1):
+        K.line("arm", [Vector(p) for p in ((0, sd * .20, 1.31), (.02, sd * .275, 1.18), (.05, sd * .275, 1.02), (.17, sd * .20, .95), (.25, sd * .12, .97))], .062, m, e)
+        if legs:
+            h = K.empty("hip", e); h.location = (0, sd * .10, .80); K.prim("cylinder", hide, None, None, h, radius=.075, depth=.74, location=(0, 0, -.40)); K.prim("uv_sphere", hide, (.15, .07, .06), None, h, radius=1, location=(.05, 0, -.75))
+            if walk: K.move(h, walk, lambda t, sd=sd: (0, .38 * sd * math.sin(t * 5), 0), "rotation_euler")
+    return e
+
+
 def snowfield(size=60, n=220, hole=None):
     def h(x, y):
         v = Vector((x, y, 0)); z = .10 * K.noise.noise(v * .35) + .05 * K.noise.noise(v * 1.3) + .018 * K.noise.noise(v * 5)
         far = max(0, math.hypot(x, y) - 9) / 20; z += far * (.9 * abs(K.noise.noise(v * .22 + Vector((7, 3, 1)))) + .35 * abs(K.noise.noise(v * .7)))
         flat = min(1, max(0, (math.hypot(x / 1.7, y) - 2.2) / 3)); return z * flat - .02
-    return K.sheet("snow", SNOW(), n, n, lambda u, v: Vector(((u - .5) * size, (v - .5) * size, h((u - .5) * size, (v - .5) * size))))
+    return K.sheet("ground", SNOW(), n, n,   # not "snow...": kit.clear_lens takes those for falling flakes
+ lambda u, v: Vector(((u - .5) * size, (v - .5) * size, h((u - .5) * size, (v - .5) * size))))
 
 
 def boots(at, turn=0.):
@@ -115,9 +162,34 @@ class Sea:
         r = np.random.default_rng(seed); k = 46; lam = 1.1 * (34 / 1.1) ** r.random(k); s.k = 2 * np.pi / lam; s.w = np.sqrt(9.81 * s.k); d = .5 + r.normal(0, .55, k); s.dx, s.dy = np.cos(d), np.sin(d); s.p = r.random(k) * 6.283; s.a = height * .017 * lam ** .92; s.ridge = ridge
         g = (np.linspace(-1, 1, n)); g = np.sign(g) * np.abs(g) ** 1.6 * size / 2; s.X, s.Y = [q.ravel() for q in np.meshgrid(g, g, indexing="ij")]
         m = K.mat("sea", color, .07, bump=.22, bump_scale=2.6, flow=.5); t = m.node_tree; b = t.nodes["Principled BSDF"]; b.inputs["IOR"].default_value = 1.33
-        at = t.nodes.new("ShaderNodeAttribute"); at.attribute_name = "foam"; ns = t.nodes.new("ShaderNodeTexNoise"); ns.inputs["Scale"].default_value = 3.5; ns.inputs["Detail"].default_value = 9; mu = t.nodes.new("ShaderNodeMath"); mu.operation = "MULTIPLY"; t.links.new(at.outputs["Fac"], mu.inputs[0]); t.links.new(ns.outputs["Fac"], mu.inputs[1])
-        rp = t.nodes.new("ShaderNodeValToRGB"); rp.color_ramp.elements[0].position = .22; rp.color_ramp.elements[1].position = .42; t.links.new(mu.outputs[0], rp.inputs[0]); mx = t.nodes.new("ShaderNodeMix"); mx.data_type = "RGBA"; t.links.new(rp.outputs[0], mx.inputs[0]); mx.inputs[6].default_value = (*color, 1); mx.inputs[7].default_value = (.62, .68, .72, 1); t.links.new(mx.outputs[2], b.inputs["Base Color"]); t.links.new(rp.outputs[0], b.inputs["Roughness"])
+        N = lambda kind, **k: [t.nodes.new("ShaderNode" + kind)] and s._set(t.nodes[-1], k); lk = t.links.new
+        at = N("Attribute"); at.attribute_name = "foam"; tc = N("TexCoord"); mp = N("Mapping"); mp.inputs["Rotation"].default_value = (0, 0, -.5); mp.inputs["Scale"].default_value = (.55, 1.25, .8); lk(tc.outputs["Object"], mp.inputs[0])   # foam is drawn out along the way the waves run
+        big = N("TexNoise", Scale=1.1, Detail=12, Roughness=.74, Distortion=.6); lace = N("TexVoronoi", Scale=1.5); lace.feature = "DISTANCE_TO_EDGE"; small = N("TexNoise", Scale=9, Detail=8, Roughness=.7)
+        for q in (big, lace, small): lk(mp.outputs[0], q.inputs["Vector"])
+        def math_(op, a, b, c=None):
+            q = N("Math"); q.operation = op
+            for i, v in enumerate((a, b, c)):
+                if v is None: continue
+                if isinstance(v, (int, float)): q.inputs[i].default_value = v
+                else: lk(v, q.inputs[i])
+            return q.outputs[0]
+        # how white: where the water breaks, eaten away by torn, lacy holes; nothing at all where it does not break
+        f = math_("ADD", math_("MULTIPLY_ADD", at.outputs["Fac"], 1.0, -.30), math_("MULTIPLY", math_("SUBTRACT", big.outputs["Fac"], .5), 2.1)); f = math_("SUBTRACT", f, math_("MULTIPLY", lace.outputs["Distance"], .55)); f = math_("MULTIPLY", f, math_("MINIMUM", math_("MULTIPLY", at.outputs["Fac"], 4.0), 1.0))
+        rp = N("ValToRGB"); rp.color_ramp.elements[0].position = .06; rp.color_ramp.elements[1].position = .34; lk(f, rp.inputs[0]); white = math_("MULTIPLY", rp.outputs[0], math_("MULTIPLY_ADD", small.outputs["Fac"], .9, .40)); white = math_("MINIMUM", white, 1.0)
+        mx = N("Mix"); mx.data_type = "RGBA"; lk(white, mx.inputs[0]); mx.inputs[6].default_value = (*color, 1); mx.inputs[7].default_value = (.60, .66, .70, 1); lk(mx.outputs[2], b.inputs["Base Color"]); lk(math_("MULTIPLY_ADD", white, .70, .17), b.inputs["Roughness"])   # .17: a mirror-smooth sea sparkles like salt
+        old = b.inputs["Normal"].links[0].from_socket; chop = N("TexNoise", Scale=.75, Detail=4); lk(tc.outputs["Object"], chop.inputs["Vector"]); b1 = N("Bump", Strength=.35, Distance=.45); lk(chop.outputs["Fac"], b1.inputs["Height"]); lk(old, b1.inputs["Normal"]); b2 = N("Bump", Strength=.8, Distance=.10); lk(math_("MULTIPLY", white, small.outputs["Fac"]), b2.inputs["Height"]); lk(b1.outputs["Normal"], b2.inputs["Normal"]); lk(b2.outputs["Normal"], b.inputs["Normal"])
         s.o = K.obj("sea", np.stack([s.X, s.Y, 0 * s.X], 1), [(i * n + j, (i + 1) * n + j, (i + 1) * n + j + 1, i * n + j + 1) for i in range(n - 1) for j in range(n - 1)], m, True); s.o.data.attributes.new("foam", "FLOAT", "POINT")
+
+    @staticmethod
+    def _set(node, values):
+        for k, v in values.items(): node.inputs[k].default_value = v
+        return node
+
+    def over(s, loc, clear=1.8):
+        """A camera path that never goes under: lifted smoothly when a wave comes up to it."""
+        def go(t):
+            x, y, z = loc(t); w = max(float(s.at(np.full(3, x) + (-1.5, 0, 1.5), np.full(3, y), u)[2].max()) for u in (max(0, t - .25), t, t + .25)) + clear; d = z - w; return x, y, w + .5 * (d + math.sqrt(d * d + .6))
+        return go
 
     def at(s, x, y, t):
         x, y = np.atleast_1d(x).astype(float), np.atleast_1d(y).astype(float); q = s.k * (np.outer(x, s.dx) + np.outer(y, s.dy)) - s.w * t + s.p; z = (s.a * np.sin(q)).sum(1); c = s.a * np.cos(q); hx, hy = -.75 * (c * s.dx).sum(1), -.75 * (c * s.dy).sum(1); f = np.clip((s.a * s.k * np.sin(q)).sum(1) * 1.5 - .72, 0, 1)
@@ -135,11 +207,11 @@ class Sea:
 
 
 def decked(e):
-    """The canvas deck, two short masts and small dark sails, as she went to sea."""
-    canvas = K.mat("deckcanvas", (.36, .33, .27), .9, bump=.7, bump_scale=6); old = OLD()
+    """The canvas deck, two short masts and small sails, as she went to sea."""
+    canvas = fine(K.mat("deckcanvas", (.36, .33, .27), .9, bump=.7, bump_scale=6), .05); old = OLD()
     K.sheet("deck", canvas, 60, 14, lambda u, v: (lambda s, w: Vector((point(s, 1, RAISE).x, w * (point(s, 1, RAISE).y + .03), point(s, 1, RAISE).z + .03 + .10 * (1 - w * w) - .012 * abs(math.sin(u * 60)))))(-.62 + 1.6 * u, v * 2 - 1), e)
-    sail = K.mat("sail", (.20, .16, .11), .95, bump=.5, bump_scale=3)
+    sail = fine(K.mat("sail", (.47, .42, .33), .95, bump=.5, bump_scale=3), .06); n = sail.node_tree; t = n.nodes.new("ShaderNodeBsdfTranslucent"); t.inputs[0].default_value = (.50, .44, .33, 1); x_ = n.nodes.new("ShaderNodeMixShader"); x_.inputs[0].default_value = .45   # daylight comes through the cloth
+    n.links.new(n.nodes["Principled BSDF"].outputs[0], x_.inputs[1]); n.links.new(t.outputs[0], x_.inputs[2]); n.links.new(x_.outputs[0], n.nodes["Material Output"].inputs[0])
     for x, h, w in ((1.1, 3.1, 1.9), (-1.75, 2.0, 1.2)):
         K.prim("cylinder", old, None, None, e, radius=.045, depth=h, location=(x, 0, 1.2 + h / 2)); K.sheet("sail", sail, 14, 14, lambda u, v: Vector((x - .08 - w * u * (1 - .35 * v), .32 * math.sin(math.pi * u) * math.sin(math.pi * (.15 + .7 * v)), 1.6 + (h - .5) * v + .18 * u)), e)
-    dark = K.mat("oilskin", (.02, .02, .022), .55, bump=.3, bump_scale=8)
-    for x, y in ((-2.35, .12), (-2.75, -.18)): K.prim("uv_sphere", dark, (.24, .27, .36), None, e, radius=1, location=(x, y, 1.42)); K.prim("uv_sphere", dark, (.14, .13, .16), None, e, radius=1, location=(x + .05, y, 1.80))   # two hooded shapes, no faces
+    for x, y, r in ((-2.35, .16, .25), (-2.75, -.18, -.2)): figure(e, (x, y, .16), r)   # two hooded figures in the open stern, no faces
