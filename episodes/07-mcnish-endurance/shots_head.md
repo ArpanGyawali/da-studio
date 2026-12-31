@@ -1,6 +1,6 @@
 # Shot list: Harry McNish, Endurance
 
-Made by `build_shots.py` from `shots_rows.txt` (30 Dec 2026, script v3, approved). **Edit the rows file, not this one.** Times come from
+Made by `build_shots.py` from `shots_rows.txt` (31 Dec 2026, script v3, approved; cut from 23 AI clips to 16). **Edit the rows file, not this one.** Times come from
 the recorded voice (`voice/timeline_en_v1.csv`); run it again after any change to the track.
 
 {{MIX}}
@@ -21,6 +21,7 @@ the recorded voice (`voice/timeline_en_v1.csv`); run it again after any change t
 - **The rope is the film's sign.** Tight = together. Slack = the refusal. It comes back at the close.
 - **One 3D set: the boat.** It is built up in the order he built it: sides (November), spine and deck (April). Never the other way round.
 - The Rewind (after w14) has no words under it.
+- **No picture comes back by accident** (creator, 31 December). An AI clip or a real photo belongs to at most two scenes. Quotes go over real photos, not on the same plain card. Every 3D view of the boat has its own angle and light.
 - "Later part" and "unused seconds" are one clip cut in several places, not a repeat. Repeats are marked CALLBACK or SECOND USE.
 
 ## The hooks and turns

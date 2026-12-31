@@ -83,11 +83,15 @@ Files: `footage/south1919/leafNNN.jpg`. Turn them 90 degrees clockwise. Each has
 | --- | --- | --- |
 | 165 | Relaying the *James Caird* (Hurley) | o05, m12, thumbnail 2 |
 | 139 | The wreckage lies around in dismal confusion. **"Wild taking a last look at the ship before she sank"** (Hurley) | o10, t08. The man is Frank Wild, not McNish |
-| 77, 88, 97 | The rising sun; Pylon Avenue; ice pressure approaching the ship | t01, t02 |
+| 77, 88, 97 | **The dying sun: the *Endurance* firmly frozen in**; Pylon Avenue; ice pressure approaching the ship | t01, t02 |
 | 96 | The pups | c03 |
-| 145, 152, 153 | Ocean Camp; the look-out at Ocean Camp; the camp on the move | b01, b02, f02 |
-| 164 | The emergency sledges packed | f01 |
-| 144 | The first attempt to reach land: a **picture by Marston** | spare for f02 |
+| 145, 152, 153 | Ocean Camp; the look-out at Ocean Camp; the emergency sledges being packed at Ocean Camp | b01, b02, m01 |
+| 164 | The sledges packed and ready | f01 |
+| 144 | The first attempt to reach the land, 346 miles away: a **drawing by Marston** of an earlier march | m07 |
+| 76, 119, 125, 138 | The night watchman's story; the beginning of the end; almost overwhelmed; a week later | m03, t03, f03, t08 |
+| 172, 178 | The kitchen on the ice ("Potash and Perlmutter"); the kitchen at Patience Camp | c04, p01 |
+| 195 | Hauling up the boats for the night: **drawing by Marston** | p06 |
+| 288 | One of the glaciers we crossed | v11 |
 | 173 | "Loneliness": Patience Camp | m06, p01 |
 | 205 | Sailing south again: "from a **drawing** by G. Marston" | p06 |
 | 220, 221, 226 | First landing on Elephant Island; the boats on the beach; the first drink and hot food | p07, e01 |

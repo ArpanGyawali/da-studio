@@ -17,8 +17,8 @@ Target: Tuesday 5 January 2027. It may slip to 7 or 8 January if it is not good 
 ## Where things are
 | Part | File | State |
 | --- | --- | --- |
-| Shots | `shots.md`, made by `build_shots.py` from `shots_rows.txt` | Every line has a picture; 23 AI clips. Times come from the real voice |
-| AI clips | `flow/AI_CLIPS_PROMPTS.md` | The creator makes the stills first, top down. The first eight carry the opening |
+| Shots | `shots.md`, made by `build_shots.py` from `shots_rows.txt` | Every line has a picture; 16 AI clips (cut from 23 on 31 December). Times come from the real voice |
+| AI clips | `flow/AI_CLIPS_PROMPTS.md` | The creator makes the stills first, top down. Numbers 1 to 6 carry the opening; 15 and 16 are optional |
 | Voice | `voice/` and `pauses.csv` | Recorded with Gemini Algenib, 16:19.5. Track: `Decision Altitude/voice_tests/out/picks/ep07_en_v1.wav` (not in git) |
 | Photos | `footage/` (not in git), list in `visuals/FOOTAGE_FOUND.md` part 8 | Best copies are the 1919 book scans |
 

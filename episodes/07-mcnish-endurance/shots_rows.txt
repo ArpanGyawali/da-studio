@@ -18,19 +18,18 @@ o08 | R | 21_shackleton | Shackleton, real portrait, slow push | ERNEST SHACKLET
 o08 | G | G_DOT_MAP | The dot, an arrow west to land, and cracks running in behind it | LAND
 o09 | A | AI_04_LINE_WAITS | Later part, closer: his back fills the frame; the line waits beyond him |
 o09 | R | 04_mcnish_small | His only free portrait, very small, kept small on a dark card with the group photo soft behind | HARRY McNISH · CARPENTER
-o10 | A | AI_04_LINE_WAITS | Unused seconds: the wind pulls at his coat; he does not move |
 o10 | G | G_SHIP_GONE | One line of ink: a ship. It sinks out of the page and leaves an empty line | NO SHIP. NO ORDERS?
 o10 | R | s1919_139 | The real wreck: broken masts. The man looking at it is Frank Wild (the book's caption) | FRANK WILD AT THE WRECK, 1915
 o11 | G | G_ROPE_LINE | A rope seen from above with small marks on it. One mark steps off. Then a second one trembles |
 o11 | G | G_ROPE_LINE | Hold: will the second one go? |
 o12 | A | AI_05_HAND_ON_PLANK | A working hand runs along the planks and stops at a crack |
 o12 | A | AI_05_HAND_ON_PLANK | Later part: he pushes filler into it with his thumb |
-o13 | A | AI_06_FIGURE_COMES | Far off across the ice, one dark figure starts to walk towards us |
-m01 | A | AI_06_FIGURE_COMES | Later part: he keeps coming; nothing around him in any direction |
-m01 | G | G_DOT_MAP | Straight down on two small marks in endless white. Wind only |
-m02 | A | AI_06_FIGURE_COMES | Last part: he stops, turns and walks away | BASED ON A LATER BIOGRAPHY
+o13 | G | G_ROPE_LINE | Same view: one mark leaves the rope and hurries away, out of the frame |
+m01 | R | s1919_153 | The camp on the ice: tents, dogs, sledges. No walls, nowhere to go | THE CAMP ON THE ICE, 1915
+m01 | G | G_TWO_MARKS | Straight down on endless white: two small marks, face to face |
+m02 | G | G_TWO_MARKS | Same shot: one mark walks away, then comes back with a tiny white square | BASED ON A LATER BIOGRAPHY
 m02 | A | AI_07_PAPER_WIND | Two mittened hands open a folded paper in the wind |
-m03 | R | s1919_153 | The men and their loads on the ice, real photo |
+m03 | R | s1919_076 | "The night watchman's story": real men close together in firelight, earlier, on board | THE CREW, ON BOARD
 m03 | A | AI_07_PAPER_WIND | Later part: a ring of dark coats around the paper, faces out of frame |
 m04 | A | AI_07_PAPER_WIND | Unused seconds: a thumb holds the paper flat; the lines cannot be read |
 m04 | G | G_CONTRACT | First half of the clause, exactly as spoken | "to perform any duty on board..."
@@ -39,31 +38,30 @@ m05 | G | G_CONTRACT | Everything fades except one word | SHORE
 m05 | G | G_SHORE | That word lies on the map. The camera pulls out: ice, ice, ice, and far away a coast | NO LAND IN SIGHT
 m06 | R | s1919_173 | "Loneliness": a flat white sea to the horizon, a camp like a pencil line |
 m06 | G | G_SHORE | A thin pen line draws a beach around one pair of boots, on the open ice |
-m07 | A | AI_08_ROPE_TIGHT | The slack rope snaps tight; snow jumps off it |
-m07 | A | AI_08_ROPE_TIGHT | Later part: the bow slides past the lens |
-m12 | R | s1919_165 | The hauling photo again, going the other way; it runs on into dark water | SECOND USE
+m07 | R | s1919_144 | George Marston's drawing of men hauling a boat over the ridges; cut into layers, the line of men slides forward | DRAWING, 1919: AN EARLIER MARCH
+m12 | R | 12_patience | Shackleton in camp on the ice, real photo, slow push. The other man is Frank Hurley; do not label left and right | SHACKLETON, ON THE ICE
 m12 | M | M_CAIRD_SEA | For two seconds only: the same boat, tiny, at the foot of a black wave |
 m10 | R | 03_group | The crew on deck, real group photo; slow move across the faces | 28 MEN
-m11 | A | AI_02_BOOTS_STOP | Unused seconds: the boots again, from the side, slow and heavy |
+m11 | R | s1919_165 | The hauling photo, very close on ropes and bent backs. Never stop on one man | SECOND USE
 m14 | G | G_REWIND_DATE | The date rolls back over ice that heals its own cracks | 27 DECEMBER → 24 OCTOBER 1915
 t01 | R | s1919_097 | "Ice pressure approaching the ship": white ropes and masts against black | OCTOBER 1915
-t02 | R | s1919_077 | The ship under sail in the ice; the returning sun |
+t02 | R | s1919_077 | "The dying sun": the ship frozen in, a low sun behind the ice |
 t02 | G | G_DRIFT | Map: the way they came, the way he hoped to cross, and the slow drift with the ice | THE PLAN · THE DRIFT
 t03 | R | 08_heeled | The ship leaning over in the ice |
-t03 | A | AI_09_WATER_IN | Below deck: water forces itself between two planks, lamp swinging |
+t03 | R | s1919_119 | "The beginning of the end": looking down the tilted deck |
 t04 | A | AI_10_NAILS_WATER | Hands nail a plank across, standing in black water |
 t04 | M | M_WALL | Cut-away ship: water at the stern, a wall going up plank by plank | THE WALL
 t05 | A | AI_10_NAILS_WATER | Later part: the hammer does not stop; the lamp burns lower | 48 HOURS
-t05 | G | G_QUOTE | The words over the dark timber | "like a trojan"
+t05 | R | 07_flashlight | The real ship at night, white against black; the words over the dark sky | "like a trojan"
 t06 | G | G_QUOTE | The second quote falls in under the first and knocks it sideways | "a perfect pig in every way"
 t07 | M | M_WALL | The wall holds; outside, the ice squeezes, and the ship's sides bend |
 t08 | R | 10_last_moments | The ship pushed up by the ice, real photo | THE ENDURANCE
-t08 | R | s1919_139 | The same ship later: a wreck. Crop to the masts, without Frank Wild | SECOND USE
+t08 | R | s1919_138 | "A week later": the real wreck, its funnel leaning over the broken masts | A WEEK LATER
 c01 | R | 06_cat_b | Perce Blackborow, laughing eyes, and the cat on his shoulder; push to the cat only | PERCE BLACKBOROW AND MRS CHIPPY
 c02 | R | 06_cat_b | Closer: the cat |
 c03 | R | s1919_096 | The pups, real photo |
 c03 | G | G_FOOD | A row of small tins; they go out one by one |
-c04 | G | G_QUOTE | His words, over the empty camp | "We could not undertake the maintenance of weaklings"
+c04 | R | s1919_172 | The real kitchen on the ice: a stove behind a canvas screen; his words in the empty sky | "We could not undertake the maintenance of weaklings"
 c05 | A | AI_11_PAW_PRINTS | A line of small paw prints across clean snow. The wind fills them, one after another. No animal |
 c06 | A | AI_13_DIARY_LAMP | A hand writes with a pencil by a smoky lamp | "I knew it was impossible to take her with us"
 c07 | G | G_TWO_LINES | The sentence is folded away under a date. A second date appears beside it, with nothing under it yet | 1915 · 1930
@@ -72,31 +70,32 @@ b01 | G | G_NEW_SHIP | A pencil drawing of a small ship rises out of the wreck's
 b02 | R | s1919_152 | The look-out at Ocean Camp, men on a platform, staring out |
 b03 | G | G_TOOLS | Four tools drop on to a plank, one on each word | SAW · HAMMER · CHISEL · ADZE
 b04 | M | M_CAIRD_SIDES | The James Caird from the side; the planks go on one by one, and she grows | + ABOUT 1 FOOT
-b05 | A | AI_12_WICK_PAINT | Fingers press lamp wick into a seam, then paint it over with thick oil paint |
+b05 | M | M_CAIRD_SEAM | Very close on the hull: lamp wick goes into the open seam, thick paint covers it | LAMP WICK · OIL PAINT
 b06 | M | M_CAIRD_SIDES | Later part: the finished boat, turning slowly; her name arrives on the bow | JAMES CAIRD
 b06 | R | 20_caird_wellcome | The real boat, photographed after the voyage, in the same position | THE REAL BOAT
 f01 | R | s1919_164 | "The sledges packed and ready", real photo | DECEMBER 1915
 f01 | G | G_MARCH | The map: an arrow to the west, full of hope |
-f02 | R | s1919_153 | Men and loaded sledges strung out over the ice |
 f02 | G | G_THREE_TIMES | From above: one boat forward, back, the other boat forward. Every step is walked three times | THREE TIMES OVER THE SAME ICE
-f03 | A | AI_08_ROPE_TIGHT | Unused seconds: the rope goes slack again |
+f03 | R | s1919_125 | "Almost overwhelmed": blocks of ice higher than a man, real photo, slow climb | ICE PRESSURE, 1915
 f03 | G | G_MARCH | The ice ahead breaks into plates. The arrow stops |
 f05 | G | G_MARCH | A short crooked line on a huge white space; the counter climbs and stops | ABOUT 12 KM
 f05 | G | G_DAYS | Two bars: food, and the way to land. One is a stump, the other leaves the frame | FOOD 42 DAYS · LAND 300+ DAYS
-f06 | A | AI_05_HAND_ON_PLANK | Unused seconds: the crack in the plank, wide open | "she has all opened up"
+f06 | A | AI_05_HAND_ON_PLANK | Unused seconds: the crack in the plank, wide open |
+f06 | M | M_CAIRD_SEAM | The same seam we saw him close: it has opened again | "she has all opened up"
 f07 | M | M_CAIRD_SIDES | Later part: we travel along the hull; one seam after another shows light through it |
 m08 | G | G_QUOTE | The words, small and hard | "grossly insubordinate"
 m09 | G | G_NOTHING | A printed page is turned; where the refusal should be, only white paper | SOUTH, 1919
-m09 | A | AI_13_DIARY_LAMP | Later part: another notebook, closed, by the lamp |
+m09 | G | G_FORGIVE | A small closed notebook. It opens to one line, still blurred |
 f08 | G | G_FORGIVE | The line writes itself | "I shall never forgive him" · AS PRINTED BY CAMBRIDGE
 f09 | G | G_FORGIVE | One word turns over and becomes the other, and turns back | "I shall never forget him" · AS PRINTED BY HUNTFORD
 f10 | G | G_FORGIVE | The two words alone: a door closes on one; the other stays half open |
-p01 | R | 12_patience | Shackleton and Hurley at Patience Camp, real photo | PATIENCE CAMP
-p01 | R | s1919_173 | "Loneliness", wide | SECOND USE
+p01 | R | 12_patience | The same photo, wider: tent, stove, boat behind | SECOND USE · PATIENCE CAMP
+p01 | R | s1919_178 | "The kitchen at Patience Camp", built of ice blocks. The man beside it is not named |
 p02 | G | G_DOGS | Twenty-seven empty collars on a line, drawn; the wind moves them | 27
 p04 | G | G_FLOE | The camp's piece of ice from above; it gets smaller each time a month goes by | JANUARY · FEBRUARY · MARCH
-p05 | A | AI_13_DIARY_LAMP | Last part: the hand writes, then covers the page | "more like prisoners"
-p06 | A | AI_14_ICE_CRACKS | The ice splits between two tents; black water opens |
+p05 | R | s1919_173 | "Loneliness", wide: a camp like a pencil line, nothing else | SECOND USE
+p05 | A | AI_13_DIARY_LAMP | Later part: the hand writes, then covers the page | "more like prisoners"
+p06 | R | s1919_195 | "Hauling up the boats for the night": tiny men on a floe, black water all round, drawing by George Marston | DRAWING, 1919
 p06 | R | s1919_205 | "Sailing south again": three small boats among icebergs, drawing by George Marston | DRAWING, 1919
 p07 | R | s1919_220 | "The first landing ever made on Elephant Island", real photo | 15 APRIL 1916
 p07 | R | s1919_226 | The first hot drink in three and a half days. Real men, real faces |
@@ -107,43 +106,43 @@ e03 | G | G_SIX_SEATS | Twenty-eight marks on a beach. Six move to the boat | 6 
 e04 | G | G_SIX_SEATS | The boat from above, six empty places. The leader takes one; five are left | 5 PLACES
 e05 | G | G_SIX_SEATS | One mark stands apart. A place in the boat glows, and waits |
 e06 | M | M_CAIRD_BEACH | The boat on a stormy beach in blowing snow; one far figure walks round it, and a second one joins |
-e08 | G | G_QUOTE | The words over the two far figures | "He first inquired if he was to go with me"
+e08 | R | 16_boats_beach | The real boats and men on the beach; the words over the dark cliff | "He first inquired if he was to go with me"
 e08 | G | G_SIX_SEATS | One word, and the place is taken | "YES."
 e09 | G | G_TWO_REASONS | The same mark, lit from the left, then from the right: two different shadows | HE COULD HELP · HE COULD BE WATCHED
 e10 | G | G_PARTS | Sledge runners, box lids and a roll of canvas slide in and lie down on the boat's outline | RUNNERS · LIDS · CANVAS
 e11 | A | AI_15_CANVAS_FIRE | Stiff frozen canvas over a small smoky fire; a needle pulled through with pincers |
-e12 | M | M_CAIRD_DECK | See-through hull: a mast goes in along the keel, like a spine | THE SPINE
-e13 | M | M_CAIRD_DECK | Later part: runners, lids, then the canvas is drawn over like a skin |
-e14 | M | M_CAIRD_DECK | Later part: a light goes on inside, and the deck is as thin as paper | "stage scenery"
+e12 | M | M_CAIRD_SPINE | See-through hull from the side: a mast goes in along the keel, like a spine | THE SPINE
+e13 | M | M_CAIRD_DECK | From above and behind: runners, lids, then the canvas is drawn over like a skin |
+e14 | M | M_CAIRD_LIGHT | Low, at night: a light goes on inside, and the deck is as thin as paper | "stage scenery"
 e16 | R | 14_launch | "Launching the James Caird", real photo, cut into layers | 24 APRIL 1916
 e17 | R | s1919_244 | The same moment from the 1919 book, closer: men in the surf |
 e17 | M | M_CAIRD_SEA | The boat rolls right over on her side in the surf; one small mark falls out |
 e18 | R | 13_farewell | The men on the beach wave; the boat is a speck | THE 22
 v01 | M | M_CAIRD_SEA | From high above: a very small boat, a very large sea | LESS THAN 7 METRES
 v01 | M | M_CAIRD_SEA | The camera falls until we are beside her |
-v02 | M | M_CAIRD_DECK | Under the canvas, looking up: a dozen drips start, one by one |
+v02 | M | M_CAIRD_INSIDE | Under the canvas, looking up: a dozen drips start, one by one |
 v03 | M | M_CAIRD_ICE | Ice grows over the deck, ropes and mast; the boat sinks lower |
 v04 | A | AI_16_CHIP_ICE | From behind: a man lies flat on the iced canvas and chips with a small axe |
 v04 | A | AI_16_CHIP_ICE | Later part: the axe goes through; dark hole, water |
-v05 | A | AI_17_THE_WAVE | Night, from the stern: a dark back at the tiller, a thin pale line across the sky |
+v05 | M | M_CAIRD_SEA | Night, far away: one tiny boat, black sea, no horizon | MIDNIGHT
+v05 | A | AI_17_THE_WAVE | From the stern: a dark back at the tiller, a thin pale line across the sky |
 v06 | A | AI_17_THE_WAVE | Later part: the line is moving. It is foam |
-v07 | R | 18_sight_of_goal | One second only: the 1919 drawing of the boat under a sea | DRAWING, 1919
 v07 | M | M_CAIRD_WAVE | The wave lifts the boat, throws her forward and buries her |
 v08 | A | AI_18_BAIL | Hands, a pot, a box, black water flying past the lens |
 v08 | M | M_CAIRD_WAVE | Later part: black water. Nothing. Then a mast |
 v09 | M | M_CAIRD_WAVE | Last part: she comes up, streaming, and rolls on |
-v10 | R | 18_sight_of_goal | The 1919 drawing: land | SECOND USE · DRAWING, 1919
+v10 | R | s1919_262 | "In sight of our goal": the boat under the mountains | DRAWING, 1919
 v10 | R | s1919_263 | "Landing on South Georgia", 1919 picture | DRAWING AND PHOTO COMBINED, 1919
-v11 | G | G_QUOTE | The words over the empty boat on the stones | "he showed grit and spirit"
-v12 | M | M_CAIRD_DECK | The paper-thin deck again, worn and torn, with morning light behind it | "We certainly could not have lived... without it"
+v11 | R | s1919_288 | A glacier on South Georgia and still water; the words over the ice | "he showed grit and spirit"
+v12 | M | M_CAIRD_ABOVE | Straight down, morning: the deck from above, torn and patched, and still whole | "We certainly could not have lived... without it"
 s01 | R | 20_caird_today | The real James Caird today; the camera comes round her | THE JAMES CAIRD TODAY
 l01 | G | G_SG_MAP | The island from above. A dot on the empty side; small lights on the other; a wall of mountains between | THEY ARE HERE · HELP IS HERE
 l01 | R | s1919_289 | A typical view in South Georgia, real photo |
 l02 | M | M_CAIRD_SIDES | Run backwards: the planks come off one by one |
-l03 | A | AI_19_BOOT_SCREWS | A hand turns brass screws up through the sole of a boot |
+l03 | G | G_BOOT | A boot drawn in ink, sole up. Screw points come through, one after another |
 l04 | G | G_THREE_THREE | Six marks part: three to the mountain, three stay by the boat | WORSLEY · CREAN · SHACKLETON
-l05 | A | AI_20_LETTER_HANDS | A hand writes on a small page by a low fire |
-l06 | G | G_LETTER | The letter, line by line, in plain hand lettering | 16 MAY 1916 · OUR GRAPHIC, HIS WORDS
+l05 | G | G_LETTER | An empty page on a box. The first word is written | 16 MAY 1916 · OUR GRAPHIC, HIS WORDS
+l06 | G | G_LETTER | The letter, line by line, in plain hand lettering |
 l07 | G | G_LETTER | Everything else fades. This line stays, and the picture holds | "I am leaving you in charge of this party."
 l08 | G | G_LETTER | The camera slides up the page to the name | TO H. McNISH
 l09 | G | G_SG_MAP | A second route: a boat, alone, right round the island, after the winter |
@@ -152,8 +151,7 @@ l11 | G | G_NOTHING | The book page again: the name McCarthy appears; the words 
 l12 | A | AI_21_MOONLIGHT | Four small figures on moonlit snow. Three go on. One stops |
 l12 | A | AI_21_MOONLIGHT | Later part: the one who stopped, very small, watching | "He could do no more."
 l13 | R | s1919_296 | Shackleton's own rough map of the crossing, 1919; a light travels along it | 36 HOURS
-l14 | R | s1919_279 | The cliffs they came down, real photo |
-l14 | G | G_QUOTE | The words over calm water | "The rescue came just in time for him"
+l14 | R | s1919_279 | The cliffs they came down, real photo; the words over the snow | "The rescue came just in time for him"
 l15 | R | s1919_329 | "Marooned on Elephant Island", the 22 men, real photo | 22 MEN
 l15 | G | G_FOUR_TRIES | Four lines set out for the island. Three bend away. The fourth arrives | 1 · 2 · 3 · 4
 l15 | R | 15_yelcho | The rescue ship and the boat, August 1916 | AUGUST 1916
@@ -170,8 +168,8 @@ d06 | G | G_NOTHING | Pages turn, faster and faster, and stop at white | WHY?
 d07 | G | G_ROPE_LINE | The rope from above again: the mark that stepped off |
 d08 | R | 21_shackleton | Shackleton's portrait, warm light | SECOND USE
 d08 | G | G_ROPE_LINE | One mark steps off; the rest scatter. Then they gather again round one light | "but he threatened unity"
-d09 | R | 20_caird_today | The real boat from another side | SECOND USE
-d09 | G | G_QUOTE | The words, with the speaker | "no-one more deserved recognition" · DR ALEXANDER MACKLIN
+d09 | G | G_MEDAL | The silver medal again: this man did get one | DR ALEXANDER MACKLIN
+d09 | R | 20_caird_wellcome | The real boat; the words beside her | SECOND USE · "no-one more deserved recognition"
 r01 | G | G_SCALES | Ink scales. One small weight on the left. On the right: the wall, the sides, the deck, the screws, the letter |
 r02 | G | G_WEEKS | A calendar strip; one plain figure, seen from behind, who never changes | KLEIN & O'BRIEN, 2016 · 201 PEOPLE
 r04 | G | G_WEEKS | Down: the line stops after a few weeks. Up: it goes on, and on | WORSE: A FEW WEEKS · BETTER: MANY MORE
@@ -191,7 +189,7 @@ w13 | R | 04_mcnish_small | His small portrait beside the medal's light | SECOND
 w14 | G | G_MEDAL | The first medal, still in its box |
 w14 | G | G_REWIND | REWIND, 3 s: medal, list, letter, wave, deck, march, rope |
 z01 | A | AI_01_ROPE_DROPS | The opening shot again, slower | CALLBACK
-z02 | A | AI_04_LINE_WAITS | Unused seconds: his back, the waiting line |
-z03 | M | M_CAIRD_DECK | The deck closes over the boat | CALLBACK
+z02 | A | AI_04_LINE_WAITS | Unused seconds: his back, the waiting line | CALLBACK
+z03 | R | 14_launch | The real launch again: the boat he decked goes into the sea | SECOND USE
 z04 | A | AI_22_PEN_LIST | Later part: the pen comes down to the paper, and stops |
 z05 | G | G_LIST | A clean list, one empty line, a pen lying beside it. It waits for you | DOES HE GET THE MEDAL?
