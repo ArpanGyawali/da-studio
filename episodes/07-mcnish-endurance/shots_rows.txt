@@ -111,6 +111,8 @@ e08 | G | G_SIX_SEATS | One word, and the place is taken | "YES."
 e09 | G | G_TWO_REASONS | The same mark, lit from the left, then from the right: two different shadows | HE COULD HELP · HE COULD BE WATCHED
 e10 | G | G_PARTS | Sledge runners, box lids and a roll of canvas slide in and lie down on the boat's outline | RUNNERS · LIDS · CANVAS
 e11 | A | AI_15_CANVAS_FIRE | Stiff frozen canvas over a small smoky fire; a needle pulled through with pincers |
+e11 | M | M_CAIRD_DECK | First part: the sewn canvas lies stiff beside the open boat |
+e11 | A | AI_15_CANVAS_FIRE | Later part, 1.4 s: the needle again |
 e12 | M | M_CAIRD_SPINE | See-through hull from the side: a mast goes in along the keel, like a spine | THE SPINE
 e13 | M | M_CAIRD_DECK | From above and behind: runners, lids, then the canvas is drawn over like a skin |
 e14 | M | M_CAIRD_LIGHT | Low, at night: a light goes on inside, and the deck is as thin as paper | "stage scenery"
@@ -123,7 +125,7 @@ v01 | M | M_CAIRD_SEA | The camera falls until we are beside her |
 v02 | M | M_CAIRD_INSIDE | Under the canvas, looking up: a dozen drips start, one by one |
 v03 | M | M_CAIRD_ICE | Ice grows over the deck, ropes and mast; the boat sinks lower |
 v04 | A | AI_16_CHIP_ICE | From behind: a man lies flat on the iced canvas and chips with a small axe |
-v04 | A | AI_16_CHIP_ICE | Later part: the axe goes through; dark hole, water |
+v04 | M | M_CAIRD_ICE | The deck from close by: ice as thick as a hand over the thin canvas, and nothing under it but the men |
 v05 | M | M_CAIRD_SEA | Night, far away: one tiny boat, black sea, no horizon | MIDNIGHT
 v05 | A | AI_17_THE_WAVE | From the stern: a dark back at the tiller, a thin pale line across the sky |
 v06 | A | AI_17_THE_WAVE | Later part: the line is moving. It is foam |
@@ -157,7 +159,7 @@ l15 | G | G_FOUR_TRIES | Four lines set out for the island. Three bend away. The
 l15 | R | 15_yelcho | The rescue ship and the boat, August 1916 | AUGUST 1916
 l16 | G | G_28 | Twenty-eight small lights come on, one after another | 28 OF 28
 l17 | G | G_ROSS_MAP | The lights shrink to one side of a whole continent; on the far side, ten more | THE ROSS SEA PARTY
-l17 | R | 22_mackintosh | Mackintosh and Spencer-Smith, real photo, then three names build up and hold | ARNOLD SPENCER-SMITH · AENEAS MACKINTOSH · VICTOR HAYWARD
+l17 | G | G_ROSS_NAMES | The three names come up one by one and hold. No photo: the picture we had was of a ship's rudder | ARNOLD SPENCER-SMITH · AENEAS MACKINTOSH · VICTOR HAYWARD
 d01 | G | G_MEDAL | A silver medal turns in dark; light runs round its edge | THE POLAR MEDAL
 d01 | A | AI_22_PEN_LIST | A desk in warm lamplight; a pen above clean paper |
 d02 | R | 03_group | The whole crew again. The photo fades; four empty frames stay. We do not point at anyone in the photo | SECOND USE · 4 LEFT OUT
@@ -174,7 +176,7 @@ r01 | G | G_SCALES | Ink scales. One small weight on the left. On the right: the
 r02 | G | G_WEEKS | A calendar strip; one plain figure, seen from behind, who never changes | KLEIN & O'BRIEN, 2016 · 201 PEOPLE
 r04 | G | G_WEEKS | Down: the line stops after a few weeks. Up: it goes on, and on | WORSE: A FEW WEEKS · BETTER: MANY MORE
 r05 | G | G_SCALES | The scales again. They have not moved; now there is an empty chair behind them |
-w01 | R | wellington_docks | Old Wellington wharves (to find; fallback: AI_23 first seconds) | WELLINGTON, NEW ZEALAND
+w01 | G | G_NZ_MAP | From the ice to New Zealand: a small light in Wellington | WELLINGTON, NEW ZEALAND
 w02 | A | AI_23_WHARF_SHED | A dark wharf shed in the rain, a tarpaulin moving in the wind. Nobody |
 w04 | A | AI_23_WHARF_SHED | Later part: slow move past an empty bed by a window |
 w06 | R | 06_cat_b | The cat, alone in the dark frame | CALLBACK · "Shackleton killed my cat."

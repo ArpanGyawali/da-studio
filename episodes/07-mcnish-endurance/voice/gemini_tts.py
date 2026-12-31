@@ -20,6 +20,7 @@ MOOD = {"1": "controlled urgency", "2": "tension held underneath", "3": "steady,
 import csv
 ROWS = {r["id"]: r for r in csv.DictReader(open(HERE / "lines.csv", encoding="utf-8"))}
 def style_for(pid, text):
+    if a.style: return a.style
     q = "; read the quoted words plainly, without acting and without an accent" if '"' in text else ""
     ch = pid.split("-")[0] if "-" in pid else ROWS[pid.split(".")[0]]["section"].split()[0]
     return a.style or f"{BASE}; {MOOD[ch]}{q}"

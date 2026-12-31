@@ -3,7 +3,7 @@
 Made by `build_shots.py` from `shots_rows.txt` (31 Dec 2026, script v3, approved; cut from 23 AI clips to 16). **Edit the rows file, not this one.** Times come from
 the recorded voice (`voice/timeline_en_v1.csv`); run it again after any change to the track.
 
-**192 rows, 16:19.6** (from `timeline_en_v1.csv`). Real 28 %, 3D boat model 14 %, flat graphics 43 %, AI 15 %. AI clips: 16.
+**194 rows, 16:19.6** (from `timeline_en_v1.csv`). Real 26 %, 3D boat model 15 %, flat graphics 44 %, AI 15 %. AI clips: 16.
 
 **Rows to cut inside, because they hold too long:** none.
 
@@ -179,114 +179,116 @@ the recorded voice (`voice/timeline_en_v1.csv`); run it again after any change t
 | 107 | 7:34.0 | **e08** ″ | 5.0 | G | G_SIX_SEATS | One word, and the place is taken | "YES." |
 | 108 | 7:39.0 | **e09** Cambridge's polar institute gives another reason… | 9.3 | G | G_TWO_REASONS | The same mark, lit from the left, then from the right: two different shadows | HE COULD HELP · HE COULD BE WATCHED |
 | 109 | 7:48.3 | **e10** McNish has almost nothing to work… | 11.1 | G | G_PARTS | Sledge runners, box lids and a roll of canvas slide in and lie down on the boat's outline | RUNNERS · LIDS · CANVAS |
-| 110 | 7:59.4 | **e11** The canvas is frozen stiff. They… | 8.1 | A | AI_15_CANVAS_FIRE | Stiff frozen canvas over a small smoky fire; a needle pulled through with pincers |  |
-| 111 | 8:07.5 | **e12** He fixes the mast of one… | 7.4 | M | M_CAIRD_SPINE | See-through hull from the side: a mast goes in along the keel, like a spine | THE SPINE |
-| 112 | 8:14.9 | **e13** And he builds a deck. It… | 5.9 | M | M_CAIRD_DECK | From above and behind: runners, lids, then the canvas is drawn over like a skin |  |
-| 113 | 8:20.8 | **e14** Shackleton says it makes the boat… | 10.2 | M | M_CAIRD_LIGHT | Low, at night: a light goes on inside, and the deck is as thin as paper | "stage scenery" |
-| 114 | 8:31.0 | **e16** McNish finishes at ten in the… | 7.1 | R | 14_launch | "Launching the James Caird", real photo, cut into layers | 24 APRIL 1916 |
-| 115 | 8:38.1 | **e17** The surf nearly turns her over,… | 2.5 | R | s1919_244 | The same moment from the 1919 book, closer: men in the surf |  |
-| 116 | 8:40.6 | **e17** ″ | 2.5 | M | M_CAIRD_SEA | The boat rolls right over on her side in the surf; one small mark falls out |  |
-| 117 | 8:43.1 | **e18** They pull him out. He borrows… | 4.1 | R | 13_farewell | The men on the beach wave; the boat is a speck | THE 22 |
+| 110 | 7:59.4 | **e11** The canvas is frozen stiff. They… | 2.7 | A | AI_15_CANVAS_FIRE | Stiff frozen canvas over a small smoky fire; a needle pulled through with pincers |  |
+| 111 | 8:02.1 | **e11** ″ | 2.7 | M | M_CAIRD_DECK | First part: the sewn canvas lies stiff beside the open boat |  |
+| 112 | 8:04.8 | **e11** ″ | 2.7 | A | AI_15_CANVAS_FIRE | Later part, 1.4 s: the needle again |  |
+| 113 | 8:07.5 | **e12** He fixes the mast of one… | 7.4 | M | M_CAIRD_SPINE | See-through hull from the side: a mast goes in along the keel, like a spine | THE SPINE |
+| 114 | 8:14.9 | **e13** And he builds a deck. It… | 5.9 | M | M_CAIRD_DECK | From above and behind: runners, lids, then the canvas is drawn over like a skin |  |
+| 115 | 8:20.8 | **e14** Shackleton says it makes the boat… | 10.2 | M | M_CAIRD_LIGHT | Low, at night: a light goes on inside, and the deck is as thin as paper | "stage scenery" |
+| 116 | 8:31.0 | **e16** McNish finishes at ten in the… | 7.1 | R | 14_launch | "Launching the James Caird", real photo, cut into layers | 24 APRIL 1916 |
+| 117 | 8:38.1 | **e17** The surf nearly turns her over,… | 2.5 | R | s1919_244 | The same moment from the 1919 book, closer: men in the surf |  |
+| 118 | 8:40.6 | **e17** ″ | 2.5 | M | M_CAIRD_SEA | The boat rolls right over on her side in the surf; one small mark falls out |  |
+| 119 | 8:43.1 | **e18** They pull him out. He borrows… | 4.1 | R | 13_farewell | The men on the beach wave; the boat is a speck | THE 22 |
 
 ## 7 Stage scenery
 
 | # | time | line | s | type | asset | on screen | words on screen |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 118 | 8:47.1 | **v01** Six men are in an open… | 2.5 | M | M_CAIRD_SEA | From high above: a very small boat, a very large sea | LESS THAN 7 METRES |
-| 119 | 8:49.6 | **v01** ″ | 2.5 | M | M_CAIRD_SEA | The camera falls until we are beside her |  |
-| 120 | 8:52.1 | **v02** The deck leaks. The nails were… | 6.1 | M | M_CAIRD_INSIDE | Under the canvas, looking up: a dozen drips start, one by one |  |
-| 121 | 8:58.3 | **v03** Then the spray begins to freeze.… | 8.4 | M | M_CAIRD_ICE | Ice grows over the deck, ropes and mast; the boat sinks lower |  |
-| 122 | 9:06.6 | **v04** They crawl out on the canvas,… | 3.2 | A | AI_16_CHIP_ICE | From behind: a man lies flat on the iced canvas and chips with a small axe |  |
-| 123 | 9:09.9 | **v04** ″ | 3.2 | A | AI_16_CHIP_ICE | Later part: the axe goes through; dark hole, water |  |
-| 124 | 9:13.1 | **v05** It is midnight, after eleven days… | 4.2 | M | M_CAIRD_SEA | Night, far away: one tiny boat, black sea, no horizon | MIDNIGHT |
-| 125 | 9:17.3 | **v05** ″ | 4.2 | A | AI_17_THE_WAVE | From the stern: a dark back at the tiller, a thin pale line across the sky |  |
-| 126 | 9:21.6 | **v06** Then he sees that it is… | 5.9 | A | AI_17_THE_WAVE | Later part: the line is moving. It is foam |  |
-| 127 | 9:27.5 | **v07** It is the biggest he has… | 8.6 | M | M_CAIRD_WAVE | The wave lifts the boat, throws her forward and buries her |  |
-| 128 | 9:36.1 | **v08** They throw the water out with… | 4.9 | A | AI_18_BAIL | Hands, a pot, a box, black water flying past the lens |  |
-| 129 | 9:41.0 | **v08** ″ | 4.9 | M | M_CAIRD_WAVE | Later part: black water. Nothing. Then a mast |  |
-| 130 | 9:45.9 | **v09** She lives.… | 1.4 | M | M_CAIRD_WAVE | Last part: she comes up, streaming, and rolls on |  |
-| 131 | 9:47.4 | **v10** After about sixteen days at sea,… | 3.0 | R | s1919_262 | "In sight of our goal": the boat under the mountains | DRAWING, 1919 |
-| 132 | 9:50.4 | **v10** ″ | 3.0 | R | s1919_263 | "Landing on South Georgia", 1919 picture | DRAWING AND PHOTO COMBINED, 1919 |
-| 133 | 9:53.4 | **v11** Shackleton later wrote about McNish in… | 7.7 | R | s1919_288 | A glacier on South Georgia and still water; the words over the ice | "he showed grit and spirit" |
-| 134 | 10:01.1 | **v12** And about the deck that looked… | 9.7 | M | M_CAIRD_ABOVE | Straight down, morning: the deck from above, torn and patched, and still whole | "We certainly could not have lived... without it" |
-| 135 | 10:10.8 | **s01** Every episode, we follow one decision… | 10.3 | R | 20_caird_today | The real James Caird today; the camera comes round her | THE JAMES CAIRD TODAY |
+| 120 | 8:47.1 | **v01** Six men are in an open… | 2.5 | M | M_CAIRD_SEA | From high above: a very small boat, a very large sea | LESS THAN 7 METRES |
+| 121 | 8:49.6 | **v01** ″ | 2.5 | M | M_CAIRD_SEA | The camera falls until we are beside her |  |
+| 122 | 8:52.1 | **v02** The deck leaks. The nails were… | 6.1 | M | M_CAIRD_INSIDE | Under the canvas, looking up: a dozen drips start, one by one |  |
+| 123 | 8:58.3 | **v03** Then the spray begins to freeze.… | 8.4 | M | M_CAIRD_ICE | Ice grows over the deck, ropes and mast; the boat sinks lower |  |
+| 124 | 9:06.6 | **v04** They crawl out on the canvas,… | 3.2 | A | AI_16_CHIP_ICE | From behind: a man lies flat on the iced canvas and chips with a small axe |  |
+| 125 | 9:09.9 | **v04** ″ | 3.2 | M | M_CAIRD_ICE | The deck from close by: ice as thick as a hand over the thin canvas, and nothing under it but the men |  |
+| 126 | 9:13.1 | **v05** It is midnight, after eleven days… | 4.2 | M | M_CAIRD_SEA | Night, far away: one tiny boat, black sea, no horizon | MIDNIGHT |
+| 127 | 9:17.3 | **v05** ″ | 4.2 | A | AI_17_THE_WAVE | From the stern: a dark back at the tiller, a thin pale line across the sky |  |
+| 128 | 9:21.6 | **v06** Then he sees that it is… | 5.9 | A | AI_17_THE_WAVE | Later part: the line is moving. It is foam |  |
+| 129 | 9:27.5 | **v07** It is the biggest he has… | 8.6 | M | M_CAIRD_WAVE | The wave lifts the boat, throws her forward and buries her |  |
+| 130 | 9:36.1 | **v08** They throw the water out with… | 4.9 | A | AI_18_BAIL | Hands, a pot, a box, black water flying past the lens |  |
+| 131 | 9:41.0 | **v08** ″ | 4.9 | M | M_CAIRD_WAVE | Later part: black water. Nothing. Then a mast |  |
+| 132 | 9:45.9 | **v09** She lives.… | 1.4 | M | M_CAIRD_WAVE | Last part: she comes up, streaming, and rolls on |  |
+| 133 | 9:47.4 | **v10** After about sixteen days at sea,… | 3.0 | R | s1919_262 | "In sight of our goal": the boat under the mountains | DRAWING, 1919 |
+| 134 | 9:50.4 | **v10** ″ | 3.0 | R | s1919_263 | "Landing on South Georgia", 1919 picture | DRAWING AND PHOTO COMBINED, 1919 |
+| 135 | 9:53.4 | **v11** Shackleton later wrote about McNish in… | 7.7 | R | s1919_288 | A glacier on South Georgia and still water; the words over the ice | "he showed grit and spirit" |
+| 136 | 10:01.1 | **v12** And about the deck that looked… | 9.7 | M | M_CAIRD_ABOVE | Straight down, morning: the deck from above, torn and patched, and still whole | "We certainly could not have lived... without it" |
+| 137 | 10:10.8 | **s01** Every episode, we follow one decision… | 10.3 | R | 20_caird_today | The real James Caird today; the camera comes round her | THE JAMES CAIRD TODAY |
 
 ## 8 The letter
 
 | # | time | line | s | type | asset | on screen | words on screen |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 136 | 10:21.1 | **l01** They have landed on the wrong… | 5.0 | G | G_SG_MAP | The island from above. A dot on the empty side; small lights on the other; a wall of mountains between | THEY ARE HERE · HELP IS HERE |
-| 137 | 10:26.1 | **l01** ″ | 5.0 | R | s1919_289 | A typical view in South Georgia, real photo |  |
-| 138 | 10:31.1 | **l02** Now McNish takes his own work… | 8.6 | M | M_CAIRD_SIDES | Run backwards: the planks come off one by one |  |
-| 139 | 10:39.7 | **l03** Then he fixes screws from the… | 6.7 | G | G_BOOT | A boot drawn in ink, sole up. Screw points come through, one after another |  |
-| 140 | 10:46.4 | **l04** Shackleton will cross the mountains with… | 8.1 | G | G_THREE_THREE | Six marks part: three to the mountain, three stay by the boat | WORSLEY · CREAN · SHACKLETON |
-| 141 | 10:54.5 | **l05** Before he goes, Shackleton writes a… | 3.8 | G | G_LETTER | An empty page on a box. The first word is written | 16 MAY 1916 · OUR GRAPHIC, HIS WORDS |
-| 142 | 10:58.3 | **l06** "I am about to try and… | 7.9 | G | G_LETTER | The letter, line by line, in plain hand lettering |  |
-| 143 | 11:06.3 | **l07** "I am leaving you in charge… | 6.0 | G | G_LETTER | Everything else fades. This line stays, and the picture holds | "I am leaving you in charge of this party." |
-| 144 | 11:12.2 | **l08** The letter is addressed to Harry… | 3.0 | G | G_LETTER | The camera slides up the page to the name | TO H. McNISH |
-| 145 | 11:15.3 | **l09** If Shackleton does not come back,… | 9.8 | G | G_SG_MAP | A second route: a boat, alone, right round the island, after the winter |  |
-| 146 | 11:25.1 | **l10** On the ice, he had refused… | 7.8 | G | G_THREE_THREE | The mark that once stepped off the rope now stands in front of two others | DECEMBER: REFUSED · MAY: IN CHARGE |
-| 147 | 11:32.8 | **l11** In his book, Shackleton told it… | 12.3 | G | G_NOTHING | The book page again: the name McCarthy appears; the words "in charge" do not | SOUTH, 1919 |
-| 148 | 11:45.1 | **l12** They leave in the middle of… | 5.8 | A | AI_21_MOONLIGHT | Four small figures on moonlit snow. Three go on. One stops |  |
-| 149 | 11:50.9 | **l12** ″ | 5.8 | A | AI_21_MOONLIGHT | Later part: the one who stopped, very small, watching | "He could do no more." |
-| 150 | 11:56.7 | **l13** Thirty-six hours later, three men walk… | 5.5 | R | s1919_296 | Shackleton's own rough map of the crossing, 1919; a light travels along it | 36 HOURS |
-| 151 | 12:02.1 | **l14** A ship goes round to fetch… | 11.0 | R | s1919_279 | The cliffs they came down, real photo; the words over the snow | "The rescue came just in time for him" |
-| 152 | 12:13.2 | **l15** The men on Elephant Island wait… | 4.4 | R | s1919_329 | "Marooned on Elephant Island", the 22 men, real photo | 22 MEN |
-| 153 | 12:17.6 | **l15** ″ | 4.4 | G | G_FOUR_TRIES | Four lines set out for the island. Three bend away. The fourth arrives | 1 · 2 · 3 · 4 |
-| 154 | 12:22.0 | **l15** ″ | 4.4 | R | 15_yelcho | The rescue ship and the boat, August 1916 | AUGUST 1916 |
-| 155 | 12:26.4 | **l16** Everyone who was on that ice… | 5.3 | G | G_28 | Twenty-eight small lights come on, one after another | 28 OF 28 |
-| 156 | 12:31.7 | **l17** But that was only half of… | 9.2 | G | G_ROSS_MAP | The lights shrink to one side of a whole continent; on the far side, ten more | THE ROSS SEA PARTY |
-| 157 | 12:40.9 | **l17** ″ | 9.2 | R | 22_mackintosh | Mackintosh and Spencer-Smith, real photo, then three names build up and hold | ARNOLD SPENCER-SMITH · AENEAS MACKINTOSH · VICTOR HAYWARD |
+| 138 | 10:21.1 | **l01** They have landed on the wrong… | 5.0 | G | G_SG_MAP | The island from above. A dot on the empty side; small lights on the other; a wall of mountains between | THEY ARE HERE · HELP IS HERE |
+| 139 | 10:26.1 | **l01** ″ | 5.0 | R | s1919_289 | A typical view in South Georgia, real photo |  |
+| 140 | 10:31.1 | **l02** Now McNish takes his own work… | 8.6 | M | M_CAIRD_SIDES | Run backwards: the planks come off one by one |  |
+| 141 | 10:39.7 | **l03** Then he fixes screws from the… | 6.7 | G | G_BOOT | A boot drawn in ink, sole up. Screw points come through, one after another |  |
+| 142 | 10:46.4 | **l04** Shackleton will cross the mountains with… | 8.1 | G | G_THREE_THREE | Six marks part: three to the mountain, three stay by the boat | WORSLEY · CREAN · SHACKLETON |
+| 143 | 10:54.5 | **l05** Before he goes, Shackleton writes a… | 3.8 | G | G_LETTER | An empty page on a box. The first word is written | 16 MAY 1916 · OUR GRAPHIC, HIS WORDS |
+| 144 | 10:58.3 | **l06** "I am about to try and… | 7.9 | G | G_LETTER | The letter, line by line, in plain hand lettering |  |
+| 145 | 11:06.3 | **l07** "I am leaving you in charge… | 6.0 | G | G_LETTER | Everything else fades. This line stays, and the picture holds | "I am leaving you in charge of this party." |
+| 146 | 11:12.2 | **l08** The letter is addressed to Harry… | 3.0 | G | G_LETTER | The camera slides up the page to the name | TO H. McNISH |
+| 147 | 11:15.3 | **l09** If Shackleton does not come back,… | 9.8 | G | G_SG_MAP | A second route: a boat, alone, right round the island, after the winter |  |
+| 148 | 11:25.1 | **l10** On the ice, he had refused… | 7.8 | G | G_THREE_THREE | The mark that once stepped off the rope now stands in front of two others | DECEMBER: REFUSED · MAY: IN CHARGE |
+| 149 | 11:32.8 | **l11** In his book, Shackleton told it… | 12.3 | G | G_NOTHING | The book page again: the name McCarthy appears; the words "in charge" do not | SOUTH, 1919 |
+| 150 | 11:45.1 | **l12** They leave in the middle of… | 5.8 | A | AI_21_MOONLIGHT | Four small figures on moonlit snow. Three go on. One stops |  |
+| 151 | 11:50.9 | **l12** ″ | 5.8 | A | AI_21_MOONLIGHT | Later part: the one who stopped, very small, watching | "He could do no more." |
+| 152 | 11:56.7 | **l13** Thirty-six hours later, three men walk… | 5.5 | R | s1919_296 | Shackleton's own rough map of the crossing, 1919; a light travels along it | 36 HOURS |
+| 153 | 12:02.1 | **l14** A ship goes round to fetch… | 11.0 | R | s1919_279 | The cliffs they came down, real photo; the words over the snow | "The rescue came just in time for him" |
+| 154 | 12:13.2 | **l15** The men on Elephant Island wait… | 4.4 | R | s1919_329 | "Marooned on Elephant Island", the 22 men, real photo | 22 MEN |
+| 155 | 12:17.6 | **l15** ″ | 4.4 | G | G_FOUR_TRIES | Four lines set out for the island. Three bend away. The fourth arrives | 1 · 2 · 3 · 4 |
+| 156 | 12:22.0 | **l15** ″ | 4.4 | R | 15_yelcho | The rescue ship and the boat, August 1916 | AUGUST 1916 |
+| 157 | 12:26.4 | **l16** Everyone who was on that ice… | 5.3 | G | G_28 | Twenty-eight small lights come on, one after another | 28 OF 28 |
+| 158 | 12:31.7 | **l17** But that was only half of… | 9.2 | G | G_ROSS_MAP | The lights shrink to one side of a whole continent; on the far side, ten more | THE ROSS SEA PARTY |
+| 159 | 12:40.9 | **l17** ″ | 9.2 | G | G_ROSS_NAMES | The three names come up one by one and hold. No photo: the picture we had was of a ship's rudder | ARNOLD SPENCER-SMITH · AENEAS MACKINTOSH · VICTOR HAYWARD |
 
 ## 9 The list
 
 | # | time | line | s | type | asset | on screen | words on screen |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 158 | 12:50.1 | **d01** Back in Britain, there is a… | 5.0 | G | G_MEDAL | A silver medal turns in dark; light runs round its edge | THE POLAR MEDAL |
-| 159 | 12:55.1 | **d01** ″ | 5.0 | A | AI_22_PEN_LIST | A desk in warm lamplight; a pen above clean paper |  |
-| 160 | 13:00.1 | **d02** Four of the men who were… | 3.6 | R | 03_group | The whole crew again. The photo fades; four empty frames stay. We do not point at anyone in the photo | SECOND USE · 4 LEFT OUT |
-| 161 | 13:03.7 | **d03** John Vincent. Ernest Holness. William Stephenson.… | 7.1 | G | G_LIST | Three names are typed, one by one | JOHN VINCENT · ERNEST HOLNESS · WILLIAM STEPHENSON |
-| 162 | 13:10.8 | **d04** And Harry McNish.… | 1.7 | G | G_LIST | The fourth | HARRY McNISH |
-| 163 | 13:12.5 | **d05** Shackleton's letter is kept in Britain's… | 8.1 | G | G_LIST | The camera rises to the heading | "NOT recommended" · RECONSTRUCTION |
-| 164 | 13:20.6 | **d06** Why? We looked for a reason… | 6.5 | G | G_NOTHING | Pages turn, faster and faster, and stop at white | WHY? |
-| 165 | 13:27.1 | **d07** Cambridge's polar institute says it was… | 4.4 | G | G_ROPE_LINE | The rope from above again: the mark that stepped off |  |
-| 166 | 13:31.5 | **d08** There is a case for Shackleton.… | 7.2 | R | 21_shackleton | Shackleton's portrait, warm light | SECOND USE |
-| 167 | 13:38.7 | **d08** ″ | 7.2 | G | G_ROPE_LINE | One mark steps off; the rest scatter. Then they gather again round one light | "but he threatened unity" |
-| 168 | 13:45.9 | **d09** And there is a case for… | 6.2 | G | G_MEDAL | The silver medal again: this man did get one | DR ALEXANDER MACKLIN |
-| 169 | 13:52.1 | **d09** ″ | 6.2 | R | 20_caird_wellcome | The real boat; the words beside her | SECOND USE · "no-one more deserved recognition" |
-| 170 | 13:58.4 | **r01** On one side of the scales,… | 6.4 | G | G_SCALES | Ink scales. One small weight on the left. On the right: the wall, the sides, the deck, the screws, the letter |  |
-| 171 | 14:04.8 | **r02** Two researchers in Chicago asked people… | 6.8 | G | G_WEEKS | A calendar strip; one plain figure, seen from behind, who never changes | KLEIN & O'BRIEN, 2016 · 201 PEOPLE |
-| 172 | 14:11.6 | **r04** For the worse, a few weeks… | 6.0 | G | G_WEEKS | Down: the line stops after a few weeks. Up: it goes on, and on | WORSE: A FEW WEEKS · BETTER: MANY MORE |
-| 173 | 14:17.6 | **r05** That does not tell us what… | 5.7 | G | G_SCALES | The scales again. They have not moved; now there is an empty chair behind them |  |
+| 160 | 12:50.1 | **d01** Back in Britain, there is a… | 5.0 | G | G_MEDAL | A silver medal turns in dark; light runs round its edge | THE POLAR MEDAL |
+| 161 | 12:55.1 | **d01** ″ | 5.0 | A | AI_22_PEN_LIST | A desk in warm lamplight; a pen above clean paper |  |
+| 162 | 13:00.1 | **d02** Four of the men who were… | 3.6 | R | 03_group | The whole crew again. The photo fades; four empty frames stay. We do not point at anyone in the photo | SECOND USE · 4 LEFT OUT |
+| 163 | 13:03.7 | **d03** John Vincent. Ernest Holness. William Stephenson.… | 7.1 | G | G_LIST | Three names are typed, one by one | JOHN VINCENT · ERNEST HOLNESS · WILLIAM STEPHENSON |
+| 164 | 13:10.8 | **d04** And Harry McNish.… | 1.7 | G | G_LIST | The fourth | HARRY McNISH |
+| 165 | 13:12.5 | **d05** Shackleton's letter is kept in Britain's… | 8.1 | G | G_LIST | The camera rises to the heading | "NOT recommended" · RECONSTRUCTION |
+| 166 | 13:20.6 | **d06** Why? We looked for a reason… | 6.5 | G | G_NOTHING | Pages turn, faster and faster, and stop at white | WHY? |
+| 167 | 13:27.1 | **d07** Cambridge's polar institute says it was… | 4.4 | G | G_ROPE_LINE | The rope from above again: the mark that stepped off |  |
+| 168 | 13:31.5 | **d08** There is a case for Shackleton.… | 7.2 | R | 21_shackleton | Shackleton's portrait, warm light | SECOND USE |
+| 169 | 13:38.7 | **d08** ″ | 7.2 | G | G_ROPE_LINE | One mark steps off; the rest scatter. Then they gather again round one light | "but he threatened unity" |
+| 170 | 13:45.9 | **d09** And there is a case for… | 6.2 | G | G_MEDAL | The silver medal again: this man did get one | DR ALEXANDER MACKLIN |
+| 171 | 13:52.1 | **d09** ″ | 6.2 | R | 20_caird_wellcome | The real boat; the words beside her | SECOND USE · "no-one more deserved recognition" |
+| 172 | 13:58.4 | **r01** On one side of the scales,… | 6.4 | G | G_SCALES | Ink scales. One small weight on the left. On the right: the wall, the sides, the deck, the screws, the letter |  |
+| 173 | 14:04.8 | **r02** Two researchers in Chicago asked people… | 6.8 | G | G_WEEKS | A calendar strip; one plain figure, seen from behind, who never changes | KLEIN & O'BRIEN, 2016 · 201 PEOPLE |
+| 174 | 14:11.6 | **r04** For the worse, a few weeks… | 6.0 | G | G_WEEKS | Down: the line stops after a few weeks. Up: it goes on, and on | WORSE: A FEW WEEKS · BETTER: MANY MORE |
+| 175 | 14:17.6 | **r05** That does not tell us what… | 5.7 | G | G_SCALES | The scales again. They have not moved; now there is an empty chair behind them |  |
 
 ## 10 What was left
 
 | # | time | line | s | type | asset | on screen | words on screen |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 174 | 14:23.3 | **w01** McNish moved to New Zealand, and… | 6.2 | R | wellington_docks | Old Wellington wharves (to find; fallback: AI_23 first seconds) | WELLINGTON, NEW ZEALAND |
-| 175 | 14:29.5 | **w02** He had no money. Sometimes he… | 5.9 | A | AI_23_WHARF_SHED | A dark wharf shed in the rain, a tarpaulin moving in the wind. Nobody |  |
-| 176 | 14:35.5 | **w04** Near the end, in a home… | 6.2 | A | AI_23_WHARF_SHED | Later part: slow move past an empty bed by a window |  |
-| 177 | 14:41.7 | **w06** "Shackleton killed my cat."… | 4.8 | R | 06_cat_b | The cat, alone in the dark frame | CALLBACK · "Shackleton killed my cat." |
-| 178 | 14:46.5 | **w07** But this is the same man… | 7.5 | A | AI_11_PAW_PRINTS | The paw prints, before the wind | CALLBACK · "I knew it was impossible" |
-| 179 | 14:53.9 | **w08** Perhaps the pain grew with the… | 6.2 | G | G_TWO_LINES | The two sentences side by side, fifteen years apart | 1915 · 1930 |
-| 180 | 15:00.1 | **w09** Harry McNish died in September nineteen… | 11.3 | G | G_FUNERAL | Drawn from above: a warship in the harbour; sailors come ashore and walk in two lines | WELLINGTON, 1930 |
-| 181 | 15:11.4 | **w10** Then, for almost thirty years, nothing… | 5.5 | G | G_GRAVE_YEARS | Grass, seasons passing, no stone | 1930 → 1959 |
-| 182 | 15:16.9 | **w11** Now there is a stone. And… | 3.5 | R | 19_grave | The real headstone |  |
-| 183 | 15:20.4 | **w11** ″ | 3.5 | R | 19_grave_cat | The bronze cat on top; light moves over it |  |
-| 184 | 15:24.0 | **w12** And in January two thousand and… | 9.3 | G | G_MEDAL | Another medal turns into the light: plainly not the King's | JANUARY 2026 |
-| 185 | 15:33.2 | **w13** They gave it to Harry McNish.… | 5.1 | R | 04_mcnish_small | His small portrait beside the medal's light | SECOND USE |
-| 186 | 15:38.4 | **w14** It is not the King's medal.… | 4.3 | G | G_MEDAL | The first medal, still in its box |  |
-| 187 | 15:42.7 | **w14** ″ | 4.3 | G | G_REWIND | REWIND, 3 s: medal, list, letter, wave, deck, march, rope |  |
+| 176 | 14:23.3 | **w01** McNish moved to New Zealand, and… | 6.2 | G | G_NZ_MAP | From the ice to New Zealand: a small light in Wellington | WELLINGTON, NEW ZEALAND |
+| 177 | 14:29.5 | **w02** He had no money. Sometimes he… | 5.9 | A | AI_23_WHARF_SHED | A dark wharf shed in the rain, a tarpaulin moving in the wind. Nobody |  |
+| 178 | 14:35.5 | **w04** Near the end, in a home… | 6.2 | A | AI_23_WHARF_SHED | Later part: slow move past an empty bed by a window |  |
+| 179 | 14:41.7 | **w06** "Shackleton killed my cat."… | 4.8 | R | 06_cat_b | The cat, alone in the dark frame | CALLBACK · "Shackleton killed my cat." |
+| 180 | 14:46.5 | **w07** But this is the same man… | 7.5 | A | AI_11_PAW_PRINTS | The paw prints, before the wind | CALLBACK · "I knew it was impossible" |
+| 181 | 14:53.9 | **w08** Perhaps the pain grew with the… | 6.2 | G | G_TWO_LINES | The two sentences side by side, fifteen years apart | 1915 · 1930 |
+| 182 | 15:00.1 | **w09** Harry McNish died in September nineteen… | 11.3 | G | G_FUNERAL | Drawn from above: a warship in the harbour; sailors come ashore and walk in two lines | WELLINGTON, 1930 |
+| 183 | 15:11.4 | **w10** Then, for almost thirty years, nothing… | 5.5 | G | G_GRAVE_YEARS | Grass, seasons passing, no stone | 1930 → 1959 |
+| 184 | 15:16.9 | **w11** Now there is a stone. And… | 3.5 | R | 19_grave | The real headstone |  |
+| 185 | 15:20.4 | **w11** ″ | 3.5 | R | 19_grave_cat | The bronze cat on top; light moves over it |  |
+| 186 | 15:24.0 | **w12** And in January two thousand and… | 9.3 | G | G_MEDAL | Another medal turns into the light: plainly not the King's | JANUARY 2026 |
+| 187 | 15:33.2 | **w13** They gave it to Harry McNish.… | 5.1 | R | 04_mcnish_small | His small portrait beside the medal's light | SECOND USE |
+| 188 | 15:38.4 | **w14** It is not the King's medal.… | 4.3 | G | G_MEDAL | The first medal, still in its box |  |
+| 189 | 15:42.7 | **w14** ″ | 4.3 | G | G_REWIND | REWIND, 3 s: medal, list, letter, wave, deck, march, rope |  |
 
 ## 11 Close
 
 | # | time | line | s | type | asset | on screen | words on screen |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 188 | 15:47.0 | **z01** So go back to the ice,… | 4.7 | A | AI_01_ROPE_DROPS | The opening shot again, slower | CALLBACK |
-| 189 | 15:51.7 | **z02** He is in pain. He is… | 7.1 | A | AI_04_LINE_WAITS | Unused seconds: his back, the waiting line | CALLBACK |
-| 190 | 15:58.8 | **z03** Four months later, he builds the… | 5.6 | R | 14_launch | The real launch again: the boat he decked goes into the sea | SECOND USE |
-| 191 | 16:04.4 | **z04** Shackleton saw both of those things.… | 6.3 | A | AI_22_PEN_LIST | Later part: the pen comes down to the paper, and stops |  |
-| 192 | 16:10.7 | **z05** He defied you. Then he helped… | 8.9 | G | G_LIST | A clean list, one empty line, a pen lying beside it. It waits for you | DOES HE GET THE MEDAL? |
+| 190 | 15:47.0 | **z01** So go back to the ice,… | 4.7 | A | AI_01_ROPE_DROPS | The opening shot again, slower | CALLBACK |
+| 191 | 15:51.7 | **z02** He is in pain. He is… | 7.1 | A | AI_04_LINE_WAITS | Unused seconds: his back, the waiting line | CALLBACK |
+| 192 | 15:58.8 | **z03** Four months later, he builds the… | 5.6 | R | 14_launch | The real launch again: the boat he decked goes into the sea | SECOND USE |
+| 193 | 16:04.4 | **z04** Shackleton saw both of those things.… | 6.3 | A | AI_22_PEN_LIST | Later part: the pen comes down to the paper, and stops |  |
+| 194 | 16:10.7 | **z05** He defied you. Then he helped… | 8.9 | G | G_LIST | A clean list, one empty line, a pen lying beside it. It waits for you | DOES HE GET THE MEDAL? |
 
 ## Ledger
 
@@ -308,7 +310,6 @@ the recorded voice (`voice/timeline_en_v1.csv`); run it again after any change t
 | 20_caird_today | 1 |
 | 20_caird_wellcome | 2 |
 | 21_shackleton | 2 |
-| 22_mackintosh | 1 |
 | AI_01_ROPE_DROPS | 3 |
 | AI_02_BOOTS_STOP | 2 |
 | AI_03_BOW_GRINDS | 2 |
@@ -318,8 +319,8 @@ the recorded voice (`voice/timeline_en_v1.csv`); run it again after any change t
 | AI_10_NAILS_WATER | 2 |
 | AI_11_PAW_PRINTS | 2 |
 | AI_13_DIARY_LAMP | 2 |
-| AI_15_CANVAS_FIRE | 1 |
-| AI_16_CHIP_ICE | 2 |
+| AI_15_CANVAS_FIRE | 2 |
+| AI_16_CHIP_ICE | 1 |
 | AI_17_THE_WAVE | 2 |
 | AI_18_BAIL | 1 |
 | AI_21_MOONLIGHT | 2 |
@@ -344,12 +345,14 @@ the recorded voice (`voice/timeline_en_v1.csv`); run it again after any change t
 | G_MEDAL | 4 |
 | G_NEW_SHIP | 1 |
 | G_NOTHING | 3 |
+| G_NZ_MAP | 1 |
 | G_PARTS | 1 |
 | G_QUOTE | 2 |
 | G_REWIND | 1 |
 | G_REWIND_DATE | 1 |
 | G_ROPE_LINE | 5 |
 | G_ROSS_MAP | 1 |
+| G_ROSS_NAMES | 1 |
 | G_SCALES | 2 |
 | G_SEA_ROUTE | 1 |
 | G_SG_MAP | 2 |
@@ -365,8 +368,8 @@ the recorded voice (`voice/timeline_en_v1.csv`); run it again after any change t
 | G_WEEKS | 2 |
 | M_CAIRD_ABOVE | 1 |
 | M_CAIRD_BEACH | 1 |
-| M_CAIRD_DECK | 1 |
-| M_CAIRD_ICE | 1 |
+| M_CAIRD_DECK | 2 |
+| M_CAIRD_ICE | 2 |
 | M_CAIRD_INSIDE | 1 |
 | M_CAIRD_LIGHT | 1 |
 | M_CAIRD_SEA | 5 |
@@ -406,4 +409,3 @@ the recorded voice (`voice/timeline_en_v1.csv`); run it again after any change t
 | s1919_289 | 1 |
 | s1919_296 | 1 |
 | s1919_329 | 1 |
-| wellington_docks | 1 |

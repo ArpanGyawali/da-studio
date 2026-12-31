@@ -39,7 +39,7 @@ Nobody photographed the refusal, the voyage, or the letter. There, we draw, map,
 | 19 | The grave, and the bronze cat on it (2,592 x 3,872) | Commons: Harry McNeish Gravestone.jpg, and Harry McNeish Gravestone cat.jpg | Any use, with credit to "Nigel Cross" | 1 | w10, w11, cat Short |
 | 20 | The real James Caird today, at Dulwich College | Commons: The James Caird (15947298659).jpg (David Stanley, **CC BY 2.0**); Shackleton's boat. Wellcome M0000981.jpg (**CC BY 4.0**) | as stated | 1 | v12, d08 |
 | 21 | Shackleton, portrait (3,355 px) | Commons: Shack-endurance.png | PD-Australia; US tag missing | 1, check | o08 |
-| 22 | Mackintosh and Spencer-Smith on the sledge | *South*, Project Gutenberg, image 083 | as item 1 | 1 | l17. Both are alive in it; both later died. Use with care |
+| 22 | **Do not use.** Labelled as Mackintosh and Spencer-Smith, but the file (image 083) shows the smashed rudder of the Aurora (checked 31 Dec 2026) | *South*, Project Gutenberg | as item 1 | - | l17 now uses a names graphic |
 
 ## 2. Maps
 | Map | Where | Rights |

@@ -62,3 +62,6 @@ Sources:
 - Andrew Leachman, "Harry McNish: An insight into Shackleton's Carpenter", New Zealand Antarctic Society
 - NZ Herald, 16 January 2006; Afloat.ie, 1 February 2026
 - Klein & O'Brien (2016), "The Tipping Point of Moral Change", *Social Cognition*
+
+## Map data (31 Dec 2026)
+- Coastline and ice shelves in our maps: Natural Earth 1:10m, public domain, naturalearthdata.com. Cut to size by `visuals/coast.py`. No credit is required.
