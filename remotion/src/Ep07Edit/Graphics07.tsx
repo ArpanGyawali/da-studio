@@ -146,7 +146,7 @@ export const Cracks: React.FC<{ u: number; from?: "right" | "mid"; wide?: number
   return (
     <Svg>
       {all.map((c, i) => {
-        const v = interpolate(u, [c.a, Math.min(1, c.a + 0.5)], [0, 1], clamp);
+        const v = interpolate(u, [Math.min(c.a, 0.65), Math.min(1, c.a + 0.5)], [0, 1], clamp);
         return v <= 0 ? null : <path key={i} d={c.d} pathLength={1} fill="none" stroke="#20384C" strokeWidth={c.w * wide * (0.3 + 0.7 * v)} strokeLinejoin="round" strokeDasharray="1 1" strokeDashoffset={1 - v} />;
       })}
     </Svg>
@@ -379,7 +379,7 @@ export const Title07: React.FC = () => {
   return (
     <AbsoluteFill style={{ opacity: o }}>
       <AbsoluteFill style={{ background: "linear-gradient(0deg, rgba(5,9,14,0.72), rgba(5,9,14,0) 55%)" }} />
-      <div style={{ position: "absolute", left: 90, bottom: 120, fontFamily: DISPLAY_FONT, fontWeight: 900, fontSize: 150, lineHeight: 1.0, color: "#fff", transform: `scale(${1 + 0.03 * t})`, transformOrigin: "0 100%", textShadow: "0 6px 34px rgba(0,0,0,0.7)" }}>
+      <div style={{ position: "absolute", left: 90, bottom: 190, fontFamily: DISPLAY_FONT, fontWeight: 900, fontSize: 150, lineHeight: 1.0, color: "#fff", transform: `scale(${1 + 0.03 * t})`, transformOrigin: "0 100%", textShadow: "0 6px 34px rgba(0,0,0,0.7)" }}>
         The man<br />who said <span style={{ color: "#FFB44A" }}>no</span>
       </div>
     </AbsoluteFill>
@@ -392,10 +392,10 @@ export const Portrait: React.FC<{ say: string; w: W }> = ({ say, w }) => {
   return (
     <AbsoluteFill style={{ background: "#0C1118" }}>
       <Img src={staticFile(B + "photos/03_group.jpg")} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", filter: "blur(16px) brightness(0.42) sepia(0.2)", transform: `scale(${1.15 + 0.05 * (t / L)})` }} />
-      <div style={{ position: "absolute", left: 350, top: 190, height: 700, transform: `scale(${mix(0.96, 1.03, t / L)}) rotate(-1.6deg)`, padding: 18, background: "#EFE9DB", boxShadow: "0 30px 80px rgba(0,0,0,0.7)", boxSizing: "border-box" }}>
+      <div style={{ position: "absolute", left: 290, top: 190, height: 700, transform: `scale(${mix(0.96, 1.03, t / L)}) rotate(-1.6deg)`, padding: 18, background: "#EFE9DB", boxShadow: "0 30px 80px rgba(0,0,0,0.7)", boxSizing: "border-box" }}>
         <Img src={staticFile(B + "photos/04_mcnish_small.jpg")} style={{ height: "100%", display: "block" }} />
       </div>
-      <div style={{ position: "absolute", left: 1010, top: 420 }}>
+      <div style={{ position: "absolute", left: 1075, top: 420 }}>
         <div style={{ fontFamily: DISPLAY_FONT, fontWeight: 900, fontSize: 104, color: "#fff", ...reveal(r(at, 0.35)) }}>{a.replace("HARRY", "Harry")}</div>
         <div style={{ fontFamily: DATA_FONT, fontWeight: 600, fontSize: 46, letterSpacing: 9, marginTop: 14, color: "#FFB44A", ...reveal(r(at + 0.3, 0.35)) }}>{b}</div>
       </div>

@@ -9,6 +9,8 @@ import { B, GFX, Portrait, Title07, type W } from "./Graphics07";
 
 // Episode 07, Harry McNish. The cut is data: episodes/07-mcnish-endurance/edit/build_cut.py writes cut07.json from the shot list and
 // the voice timing. "Ep07-Episode" is the picture alone. "Ep07-Check" adds the narration as sound and as a strip under the picture.
+// tall photos: which part of the height is shown
+const POS: Record<string, string> = { "21_shackleton": "50% 6%" };
 type KB = [number, number, number][];
 type Shot = { n: number; line: string; from: number; to: number; type: "A" | "R" | "M" | "G"; asset: string; k: number; say: string; in?: number; rate?: number; ok?: boolean; kb?: KB; clip?: string; w: W };
 const cut = cutJson as unknown as { voice: string; frames: number; shots: Shot[]; lines: [string, number, number, string][] };
@@ -34,7 +36,7 @@ const Picture: React.FC<{ s: Shot }> = ({ s }) => {
   }
   if (!s.ok) return <Todo s={s} />;
   if (s.asset === "04_mcnish_small") return <Portrait say={s.say} w={s.w} />;
-  if (s.type === "R") return <Frame kb={s.kb}><Img src={staticFile(`${B}photos/${s.asset}.jpg`)} style={{ width: "100%", height: "100%", objectFit: "cover", filter: "contrast(1.05) sepia(0.08)" }} /></Frame>;
+  if (s.type === "R") return <Frame kb={s.kb}><Img src={staticFile(`${B}photos/${s.asset}.jpg`)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: POS[s.asset] ?? "50% 50%", filter: "contrast(1.05) sepia(0.08)" }} /></Frame>;
   return <Frame kb={s.kb}><ClipVideo src={staticFile(s.type === "M" ? `${B}d3/${s.clip}.mp4` : `${B}flow/${s.asset}.mp4`)} trimBefore={Math.round((s.in ?? 0) * FPS)} playbackRate={s.rate ?? 1} /></Frame>;
 };
 

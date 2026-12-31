@@ -18,22 +18,28 @@ for l in (E / "shots_rows.txt").read_text(encoding="utf-8").splitlines():
         p = [x.strip() for x in l.split(" | ", 4)]; p[-1] = p[-1].rstrip("|").strip(); p += [""] * (5 - len(p)); rows.setdefault(p[0], []).append(p[1:])
 
 # (line, row) -> the words the row starts on
-CUE = {("o01", 2): "and one of them", ("o12", 1): "this is the man", ("m04", 1): "to perform", ("m04", 2): "in the boats",("m12", 1): "he will need"}
+CUE = {("o01", 1): "a line of men", ("o01", 2): "wooden boat", ("o01", 3): "and one of them", ("o12", 1): "this is the man", ("m04", 1): "to perform", ("m04", 2): "in the boats",("m12", 1): "he will need"}
 # (line, row) -> clip: (from second, last clean second) · photo: [[scale, x, y], [scale, x, y]]
 SPEC = {
-    ("o01", 0): (0, 3), ("o01", 1): (0, 3), ("o01", 2): (5.4, 8.4), ("o02", 0): (0, 2.9), ("o02", 1): (4.9, 7.8), ("o03", 0): (3, 4.6), ("o04", 0): (0, 5.2), ("o09", 0): (8.3, 11.9),
+    ("o01", 0): (0, 3), ("o01", 1): (0, 3), ("o01", 2): (2.5, 4.7), ("o01", 3): (5.4, 8.4), ("o02", 0): (0, 2.9), ("o02", 1): (4.9, 7.8), ("o03", 0): (3, 4.6), ("o04", 0): (0, 5.2), ("o09", 0): (8.3, 11.9),
     ("o12", 0): (0, 4), ("o12", 1): (7.6, 9.8), ("m02", 1): (0, 3.6), ("m03", 1): (3.6, 6.4), ("m04", 0): (6.4, 10), ("t04", 0): (1, 4.1), ("t05", 0): (6.7, 10.6), ("c05", 0): (1.9, 10.9),
     ("c06", 0): (0, 3.1), ("p05", 1): (9.6, 11.9), ("f06", 0): (4.5, 6.2), ("e11", 0): (0, 3.5), ("e11", 2): (5.8, 7.2), ("v04", 0): (0, 3.1), ("v05", 1): (0, 6), ("v06", 0): (6, 12), ("v08", 0): (5.6, 7.8),
     ("l12", 0): (0, 4), ("l12", 1): (4, 8), ("d01", 1): (6.4, 11.9), ("z04", 0): (0, 5.5), ("w02", 0): (1.9, 6.5), ("w04", 0): (6.5, 11.9), ("w07", 0): (1.9, 10.9), ("z01", 0): (0.6, 4.4), ("z02", 0): (0, 5.2),
-    ("o05", 0): [[1.35, .75, .5], [1.35, .45, .55]], ("o05", 1): [[1.9, .5, .52], [2.0, .3, .55]], ("m11", 0): [[2.4, .52, .5], [2.4, .33, .54]], ("o08", 0): [[1, .5, .25], [1.12, .5, .22]],
+    ("o05", 0): [[1.35, .75, .5], [1.35, .45, .55]], ("o05", 1): [[1.9, .5, .52], [2.0, .3, .55]], ("m11", 0): [[2.4, .52, .5], [2.4, .33, .54]], ("o08", 0): [[1, .5, .5], [1.12, .5, .42]],
     ("o10", 1): [[1, .4, .5], [1.15, .3, .6]], ("m01", 0): [[1.1, .7, .6], [1.25, .4, .65]], ("m03", 0): [[1.1, .45, .5], [1.25, .35, .55]], ("m06", 0): [[1.25, .5, .45], [1, .5, .5]],
     ("m07", 0): [[1.05, .6, .5], [1.2, .38, .5]], ("m12", 0): [[1, .5, .62], [1.1, .5, .6]], ("m10", 0): [[1.35, .3, .4], [1.35, .7, .4]], ("c01", 0): [[1.1, .5, .3], [1.9, .45, .34]], ("c02", 0): [[2.0, .43, .35], [2.3, .43, .35]],
     ("b06", 1): [[1, .5, .6], [1.12, .5, .6]], ("d09", 1): [[1.12, .5, .6], [1, .5, .6]], ("l15", 0): [[1.3, .25, .5], [1.3, .75, .5]], ("l15", 2): [[1, .5, .5], [1.3, .65, .4]],
     ("w11", 0): [[1.1, .5, .2], [1.25, .5, .2]], ("w11", 1): [[1.05, .5, .68], [1.2, .5, .68]],
 }
 # low crop for the clip whose ropes go up into the sky
-CROP = {"AI_03_BOW_GRINDS": [[1.28, .5, .72], [1.34, .5, .74]]}
-D3 = {("o07", 0): "boats_turn", ("o07", 1): "boats_low", ("o07", 2): "boats_water", ("m12", 1): "sea_foot"}
+CROP = {("o01", 2): [[2.0, .53, .5], [2.2, .5, .53]], "AI_03_BOW_GRINDS": [[1.28, .5, .72], [1.34, .5, .74]]}
+# 3D scenes: line.row scene (visuals/blender/scenes.py)
+D3 = {(k[:3], int(k[4:])): v for k, v in re.findall(r"(\S+) (\S+)", """
+o07.0 boats_turn o07.1 boats_low o07.2 boats_water m12.1 sea_foot t04.1 wall_up t07.0 wall_hold b04.0 sides_up
+b05.0 seam_fill b06.0 caird_turn f06.1 seam_open f07.0 hull_gaps e06.0 beach e11.1 canvas_stiff e12.0 spine
+e13.0 deck_build e14.0 light_deck e17.1 surf_roll v01.0 sea_high v01.1 sea_down v02.0 inside v03.0 ice_grow
+v04.1 ice_deck v05.0 night_far v07.0 wave_lift v08.1 after v09.0 lives v12.0 above l02.0 sides_off
+""")}
 PHOTO = {"wellington_docks": None}
 
 def at(line, phrase):
@@ -59,7 +65,7 @@ for line in text:
         if typ == "A":
             t0, t1 = sp or (0, 99); rate = min(1, (t1 - t0) / L); o |= {"in": t0, "rate": round(max(rate, .5), 3), "ok": (PUB / f"flow/{asset}.mp4").exists()}
             if rate < .8: audit.append(f"#{n} {line} {asset}: {L:.1f} s asked, {t1 - t0:.1f} s clean")
-            if asset in CROP: o["kb"] = CROP[asset]
+            if c := CROP.get((line, k), CROP.get(asset)): o["kb"] = c
         elif typ == "R":
             o |= {"kb": sp or [[1, .5, .5], [1.1, .5, .5]], "ok": (PUB / f"photos/{asset}.jpg").exists()}
         elif typ == "M":

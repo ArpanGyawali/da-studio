@@ -3,6 +3,7 @@
 # s1919_NNN = footage/south1919/leafNNN.jpg (plates of the 1919 book) · other R keys = footage/photos/ · times are added by build_shots.py
 o01 | A | AI_01_ROPE_DROPS | FRAME 0 = the thumbnail, moving. Low and close on the scarred bow; a rope pulled tight, a mittened hand on it |
 o01 | A | AI_02_BOOTS_STOP | A line of boots leans and pushes through deep wet snow |
+o01 | A | AI_03_BOW_GRINDS | Tight on the sledge runners grinding over the ice, the hull above them |
 o01 | A | AI_02_BOOTS_STOP | Later part: one pair of boots stops. The others go on a step |
 o02 | A | AI_03_BOW_GRINDS | The boat's bottom grinds up over a sharp ridge of ice |
 o02 | A | AI_03_BOW_GRINDS | Later part: the bow tips and drops hard; splinters |
