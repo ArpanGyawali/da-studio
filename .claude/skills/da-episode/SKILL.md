@@ -86,3 +86,5 @@ timeline and switches to the real one when the voice is back. Do not wait for on
 - Something would be published immediately, deleted, paid for, or downloaded from the web.
 - Two good options differ in taste, not in correctness (title pick, thumbnail pick, launch date).
 - A YouTube rule is at stake.
+
+- **Comments:** after anything goes live, and whenever the creator says "comment" or "reply", run `da-comments` (own comment where missing, replies to viewers, YouTube and Facebook only).

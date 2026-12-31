@@ -120,3 +120,6 @@ Comment replies are drafted for the creator; each posted reply needs their yes.
 
 ## Replacing a Short that failed (25 Dec 2026)
 Judge at 24 h by "stayed to watch" (under 60 % = weak). Never delete first: publish the new version as a new Short, then set the old one to private. Scheduled Shorts that have not gone out are swapped by replacing the file in a new upload with the same slot, then removing the old scheduled item. Reels follow the same day and time. The creator may choose to change titles and thumbnails by hand; give the exact title text and file names.
+
+## Comments (31 Dec 2026)
+The comment round (our own comment on every live item, replies to viewers) has its own skill: `da-comments`. Run it after each Short or Reel goes live. No comments from us on Instagram.
