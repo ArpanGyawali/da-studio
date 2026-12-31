@@ -110,9 +110,6 @@ def sledge(parent):
         K.line("runner", [Vector((x, sd * .36, z)) for x, z in ((-2.3, .03), (-1, .03), (1.2, .03), (2.0, .05), (2.35, .16), (2.5, .36))], .035, w, e)
         for x in (-1.8, -.9, 0, .9, 1.8): K.prim("cylinder", w, None, None, e, radius=.026, depth=.24, location=(x, sd * .36, .14))
     for x in (-1.8, -.9, 0, .9, 1.8): K.prim("cube", w, (.10, 1.0, .045), None, e, size=1, location=(x, 0, .27))
-    rope = K.mat("rope", (.30, .22, .12), .95)
-    for x in (-1.35, 1.35):   # lashings over the boat
-        s = x / L2; K.line("lash", [Vector((x, sd * (point(s, v).y + .02), point(s, v).z + .28)) for sd, v in ((-1, .35), (-1, .7), (-1, 1.0))] + [Vector((x, 0, 1.34))] + [Vector((x, sd * (point(s, v).y + .02), point(s, v).z + .28)) for sd, v in ((1, 1.0), (1, .7), (1, .35))], .014, rope, e)
     return e
 
 
@@ -145,10 +142,10 @@ def snowfield(size=60, n=220, hole=None):
 
 def boots(at, turn=0.):
     """A pair of tall soft boots, for scale."""
-    e = K.empty("boots"); e.location = at; e.rotation_euler = (0, 0, turn); m = K.mat("leather", (.055, .036, .022), .7, bump=.4, bump_scale=14)
+    e = K.empty("boots"); e.location = at; e.rotation_euler = (0, 0, turn); m = fine(K.mat("leather", (.055, .036, .022), .7, bump=.4, bump_scale=14), .01)
     for sd in (1, -1):
         K.prim("uv_sphere", m, (.155, .062, .058), (0, 0, sd * .12), e, radius=1, location=(.05, sd * .11, .055)); K.prim("cone", m, None, None, e, radius1=.062, radius2=.078, depth=.36, location=(-.05, sd * .105, .23)); K.prim("uv_sphere", m, (.066, .064, .06), None, e, radius=1, location=(-.05, sd * .105, .06))
-        K.prim("torus", K.mat("fur", (.30, .24, .17), 1, bump=1, bump_scale=40), None, None, e, major_radius=.074, minor_radius=.02, location=(-.05, sd * .105, .405))
+        K.prim("torus", fine(K.mat("fur", (.30, .24, .17), 1, bump=1, bump_scale=40), .01), None, None, e, major_radius=.074, minor_radius=.02, location=(-.05, sd * .105, .405))
     return e
 
 
@@ -174,10 +171,10 @@ class Sea:
                 else: lk(v, q.inputs[i])
             return q.outputs[0]
         # how white: where the water breaks, eaten away by torn, lacy holes; nothing at all where it does not break
-        f = math_("ADD", math_("MULTIPLY_ADD", at.outputs["Fac"], 1.0, -.30), math_("MULTIPLY", math_("SUBTRACT", big.outputs["Fac"], .5), 2.1)); f = math_("SUBTRACT", f, math_("MULTIPLY", lace.outputs["Distance"], .55)); f = math_("MULTIPLY", f, math_("MINIMUM", math_("MULTIPLY", at.outputs["Fac"], 4.0), 1.0))
-        rp = N("ValToRGB"); rp.color_ramp.elements[0].position = .06; rp.color_ramp.elements[1].position = .34; lk(f, rp.inputs[0]); white = math_("MULTIPLY", rp.outputs[0], math_("MULTIPLY_ADD", small.outputs["Fac"], .9, .40)); white = math_("MINIMUM", white, 1.0)
+        f = math_("ADD", math_("MULTIPLY_ADD", at.outputs["Fac"], 1.0, -.30), math_("MULTIPLY", math_("SUBTRACT", big.outputs["Fac"], .5), 2.1)); f = math_("SUBTRACT", f, math_("MULTIPLY", lace.outputs["Distance"], 1.15)); f = math_("MULTIPLY", f, math_("MINIMUM", math_("MULTIPLY", at.outputs["Fac"], 4.0), 1.0))
+        rp = N("ValToRGB"); rp.color_ramp.elements[0].position = .05; rp.color_ramp.elements[1].position = .78; lk(f, rp.inputs[0]); white = math_("MULTIPLY", rp.outputs[0], math_("MULTIPLY_ADD", small.outputs["Fac"], .9, .40)); white = math_("MINIMUM", white, 1.0)
         mx = N("Mix"); mx.data_type = "RGBA"; lk(white, mx.inputs[0]); mx.inputs[6].default_value = (*color, 1); mx.inputs[7].default_value = (.60, .66, .70, 1); lk(mx.outputs[2], b.inputs["Base Color"]); lk(math_("MULTIPLY_ADD", white, .70, .17), b.inputs["Roughness"])   # .17: a mirror-smooth sea sparkles like salt
-        old = b.inputs["Normal"].links[0].from_socket; chop = N("TexNoise", Scale=.75, Detail=4); lk(tc.outputs["Object"], chop.inputs["Vector"]); b1 = N("Bump", Strength=.35, Distance=.45); lk(chop.outputs["Fac"], b1.inputs["Height"]); lk(old, b1.inputs["Normal"]); b2 = N("Bump", Strength=.8, Distance=.10); lk(math_("MULTIPLY", white, small.outputs["Fac"]), b2.inputs["Height"]); lk(b1.outputs["Normal"], b2.inputs["Normal"]); lk(b2.outputs["Normal"], b.inputs["Normal"])
+        old = b.inputs["Normal"].links[0].from_socket; chop = N("TexNoise", Scale=.75, Detail=4); lk(tc.outputs["Object"], chop.inputs["Vector"]); b1 = N("Bump", Strength=.35, Distance=.45); lk(chop.outputs["Fac"], b1.inputs["Height"]); lk(old, b1.inputs["Normal"]); b2 = N("Bump", Strength=.35, Distance=.06); lk(math_("MULTIPLY", white, small.outputs["Fac"]), b2.inputs["Height"]); lk(b1.outputs["Normal"], b2.inputs["Normal"]); lk(b2.outputs["Normal"], b.inputs["Normal"])
         s.o = K.obj("sea", np.stack([s.X, s.Y, 0 * s.X], 1), [(i * n + j, (i + 1) * n + j, (i + 1) * n + j + 1, i * n + j + 1) for i in range(n - 1) for j in range(n - 1)], m, True); s.o.data.attributes.new("foam", "FLOAT", "POINT")
 
     @staticmethod
@@ -192,7 +189,7 @@ class Sea:
         return go
 
     def at(s, x, y, t):
-        x, y = np.atleast_1d(x).astype(float), np.atleast_1d(y).astype(float); q = s.k * (np.outer(x, s.dx) + np.outer(y, s.dy)) - s.w * t + s.p; z = (s.a * np.sin(q)).sum(1); c = s.a * np.cos(q); hx, hy = -.75 * (c * s.dx).sum(1), -.75 * (c * s.dy).sum(1); f = np.clip((s.a * s.k * np.sin(q)).sum(1) * 1.5 - .72, 0, 1)
+        x, y = np.atleast_1d(x).astype(float), np.atleast_1d(y).astype(float); q = s.k * (np.outer(x, s.dx) + np.outer(y, s.dy)) - s.w * t + s.p; z = (s.a * np.sin(q)).sum(1); c = s.a * np.cos(q); hx, hy = -.75 * (c * s.dx).sum(1), -.75 * (c * s.dy).sum(1); f = np.clip((s.a * s.k * np.sin(q)).sum(1) * 1.5 - .90, 0, 1)
         if s.ridge: rz, rf, rx = s.ridge(x, y, t); z = z * (1 - .35 * (rz > 1)) + rz; f = np.maximum(f, rf); hx = hx + rx
         return x + hx, y + hy, z, f
 

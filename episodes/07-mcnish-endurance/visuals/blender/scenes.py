@@ -99,9 +99,9 @@ def night(power=1.1, sky=.10): K.world((.10, .17, .30), sky); sun((math.radians(
 def shingle(size=70, n=260):
     """A stony beach with old snow in patches; behind it the land goes up. Loose stones lie near the boat."""
     def h(x, y): return .05 * K.noise.noise(Vector((x, y, 0)) * 2.2) + .03 * K.noise.noise(Vector((x, y, 0)) * 7) + (.10 * max(0, y - 6) + 5.5 * max(0, (y - 16) / 18) ** 1.3 * (1 + .8 * K.noise.noise(Vector((x, y, 0)) * .16)) if y > 6 else 0) - .02
-    m = stones(); r = random.Random(31); rocks = []
+    m = stones(); rk = grain("rock", (.125, .122, .116), (.050, .050, .053), (1.6, 1.6, 1.6), .85, .6); r = random.Random(31); rocks = []
     for i in range(5):
-        o = K.prim("ico_sphere", m, None, None, None, subdivisions=3, radius=1)
+        o = K.prim("ico_sphere", rk, None, None, None, subdivisions=3, radius=1)
         for v in o.data.vertices: v.co *= 1 + .35 * K.noise.noise(v.co * 1.1 + Vector((i * 7, 0, 0))) + .08 * K.noise.noise(v.co * 4 + Vector((i * 7, 0, 0)))
         o.hide_render = True; rocks.append(o.data)
     for i in range(520):
@@ -119,7 +119,7 @@ def two_boats():
 
 
 def boats_turn(): two_boats(); snowfield(); orbit(9.6, 3.3, -62, -28, (-.6, 1.2, .75), h1=2.8); done(exposure=-.1)
-def boats_low(): two_boats(); snowfield(); boots((3.9, -1.55, 0), -2.5); K.camera(secs, lambda t: (6.3 - .7 * T(t), -3.9 + .5 * T(t), .34 + .05 * T(t)), lambda t: (1.9, -.45, .86), lens=27, fstop=3.2, focus=lambda t: (3.9, -1.55, .3)); done(exposure=-.1)
+def boats_low(): two_boats(); snowfield(); boots((3.9, -1.55, -.055), -.15); K.camera(secs, lambda t: (6.3 - .7 * T(t), -3.9 + .5 * T(t), .34 + .05 * T(t)), lambda t: (1.9, -.45, .86), lens=27, fstop=3.2, focus=lambda t: (3.9, -1.55, .3)); done(exposure=-.1)
 
 
 def boats_water():
@@ -140,7 +140,7 @@ def boats_water():
 
 def moonlit(b, power):
     """Moonlight from the camera's side that falls on the boat only, so she stands out from the black water."""
-    o = sun((math.radians(55), 0, math.radians(24)), power, (.70, .82, 1), .08); c = bpy.data.collections.new("boat only")
+    o = sun((math.radians(55), 0, math.radians(24)), power, (.46, .66, 1), .08); c = bpy.data.collections.new("boat only")
     for q in b.children_recursive:
         if q.type != "EMPTY": c.objects.link(q)
     o.light_linking.receiver_collection = c
@@ -155,7 +155,10 @@ def big_ridge(x0, speed, height, foam=.86, falls=None):
     return f
 
 
-def at_sea(height=1., size=110, n=320, ridge=None, color=(.006, .016, .024)): sea = Sea(size, n, height, ridge=ridge, color=color); sea.play(); b = boat(True, name="caird", gear=False); decked(b); return sea, b
+def at_sea(height=1., size=110, n=320, ridge=None, color=(.006, .016, .024), sparkle=False):
+    for q in K.S.objects:
+        if q.type == "LIGHT" and q.data.type == "SUN": q.visible_glossy = sparkle
+    sea = Sea(size, n, height, ridge=ridge, color=color); sea.play(); b = boat(True, name="caird", gear=False); decked(b); return sea, b
 
 
 def sea_foot():
@@ -266,7 +269,8 @@ def seam_open():
         o = K.obj("chip", up + dn, [(i, n + 1 + i, n + 2 + i, i + 1) for i in range(n)], m); s = o.modifiers.new("s", "SOLIDIFY"); s.thickness = .004; return o
     for q in range(9):   # the old paint has cracked into pieces; some fall
         x = -.72 + q * .18; o = chip(r.uniform(.09, .16), mm[min(2, q // 3)]); o.rotation_euler = (0, r.uniform(-.1, .1), 0); o.location = (x, -.018, z - .012 * (q % 2)); h = o.location.copy(); t0 = 1.0 + r.uniform(0, 2.2)
-        if q % 3 != 1: K.move(o, secs, lambda t, h=h, t0=t0: h + Vector((0, -.05 * max(0, t - t0), -4.9 * max(0, t - t0) ** 2))); K.move(o, secs, lambda t, t0=t0, w=r.uniform(-3, 3): (w * max(0, t - t0), 0, 0), "rotation_euler")
+        if q % 3 == 1: K.move(o, secs, lambda t, h=h: h + Vector((0, 0, -.016 - .018 * STEP(t, .5, 3.4))))
+        else: K.move(o, secs, lambda t, h=h, t0=t0: h + Vector((0, -.05 * max(0, t - t0), -4.9 * max(0, t - t0) ** 2))); K.move(o, secs, lambda t, t0=t0, w=r.uniform(-3, 3): (w * max(0, t - t0), 0, 0), "rotation_euler")
     K.camera(secs, lambda t: (.34 - .30 * T(t), -.60 + .10 * T(t), .18), lambda t: (.06 - .06 * T(t), 0, z), lens=42, fstop=2.8); done(exposure=.1)
 
 
@@ -299,10 +303,10 @@ def canvas_stiff():
 
 
 def spine():
-    ghost = K.mat("ghost", (.66, .80, .92), .35, alpha=.16); b = boat(True, name="caird", gear=False, shell=False, skin=ghost)
+    ghost = K.mat("ghost", (.66, .80, .92), .35, alpha=.085); b = boat(True, name="caird", gear=False, shell=False, skin=ghost)
     for o in b.children:
         if o.name.startswith(("rib", "Cube")) and o.data.materials: o.data.materials[0] = K.mat("ghost2", (.66, .80, .92), .5, alpha=.45)
-    K.world((.055, .085, .125), 1.0); sun((math.radians(48), 0, math.radians(-35)), 4.2, (1, .95, .88), .1); K.prim("plane", K.mat("page", (.030, .045, .065), .9), size=400, location=(0, 0, -.35)); b.location.z = .05
+    K.world((.022, .032, .046), 1.0); sun((math.radians(48), 0, math.radians(-35)), 4.2, (1, .95, .88), .1); K.prim("plane", K.mat("page", (.010, .015, .022), .95), size=400, location=(0, 0, -.35)); b.location.z = .05
     mast = K.prim("cylinder", grain("mast", (.86, .42, .10), (.62, .26, .05), (12, 12, .8), .5), None, (0, math.pi / 2, 0), b, radius=.075, depth=5.0, location=(0, 0, .20)); h = mast.location.copy(); K.move(mast, secs, lambda t: h + Vector((-7.6, 0, .9)) * (1 - STEP(t, .5, 3.6)))
     rope = K.mat("rope", (.62, .50, .32), .95)
     for i in range(7): o = K.prim("torus", rope, None, (0, math.pi / 2, 0), b, major_radius=.10, minor_radius=.018, location=(-2.1 + .7 * i, 0, .19)); fly(o, 3.9 + .35 * i, (0, 0, .5), .3)
@@ -371,19 +375,19 @@ def ice_deck():
     b.location.z = -.72; b.rotation_euler = (0, 0, .12); K.camera(secs, lambda t: (-1.5 + .5 * T(t), -.75, 1.25), lambda t: (1.6, .1, .45), lens=26, fstop=2.8, focus=lambda t: (.4, -.2, .65), shake=.05); done(exposure=.1, blur=False)
 
 
-def night_far(): night(1.0, .07); sea, b = at_sea(1.0, 190, 400, color=(.004, .009, .014)); moonlit(b, 1.5); float_boat(sea, b); K.camera(secs, sea.over(lambda t: (20 - 2 * T(t), -23 + 2 * T(t), 11.)), lambda t: (0, 0, 2.6), lens=38, fstop=0, shake=.08); done(exposure=1.5, blur=False)
+def night_far(): night(1.0, .07); sea, b = at_sea(1.0, 190, 400, color=(.004, .009, .014)); moonlit(b, .75); float_boat(sea, b); K.camera(secs, sea.over(lambda t: (20 - 2 * T(t), -23 + 2 * T(t), 11.)), lambda t: (0, 0, 2.6), lens=38, fstop=0, shake=.08); done(exposure=1.5, blur=False)
 
 
 def wave_lift():
     """The top of the wave reaches the boat at 5.6 s."""
-    night(1.7, .16); rd = big_ridge(-31, 5.6, 9.5, .74, lambda t: .62 * STEP(t, 6.0, 9.4)); sea, b = at_sea(1.0, 130, 380, rd, (.005, .012, .018)); moonlit(b, 1.5); go = lambda t: 11. * STEP(t, 5.0, 8.2); under = lambda t: 1.9 * STEP(t, 6.4, 7.6)
+    night(1.7, .16); rd = big_ridge(-31, 5.6, 9.5, .74, lambda t: .62 * STEP(t, 6.0, 9.4)); sea, b = at_sea(1.0, 130, 380, rd, (.005, .012, .018)); moonlit(b, .75); go = lambda t: 11. * STEP(t, 5.0, 8.2); under = lambda t: 1.9 * STEP(t, 6.4, 7.6)
     float_boat(sea, b, x=go, sink=lambda t: .52 + under(t), roll=lambda t: .45 * STEP(t, 5.2, 6.4) - .2 * STEP(t, 7, 9), pitch=lambda t: .28 * STEP(t, 5.2, 6.6) - .2 * STEP(t, 7, 9)); spray(3600, (5.2, 7.4), (3.5, 0, 8.6), (6.5, 0, 1.6), (1.8, 7, .8), .07); spray(1500, (6.6, 8.4), (8.5, 0, 3.0), (4.0, 0, 4.4), (2.0, 3.5, .5), .06, 8)
     K.camera(secs, sea.over(lambda t: (19 + .55 * go(t) - 1.5 * T(t), -15, 6.4 + 1.4 * STEP(t, 2, 5.6)), 2.2), lambda t: (-3 * (1 - STEP(t, 1, 5)) + .8 * go(t), 0, 3.0 + 4.0 * STEP(t, 2.4, 5.4) - 4.6 * STEP(t, 6, 8)), lens=31, fstop=0, shake=.16); done(exposure=1.25, blur=False)
 
 
 def up_again(t0):
     """Black water, then a mast, then the whole boat. The two scenes are one movement: `lives` goes on where `after` stops."""
-    night(1.7, .16); sea, b = at_sea(1.0, 110, 340, color=(.005, .012, .018)); moonlit(b, 1.5); z = lambda t: 4.6 - 2.5 * STEP(t + t0, 2.6, 6.4) - 1.58 * STEP(t + t0, 7.0, 8.6); float_boat(sea, b, sink=z, roll=lambda t: .42 * math.cos((t + t0) * 1.1) * (1 - .6 * STEP(t + t0, 7, 9.5)), ease=.7)
+    night(1.7, .16); sea, b = at_sea(1.0, 110, 340, color=(.005, .012, .018)); moonlit(b, .75); z = lambda t: 4.6 - 2.5 * STEP(t + t0, 2.6, 6.4) - 1.58 * STEP(t + t0, 7.0, 8.6); float_boat(sea, b, sink=z, roll=lambda t: .42 * math.cos((t + t0) * 1.1) * (1 - .6 * STEP(t + t0, 7, 9.5)), ease=.7)
     if t0 > 5: spray(1500, (0., 1.7), (0, 0, 1.6), (0, 0, 1.5), (2.4, 1.0, .3), .035)
     K.camera(secs, sea.over(lambda t: (11.5 - .16 * (t + t0), -9.5 + .12 * (t + t0), 3.2), 1.5), lambda t: (0, 0, 1.3), lens=31, fstop=0, shake=.12); done(exposure=1.2, blur=False)
 
@@ -393,7 +397,7 @@ def lives(): up_again(8.0)
 
 
 def above():
-    K.world((.55, .66, .82), .7); sun((math.radians(58), 0, math.radians(125)), 3.4, (1, .84, .62), .06); sea, b = at_sea(.42, 90, 320, color=(.010, .034, .046)); r = random.Random(12); pm = [grain(f"patch{i}", c, tuple(v * .6 for v in c), (12, 12, 12)) for i, c in enumerate(((.31, .27, .20), (.44, .40, .32), (.26, .23, .17)))]; st = K.mat("thread", (.08, .06, .04), .9)
+    K.world((.55, .66, .82), .7); sun((math.radians(58), 0, math.radians(125)), 3.4, (1, .84, .62), .06); sea, b = at_sea(.42, 90, 320, color=(.010, .034, .046), sparkle=True); r = random.Random(12); pm = [grain(f"patch{i}", c, tuple(v * .6 for v in c), (12, 12, 12)) for i, c in enumerate(((.31, .27, .20), (.44, .40, .32), (.26, .23, .17)))]; st = K.mat("thread", (.08, .06, .04), .9)
     for i in range(11):
         s, w, q = r.uniform(-.5, .75), r.uniform(-.55, .55), r.uniform(.10, .22); o = K.sheet("patch", pm[i % 3], 6, 6, lambda u, v: deckpt(s + (u - .5) * q * .9, w + (v - .5) * q * 1.6 / max(.4, beam(s)), .012), b)
         for k in range(28): u = (k // 2 + .5) / 14; K.prim("cube", st, (.006, .028, .004), (0, 0, .35), b, size=1, location=deckpt(s + (u - .5) * q * .9, w + (k % 2 - .5) * q * 1.6 / max(.4, beam(s)), .015))
