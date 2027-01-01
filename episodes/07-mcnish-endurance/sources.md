@@ -64,4 +64,4 @@ Sources:
 - Klein & O'Brien (2016), "The Tipping Point of Moral Change", *Social Cognition*
 
 ## Map data (31 Dec 2026)
-- Coastline and ice shelves in our maps: Natural Earth 1:10m, public domain, naturalearthdata.com. Cut to size by `visuals/coast.py`. No credit is required.
+- Coastline and ice shelves in our maps: Natural Earth 1:10m, public domain, naturalearthdata.com. Cut to size by `visuals/coast.py` and `visuals/coast_nz.py`. The ship's track and drift use the noon positions printed in S2. The planned crossing, the turning points of the three failed rescue trips and McNish's sail round South Georgia are drawn by us, not plotted. No credit is required.

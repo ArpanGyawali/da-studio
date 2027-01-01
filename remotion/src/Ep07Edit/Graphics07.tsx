@@ -21,8 +21,8 @@ export const useS = () => {
   const { fps, durationInFrames } = useVideoConfig();
   return { frame, fps, t: frame / fps, L: durationInFrames / fps, r: (at: number, s = 0.5) => ramp(frame, fps, at, s), sp: (a: number, b: number) => span(frame, fps, a, b, easeInOut) };
 };
-const mix = (a: number, b: number, u: number) => a + (b - a) * u;
-const Svg: React.FC<{ children: React.ReactNode; style?: React.CSSProperties }> = ({ children, style }) => (
+export const mix = (a: number, b: number, u: number) => a + (b - a) * u;
+export const Svg: React.FC<{ children: React.ReactNode; style?: React.CSSProperties }> = ({ children, style }) => (
   <svg viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0, width: 1920, height: 1080, ...style }}>{children}</svg>
 );
 
@@ -69,7 +69,7 @@ export const Boat: React.FC<{ x: number; y: number; s?: number; rot?: number }> 
     <path d="M -160 0 H 160" stroke={INK} strokeWidth={2} opacity={0.5} />
   </g>
 );
-const Steps: React.FC<{ a: [number, number]; b: [number, number]; u: number; s?: number }> = ({ a, b, u, s = 1 }) => {
+export const Steps: React.FC<{ a: [number, number]; b: [number, number]; u: number; s?: number }> = ({ a, b, u, s = 1 }) => {
   const d = Math.hypot(b[0] - a[0], b[1] - a[1]);
   const n = Math.floor(d / (26 * s));
   const an = Math.atan2(b[1] - a[1], b[0] - a[0]);
@@ -93,7 +93,7 @@ export const Ink: React.FC<{ text: string; at?: number; y?: number; size?: numbe
   const place: React.CSSProperties = align === "left" ? { left: x } : align === "right" ? { right: 1920 - x } : { left: x - 900, width: 1800 };
   return <div style={{ position: "absolute", ...place, textAlign: align, top: y, fontFamily: DATA_FONT, fontWeight: 800, fontSize: size, letterSpacing: 3, color, textShadow: "0 0 26px rgba(232,239,245,0.95), 0 0 8px rgba(232,239,245,0.9)", ...reveal(r(at, 0.45)) }}>{text}</div>;
 };
-const note: React.CSSProperties = { position: "absolute", left: 90, bottom: 62, padding: "8px 18px 9px", background: "rgba(27,38,50,0.82)", borderLeft: `3px solid ${AMBER}`, fontFamily: DATA_FONT, fontSize: 30, color: "#EAF1F7" };
+export const note: React.CSSProperties = { position: "absolute", left: 90, bottom: 62, padding: "8px 18px 9px", background: "rgba(27,38,50,0.82)", borderLeft: `3px solid ${AMBER}`, fontFamily: DATA_FONT, fontSize: 30, color: "#EAF1F7" };
 
 // ---------- map (polar stereographic, km nearly true near the ship). Coast: Natural Earth, public domain ----------
 const rad = Math.PI / 180;
@@ -108,7 +108,7 @@ export const xy = (lon: number, lat: number, K: number, cx = 960, cy = 540): [nu
   const p = raw(lon, lat);
   return [cx + (p[0] - C0[0]) * K, cy + (p[1] - C0[1]) * K];
 };
-const Coast: React.FC<{ K: number; cx?: number; cy?: number }> = ({ K, cx = 960, cy = 540 }) => {
+export const Coast: React.FC<{ K: number; cx?: number; cy?: number }> = ({ K, cx = 960, cy = 540 }) => {
   const d = (list: number[][][]) => list.map((p) => p.map((q, i) => { const c = xy(q[0], q[1], K, cx, cy); return `${i ? "L" : "M"}${c[0].toFixed(1)} ${c[1].toFixed(1)}`; }).join("") + "Z").join("");
   const land = d(coast.weddell_land as number[][][]);
   return (
@@ -119,7 +119,7 @@ const Coast: React.FC<{ K: number; cx?: number; cy?: number }> = ({ K, cx = 960,
     </Svg>
   );
 };
-const Dot: React.FC<{ x: number; y: number; t: number }> = ({ x, y, t }) => {
+export const Dot: React.FC<{ x: number; y: number; t: number }> = ({ x, y, t }) => {
   const p = (t * 0.7) % 1;
   return <><circle cx={x} cy={y} r={12 + p * 60} fill="none" stroke={INK} strokeWidth={3} opacity={1 - p} /><circle cx={x} cy={y} r={10} fill={INK} /></>;
 };

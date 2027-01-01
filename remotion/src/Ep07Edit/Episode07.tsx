@@ -5,7 +5,8 @@ import { clamp, DATA_FONT, DISPLAY_FONT, FPS } from "../brand/theme";
 import { ramp, reveal } from "../Ep04/style";
 import { ClipVideo } from "../Episode/shots";
 import cutJson from "./cut07.json";
-import { B, GFX, Portrait, Title07, type W } from "./Graphics07";
+import { B, Portrait, Title07, type W } from "./Graphics07";
+import { ALL } from "./Graphics07c";
 
 // Episode 07, Harry McNish. The cut is data: episodes/07-mcnish-endurance/edit/build_cut.py writes cut07.json from the shot list and
 // the voice timing. "Ep07-Episode" is the picture alone. "Ep07-Check" adds the narration as sound and as a strip under the picture.
@@ -31,7 +32,7 @@ const Todo: React.FC<{ s: Shot }> = ({ s }) => <AbsoluteFill style={{ background
 
 const Picture: React.FC<{ s: Shot }> = ({ s }) => {
   if (s.type === "G") {
-    const C = GFX[s.asset];
+    const C = ALL[s.asset];
     return C ? <C k={s.k} say={s.say} w={s.w} line={s.line} /> : <Todo s={s} />;
   }
   if (!s.ok) return <Todo s={s} />;
