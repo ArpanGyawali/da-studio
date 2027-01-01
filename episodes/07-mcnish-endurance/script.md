@@ -20,6 +20,8 @@ before it); that the whole expedition survived; that McNish sailed with Scott; t
 2. **Endurance: The Man Who Said No to Shackleton** (44)
 3. **Shackleton Needed the One Man Who Defied Him** (44)
 
+**Made on 1 Jan 2027: see `publish/CHAPTERS_AND_THUMBS.md`, which replaces the plan below.**
+
 ## Thumbnails (three really different ideas; revised 30 Dec after a review: strong contrast and one big focal point, tested at phone size)
 1. **The harness, close.** No wide white snowfield. The camera is low and close: the dark, scarred bow of the boat fills one side, and one big mittened hand lets a taut rope drop. Deep blue polar sky, low gold sun.
    AI or composite, no face. Words: **"WHO WAS RIGHT?"** with title 1. **First choice, because it is also the first frame of the film.**

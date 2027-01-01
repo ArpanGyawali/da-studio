@@ -1,11 +1,11 @@
 # Handover: episode 07, Harry McNish
 
-**State, 1 January 2027:** the wording is approved and locked. Voice v3 (new opening, the rest unchanged) is recorded, every shot is in the cut, and the second sound mix is made. The creator watched the whole film (version 1) and said "everything is great", except the first minute. **The new first minute is not approved yet.** The 1080p render needs the creator's yes.
+**State, 1 January 2027:** the wording is approved and locked. Voice v3 (new opening, the rest unchanged) is recorded, every shot is in the cut, and the second sound mix is made. The creator watched the whole film (version 1) and said "everything is great", except the first minute. **The creator approved the new first minute on 1 January ("Yes, keep it").** Captions and thumbnails are made (`publish/CHAPTERS_AND_THUMBS.md`). The 1080p render needs the creator's yes.
 Target: Tuesday 5 January 2027. It may slip to 7 or 8 January if it is not good enough by the 4th.
 
 ## Decisions
 - **Opening rewritten on 1 January 2027** at the creator's request: a stranger must know by 0:40 what the film is about and why to stay (o21 to o33). Tests: `research/opening_v4_tests.md`. Title "Shackleton Gave the Order. One Man Said No."
-- Thumbnails: test the harness close-up with title 1 against the list with title 3.
+- Thumbnails made: A (MUTINY?), B (WHO WAS RIGHT?), C (real photo). Recommended test: A against C, both with title 1. The creator has not chosen yet.
 - One lens break (R1), chapter 9.
 - **Our first promise had the order wrong.** McNish raised the boat's sides in November, refused in December, and decked the boat in April. Do not write "he defied him, then rebuilt the boat" as the whole story in the title, description or Shorts.
 - Never say the whole expedition survived. Three Ross Sea men died.
@@ -26,8 +26,8 @@ Target: Tuesday 5 January 2027. It may slip to 7 or 8 January if it is not good 
 | Check copy | `Decision Altitude/McNish_full_check_v1_with_sound.mp4` (not in git) | Old opening; made before the last fade fixes and without the end screen |
 
 ## Next
-1. The creator watches the new opening and says yes or asks for changes.
-2. Captions, then the 1080p render (with a yes), then join picture and mix. No re-render is needed to change the sound.
-3. Thumbnails: number 1 comes from AI clip 1's still.
+1. The creator picks the thumbnails.
+2. The 1080p render (with a yes), then join picture and mix. No re-render is needed to change the sound.
+3. The publishing guide and the description with credits.
 4. `shorts/shorts.md` is not written yet. The cat Short is planned for Sunday 3 January.
 5. The description must credit: Nigel Cross (grave photos), David Stanley CC BY 2.0, Wellcome Collection CC BY 4.0, and `Music by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au` with the track names.
