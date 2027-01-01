@@ -11,7 +11,9 @@ import { ALL } from "./Graphics07c";
 // Episode 07, Harry McNish. The cut is data: episodes/07-mcnish-endurance/edit/build_cut.py writes cut07.json from the shot list and
 // the voice timing. "Ep07-Episode" is the picture alone. "Ep07-Check" adds the narration as sound and as a strip under the picture.
 // tall photos: which part of the height is shown
-const POS: Record<string, string> = { "21_shackleton": "50% 6%" };
+const POS: Record<string, string> = { "21_shackleton": "50% 6%", "06_cat_b": "50% 28%", "19_grave": "50% 13%", "19_grave_cat": "50% 80%", s1919_076: "50% 0%" };
+// only the photos whose licence asks for a name on screen
+const CREDIT: Record<string, string> = { "19_grave": "Photo: Nigel Cross", "19_grave_cat": "Photo: Nigel Cross", "20_caird_today": "Photo: David Stanley · CC BY 2.0", "20_caird_wellcome": "Photo: Wellcome Collection · CC BY 4.0" };
 type KB = [number, number, number][];
 type Shot = { n: number; line: string; from: number; to: number; type: "A" | "R" | "M" | "G"; asset: string; k: number; say: string; in?: number; rate?: number; ok?: boolean; kb?: KB; clip?: string; w: W };
 const cut = cutJson as unknown as { voice: string; frames: number; shots: Shot[]; lines: [string, number, number, string][] };
@@ -82,6 +84,7 @@ export const Episode07: React.FC<{ check?: boolean }> = ({ check }) => (
             {s.line === "o04" ? <Title07 /> : null}
             <Words s={s} tag={!!tagOf(s)} />
             {tagOf(s) ? <Tag text={tagOf(s)} /> : null}
+            {CREDIT[s.asset] ? <div style={{ position: "absolute", right: 60, top: 48, padding: "6px 14px", background: "rgba(4,8,14,0.55)", fontFamily: DATA_FONT, fontSize: 30, color: "#EAF1F7" }}>{CREDIT[s.asset]}</div> : null}
           </Sequence>
         ))}
         <Vignette strength={0.32} force />

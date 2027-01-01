@@ -37,7 +37,7 @@ Nobody photographed the refusal, the voyage, or the letter. There, we draw, map,
 | 17 | The men left on Elephant Island | Commons: Elephant island party.jpg | PD-Australia; source is a society website | 1 | e03, l15 |
 | 18 | "In Sight of our Goal: Nearing South Georgia" and the landing: **drawings**, not photos | Commons: InSightOfOurGoal-NearingSouthGeorgia.jpg; LandingSGeorgia.jpg (1919). The book credits the landing as "Composite drawing and photograph" | Public domain in the USA; probably by George Marston, who died in 1940 | 1 | v01 to v10, caption "Drawing, 1919" |
 | 19 | The grave, and the bronze cat on it (2,592 x 3,872) | Commons: Harry McNeish Gravestone.jpg, and Harry McNeish Gravestone cat.jpg | Any use, with credit to "Nigel Cross" | 1 | w10, w11, cat Short |
-| 20 | The real James Caird today, at Dulwich College | Commons: The James Caird (15947298659).jpg (David Stanley, **CC BY 2.0**); Shackleton's boat. Wellcome M0000981.jpg (**CC BY 4.0**) | as stated | 1 | v12, d08 |
+| 20 | The James Caird. **Corrected 1 Jan 2027: the David Stanley photo shows a full-size REPLICA in the South Georgia Museum, never call it the real boat.** The Wellcome photo is the real boat at Dulwich College | Commons: The James Caird (15947298659).jpg (David Stanley, **CC BY 2.0**); Shackleton's boat. Wellcome M0000981.jpg (**CC BY 4.0**) | as stated | 1 | v12, d08 |
 | 21 | Shackleton, portrait (3,355 px) | Commons: Shack-endurance.png | PD-Australia; US tag missing | 1, check | o08 |
 | 22 | **Do not use.** Labelled as Mackintosh and Spencer-Smith, but the file (image 083) shows the smashed rudder of the Aurora (checked 31 Dec 2026) | *South*, Project Gutenberg | as item 1 | - | l17 now uses a names graphic |
 

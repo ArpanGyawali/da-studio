@@ -214,7 +214,7 @@ the recorded voice (`voice/timeline_en_v1.csv`); run it again after any change t
 | 137 | 9:54.5 | **v10** ″ | 3.0 | R | s1919_263 | "Landing on South Georgia", 1919 picture | DRAWING AND PHOTO COMBINED, 1919 |
 | 138 | 9:57.5 | **v11** Shackleton later wrote about McNish in… | 7.7 | R | s1919_288 | A glacier on South Georgia and still water; the words over the ice | "he showed grit and spirit" |
 | 139 | 10:05.3 | **v12** And about the deck that looked… | 9.7 | M | M_CAIRD_ABOVE | Straight down, morning: the deck from above, torn and patched, and still whole | "We certainly could not have lived... without it" |
-| 140 | 10:15.0 | **s01** Every episode, we follow one decision… | 10.3 | R | 20_caird_today | The real James Caird today; the camera comes round her | THE JAMES CAIRD TODAY |
+| 140 | 10:15.0 | **s01** Every episode, we follow one decision… | 10.3 | R | 20_caird_today | The full-size replica in the South Georgia Museum, labelled as a replica | REPLICA, SOUTH GEORGIA MUSEUM |
 
 ## 8 The letter
 

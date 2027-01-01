@@ -140,7 +140,7 @@ v10 | R | s1919_262 | "In sight of our goal": the boat under the mountains | DRA
 v10 | R | s1919_263 | "Landing on South Georgia", 1919 picture | DRAWING AND PHOTO COMBINED, 1919
 v11 | R | s1919_288 | A glacier on South Georgia and still water; the words over the ice | "he showed grit and spirit"
 v12 | M | M_CAIRD_ABOVE | Straight down, morning: the deck from above, torn and patched, and still whole | "We certainly could not have lived... without it"
-s01 | R | 20_caird_today | The real James Caird today; the camera comes round her | THE JAMES CAIRD TODAY
+s01 | R | 20_caird_today | The full-size replica in the South Georgia Museum, labelled as a replica | REPLICA, SOUTH GEORGIA MUSEUM
 l01 | G | G_SG_MAP | The island from above. A dot on the empty side; small lights on the other; a wall of mountains between | THEY ARE HERE · HELP IS HERE
 l01 | R | s1919_289 | A typical view in South Georgia, real photo |
 l02 | M | M_CAIRD_SIDES | Run backwards: the planks come off one by one |
