@@ -55,7 +55,7 @@ export const SixSeats: React.FC<G> = ({ line, w }) => {
             return <g key={i}>{hot > 0 ? <circle cx={x} cy={y} r={54 + 6 * Math.sin(t * 5)} fill={GLOW} opacity={0.5 * hot} /> : null}<circle cx={x} cy={y} r={34} fill={hot > 0 ? GLOW : "#D9CFBC"} fillOpacity={hot > 0 ? 0.4 + 0.6 * hot : e4 ? 0.85 : 0.5} stroke={INK} strokeWidth={5} strokeDasharray="13 9" /></g>;
           })}
           {(() => { const [x, y] = seat(0); return <Man x={mix(400, x, lead)} y={mix(930, y, lead)} rot={lead < 1 ? -35 : 0} s={1.75} walk={lead < 1 ? t : 0} />; })()}
-          {line !== "e08" ? Array.from({ length: e4 ? 15 : 9 }, (_, i) => { const up = e4 ? (i % 3 ? step : 0) : 0; return <Man key={i} x={150 + (i % 3) * 105 + up * 170 + (random("vx" + i) - 0.5) * 26} y={(e4 ? 190 : 150) + Math.floor(i / 3) * 145 + (random("vy" + i) - 0.5) * 26} rot={(random("vr" + i) - 0.5) * 30} s={1.5} walk={up > 0 && up < 1 ? t : 0} />; }) : null}
+          {line !== "e08" ? Array.from({ length: e4 ? 15 : 9 }, (_, i) => { const up = e4 ? (i % 3 ? step : 0) : 0; return <Man key={i} x={150 + (i % 3) * 105 + up * 95 + (random("vx" + i) - 0.5) * 26} y={(e4 ? 190 : 150) + Math.floor(i / 3) * 145 + (random("vy" + i) - 0.5) * 26} rot={(random("vr" + i) - 0.5) * 30} s={1.5} walk={up > 0 && up < 1 ? t : 0} />; }) : null}
           {!e4 ? <>{go > 0 ? <Steps a={[330, 860]} b={target} u={go * 0.72} s={1.8} /> : null}<Man x={mix(330, target[0], go)} y={mix(860, target[1], go)} rot={mix(-40, go > 0.95 ? 0 : -30, go)} who="mc" s={1.95} walk={go > 0 && go < 1 ? t : 0} /></> : null}
         </g>
       </Svg>
@@ -132,7 +132,7 @@ export const SgMap: React.FC<G> = ({ line, w }) => {
         {[[0, 0], [-10, 46], [18, -36]].map(([x, y], j) => <g key={j} opacity={r((late ? 0.2 : b - 0.2) + j * 0.15, 0.3)}><circle cx={s[0] + x} cy={s[1] + y} r={25 + 3 * Math.sin(t * 3 + j)} fill={GLOW} opacity={0.35} /><circle cx={s[0] + x} cy={s[1] + y} r={11} fill="#FFC766" stroke={INK} strokeWidth={3} /></g>)}
         <circle cx={k[0]} cy={k[1]} r={18} fill={late ? AMBER : INK} stroke="#fff" strokeWidth={5} />{late ? null : <circle cx={k[0]} cy={k[1]} r={18 + ((t * 0.7) % 1) * 60} fill="none" stroke="#fff" strokeWidth={4} opacity={1 - ((t * 0.7) % 1)} />}
       </Svg>
-      {late ? <>{label("AFTER THE WINTER", 960, 70, r(a - 0.1, 0.4), "#fff", 76)}</> : <>{label("THEY ARE HERE", k[0] - 20, k[1] + 150, r(a + 0.1, 0.4), "#fff", 62, "center")}{label("HELP IS HERE", s[0] + 60, s[1] - 250, r(b, 0.4), GLOW, 62, "left")}</>}
+      {late ? <>{label("AFTER THE WINTER", 960, 70, r(a - 0.1, 0.4), "#fff", 76)}</> : <>{label("THEY ARE HERE", k[0] - 330, k[1] + 150, r(a + 0.1, 0.4), "#fff", 62, "center")}{label("HELP IS HERE", s[0] + 60, s[1] - 250, r(b, 0.4), GLOW, 62, "left")}</>}
     </AbsoluteFill>
   );
 };
@@ -164,14 +164,14 @@ const BoatOver: React.FC<{ x: number; y: number; s: number }> = ({ x, y, s }) =>
 export const ThreeThree: React.FC<G> = ({ line, say, w }) => {
   const { t, L, sp, r } = useS();
   if (line === "l04") {
-    const go = sp(cue(w, "cross", 1.3), L), at = [0.5, cue(w, "worsley", 2.9), cue(w, "crean", 5)], x = (i: number) => mix(900, 1330, go) + i * 120, y = (i: number) => mix(470, 300, go) + (i - 1) * 105;
+    const go = sp(cue(w, "cross", 1.3), L), at = [0.5, cue(w, "worsley", 2.9), cue(w, "crean", 5)], x = (i: number) => mix(900, 1120, go) + i * 100, y = (i: number) => mix(470, 330, go) + (i - 1) * 105;
     return (
       <AbsoluteFill>
         <Snow z={1.5} />
         <Svg>
-          {[[1560, 330, 250], [1770, 470, 330], [1690, 190, 200]].map(([X, Y, h], i) => <g key={i} transform={`translate(${X} ${Y})`}><path d={`M 0 ${-h * 0.7} L ${h * 0.7} ${h * 0.5} H 0 Z`} fill="#8296A6" /><path d={`M 0 ${-h * 0.7} L ${-h * 0.7} ${h * 0.5} H 0 Z`} fill="#F3F7FA" /><path d={`M ${-h * 0.7} ${h * 0.5} L 0 ${-h * 0.7} L ${h * 0.7} ${h * 0.5}`} fill="none" stroke={INK} strokeWidth={6} strokeLinejoin="round" /></g>)}
+          {[[1705, 395, 410], [1540, 480, 240], [1860, 470, 260]].map(([X, Y, h], i) => <g key={i} transform={`translate(${X} ${Y})`}><path d={`M 0 ${-h * 0.7} L ${h * 0.7} ${h * 0.5} H 0 Z`} fill="#8296A6" /><path d={`M 0 ${-h * 0.7} L ${-h * 0.7} ${h * 0.5} H 0 Z`} fill="#F3F7FA" /><path d={`M ${-h * 0.7} ${h * 0.5} L 0 ${-h * 0.7} L ${h * 0.7} ${h * 0.5}`} fill="none" stroke={INK} strokeWidth={6} strokeLinejoin="round" /></g>)}
           <BoatOver x={390} y={690} s={1.5} />
-          {[0, 1, 2].map((i) => <React.Fragment key={i}><Steps a={[900 + i * 120, 470 + (i - 1) * 105]} b={[1330 + i * 120, 300 + (i - 1) * 105]} u={go} s={1.3} /><Man x={x(i)} y={y(i)} rot={-22} s={1.8} walk={go > 0 && go < 1 ? t * 0.8 : 0} /></React.Fragment>)}
+          {[0, 1, 2].map((i) => <React.Fragment key={i}><Steps a={[900 + i * 100, 470 + (i - 1) * 105]} b={[1120 + i * 100, 330 + (i - 1) * 105]} u={go} s={1.3} /><Man x={x(i)} y={y(i)} rot={-22} s={1.8} walk={go > 0 && go < 1 ? t * 0.8 : 0} /></React.Fragment>)}
           <Man x={740} y={600} s={1.8} who="mc" rot={-20} /><Man x={760} y={730} s={1.8} rot={-25} /><Man x={670} y={850} s={1.8} rot={-30} />
         </Svg>
         {["SHACKLETON", "WORSLEY", "CREAN"].map((s, i) => label(s, x(i) - 55, y(i) - 34, r(at[i], 0.3), INK, 50, "right"))}
@@ -211,7 +211,7 @@ export const Letter: React.FC<G> = ({ line, w }) => {
           {n > 1 ? <div style={{ position: "absolute", left: 110, top: 720, fontFamily: DISPLAY_FONT, fontWeight: 800, fontSize: 78, lineHeight: 1.35, color: INK, whiteSpace: "nowrap", opacity: n === 3 ? 1 - 0.5 * up : 1 }}>{words(L7, true, n === 3)}</div> : null}
         </Paper>
       </AbsoluteFill>
-      <div style={note}>Our graphic, his words</div>
+      <div style={{ ...note, left: "auto", right: 60 }}>Our graphic, his words</div>
     </AbsoluteFill>
   );
 };
@@ -299,8 +299,8 @@ export const List: React.FC<G> = ({ line, w }) => {
           </Paper>
           <Svg><Pen x={1000} y={700} rot={9} /></Svg>
         </AbsoluteFill>
-        <AbsoluteFill style={{ background: "linear-gradient(0deg, rgba(8,8,8,0.88), rgba(8,8,8,0) 36%)", opacity: r(q - 0.4, 0.5) }} />
-        <div style={{ position: "absolute", left: 0, width: 1920, top: 850, textAlign: "center", fontFamily: DISPLAY_FONT, fontWeight: 900, fontSize: 124, color: "#fff", textShadow: "0 4px 30px #000", ...reveal(r(q - 0.05, 0.4)) }}>Does he get the medal?</div>
+        <AbsoluteFill style={{ background: "linear-gradient(0deg, rgba(8,8,8,0.97) 14%, rgba(8,8,8,0) 44%)", opacity: r(q - 0.4, 0.5) }} />
+        <div style={{ position: "absolute", left: 0, width: 1920, top: 850, textAlign: "center", fontFamily: DISPLAY_FONT, fontWeight: 900, fontSize: 108, color: "#fff", textShadow: "0 4px 30px #000", ...reveal(r(q - 0.05, 0.4)) }}>Does he get the medal?</div>
       </Dark>
     );
   }
@@ -310,12 +310,12 @@ export const List: React.FC<G> = ({ line, w }) => {
     <Dark warm>
       <AbsoluteFill style={{ transform: `scale(${z}) translateY(${y}px)`, transformOrigin: "50% 60%" }}>
         <Paper style={{ left: 300, top: 60, width: 1320, height: 1400 }}>
-          <div style={{ position: "absolute", left: 0, width: "100%", top: 130, textAlign: "center", fontFamily: DISPLAY_FONT, fontWeight: 900, fontSize: 124, color: INK, opacity: i === 2 ? r(cue(w, "not", 5.8) - 0.15, 0.25) : 0 }}>“<span style={{ color: RUST }}>NOT</span> recommended”</div>
+          <div style={{ position: "absolute", left: 0, width: "100%", top: 130, textAlign: "center", fontFamily: DISPLAY_FONT, fontWeight: 900, fontSize: 108, color: INK, opacity: i === 2 ? r(cue(w, "not", 5.8) - 0.15, 0.25) : 0 }}>“<span style={{ color: RUST }}>NOT</span> recommended”</div>
           <div style={{ position: "absolute", left: 130, right: 130, top: 330, height: 5, background: INK, opacity: 0.6 }} />
           {N.map(([s, at], j) => { const n = Math.floor(interpolate(t, [at, at + 0.65], [0, s.length], clamp)); return <div key={s} style={{ position: "absolute", left: 130, top: 420 + j * 135, fontFamily: DATA_FONT, fontWeight: 700, fontSize: 84, letterSpacing: 5, color: j === 3 ? RUST : INK, whiteSpace: "nowrap", opacity: i === 1 && j < 3 ? 0.45 : 1 }}>{s.slice(0, n)}{n > 0 && n < s.length ? <span style={{ opacity: 0.5 }}>|</span> : null}</div>; })}
         </Paper>
       </AbsoluteFill>
-      <div style={note}>Reconstruction of the list</div>
+      <div style={{ ...note, left: "auto", right: 60 }}>Reconstruction of the list</div>
     </Dark>
   );
 };
@@ -332,17 +332,17 @@ export const RopeLate: React.FC<G> = ({ line, say, w }) => {
         <g transform={`translate(960 540) scale(${z}) translate(-960 -540)`}>
           <path d="M 1640 410 Q 1400 404 1180 420 T 180 420" fill="none" stroke="#6B5232" strokeWidth={9} opacity={1 - 0.55 * sc} />
           {d8 ? null : <Boat x={1790} y={410} s={1} />}
-          <Steps a={[640, 460]} b={[600, 770]} u={off} s={1.5} />
+          <Steps a={[640, 460]} b={[610, 690]} u={off} s={1.5} />
           {Array.from({ length: 10 }, (_, i) => {
             const hx = 260 + i * 140, hy = 418 + (i % 2 ? 40 : -40); if (i === 3) return null;
             const an = random("sa" + i) * 6.28, far = 170 + random("sb" + i) * 190, sx = hx + Math.cos(an) * far, sy = Math.max(120, Math.min(760, hy + Math.sin(an) * far)), ga = (i / 9) * 6.28, lead = i === 6;
             const gx = lead ? 1130 : 1130 + Math.cos(ga) * 190, gy = lead ? 430 : 430 + Math.sin(ga) * 130, x = mix(mix(hx, sx, sc), gx, back), y = mix(mix(hy, sy, sc), gy, back);
             return <Man key={i} x={x} y={y} s={1.6} rot={back > 0.5 ? (Math.atan2(430 - y, 1130 - x) * 180) / Math.PI : mix(180, 180 + (an * 57 - 180), sc)} walk={(sc > 0 && sc < 1) || (back > 0 && back < 1) ? t : 0} />;
           })}
-          <Man x={mix(680, 600, off)} y={mix(458, 780, off)} rot={mix(180, 200, off)} who="mc" s={1.75} walk={off < 1 && off > 0 ? t : 0} />
+          <Man x={mix(680, 610, off)} y={mix(458, 700, off)} rot={mix(180, 200, off)} who="mc" s={1.75} walk={off < 1 && off > 0 ? t : 0} />
         </g>
       </Svg>
-      {d8 ? <><div style={{ position: "absolute", left: 0, width: 1920, top: 815, textAlign: "center", fontFamily: DISPLAY_FONT, fontWeight: 900, fontSize: 104, color: INK, textShadow: "0 0 40px #F1F5F8, 0 0 16px #F1F5F8, 0 0 8px #F1F5F8", ...reveal(r(q - 0.05, 0.35)) }}>{say.replace(/^"/, "“").replace(/"$/, "”")}</div><div style={note}>Jonathan Shackleton, a relative</div></> : null}
+      {d8 ? <><div style={{ position: "absolute", left: 0, width: 1920, top: 795, textAlign: "center", fontFamily: DISPLAY_FONT, fontWeight: 900, fontSize: 104, color: INK, textShadow: "0 0 40px #F1F5F8, 0 0 16px #F1F5F8, 0 0 8px #F1F5F8", ...reveal(r(q - 0.05, 0.35)) }}>{say.replace(/^"/, "“").replace(/"$/, "”")}</div><div style={note}>Jonathan Shackleton, a relative</div></> : null}
     </AbsoluteFill>
   );
 };
@@ -367,11 +367,11 @@ export const Scales: React.FC<G> = ({ line, w }) => {
       <Snow z={1.5} />
       <AbsoluteFill style={{ transform: `scale(${mix(1, r5 ? 1.0 : 1.05, t / L)})` }}>
         <Svg>
-          {ch > 0 ? <g opacity={ch} transform="translate(960 960)"><path d="M -110 -330 H 110 V -120 H -110 Z M -110 -250 H 110 M -130 -120 H 130 V -84 H -130 Z M -116 -84 V 90 M 116 -84 V 90" fill="#F3F7FA" stroke={INK} strokeWidth={13} strokeLinejoin="round" /></g> : null}
-          <g opacity={1 - 0.75 * ch}><path d="M 960 220 V 930 M 800 950 H 1120" stroke={INK} strokeWidth={20} strokeLinecap="round" /></g>
+          <g><path d="M 960 220 V 930 M 800 950 H 1120" stroke={INK} strokeWidth={20} strokeLinecap="round" /></g>
           <path d={`M ${E(-1).join(" ")} L ${E(1).join(" ")}`} stroke={INK} strokeWidth={17} strokeLinecap="round" /><circle cx={960} cy={250} r={27} fill={INK} />
           {pan(-1, <g opacity={Math.min(1, A * 2)} transform={`translate(0 ${-170 * (1 - A)})`}><path d="M -46 0 L -36 -80 H 36 L 46 0 Z" fill={AMBER} stroke={INK} strokeWidth={6} strokeLinejoin="round" /><circle cy={-94} r={17} fill={AMBER} stroke={INK} strokeWidth={6} /></g>)}
           {pan(1, <>{IT.map((x, i) => <g key={i} opacity={on(i)} transform={`translate(0 ${-150 * (1 - on(i))})`}>{x}</g>)}</>)}
+          {ch > 0 ? <g opacity={ch} transform="translate(960 940)"><path d="M -116 -84 V 90 M 116 -84 V 90" stroke={INK} strokeWidth={15} /><path d="M -116 -340 H 116 V -120 H -116 Z M -116 -250 H 116 M -140 -120 H 140 V -74 H -140 Z" fill="#F3F7FA" stroke={INK} strokeWidth={13} strokeLinejoin="round" /></g> : null}
         </Svg>
       </AbsoluteFill>
       {r5 ? null : <>{label("ONE REFUSAL", 400, 830, r(a, 0.3), INK, 64)}{label("ALL HE BUILT", 1520, 830, r(b, 0.3), INK, 64)}</>}
@@ -441,7 +441,7 @@ export const GraveYears: React.FC<G> = ({ w }) => {
     <AbsoluteFill style={{ background: col([88, 112, 62], [142, 134, 84]) }}>
       <AbsoluteFill style={{ transform: `scale(${mix(1, 1.06, t / L)})` }}>
         <Svg>
-          <path d="M 620 400 Q 960 340 1300 400 Q 1350 560 1300 720 Q 960 780 620 720 Q 570 560 620 400 Z" fill="rgba(20,30,14,0.34)" transform="translate(14 20)" /><path d="M 620 400 Q 960 340 1300 400 Q 1350 560 1300 720 Q 960 780 620 720 Q 570 560 620 400 Z" fill={col([108, 134, 76], [160, 150, 98])} />
+          <path d="M 620 400 Q 960 340 1300 400 Q 1350 560 1300 720 Q 960 780 620 720 Q 570 560 620 400 Z" fill="rgba(20,30,14,0.13)" transform="translate(7 9)" /><path d="M 620 400 Q 960 340 1300 400 Q 1350 560 1300 720 Q 960 780 620 720 Q 570 560 620 400 Z" fill={col([108, 134, 76], [160, 150, 98])} />
           {Array.from({ length: 420 }, (_, i) => { const x = random("gx" + i) * 1960 - 20, v = random("gy" + i) * 1110, h = 22 + random("gh" + i) * 30 + 12 * c, q = Math.sin(t * 2 + x * 0.01) * 7; return <path key={i} d={`M ${x - 9} ${v} q ${q - 4} ${-h * 0.6} ${q - 10} ${-h} M ${x} ${v} q ${q} ${-h * 0.7} ${q} ${-h * 1.15} M ${x + 9} ${v} q ${q + 4} ${-h * 0.6} ${q + 10} ${-h}`} fill="none" stroke={i % 3 ? col([58, 84, 40], [112, 104, 58]) : col([136, 164, 92], [188, 176, 116])} strokeWidth={4} />; })}
         </Svg>
       </AbsoluteFill>

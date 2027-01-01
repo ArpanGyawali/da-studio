@@ -26,13 +26,15 @@ export const pol = (lat: number, lon: number): [number, number] => [(90 + lat) *
 export type View = { S: number; x: number; y: number };   // S pixels for a degree; the pole sits at x, y
 export const on = (v: View, p: [number, number]): [number, number] => [v.x + p[0] * v.S, v.y + p[1] * v.S];
 const shape = (list: number[][][]) => list.map((p) => line(p.map((q) => [q[0] * 20, q[1] * 20])) + "Z").join("");
+const edge = (list: number[][][]) => list.map((p) => p.map((q, i) => { const o = p[(i + p.length - 1) % p.length], cut = Math.abs(q[0]) < 0.04 && Math.abs(o[0]) < 0.04 && q[1] > -1; return `${i && !cut ? "L" : "M"}${(q[0] * 20).toFixed(1)} ${(q[1] * 20).toFixed(1)}`; }).join("")).join("");
+const LAND_E = edge(coast.polar_land as number[][][]), SHELF_E = edge(coast.polar_shelf as number[][][]);
 const LAND = shape(coast.polar_land as number[][][]), SHELF = shape(coast.polar_shelf as number[][][]), NZ = shape(nz as number[][][]);
 export const Polar: React.FC<{ v: View; dark?: boolean }> = ({ v, dark }) => (
   <Svg>
     <g transform={`translate(${v.x} ${v.y}) scale(${v.S / 20})`}>
       <path d={LAND} fill={dark ? "rgba(0,0,0,0.4)" : "rgba(42,62,90,0.35)"} transform="translate(9 11)" />
-      <path d={LAND + NZ} fill={dark ? "#33485A" : "#8D9CAA"} stroke={dark ? "#8FA6B8" : INK} strokeWidth={(3 * 20) / v.S} strokeLinejoin="round" />
-      <path d={SHELF} fill={dark ? "#4A6173" : "#C3CFDA"} stroke={dark ? "#8FA6B8" : SOFT} strokeWidth={(1.5 * 20) / v.S} />
+      <path d={LAND} fill={dark ? "#33485A" : "#8D9CAA"} /><path d={LAND_E} fill="none" stroke={dark ? "#8FA6B8" : INK} strokeWidth={(3 * 20) / Math.abs(v.S)} strokeLinejoin="round" /><path d={NZ} fill={dark ? "#33485A" : "#8D9CAA"} stroke={dark ? "#8FA6B8" : INK} strokeWidth={(3 * 20) / Math.abs(v.S)} strokeLinejoin="round" />
+      <path d={SHELF} fill={dark ? "#4A6173" : "#C3CFDA"} /><path d={SHELF_E} fill="none" stroke={dark ? "#8FA6B8" : SOFT} strokeWidth={(1.5 * 20) / Math.abs(v.S)} />
     </g>
   </Svg>
 );
@@ -71,7 +73,7 @@ export const Drift: React.FC<G> = ({ w }) => {
         <Dot x={s[0]} y={s[1]} t={t} />
       </Svg>
       <div style={{ opacity: 1 - z }}><Ink text="THE PLAN" x={pole[0] + 40} y={pole[1] - 74} align="left" size={62} at={0.25} /></div>
-      <div style={{ position: "absolute", left: mid[0] - 560, top: mid[1] - 70, width: 500, textAlign: "right", fontFamily: DATA_FONT, fontWeight: 800, fontSize: 66, letterSpacing: 3, color: RUST, textShadow: "0 0 22px #E8EFF5, 0 0 9px #E8EFF5", ...reveal(r(a + 0.9, 0.4)) }}>THE DRIFT<div style={{ color: INK, fontSize: 46, marginTop: 6, ...reveal(r(Math.min(b - 0.1, L - 1), 0.3)) }}>9 MONTHS</div></div>
+      <div style={{ position: "absolute", left: mid[0] - 290, top: mid[1] - 250, width: 500, textAlign: "center", fontFamily: DATA_FONT, fontWeight: 800, fontSize: 66, letterSpacing: 3, color: RUST, textShadow: "0 0 22px #E8EFF5, 0 0 9px #E8EFF5", ...reveal(r(a + 0.9, 0.4)) }}>THE DRIFT<div style={{ color: INK, fontSize: 46, marginTop: 6, ...reveal(r(Math.min(b - 0.1, L - 1), 0.3)) }}>9 MONTHS</div></div>
     </AbsoluteFill>
   );
 };
@@ -89,7 +91,7 @@ export const Quote: React.FC<G> = ({ line: id, w }) => {
     return (
       <Dark>
         <Paper style={{ left: 250, top: 190, width: 1420, height: 700, transform: `rotate(-1deg) scale(${mix(0.97, 1.05, t / L)})` }}>
-          <div style={{ position: "absolute", inset: 0, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", lineHeight: 1.05, fontFamily: DISPLAY_FONT, fontWeight: 900, color: INK }}>{word("“grossly", a, 150)}{word("insubordinate”", b, 190)}</div>
+          <div style={{ position: "absolute", inset: 0, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", lineHeight: 1.05, fontFamily: DISPLAY_FONT, fontWeight: 900, color: INK }}>{word("“grossly", a, 150)}{word("insubordinate”", b, 162)}</div>
           <div style={{ position: "absolute", left: 0, width: "100%", bottom: 46, textAlign: "center", fontFamily: DATA_FONT, fontWeight: 600, fontSize: 36, letterSpacing: 3, color: SOFT }}>THOMAS ORDE-LEES</div>
         </Paper>
       </Dark>
@@ -172,8 +174,8 @@ export const NewShip: React.FC<G> = ({ w }) => {
       <Svg>
         <g transform={`translate(960 560) scale(${mix(1, 1.07, t / L)}) translate(-960 -560)`}>
           <path d={S[0]} fill="#E9E4D8" opacity={0.55 * u * (1 - e)} />
-          {S.map((d, i) => <path key={d} d={d} fill="none" stroke={INK} strokeWidth={i === 2 ? 11 : 7} strokeLinejoin="round" strokeLinecap="round" pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - interpolate(u, [i * 0.09, i * 0.09 + 0.44], [0, 1], clamp)} opacity={1 - e * 0.93} />)}
-          {e > 0 ? <path d="M 380 300 L 1560 220 L 420 440 L 1620 380 L 400 590 L 1620 540 L 420 720 L 1560 740" fill="none" stroke="#DDE5EC" strokeWidth={150} strokeLinejoin="round" strokeLinecap="round" opacity={0.75} pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - e} /> : null}
+          <defs><mask id="rub7" maskUnits="userSpaceOnUse" x={0} y={0} width={1920} height={1080}><rect width={1920} height={1080} fill="#fff" />{e > 0 ? <path d="M 700 150 L 1100 130 L 380 300 L 1680 200 L 420 440 L 1680 380 L 380 590 L 1680 540 L 400 720 L 1620 760" fill="none" stroke="#1a1a1a" strokeWidth={190} strokeLinejoin="round" strokeLinecap="round" pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - e} /> : null}</mask></defs>
+          <g mask="url(#rub7)">{S.map((d, i) => <path key={d} d={d} fill="none" stroke={INK} strokeWidth={i === 2 ? 11 : 7} strokeLinejoin="round" strokeLinecap="round" pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - interpolate(u, [i * 0.09, i * 0.09 + 0.44], [0, 1], clamp)} />)}</g>
           {Array.from({ length: 15 }, (_, i) => { const x = 200 + i * 108 + random("a" + i) * 50, q = (random("b" + i) - 0.5) * 70, l = 220 + random("c" + i) * 260; return <g key={i} transform={`translate(${x} ${880 + random("d" + i) * 70}) rotate(${q})`}><rect x={-l / 2 + 12} y={4} width={l} height={28} fill="rgba(42,62,90,0.35)" /><rect x={-l / 2} y={-14} width={l} height={28} fill={["#6E5B45", "#8A7152", "#4F4132"][i % 3]} stroke={INK} strokeWidth={4} /></g>; })}
         </g>
       </Svg>
@@ -257,7 +259,7 @@ export const March: React.FC<G> = ({ line: id, w }) => {
       <Snow z={K / 30} />
       {K < 30 ? <Coast K={K} cx={cx} cy={cy} /> : null}
       <Svg><Draw p={Q} u={u} color={RUST} w={Math.max(6, 11 * (1 - o))} /><circle cx={cx} cy={cy} r={12} fill={INK} /></Svg>
-      <div style={{ position: "absolute", left: mix(520, 1390, o), top: mix(660, 480, o), fontFamily: DATA_FONT, fontWeight: 800, fontSize: mix(150, 84, o), letterSpacing: 2, color: RUST, fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap", textShadow: "0 0 26px #E8EFF5, 0 0 10px #E8EFF5" }}>{t > a - 0.1 && km > 11 ? "about 12 km" : `${km} km`}</div>
+      <div style={{ position: "absolute", left: mix(520, 1120, o), top: mix(660, 590, o), fontFamily: DATA_FONT, fontWeight: 800, fontSize: mix(150, 84, o), letterSpacing: 2, color: RUST, fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap", textShadow: "0 0 26px #E8EFF5, 0 0 10px #E8EFF5" }}>{t > a - 0.1 && km > 11 ? "about 12 km" : `${km} km`}</div>
       <div style={{ opacity: interpolate(o, [0.75, 0.95], [0, 1], clamp) }}><Ink text="LAND" x={lx - 60} align="right" y={cy - 50} size={80} at={0} /></div>
     </AbsoluteFill>
   );
@@ -321,7 +323,7 @@ export const Nothing: React.FC<G> = ({ line: id, w }) => {
     );
   }
   if (id === "l11") {
-    const a = cue(w, "he did not say", 3.3), b = cue(w, "timothy mccarthy", 7), c = cue(w, "to look after", 9), strike = sp(cue(w, "in charge", 5.3), cue(w, "in charge", 5.3) + 0.5);
+    const a = cue(w, "he did not say", 3.3), b = cue(w, "timothy mccarthy", 7), c = cue(w, "to look after", 9), strike = sp(a + 0.45, a + 0.95);
     const T: React.CSSProperties = { position: "absolute", left: 110, width: 980, textAlign: "center", fontFamily: DISPLAY_FONT, fontWeight: 700, color: INK };
     return (
       <Dark warm>
@@ -329,12 +331,12 @@ export const Nothing: React.FC<G> = ({ line: id, w }) => {
           <>
             <PageHead s="SOUTH" /><Lines rows={[170, 212]} width={940} />
             <div style={{ ...T, top: 300, fontSize: 84, opacity: r(a, 0.5) * mix(1, 0.3, strike) }}><span style={{ position: "relative" }}>McNish in charge<span style={{ position: "absolute", left: -12, top: "54%", height: 9, width: `${strike * 106}%`, background: RUST }} /></span></div>
-            <div style={{ ...T, top: 424, fontSize: 40, fontFamily: DATA_FONT, fontWeight: 800, letterSpacing: 4, color: RUST, ...reveal(r(cue(w, "in charge", 5.3) + 0.4, 0.3)) }}>NOT IN THE BOOK</div>
+            <div style={{ ...T, top: 424, fontSize: 40, fontFamily: DATA_FONT, fontWeight: 800, letterSpacing: 4, color: RUST, ...reveal(r(a + 0.1, 0.3)) }}>NOT IN THE BOOK</div>
             <div style={{ ...T, top: 570, fontSize: 92, ...reveal(r(b - 0.1, 0.4)) }}>Timothy McCarthy</div>
             <div style={{ ...T, top: 700, fontSize: 56, ...reveal(r(c - 0.1, 0.4)) }}>to look after McNish and Vincent</div>
             <Lines rows={[850, 892, 934, 976, 1018]} width={940} seed="q" />
           </>, mix(1, 1.06, t / L), -30)}
-        <div style={note}>Shackleton's book, 1919: our drawing, not a copy of the page</div>
+        <div style={{ ...note, left: "auto", right: 60 }}>Our drawing, not a copy of the page</div>
       </Dark>
     );
   }
@@ -382,7 +384,7 @@ export const Forgive: React.FC<G> = ({ line: id, w }) => {
       <AbsoluteFill style={{ transform: `scale(${mix(1, 1.06, t / L)})`, perspective: 2400 }}>
         <Paper style={{ left: 260, top: 180, width: 1400, height: 720, borderRadius: 10 }}>
           <Lines rows={[90, 150, 540, 600]} left={120} width={1160} o={0.13} />
-          {id === "m09" ? <div style={{ position: "absolute", left: 0, width: "100%", top: 300, textAlign: "center", ...S, filter: "blur(15px)" }}>I xhaxx nexex xxxxxxx hxx</div>
+          {id === "m09" ? <div style={{ position: "absolute", left: 0, width: "100%", top: 300, textAlign: "center", ...S, filter: "blur(23px)" }}>I xhaxx nexex xxxxxxx hxx</div>
             : <div style={{ position: "absolute", left: 0, width: "100%", top: 290, display: "flex", justifyContent: "center", gap: 28, ...S }}>{said.map((x, i) => x === word ? <span key={i} style={{ color: RUST, display: "inline-block", opacity: id === "f09" ? 1 : r(times[i] - 0.1, 0.3), transform: `rotateX(${id === "f09" ? (flip < 0.5 ? flip * 180 : (1 - flip) * 180) : 0}deg)` }}>{id === "f09" && flip < 0.5 ? "forgive" : word}</span> : <span key={i} style={{ opacity: id === "f09" ? 1 : r(times[i] - 0.1, 0.3) }}>{x}</span>)}</div>}
         </Paper>
         {open < 1 ? <div style={{ position: "absolute", left: 260, top: 180, width: 1400, height: 720, borderRadius: 10, background: "linear-gradient(100deg,#3B2A22,#5A4236 30%,#432F26)", boxShadow: "0 26px 60px rgba(0,0,0,0.6)", transformOrigin: "50% 0", transform: `rotateX(${open * 112}deg)`, opacity: open > 0.86 ? 0 : 1 }}><div style={{ position: "absolute", inset: 34, border: "4px solid rgba(220,190,140,0.35)", borderRadius: 6 }} /></div> : null}
@@ -473,7 +475,7 @@ export const Island: React.FC<G> = ({ w }) => {   // p08. The dashed tracks stan
   return (
     <SeaMap K={K} cx={cx} cy={cy}>
       {[[[-75, -57], [-67, -56.6], [-58, -53], [-48, -46]], [[-37, -54], [-46, -52.6], [-58, -51.2]]].map((q, i) => <path key={i} d={line(q.map((v) => P(v[0], v[1])))} fill="none" stroke={PALE} strokeWidth={5} strokeDasharray="22 20" strokeDashoffset={-t * 60} opacity={0.75 * r(b - 0.6, 0.6)} />)}
-      <Glow x={960} y={540} t={t} c="#fff" /><Lbl x={960} y={650} a="middle" s="ELEPHANT ISLAND" size={64} o={r(0.4, 0.4)} />
+      <Glow x={960} y={540} t={t} c="#fff" /><Lbl x={960} y={476} a="middle" s="ELEPHANT ISLAND" size={64} o={r(0.4, 0.4)} />
     </SeaMap>
   );
 };
@@ -486,7 +488,7 @@ export const SeaRoute: React.FC<G> = ({ w }) => {
       <SeaMap K={K} cx={960 + dx} cy={540 + dy} tilt={mix(8, 34, sp(0, L * 0.7))} z={mix(1.0, 1.16, t / L)}>
         {[0, 1, 2].map((i) => <circle key={i} cx={Z[0]} cy={Z[1]} r={26 + i * 26 + 5 * Math.sin(t * 3 - i)} fill="none" stroke="#FFD58F" strokeWidth={5} opacity={r(a - 0.1, 0.4) * (0.9 - i * 0.25)} />)}
         {u > 0 ? <path d={line(path)} fill="none" stroke={PALE} strokeWidth={9} strokeDasharray="6 15" strokeLinecap="round" /> : null}
-        <Glow x={A[0]} y={A[1]} t={t} c="#fff" /><Lbl x={A[0] + 20} y={A[1] + 92} a="middle" s="ELEPHANT ISLAND" o={r(0.2, 0.4)} /><Lbl x={Z[0] + 20} y={Z[1] - 104} a="middle" s="SOUTH GEORGIA" o={r(a - 0.1, 0.4)} c="#FFD58F" />
+        <Glow x={A[0]} y={A[1]} t={t} c="#fff" /><Lbl x={A[0] - 30} y={A[1] + 92} s="ELEPHANT ISLAND" o={r(0.2, 0.4)} /><Lbl x={Z[0] + 20} y={Z[1] - 104} a="middle" s="SOUTH GEORGIA" o={r(a - 0.1, 0.4)} c="#FFD58F" />
       </SeaMap>
       <div style={{ position: "absolute", left: 110, top: 90, fontFamily: DATA_FONT, fontWeight: 800, fontSize: 132, letterSpacing: 2, color: "#fff", textShadow: "0 4px 30px #000", fontVariantNumeric: "tabular-nums", ...reveal(r(m - 0.2, 0.3)) }}>{Math.round(800 * sp(m - 0.2, m + 0.8))} miles</div>
     </AbsoluteFill>
@@ -496,7 +498,7 @@ export const SeaRoute: React.FC<G> = ({ w }) => {
 export const FourTries: React.FC<G> = ({ w }) => {
   const { t, L, sp } = useS();
   const a = Math.max(0.2, cue(w, "needs four", 1.1) - 0.5), K = 0.62, cx = 1010, cy = 1000, P = (lon: number, lat: number) => xy(lon, lat, K, cx, cy), E = P(ELE[0], ELE[1]), step = (L - a - 0.5) / 4;
-  const R: { q: [number, number][]; n: [number, number] }[] = [{ q: [[-37, -54], [-44, -57.5], [-51, -60], [-53, -58.5], [-56.5, -53]], n: [-41.5, -55.3] }, { q: [[-57.5, -51.5], [-55.6, -56], [-55, -60], [-56.2, -58.6], [-58.4, -52.6]], n: [-54.3, -55.2] }, { q: [[-70.9, -53.2], [-66, -56.6], [-59, -60.2], [-61, -57.4], [-61.5, -52.4]], n: [-65.6, -57.9] }, { q: [[-70.9, -53.2], [-68, -56.4], [-62, -60.6], [-55.2, -61.1]], n: [-63.5, -61.7] }];
+  const R: { q: [number, number][]; n: [number, number] }[] = [{ q: [[-37, -54], [-44, -57.5], [-51, -60], [-53, -58.5], [-56.5, -53]], n: [-41.5, -55.3] }, { q: [[-57.5, -51.5], [-55.6, -56], [-55, -60], [-56.2, -58.6], [-58.4, -52.6]], n: [-54.3, -55.2] }, { q: [[-70.9, -53.2], [-66, -56.6], [-59, -60.2], [-61, -57.4], [-61.5, -52.4]], n: [-62.2, -56.6] }, { q: [[-70.9, -53.2], [-68, -56.4], [-62, -60.6], [-55.2, -61.1]], n: [-63.5, -61.7] }];
   return (
     <SeaMap K={K} cx={cx} cy={cy} z={mix(1, 1.05, t / L)}>
       {R.map((x, i) => { const u = sp(a + i * step, a + (i + 1) * step + (i === 3 ? 0 : 0.15)), good = i === 3, m = P(x.n[0], x.n[1]); return u > 0 ? <g key={i} opacity={good || t < a + (i + 1) * step + 0.3 ? 1 : 0.5}><Draw p={x.q.map((v) => P(v[0], v[1]))} u={u} color={good ? "#FFD58F" : "#B7C7D3"} w={good ? 14 : 8} /><Lbl x={m[0]} y={m[1]} a="middle" s={String(i + 1)} size={78} c={good ? "#FFD58F" : PALE} /></g> : null; })}
@@ -518,14 +520,14 @@ export const RossMap: React.FC<G> = ({ w }) => {
         <Lights n={28} x={W[0]} y={W[1]} s={110} t={t} /><g opacity={r(b - 0.3, 0.6)}><Lights n={10} x={R[0] + 4} y={R[1] + 26} s={64} t={t} seed="R" /></g>
         {depot.map((q, i) => <circle key={i} cx={q[0]} cy={q[1]} r={7} fill={PALE} opacity={i && d * 4 > i - 0.5 ? 1 : 0} />)}
       </Svg>
-      <div style={{ position: "absolute", left: 130, top: W[1] - 60, fontFamily: DATA_FONT, fontWeight: 800, fontSize: 54, letterSpacing: 3, color: PALE, ...reveal(r(0.2, 0.4)) }}>THE 28 ON THE ICE</div>
+      <div style={{ position: "absolute", right: 1920 - W[0] + 90, top: W[1] - 70, fontFamily: DATA_FONT, fontWeight: 800, fontSize: 54, letterSpacing: 3, color: PALE, ...reveal(r(0.2, 0.4)) }}>THE 28 ON THE ICE</div>
       <div style={{ position: "absolute", left: R[0] + 90, top: R[1] + 6, fontFamily: DATA_FONT, fontWeight: 800, fontSize: 64, letterSpacing: 3, color: "#FFD58F", ...reveal(r(Math.max(a, b - 0.3), 0.4)) }}>THE ROSS SEA PARTY</div>
     </Dark>
   );
 };
 export const NzMap: React.FC<G> = ({ w }) => {   // no line between the two places: he went home to Britain first
   const { t, L, sp, r } = useS();
-  const a = cue(w, "new zealand", 1.4), b = cue(w, "in wellington", 3.7), u = sp(0.1, a + 0.9), z = sp(b - 0.4, b + 1), S = mix(15, 58, u) + 26 * z, n = pol(-41.3, 174.8), v: View = { S, x: mix(960, 900 - n[0] * S, u), y: mix(560, 560 - n[1] * S, u) }, p = on(v, n);
+  const a = cue(w, "new zealand", 1.4), b = cue(w, "in wellington", 3.7), u = sp(0.1, a + 0.9), z = sp(b - 0.4, b + 1), S = -(mix(15, 58, u) + 26 * z), n = pol(-41.3, 174.8), v: View = { S, x: mix(960, 900 - n[0] * S, u), y: mix(560, 560 - n[1] * S, u) }, p = on(v, n);
   return (
     <Dark>
       <Polar v={v} dark />
