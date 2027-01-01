@@ -317,7 +317,7 @@ export const Nothing: React.FC<G> = ({ line: id, w }) => {
     return (
       <Dark warm>
         {page(<><PageHead s="SOUTH" /><Lines rows={[190, 240, 290, 340, 390]} width={940} /><Lines rows={[760, 810, 860, 910, 960, 1010, 1060]} width={940} seed="m" /><div style={{ position: "absolute", left: 110, top: 460, width: 980, height: 240, border: `5px dashed ${RUST}`, borderRadius: 8, opacity: g, background: "rgba(255,255,255,0.35)" }} /></>, mix(1, 1.07, t / L))}
-        {u < 1 ? <div style={{ position: "absolute", inset: 0, perspective: 2200 }}><Paper style={{ left: 360, top: 60, width: 1200, height: 1180, transformOrigin: "0 50%", transform: `rotateY(${-u * 110}deg)`, opacity: u > 0.9 ? 0 : 1 }}><PageHead s="SOUTH" /><Lines rows={[190, 240, 290, 340, 390, 440, 490, 540, 590, 640, 690, 740, 790, 840, 890, 940]} width={940} seed="n" /></Paper></div> : null}
+        {u < 1 ? <div style={{ position: "absolute", inset: 0, perspective: 2200 }}><Paper style={{ left: 360, top: 60, width: 1200, height: 1180, transformOrigin: "0 50%", transform: `rotateY(${-u * 110}deg)`, opacity: Math.max(0, Math.min(1, (0.88 - u) / 0.26)) }}><PageHead s="SOUTH" /><Lines rows={[190, 240, 290, 340, 390, 440, 490, 540, 590, 640, 690, 740, 790, 840, 890, 940]} width={940} seed="n" /></Paper></div> : null}
         <div style={note}>Shackleton's book, 1919: our drawing</div>
       </Dark>
     );
@@ -345,7 +345,7 @@ export const Nothing: React.FC<G> = ({ line: id, w }) => {
     <Dark warm>
       {page(null, mix(1, 1.05, t / L))}
       <div style={{ position: "absolute", inset: 0, perspective: 2200, transform: `scale(${mix(1, 1.05, t / L)})` }}>
-        {[1, 0].map((k) => { const i = Math.floor(q) + k, u = k ? 0 : q % 1; return i >= n ? null : <Paper key={i} flip={i % 2 === 1} style={{ left: 360, top: 60, width: 1200, height: 1180, transformOrigin: "0 50%", transform: `rotateY(${-u * 118}deg)`, opacity: u > 0.93 ? 0 : 1 }}>{i ? <Lines rows={Array.from({ length: 18 }, (_, j) => 130 + j * 50)} width={940} seed={"z" + i} /> : null}</Paper>; })}
+        {[1, 0].map((k) => { const i = Math.floor(q) + k, u = k ? 0 : q % 1; return i >= n ? null : <Paper key={i} flip={i % 2 === 1} style={{ left: 360, top: 60, width: 1200, height: 1180, transformOrigin: "0 50%", transform: `rotateY(${-u * 118}deg)`, opacity: Math.max(0, Math.min(1, (0.84 - u) / 0.26)) }}>{i ? <Lines rows={Array.from({ length: 18 }, (_, j) => 130 + j * 50)} width={940} seed={"z" + i} /> : null}</Paper>; })}
       </div>
       <div style={{ position: "absolute", left: 360, width: 1200, top: 360, textAlign: "center", fontFamily: DISPLAY_FONT, fontWeight: 900, fontSize: 230, color: RUST, opacity: t < a ? r(0, 0.2) : t > b ? r(b + 0.5, 0.5) : 0 }}>{t < a ? "Why?" : "?"}</div>
     </Dark>
@@ -367,10 +367,10 @@ const Door: React.FC<{ x: number; open: number; word: string; o: number; lit: nu
 export const Forgive: React.FC<G> = ({ line: id, w }) => {
   const { t, L, sp, r } = useS();
   if (id === "f10") {
-    const a = cue(w, "but one of those", 2), c = cue(w, "a door closing", 3.1), d = cue(w, "the other", 4.5), blur = r(0, 0.1);
+    const a = cue(w, "but one of those", 2), c = cue(w, "a door closing", 3.1), d = cue(w, "the other", 4.5), blur = 1;
     return (
       <Dark warm>
-        <AbsoluteFill style={{ opacity: 1 - r(a - 0.3, 0.5) }}><Paper style={{ left: 410, top: 170, width: 1100, height: 1000, transform: "rotate(-2deg)" }}><div style={{ filter: "blur(9px)", opacity: blur }}><Lines rows={Array.from({ length: 11 }, (_, i) => 120 + i * 72)} width={840} o={0.5} seed="d" /></div></Paper></AbsoluteFill>
+        <AbsoluteFill style={{ opacity: 1 - sp(a - 0.45, a + 0.1) }}><Paper style={{ left: 410, top: 170, width: 1100, height: 1000, transform: "rotate(-2deg)" }}><div style={{ filter: "blur(9px)", opacity: blur }}><Lines rows={Array.from({ length: 11 }, (_, i) => 120 + i * 72)} width={840} o={0.5} seed="d" /></div></Paper></AbsoluteFill>
         {t < a + 0.3 ? <div style={{ ...note, opacity: 1 - r(a - 0.2, 0.3) }}>We have not seen the page</div> : null}
         <AbsoluteFill style={{ transform: `scale(${mix(0.97, 1.04, t / L)})` }}><Door x={330} word="forgive" open={0.9 * (1 - sp(c, c + 0.9))} o={r(a - 0.1, 0.5)} lit={t < c + 0.5 ? 1 : 0} /><Door x={1030} word="forget" open={0.52 + 0.06 * Math.sin(t * 1.6)} o={r(a - 0.1, 0.5) * (t < d - 0.2 ? 0.55 : mix(0.55, 1, r(d - 0.2, 0.4)))} lit={1} /></AbsoluteFill>
       </Dark>
@@ -387,7 +387,7 @@ export const Forgive: React.FC<G> = ({ line: id, w }) => {
           {id === "m09" ? <div style={{ position: "absolute", left: 0, width: "100%", top: 300, textAlign: "center", ...S, filter: "blur(23px)" }}>I xhaxx nexex xxxxxxx hxx</div>
             : <div style={{ position: "absolute", left: 0, width: "100%", top: 290, display: "flex", justifyContent: "center", gap: 28, ...S }}>{said.map((x, i) => x === word ? <span key={i} style={{ color: RUST, display: "inline-block", opacity: id === "f09" ? 1 : r(times[i] - 0.1, 0.3), transform: `rotateX(${id === "f09" ? (flip < 0.5 ? flip * 180 : (1 - flip) * 180) : 0}deg)` }}>{id === "f09" && flip < 0.5 ? "forgive" : word}</span> : <span key={i} style={{ opacity: id === "f09" ? 1 : r(times[i] - 0.1, 0.3) }}>{x}</span>)}</div>}
         </Paper>
-        {open < 1 ? <div style={{ position: "absolute", left: 260, top: 180, width: 1400, height: 720, borderRadius: 10, background: "linear-gradient(100deg,#3B2A22,#5A4236 30%,#432F26)", boxShadow: "0 26px 60px rgba(0,0,0,0.6)", transformOrigin: "50% 0", transform: `rotateX(${open * 112}deg)`, opacity: open > 0.86 ? 0 : 1 }}><div style={{ position: "absolute", inset: 34, border: "4px solid rgba(220,190,140,0.35)", borderRadius: 6 }} /></div> : null}
+        {open < 1 ? <div style={{ position: "absolute", left: 260, top: 180, width: 1400, height: 720, borderRadius: 10, background: "linear-gradient(100deg,#3B2A22,#5A4236 30%,#432F26)", boxShadow: "0 26px 60px rgba(0,0,0,0.6)", transformOrigin: "50% 0", transform: `rotateX(${open * 112}deg)`, opacity: Math.max(0, Math.min(1, (0.86 - open) / 0.26)) }}><div style={{ position: "absolute", inset: 34, border: "4px solid rgba(220,190,140,0.35)", borderRadius: 6 }} /></div> : null}
       </AbsoluteFill>
       {id === "m09" ? null : <div style={note}>{id === "f08" ? "As printed by Cambridge's polar institute" : "As printed by his biographer, Roland Huntford"}</div>}
     </Dark>
@@ -520,7 +520,7 @@ export const RossMap: React.FC<G> = ({ w }) => {
         <Lights n={28} x={W[0]} y={W[1]} s={110} t={t} /><g opacity={r(b - 0.3, 0.6)}><Lights n={10} x={R[0] + 4} y={R[1] + 26} s={64} t={t} seed="R" /></g>
         {depot.map((q, i) => <circle key={i} cx={q[0]} cy={q[1]} r={7} fill={PALE} opacity={i && d * 4 > i - 0.5 ? 1 : 0} />)}
       </Svg>
-      <div style={{ position: "absolute", right: 1920 - W[0] + 90, top: W[1] - 70, fontFamily: DATA_FONT, fontWeight: 800, fontSize: 54, letterSpacing: 3, color: PALE, ...reveal(r(0.2, 0.4)) }}>THE 28 ON THE ICE</div>
+      <div style={{ position: "absolute", right: 1920 - W[0] - 150, top: W[1] - 150, whiteSpace: "nowrap", fontFamily: DATA_FONT, fontWeight: 800, fontSize: 54, letterSpacing: 3, color: PALE, ...reveal(r(0.2, 0.4)) }}>THE 28 ON THE ICE</div>
       <div style={{ position: "absolute", left: R[0] + 90, top: R[1] + 6, fontFamily: DATA_FONT, fontWeight: 800, fontSize: 64, letterSpacing: 3, color: "#FFD58F", ...reveal(r(Math.max(a, b - 0.3), 0.4)) }}>THE ROSS SEA PARTY</div>
     </Dark>
   );

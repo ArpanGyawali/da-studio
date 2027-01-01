@@ -4,6 +4,7 @@ import { EpisodeFinishContext, Grain, Vignette } from "../brand/Atmosphere";
 import { clamp, DATA_FONT, DISPLAY_FONT, FPS } from "../brand/theme";
 import { ramp, reveal } from "../Ep04/style";
 import { ClipVideo } from "../Episode/shots";
+import { EndScreen } from "../Extras/Extras";
 import cutJson from "./cut07.json";
 import { B, Portrait, Title07, type W } from "./Graphics07";
 import { ALL } from "./Graphics07c";
@@ -16,7 +17,7 @@ const POS: Record<string, string> = { "21_shackleton": "50% 6%", "06_cat_b": "50
 const CREDIT: Record<string, string> = { "19_grave": "Photo: Nigel Cross", "19_grave_cat": "Photo: Nigel Cross", "20_caird_today": "Photo: David Stanley · CC BY 2.0", "20_caird_wellcome": "Photo: Wellcome Collection · CC BY 4.0" };
 type KB = [number, number, number][];
 type Shot = { n: number; line: string; from: number; to: number; type: "A" | "R" | "M" | "G"; asset: string; k: number; say: string; in?: number; rate?: number; ok?: boolean; kb?: KB; clip?: string; w: W };
-const cut = cutJson as unknown as { voice: string; frames: number; shots: Shot[]; lines: [string, number, number, string][] };
+const cut = cutJson as unknown as { voice: string; frames: number; film: number; shots: Shot[]; lines: [string, number, number, string][] };
 
 // Scale about a point of the picture, never showing an edge.
 const Frame: React.FC<{ kb?: KB; children: React.ReactNode }> = ({ kb = [[1, 0.5, 0.5], [1.04, 0.5, 0.5]], children }) => {
@@ -51,7 +52,7 @@ const Words: React.FC<{ s: Shot; tag: boolean }> = ({ s, tag }) => {
   const q = /^["“]/.test(a);
   return (
     <AbsoluteFill>
-      <AbsoluteFill style={{ opacity: o, background: "linear-gradient(0deg, rgba(4,8,14,0.72) 0%, rgba(4,8,14,0) 40%)" }} />
+      <AbsoluteFill style={{ opacity: interpolate(f, [4, 22], [0, 1], clamp), background: "linear-gradient(0deg, rgba(4,8,14,0.72) 0%, rgba(4,8,14,0) 40%)" }} />
       <div style={{ position: "absolute", left: 90, right: 120, bottom: tag ? 138 : 74, ...reveal(o) }}>
         <div style={{ fontFamily: q ? DISPLAY_FONT : DATA_FONT, fontWeight: q ? 700 : 800, fontSize: q ? 78 : 56, letterSpacing: q ? 0 : 3, lineHeight: 1.12, color: "#fff", textShadow: "0 2px 14px rgba(0,0,0,0.85)" }}>{q ? a.replace(/^["“]/, "“").replace(/["”]$/, "”").replace(/'/g, "’") : a}</div>
         {rest.length ? <div style={{ fontFamily: DATA_FONT, fontWeight: 600, fontSize: 36, letterSpacing: 2, marginTop: 10, color: "#D5DEE7" }}>{rest.join(" · ")}</div> : null}
@@ -87,6 +88,7 @@ export const Episode07: React.FC<{ check?: boolean }> = ({ check }) => (
             {CREDIT[s.asset] ? <div style={{ position: "absolute", right: 60, top: 48, padding: "6px 14px", background: "rgba(4,8,14,0.55)", fontFamily: DATA_FONT, fontSize: 30, color: "#EAF1F7" }}>{CREDIT[s.asset]}</div> : null}
           </Sequence>
         ))}
+        <Sequence from={cut.film} name="end screen"><EndScreen brand="DECISION ALTITUDE" leftLabel="Watch next" rightLabel="Recommended for you" rightTitle="" showGuides={false} /></Sequence>
         <Vignette strength={0.32} force />
         <Grain opacity={0.05} force />
       </div>

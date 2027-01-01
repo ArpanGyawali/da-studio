@@ -1,0 +1,24 @@
+file,seconds,rms_db,what
+wind_ice_01.flac,40.0,-20.4,"wind over open ice, loop"
+wind_sea_01.flac,40.0,-22.1,"a gale in the rigging, loop"
+sea_open_01.flac,40.0,-19.8,"the open sea from a small boat, loop"
+surf_01.flac,40.0,-22.8,"surf on a stony beach, loop"
+big_wave_01.flac,17.0,-8.7,"the wave: low roar, breaks at 6.0 s, drains"
+haul_01.flac,20.0,-26.1,"a boat on a sledge dragged in pulls, boots in crusted snow, 20 s loop"
+steps_snow_01.flac,10.0,-35.7,two men walking slowly in snow
+rope_fall_01.flac,1.1,-25.3,a heavy rope lands in snow
+hammer_01.flac,0.9,-28.5,one hammer blow on a nail in thick wood
+hammer_02.flac,0.9,-27.4,one hammer blow on a nail in thick wood
+hammer_03.flac,0.9,-28.0,one hammer blow on a nail in thick wood
+hammer_04.flac,0.9,-27.9,one hammer blow on a nail in thick wood
+saw_01.flac,3.4,-24.0,"a hand saw in a plank, five strokes"
+timber_01.flac,3.6,-21.1,a ship's timbers under load
+timber_02.flac,2.8,-18.8,a ship's timbers under load
+timber_03.flac,4.4,-19.4,a ship's timbers under load
+ice_crack_01.flac,2.4,-23.9,sea ice splits
+chip_01.flac,0.7,-31.0,an axe chips ice
+chip_02.flac,0.7,-31.4,an axe chips ice
+chip_03.flac,0.7,-30.8,an axe chips ice
+canvas_01.flac,16.0,-32.1,"wet canvas snapping in wind, loop"
+screw_01.flac,1.9,-23.0,"a screw driven through thick leather, three turns"
+one_note_01.flac,24.0,-15.2,"one held low note (D), for the three who died"

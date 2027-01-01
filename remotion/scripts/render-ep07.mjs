@@ -24,7 +24,7 @@ if (mode === "stills") {
   const [dir, which, at = "0.6"] = args;
   fs.mkdirSync(dir, { recursive: true });
   const want = new Set((which ?? "").split(",").filter(Boolean).flatMap((p) => { const [a, b] = p.split("-").map(Number); return Array.from({ length: (b || a) - a + 1 }, (_, k) => a + k); }));
-  const todo = cut.shots.filter((s) => !want.size || want.has(s.n)).flatMap((s) => at.split(",").map((q) => ({ s, q: Number(q) })));
+  const todo = [...cut.shots, { n: cut.shots.length + 1, line: "end", from: cut.film, to: cut.frames }].filter((s) => !want.size || want.has(s.n)).flatMap((s) => at.split(",").map((q) => ({ s, q: Number(q) })));
   const puppeteerInstance = await openBrowser("chrome", { chromiumOptions });
   await Promise.all(Array.from({ length: Number(process.env.CONCURRENCY ?? 3) }, async () => {
     for (let j; (j = todo.shift()); ) {

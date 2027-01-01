@@ -50,6 +50,7 @@ def at(line, phrase):
     raise SystemExit(f"phrase not found in {line}: {phrase}")
 
 fr = lambda s: round(s * 30)
+END_SCREEN = 20 * 30  # the quiet plate after the last question, as in episode 06
 order = list(text); nxt = dict(zip(order, order[1:]))
 shots, audit, n = [], [], 0
 for line in text:
@@ -79,7 +80,7 @@ for line in text:
         shots.append(o)
 for a_, b_ in zip(shots, shots[1:]): assert a_["to"] == b_["from"], (a_["n"], b_["n"])
 out = R / "src/Ep07Edit/cut07.json"
-out.write_text(json.dumps({"voice": ver, "frames": shots[-1]["to"], "shots": shots, "lines": [[i, fr(float(tl[i]["start"])), fr(float(tl[i]["end"])), text[i]] for i in text]}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8", newline="\n")
+out.write_text(json.dumps({"voice": ver, "frames": shots[-1]["to"] + END_SCREEN, "film": shots[-1]["to"], "shots": shots, "lines": [[i, fr(float(tl[i]["start"])), fr(float(tl[i]["end"])), text[i]] for i in text]}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8", newline="\n")
 print(f"voice {ver}: {len(shots)} shots, {shots[-1]['to'] / 30:.1f} s"); first = [x for x in audit if int(x[1:].split()[0]) <= 46]
 print("AUDIT, first 2:20:\n " + "\n ".join(first or ["clean"])); print(f"AUDIT, the rest: {len(audit) - len(first)} notes")
 if "-a" in sys.argv: print("\n".join(audit))

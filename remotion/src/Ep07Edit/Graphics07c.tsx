@@ -299,7 +299,7 @@ export const List: React.FC<G> = ({ line, w }) => {
           </Paper>
           <Svg><Pen x={1000} y={700} rot={9} /></Svg>
         </AbsoluteFill>
-        <AbsoluteFill style={{ background: "linear-gradient(0deg, rgba(8,8,8,0.97) 14%, rgba(8,8,8,0) 44%)", opacity: r(q - 0.4, 0.5) }} />
+        <AbsoluteFill style={{ background: "linear-gradient(0deg, rgba(8,8,8,0.97) 14%, rgba(8,8,8,0) 44%)", opacity: sp(q - 0.6, q + 0.1) }} />
         <div style={{ position: "absolute", left: 0, width: 1920, top: 850, textAlign: "center", fontFamily: DISPLAY_FONT, fontWeight: 900, fontSize: 108, color: "#fff", textShadow: "0 4px 30px #000", ...reveal(r(q - 0.05, 0.4)) }}>Does he get the medal?</div>
       </Dark>
     );

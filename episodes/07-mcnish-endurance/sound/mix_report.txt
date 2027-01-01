@@ -1,0 +1,7 @@
+ep07_mix_v1.wav 1002.87 s (film 982.87 + end screen 20.00)
+integrated -14.02 LUFS (target -14); true peak -1.89 dBTP (limit -1)
+voice over everything else, dB above 200 Hz, closest lines: v06 12.2, v07 13.3, t01 13.8, t06 13.8, t02 14.7, o01 15.4, o03 15.4, o04 15.7, t05 16.2, o02 16.5, m14 17.0, b06 17.3; median 22.7
+silences, peak dBFS (-180 = digital zero): black water, before 'She lives' -180 (2.4 s), after the three names -180 (2.4 s), before 'And Harry McNish' -180 (2.4 s), the empty line on the list -180 (4.5 s)
+the wave, peak -3.1 dBFS at 569.8 s; loudest seconds: [(-3.1, 977), (-3.1, 975), (-3.1, 974), (-3.1, 973), (-3.1, 971)]
+hammer: 13 blows in 4 places
+cues: 104; seconds with almost nothing under the voice: [588, 589, 773, 793, 794, 979, 980]
