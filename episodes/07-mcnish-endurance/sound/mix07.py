@@ -200,7 +200,7 @@ fx *= db(-3 * mask)[:, None]
 # the wave goes past the duck: it climbs under his last words, breaks where nobody speaks, and is pushed down for the next line
 x = load(find("big_wave_01")); t = WAVE - 6.0 + np.arange(len(x)) / SR
 x *= db(np.interp(t, [S("v06"), E("v06"), WAVE, S("v07", -.3), S("v07", .05), S("v07", 6)], [-16, -10, 0, -1, -17, -12]))[:, None].astype(np.float32)
-put(fx, x * db(1.0) / np.abs(x).max(), WAVE - 6.0, "X25", "big_wave_01", "1 dBFS pk", "THE WAVE: the loudest sound of the film")
+put(fx, x * db(-2.0) / np.abs(x).max(), WAVE - 6.0, "X25", "big_wave_01", "-2 dBFS pk", "THE WAVE: the loudest sound of the film")  # higher than this goes over 0 dB once it is AAC
 
 # ---------- silences: digital zero ----------
 GATES = [("black water, before 'She lives'", E("v08", .12), S("v09", -.06)), ("after the three names", E("l17", .12), S("d01", -.12)),
@@ -218,7 +218,8 @@ def limit(x, c):
     return x * np.minimum(uniform_filter1d(minimum_filter1d(g, 2 * w + 1), w), minimum_filter1d(g, 3))[:, None]
 
 
-for _ in range(5): mix = limit(mix * db(MASTER_LUFS - meter.integrated_loudness(mix.astype(np.float64))), CEILING_DB)
+CEIL = np.full(N, CEILING_DB, np.float32); CEIL[int((WAVE - .3) * SR):int((WAVE + 1.2) * SR)] = -5.5  # dense noise overshoots by several dB once it is AAC
+for _ in range(5): mix = limit(mix * db(MASTER_LUFS - meter.integrated_loudness(mix.astype(np.float64))), CEIL)
 L = meter.integrated_loudness(mix.astype(np.float64))
 tp = 20 * np.log10(max(np.abs(signal.resample_poly(mix[i:i + 60 * SR], 4, 1, axis=0)).max() for i in range(0, N, 60 * SR)))
 OUT.mkdir(parents=True, exist_ok=True)

@@ -22,6 +22,8 @@ paper. The dragging of the boat stops on the word "stops", and again on his "no"
 
 ## The loudest sound
 The wave (9:30). It climbs under "It is the top of a wave", breaks where nobody speaks, and drops under the next line.
+It is held to -5.5 dBFS on purpose: any higher and it goes over 0 dB when the file is compressed to AAC. Join picture and mix at
+320 kbit/s, then measure the joined file, not only the WAV.
 
 ## Music: Scott Buckley, CC BY 4.0 (files shared with episode 05, `05-ba-5390/sound/bulk/music_lib/`, not in git)
 | Track | Where |

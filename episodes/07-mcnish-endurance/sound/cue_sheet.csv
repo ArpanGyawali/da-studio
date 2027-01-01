@@ -68,7 +68,7 @@ X23a,chip_01,548.08,548.78,-13 dBFS pk,chipping the ice off
 X23b,chip_02,549.38,550.08,-13 dBFS pk,chipping the ice off
 X24,chip_03,551.76,552.46,-11 dBFS pk,one slip
 M10,sb_decoherence,553.2,569.57,-25 LUFS,"midnight, rising slowly; cut dead at 'the top of a wave'"
-X25,big_wave_01,563.82,580.82,1 dBFS pk,THE WAVE: the loudest sound of the film
+X25,big_wave_01,563.82,580.82,-2 dBFS pk,THE WAVE: the loudest sound of the film
 X26a,splash_01,581.3,583.2,-17 dBFS pk,bailing
 X26b,splash_02,582.5,584.7,-17 dBFS pk,bailing
 X26c,splash_03,583.58,585.18,-17 dBFS pk,bailing
