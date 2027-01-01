@@ -64,7 +64,8 @@ c03 | R | s1919_096 | The pups, real photo |
 c03 | G | G_FOOD | A row of small tins; they go out one by one |
 c04 | R | s1919_172 | The real kitchen on the ice: a stove behind a canvas screen; his words in the empty sky | "We could not undertake the maintenance of weaklings"
 c05 | A | AI_11_PAW_PRINTS | A line of small paw prints across clean snow. The wind fills them, one after another. No animal |
-c06 | A | AI_13_DIARY_LAMP | A hand writes with a pencil by a smoky lamp | "I knew it was impossible to take her with us"
+c06 | A | AI_13_DIARY_LAMP | A hand writes with a pencil by a smoky lamp |
+c06 | A | AI_11_PAW_PRINTS | Later part: the last prints, almost gone | "I knew it was impossible to take her with us"
 c07 | G | G_TWO_LINES | The sentence is folded away under a date. A second date appears beside it, with nothing under it yet | 1915 · 1930
 b01 | R | s1919_145 | Ocean Camp, real photo: tents, dogs, sledges, the ship's bits |
 b01 | G | G_NEW_SHIP | A pencil drawing of a small ship rises out of the wreck's timbers, and is rubbed out |
@@ -81,7 +82,7 @@ f03 | R | s1919_125 | "Almost overwhelmed": blocks of ice higher than a man, rea
 f03 | G | G_MARCH | The ice ahead breaks into plates. The arrow stops |
 f05 | G | G_MARCH | A short crooked line on a huge white space; the counter climbs and stops | ABOUT 12 KM
 f05 | G | G_DAYS | Two bars: food, and the way to land. One is a stump, the other leaves the frame | FOOD 42 DAYS · LAND 300+ DAYS
-f06 | A | AI_05_HAND_ON_PLANK | Unused seconds: the crack in the plank, wide open |
+f06 | A | AI_05_HAND_ON_PLANK | The hand on the plank again | CALLBACK
 f06 | M | M_CAIRD_SEAM | The same seam we saw him close: it has opened again | "she has all opened up"
 f07 | M | M_CAIRD_SIDES | Later part: we travel along the hull; one seam after another shows light through it |
 m08 | G | G_QUOTE | The words, small and hard | "grossly insubordinate"
@@ -111,8 +112,8 @@ e08 | R | 16_boats_beach | The real boats and men on the beach; the words over t
 e08 | G | G_SIX_SEATS | One word, and the place is taken | "YES."
 e09 | G | G_TWO_REASONS | The same mark, lit from the left, then from the right: two different shadows | HE COULD HELP · HE COULD BE WATCHED
 e10 | G | G_PARTS | Sledge runners, box lids and a roll of canvas slide in and lie down on the boat's outline | RUNNERS · LIDS · CANVAS
-e11 | A | AI_15_CANVAS_FIRE | Stiff frozen canvas over a small smoky fire; a needle pulled through with pincers |
 e11 | M | M_CAIRD_DECK | First part: the sewn canvas lies stiff beside the open boat |
+e11 | A | AI_15_CANVAS_FIRE | Stiff frozen canvas over a small smoky fire; a needle pulled through with pincers |
 e11 | A | AI_15_CANVAS_FIRE | Later part, 1.4 s: the needle again |
 e12 | M | M_CAIRD_SPINE | See-through hull from the side: a mast goes in along the keel, like a spine | THE SPINE
 e13 | M | M_CAIRD_DECK | From above and behind: runners, lids, then the canvas is drawn over like a skin |
@@ -132,6 +133,7 @@ v05 | A | AI_17_THE_WAVE | From the stern: a dark back at the tiller, a thin pal
 v06 | A | AI_17_THE_WAVE | Later part: the line is moving. It is foam |
 v07 | M | M_CAIRD_WAVE | The wave lifts the boat, throws her forward and buries her |
 v08 | A | AI_18_BAIL | Hands, a pot, a box, black water flying past the lens |
+v08 | A | AI_18_BAIL | Later part: faster, closer |
 v08 | M | M_CAIRD_WAVE | Later part: black water. Nothing. Then a mast |
 v09 | M | M_CAIRD_WAVE | Last part: she comes up, streaming, and rolls on |
 v10 | R | s1919_262 | "In sight of our goal": the boat under the mountains | DRAWING, 1919
