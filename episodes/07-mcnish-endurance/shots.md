@@ -195,8 +195,8 @@ the recorded voice (`voice/timeline_en_v1.csv`); run it again after any change t
 
 | # | time | line | s | type | asset | on screen | words on screen |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 121 | 8:47.6 | **v01** Six men are in an open… | 2.5 | M | M_CAIRD_SEA | From high above: a very small boat, a very large sea | LESS THAN 7 METRES |
-| 122 | 8:50.0 | **v01** ″ | 2.5 | M | M_CAIRD_SEA | The camera falls until we are beside her |  |
+| 121 | 8:47.6 | **v01** Six men are in an open… | 2.5 | M | M_CAIRD_SEA | From high above: a very small boat, a very large sea |  |
+| 122 | 8:50.0 | **v01** ″ | 2.5 | M | M_CAIRD_SEA | The camera falls until we are beside her | LESS THAN 7 METRES |
 | 123 | 8:52.5 | **v02** The deck leaks. The nails were… | 6.2 | M | M_CAIRD_INSIDE | Under the canvas, looking up: a dozen drips start, one by one |  |
 | 124 | 8:58.7 | **v03** Then the spray begins to freeze.… | 8.4 | M | M_CAIRD_ICE | Ice grows over the deck, ropes and mast; the boat sinks lower |  |
 | 125 | 9:07.0 | **v04** They crawl out on the canvas,… | 3.2 | A | AI_16_CHIP_ICE | From behind: a man lies flat on the iced canvas and chips with a small axe |  |

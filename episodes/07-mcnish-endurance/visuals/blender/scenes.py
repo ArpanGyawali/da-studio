@@ -122,6 +122,10 @@ def boats_turn(): two_boats(); snowfield(); orbit(9.6, 3.3, -62, -28, (-.6, 1.2,
 def boats_low(): two_boats(); snowfield(); boots((3.9, -1.55, -.055), -.15); K.camera(secs, lambda t: (6.3 - .7 * T(t), -3.9 + .5 * T(t), .34 + .05 * T(t)), lambda t: (1.9, -.45, .86), lens=27, fstop=3.2, focus=lambda t: (3.9, -1.55, .3)); done(exposure=-.1)
 
 
+def under_boat(c, at, r, reach=3.3):
+    d = Vector((c.x - at.x, c.y - at.y)); u = d.x * math.cos(r) + d.y * math.sin(r); v = -d.x * math.sin(r) + d.y * math.cos(r); return math.hypot(max(0, abs(u) - L2), v) < reach
+
+
 def boats_water():
     rigs = two_boats(); sea = Sea(70, 240, .20, color=(.012, .035, .048)); sea.play(); m = SNOW(); rnd = random.Random(5); n = 15; st = 3.0   # plates of ice that tilt, sink and leave the boats afloat
     P = {(i, j): Vector(((i - n / 2 + rnd.uniform(-.34, .34)) * st, (j - n / 2 + rnd.uniform(-.34, .34)) * st, 0)) for i in range(n + 1) for j in range(n + 1)}
@@ -130,7 +134,8 @@ def boats_water():
             q = [P[i, j], P[i + 1, j], P[i + 1, j + 1], P[i, j + 1]]; c = sum(q, Vector()) / 4; q = [(p - c) * .992 for p in q]
             o = K.obj("plate", [p + Vector((0, 0, z)) for z in (0, -.5) for p in q], [(0, 1, 2, 3), (7, 6, 5, 4)] + [(k, k + 4, (k + 1) % 4 + 4, (k + 1) % 4) for k in range(4)], m); b = o.modifiers.new("b", "BEVEL"); b.width = .06; b.segments = 3
             t0 = .5 + .11 * c.length + rnd.uniform(0, .5); ax = Vector((rnd.uniform(-1, 1), rnd.uniform(-1, 1), 0)).normalized(); tl = rnd.uniform(.15, .5)
-            for f in range(0, secs * K.FPS + 2, 2): w = max(0, f / K.FPS - t0); o.location = c + Vector((0, 0, -.02 - .55 * w * w)); o.rotation_euler = Matrix.Rotation(tl * min(1.6, w), 3, ax).to_euler(); o.keyframe_insert("location", frame=f); o.keyframe_insert("rotation_euler", frame=f)
+            under = any(under_boat(c, e.location, r) for e, sl, r in rigs); t0, tl, g = (.6, .08, 3.) if under else (t0, tl, .55)   # the ice under a boat goes first and fast: none of it may come up through her
+            for f in range(0, secs * K.FPS + 2, 2): w = max(0, f / K.FPS - t0); o.location = c + Vector((0, 0, -.02 - g * w * w)); o.rotation_euler = Matrix.Rotation(tl * min(1.6, w), 3, ax).to_euler(); o.keyframe_insert("location", frame=f); o.keyframe_insert("rotation_euler", frame=f)
     for e, sl, r in rigs:
         for f in range(secs * K.FPS + 2):
             t = f / K.FPS; w = STEP(t, .7, 2.2); z, px, py = sea.pose(e.location.x, e.location.y, t); e.location.z = w * (z - .72); e.rotation_euler = (py * w * .7, -px * w * .8, r); sl.location.z = -1.6 * max(0, t - .8) ** 2
@@ -216,13 +221,17 @@ def sides(off):
     for k in range(2):
         for q in range(3):
             for sd in (1, -1):
-                s0 = -1 + 2 * q / 3; o = strake("new", new, 1, 1, .012 + k * RAISE / 2, (k + 1) * RAISE / 2 - .004, sd, b, s0=s0 + .003, s1=s0 + 2 / 3 - .003, n=24)
+                s0 = -1 + 2 * q / 3; o = strake("new", new, 1, 1, k * RAISE / 2 or .012, (k + 1) * RAISE / 2 - .002, sd, b, s0=s0 + .003, s1=s0 + 2 / 3 - .003, n=24)
                 if off: fly(o, 1.2 + (n - 1 - i) * (secs - 3.6) / n, (.2, sd * 1.9, -1.15 - k * .1), .7, True)
-                else: fly(o, .5 + i * (secs - 3.) / n, (0, sd * 1.1, 1.0), .5)
+                else: fly(o, .5 + i * 4.1 / n, (0, sd * 1.1, 1.0), .5)
                 i += 1
     for sd in (1, -1):
         o = K.line("rail", [Vector((p.x, sd * p.y, p.z + .015)) for p in (point(-1 + i / 20, 1, RAISE) for i in range(41))], .034, new, b)
-        fly(o, .4 if off else secs - 2.3, (0, sd * (1.6 if off else .8), .8 if off else 1.2), .6, off)
+        fly(o, .4 if off else 4.9, (0, sd * (1.6 if off else .8), .8 if off else 1.2), .6, off)
+    for sg in (1, -1):   # the end posts grow with the sides, or the new planks would end in the air
+        c = Vector((sg * L2 * 1.060, 0, 1.47)); o = K.line("posttop", [Vector((sg * L2 * f, 0, z)) - c for f, z in ((1.0525, 1.28), (1.060, 1.47), (1.068, 1.66))], .052, new, b); o.location = c
+        if off: fly(o, .9, (sg * .75, -.5, -1.50), .7, True); K.move(o, secs, lambda t, sg=sg: (0, sg * 1.5 * STEP(t, .9, 1.6), 0), "rotation_euler")
+        else: fly(o, .25, (0, 0, .9), .5)
     return b
 
 

@@ -121,8 +121,8 @@ e16 | R | 14_launch | "Launching the James Caird", real photo, cut into layers |
 e17 | R | s1919_244 | The same moment from the 1919 book, closer: men in the surf |
 e17 | M | M_CAIRD_SEA | The boat rolls right over on her side in the surf; one small mark falls out |
 e18 | R | 13_farewell | The men on the beach wave; the boat is a speck | THE 22
-v01 | M | M_CAIRD_SEA | From high above: a very small boat, a very large sea | LESS THAN 7 METRES
-v01 | M | M_CAIRD_SEA | The camera falls until we are beside her |
+v01 | M | M_CAIRD_SEA | From high above: a very small boat, a very large sea |
+v01 | M | M_CAIRD_SEA | The camera falls until we are beside her | LESS THAN 7 METRES
 v02 | M | M_CAIRD_INSIDE | Under the canvas, looking up: a dozen drips start, one by one |
 v03 | M | M_CAIRD_ICE | Ice grows over the deck, ropes and mast; the boat sinks lower |
 v04 | A | AI_16_CHIP_ICE | From behind: a man lies flat on the iced canvas and chips with a small axe |

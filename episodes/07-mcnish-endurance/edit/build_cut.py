@@ -5,7 +5,7 @@ A row starts at an equal share of its line, or on a spoken phrase (CUE). SPEC sa
 import collections, csv, json, pathlib, re, sys
 E = pathlib.Path(__file__).resolve().parent.parent
 R = E.parents[1] / "remotion"; PUB = R / "public/episodes/07"
-ver = sys.argv[1] if len(sys.argv) > 1 else ("v2" if (E / "voice/timeline_en_v2.csv").exists() else "v1")
+ver = next((a for a in sys.argv[1:] if a != "-a"), None) or ("v2" if (E / "voice/timeline_en_v2.csv").exists() else "v1")
 rd = lambda p: list(csv.DictReader(open(E / p, encoding="utf-8")))
 tl = {r["id"]: r for r in rd(f"voice/timeline_en_{ver}.csv")}
 words = collections.defaultdict(list)
@@ -40,7 +40,8 @@ b05.0 seam_fill b06.0 caird_turn f06.1 seam_open f07.0 hull_gaps e06.0 beach e11
 e13.0 deck_build e14.0 light_deck e17.1 surf_roll v01.0 sea_high v01.1 sea_down v02.0 inside v03.0 ice_grow
 v04.1 ice_deck v05.0 night_far v07.0 wave_lift v08.1 after v09.0 lives v12.0 above l02.0 sides_off
 """)}
-PHOTO = {"wellington_docks": None}
+# 3D clip -> (start second, speed[, crop]): so that its action ends inside the shot, and the end of the big wave stays out of frame
+D3CUT = {"wall_up": (0, 1.3), "seam_fill": (0, 1.15), "deck_build": (0, 1.25), "sea_down": (1.2, 1.1), "sea_foot": (1.4, 1), "wave_lift": (0, 1, [[1.18, 0, .5], [1, .5, .5]])}
 
 def at(line, phrase):
     w, p = words[line], [norm(x) for x in phrase.split()]
@@ -69,7 +70,7 @@ for line in text:
         elif typ == "R":
             o |= {"kb": sp or [[1, .5, .5], [1.1, .5, .5]], "ok": (PUB / f"photos/{asset}.jpg").exists()}
         elif typ == "M":
-            d = D3.get((line, k)); o |= {"clip": d or "", "ok": bool(d and (PUB / f"d3/{d}.mp4").exists())}
+            d = D3.get((line, k)); o |= {"clip": d or "", "ok": bool(d and (PUB / f"d3/{d}.mp4").exists())}; c = D3CUT.get(d, (0, 1)); o |= {"in": c[0], "rate": c[1]}; o |= {"kb": c[2]} if len(c) > 2 else {}
         o["w"] = [[w, round(t - s / 30, 2)] for w, t in words[line]]
         lim = 3.2 if s < 900 else 4.35 if s < 3600 else 13
         if L > lim: audit.append(f"#{n} {line} {asset}: {L:.1f} s, limit {lim}")
