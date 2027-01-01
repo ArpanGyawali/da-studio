@@ -12,7 +12,7 @@ ONES = "zero one two three four five six seven eight nine ten eleven twelve thir
 TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
 RESPELL = {}                      # TTS input only
 SKIP = set()
-RADIO = {"o03", "o04", "m05", "l08", "v09", "d04", "w06"}   # very short lines: plain, never acted
+RADIO = {"m05", "l08", "v09", "d04", "w06"}   # very short lines: plain, never acted
 FALLBACK = {}
 MOODS = {"1": "tense", "2": "tense", "3": "setup", "4": "tense", "5": "cold", "6": "close", "7": "tense", "8": "turn", "9": "weighing", "10": "aftermath", "11": "close"}
 
@@ -124,7 +124,7 @@ def main():
         out.append(f"| {r['id']} | {r['cue']} | {' // '.join(r['parts'])} | {r['inner_s']} | {r['after_s']} |")
     (HERE / "recording_copy.md").write_text("\n".join(out) + "\n", encoding="utf-8")
     # the pause plan: what the script marks, plus the extra room the pictures need
-    EXTRA = {"o04": ("BEAT 0.4", "title rides over the moving picture"), "w14": ("HOLD 3", "the Rewind, no words under it"),
+    EXTRA = {"o25": ("BEAT 0.8", "title rides over the moving picture"), "w14": ("HOLD 3", "the Rewind, no words under it"),
              "z05": ("HOLD 4", "the empty line on the list; then the memorial card, 5 s, added in the edit")}
     with open(HERE.parent / "pauses.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)

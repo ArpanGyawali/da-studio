@@ -1,9 +1,9 @@
 """shots_rows.txt + a timeline csv -> shots.md. Re-run after the voice is back:
-python build_shots.py [voice/timeline_en_v2.csv]   (the default: the real voice, 31 Dec 2026)
+python build_shots.py [voice/timeline_en_v3.csv]   (the default: the real voice, 1 Jan 2027)
 """
 import collections, csv, pathlib, sys
 H = pathlib.Path(__file__).resolve().parent
-tl_file = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else H / "voice/timeline_en_v2.csv"
+tl_file = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else H / "voice/timeline_en_v3.csv"
 tl = {r["id"]: r for r in csv.DictReader(open(tl_file, encoding="utf-8"))}
 text = dict(l.split("|", 1) for l in (H / "voice/lines_en.txt").read_text(encoding="utf-8").splitlines() if "|" in l)
 rows = collections.OrderedDict()

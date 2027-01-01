@@ -1,105 +1,107 @@
 id,file,start,end,level,why
-M01,Katabasis_I,0.0,56.75,-24 LUFS,"the haul, from the first frame; cut dead after 'nobody can give him orders any more'"
-H01,haul_01,0.0,8.14,-24 LUFS,the boat is dragged; stops with him
-W01,wind_ice_01,0.0,56.83,-33 LUFS,wind over the ice
-A01,air_floor_04,0.0,982.87,-52 LUFS,air floor: never dead air outside the silences
+M01,Katabasis_I,0.0,60.14,-24 LUFS,"the haul, from the first frame; cut dead after 'nobody can give him orders any more'"
+H01,haul_01,0.0,13.66,-24 LUFS,the boat is dragged; stops with him
+W01,wind_ice_01,0.0,60.22,-33 LUFS,wind over the ice
+A01,air_floor_04,0.0,986.73,-52 LUFS,air floor: never dead air outside the silences
 X01,rope_creak_01,0.25,2.05,-17 dBFS pk,the rope is tight
-H02,haul_01,9.66,14.99,-29 LUFS,the order is to keep going
-X02,rope_creak_01,14.59,15.39,-18 dBFS pk,last pull
-X03,rope_fall_01,17.04,18.14,-11 dBFS pk,the rope is in the snow
-X04,ice_groan_02,38.57,41.17,-22 dBFS pk,the ice under them
-W02,wind_ice_01,56.68,118.98,-30 LUFS,"the stand-off: wind, and no music"
-X05,paper_slide_01,84.59,85.11,-20 dBFS pk,the contract
-X06,paper_slide_02,94.63,95.23,-21 dBFS pk,its words
-H03,haul_01,115.79,118.28,-25 LUFS,the boats move again
-M02,TheLongDark,117.98,158.0,-25 LUFS,he will need this man again; the ship in the ice
-X07,rewind_05,139.02,141.62,-20 dBFS pk,nine weeks back
-W03,wind_ice_01,140.71,158.0,-36 LUFS,the ship in the ice
-X08,timber_03,141.81,146.21,-17 dBFS pk,the ship is squeezed
-M03,sb_decoherence,157.8,199.71,-24 LUFS,the flood and the wall
-X09,timber_01,159.88,163.48,-14 dBFS pk,her stern is twisted
-L01,trickle_01,162.18,180.17,-31 LUFS,water comes in
-HAM1.1,hammer_01,165.18,166.08,-11 dBFS pk,the wall in the flooded hold
-HAM1.2,hammer_02,166.32,167.22,-12 dBFS pk,the wall in the flooded hold
-HAM1.3,hammer_03,167.46,168.36,-11 dBFS pk,the wall in the flooded hold
-X10,timber_02,187.04,189.84,-15 dBFS pk,the wall takes the load
-L02,trickle_01,188.24,199.21,-35 LUFS,and keeps coming
-X11,timber_03,191.28,195.68,-15 dBFS pk,the ice keeps coming
-X12,ice_crack_01,194.35,196.75,-16 dBFS pk,off the ship
-M04,sb_intervention_nomelody,199.71,216.04,-29 LUFS,the cat; cut dead before the shooting
-W04,wind_ice_01,206.72,236.71,-33 LUFS,after the order; empty snow
-M05,Anabasis_I,235.81,279.62,-27 LUFS,steady work
-X13,saw_01,253.12,255.72,-20 dBFS pk,his tools
-HAM2.1,hammer_01,261.17,262.07,-14 dBFS pk,the sides of the boat
-HAM2.2,hammer_02,261.92,262.82,-15 dBFS pk,the sides of the boat
-HAM2.3,hammer_03,262.62,263.52,-14 dBFS pk,the sides of the boat
-HAM2.4,hammer_04,263.37,264.27,-15 dBFS pk,the sides of the boat
-W05,wind_ice_01,279.32,317.2,-37 LUFS,the march
-M06,Katabasis_I,279.42,316.1,-27 LUFS,the march
-H04,haul_01,287.0,296.49,-33 LUFS,"eighteen men, one boat at a time; stops at his no"
-X14,timber_02,320.78,323.58,-19 dBFS pk,the boat has opened up
-B01,roomtone_store_01,330.05,358.67,-37 LUFS,"a quiet room: his book, his diary"
-X15,paper_slide_02,341.8,342.4,-21 dBFS pk,one printed copy
-X16,paper_slide_01,345.74,346.26,-21 dBFS pk,another
-M07,Permafrost,357.77,382.35,-29 LUFS,"Patience Camp: cold, waiting"
-W06,wind_cold_thin_01,358.07,389.25,-37 LUFS,Patience Camp
-X17,ice_crack_01,389.0,391.4,-11 dBFS pk,the ice opens
-X18,ice_groan_01,390.95,393.55,-21 dBFS pk,and moves
-S03,surf_01,393.31,517.87,-36 LUFS,Elephant Island
-W07,wind_sea_01,407.65,527.46,-38 LUFS,Elephant Island
-M08,sb_intervention_nomelody,441.02,457.6,-29 LUFS,does he get a place
-M09,Anabasis_I,468.32,518.17,-27 LUFS,"the deck, out of almost nothing"
-F01,fire_crackle_01,482.1,487.67,-31 LUFS,the blubber fire
-HAM3.1,hammer_01,495.81,496.71,-14 dBFS pk,the deck
-HAM3.2,hammer_02,496.41,497.31,-15 dBFS pk,the deck
-HAM3.3,hammer_03,497.01,497.91,-14 dBFS pk,the deck
-HAM3.4,hammer_04,497.56,498.46,-15 dBFS pk,the deck
-HAM3.5,hammer_01,498.11,499.01,-14 dBFS pk,the deck
-S04,surf_01,511.4,527.56,-30 LUFS,the launch
-X19,big_wave_01,516.27,526.27,-19 dBFS pk,the surf throws him
-X20,splash_01,522.72,524.62,-13 dBFS pk,into the sea
-S01,sea_open_01,526.96,587.65,-27 LUFS,the open sea
-W08,wind_sea_01,527.06,587.65,-31 LUFS,a gale in the rigging
-C01,canvas_01,527.26,587.65,-34 LUFS,canvas snapping
-L03,trickle_01,532.34,538.39,-28 LUFS,the deck leaks
-X21,frost_01,538.99,542.99,-20 dBFS pk,the spray freezes
-X22,timber_02,542.29,545.09,-21 dBFS pk,she moves like a log
-X23a,chip_01,548.08,548.78,-13 dBFS pk,chipping the ice off
-X23b,chip_02,549.38,550.08,-13 dBFS pk,chipping the ice off
-X24,chip_03,551.76,552.46,-11 dBFS pk,one slip
-M10,sb_decoherence,553.2,569.57,-25 LUFS,"midnight, rising slowly; cut dead at 'the top of a wave'"
-X25,big_wave_01,563.82,580.82,-2 dBFS pk,THE WAVE: the loudest sound of the film
-X26a,splash_01,581.3,583.2,-17 dBFS pk,bailing
-X26b,splash_02,582.5,584.7,-17 dBFS pk,bailing
-X26c,splash_03,583.58,585.18,-17 dBFS pk,bailing
-X26d,splash_01,584.68,586.58,-17 dBFS pk,bailing
-S02,sea_open_01,590.18,592.01,-30 LUFS,she lives
-M11,sb_shemovedmountains,591.11,625.16,-26 LUFS,"land, and what Shackleton wrote about him"
-S05,surf_01,591.21,598.43,-31 LUFS,a beach
-W09,wind_ice_01,624.96,691.79,-36 LUFS,"South Georgia; stays, faint, under the letter"
-M12,Permafrost,625.16,658.5,-29 LUFS,the wrong side of the island
-X27,saw_01,638.67,642.07,-19 dBFS pk,he cuts off his own work
-X28,screw_01,646.16,648.06,-21 dBFS pk,screws through the soles
-X29,paper_slide_01,659.6,660.12,-19 dBFS pk,the letter
-X31,ep04_sub_hit_soft_01,674.01,679.01,-14 dBFS pk,'in charge of this party'
-W10,wind_cold_thin_01,690.29,722.9,-36 LUFS,the middle of the night
-X30,steps_snow_01,710.88,719.88,-23 dBFS pk,he walks with them
-M13,sb_shemovedmountains,721.6,756.41,-25 LUFS,rescue: the music opens
-S06,surf_01,738.1,749.22,-37 LUFS,"Elephant Island, still waiting"
-N01,one_note_01,759.23,772.48,-31 LUFS,the music thins to one note
-M14,sb_intervention_nomelody,774.93,788.23,-30 LUFS,the medal
-B02,roomtone_store_01,785.5,816.84,-37 LUFS,a quiet room: the list
-X32,paper_slide_02,788.28,788.88,-20 dBFS pk,the list
-X33,ep04_sub_hit_soft_01,797.23,802.23,-13 dBFS pk,his name
-M15,TheLongDark,815.54,842.57,-30 LUFS,"the two cases, the same music for both"
-HAM4.1,hammer_01,848.15,849.05,-15 dBFS pk,"everything he built: one blow, far off"
-M16,sb_intervention_nomelody,848.81,867.29,-32 LUFS,"the lens, barely there"
-M17,Katabasis_I,867.39,886.98,-28 LUFS,Wellington; gone before his sentence
-Q01,river_ice_01,873.88,887.38,-36 LUFS,under the wharf
-W12,wind_cold_thin_01,884.25,906.24,-37 LUFS,"his sentence, and the one from the ice"
-M18,sb_shemovedmountains,905.44,943.73,-26 LUFS,"the funeral, the stone, the other medal"
-X35,rewind_05,948.65,951.65,-12 dBFS pk,"the Rewind, back to the ice"
-W11,wind_ice_01,951.5,978.33,-31 LUFS,back on the ice; ends with the question
-X36,rope_fall_01,956.25,957.35,-14 dBFS pk,"he stops, again"
-X34,paper_slide_01,967.87,968.39,-20 dBFS pk,the list again
-M19,sb_shemovedmountains,982.87,1002.86,-24 LUFS,end screen
+X37,timber_03,3.42,7.82,-15 dBFS pk,"the real ship, breaking"
+X02,rope_creak_01,12.51,13.31,-17 dBFS pk,last pull
+X03,rope_fall_01,14.52,15.62,-11 dBFS pk,the rope is in the snow
+H02,haul_01,15.23,16.72,-27 LUFS,the order is: keep pulling; stops at his no
+X38,ice_crack_01,18.72,21.12,-13 dBFS pk,the bow slams into the ice
+W02,wind_ice_01,60.07,122.84,-30 LUFS,"the stand-off: wind, and no music"
+X04,ice_groan_02,66.1,68.7,-20 dBFS pk,the ice under them
+X05,paper_slide_01,88.43,88.95,-20 dBFS pk,the contract
+X06,paper_slide_02,98.5,99.1,-21 dBFS pk,its words
+H03,haul_01,119.63,122.14,-25 LUFS,the boats move again
+M02,TheLongDark,121.84,161.86,-25 LUFS,he will need this man again; the ship in the ice
+X07,rewind_05,142.88,145.48,-20 dBFS pk,nine weeks back
+W03,wind_ice_01,144.57,161.86,-36 LUFS,the ship in the ice
+X08,timber_03,145.67,150.07,-17 dBFS pk,the ship is squeezed
+M03,sb_decoherence,161.66,203.57,-24 LUFS,the flood and the wall
+X09,timber_01,163.72,167.32,-14 dBFS pk,her stern is twisted
+L01,trickle_01,166.04,184.03,-31 LUFS,water comes in
+HAM1.1,hammer_01,169.05,169.95,-11 dBFS pk,the wall in the flooded hold
+HAM1.2,hammer_02,170.19,171.09,-12 dBFS pk,the wall in the flooded hold
+HAM1.3,hammer_03,171.33,172.23,-11 dBFS pk,the wall in the flooded hold
+X10,timber_02,190.9,193.7,-15 dBFS pk,the wall takes the load
+L02,trickle_01,192.1,203.07,-35 LUFS,and keeps coming
+X11,timber_03,195.18,199.58,-15 dBFS pk,the ice keeps coming
+X12,ice_crack_01,198.21,200.61,-16 dBFS pk,off the ship
+M04,sb_intervention_nomelody,203.57,219.89,-29 LUFS,the cat; cut dead before the shooting
+W04,wind_ice_01,210.58,240.57,-33 LUFS,after the order; empty snow
+M05,Anabasis_I,239.67,283.48,-27 LUFS,steady work
+X13,saw_01,256.96,259.56,-20 dBFS pk,his tools
+HAM2.1,hammer_01,265.03,265.93,-14 dBFS pk,the sides of the boat
+HAM2.2,hammer_02,265.78,266.68,-15 dBFS pk,the sides of the boat
+HAM2.3,hammer_03,266.48,267.38,-14 dBFS pk,the sides of the boat
+HAM2.4,hammer_04,267.23,268.13,-15 dBFS pk,the sides of the boat
+W05,wind_ice_01,283.18,321.06,-37 LUFS,the march
+M06,Katabasis_I,283.28,319.96,-27 LUFS,the march
+H04,haul_01,290.86,300.33,-33 LUFS,"eighteen men, one boat at a time; stops at his no"
+X14,timber_02,324.64,327.44,-19 dBFS pk,the boat has opened up
+B01,roomtone_store_01,333.91,362.53,-37 LUFS,"a quiet room: his book, his diary"
+X15,paper_slide_02,345.66,346.26,-21 dBFS pk,one printed copy
+X16,paper_slide_01,349.6,350.12,-21 dBFS pk,another
+M07,Permafrost,361.63,386.21,-29 LUFS,"Patience Camp: cold, waiting"
+W06,wind_cold_thin_01,361.93,393.11,-37 LUFS,Patience Camp
+X17,ice_crack_01,392.86,395.26,-11 dBFS pk,the ice opens
+X18,ice_groan_01,394.81,397.41,-21 dBFS pk,and moves
+S03,surf_01,397.17,521.73,-36 LUFS,Elephant Island
+W07,wind_sea_01,411.51,531.32,-38 LUFS,Elephant Island
+M08,sb_intervention_nomelody,444.88,461.46,-29 LUFS,does he get a place
+M09,Anabasis_I,472.18,522.03,-27 LUFS,"the deck, out of almost nothing"
+F01,fire_crackle_01,485.97,491.53,-31 LUFS,the blubber fire
+HAM3.1,hammer_01,499.67,500.57,-14 dBFS pk,the deck
+HAM3.2,hammer_02,500.27,501.17,-15 dBFS pk,the deck
+HAM3.3,hammer_03,500.87,501.77,-14 dBFS pk,the deck
+HAM3.4,hammer_04,501.42,502.32,-15 dBFS pk,the deck
+HAM3.5,hammer_01,501.97,502.87,-14 dBFS pk,the deck
+S04,surf_01,515.26,531.42,-30 LUFS,the launch
+X19,big_wave_01,520.13,530.13,-19 dBFS pk,the surf throws him
+X20,splash_01,526.58,528.48,-13 dBFS pk,into the sea
+S01,sea_open_01,530.82,591.51,-27 LUFS,the open sea
+W08,wind_sea_01,530.92,591.51,-31 LUFS,a gale in the rigging
+C01,canvas_01,531.12,591.51,-34 LUFS,canvas snapping
+L03,trickle_01,536.2,542.25,-28 LUFS,the deck leaks
+X21,frost_01,542.85,546.85,-20 dBFS pk,the spray freezes
+X22,timber_02,546.15,548.95,-21 dBFS pk,she moves like a log
+X23a,chip_01,551.95,552.65,-13 dBFS pk,chipping the ice off
+X23b,chip_02,553.25,553.95,-13 dBFS pk,chipping the ice off
+X24,chip_03,555.62,556.32,-11 dBFS pk,one slip
+M10,sb_decoherence,557.06,573.43,-25 LUFS,"midnight, rising slowly; cut dead at 'the top of a wave'"
+X25,big_wave_01,567.68,584.68,-2 dBFS pk,THE WAVE: the loudest sound of the film
+X26a,splash_01,585.17,587.07,-17 dBFS pk,bailing
+X26b,splash_02,586.37,588.57,-17 dBFS pk,bailing
+X26c,splash_03,587.45,589.05,-17 dBFS pk,bailing
+X26d,splash_01,588.55,590.45,-17 dBFS pk,bailing
+S02,sea_open_01,594.04,595.87,-30 LUFS,she lives
+M11,sb_shemovedmountains,594.97,629.02,-26 LUFS,"land, and what Shackleton wrote about him"
+S05,surf_01,595.07,602.29,-31 LUFS,a beach
+W09,wind_ice_01,628.82,695.64,-36 LUFS,"South Georgia; stays, faint, under the letter"
+M12,Permafrost,629.02,662.36,-29 LUFS,the wrong side of the island
+X27,saw_01,642.53,645.93,-19 dBFS pk,he cuts off his own work
+X28,screw_01,650.02,651.92,-21 dBFS pk,screws through the soles
+X29,paper_slide_01,663.46,663.98,-19 dBFS pk,the letter
+X31,ep04_sub_hit_soft_01,677.86,682.86,-14 dBFS pk,'in charge of this party'
+W10,wind_cold_thin_01,694.14,726.75,-36 LUFS,the middle of the night
+X30,steps_snow_01,714.73,723.73,-23 dBFS pk,he walks with them
+M13,sb_shemovedmountains,725.45,760.27,-25 LUFS,rescue: the music opens
+S06,surf_01,741.95,753.08,-37 LUFS,"Elephant Island, still waiting"
+N01,one_note_01,763.09,776.34,-31 LUFS,the music thins to one note
+M14,sb_intervention_nomelody,778.79,792.09,-30 LUFS,the medal
+B02,roomtone_store_01,789.36,820.69,-37 LUFS,a quiet room: the list
+X32,paper_slide_02,792.14,792.74,-20 dBFS pk,the list
+X33,ep04_sub_hit_soft_01,801.08,806.08,-13 dBFS pk,his name
+M15,TheLongDark,819.39,846.42,-30 LUFS,"the two cases, the same music for both"
+HAM4.1,hammer_01,852.02,852.92,-15 dBFS pk,"everything he built: one blow, far off"
+M16,sb_intervention_nomelody,852.66,871.14,-32 LUFS,"the lens, barely there"
+M17,Katabasis_I,871.24,890.83,-28 LUFS,Wellington; gone before his sentence
+Q01,river_ice_01,877.73,891.23,-36 LUFS,under the wharf
+W12,wind_cold_thin_01,888.1,910.1,-37 LUFS,"his sentence, and the one from the ice"
+M18,sb_shemovedmountains,909.3,947.58,-26 LUFS,"the funeral, the stone, the other medal"
+X35,rewind_05,952.5,955.5,-12 dBFS pk,"the Rewind, back to the ice"
+W11,wind_ice_01,955.35,982.18,-31 LUFS,back on the ice; ends with the question
+X36,rope_fall_01,960.1,961.2,-14 dBFS pk,"he stops, again"
+X34,paper_slide_01,971.73,972.25,-20 dBFS pk,the list again
+M19,sb_shemovedmountains,986.73,1006.73,-24 LUFS,end screen

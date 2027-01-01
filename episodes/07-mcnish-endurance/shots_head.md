@@ -27,8 +27,9 @@ the recorded voice (`voice/timeline_en_v1.csv`); run it again after any change t
 ## The hooks and turns
 | Where | The picture that does it | What the viewer now needs to know |
 | --- | --- | --- |
-| o01 to o04 | A hand lets the rope drop; the line of men looks back | Which of them is right? |
-| o11 | One mark leaves the rope; a second one trembles | Will the others follow? |
+| o21 to o25 | One man lets go of the rope; the line looks back | Do you stand with him? |
+| o27, o28 | The promise: one small boat on a huge sea; a pen over a list | What does he deserve? |
+| o25, o31 | One mark leaves the rope; a second one trembles | Will the others follow? |
 | m05, m06 | One word, SHORE, on endless ice | Does that work? |
 | m12 | The boat runs off the ice into black water | Why will he need him? |
 | c05 to c07 | Paw prints fill; two dates, one still empty | What will he say later? |

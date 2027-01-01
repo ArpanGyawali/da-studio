@@ -1,6 +1,6 @@
 """Episode 07 mix: narration + library music + beds + effects -> one stereo master.
-    $PY -I mix07.py       -> bulk/mix/ep07_mix_v1.wav, cue_sheet.csv, mix_report.txt
-Every cue hangs on a line id, on the measured time of a spoken word (voice/words_en_v2.csv) or on a shot of the cut, never on
+    $PY -I mix07.py       -> bulk/mix/ep07_mix_v2.wav, cue_sheet.csv, mix_report.txt
+Every cue hangs on a line id, on the measured time of a spoken word (voice/words_en_v3.csv) or on a shot of the cut, never on
 programme time. Design: SOUND_PLAN.md. Music: Scott Buckley, CC BY 4.0. Method from episode 06 (mix06.py).
 """
 import csv, json, subprocess, tempfile
@@ -19,10 +19,10 @@ FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 VOICE_LUFS, MASTER_LUFS, CEILING_DB = -16.0, -14.0, -3.1
 
 rd = lambda p: csv.DictReader(open(EP / "voice" / p, encoding="utf8"))
-TL = {r["id"]: (float(r["start"]), float(r["end"]), float(r["gap_after"])) for r in rd("timeline_en_v2.csv")}
+TL = {r["id"]: (float(r["start"]), float(r["end"]), float(r["gap_after"])) for r in rd("timeline_en_v3.csv")}
 TEXT = dict(l.rstrip("\n").split("|", 1) for l in open(EP / "voice/lines_en.txt", encoding="utf8") if "|" in l)
 WORDS = {}
-for r in rd("words_en_v2.csv"): WORDS.setdefault(r["id"], []).append((int(r["char"]), float(r["start"])))
+for r in rd("words_en_v3.csv"): WORDS.setdefault(r["id"], []).append((int(r["char"]), float(r["start"])))
 CUT = json.load(open(REPO / "remotion/src/Ep07Edit/cut07.json", encoding="utf8"))
 
 
@@ -82,7 +82,7 @@ def put(bus, x, t, cid, name, level, why):
 
 
 # ---------- narration ----------
-v, sr = sf.read(EP / "voice/ep07_en_v2.wav" if (EP / "voice/ep07_en_v2.wav").exists() else REPO / "remotion/public/episodes/07/voice/ep07_en_v2.wav", dtype="float64"); v = v if v.ndim == 1 else v.mean(1)
+v, sr = sf.read(EP / "voice/ep07_en_v3.wav" if (EP / "voice/ep07_en_v3.wav").exists() else REPO / "remotion/public/episodes/07/voice/ep07_en_v3.wav", dtype="float64"); v = v if v.ndim == 1 else v.mean(1)
 if sr != SR: v = signal.resample_poly(v, SR, sr)
 v = signal.sosfiltfilt(signal.butter(2, 60, "hp", fs=SR, output="sos"), v)
 v *= db(VOICE_LUFS - meter.integrated_loudness(v))
@@ -96,7 +96,7 @@ music, beds, fx = (np.zeros((N, 2), np.float32) for _ in range(3))
 DARK, KAT, DEC, NOM, PERM, SHE, ANA = "TheLongDark", "Katabasis_I", "sb_decoherence", "sb_intervention_nomelody", "Permafrost", "sb_shemovedmountains", "Anabasis_I"
 WAVE = E("v06", .3)  # the wave breaks here, in the gap after "the top of a wave"
 MUSIC = [  # id, track, source offset, start, end, LUFS before ducking, fade in, fade out, why
-    ("M01", KAT, 62, 0.0, E("o10", .12), -24, .03, .08, "the haul, from the first frame; cut dead after 'nobody can give him orders any more'"),
+    ("M01", KAT, 62, 0.0, E("o29", .12), -24, .03, .08, "the haul, from the first frame; cut dead after 'nobody can give him orders any more'"),
     ("M02", DARK, 4, S("m12", -.5), E("t02", .5), -25, 2.0, 2.0, "he will need this man again; the ship in the ice"),
     ("M03", DEC, 116, S("t03", -.3), E("t08", .5), -24, 1.0, 1.5, "the flood and the wall"),
     ("M04", NOM, 0, S("c01", -.1), E("c04", .1), -29, 1.5, .10, "the cat; cut dead before the shooting"),
@@ -128,15 +128,15 @@ def bed(cid, f, s, e, tgt, fin, fout, why, env=None):
     put(tmp, fades(x, fin, fout), s, cid, f, f"{tgt} LUFS", why)
 
 
-STOP = W("o01", "stops", -.1)
+STOP = W("o23", "lets go", -.05)
 ICE, GALE, SEA, SURF, THIN = "wind_ice_01", "wind_sea_01", "sea_open_01", "surf_01", "wind_cold_thin_01"
 tmp = np.zeros((N, 2), np.float32)
 bed("H01", "haul_01", 0.0, STOP, -24, .02, .12, "the boat is dragged; stops with him")
-bed("H02", "haul_01", S("o02", .1), E("o02", .5), -29, .5, .9, "the order is to keep going")
+bed("H02", "haul_01", S("o24", .05), W("o24", "He says no", -.1), -27, .4, .15, "the order is: keep pulling; stops at his no")
 bed("H03", "haul_01", W("m07", "The boats move", -.1), G("m07", -.2), -25, .3, .9, "the boats move again")
 bed("H04", "haul_01", S("f02", -.3), W("f03", "says no", -.05), -33, 1.5, .1, "eighteen men, one boat at a time; stops at his no")
-bed("W01", ICE, 0.0, E("o10", .2), -33, .05, .5, "wind over the ice")
-bed("W02", ICE, E("o10", .05), S("m12", .5), -30, .4, 3.0, "the stand-off: wind, and no music", [(E("o10"), 2), (S("o11"), 0), (E("m01"), 0), (E("m01", 1), 4), (S("m02"), 0), (E("m05"), 0), (E("m05", 1), 4), (S("m06"), 0)])
+bed("W01", ICE, 0.0, E("o29", .2), -33, .05, .5, "wind over the ice")
+bed("W02", ICE, E("o29", .05), S("m12", .5), -30, .4, 3.0, "the stand-off: wind, and no music", [(E("o29"), 2), (E("o29", .8), 5), (S("o30"), 0), (E("o33"), 0), (E("o33", 1), 4), (S("m02"), 0), (E("m05"), 0), (E("m05", 1), 4), (S("m06"), 0)])
 bed("W03", ICE, S("t01", -.5), E("t02", .5), -36, 1.5, 1.5, "the ship in the ice")
 bed("W04", ICE, S("c03"), S("b01", .5), -33, 3.0, 2.0, "after the order; empty snow", [(S("c03"), -4), (E("c05"), 0), (E("c05", .8), 4), (S("c06"), 0)])
 bed("W05", ICE, S("f01", -.3), S("f06", 1), -37, 2.0, 2.0, "the march")
@@ -178,8 +178,9 @@ HAM = [("t04", P("t04", 0), (.38, 1.52, 2.66), -11, "the wall in the flooded hol
 for a, (i, t0, at, pk, why) in enumerate(HAM):
     for k, t in enumerate(at): hit(f"HAM{a + 1}.{k + 1}", f"hammer_0{k % 4 + 1}", t0 + t, pk - (k % 2), why)
 SUB = "ep04_sub_hit_soft_01"
-hit("X01", "rope_creak_01", .25, -17, "the rope is tight"); hit("X02", "rope_creak_01", S("o03", -.5), -18, "last pull", .1, .8)
-hit("X03", "rope_fall_01", S("o03", 1.95), -11, "the rope is in the snow"); hit("X04", "ice_groan_02", S("o08", 3.6), -22, "the ice under them")
+hit("X01", "rope_creak_01", .25, -17, "the rope is tight"); hit("X02", "rope_creak_01", S("o23", .1), -17, "last pull", .1, .8)
+hit("X03", "rope_fall_01", P("o23", 1, .85), -11, "the rope is in the snow"); hit("X04", "ice_groan_02", W("o30", "before the ice"), -20, "the ice under them")
+hit("X37", "timber_03", P("o21", 1, -.05), -15, "the real ship, breaking"); hit("X38", "ice_crack_01", P("o24", 2, .45), -13, "the bow slams into the ice")
 hit("X05", "paper_slide_01", W("m02", "a sheet", -.1), -20, "the contract"); hit("X06", "paper_slide_02", P("m04", 1, .1), -21, "its words")
 hit("X07", "rewind_05", S("m14", 1.4), -20, "nine weeks back", .5, 2.6); hit("X08", "timber_03", S("t01", .6), -17, "the ship is squeezed"); hit("X09", "timber_01", W("t03", "the ice twists", -.1), -14, "her stern is twisted")
 hit("X10", "timber_02", E("t06", .1), -15, "the wall takes the load"); hit("X11", "timber_03", W("t07", "But the ice", -.2), -15, "the ice keeps coming"); hit("X12", "ice_crack_01", S("t08", -.3), -16, "off the ship")
@@ -223,14 +224,14 @@ for _ in range(5): mix = limit(mix * db(MASTER_LUFS - meter.integrated_loudness(
 L = meter.integrated_loudness(mix.astype(np.float64))
 tp = 20 * np.log10(max(np.abs(signal.resample_poly(mix[i:i + 60 * SR], 4, 1, axis=0)).max() for i in range(0, N, 60 * SR)))
 OUT.mkdir(parents=True, exist_ok=True)
-sf.write(OUT / "ep07_mix_v1.wav", mix, SR, subtype="PCM_24"); sf.write(OUT / "ep07_rest_v1.wav", np.clip(rest, -1, 1), SR, subtype="PCM_16")
+sf.write(OUT / "ep07_mix_v2.wav", mix, SR, subtype="PCM_24"); sf.write(OUT / "ep07_rest_v2.wav", np.clip(rest, -1, 1), SR, subtype="PCM_16")
 
 pk = lambda x, a, b: 20 * np.log10(np.abs(x[int(a * SR):int(b * SR)]).max() + 1e-9)
 hp = signal.butter(2, 200, "hp", fs=SR, output="sos"); lv = lambda z: 10 * np.log10((signal.sosfilt(hp, z) ** 2).mean() + 1e-12)
 gap = sorted((round(lv(voice[int(s * SR):int(e * SR)]) - lv(rest[int(s * SR):int(e * SR)].mean(1)), 1), i) for i, (s, e, _) in TL.items())
 peaks = sorted(((round(pk(mix, t, t + 1), 1), t) for t in range(int(END) - 1)), reverse=True)[:5]
 quiet = [t for t in range(0, int(FILM) - 1) if pk(rest, t, t + 1) < -60]
-rep = [f"ep07_mix_v1.wav {N / SR:.2f} s (film {FILM:.2f} + end screen {END - FILM:.2f})", f"integrated {L:.2f} LUFS (target -14); true peak {tp:.2f} dBTP (limit -1)",
+rep = [f"ep07_mix_v2.wav {N / SR:.2f} s (film {FILM:.2f} + end screen {END - FILM:.2f})", f"integrated {L:.2f} LUFS (target -14); true peak {tp:.2f} dBTP (limit -1)",
        "voice over everything else, dB above 200 Hz, closest lines: " + ", ".join(f"{i} {g}" for g, i in gap[:12]) + f"; median {gap[len(gap) // 2][0]}",
        "silences, peak dBFS (-180 = digital zero): " + ", ".join(f"{n} {pk(mix, a + .005, b - .005):.0f} ({b - a:.1f} s)" for n, a, b in GATES),
        f"the wave, peak {pk(mix, WAVE, WAVE + 1):.1f} dBFS at {WAVE:.1f} s; loudest seconds: {peaks}", f"hammer: {sum(len(h[2]) for h in HAM)} blows in {len(HAM)} places",

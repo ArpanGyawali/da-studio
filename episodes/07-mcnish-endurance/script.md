@@ -1,9 +1,9 @@
 # Script: Shackleton gave the order. One man said no. (Harry McNish, Endurance, 1915 to 2026)
 
-Status: **draft v3** (30 Dec 2026, after an outside review of v2; changes listed in `factcheck.md`). **Wording approved by the creator, 30 Dec 2026. Locked: any new or changed line needs a new yes.** Nothing recorded yet.
+Status: **draft v3** (30 Dec 2026, after an outside review of v2; changes listed in `factcheck.md`). **Wording approved by the creator, 30 Dec 2026. Locked: any new or changed line needs a new yes.** **1 Jan 2027: the creator asked for a stronger first minute and left the wording to us. Lines o21 to o33 replace o01 to o13 and m01** (the old lines and the tests: `research/opening_v4_tests.md`).
 Times are estimates at 145 words a minute, plus the marked pauses. **Running time: about 16:56** (2350 spoken words).
 
-Hook type: **a standoff between two people who may both be right.** Not used before: ep01 decision, ep02 her own voice, ep03 single
+Hook type: **a standoff between two people who may both be right**; since 1 Jan 2027 with a plain promise of what the film is about (o27, o28). Not used before: ep01 decision, ep02 her own voice, ep03 single
 number, ep04 sensory, ep05 object then cost, ep06 second person with one choice.
 Eyes of the film: **Harry McNish**, carpenter. Second perspective, with his own scenes: **Ernest Shackleton**.
 Third voice: **Thomas Orde-Lees**, who disliked McNish and still praised his work.
@@ -47,8 +47,8 @@ Line ids with gaps are lines that were cut. Do not renumber.
 ## Loop and payoff map
 | Opened | Line | Paid |
 | --- | --- | --- |
-| Who is right, him or Shackleton? | o04 | f03 to f07, z02 |
-| What will Shackleton do about it? | o13 | m02 to m07 |
+| Who is right, him or Shackleton? Do you let go too? | o25 | f03 to f07, z02 |
+| What will Shackleton do about it? | o33 | m02 to m07 |
 | Why will he need this man more than ever? | m12 | e05 to e16 |
 | What did he later say about the cat? | c07 | w04 to w08 |
 | Forgive, or forget? | f08 | l07, d04 |
@@ -59,27 +59,26 @@ Line ids with gaps are lines that were cut. Do not renumber.
 
 ## 1. The man who stopped · cold open
 <!-- CREATOR REWRITE: cold open -->
-[First frame = thumbnail 1, moving: low and close on the dark, scarred bow of the boat; one big mittened hand lets a taut rope drop. Deep blue polar sky, low gold sun. Wind, ropes creaking, music from second zero. Tag: Reconstruction]
-> **o01** `0:00` On a frozen sea near Antarctica, a line of men is dragging a wooden boat across the ice. And one of them stops. (S2, S4)
-> **o02** He says ice this rough could wreck it. The order is to keep going. (S4)
-> **o03** `0:15` He says no. (S4)
-> **o04** Which of them is right? [QUESTION]
-[Real: Hurley's photo, the men hauling the boat]
-> **o05** `0:19` There are twenty-eight men out here. Their ship sank five weeks ago, and nobody on land knows where they are. (S1, S2)
-[Map: one white dot, empty in every direction]
-> **o07** `0:27` They have two boats with them, each about a ton. When the ice ends, those boats are the only way home. (S2, S3)
-> **o08** The leader, Ernest Shackleton, wants to get closer to land before the ice breaks up under them. (S2)
-> **o09** `0:43` The man who has stopped is the ship's carpenter, Harry McNish. And now he says something more dangerous. (S4)
-> **o10** He signed on to serve on a ship. The ship is gone. So nobody can give him orders any more. (S4, S8)
+[First frame = thumbnail 1, moving: low and close on the scarred bow, one mittened hand on a taut rope. Wind, ropes creaking, music from second zero. Tag: Reconstruction]
+> **o21** `0:00` Twenty-eight men are stranded on a frozen sea. Their ship has sunk. Nobody knows where they are. (S1, S2)
+> **o22** They have one way home: the boats they are dragging across the ice. (S2)
+> **o23** Then one man lets go of the rope. (S4; the rope is our picture of a refusal to go on)
+> **o24** The order is to keep pulling. He says no. He says this ice will wreck the boats. (S4)
+> **o25** If he is right, that order could leave them with no way home. So do you stand with him? Or do you keep pulling? [QUESTION]
+[BEAT 0.8 s: the title rides over the line of waiting men]
+> **o26** This is Harry McNish, the ship's carpenter. And the man he is defying is Ernest Shackleton. (S4)
+> **o27** Soon, all of their lives will depend on a boat that McNish rebuilds with his own hands. (S1, S2)
+> **o28** And when it is over, Shackleton must decide what this man deserves. By the end of this story, you will have to decide too. (S4)
+> **o29** But first, McNish goes even further. He says he signed on to serve on a ship. The ship is gone. So nobody can give him orders any more. (S4, S8)
 [DROP MUSIC] [BEAT 1 s]
-> **o11** `0:59` If the others agree with him, Shackleton is not leading anyone.
-> **o12** But Shackleton cannot simply get rid of him. This is the man who mends the boats. (S1)
-> **o13** `1:11` Somebody goes to fetch Shackleton. (S4)
+> **o30** It is December 1915. Shackleton wants to get closer to land before the ice breaks up under them. (S1, S2)
+> **o31** If the others side with McNish, Shackleton is not leading anyone.
+> **o32** But Shackleton cannot lock him up. There is no prison here. And if a boat breaks, McNish is the man who mends it. (S1)
+> **o33** Somebody goes to fetch Shackleton. (S4)
+[BEAT 1.5 s: wind only]
 
 ## 2. The contract
 [LOW] [Wide: small figures, white in every direction]
-> **m01** `1:13` What can he do? There is no prison here. And he cannot leave this man behind. [QUESTION]
-[BEAT 2 s: wind only]
 > **m02** `1:21` By his biographer's account, Shackleton says nothing. He walks away. And he comes back with a sheet of paper. (S8)
 > **m03** He calls everyone together. And he reads the contract out loud. (S1, S8)
 [Document graphic. The words appear as they are read]
@@ -335,5 +334,5 @@ Line ids with gaps are lines that were cut. Do not renumber.
 ## Strong moments for Shorts (noted only, not built)
 1. **The cat** (Sun 3 Jan): c01 to c07 with w04 to w08. "Shackleton killed my cat", against "I knew it was impossible to take her with us". Extra, from the Orde-Lees diary,
    13 September 1914: the cat went overboard, and the ship turned round for her. Check that entry again before using it.
-2. **The letter** (Fri 8 Jan): o09 to m07, then l05 to l10. He refused orders, and less than five months later he was left in command. Keep l11, so that it stays fair.
+2. **The letter** (Fri 8 Jan): o29 to m07, then l05 to l10. He refused orders, and less than five months later he was left in command. Keep l11, so that it stays fair.
 3. Spare: "stage scenery" (e13 and e14, then v12).

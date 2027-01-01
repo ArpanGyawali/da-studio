@@ -1,5 +1,20 @@
 # Fact-check: Harry McNish, script v3
 
+## Update, 1 January 2027: new opening (o21 to o33 replace o01 to o13 and m01)
+The creator asked for a stronger first minute that says what the film is about. Checked by the writer alone, line by line, against the notes in `sources.md`. **No unsupported claim found.**
+
+| Line | Point | Evidence |
+| --- | --- | --- |
+| o21 | 28 men; the ship sank on 21 November 1915; no contact with anyone | S1, S2 |
+| o23 | "Lets go of the rope" is our picture of his refusal to go on. The sources say he refused; none describes a rope in his hand. The shot carries "Reconstruction" | S4 |
+| o24 | He refused Worsley, and one of his two grounds was harm to the boat. Reported speech, no quotation marks | S1, S4 |
+| o26 | "Defying Shackleton": the order to march was Shackleton's; the man in front of him was Worsley | S1, S4 |
+| o27 | He decked and strengthened the *James Caird* on Elephant Island in April 1916. The six in it, and the 22 left behind, all depended on it. Who lives is not said | S1, S2 |
+| o28 | Shackleton decided whom to recommend for the medal. The result is not given away | S4, S8 |
+| o29 | The ship's articles argument, reported speech | S4, S8 |
+| o31, o32 | Our own reasoning about the risk, as in the earlier version | framing |
+| o33 | Worsley sent for Shackleton | S1, S4 |
+
 ## Update, 30 December 2026: script v3
 An outside review of v2 asked for changes. A second independent reader then checked 32 lines, every changed line included: **32 supported, 0 overstated, 0 wrong.**
 After that check, the writer changed these lines alone, against the same sources: m14, t01, t02, m09, f08, f09, e12, l04, l11, l17, d08, r02, r04.

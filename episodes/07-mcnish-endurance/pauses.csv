@@ -1,7 +1,7 @@
 id,where,current,proposed,on_screen,verdict
-o04,after,,BEAT 0.4,title rides over the moving picture,set for the picture
-o10,after,BEAT 1,BEAT 1,see script.md cue,keep: the picture moves
-m01,after,BEAT 2,BEAT 2,see script.md cue,keep: the picture moves
+o25,after,BEAT 0.8,BEAT 0.8,title rides over the moving picture,set for the picture
+o29,after,BEAT 1,BEAT 1,see script.md cue,keep: the picture moves
+o33,after,BEAT 1.5,BEAT 1.5,see script.md cue,keep: the picture moves
 m05,after,HOLD 1.5,HOLD 1.5,see script.md cue,keep: the picture moves
 m07,after,BEAT 1,BEAT 1,see script.md cue,keep: the picture moves
 t06,after,BEAT 1,BEAT 1,see script.md cue,keep: the picture moves

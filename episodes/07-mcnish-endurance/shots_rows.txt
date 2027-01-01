@@ -1,33 +1,36 @@
 # id | type | asset | what is on screen | words on screen
 # types: A = AI clip (Reconstruction tag) · R = real photo, 1919 drawing or map · M = 3D boat model (tag: Model) · G = our graphic
 # s1919_NNN = footage/south1919/leafNNN.jpg (plates of the 1919 book) · other R keys = footage/photos/ · times are added by build_shots.py
-o01 | A | AI_01_ROPE_DROPS | FRAME 0 = the thumbnail, moving. Low and close on the scarred bow; a rope pulled tight, a mittened hand on it |
-o01 | A | AI_02_BOOTS_STOP | A line of boots leans and pushes through deep wet snow |
-o01 | A | AI_03_BOW_GRINDS | Tight on the sledge runners grinding over the ice, the hull above them |
-o01 | A | AI_02_BOOTS_STOP | Later part: one pair of boots stops. The others go on a step |
-o02 | A | AI_03_BOW_GRINDS | The boat's bottom grinds up over a sharp ridge of ice |
-o02 | A | AI_03_BOW_GRINDS | Later part: the bow tips and drops hard; splinters |
-o03 | A | AI_01_ROPE_DROPS | Later part: the hand opens and lets the rope drop |
-o04 | A | AI_04_LINE_WAITS | Over a dark shoulder: the line of men has turned round and is looking back. TITLE rides here, 1.5 s | THE MAN WHO SAID NO
-o05 | R | s1919_165 | "Relaying the James Caird", cut into layers: men, boat and sky move apart as we glide along the rope | 1915
-o05 | R | s1919_165 | Closer, along the rope: the men lean so far that they nearly touch the snow |
-o05 | G | G_DOT_MAP | One small dot in white; the camera falls back and back and there is still nothing | NO ONE KNOWS WHERE THEY ARE
-o07 | M | M_TWO_BOATS | Two boats on their sledges, turning slowly on plain ice | ABOUT 1 TON EACH
-o07 | M | M_TWO_BOATS | Low, from the snow: how big one boat is beside a pair of boots |
-o07 | M | M_TWO_BOATS | Same shot: the ice under them turns to water, and only the boats are left |
-o08 | R | 21_shackleton | Shackleton, real portrait, slow push | ERNEST SHACKLETON
-o08 | G | G_DOT_MAP | The dot, an arrow west to land, and cracks running in behind it | LAND
-o09 | A | AI_04_LINE_WAITS | Later part, closer: his back fills the frame; the line waits beyond him |
-o09 | R | 04_mcnish_small | His only free portrait, very small, kept small on a dark card with the group photo soft behind | HARRY McNISH · CARPENTER
-o10 | G | G_SHIP_GONE | One line of ink: a ship. It sinks out of the page and leaves an empty line | NO SHIP. NO ORDERS?
-o10 | R | s1919_139 | The real wreck: broken masts. The man looking at it is Frank Wild (the book's caption) | FRANK WILD AT THE WRECK, 1915
-o11 | G | G_ROPE_LINE | A rope seen from above with small marks on it. One mark steps off. Then a second one trembles |
-o11 | G | G_ROPE_LINE | Hold: will the second one go? |
-o12 | A | AI_05_HAND_ON_PLANK | A working hand runs along the planks and stops at a crack |
-o12 | A | AI_05_HAND_ON_PLANK | Later part: he pushes filler into it with his thumb |
-o13 | G | G_ROPE_LINE | Same view: one mark leaves the rope and hurries away, out of the frame |
-m01 | R | s1919_153 | The camp on the ice: tents, dogs, sledges. No walls, nowhere to go | THE CAMP ON THE ICE, 1915
-m01 | G | G_TWO_MARKS | Straight down on endless white: two small marks, face to face |
+o21 | A | AI_01_ROPE_DROPS | FRAME 0 = the thumbnail, moving. The scarred bow, a tight rope, a mittened hand |
+o21 | R | 10_last_moments | The real ship, broken and sinking, quick push in | THE REAL SHIP, 1915
+o21 | G | G_DOT_MAP | The men shrink to a dot; still nothing | NO ONE KNOWS WHERE THEY ARE
+o22 | M | M_TWO_BOATS | Two boats on their sledges on plain ice |
+o22 | A | AI_03_BOW_GRINDS | Close on the sledge runners and the hull grinding over the ice |
+o23 | A | AI_02_BOOTS_STOP | One pair of boots stops; the others go on |
+o23 | A | AI_01_ROPE_DROPS | The hand opens. The rope falls |
+o24 | A | AI_02_BOOTS_STOP | The line leans and pushes on through the snow |
+o24 | A | AI_04_LINE_WAITS | His back, still, filling the frame |
+o24 | A | AI_03_BOW_GRINDS | The bow drops and slams into the ice; splinters fly |
+o25 | R | s1919_165 | The real men, hauling the real boat, 1915 | THE REAL MEN, 1915
+o25 | M | M_CAIRD_SEAM | Daylight through the gaps between her planks: a boat that would not float |
+o25 | G | G_ROPE_LINE | A rope seen from above. One mark steps off; the others look |
+o25 | A | AI_04_LINE_WAITS | Over his shoulder: the line has turned and waits. TITLE, 1.5 s |
+o26 | R | 04_mcnish_small | His only free portrait, small on a dark card | HARRY McNISH · CARPENTER
+o26 | R | 21_shackleton | Shackleton, real portrait, slow push | ERNEST SHACKLETON
+o27 | M | M_CAIRD_SEA | The promise: the camera falls until we are beside one small boat on a huge sea |
+o27 | A | AI_05_HAND_ON_PLANK | A working hand runs along the planks |
+o28 | M | M_CAIRD_SEA | Night, far away: one tiny boat |
+o28 | A | AI_22_PEN_LIST | The promise: a pen over a list of names |
+o28 | A | AI_02_BOOTS_STOP | One pair of boots, alone |
+o29 | A | AI_01_ROPE_DROPS | The rope lies in the snow beside an empty hand |
+o29 | G | G_SHIP_GONE | One line of ink: a ship. It sinks out of the page and leaves an empty line | NO SHIP. NO ORDERS?
+o29 | R | s1919_139 | The real wreck. The man is Frank Wild (the book's caption) | FRANK WILD AT THE WRECK, 1915
+o30 | R | s1919_153 | The camp on the ice: tents, dogs, sledges | THE CAMP ON THE ICE, 1915
+o30 | G | G_DOT_MAP | The dot, an arrow west to land, and cracks running in behind it | LAND
+o31 | G | G_ROPE_LINE | The next man on the rope trembles. Will he go too? |
+o32 | G | G_TWO_MARKS | Straight down on endless white: two small marks, face to face |
+o32 | A | AI_05_HAND_ON_PLANK | The hand pushes filler into a crack in the planks |
+o33 | G | G_ROPE_LINE | One mark leaves the rope and hurries away, out of the frame |
 m02 | G | G_TWO_MARKS | Same shot: one mark walks away, then comes back with a tiny white square | BASED ON A LATER BIOGRAPHY
 m02 | A | AI_07_PAPER_WIND | Two mittened hands open a folded paper in the wind |
 m03 | R | s1919_076 | "The night watchman's story": real men close together in firelight, earlier, on board | THE CREW, ON BOARD

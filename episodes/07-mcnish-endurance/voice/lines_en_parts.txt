@@ -1,16 +1,16 @@
-o01|On a frozen sea near Antarctica, a line of men is dragging a wooden boat across the ice. And one of them stops.
-o02|He says ice this rough could wreck it. The order is to keep going.
-o03|He says no.
-o04|Which of them is right?
-o05|There are twenty-eight men out here. Their ship sank five weeks ago, and nobody on land knows where they are.
-o07|They have two boats with them, each about a ton. When the ice ends, those boats are the only way home.
-o08|The leader, Ernest Shackleton, wants to get closer to land before the ice breaks up under them.
-o09|The man who has stopped is the ship's carpenter, Harry McNish. And now he says something more dangerous.
-o10|He signed on to serve on a ship. The ship is gone. So nobody can give him orders any more.
-o11|If the others agree with him, Shackleton is not leading anyone.
-o12|But Shackleton cannot simply get rid of him. This is the man who mends the boats.
-o13|Somebody goes to fetch Shackleton.
-m01|What can he do? There is no prison here. And he cannot leave this man behind.
+o21|Twenty-eight men are stranded on a frozen sea. Their ship has sunk. Nobody knows where they are.
+o22|They have one way home: the boats they are dragging across the ice.
+o23|Then one man lets go of the rope.
+o24|The order is to keep pulling. He says no. He says this ice will wreck the boats.
+o25|If he is right, that order could leave them with no way home. So do you stand with him? Or do you keep pulling?
+o26|This is Harry McNish, the ship's carpenter. And the man he is defying is Ernest Shackleton.
+o27|Soon, all of their lives will depend on a boat that McNish rebuilds with his own hands.
+o28|And when it is over, Shackleton must decide what this man deserves. By the end of this story, you will have to decide too.
+o29|But first, McNish goes even further. He says he signed on to serve on a ship. The ship is gone. So nobody can give him orders any more.
+o30|It is December nineteen fifteen. Shackleton wants to get closer to land before the ice breaks up under them.
+o31|If the others side with McNish, Shackleton is not leading anyone.
+o32|But Shackleton cannot lock him up. There is no prison here. And if a boat breaks, McNish is the man who mends it.
+o33|Somebody goes to fetch Shackleton.
 m02|By his biographer's account, Shackleton says nothing. He walks away. And he comes back with a sheet of paper.
 m03|He calls everyone together. And he reads the contract out loud.
 m04|There was an unusual line in it. Every man had agreed "to perform any duty on board, in the boats or on the shore".

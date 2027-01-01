@@ -20,6 +20,7 @@ X = {
  "x09": ("d02 d03 d04 d05 d06", "disbelief underneath; each name given its own weight; quiet hurt on 'And Harry McNish'; a puzzled, honest 'Why?'"),
  "x10": ("w01 w02 w04 w06 w07 w08", "deep compassion, sorrowful and gentle; 'Shackleton killed my cat' broken and quiet, an old man's hurt; then thoughtful" + Q),
  "x11": ("w09 w10 w11 w12 w13", "respectful and moved; a gentle, warm smile at the bronze cat; quiet pride at the medal"),
+ "x13": ("o21 o22 o23 o24 o25 o26 o27 o28 o29 o30 o31 o32 o33", "urgent and gripping from the very first word; a shock on 'lets go'; hard and quiet on 'He says no'; a real, pressing question; then a confident promise of a great story, warm and weighty; then danger rising, lower and tighter; real worry by the end"),
  "x12": ("z01 z02 z03 z04 z05", "intimate, speaking to one person; torn between the two men; feeling builds, then a slow, sincere last question"),
 }
 X = {k: ([i for i in ids.split() if i in T], s) for k, (ids, s) in X.items()}

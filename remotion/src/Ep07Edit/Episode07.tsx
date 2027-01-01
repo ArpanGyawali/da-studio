@@ -47,7 +47,7 @@ const Picture: React.FC<{ s: Shot }> = ({ s }) => {
 const Words: React.FC<{ s: Shot; tag: boolean }> = ({ s, tag }) => {
   const f = useCurrentFrame();
   const o = ramp(f, FPS, 0.3, 0.45);
-  if (!s.say || s.type === "G" || s.asset === "04_mcnish_small" || s.line === "o04") return null;
+  if (!s.say || s.type === "G" || s.asset === "04_mcnish_small") return null;
   const [a, ...rest] = s.say.split(" · ");
   const q = /^["“]/.test(a);
   return (
@@ -82,7 +82,7 @@ export const Episode07: React.FC<{ check?: boolean }> = ({ check }) => (
         {cut.shots.map((s) => (
           <Sequence key={s.n} from={s.from} durationInFrames={s.to - s.from} name={`#${s.n} ${s.line} ${s.asset}`}>
             <Picture s={s} />
-            {s.line === "o04" ? <Title07 /> : null}
+            {s.line === "o25" && s.k === 3 ? <Sequence from={Math.max(0, s.to - s.from - 57)} name="title"><Title07 /></Sequence> : null}
             <Words s={s} tag={!!tagOf(s)} />
             {tagOf(s) ? <Tag text={tagOf(s)} /> : null}
             {CREDIT[s.asset] ? <div style={{ position: "absolute", right: 60, top: 48, padding: "6px 14px", background: "rgba(4,8,14,0.55)", fontFamily: DATA_FONT, fontSize: 30, color: "#EAF1F7" }}>{CREDIT[s.asset]}</div> : null}

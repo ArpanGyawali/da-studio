@@ -9,8 +9,8 @@ Heard only when McNish builds. Thirteen blows in four places: the wall in the fl
 the sides of the boat (b04), the deck (e13), and one blow, far off, after "everything he built" (r01). Never anywhere else.
 
 ## The refusal has no music
-Music stops dead after "nobody can give him orders any more" (o10) and stays away until Shackleton has won (m12). Only wind, rope and
-paper. The dragging of the boat stops on the word "stops", and again on his "no" (f03).
+Music stops dead after "nobody can give him orders any more" (o29) and stays away until Shackleton has won (m12). Only wind, rope and
+paper. The dragging of the boat stops on "lets go" (o23), on his first "no" (o24), and again on his "no" in f03.
 
 ## Silences (digital zero)
 | Where | Length |
@@ -28,7 +28,7 @@ It is held to -5.5 dBFS on purpose: any higher and it goes over 0 dB when the fi
 ## Music: Scott Buckley, CC BY 4.0 (files shared with episode 05, `05-ba-5390/sound/bulk/music_lib/`, not in git)
 | Track | Where |
 |---|---|
-| The Weight of Air: Katabasis I | o01 to o10; f01 to f05; w01 to w04 |
+| The Weight of Air: Katabasis I | o21 to o29; f01 to f05; w01 to w04 |
 | The Long Dark | m12 to t02; d08 and d09 (the same music for both sides) |
 | Decoherence | t03 to t08; v05 and v06 |
 | Intervention (no-melody mix) | c01 to c04; e06 to e08; d01 and d02; r02 to r05 |

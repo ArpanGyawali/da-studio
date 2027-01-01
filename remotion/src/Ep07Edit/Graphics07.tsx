@@ -153,7 +153,7 @@ export const Cracks: React.FC<{ u: number; from?: "right" | "mid"; wide?: number
   );
 };
 
-// ---------- o05, o08: a dot in white ----------
+// ---------- o21, o30: a dot in white ----------
 const DotLand: React.FC<G> = ({ say, w }) => {
   const { t, L, sp } = useS();
   const K = mix(1.9, 1.62, t / L), cx = 1290, cy = 560, a = sp(0.1, L * 0.55);
@@ -191,9 +191,9 @@ const DotAlone: React.FC<G> = ({ say }) => {
     </AbsoluteFill>
   );
 };
-export const DotMap: React.FC<G> = (p) => (p.line === "o08" ? <DotLand {...p} /> : <DotAlone {...p} />);
+export const DotMap: React.FC<G> = (p) => (p.line === "o30" ? <DotLand {...p} /> : <DotAlone {...p} />);
 
-// ---------- o10: the ship goes, the line stays ----------
+// ---------- o29: the ship goes, the line stays ----------
 export const ShipGone: React.FC<G> = ({ say, w }) => {
   const { L, r, sp } = useS();
   const g = Math.max(0.5, Math.min(cue(w, "the ship is gone", 1.2), L - 1.4)), d = sp(g, Math.min(g + 1.5, L - 0.3)), wat = 640;
@@ -222,17 +222,17 @@ export const ShipGone: React.FC<G> = ({ say, w }) => {
         <path d={`M 180 ${wat} H 1740`} stroke={INK} strokeWidth={7} />
       </Svg>
       <div style={{ position: "absolute", left: 0, width: 1920, top: 740, textAlign: "center", fontFamily: DATA_FONT, fontWeight: 800, fontSize: 82, letterSpacing: 4 }}>
-        {say.split(". ").map((x, i) => <span key={x} style={{ display: "inline-block", margin: "0 18px", color: i ? "#A3480A" : INK, ...reveal(r(g + 0.25 + i * 0.75, 0.35)) }}>{i ? x : x + "."}</span>)}
+        {say.split(". ").map((x, i) => <span key={x} style={{ display: "inline-block", margin: "0 18px", color: i ? "#A3480A" : INK, ...reveal(r(i ? Math.min(g + 1, L - 1.2) : g + 0.25, 0.35)) }}>{i ? x : x + "."}</span>)}
       </div>
     </AbsoluteFill>
   );
 };
 
-// ---------- o11, o13: the rope from above ----------
-export const RopeLine: React.FC<G> = ({ line, k, w }) => {
+// ---------- o25, o31, o33: the rope from above ----------
+export const RopeLine: React.FC<G> = ({ line, w }) => {
   const { t, L, sp } = useS();
-  const run = line === "o13", hold = line === "o11" && k === 1, first = line === "o11" && k === 0;
-  const off = first ? sp(0.25, 1.35) : 1;
+  const run = line === "o33", hold = line === "o31", first = line === "o25";
+  const off = first ? sp(0.05, 0.85) : 1;
   const tremble = hold ? Math.sin(t * 38) * 3.2 * interpolate(t, [0.1, 0.8], [0, 1], clamp) : 0;
   const lean = hold ? sp(L * 0.35, L * 0.95) * 34 : run ? 34 : 0;
   const z = first ? mix(1.0, 1.14, t / L) : hold ? mix(1.3, 1.75, t / L) : mix(1.12, 1.0, t / L);
@@ -261,7 +261,7 @@ export const RopeLine: React.FC<G> = ({ line, k, w }) => {
   );
 };
 
-// ---------- m01, m02: two marks ----------
+// ---------- o32, m02: two marks ----------
 export const TwoMarks: React.FC<G> = ({ line, say, w }) => {
   const { t, L, sp } = useS();
   const m2 = line === "m02";
@@ -396,7 +396,7 @@ export const Portrait: React.FC<{ say: string; w: W }> = ({ say, w }) => {
         <Img src={staticFile(B + "photos/04_mcnish_small.jpg")} style={{ height: "100%", display: "block" }} />
       </div>
       <div style={{ position: "absolute", left: 1075, top: 420 }}>
-        <div style={{ fontFamily: DISPLAY_FONT, fontWeight: 900, fontSize: 104, color: "#fff", ...reveal(r(at, 0.35)) }}>{a.replace("HARRY", "Harry")}</div>
+        <div style={{ fontFamily: DISPLAY_FONT, fontWeight: 900, fontSize: 104, color: "#fff", ...reveal(r(at, 0.35)) }}>{a.replace("HARRY McNISH", "Harry McNish")}</div>
         <div style={{ fontFamily: DATA_FONT, fontWeight: 600, fontSize: 46, letterSpacing: 9, marginTop: 14, color: "#FFB44A", ...reveal(r(at + 0.3, 0.35)) }}>{b}</div>
       </div>
     </AbsoluteFill>
