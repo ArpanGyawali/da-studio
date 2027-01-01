@@ -1,6 +1,6 @@
 # Handover: episode 07, Harry McNish
 
-**State, 1 January 2027:** the wording is approved and locked. Voice v3 (new opening, the rest unchanged) is recorded, every shot is in the cut, and the second sound mix is made. The creator watched the whole film (version 1) and said "everything is great", except the first minute. **The creator approved the new first minute on 1 January ("Yes, keep it").** Captions and thumbnails are made (`publish/CHAPTERS_AND_THUMBS.md`). The 1080p render needs the creator's yes.
+**State, 1 January 2027:** the wording is approved and locked. Voice v3 (new opening, the rest unchanged) is recorded, every shot is in the cut, and the second sound mix is made. The creator watched the whole film (version 1) and said "everything is great", except the first minute. **The creator approved the new first minute on 1 January ("Yes, keep it").** Captions and thumbnails are made (`publish/CHAPTERS_AND_THUMBS.md`). **The final 1080p film is rendered (1 January, on the laptop, with the creator's yes)**; nobody has watched it in full yet.
 Target: Tuesday 5 January 2027. It may slip to 7 or 8 January if it is not good enough by the 4th.
 
 ## Decisions
@@ -27,7 +27,7 @@ Target: Tuesday 5 January 2027. It may slip to 7 or 8 January if it is not good 
 
 ## Next
 1. The creator picks the thumbnails.
-2. The 1080p render (with a yes), then join picture and mix. No re-render is needed to change the sound.
+2. The creator watches the final film in full: `edit/final/ep07_mcnish_final_1080.mp4` (not in git; 1920x1080, 30 fps, 30,202 frames, 16:46.7 with the 20 s end screen, -14.0 LUFS, true peak -1.9 dBTP, 1.2 GB). Made by `edit/render_final.ps1` in 9 parts kept in `edit/final/parts`: to change a shot, delete the parts it is in and run it again. No re-render is needed to change the sound.
 3. The publishing guide and the description with credits.
 4. `shorts/shorts.md` is not written yet. The cat Short is planned for Sunday 3 January.
 5. The description must credit: Nigel Cross (grave photos), David Stanley CC BY 2.0, Wellcome Collection CC BY 4.0, and `Music by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au` with the track names.
